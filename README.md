@@ -53,7 +53,7 @@ docker stop patchgeist-model
 
 Every push to main runs tests, Astro checks and a static build for GitHub Pages. The custom domain is configured in GitHub Pages, with DNS in Route 53. The required **Verify site** check runs on pull requests. The daily workflow also runs this check on a temporary branch before fast-forwarding main and publishing the verified archive in the same run. A concurrent update to main prevents a stale fast-forward. Rerun the workflow to catch up.
 
-The shared Astro layout renders Open Graph and X card metadata with each page’s own title, description and canonical URL. The homepage uses the [shared preview image](public/patchgeist-card.png). Project and dated changelog pages get their own 1200 × 630 PNGs at build time, rendered with local artwork, DM Sans and `@napi-rs/canvas`. The dated cards include the project logo, date, change count and up to two highlights.
+The shared Astro layout renders Open Graph and X card metadata with each page’s own title, description and canonical URL. The homepage uses the [shared preview image](public/patchgeist-card.png). Each project gets its own 1200 × 630 PNG at build time, rendered with local artwork, DM Sans and `@napi-rs/canvas`. Dated changelog pages reuse their project’s card, so the build renders one card per project instead of one per day.
 
 ## License
 

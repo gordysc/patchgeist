@@ -1,7 +1,7 @@
 import { GlobalFonts, createCanvas, loadImage, type Canvas, type SKRSContext2D } from '@napi-rs/canvas';
 import type { summarize } from './wrapped';
 import { base, logoPath } from './catalog';
-import { displayDate, preview, type Entry, type Kind, type Project } from './model';
+import type { Project } from './model';
 
 const font = 'node_modules/@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2';
 if (!GlobalFonts.registerFromPath(font, 'DM Sans'))
@@ -29,13 +29,6 @@ function lines(ctx: SKRSContext2D, text: string, width: number, max: number) {
   }
   return output;
 }
-const palette: Record<Kind, [string, string]> = {
-  New: ['#1b514b', '#8bffda'],
-  Improved: ['#283f70', '#b0d3ff'],
-  Fixed: ['#683f3a', '#ffcf91'],
-  Breaking: ['#692846', '#ffc2da'],
-};
-
 async function nightScene(project?: Project) {
   const canvas = createCanvas(1200, 630);
   const ctx = canvas.getContext('2d');
@@ -91,7 +84,7 @@ async function png(canvas: Canvas) {
   return new Response(new Uint8Array(bytes), { headers: { 'Content-Type': 'image/png' } });
 }
 
-export async function socialImage(project: Project, date?: string, entry?: Entry) {
+export async function socialImage(project: Project) {
   const { canvas, ctx, icon } = await nightScene(project);
   setFont(ctx, 820, 40, -1.8);
   ctx.fillStyle = '#f6f1ff';
@@ -99,7 +92,7 @@ export async function socialImage(project: Project, date?: string, entry?: Entry
   setFont(ctx, 560, 31, -0.8);
   ctx.fillStyle = '#e3d8ff';
   ctx.textAlign = 'right';
-  ctx.fillText(date ? displayDate(date) : 'Daily changelog', 1132, 82);
+  ctx.fillText('Daily changelog', 1132, 82);
   ctx.textAlign = 'left';
   ctx.fillStyle = '#544477';
   ctx.fillRect(68, 114, 1064, 2);
@@ -128,39 +121,10 @@ export async function socialImage(project: Project, date?: string, entry?: Entry
   ctx.fillText(project.name, 195, 214, 710);
   setFont(ctx, 540, 28, -0.4);
   ctx.fillStyle = '#cbb8f8';
-  const count = entry?.highlights.length;
-  const byline = count
-    ? count + (count === 1 ? ' change' : ' changes') + '  ·  ' + project.repo
-    : project.repo;
-  ctx.fillText(byline, 198, 258, 685);
-  if (entry) {
-    let y = 324;
-    for (const row of preview(entry.highlights).slice(0, 2)) {
-      const [fill, ink] = palette[row.kind];
-      ctx.fillStyle = fill;
-      ctx.beginPath();
-      ctx.roundRect(68, y - 25, 136, 41, 9);
-      ctx.fill();
-      setFont(ctx, 720, 24, -0.4);
-      ctx.fillStyle = ink;
-      ctx.textAlign = 'center';
-      ctx.fillText(row.kind, 136, y + 4);
-      ctx.textAlign = 'left';
-      ctx.fillStyle = '#fff';
-      let size = 32;
-      let words: string[];
-      do {
-        setFont(ctx, 520, size--, -0.45);
-        words = lines(ctx, row.text, 796, 2);
-      } while (words.at(-1)?.endsWith('…') && size >= 25);
-      words.forEach((line, i) => ctx.fillText(line, 228, y + 6 + i * 39, 796));
-      y += words.length * 39 + 27;
-    }
-  } else {
-    setFont(ctx, 560, 40, -1);
-    ctx.fillStyle = '#fff';
-    lines(ctx, project.description, 850, 3).forEach((line, i) => ctx.fillText(line, 68, 340 + i * 51, 850));
-  }
+  ctx.fillText(project.repo, 198, 258, 685);
+  setFont(ctx, 560, 40, -1);
+  ctx.fillStyle = '#fff';
+  lines(ctx, project.description, 850, 3).forEach((line, i) => ctx.fillText(line, 68, 340 + i * 51, 850));
   return png(canvas);
 }
 

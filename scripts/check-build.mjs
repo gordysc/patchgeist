@@ -79,10 +79,17 @@ function card(page) {
 }
 card(read('index.html'));
 for (const p of catalog) card(read(local(p.url).path));
+// Rendered cards stay bounded: one per project plus the Wrapped recaps, never one per day.
+const projectCards = new Set(catalog.map((p) => local(p.url + 'card.png').path));
+for (const file of files.filter((file) => file.endsWith('/card.png')))
+  assert.ok(projectCards.has(file) || file.startsWith('wrapped/'), 'Unexpected share card ' + file);
 for (const dateUrl of index.days) {
   const day = JSON.parse(read(local(dateUrl).path));
   for (const entry of day.entries) {
     const page = read(local(entry.url).path);
+    // Dated pages share their project's card instead of rendering one per day.
+    const repoCard = new URL('../card.png', entry.url).href;
+    assert.ok(page.includes('property="og:image" content="' + repoCard + '"'), entry.url);
     card(page);
     for (const row of entry.highlights) {
       const { url } = local(row.url);
