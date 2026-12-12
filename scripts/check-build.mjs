@@ -22,6 +22,35 @@ function local(href) {
   return { url, path };
 }
 
+// Check internal links, canonical URLs and asset paths in Astro's HTML output.
+// Keep only fragment IDs in memory as the archive grows.
+const fragments = new Map();
+let linkCount = 0;
+for (const page of files.filter((file) => file.endsWith('.html'))) {
+  const html = read(page);
+  const from = new URL(page, site);
+  const attributes = [...html.matchAll(/\s(href|src|srcset)="([^"]+)"/g)];
+  const links = attributes.flatMap(([, attr, value]) =>
+    attr === 'srcset' ? value.split(/,\s+/).map((candidate) => candidate.trim().split(/\s+/)[0]) : [value],
+  );
+  for (const value of links) {
+    const link = new URL(value.replaceAll('&amp;', '&'), from);
+    if (link.origin !== site.origin) continue;
+    const { path } = local(link.href);
+    if (link.hash && path.endsWith('.html')) {
+      if (!fragments.has(path)) {
+        const ids = [...read(path).matchAll(/\sid="([^"]+)"/g)].map(([, id]) => id);
+        fragments.set(path, new Set(ids));
+      }
+      assert.ok(
+        fragments.get(path).has(decodeURIComponent(link.hash.slice(1))),
+        page + ' links to missing fragment ' + link.href,
+      );
+    }
+    linkCount++;
+  }
+}
+
 const index = json('index');
 const catalog = json('projects');
 assert.equal(catalog.length, projects.length);
@@ -103,6 +132,8 @@ for (const page of [
   assert.ok(existsSync('dist/' + page), page);
 console.log(
   'Checked',
+  linkCount,
+  'internal links and assets,',
   cards,
   'social images,',
   feeds.length,

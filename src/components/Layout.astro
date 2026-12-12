@@ -27,7 +27,8 @@ const {
   card,
   lost,
 } = Astro.props;
-const canonical = new URL(Astro.url.pathname, Astro.site);
+// GitHub Pages serves Astro’s 404 file directly, even on nested routes.
+const canonical = new URL(lost ? base + '404.html' : Astro.url.pathname, Astro.site);
 const image = new URL(card?.path ?? base + 'patchgeist-card.png', Astro.site);
 const imageAlt =
   card?.alt ??
