@@ -352,6 +352,93 @@
           "sha": "7ade8cceb6f843d0b8f63e013de64edf47eb1c2d"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 12,
+      "releases": [
+        "v3.5.35"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Reactivity is faster because type checks are skipped for proxies that are already cached.",
+          "tag": "v3.5.35",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The compiler now avoids processing v-for keys twice when v-memo is used.",
+          "tag": "v3.5.35",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single-file components now resolve top-level exports from files registered as global types.",
+          "tag": "v3.5.35",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hydration now avoids repeating mismatch checks.",
+          "tag": "v3.5.35",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "KeepAlive moves now skip idle persisted Transition hooks.",
+          "tag": "v3.5.35",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server rendering of Suspense now propagates synchronous errors instead of swallowing them.",
+          "tag": "v3.5.35",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Teleport now skips unmounting its children when a pending mount has been discarded.",
+          "tag": "v3.5.35",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Event dispatch is faster when a DOM listener is an array of handlers.",
+          "tag": "v3.5.35",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Dispatching events to array-style event handlers is now faster.",
+          "sha": "bb18dc8e567ce22f1e5dfbc6b16c1003b48c2785",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single-file components now resolve top-level exports from files registered as global types.",
+          "sha": "3d077f26e33510f2ba001d14142ba76a1414dfff",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reactivity is faster because type checks are skipped for proxies that are already cached.",
+          "sha": "5734fe97f6e42d7abb1893c8bc38a17f7deb00b1",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Skip idle persisted transition hooks in keep-alive moves.",
+          "sha": "80fc139f90513943f1d0da20d353feec8a9ec894",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Teleport now skips unmounting its children when a pending mount has been discarded.",
+          "sha": "584beb1262d1247d41ed3b463c485c57022fa922",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

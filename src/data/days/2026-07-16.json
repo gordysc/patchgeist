@@ -397,6 +397,93 @@
           "sha": "c5e1ca83ef33741b842eeee5edb8ae637240f1ae"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 22,
+      "releases": [
+        "v3.5.40"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The compiler now avoids leaking slot branch keys.",
+          "tag": "v3.5.40",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hydration now passes the namespace along when patching dynamic props.",
+          "tag": "v3.5.40",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reactivity now handles an effect being removed while its scope is stopping.",
+          "tag": "v3.5.40",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Lazy hydration is now skipped for roots that are detached.",
+          "tag": "v3.5.40",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Dangling blocks are now unwound correctly when slot content throws an error.",
+          "tag": "v3.5.40",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A select element now respects the current model type.",
+          "tag": "v3.5.40",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server rendering now handles errors thrown in optimized component renders.",
+          "tag": "v3.5.40",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The server renderer package no longer has a dependency cycle.",
+          "tag": "v3.5.40",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A select element now respects the current model type.",
+          "sha": "eb89e935a771ab7fc3f8e67a82bc8fc7ea28bdaa",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The compiler now avoids leaking slot branch keys.",
+          "sha": "20c9d263d3bfafdfbcc1921f259fd8f711e18659",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Lazy hydration is now skipped for roots that are detached.",
+          "sha": "97f3525551ad06103083eb2cbf9858c5e57cd58e",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The postcss dependency is now updated to a newer patch release.",
+          "sha": "b06b3bb13582902dadae9f0cafdff007c6dede8a",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reactivity now handles an effect being removed while its scope is stopping.",
+          "sha": "378f9783248a4a4f20781d665d4f7089f39cae6e",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

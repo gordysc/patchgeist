@@ -434,6 +434,87 @@
           "sha": "944870b43ce0a95bdab3bf83a6bda742676da188"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 7,
+      "releases": [
+        "v3.5.46"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Single-file component compilation now honours a user-supplied onWarn handler and surfaces inline template tips.",
+          "tag": "v3.5.46",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single-file components now match tsconfig include and exclude patterns relative to the config file.",
+          "tag": "v3.5.46",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single-file components now preserve the scopes of generic type arguments.",
+          "tag": "v3.5.46",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single-file components now resolve configDir relative to the tsconfig files that reference it.",
+          "tag": "v3.5.46",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server rendering now injects CSS variables into the content of KeepAlive and Teleport.",
+          "tag": "v3.5.46",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server rendering now maps static DOM property aliases to the correct HTML attribute names.",
+          "tag": "v3.5.46",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hydration now claims disabled Teleport target anchors before handling nested Teleports.",
+          "tag": "v3.5.46",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "CSS variables are now applied to Teleport content that is replaced without patching the Teleport itself.",
+          "tag": "v3.5.46",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Loose equality checks now handle objects without a prototype instead of failing on them.",
+          "tag": "v3.5.46",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server rendering now avoids inherited property-to-attribute mappings when writing attributes.",
+          "tag": "v3.5.46",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Transition now skips the enter animation only for the element that is leaving.",
+          "sha": "6e0078a6d5880c27bd239a7c1d4c559388c4c48b",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Transition now ignores stale leave callbacks that fire on a reused element.",
+          "sha": "942d307f64660bc3438dfede3c17ae0fb31c3655",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

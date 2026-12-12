@@ -303,6 +303,36 @@
           "sha": "746c7796526141a7cf18df52e09d5eab2338d46f"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Nested Suspense boundaries no longer lose their patches during hydration.",
+          "sha": "76d42dc1874e82e62e9650debd68a53472d810e0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Leave hooks now run for hydration placeholders.",
+          "sha": "5dda192082afa4985951d90e229324d522e25c22",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Suspense now unmounts the DOM that an interrupted async component had already claimed.",
+          "sha": "fb9b45ce780f656a23fcb374eb8ea9f7abadc594",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A Suspense boundary now stays pending while its branch is being patched.",
+          "sha": "bfcfe9e4d0254f85af452544a058291ef88dce1a",
+          "topic": "Code review and Git"
+        }
+      ]
     }
   ]
 }

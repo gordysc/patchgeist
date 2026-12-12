@@ -310,6 +310,63 @@
           "sha": "53af5aba8ff98338c0747ff3169fe780e6c2ef09"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 6,
+      "releases": [
+        "v3.5.32"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Server rendering no longer cleans up component effect scopes after render, reverting an earlier change.",
+          "tag": "v3.5.32",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The current instance no longer leaks into a sibling render during async setup re-entry.",
+          "tag": "v3.5.32",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Teleport now handles updates that arrive before its deferred mount.",
+          "tag": "v3.5.32",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "customRef now allows the getter and setter to have different types.",
+          "tag": "v3.5.32",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Fixed",
+          "text": "shallowReactive types now use private branding.",
+          "tag": "v3.5.32",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "customRef now allows the getter and setter to have different types.",
+          "sha": "e20ddb00188e9935884930046fa572eab7c9dcba",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Teleport now handles updates that arrive before its deferred mount.",
+          "sha": "32b44f19f67aa30899817a7e79a4510f3b52970a",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The current instance no longer leaks into a sibling render during async setup re-entry.",
+          "sha": "f1663535a163057788d3285dec54a245c3efb3ad",
+          "topic": "Layout and graphics"
+        }
+      ]
     }
   ]
 }

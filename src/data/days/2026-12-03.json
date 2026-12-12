@@ -716,6 +716,111 @@
           "sha": "029efb8debf48861c746adf3d8a0a1961419441f"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 11,
+      "releases": [
+        "v3.5.47"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Reactive arrays now read their internal flags once per instrumented method call, making those calls cheaper.",
+          "tag": "v3.5.47",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The template compiler now keeps svg, math and foreignObject elements as blocks inside a stable v-for.",
+          "tag": "v3.5.47",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The template compiler now resets its pre and v-pre state each time parsing starts.",
+          "tag": "v3.5.47",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single-file components now follow re-exports to the real declaration when resolving types.",
+          "tag": "v3.5.47",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single-file components now keep the defineModel type for custom elements in production builds.",
+          "tag": "v3.5.47",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single-file components now preserve full base URLs in srcset attributes.",
+          "tag": "v3.5.47",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Props destructure now respects named expression scopes inside single-file components.",
+          "tag": "v3.5.47",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single-file components now skip the factory for destructured function defaults of union-typed props.",
+          "tag": "v3.5.47",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server rendering now allows keyed children inside v-for slots without slot props.",
+          "tag": "v3.5.47",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server rendering now injects CSS variables into the root element of a Transition.",
+          "tag": "v3.5.47",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server rendering now keeps the directive content fallback when v-model is used on custom elements.",
+          "tag": "v3.5.47",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server rendering now preserves the casing of SVG attributes.",
+          "tag": "v3.5.47",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server rendering now supports v-model on custom elements instead of raising an error.",
+          "tag": "v3.5.47",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hydration now continues from the node after a static vnode mismatch instead of losing its place.",
+          "tag": "v3.5.47",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restore v-show display after hydration.",
+          "sha": "ce70d74e973e9a0e48af3d828955d592a0dfb979",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single-file components now skip the factory for destructured function defaults of union-typed props.",
+          "sha": "3b4f1e07ab0257e1d8125ff345a8181059487f2e",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

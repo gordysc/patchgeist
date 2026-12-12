@@ -558,6 +558,18 @@
           "sha": "a2b84ca4d19e9737f318b8311c9b2bba4079ee7b"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Single-file components now restore the await scope correctly when leaving nested blocks.",
+          "sha": "54097087a0918b98f16c84599b1a6d654e952ca7",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

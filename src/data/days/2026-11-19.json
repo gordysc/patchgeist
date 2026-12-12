@@ -432,6 +432,24 @@
           "sha": "208d6dbedeab30a38bee9fc1923b7fdf5ce792b1"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Suspense now drops async setup errors coming from components that have already been unmounted.",
+          "sha": "da101a4caf8476a1c863d2471079dc03023d4684",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Suspense now runs mounted hooks once when an out-in boundary resolves inside a pending ancestor.",
+          "sha": "096dc120aeccc4fed4056b32413c1868c7f70857",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

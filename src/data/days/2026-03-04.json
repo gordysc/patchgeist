@@ -351,6 +351,18 @@
           "sha": "010bca6fc729077a4ab5a06da0fe2d1633ddc957"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The compat build now lists entities as a dependency, fixing CommonJS dependency resolution edge cases.",
+          "sha": "e725a679e434a688c3493fc9af496501a8d1eeec",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

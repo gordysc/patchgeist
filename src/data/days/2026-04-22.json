@@ -268,6 +268,69 @@
           "sha": "dcde11261613335312b9f68e0f2be2ed9de6e949"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 16,
+      "releases": [
+        "v3.5.33"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Scoped styles now handle nested deep selectors inside selector pseudos.",
+          "tag": "v3.5.33",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Effect scopes now unlink correctly when they are stopped out of order.",
+          "tag": "v3.5.33",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Textarea resize dimensions are now preserved across updates.",
+          "tag": "v3.5.33",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Teleport children are no longer moved when the Teleport is not mounted.",
+          "tag": "v3.5.33",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Transition now preserves its placeholder for conditional explicit default slots.",
+          "tag": "v3.5.33",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Textarea resize dimensions are now preserved across updates.",
+          "sha": "11fb2fd4a246e40f6f350701dfea73ec525b4f59",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Scoped styles now handle nested deep selectors inside selector pseudos.",
+          "sha": "bb9d265d8dcdde2af824fc01b24f9a7b3169f5fa",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Transition now preserves its placeholder for conditional explicit default slots.",
+          "sha": "45990cecf4604b2f39c571ab6aefa49d362af36a",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Teleport children are no longer moved when the Teleport is not mounted.",
+          "sha": "6a61f4452ba1a31fc929cadf8abe3337ac4d3a46",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

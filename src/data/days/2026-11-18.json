@@ -552,6 +552,24 @@
           "sha": "4bf1367c8c41d5f3df2d5ba5224a542abfac7486"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Hydration now claims disabled Teleport target anchors before handling nested Teleports.",
+          "sha": "148fdacdc3a67aaa2b8d1b615da227c3fcc2df53",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server rendering now maps static DOM property aliases to the correct HTML attribute names.",
+          "sha": "0f4002c6882ccfb1b2621b6acf266bd7ff84fb96",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

@@ -239,6 +239,81 @@
           "sha": "f1922ffe3b61e29dee8e0cdaa1e66b4048b76af6"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 11,
+      "releases": [
+        "v3.5.27"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "defineProps destructuring now handles variables shadowed inside for loops correctly.",
+          "tag": "v3.5.27",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single-file components now handle indexed access types inside declare global blocks.",
+          "tag": "v3.5.27",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single-file components now resolve indexed access types from external files using the correct scope.",
+          "tag": "v3.5.27",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Iterating reactive collections now inherits the iterator instance methods.",
+          "tag": "v3.5.27",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Custom elements now skip patching reserved props instead of applying them as regular props.",
+          "tag": "v3.5.27",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server rendering now uses the standard class rendering helper for the className attribute.",
+          "tag": "v3.5.27",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server rendering now handles v-bind modifiers correctly when rendering attributes.",
+          "tag": "v3.5.27",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "JSX type definitions now offer improved autocomplete types.",
+          "sha": "0596a5f59128ed629910e60c80bfc6fbb9d38ebd",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single-file components now resolve indexed access types from external files using the correct scope.",
+          "sha": "f0f0a21dfaf0f41bb2198106db0f4ff32b97dcd3",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kebab-case slot names written in in-DOM templates now resolve correctly.",
+          "sha": "7e554bf8975a6522cde00c261e8c6f1bffff1c24",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Custom elements now skip patching reserved props instead of applying them as regular props.",
+          "sha": "19cc7e2cd053629f3233cd55dff98951e69f5391",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

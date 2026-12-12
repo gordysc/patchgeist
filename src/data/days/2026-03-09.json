@@ -328,6 +328,99 @@
           "sha": "655a7d20fefe23757ca9ecbbea01e4fe80208aaf"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 17,
+      "releases": [
+        "v3.5.30"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The compat build now lists entities as a dependency, fixing CommonJS dependency resolution edge cases.",
+          "tag": "v3.5.30",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Custom elements now inject child component styles in the correct order, before parent styles.",
+          "tag": "v3.5.30",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Custom elements now locate their parent correctly when slotted inside shadow DOM.",
+          "tag": "v3.5.30",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Vue custom elements now properly patch values as props.",
+          "tag": "v3.5.30",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Adding to a reactive Set no longer creates duplicate raw and proxy entries.",
+          "tag": "v3.5.30",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Calling reduce on reactive arrays now preserves reactivity.",
+          "tag": "v3.5.30",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reactive Sets created with initial reactive values now handle an edge case correctly.",
+          "tag": "v3.5.30",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Vue now warns when v-for is given a negative number.",
+          "tag": "v3.5.30",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "In server rendering, a watch no longer fires after an await in async setup.",
+          "tag": "v3.5.30",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "In server rendering, a watch no longer fires after an await in async setup.",
+          "sha": "6cda71d48bd45c5e0ed2822866b83c4fafff1be9",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Vue now warns when v-for is given a negative number.",
+          "sha": "9438cc54506a38038a1bf4b6698025f9a4cafb48",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Custom elements now inject child component styles in the correct order, before parent styles.",
+          "sha": "1398bf8dfbfef6b1bca154fc98d37044011a51be",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The postcss dependency is now updated to a newer compatible version.",
+          "sha": "34a5d84925c8c365cbaec40c20b145a43787f65a",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "useAttrs now has narrower class and style typing for TSX.",
+          "sha": "bbb89775b137eac12b92ae4eb49999a7fd6b52b0",
+          "topic": "Editing and input"
+        }
+      ]
     }
   ]
 }

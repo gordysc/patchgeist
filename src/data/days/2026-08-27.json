@@ -322,6 +322,93 @@
           "sha": "97a7674c408a39f830f05904fb8a182b3240f340"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 12,
+      "releases": [
+        "v3.5.42"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Hydration now handles an async component being unmounted before lazy hydration.",
+          "tag": "v3.5.42",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hydration now handles moving an unresolved async fragment.",
+          "tag": "v3.5.42",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Suspense children that have been unmounted are no longer cached.",
+          "tag": "v3.5.42",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The trim modifier result is now kept when combined with the number modifier on v-model.",
+          "tag": "v3.5.42",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The dollar el property now resolves correctly for a dev root comment fragment.",
+          "tag": "v3.5.42",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Style bindings now support important on CSS custom properties.",
+          "tag": "v3.5.42",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server rendering now rejects carriage returns in attribute names.",
+          "tag": "v3.5.42",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Map and Set values are now compared correctly.",
+          "tag": "v3.5.42",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Style bindings now support important on CSS custom properties.",
+          "sha": "31da934fcbe73ab8ed187bf820c80b24ced474be",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A select element is now re-synced when its model is overridden in a change handler.",
+          "sha": "6eaecc14d8151a7d258b80ce0519e5ecc17a2bef",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The compiler now handles an invalid static argument in same-name v-bind shorthand.",
+          "sha": "38577161c0cfcd4e1013eec0030b781a32fc3744",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The trim modifier result is now kept when combined with the number modifier on v-model.",
+          "sha": "f8d42e1cf2a0ccb43c50fad6e972cb130c53824e",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Suspense does not treat the leaving branch as the fallback while its mount is pending.",
+          "sha": "cd1974562357dd73101d048f207a694a4e5310ec",
+          "topic": "Code review and Git"
+        }
+      ]
     }
   ]
 }

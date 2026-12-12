@@ -443,6 +443,18 @@
           "sha": "979a911a8cf29839b713381f896cb5c2156dc2a6"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Server rendering now avoids inherited property-to-attribute mappings.",
+          "sha": "7ef6817112bb420ef47a7252821b37caae016ac9",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

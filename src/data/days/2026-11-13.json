@@ -447,6 +447,30 @@
           "sha": "2d1164a6cd98a9afb85a6da72676aef9449fe064"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Single-file components now preserve the scopes of generic type arguments.",
+          "sha": "cbd95955a5362b44060908f6e28ad447c3031b8a",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Inject css vars into the content of keep-alive and teleport.",
+          "sha": "aec1e052e65b36abea659d553042511917dde211",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single-file component compilation now honours a user-supplied onWarn handler and surfaces inline template tips.",
+          "sha": "21738b527bac4a91eef9cbdfc2cc5ac1f3dbdec9",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

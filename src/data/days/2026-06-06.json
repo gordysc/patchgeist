@@ -193,6 +193,18 @@
           "topic": "iMessage"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "defineProps destructuring now respects var hoisting.",
+          "sha": "48ad452dd61926a59e358da3c74c5ef750ae21c4",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

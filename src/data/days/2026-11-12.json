@@ -424,6 +424,24 @@
           "sha": "99c4e7d2266e983117db3bb78926ae746ae68dd0"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Server rendering now injects CSS variables through root-level v-for loops and fragments.",
+          "sha": "7c8a0f704f6eb762e86bbbcc4af5548e6c7532d2",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "CSS variables are now applied to Teleport content that is replaced without patching the Teleport itself.",
+          "sha": "b5b2310d88002424af5f404e75e0ca8fc59047bc",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

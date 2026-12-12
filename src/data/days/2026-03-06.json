@@ -321,6 +321,18 @@
           "sha": "6be5b25aa92b2409616de2e41f91e1bd0488cc37"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "defineComponent now works correctly with generics combined with runtime props.",
+          "sha": "cea3cf758645c9683db51822590b073ce3069dda",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

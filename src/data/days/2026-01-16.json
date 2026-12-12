@@ -374,6 +374,18 @@
           "sha": "23f6cb5f128138bcae6d341a970d99bb4b88b383"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Server rendering now uses the standard class rendering helper for the className attribute, so the value is handled safely.",
+          "sha": "a4708f324f62ac2122f87c4ee039deb2745f0905",
+          "topic": "Layout and graphics"
+        }
+      ]
     }
   ]
 }

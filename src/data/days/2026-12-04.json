@@ -586,6 +586,18 @@
           "sha": "49bbc23f130d369eb58e5e71d3e332982b8f76ef"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The template compiler now hoists the lowercase tag name out of the close-tag stack scan, speeding up parsing.",
+          "sha": "ad81e5497830228a152df858a5b0516a2e7fc42b",
+          "topic": "Performance"
+        }
+      ]
     }
   ]
 }

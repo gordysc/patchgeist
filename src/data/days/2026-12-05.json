@@ -506,6 +506,18 @@
           "sha": "54e10459e9b361099a03d2fde54464f12c3a2347"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Suspense does not warn anymore when its default slot is a null dynamic component.",
+          "sha": "9d46f01312586067436db4344279d54e02fc1356",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

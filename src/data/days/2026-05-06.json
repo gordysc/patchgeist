@@ -385,6 +385,75 @@
           "sha": "b594ef31e97ee9797bbb7cbac8e6f078ba886126"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 11,
+      "releases": [
+        "v3.5.34"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Single-file component compilation now infers Vue ref wrapper types even when the source type cannot be resolved.",
+          "tag": "v3.5.34",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single-file component compilation now preserves hash hrefs on SVG image elements.",
+          "tag": "v3.5.34",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single-file components now resolve type re-exports declared inside a declare global block.",
+          "tag": "v3.5.34",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Creating an effect inside a stopped scope now prevents it from being left behind as an orphan.",
+          "tag": "v3.5.34",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Props validation now avoids coercing symbol values.",
+          "tag": "v3.5.34",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Suspense no longer leaks DOM nodes when an out-in Transition is used inside a v-if fragment.",
+          "tag": "v3.5.34",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Props validation now avoids coercing symbol values.",
+          "sha": "23d4fb5a6a070df3d2d4a043f0f62c141e376095",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Suspense no longer leaks DOM nodes when an out-in Transition is used inside a v-if fragment.",
+          "sha": "9667e0d498ab39273614682986a666c3e73024d9",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Creating an effect inside a stopped scope now prevents it from being left behind as an orphan.",
+          "sha": "c8e2d4adc9112d2529de0434acc1188dfc399bf4",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single-file component compilation now infers Vue ref wrapper types even when the source type cannot be resolved.",
+          "sha": "7f46fd411b4e3f75ca755ee1318ea8e9aff43f56",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

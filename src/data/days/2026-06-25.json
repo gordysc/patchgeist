@@ -342,6 +342,111 @@
           "sha": "749740f89bb364e3682653ed835dae140bfa5234"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 23,
+      "releases": [
+        "v3.5.39"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The compiler now rewrites filters recursively in the correct way.",
+          "tag": "v3.5.39",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hydration now forces dynamic props to be patched.",
+          "tag": "v3.5.39",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hydration now respects data-allow-mismatch on conditional branches.",
+          "tag": "v3.5.39",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reactivity now avoids triggering effects when a property set fails.",
+          "tag": "v3.5.39",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updating block elements that are not isomorphic is now handled correctly.",
+          "tag": "v3.5.39",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Function children are now normalized for elements and Teleport.",
+          "tag": "v3.5.39",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Dependency tracking is now paused while function refs are invoked.",
+          "tag": "v3.5.39",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Event listeners using the once modifier now keep their event name.",
+          "tag": "v3.5.39",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Event names that use option modifiers are now preserved.",
+          "tag": "v3.5.39",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server rendering of vnodes now dedupes inherited scope ids.",
+          "tag": "v3.5.39",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "New",
+          "text": "Component emits declared as named tuples are now supported in types.",
+          "sha": "232f4022e3160b30b11748a6d97ea2c15ed3b74f",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Event names that use option modifiers are now preserved.",
+          "sha": "4b659e699925555464ea9ae8fa3e1984609f6dc2",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Teleport now handles an unmount edge case correctly.",
+          "sha": "671997ade74e34880cebe3c340269b8598c3b26c",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hydration now respects data-allow-mismatch on conditional branches.",
+          "sha": "164af639a120421194f7afe0e097bdf254c90199",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Function children are now normalized for elements and Teleport.",
+          "sha": "2f374cda18cbe331ede1a49a324b423c75d0faf3",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server rendering of vnodes now dedupes inherited scope ids.",
+          "sha": "027da6b2810c4752131439d2645f3d931d07242f",
+          "topic": "Layout and graphics"
+        }
+      ]
     }
   ]
 }

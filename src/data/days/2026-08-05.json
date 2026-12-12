@@ -363,6 +363,87 @@
           "sha": "24a93e75d9afbcbebe46d0b727fcde271cb65999"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 4,
+      "releases": [
+        "v3.5.41"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Vnode lifecycle hooks are now preserved inside a stable v-for.",
+          "tag": "v3.5.41",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single-file components now handle a transformed template AST after cache invalidation.",
+          "tag": "v3.5.41",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Custom elements now preserve the mount order of nested async components.",
+          "tag": "v3.5.41",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Custom elements now warn when props override native properties.",
+          "tag": "v3.5.41",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resource props are no longer re-fetched when their values have not changed.",
+          "tag": "v3.5.41",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SSR setup state is now restored when handling an async setup result.",
+          "tag": "v3.5.41",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The scheduler now avoids a stack overflow when flushing very large post-flush callback arrays.",
+          "tag": "v3.5.41",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Slots now handle nullish values passed through v-bind slot props.",
+          "tag": "v3.5.41",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SSR now normalizes hidden states during hydration.",
+          "tag": "v3.5.41",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SSR now normalizes hidden states during hydration.",
+          "sha": "4e467d7ae2cd7d0af031fac8865dcff73cb1cf16",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Custom elements now warn when props override native properties.",
+          "sha": "22b53eafecf56a9fb97f00b8e8b69c90a073d2d4",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Vnode lifecycle hooks are now preserved inside a stable v-for.",
+          "sha": "02421cdbc4da5dd2eaf39e6c51aa790f9310db62",
+          "topic": "Layout and graphics"
+        }
+      ]
     }
   ]
 }

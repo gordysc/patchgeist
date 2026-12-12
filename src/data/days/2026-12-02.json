@@ -407,6 +407,54 @@
           "sha": "9f7efdd1c80dd6f5753810b74f397ef3c4c0e1f3"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 25,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Event listeners with dynamic event names now support the left and right modifiers.",
+          "sha": "b26f2a109beb7d7a683656c2dcca012124e583b5",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reactive arrays now read their internal flags once per instrumented method call, making those calls cheaper.",
+          "sha": "345b7df145632f30c8d83c4b129b40f0a781cbf2",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Fixed",
+          "text": "KeepAlive now resets the current child's flags only when pruning that child's own key.",
+          "sha": "afa671c4a9d512c3afbd3401ce48e1a624dbadf7",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Server rendering now supports v-model on custom elements instead of raising an error.",
+          "sha": "64accc752febe08295efabf061fa1a92a8279109",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Traversing reactive arrays, such as in deep watchers, now tracks each array only once.",
+          "sha": "554ddf17896af5f4c339131e6ca584b86a235235",
+          "topic": "Performance"
+        },
+        {
+          "kind": "New",
+          "text": "Server rendering now allows keyed children inside v-for slots without slot props.",
+          "sha": "4b1181a256e64fbf3fc697d1da62342525e62aa2",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The template compiler now resets its pre and v-pre state each time parsing starts.",
+          "sha": "1f38f8c620f51c0f275f08dee1c8c13f92a4bb47",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

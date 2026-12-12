@@ -311,6 +311,18 @@
           "sha": "e4c2a93294d19f3f47198e10353be04be976c7d2"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Suspense now skips rendering async components that were unmounted while still pending.",
+          "sha": "4ab865a848a1da3d10fb674f857e5fff13094644",
+          "topic": "Layout and graphics"
+        }
+      ]
     }
   ]
 }

@@ -252,6 +252,56 @@
           "sha": "37ef6c0c422101d2d54250f5d3ef1471270b56c0"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 19,
+      "releases": [
+        "v3.5.38",
+        "v3.5.37"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v3.5.38"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v3.5.37"
+        },
+        {
+          "kind": "New",
+          "text": "Compat mode now shows a development warning when an error is silently caught.",
+          "sha": "db3e117025a7193291ed6676180a5a44bbe0ae76",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The compiler now avoids crashing on CDATA sections at the document root.",
+          "sha": "0ea17e232f9a8f4a9acf57c6addc78cf4f279c13",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Async component callbacks are now skipped after the component has been unmounted.",
+          "sha": "5300ead57b3c14942d4c155ef5e485d5409e7f02",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A v-model value now updates correctly when it is reverted before syncing.",
+          "sha": "7f76378b0d178a29113ee07d67faa48b637944e8",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "TransitionGroup now avoids move transitions for children hidden with v-show.",
+          "sha": "c11f6ee644412edf3eef6736991e895e4a3e1dde",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }
