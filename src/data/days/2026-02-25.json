@@ -397,6 +397,30 @@
           "sha": "5d3f80aa2062cd43b102813b23c109775983fba6"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 26,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Retrying a server patch now preserves the push or replace intent of suspended transitions.",
+          "topic": "App Router",
+          "sha": "5f6aa1cbb8c8f8a17cb8f85d41e49ed9c713ead0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Cached Navigations now serve cached segments instantly on repeat visits.",
+          "topic": "Caching and rendering",
+          "sha": "e2ef94e2efb4d0067d62ce492dba5568ad1379d9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Instant validation no longer fails to count loading.js as a suspense boundary.",
+          "topic": "Caching and rendering",
+          "sha": "08ae81fab6ad27bcdcf10d01722a82cd2517177a"
+        }
+      ]
     }
   ]
 }

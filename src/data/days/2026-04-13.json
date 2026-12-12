@@ -306,6 +306,42 @@
           "sha": "0af1a15c9a895a333c584cbfcb91786018e8634e"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 25,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "next.config defines now support boolean and number primitives.",
+          "topic": "Build and deployment",
+          "sha": "efc0905db3528357ca3be482f96a8602cd600839"
+        },
+        {
+          "kind": "Improved",
+          "text": "The x-nextjs-data header is now only set during resolve.",
+          "topic": "Routing and middleware",
+          "sha": "81f87e088ab242ed294bb43a63a48c74d346177e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prefetch hints are no longer missing during revalidation.",
+          "topic": "Caching and rendering",
+          "sha": "d803902de7eea069ec9c6cf573dd0c1a23a9cb96"
+        },
+        {
+          "kind": "New",
+          "text": "Turbopack now supports import.meta.glob for Vite compatibility.",
+          "topic": "Turbopack",
+          "sha": "38fdf0c08f18fde85e46f4d900bd65a9564582e2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Trace files are no longer deleted when build directories are cleaned.",
+          "topic": "Build and deployment",
+          "sha": "cfa01a5f8f6db95ece330de39977f24a35796bfd"
+        }
+      ]
     }
   ]
 }

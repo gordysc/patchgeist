@@ -484,6 +484,36 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack now ships only Pages Router routes in the client chunk group bootstrap manifest.",
+          "topic": "Turbopack",
+          "sha": "153bf8ac5fa00888ef5fbb2b65cac12f0942a44f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Request Insights span collection works correctly again.",
+          "topic": "Developer experience",
+          "sha": "491f78099c3ea23be14e66c6d848b50204590e90"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now inlines the chunk group bootstrap in Next.js, dropping the per-route runtime.",
+          "topic": "Turbopack",
+          "sha": "f282e478b4d9294f85b6ed98d40742855025799a"
+        },
+        {
+          "kind": "Improved",
+          "text": "The appShells flag is now unified with Partial Prefetching.",
+          "topic": "Caching and rendering",
+          "sha": "bc48ef76eeb9fb09a24008155f1947fb4232a20c"
+        }
+      ]
     }
   ]
 }

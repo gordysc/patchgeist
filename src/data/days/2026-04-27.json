@@ -303,6 +303,24 @@
           "sha": "3a532d64453c772f4a45c0aaf1cc027a91f1073f"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Error subclass constructors that call super with a message are now recognized.",
+          "topic": "Developer experience",
+          "sha": "f68f70b0446cc698f0206acefefb51946c1c1545"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack adds edge case support for import.meta.glob.",
+          "topic": "Turbopack",
+          "sha": "44722b808cf3e5eff089b3cfdb7b6039d7a0d837"
+        }
+      ]
     }
   ]
 }

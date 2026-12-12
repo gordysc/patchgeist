@@ -259,6 +259,18 @@
           "sha": "c5fd862f9f084a2e256c65e519a278ec7f81d115"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Route info segment overrides no longer fail to update in the dev overlay.",
+          "topic": "Developer experience",
+          "sha": "a8d189769fd9c64c183586526f4bc34f62599368"
+        }
+      ]
     }
   ]
 }

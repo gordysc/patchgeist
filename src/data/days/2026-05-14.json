@@ -274,6 +274,36 @@
           "sha": "6f222b3f90a03ecf07a1b2e7dff1c85c3ab1546f"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Instant Insights now only reports non-validatable pages when the dev render is error free.",
+          "topic": "Developer experience",
+          "sha": "4e75a9c34db48d9c2007d867bdec0ca5019f8b2d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server actions no longer get stuck in a forwarding loop when middleware rewrites are used.",
+          "topic": "Server Actions and data",
+          "sha": "20892dd44e1321c13f755f051e48c3cadd75204b"
+        },
+        {
+          "kind": "Improved",
+          "text": "fetch now respects HTTP Cache-Control headers with TTL-based invalidation.",
+          "topic": "Caching and rendering",
+          "sha": "2e90936dc6e3df14c3ff21af895ddf4fabadeae3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The sync IO error overlay no longer shadows the cause of a Date.now call.",
+          "topic": "Developer experience",
+          "sha": "27dbc903a0538938de95aee2b1168ed232001520"
+        }
+      ]
     }
   ]
 }

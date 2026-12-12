@@ -543,6 +543,36 @@
           "sha": "fc02f141b4b59c4337a3325827ea00817fd78300"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 33,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "next/dynamic components now support preload().",
+          "topic": "Developer experience",
+          "sha": "3ec4f261f8fa2c51b8f7df43ffc5d075ebeb7564"
+        },
+        {
+          "kind": "Improved",
+          "text": "Request Insights dev server discovery now accepts bundler-specific config.",
+          "topic": "Developer experience",
+          "sha": "2954bd25a2860c3421c1343f07e76109f7acf181"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Webpack loader worker pool splitting is fixed.",
+          "topic": "Build and deployment",
+          "sha": "38837f9db89fb6523f9161ed01335062401ec6cb"
+        },
+        {
+          "kind": "Improved",
+          "text": "next/image avoids another preload for an already-loaded candidate.",
+          "topic": "Images, fonts and metadata",
+          "sha": "7ad7f7130b8454c3f1f8b931278df0f34d98ab08"
+        }
+      ]
     }
   ]
 }

@@ -178,6 +178,18 @@
           "sha": "9e8d48c551fda74d4e45c67679fcba2703d7a681"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack now prioritizes recomputed tasks with a dedicated Recomputation priority.",
+          "topic": "Turbopack",
+          "sha": "703d4da43ebee595ef5d42dff8db291f1b992c94"
+        }
+      ]
     }
   ]
 }

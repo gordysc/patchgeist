@@ -450,6 +450,24 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Prerender bypass now supports bot-based and method-based capabilities.",
+          "topic": "Caching and rendering",
+          "sha": "21f040f0a73eea1ce4ed5ca42bc900b5a6d93e67"
+        },
+        {
+          "kind": "New",
+          "text": "Next.js adds an experimental Go front server for next start.",
+          "topic": "Build and deployment",
+          "sha": "047f631ee928cc2eec8037b2fa8b8b38c3eac992"
+        }
+      ]
     }
   ]
 }

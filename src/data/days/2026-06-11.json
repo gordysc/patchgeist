@@ -302,6 +302,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The warning for prefetch true navigation without Partial Prefetching now includes an Owner Stack.",
+          "topic": "Developer experience",
+          "sha": "8052dc955232b17e38f7857e33f0d3ff59704c16"
+        },
+        {
+          "kind": "Improved",
+          "text": "Empty resume bodies are now treated as dynamic render requests.",
+          "topic": "Caching and rendering",
+          "sha": "dee4137fa690c9a7fbb399014b12955b1e579686"
+        },
+        {
+          "kind": "Improved",
+          "text": "App shells now track whether shell prefetch used session data.",
+          "topic": "Caching and rendering",
+          "sha": "d056188b458f4f7aa4f7a61e084d5c34c56a8721"
+        }
+      ]
     }
   ]
 }

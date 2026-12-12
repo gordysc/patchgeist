@@ -159,6 +159,18 @@
           "sha": "6b00b67b44bfc8e37df565fb86f2df36225d4eee"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack now treats constants whose values reference other values as unsafe.",
+          "topic": "Turbopack",
+          "sha": "62d9b8e03160727191bdcecd96c2284575621501"
+        }
+      ]
     }
   ]
 }

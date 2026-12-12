@@ -291,6 +291,141 @@
           "sha": "f173ba251d05c08e5c5be57bc0f87b7026d15b86"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 22,
+      "releases": [
+        "v16.3.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Next.js 16.3.0 is out with server HMR for route handlers, webpack loader importModule support and several removed experimental flags.",
+          "topic": "Highlights",
+          "tag": "v16.3.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The partialFallbacks config flag is removed.",
+          "topic": "Build and deployment",
+          "tag": "v16.3.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The inert experimental.viewTransition flag is removed.",
+          "topic": "Other updates",
+          "tag": "v16.3.0"
+        },
+        {
+          "kind": "New",
+          "text": "A new config flag for Node streams is added, along with environment variable support.",
+          "topic": "Other updates",
+          "tag": "v16.3.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js updates its vendored lodash to 4.17.23 to fix CVE-2025-13465.",
+          "topic": "Security",
+          "tag": "v16.3.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Route-level RSC requests in the deployment adapter no longer return invalid HTML.",
+          "topic": "Build and deployment",
+          "tag": "v16.3.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Encoded dynamic placeholders in app routes are now normalized.",
+          "topic": "App Router",
+          "tag": "v16.3.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pages Router /_next/data/ JSON responses now include Content-Length and ETag headers again.",
+          "topic": "Pages Router",
+          "tag": "v16.3.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now enables server HMR for App Router route handlers.",
+          "topic": "Turbopack",
+          "tag": "v16.3.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "next start skips the Lightning CSS bindings check at startup.",
+          "topic": "Developer experience",
+          "tag": "v16.3.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now supports importModule() in webpack loaders.",
+          "topic": "Turbopack",
+          "tag": "v16.3.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now reports recoverable CSS parse problems as warnings instead of errors.",
+          "topic": "Turbopack",
+          "tag": "v16.3.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The dev server HMR endpoint is renamed from /_next/webpack-hmr to /_next/hmr.",
+          "topic": "Developer experience",
+          "tag": "v16.3.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Instant navigation validation errors now point at the specific slot responsible.",
+          "topic": "Developer experience",
+          "tag": "v16.3.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js handles encoded route params in more cases.",
+          "topic": "Routing and middleware",
+          "tag": "v16.3.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now respects eval: true in Node worker thread constructors.",
+          "topic": "Turbopack",
+          "tag": "v16.3.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "OpenTelemetry spans no longer miss the route when base-server is not used.",
+          "topic": "Other updates",
+          "tag": "v16.3.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Next.js fixes scroll padding visibility in the App Router.",
+          "topic": "App Router",
+          "sha": "da90782311ff578bb950f7ca6d98e7e9fbed5f41"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A catch-all index page is no longer served for every other slug.",
+          "topic": "Routing and middleware",
+          "sha": "5f735c1ac56b93bc28cd3af86961c47c838fb077"
+        },
+        {
+          "kind": "Improved",
+          "text": "Setting instant on a route segment no longer implicitly opts the route into Partial Prefetching.",
+          "topic": "Caching and rendering",
+          "sha": "8e878d484859c86c147f4a6f7adcec36889d3831"
+        },
+        {
+          "kind": "Improved",
+          "text": "Caches now error if called after a prerender is aborted, instead of saving an empty entry.",
+          "topic": "Caching and rendering",
+          "sha": "331739243f768934efc895f5881a407bb979950a"
+        }
+      ]
     }
   ]
 }

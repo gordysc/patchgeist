@@ -335,6 +335,24 @@
           "sha": "bd33b83cfdbac9bffa3b04aaef95ec97827909a9"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The default error pages get a cleaner, more user-friendly design.",
+          "topic": "Developer experience",
+          "sha": "c74cb2ae25bbe515c600b85f1e974f7eb26db576"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The browser no longer reuses stale RSC responses cached from previous builds.",
+          "topic": "Caching and rendering",
+          "sha": "3bbb2e61d54c46df2b5bb0a4ecd7f0765ff93a72"
+        }
+      ]
     }
   ]
 }

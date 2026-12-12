@@ -468,6 +468,123 @@
           "sha": "ea5a1cb6310e66453c1d1b76f6aa271e088f0579"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 23,
+      "releases": [
+        "v16.4.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Next.js 16.4.0 adds false values for Turbopack resolveAlias, historical bundle analyzer snapshots and more compiler plugin warnings.",
+          "topic": "Highlights",
+          "tag": "v16.4.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The agentUpgrade option no longer accepts true.",
+          "topic": "Developer experience",
+          "tag": "v16.4.0"
+        },
+        {
+          "kind": "New",
+          "text": "Turbopack resolveAlias config now supports false values.",
+          "topic": "Turbopack",
+          "tag": "v16.4.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js shows the compiler plugin warning in more situations.",
+          "topic": "Developer experience",
+          "tag": "v16.4.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Debug build paths now include Pages Router support entries.",
+          "topic": "Pages Router",
+          "tag": "v16.4.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundle analyzer now records historical snapshots on each analyze run.",
+          "topic": "Developer experience",
+          "tag": "v16.4.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Next.js now detects proxy.ts correctly when pageExtensions has compound values.",
+          "topic": "Routing and middleware",
+          "tag": "v16.4.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Per-segment prefetching is now preserved after a dynamic navigation.",
+          "topic": "App Router",
+          "tag": "v16.4.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The static generation stream option is renamed to waitForAllReady.",
+          "topic": "Build and deployment",
+          "tag": "v16.4.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now ignores writes to exports that follow a module.exports assignment.",
+          "topic": "Turbopack",
+          "tag": "v16.4.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now strips a leading BOM before parsing CSS.",
+          "topic": "Turbopack",
+          "tag": "v16.4.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now terminates plugin worker threads that failed.",
+          "topic": "Turbopack",
+          "tag": "v16.4.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Bot matching for HTML-limited bots in prerender bypass rules now works correctly.",
+          "topic": "Caching and rendering",
+          "tag": "v16.4.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Foreground cache revalidation is now derived from the consumer.",
+          "topic": "Caching and rendering",
+          "tag": "v16.4.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Navigating Back before hydration no longer causes a race condition.",
+          "topic": "App Router",
+          "tag": "v16.4.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Completed cache entries are now reused for the rest of a request.",
+          "topic": "Caching and rendering",
+          "tag": "v16.4.0"
+        },
+        {
+          "kind": "New",
+          "text": "Turbopack adds a turbo-trace-size CLI to inspect trace file size.",
+          "topic": "Turbopack",
+          "sha": "0b9fffb187e26102a983fb57f152c8311e47b0a1"
+        },
+        {
+          "kind": "Improved",
+          "text": "create-next-app now writes the agent feedback block to AGENTS.md when enabled.",
+          "topic": "Developer experience",
+          "sha": "c6c7eae009a99ed559ec87dfcbc62168ea387d25"
+        }
+      ]
     }
   ]
 }

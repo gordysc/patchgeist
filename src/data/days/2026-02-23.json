@@ -214,6 +214,18 @@
           "sha": "565d1bb9508c39be13286537701ec1912357c867"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The Image component now respects images.qualities in Jest environments.",
+          "topic": "Images, fonts and metadata",
+          "sha": "6aa3dbd2e805c6b5d1da67bd6e0c554433aa93f3"
+        }
+      ]
     }
   ]
 }

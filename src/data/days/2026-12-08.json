@@ -714,6 +714,30 @@
           "topic": "Editing and input"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 22,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Turbopack dev no longer drops server component changes made while there are compilation errors.",
+          "topic": "Turbopack",
+          "sha": "4850cd5f14f623c5dda631000fa65e9c6e6c0298"
+        },
+        {
+          "kind": "Fixed",
+          "text": "next/image no longer uses minimumCacheTTL for a failed image revalidation.",
+          "topic": "Images, fonts and metadata",
+          "sha": "f4be956b9db49f42feb4b57d62874ef3e0c6cbbf"
+        },
+        {
+          "kind": "Improved",
+          "text": "Test-only HMR socket-close logs are removed from the dev hot reloaders.",
+          "topic": "Developer experience",
+          "sha": "1fd190940325eb0e1b4037d82c397ae8096bd308"
+        }
+      ]
     }
   ]
 }

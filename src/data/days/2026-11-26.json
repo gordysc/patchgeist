@@ -365,6 +365,36 @@
           "topic": "Performance"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Next.js adds the next/go SDK and moves the Go proxy helpers into it.",
+          "topic": "Build and deployment",
+          "sha": "c16a9b52d3753514a54bbc2242e7fcbb5c045595"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js updates its bundled React canary.",
+          "topic": "Other updates",
+          "sha": "cf73f8ca1b6b27a29acf064d401b177f7aa875bb"
+        },
+        {
+          "kind": "Improved",
+          "text": "The error for a blocking route loaded while navigations are paused is reworded.",
+          "topic": "Developer experience",
+          "sha": "c41ff08ea24a680f2b5d49b02f8e1442970b47b4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Dev validation now says it is skipped when server caches are bypassed.",
+          "topic": "Developer experience",
+          "sha": "9d4229c26e580bddb0b9bd52d8a2f10a151ed740"
+        }
+      ]
     }
   ]
 }

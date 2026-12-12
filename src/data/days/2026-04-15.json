@@ -381,6 +381,45 @@
           "sha": "48865507d0ca06167868646e86c5335611a1af47"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 37,
+      "releases": [
+        "v16.2.4"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The Turbopack filesystem watcher now correctly does not follow symlinks.",
+          "topic": "Turbopack",
+          "tag": "v16.2.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Safari cache-buster query is now scoped to CSS and font assets in the Pages Router.",
+          "topic": "Pages Router",
+          "tag": "v16.2.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "next.config defines now support boolean and number primitives.",
+          "topic": "Build and deployment",
+          "tag": "v16.2.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack no longer gets stuck in a recomputation loop after errors during recomputation.",
+          "topic": "Turbopack",
+          "tag": "v16.2.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixes the @next/swc binary postinstall in monorepos.",
+          "topic": "Build and deployment",
+          "sha": "6413e523d33de47f3e7daeff2bd876647d28153e"
+        }
+      ]
     }
   ]
 }

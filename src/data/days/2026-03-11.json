@@ -333,6 +333,30 @@
           "sha": "3679ba7fb0379afbeeae1a79a8333d6deb0cb6b1"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new experimental.lightningCssFeatures option configures Lightning CSS features.",
+          "topic": "Build and deployment",
+          "sha": "187f35f28721bf633ff9082d90d123f1347cfc47"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The server action transform now handles syntax contexts correctly.",
+          "topic": "Server Actions and data",
+          "sha": "196ed2b83919892d45eaf7aed80852d0c9cc38c7"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Instant Navs panel adds a Start button to begin inspection.",
+          "topic": "Developer experience",
+          "sha": "5920e9db2e206ee986916e1e658090eefc27df8d"
+        }
+      ]
     }
   ]
 }

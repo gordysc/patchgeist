@@ -272,6 +272,42 @@
           "sha": "8db65c71725664d85d06ec96ee3e575665de1f6a"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 26,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack now deletes blob files during compaction when their entries are superseded.",
+          "topic": "Turbopack",
+          "sha": "112666134c49a95d1056409a3cd185e54cff9584"
+        },
+        {
+          "kind": "Improved",
+          "text": "Binary Flight data is now base64 encoded faster using Buffer.from.",
+          "topic": "Caching and rendering",
+          "sha": "5903c030dc41b506ed344aff1c3f35315af085a4"
+        },
+        {
+          "kind": "New",
+          "text": "Turbopack now writes route bundle stats to .next/diagnostics/route-bundle-stats.json.",
+          "topic": "Turbopack",
+          "sha": "5394d39a625f4c50b7507e792153d6071714842e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack no longer emits a polyfill chunk for API routes.",
+          "topic": "Turbopack",
+          "sha": "202db657d8392cbd2dd5f8f48cf39074e20b4136"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now encodes chunk and asset hashes in base40 instead of hex.",
+          "topic": "Turbopack",
+          "sha": "e22988e5ee494a248e878cf15d8c14afedcc8bab"
+        }
+      ]
     }
   ]
 }

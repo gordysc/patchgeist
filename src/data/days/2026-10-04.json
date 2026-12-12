@@ -232,6 +232,18 @@
           "sha": "969f99c739ec69c0785fdaa075f2f63846996a87"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The bundle analyzer now uses consistent colors for size deltas.",
+          "topic": "Developer experience",
+          "sha": "bc95c4f84fd6922d151796ca380103574eba1904"
+        }
+      ]
     }
   ]
 }

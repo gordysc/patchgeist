@@ -300,6 +300,36 @@
           "sha": "c2b722880b26c1e45783e0b06912ae9fad3d5d63"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Deployment adapters now support additionalRoots.",
+          "topic": "Build and deployment",
+          "sha": "e1138ce526d593425342ac2e79a3d8dd139ce1a4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agent upgrades now receive only the relevant context.",
+          "topic": "Developer experience",
+          "sha": "f2c2f781d3e0c20371561da2a4ccc9de982a7315"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now chunks each layout segment once in production builds.",
+          "topic": "Turbopack",
+          "sha": "47f99170eafcc529593121181193e1b975199328"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundle analyzer excludes traces from its output types.",
+          "topic": "Developer experience",
+          "sha": "42f155f489455beca77d8e7286e427d1cc1fb075"
+        }
+      ]
     }
   ]
 }

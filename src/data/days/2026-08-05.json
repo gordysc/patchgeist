@@ -444,6 +444,24 @@
           "topic": "Layout and graphics"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 30,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Navigating Back before hydration no longer causes a race.",
+          "topic": "App Router",
+          "sha": "0fd2e51ed65726c5b2e2e2650ce9f8ca4e007b3c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Image responses are now preserved after optimization.",
+          "topic": "Images, fonts and metadata",
+          "sha": "806fbd43676b1012091a94f0462ae793b000adc6"
+        }
+      ]
     }
   ]
 }

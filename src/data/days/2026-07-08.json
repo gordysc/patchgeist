@@ -358,6 +358,36 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack now prints its warnings after static generation.",
+          "topic": "Turbopack",
+          "sha": "2e1eb8857d6c5a8cf4463e9389960aab0f22dc5e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "create-next-app templates now render filenames in Geist Mono so the preloaded font is used.",
+          "topic": "Images, fonts and metadata",
+          "sha": "b7f84ed7c71dd6f1454dc23958f97d93b76bb0ec"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The Tailwind template logos now pin both axes, which silences an aspect-ratio warning.",
+          "topic": "Developer experience",
+          "sha": "ea16dfb034dc8ecc7de9a4992b6844c4d274dd10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js updates its bundled React canary.",
+          "topic": "Other updates",
+          "sha": "b4b909bc9b6faa05cb4982e7fe516a89fd0e10d0"
+        }
+      ]
     }
   ]
 }

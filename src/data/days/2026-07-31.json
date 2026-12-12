@@ -252,6 +252,24 @@
           "sha": "ff169708bc42e4b9fea485c0e12b1960ff2b6e2b"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Hybrid Pages and App Router not-found rendering now works correctly with adapters.",
+          "topic": "Build and deployment",
+          "sha": "893121b8870e43c93e1bae63a606fc2514c43456"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now handles component chunks for workers correctly.",
+          "topic": "Turbopack",
+          "sha": "a2d558629b9635b3ac0d61b8a1c5163dc60da602"
+        }
+      ]
     }
   ]
 }

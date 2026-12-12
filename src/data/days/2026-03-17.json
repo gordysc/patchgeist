@@ -326,6 +326,54 @@
           "sha": "888990ba1374371b6155be49416bc02124609f85"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 37,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Cross-site dev-only websocket connections from privacy-sensitive origins can now be blocked.",
+          "topic": "Security",
+          "sha": "862f9b9bb41d235e0d8cf44aa811e7fd118cee2a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now transfers buffers from Node to Rust without copying them.",
+          "topic": "Turbopack",
+          "sha": "9b263e9811b0e6c73f265a576ebd5a482564a108"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The allowedDevOrigins check now also applies to no-cors requests.",
+          "topic": "Security",
+          "sha": "d0a0474d3dc152ddeadcb2ffb05185e2a07815c9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Requests from disallowed dev origins are now blocked by default.",
+          "topic": "Security",
+          "sha": "b2b802c043f83b047276df48d93b76d3c742f240"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js updates its bundled React canary.",
+          "topic": "Other updates",
+          "sha": "668f8e3a606dfb95d610a6e66d613c4a19e9ab30"
+        },
+        {
+          "kind": "Improved",
+          "text": "The segment cache now always upserts when a prefetch completes.",
+          "topic": "Caching and rendering",
+          "sha": "e16f6fb2f333000737d5f1523a2f8f95240f4c98"
+        },
+        {
+          "kind": "Improved",
+          "text": "RSC error messages are clearer.",
+          "topic": "Developer experience",
+          "sha": "66478522a85be6402ae54801fefcaf0967ea6acf"
+        }
+      ]
     }
   ]
 }

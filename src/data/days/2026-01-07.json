@@ -256,6 +256,36 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 26,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Next.js adds a maximum size limit when parsing postponed request bodies.",
+          "topic": "Caching and rendering",
+          "sha": "45dba91908a77e442b2e05389aeacf6ed95ceb0f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Dynamic routes with static metadata files now use a fixed segment.",
+          "topic": "Images, fonts and metadata",
+          "sha": "023be2e88aa788cb5b832c48459fe9e5da7f9653"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Next.js updates its bundled sharp image library.",
+          "topic": "Images, fonts and metadata",
+          "sha": "3b5a210f3df0e48b6893a415a3e5076e033c6d53"
+        },
+        {
+          "kind": "Improved",
+          "text": "Router methods and redirects now disallow javascript URLs.",
+          "topic": "Security",
+          "sha": "69d9d2909c6ed4e3860c7f58bebdad381f2fb1e1"
+        }
+      ]
     }
   ]
 }

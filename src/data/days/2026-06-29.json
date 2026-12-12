@@ -244,6 +244,36 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack now discovers service workers in its analyzer.",
+          "topic": "Turbopack",
+          "sha": "0d1dc0232e62722c0d4ac029b304f1ef81976c7c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The URL now updates when a client navigation redirects to a rewritten route.",
+          "topic": "Routing and middleware",
+          "sha": "ae6d43b8e5ebfc7531d3651d0ee4c2c7cdc315a7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now uses experimental chunking heuristics.",
+          "topic": "Turbopack",
+          "sha": "5c7a4468a975b845115db0623cd9d2bc98205424"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Repeated search params are now preserved in client page segment cache keys.",
+          "topic": "Routing and middleware",
+          "sha": "c3bf2a395a0ed11ef64cb0dbd358a42e62566680"
+        }
+      ]
     }
   ]
 }

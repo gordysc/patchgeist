@@ -333,6 +333,30 @@
           "sha": "4f606c806eac9ad2e1c2e7b8f512e2fb4a0ed068"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 22,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The middleware deprecation warning now includes a codemod command.",
+          "topic": "Routing and middleware",
+          "sha": "2d3d53f87b8899934a3fbea87e2dbf4b2980755a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js cuts the number of client references in half.",
+          "topic": "Build and deployment",
+          "sha": "e934009e0efba6f4f2dd61a6d9d877bb91401b9e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Partial fallbacks are now enabled by default.",
+          "topic": "Caching and rendering",
+          "sha": "8a1316e212da5dd10afd1b4f2c1b0bce119a39f3"
+        }
+      ]
     }
   ]
 }

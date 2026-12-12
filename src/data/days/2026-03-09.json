@@ -421,6 +421,30 @@
           "topic": "Editing and input"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Partial fallbacks are now gated behind an experimental flag.",
+          "topic": "Caching and rendering",
+          "sha": "c0bf4b6f00044805f0ed29f6d7a57fc96b6b2fbc"
+        },
+        {
+          "kind": "Fixed",
+          "text": "URL normalization for app pages is fixed.",
+          "topic": "App Router",
+          "sha": "4e2353edb2ee1b7b6ab96c3d844fed3713a7cc18"
+        },
+        {
+          "kind": "New",
+          "text": "Turbopack now supports module.hot.accept with dependencies and module.hot.decline.",
+          "topic": "Turbopack",
+          "sha": "014b9987faa629accb6150c917bc328358d299a0"
+        }
+      ]
     }
   ]
 }

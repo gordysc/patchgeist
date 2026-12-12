@@ -481,6 +481,30 @@
           "sha": "dccf2ca6a0e45d8fdd2af769435cbeca777c91ac"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 20,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Navigations no longer blur the focused element for fragment scrolling.",
+          "topic": "App Router",
+          "sha": "b59fae042991f6a35f5f30b62c060eaa681cd29c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "PPR rendering now works correctly for configured HTML bots.",
+          "topic": "Caching and rendering",
+          "sha": "67f16a522d9c6a8124a10ed9fd10d8249c04cea6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Retries now stop once the time they were given is up.",
+          "topic": "Other updates",
+          "sha": "be1424f3dc50cce36106523366c58771fb840aa2"
+        }
+      ]
     }
   ]
 }

@@ -253,6 +253,30 @@
           "sha": "20f9361b765f9fd70c2e51fe3c62af1bdfa3d800"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Next.js updates its bundled React canary.",
+          "topic": "Other updates",
+          "sha": "b5ff8fcba156c9c868909bf983b8c51f6ea73536"
+        },
+        {
+          "kind": "Improved",
+          "text": "The opengraph-image function return type is now narrower.",
+          "topic": "Images, fonts and metadata",
+          "sha": "820578db40a90200859b94f0fae544e241d29465"
+        },
+        {
+          "kind": "Improved",
+          "text": "create-next-app now uses Biome 2.4 with Tailwind support.",
+          "topic": "Developer experience",
+          "sha": "3cbf85d1fcb8d77dbf6ec503cc35ca688c9829bd"
+        }
+      ]
     }
   ]
 }

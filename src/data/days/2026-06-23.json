@@ -316,6 +316,24 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Instant errors no longer show irrelevant fix cards.",
+          "topic": "Developer experience",
+          "sha": "f965c00411b1e125d79651ce4acf997137f94291"
+        },
+        {
+          "kind": "Improved",
+          "text": "Dev fallback params are now computed from the most specific prerendered route.",
+          "topic": "Caching and rendering",
+          "sha": "e59eb73bbcda8851e6cbe8448c511264ae66ef82"
+        }
+      ]
     }
   ]
 }

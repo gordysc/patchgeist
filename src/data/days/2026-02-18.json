@@ -388,6 +388,30 @@
           "sha": "a544b5df982e7fa42378dccc80ff11ad4e45248b"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Fragment scrolling no longer focuses the first focusable host descendant.",
+          "topic": "App Router",
+          "sha": "5509e1bf7a7af24b4dfe71d80fba4fae27efcfca"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Loopback normalization now applies only to the hostname.",
+          "topic": "Developer experience",
+          "sha": "da445e89cd5455e21f688d5f510b47e8a1e22cf7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now tree-shakes dynamic imports that use destructuring.",
+          "topic": "Turbopack",
+          "sha": "c979cefa4a2889d582370f7e5dffb98604468504"
+        }
+      ]
     }
   ]
 }

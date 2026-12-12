@@ -348,6 +348,24 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 29,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "App Router HMR refreshes are now deferred until the router is initialized.",
+          "topic": "Developer experience",
+          "sha": "193f030ecf8de54c272a95bcfd7573ccae75cc04"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now batches scheduling of invalidated tasks and their dependents.",
+          "topic": "Turbopack",
+          "sha": "4bcd07f913905f08db48a130bf806cf772699aa2"
+        }
+      ]
     }
   ]
 }

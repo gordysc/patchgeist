@@ -570,6 +570,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Next.js updates its bundled React canary.",
+          "topic": "Other updates",
+          "sha": "e54ce34631efbe10eb8fe5306a721cdab98903f3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The TypeScript plugin now accepts quoted prefetch segment config values.",
+          "topic": "Developer experience",
+          "sha": "ab0c6c77e66411b7570ebf8fde6fbdf5d92c4a74"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The Navigation Inspector now has better contrast in dark mode.",
+          "topic": "Developer experience",
+          "sha": "4f45c752f7dd9812fa8a2dd33d5eac08cfdff62a"
+        }
+      ]
     }
   ]
 }

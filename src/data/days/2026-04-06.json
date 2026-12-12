@@ -314,6 +314,18 @@
           "sha": "9a9ea5d86a2e7d862f1423a0c33ae40f0e7bab1e"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixes the fallback route params case in the app page handler.",
+          "topic": "App Router",
+          "sha": "9931cc0c85bdfe6e37490ec2241537657c549ca7"
+        }
+      ]
     }
   ]
 }

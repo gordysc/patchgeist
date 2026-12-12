@@ -333,6 +333,45 @@
           "sha": "9f6bef7e244e20bc855d13383fe615fb9caa3416"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 33,
+      "releases": [
+        "v16.3.3",
+        "v15.5.24"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Next.js 16.3.3 fixes a critical unauthenticated remote code execution issue on Windows-hosted servers.",
+          "topic": "Security",
+          "tag": "v16.3.3"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v15.5.24"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Turbopack now resolves imports through chained symlinks correctly.",
+          "topic": "Turbopack",
+          "sha": "19ebdc4cba1bfe5def423467cf9ce7a823d6e787"
+        },
+        {
+          "kind": "New",
+          "text": "Turbopack now resolves imports rooted at a slash from the project directory.",
+          "topic": "Turbopack",
+          "sha": "43d81b9d5514277eaa4a914128c75457374b7b7c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js no longer prints a stack frame for error message text.",
+          "topic": "Developer experience",
+          "sha": "dae438dc0d1b4d23d633d2774c35efcf14ff3467"
+        }
+      ]
     }
   ]
 }

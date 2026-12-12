@@ -821,6 +821,42 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Webpack loaders now get full support for getOptions.",
+          "topic": "Build and deployment",
+          "sha": "477855b55f7912dc24ba39200e9662104123d676"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack file system access retries when the system reports too many open files.",
+          "topic": "Turbopack",
+          "sha": "e96f4800b0d171447a4d2735a7b2dc023f3cdd19"
+        },
+        {
+          "kind": "Improved",
+          "text": "Node.js assets are no longer included in Go proxy adapter output.",
+          "topic": "Build and deployment",
+          "sha": "6cc8eda3be1ad10caccc39781d5928fd1f3104f3"
+        },
+        {
+          "kind": "Improved",
+          "text": "The dev validation worker now uses emitted source map URLs.",
+          "topic": "Developer experience",
+          "sha": "93acd74b9162e62621cbc24085c4886990101325"
+        },
+        {
+          "kind": "Improved",
+          "text": "In dev, source map URLs are skipped for server-side React fake functions.",
+          "topic": "Developer experience",
+          "sha": "1010711b466ab174ed92cf8803c8e9946c0d185d"
+        }
+      ]
     }
   ]
 }

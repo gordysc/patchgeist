@@ -334,6 +334,30 @@
           "sha": "e945ea4ca25e166744bfc2dd47dc3db116b2ad2c"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The adapter output no longer contains duplicate static files.",
+          "topic": "Build and deployment",
+          "sha": "db1f3a64daf26f8c3866cc7d6e96b6c3f70d5b6b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "An interrupted next build now stops the experimental TypeScript CLI checker instead of letting it run to completion.",
+          "topic": "Developer experience",
+          "sha": "63375cd1f75922c8f14524c5be6e3eda8bbb7688"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now orders CSS modules by chunk-group co-occurrence.",
+          "topic": "Turbopack",
+          "sha": "b78f7d3f79a50d51b90110b9d1e46ff8d1b9d1ef"
+        }
+      ]
     }
   ]
 }

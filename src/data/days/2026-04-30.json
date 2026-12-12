@@ -231,6 +231,24 @@
           "sha": "f625c4b9e3376b981f53b1394ddb8f58cf22b78d"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Leftover Turbopack manifests are now removed.",
+          "topic": "Turbopack",
+          "sha": "f476c5f8d42bdc2870678ca7149cd15b934f1fa0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Partytown setup error is now logged only once.",
+          "topic": "Developer experience",
+          "sha": "62f0d46774a70b3d8f57cdd337deda0678bf4436"
+        }
+      ]
     }
   ]
 }

@@ -316,6 +316,24 @@
           "sha": "d304cd64f2c4795c77a3a236370cceb02f0ab804"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Turbopack now parses Windows absolute paths that use a single slash.",
+          "topic": "Turbopack",
+          "sha": "5be8d2eee1386eb53011026717d5c3e63c28de6a"
+        },
+        {
+          "kind": "New",
+          "text": "Turbopack now supports targeting even older browsers.",
+          "topic": "Turbopack",
+          "sha": "d69ce4823e1a210c6d0178ee894db91ae847ab90"
+        }
+      ]
     }
   ]
 }

@@ -404,6 +404,36 @@
           "sha": "9c291fb36be46b746ddf44ea17e8abfab888a3c2"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 25,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The Navigation Inspector Continue Rendering action now works with loading.tsx.",
+          "topic": "Developer experience",
+          "sha": "554a1e3cb3b16db8aeb148a484a30c6bc8322c33"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reads from the .next-profiles directory are now disallowed.",
+          "topic": "Security",
+          "sha": "ea74495726b32244c014686613724ce56e25c98b"
+        },
+        {
+          "kind": "Improved",
+          "text": "The client hook overlay has polished wording, cards and docs links.",
+          "topic": "Developer experience",
+          "sha": "5b99d26df84086348aea7659ada5bfa5c5615c6a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Webpack edge bundles no longer leak node:stream.",
+          "topic": "Build and deployment",
+          "sha": "4228478bef44a393ed8b0b11486ca8324024e936"
+        }
+      ]
     }
   ]
 }

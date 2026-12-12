@@ -298,6 +298,24 @@
           "sha": "473809d9dae3e652b9cc320051e9636f5a791fb0"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack now follows re-exports for side-effect free async modules.",
+          "topic": "Turbopack",
+          "sha": "a677cf66af002fbdcf49a982ef435b03554817cc"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack fixes a potential deadlock during builds.",
+          "topic": "Turbopack",
+          "sha": "fb3535d454419f596421f8b6034e6013db49922a"
+        }
+      ]
     }
   ]
 }

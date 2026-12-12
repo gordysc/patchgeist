@@ -301,6 +301,42 @@
           "sha": "4b76dab295e08c2523b87d8f5c2a93181a626ff3"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The instant error overlay now splits its content into Errors and Insights tabs.",
+          "topic": "Developer experience",
+          "sha": "0846789f7481cc527a74786939d8a13859ff7a0c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now produces valid file URLs for import.meta.url on Windows.",
+          "topic": "Turbopack",
+          "sha": "859c4edcf04d995f10e443a942fcce1bd35ddb4b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack's analyzer now handles ternaries and promises in string and nullish methods.",
+          "topic": "Turbopack",
+          "sha": "3aaf5dab116ac5d3a2f8ac86ce64212027b6f3cf"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now reduces HMR chunk list subscriptions.",
+          "topic": "Turbopack",
+          "sha": "8216e23a07e71c565f4a1245cb76d9e05932981e"
+        },
+        {
+          "kind": "Improved",
+          "text": "The instant validation overlay for unrendered segments has been redesigned.",
+          "topic": "Developer experience",
+          "sha": "8aa475b4e2f1c48d8ec1781286cdbf211f95c99c"
+        }
+      ]
     }
   ]
 }

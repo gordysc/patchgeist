@@ -225,6 +225,81 @@
           "sha": "7514258efdf2e493183ab58c2c55e5bb5fc1e07e"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 16,
+      "releases": [
+        "v16.1.7",
+        "v15.5.13"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Next.js image optimization adds an LRU disk cache with a new images.maximumDiskCacheSize option.",
+          "topic": "Images, fonts and metadata",
+          "tag": "v16.1.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Streaming fetch calls with Cache Components no longer hang in dev.",
+          "topic": "Caching and rendering",
+          "tag": "v16.1.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rewrites now patch http-proxy to prevent request smuggling.",
+          "topic": "Security",
+          "tag": "v16.1.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Server Actions transform is now applied to dependency code used in route handlers.",
+          "topic": "Server Actions and data",
+          "tag": "v16.1.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "The maxPostponedStateSize limit is now always respected.",
+          "topic": "Security",
+          "tag": "v16.1.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Cross-site dev-only websocket connections from privacy-sensitive origins can now be blocked.",
+          "topic": "Security",
+          "tag": "v16.1.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Server Action submissions from privacy-sensitive contexts are now disallowed by default.",
+          "topic": "Security",
+          "tag": "v16.1.7"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v15.5.13"
+        },
+        {
+          "kind": "New",
+          "text": "A new unstable catchError API lets you build custom error boundaries.",
+          "topic": "App Router",
+          "sha": "fa32daad8d7d0cfff6de16d1fc13fe8bd2d1802e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now enables server HMR by default for app pages.",
+          "topic": "Turbopack",
+          "sha": "0f867bb2196588bdfc29bcc3f79736bb84fa1572"
+        },
+        {
+          "kind": "Fixed",
+          "text": "next build no longer waits on telemetry flushing before finishing static generation.",
+          "topic": "Build and deployment",
+          "sha": "2e4f08ca0aa4a7f6fb1fc04bbc72e17713edfac4"
+        }
+      ]
     }
   ]
 }

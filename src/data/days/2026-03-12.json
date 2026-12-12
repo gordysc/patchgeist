@@ -322,6 +322,36 @@
           "sha": "0102e918fdb5100e04ecdca3b4004365d371a42f"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Router helpers on requestMeta are now exposed and fallback context is merged.",
+          "topic": "Routing and middleware",
+          "sha": "90861b0f3436544a0daf7cb4b475650d30f2079f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Page loads now hydrate during instant navigation testing.",
+          "topic": "Developer experience",
+          "sha": "a65c3c86e762623278d1d9aca317c0afbc90bce0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Instant validation errors that block a page now show the owner stack.",
+          "topic": "Developer experience",
+          "sha": "b7438b4e98138c1dac1a310ace132fe0b91410d0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The instant config suggested by the editor plugin is corrected.",
+          "topic": "Developer experience",
+          "sha": "14118707b5446aa97fa42dd0b5fa9a069f740ebe"
+        }
+      ]
     }
   ]
 }

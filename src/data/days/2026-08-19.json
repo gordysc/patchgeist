@@ -319,6 +319,30 @@
           "sha": "85a6e9c7ebb3cf03b9ad1108d3202e0892ed72aa"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The client router no longer marks complete runtime app shell responses as partial, avoiding unnecessary speculative prefetch requests.",
+          "topic": "Caching and rendering",
+          "sha": "6fbd61c152d5473bf6125bab8107b7845b7a8326"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js now stores preview mode encryption keys in a separate preview-props.json manifest instead of the large prerender manifest.",
+          "topic": "Build and deployment",
+          "sha": "5c5daffedd06d434263b1847257636149e36baf7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now handles constants across module boundaries.",
+          "topic": "Turbopack",
+          "sha": "606c4ebb368ab155ae4d26937aecca7e85da9109"
+        }
+      ]
     }
   ]
 }

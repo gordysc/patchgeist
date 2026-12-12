@@ -190,6 +190,24 @@
           "sha": "63322d00e99b9288789cf49adc195cebe22d6eb1"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new next internal static-routes-info CLI command reports static route information.",
+          "topic": "Developer experience",
+          "sha": "eab3ab87dac708c3ded387f3e0cf42c9ad13a60e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Turbopack now resolves worker URLs correctly for worker threads.",
+          "topic": "Turbopack",
+          "sha": "cb96548418cb856cf91d2bdda2083f5bd1e9611b"
+        }
+      ]
     }
   ]
 }

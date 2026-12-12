@@ -438,6 +438,24 @@
           "sha": "a964053c0d226f9633f789cec2a9564f0710f8f5"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 20,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack now shows the last modified file when waiting for the filesystem to settle.",
+          "topic": "Turbopack",
+          "sha": "ee6909213f50e37c9291cd70c17f3bb16c31fecc"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js updates its bundled React canary.",
+          "topic": "Other updates",
+          "sha": "508e563cca06f68c512a55fcf8f8a20e1fa44306"
+        }
+      ]
     }
   ]
 }

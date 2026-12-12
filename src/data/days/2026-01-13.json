@@ -467,6 +467,18 @@
           "sha": "dc6afd74dd7c77f93066eb020c494302a4af59aa"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack now marks dependent tasks as dirty in parallel.",
+          "topic": "Turbopack",
+          "sha": "a43b362eee9156371ba768bda247f3dd1dff60a7"
+        }
+      ]
     }
   ]
 }

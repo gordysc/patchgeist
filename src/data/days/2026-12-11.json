@@ -955,6 +955,42 @@
           "sha": "c7126b770b7fdd2ed863bf09566479fe6c32e89e"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 25,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack no longer emits raw worker source files from SSR builds.",
+          "topic": "Turbopack",
+          "sha": "82fc1a886f9dba490d569d05c472feebbff2a395"
+        },
+        {
+          "kind": "Fixed",
+          "text": "permanentRedirect now defaults to push in Server Actions.",
+          "topic": "Server Actions and data",
+          "sha": "df9f1a39967906ef8597fd12c90e4d7cca421f38"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pages Router data refreshes when a change arrives during navigation.",
+          "topic": "Pages Router",
+          "sha": "65ed1f3f118dd1193e2667f693825b7ccadb7177"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pages Router HMR changes announced before hydration are now handled.",
+          "topic": "Pages Router",
+          "sha": "cbd0dff0e70d8e9d4e16a3ca78936cea1ddc7e5a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js now writes a per-route prerender-manifest.json.",
+          "topic": "Build and deployment",
+          "sha": "3191584193d9637b298d6f3b3078e5b1bd7bec3a"
+        }
+      ]
     }
   ]
 }

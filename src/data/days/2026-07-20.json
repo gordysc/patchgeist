@@ -279,6 +279,24 @@
           "sha": "09e88c10af7b537be5c0250233ca60cb8a5ee9d6"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack now drops unused exports from a CommonJS module.",
+          "topic": "Turbopack",
+          "sha": "e71934a17f49153832b046cb18e0e9ced0b5b84d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now skips redundant top-level root updates.",
+          "topic": "Turbopack",
+          "sha": "6c5e0bbd747065ed2cd82b3e0a61fc66321630a3"
+        }
+      ]
     }
   ]
 }

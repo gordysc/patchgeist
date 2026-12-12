@@ -302,6 +302,24 @@
           "sha": "3ca07d70fe7e131964ae24528b4f3034d0f911a2"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pages Router HMR no longer crashes when the ISR manifest arrives before the router is ready.",
+          "topic": "Pages Router",
+          "sha": "9b289dc06130333952a1a2b56fa4cbfa7e0d5828"
+        },
+        {
+          "kind": "Improved",
+          "text": "Staged fallback params are now passed into App Router rendering.",
+          "topic": "Caching and rendering",
+          "sha": "b087b286c09ad5e7143d87be042786632f280c66"
+        }
+      ]
     }
   ]
 }

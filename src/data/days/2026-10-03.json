@@ -319,6 +319,24 @@
           "sha": "57373cd158f4a711d44f5b90d3c39d57e975cc7d"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The trace server MCP protocol now includes allocation and memory data.",
+          "topic": "Developer experience",
+          "sha": "2d5a45a578af9fb215a515829a8ae7fd14352a78"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A URL update no longer triggers an unnecessary Suspense fallback.",
+          "topic": "Caching and rendering",
+          "sha": "65498960a66473c0bf937ad41270e27b33949854"
+        }
+      ]
     }
   ]
 }

@@ -152,6 +152,18 @@
           "sha": "9b2b29984173b0112fab2aec127d2294f98f00b6"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack now deduplicates output assets and detects content conflicts on emit.",
+          "topic": "Turbopack",
+          "sha": "81d5e070f4a84b34bb0efe2524c200584fed3215"
+        }
+      ]
     }
   ]
 }

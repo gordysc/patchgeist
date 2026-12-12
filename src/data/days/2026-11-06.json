@@ -379,6 +379,24 @@
           "sha": "b5a2b586534cf162ad60c685ac0af92a1b59312c"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Prerendered Link headers no longer accumulate on revalidation.",
+          "topic": "Caching and rendering",
+          "sha": "0755a3810e1bc63a5632f2b236e1b936d8d40477"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack no longer splits page entries into a facade.",
+          "topic": "Turbopack",
+          "sha": "9c39e0421fec5e38866ac5346df22b0ba8043baf"
+        }
+      ]
     }
   ]
 }

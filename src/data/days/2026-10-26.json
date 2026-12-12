@@ -283,6 +283,36 @@
           "sha": "88a5415f822bc1437b513c8d0d90b5dbee356d70"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Turbopack webpack loaders now support fs.stat.",
+          "topic": "Turbopack",
+          "sha": "7748e532a1abeb4387a722b0f1665bd53218f51a"
+        },
+        {
+          "kind": "Improved",
+          "text": "next build no longer scans original app paths quadratically in the static check, speeding up builds with many pages.",
+          "topic": "Build and deployment",
+          "sha": "8c96a7409eea499ebdd85efc5559fb6bda78c746"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Draft mode now renders correctly with Cache Components.",
+          "topic": "Caching and rendering",
+          "sha": "8e47c2ef831e2241c0566b95bde207119acb4de8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Server Actions submitted without JavaScript now render complete HTML documents.",
+          "topic": "Server Actions and data",
+          "sha": "1bccd9517d01bde97ef03ac9f62abff52b488f0b"
+        }
+      ]
     }
   ]
 }

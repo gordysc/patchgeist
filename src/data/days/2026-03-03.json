@@ -358,6 +358,30 @@
           "sha": "f9d22c04a50a539fa3cbf71229ecb95da26d3907"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 30,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "OpenTelemetry tracing now sets the parent span name.",
+          "topic": "Developer experience",
+          "sha": "802073e7064fdbfccef9c582427282532207afbc"
+        },
+        {
+          "kind": "Fixed",
+          "text": "OpenTelemetry spans no longer miss the http.route attribute.",
+          "topic": "Developer experience",
+          "sha": "d7b331f3bffe59fd5f421252b45bea0f69fe8dee"
+        },
+        {
+          "kind": "Improved",
+          "text": "Code frames in error output are now rendered in native code.",
+          "topic": "Developer experience",
+          "sha": "ce14ca88a4e04e1b72021f9b10425ba497acc1b4"
+        }
+      ]
     }
   ]
 }

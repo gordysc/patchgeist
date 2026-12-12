@@ -426,6 +426,24 @@
           "sha": "005fc1697c8abc4546dd244ad2d1c6be88eaa83c"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Turbopack persistence now adds trace spans to the .next/trace file.",
+          "topic": "Turbopack",
+          "sha": "286a73f84a516b06df59c2e5524150c4ad5d47d6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prefetch inlining no longer fails the build with dynamic routes.",
+          "topic": "Build and deployment",
+          "sha": "747d3dc465b8cdcd94c7c9f2b17d2ca062936e9a"
+        }
+      ]
     }
   ]
 }

@@ -455,6 +455,42 @@
           "sha": "ac7ba99209532063243a5ff70ecafd15975e6cd8"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack's analyzer now always treats promises as truthy and non-nullish.",
+          "topic": "Turbopack",
+          "sha": "47ce1903bb7e9ecc96ad9018fb1d43c5ef3ec1ad"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Turbopack now evaluates AND and OR short circuits correctly for string and nullish-related methods.",
+          "topic": "Turbopack",
+          "sha": "1095b9ebd517dcdce2934ca0a632a2ad821f4b31"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now uses the module graph to trace files for output file tracing.",
+          "topic": "Turbopack",
+          "sha": "5ee7005200bc4d8acd00d47aac12706e7b70c6d3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Resume data caches are consolidated into one, partially reverting an earlier change.",
+          "topic": "Caching and rendering",
+          "sha": "8c661813a1e66cd85b795e3aeae0f04ae3e3201e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adapter preferred regions are now propagated.",
+          "topic": "Build and deployment",
+          "sha": "c0ce532b0844b91d08a51ae97cda34f6c3d1850a"
+        }
+      ]
     }
   ]
 }

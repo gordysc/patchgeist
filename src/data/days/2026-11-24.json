@@ -383,6 +383,48 @@
           "sha": "f80d53d0a2adb05bed3b20e7dab322594224185c"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 25,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Next.js introduces an experimental MCP package with authentication and tool primitives.",
+          "topic": "Other updates",
+          "sha": "a8c816a681bb008c0ce10a6c12d1bb9d73ac2603"
+        },
+        {
+          "kind": "Improved",
+          "text": "DevTools Preferences no longer shows an empty strip, and read-only menu rows are muted.",
+          "topic": "Developer experience",
+          "sha": "eaae67f6bf0982dab550fc456745b6078c5be36e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Lazy dynamic imports now reload and evaluate modules correctly.",
+          "topic": "Developer experience",
+          "sha": "b5903f2cb86c388b76cc87fb86722cccf04b0d15"
+        },
+        {
+          "kind": "Improved",
+          "text": "Lazy dynamic imports are now enabled by default in development.",
+          "topic": "Developer experience",
+          "sha": "59490df84441ac088a9e1fb037b252a4c874bafa"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now applies limited escape analysis to dynamic process.env access.",
+          "topic": "Turbopack",
+          "sha": "58ed17e3ae43af793bb6ab0054e4574297e7c516"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack server HMR pulls now read only the assets of the requested entries.",
+          "topic": "Turbopack",
+          "sha": "2002ec0e4535eb967f6e5d1508979783227867fc"
+        }
+      ]
     }
   ]
 }

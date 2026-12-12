@@ -333,6 +333,36 @@
           "sha": "4a525d9cba74fa797794192581b051cad88a5ec3"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The obsolete shouldWaitOnAllReady render option is removed.",
+          "topic": "Other updates",
+          "sha": "bfb0d3c1b9fe01c3fdd23fe7e235169671dcdad4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now keeps track of the components of the remainder chunk.",
+          "topic": "Turbopack",
+          "sha": "f389fc4d743aaed752087182df2978742c77e435"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Scroll ownership for an empty Fragment is now handled correctly.",
+          "topic": "App Router",
+          "sha": "e689163afb0f11dac4317cf14d5b906b250a2b4d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js updates its bundled React canary.",
+          "topic": "Other updates",
+          "sha": "a49f1c97e631539b68bad63cc7e0a7a403f88e4d"
+        }
+      ]
     }
   ]
 }

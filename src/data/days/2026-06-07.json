@@ -150,6 +150,24 @@
           "sha": "e828638232def1d8695abe23165fc69c76d8c00a"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Turbopack adds an experimental option for evicting cached data.",
+          "topic": "Turbopack",
+          "sha": "f32234cc1aed932a6765c3b000b3e56c07cd0c14"
+        },
+        {
+          "kind": "Improved",
+          "text": "Prerender abort reasons are now more specific for client hooks.",
+          "topic": "Developer experience",
+          "sha": "2df0562f32fa1229c653831c92b1230c39ae2185"
+        }
+      ]
     }
   ]
 }

@@ -323,6 +323,45 @@
           "sha": "51f306c0e5fcb3a08a97592b1dcab49cf4b64c81"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 16,
+      "releases": [
+        "v16.3.4",
+        "v15.5.25"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Test mode passthrough fetch no longer recurses infinitely.",
+          "topic": "Developer experience",
+          "tag": "v16.3.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Next.js no longer fails the build when typescript is aliased to @typescript/typescript6.",
+          "topic": "Build and deployment",
+          "tag": "v16.3.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Turbopack manifests no longer leave crossOrigin unset.",
+          "topic": "Turbopack",
+          "tag": "v16.3.4"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v15.5.25"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Turbopack HMR now recovers after dropped connections.",
+          "topic": "Turbopack",
+          "sha": "724641c6a21705f7c28757406c7eae727bdc3213"
+        }
+      ]
     }
   ]
 }

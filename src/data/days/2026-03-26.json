@@ -310,6 +310,24 @@
           "sha": "3ea2fbcb2a872b7e1fa3cada256f8e97f9e6636f"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Turbopack now preserves resolveExtensions priority in its fast path for matching files.",
+          "topic": "Turbopack",
+          "sha": "73e654f678de9ff2f53208a660bfe2fbadc86ee7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Static prefetches are now bundled based on their size.",
+          "topic": "Caching and rendering",
+          "sha": "a0446c5a82bc29ccc96b4c30c726a424471d5bd5"
+        }
+      ]
     }
   ]
 }

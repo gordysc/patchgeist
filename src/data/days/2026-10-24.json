@@ -278,6 +278,24 @@
           "sha": "96191736bfcaaeba1f2d1eec5c82c5f2462e005e"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack now looks up chunk group indices through a keyed cell, improving performance.",
+          "topic": "Turbopack",
+          "sha": "2420b9f578c382e67695ac6fd525977451fe77fe"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The dist dir lockfile now works on filesystems with no or limited lockfile support, such as NFS.",
+          "topic": "Build and deployment",
+          "sha": "5442f176c911429ab6283ae5da3996e1b191e5e3"
+        }
+      ]
     }
   ]
 }

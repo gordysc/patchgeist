@@ -281,6 +281,18 @@
           "sha": "42bd6def2348cfb75e24912d7881c659039432a0"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The instant navigations devtools get a revamped interface.",
+          "topic": "Developer experience",
+          "sha": "a345140862079fcdc31c7e328a176a9eada0b3c1"
+        }
+      ]
     }
   ]
 }

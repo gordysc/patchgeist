@@ -314,6 +314,39 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 17,
+      "releases": [
+        "v16.1.4"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Next.js only filters the next config when the experimental flag is enabled.",
+          "topic": "Build and deployment",
+          "tag": "v16.1.4"
+        },
+        {
+          "kind": "New",
+          "text": "Turbopack supports the debug build paths option to filter which routes are built.",
+          "topic": "Turbopack",
+          "sha": "c6dd32c25b38303c9b29f52d4d8eef711db1e650"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack no longer uses the build ID for Pages Router client-side manifests.",
+          "topic": "Turbopack",
+          "sha": "a1ba3d4ba2effed020b518fad459bff167e255ca"
+        },
+        {
+          "kind": "Improved",
+          "text": "The dev tools indicator now has its cross alignment fixed.",
+          "topic": "Developer experience",
+          "sha": "a6f714cbc9cf6f4538cc61385d81a3f1cb90c82e"
+        }
+      ]
     }
   ]
 }

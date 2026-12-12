@@ -417,6 +417,30 @@
           "sha": "e219d6134b29d152a051de32e45d6ffb5bd1b0da"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The dev overlay opens the correct editor path when a project uses a src directory.",
+          "topic": "Developer experience",
+          "sha": "ad97ca57df1d5217911c0a198bb1d2632097b04b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now retries chunk loading when it fails.",
+          "topic": "Turbopack",
+          "sha": "4b519bee134cf5b57020a8b6a50fb5fcd1a4daa9"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Cold cache indicator in dev is now scoped to shell cache misses.",
+          "topic": "Developer experience",
+          "sha": "763d85b833298f725b09ccddac4d9f95e823f8c2"
+        }
+      ]
     }
   ]
 }

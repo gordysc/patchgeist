@@ -264,6 +264,18 @@
           "sha": "0a72846a4d0d97867fee936b71fc6137523bd631"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Turbopack now supports the caseSensitive option of import.meta.glob.",
+          "topic": "Turbopack",
+          "sha": "3f2cf7e1a024ab0b5a0ee16e02f0a258173947ae"
+        }
+      ]
     }
   ]
 }

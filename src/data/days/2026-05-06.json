@@ -454,6 +454,93 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 19,
+      "releases": [
+        "v16.2.5",
+        "v15.5.16"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "A denial of service vulnerability involving Server Components is fixed.",
+          "topic": "Security",
+          "tag": "v16.2.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prerender recovery now preserves HTTP access fallbacks such as not-found pages.",
+          "topic": "Caching and rendering",
+          "tag": "v16.2.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "A middleware and proxy bypass through segment-prefetch routes in App Router applications is fixed.",
+          "topic": "Security",
+          "tag": "v16.2.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "A denial of service through connection exhaustion in applications using Cache Components is fixed.",
+          "topic": "Security",
+          "tag": "v16.2.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "A middleware and proxy bypass through dynamic route parameter injection is fixed.",
+          "topic": "Security",
+          "tag": "v16.2.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "A server-side request forgery issue in applications using WebSocket upgrades is fixed.",
+          "topic": "Security",
+          "tag": "v16.2.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "A cross-site scripting issue in App Router applications using CSP nonces is fixed.",
+          "topic": "Security",
+          "tag": "v16.2.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "A cross-site scripting issue in beforeInteractive scripts with untrusted input is fixed.",
+          "topic": "Security",
+          "tag": "v16.2.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "A denial of service in the Image Optimization API is fixed.",
+          "topic": "Security",
+          "tag": "v16.2.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "A cache poisoning issue in React Server Component responses is fixed.",
+          "topic": "Security",
+          "tag": "v16.2.5"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v15.5.16"
+        },
+        {
+          "kind": "New",
+          "text": "Next.js can now be configured with a default instant validation level.",
+          "topic": "Caching and rendering",
+          "sha": "d86e19772824281969a6a619e7d91be43663f91d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Instant validations are now disabled in draft mode.",
+          "topic": "Caching and rendering",
+          "sha": "215a08e2dab4f566f395d0cf4f5c7b2eed32942d"
+        }
+      ]
     }
   ]
 }

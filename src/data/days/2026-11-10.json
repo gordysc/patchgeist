@@ -591,6 +591,30 @@
           "sha": "16d437019d1c15ebe16ca4d5eeddbba674654064"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "next/image now detects distortion using intrinsic proportions.",
+          "topic": "Images, fonts and metadata",
+          "sha": "615273eafdaa79bec75d8488b6cb48bd6cca6d5c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now skips unused URL effects in web worker constructors.",
+          "topic": "Turbopack",
+          "sha": "2e97a394837c5fb6aa11b810106fcd3fc7d64370"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Turbopack fixes scope-hoisted imports of missing exports.",
+          "topic": "Turbopack",
+          "sha": "8989406c1a4c6f4f0ef4c963b10693a9b3a1de22"
+        }
+      ]
     }
   ]
 }

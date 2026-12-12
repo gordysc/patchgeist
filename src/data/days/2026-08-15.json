@@ -186,6 +186,18 @@
           "sha": "6f0ad15b55acf3478e255b1f8f9fadb89927591c"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The browser now waits for back-before-hydration recoveries.",
+          "topic": "App Router",
+          "sha": "2fbeebbaca93e8f478d6b9b97a964ac09ec54faf"
+        }
+      ]
     }
   ]
 }

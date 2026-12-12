@@ -179,6 +179,30 @@
           "sha": "55277add6177a6886c2510717874898686d47627"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Turbopack adds inline value support for small values of 8 bytes or less.",
+          "topic": "Turbopack",
+          "sha": "b9e9f1112f6bb3bc20ae57ec5f8138e11331a5b6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now includes CSS URL attributes such as Layer, Media and Supports.",
+          "topic": "Turbopack",
+          "sha": "7c9be45a48ea58a2ddbe37c2840142dd79cc7b3a"
+        },
+        {
+          "kind": "Improved",
+          "text": "The terminal output now includes AggregateError.errors.",
+          "topic": "Developer experience",
+          "sha": "a4f8b179e125265af9b79e28c8bf5e7322e66fdd"
+        }
+      ]
     }
   ]
 }

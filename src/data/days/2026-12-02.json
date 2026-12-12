@@ -455,6 +455,129 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 19,
+      "releases": [
+        "v16.5.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Next.js 16.5.0 is out with internal image redirects, a removed lockDistDir opt-out and several Windows and config fixes.",
+          "topic": "Highlights",
+          "tag": "v16.5.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The experimental.lockDistDir opt-out option is removed.",
+          "topic": "Build and deployment",
+          "tag": "v16.5.0"
+        },
+        {
+          "kind": "New",
+          "text": "next/image adds internal image redirects, matching the existing behavior for external image redirects.",
+          "topic": "Images, fonts and metadata",
+          "tag": "v16.5.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The build tree view allocates less memory.",
+          "topic": "Build and deployment",
+          "tag": "v16.5.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Experimental custom webpack support is restored.",
+          "topic": "Build and deployment",
+          "tag": "v16.5.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The server error inspector no longer parses error message lines as stack frames.",
+          "topic": "Developer experience",
+          "tag": "v16.5.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now always builds with webp support enabled.",
+          "topic": "Turbopack",
+          "tag": "v16.5.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now disable turbopackGc.",
+          "topic": "Turbopack",
+          "tag": "v16.5.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Root params detection now works correctly on Windows.",
+          "topic": "Routing and middleware",
+          "tag": "v16.5.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Durable use cache excludes context when computing path and code hashes.",
+          "topic": "Caching and rendering",
+          "tag": "v16.5.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "workStore.page is now unnormalized for generateStaticParams.",
+          "topic": "Caching and rendering",
+          "tag": "v16.5.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Dev code frames stay sized to the terminal after a resize.",
+          "topic": "Developer experience",
+          "tag": "v16.5.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js no longer blames the Pages Router when next/headers is imported through a Client Component.",
+          "topic": "Developer experience",
+          "tag": "v16.5.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Relative imports in next.config.ts now resolve from the config directory.",
+          "topic": "Developer experience",
+          "tag": "v16.5.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js updates its bundled React canary.",
+          "topic": "Other updates",
+          "tag": "v16.5.0"
+        },
+        {
+          "kind": "New",
+          "text": "next start adds an --experimental-new-server flag for Switchyard.",
+          "topic": "Build and deployment",
+          "sha": "c760ca50befd0b64235780661972fd191ac86531"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack processes rule-selected JS and TS modules the same way as regular js and ts files.",
+          "topic": "Turbopack",
+          "sha": "db7a29cd9cf84ba6ccbdf325bab1ccf82c973893"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The dev server serializes route watcher scans.",
+          "topic": "Developer experience",
+          "sha": "0de0a339b60e0ab872babb1efb1cfc8db0231f36"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack invalidates loader output when directory entries change.",
+          "topic": "Turbopack",
+          "sha": "71dc43cd15162a4a66f9ddc38997ec95c6125295"
+        }
+      ]
     }
   ]
 }

@@ -696,6 +696,30 @@
           "topic": "Editing and input"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Next.js adds migration guidance for the removed --no-lint option.",
+          "topic": "Developer experience",
+          "sha": "3cadcee84fce25fb471fbec0d6d5d4d7dc3a0550"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now runs loaders with the current source content after an edit.",
+          "topic": "Turbopack",
+          "sha": "40afa48f04a240ac695ecd581fe9b157eb515e5e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The CLI environment no longer leaks into agent upgrades.",
+          "topic": "Developer experience",
+          "sha": "b8e68eb8f87dc64e8e5490d8fd4fb9f758424d41"
+        }
+      ]
     }
   ]
 }

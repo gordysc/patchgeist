@@ -198,6 +198,24 @@
           "sha": "7275f7e2e36e7b1aee5585341ddad21377178de3"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The cache handler path now handles file URLs returned by import.meta.resolve.",
+          "topic": "Caching and rendering",
+          "sha": "9a0214a12f1ed1901c4b01e84073ab854848eea0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js updates its bundled React canary.",
+          "topic": "Other updates",
+          "sha": "8c346cd26b0ab8dd930d5d3849edddddb856b94d"
+        }
+      ]
     }
   ]
 }

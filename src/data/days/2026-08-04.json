@@ -399,6 +399,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack now strips a leading BOM before parsing CSS.",
+          "topic": "Turbopack",
+          "sha": "ff3a2cfaa96305fb39e042a7fe02f04ff7a1c95f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "HTML-limited bot matching in prerender bypass rules is fixed.",
+          "topic": "Caching and rendering",
+          "sha": "d87a203bccb292e7717c4b956069f73150e44eca"
+        },
+        {
+          "kind": "Improved",
+          "text": "Failed plugin worker threads are now terminated.",
+          "topic": "Build and deployment",
+          "sha": "39b7da2ee8ef92763595cf28ea30092710c34322"
+        }
+      ]
     }
   ]
 }

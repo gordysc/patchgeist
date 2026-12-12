@@ -401,6 +401,36 @@
           "sha": "59906a3aa01a498793c32b1ddef1b644bb49647a"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 20,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack now uses file sourcemaps in dev, which improves dev performance for files with many functions.",
+          "topic": "Turbopack",
+          "sha": "740264b312f2e2a43ed20d711008dd19ff1b59b7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js now returns a plain text 404 for non-document requests to unknown paths.",
+          "topic": "Routing and middleware",
+          "sha": "0950e8ae05db20c33302f02257114f5b857edabc"
+        },
+        {
+          "kind": "Improved",
+          "text": "Builds now include additional prerender metadata about build-time routes.",
+          "topic": "Build and deployment",
+          "sha": "8d6c076d1420df10afda9b0cf9314a3560b7976e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js now analyzes app page entries faster.",
+          "topic": "Build and deployment",
+          "sha": "3a48dd6a6cf525bb455d343eff19c6adb9bf305d"
+        }
+      ]
     }
   ]
 }

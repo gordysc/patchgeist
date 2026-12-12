@@ -430,6 +430,36 @@
           "sha": "cbab2f0237cea5f42da4d1cc7e187d081d467378"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The error overlay now wraps long file names in stack frames.",
+          "topic": "Developer experience",
+          "sha": "71ac1ec75cfe04785e87e8b8b071cdad9d0d954f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Turbopack now preloads next/font correctly for page.mdx files.",
+          "topic": "Turbopack",
+          "sha": "61bf6f633f26a6eadee31693fe4b11c5f43e97cd"
+        },
+        {
+          "kind": "Improved",
+          "text": "create-next-app no longer prompts canary users to update to the stable version.",
+          "topic": "Developer experience",
+          "sha": "85d043a64aec4f49a6432e4c1a693881e6688e49"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack follows up on query conditions in rules with additional fixes.",
+          "topic": "Turbopack",
+          "sha": "98fd3456fb19b1305816ccba8f45d43eb1e367da"
+        }
+      ]
     }
   ]
 }

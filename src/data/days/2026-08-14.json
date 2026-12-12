@@ -319,6 +319,30 @@
           "sha": "24052064909e5a748a40e7f5d497b15861ee274f"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 22,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "App entry export validation is now scoped to files inside the app directory.",
+          "topic": "App Router",
+          "sha": "cdf5c37d8499fb42ad3bae429fd456a1e256e6e6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stale manifests for deleted routes are now removed.",
+          "topic": "Build and deployment",
+          "sha": "ae0e0a50067296066269d9a482c56f7a2a7c6f7f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Instrumentation startup is now traced.",
+          "topic": "Developer experience",
+          "sha": "0311e1436b3f880b497417cfe9502d3f87e2178b"
+        }
+      ]
     }
   ]
 }

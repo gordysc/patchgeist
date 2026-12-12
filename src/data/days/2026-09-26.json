@@ -252,6 +252,36 @@
           "sha": "061c90a3fa8cf4b4bfa1748cff1797f97b37c1b3"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Agentic upgrades now work without Git.",
+          "topic": "Developer experience",
+          "sha": "27bd041504bcbfd71ab44dd75c07ccf65efc6ece"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agentic upgrades now explain the limits of prerelease security upgrades.",
+          "topic": "Security",
+          "sha": "447d9cb151fa7ad8229f4c7d3cbc02937d8c5e30"
+        },
+        {
+          "kind": "New",
+          "text": "Turbopack now allows webpack loaders to cross filesystem roots when reading dependencies.",
+          "topic": "Turbopack",
+          "sha": "abac2089cd97ba3a102747e82434c5c5e6181716"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack avoids facade splits made solely for export mangling.",
+          "topic": "Turbopack",
+          "sha": "6db7b1f4643e5af8cf4e9a19f79681568ab0c4b8"
+        }
+      ]
     }
   ]
 }

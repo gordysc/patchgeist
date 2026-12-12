@@ -230,6 +230,24 @@
           "sha": "f95bd0c412e022d6ea0e4ab93b224a4f7de7c031"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Middleware rewrite query parameters are now preserved in Pages API routes.",
+          "topic": "Routing and middleware",
+          "sha": "668cd3a4a7da71e4402abf9a818e89e0476f275e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Navigations now hard-navigate to app routes that a pages dynamic route shadows.",
+          "topic": "Routing and middleware",
+          "sha": "f81c34f8046cee2108aaf4d8f98a51c39f61ffe5"
+        }
+      ]
     }
   ]
 }

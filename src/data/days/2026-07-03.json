@@ -182,6 +182,24 @@
           "sha": "45c8642a3a40255aff32b0adfa32e0040d108db2"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "A workaround avoids a bug in the SWC compress step.",
+          "topic": "Build and deployment",
+          "sha": "0da4c2814f760d53349b274d7953c289b61aba24"
+        },
+        {
+          "kind": "Improved",
+          "text": "The dev server avoids unnecessary rendering when validating pages.",
+          "topic": "Developer experience",
+          "sha": "127ac0588aeb6c981396d756ea46cfde914edade"
+        }
+      ]
     }
   ]
 }

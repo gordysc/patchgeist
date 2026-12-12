@@ -255,6 +255,36 @@
           "sha": "bb0f117b5644b4850e98fbf33cd5283b5014e332"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Instant Navigation testing now requires Cache Components.",
+          "topic": "Developer experience",
+          "sha": "ede8799c40a63a8c2a6cdbd9c52cf89218534e4c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The dev server now announces the correct pages at the correct time.",
+          "topic": "Developer experience",
+          "sha": "f58c669ab2f9fa043b229a8f3d6e7c71911811d1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Next.js no longer throws an exception on old WebKit.",
+          "topic": "Other updates",
+          "sha": "b6d83adac41926e4acabfe21aba12cd5927d62fe"
+        },
+        {
+          "kind": "Improved",
+          "text": "The experimental appNewScrollHandler config option is removed.",
+          "topic": "App Router",
+          "sha": "2c047359448d701c3ef6638e1f06f5e866993fdb"
+        }
+      ]
     }
   ]
 }

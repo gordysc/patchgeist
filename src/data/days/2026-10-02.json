@@ -423,6 +423,42 @@
           "sha": "0d660279e960349b1c5849060ee70fcf29d73aed"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 42,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Turbopack adds an opt-in mode for facade-backed export mangling.",
+          "topic": "Turbopack",
+          "sha": "a764068701ce0102ed70cdf3550b622f0003a40a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The pnpm builds in the Docker examples now work.",
+          "topic": "Build and deployment",
+          "sha": "62e0b0a85fbff56dd63fc4fe9b02af1e7b9414f4"
+        },
+        {
+          "kind": "New",
+          "text": "The bundle analyzer now shows a summary for each route.",
+          "topic": "Developer experience",
+          "sha": "b16348a224629a33a3bad7ae319fb88137eecc0a"
+        },
+        {
+          "kind": "New",
+          "text": "Turbopack now supports import.meta.url in additional root directories.",
+          "topic": "Turbopack",
+          "sha": "aa78e96315f4cbe6ddfbd03eef85fe2f1a43384f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agent feedback reporting is more reliable.",
+          "topic": "Developer experience",
+          "sha": "8542feb84ef435eb59a62fda6275df6efc2b6d85"
+        }
+      ]
     }
   ]
 }

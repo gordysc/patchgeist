@@ -383,6 +383,30 @@
           "sha": "820ae3c57f2482a83905ea7ebf570a7ff08e8b87"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The CLI spinner now works better when running the TSC CLI.",
+          "topic": "Developer experience",
+          "sha": "501f347ba7eec558a654116d9246298cbf2977a6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js updates its bundled React canary.",
+          "topic": "Other updates",
+          "sha": "8de1af952e7a1edf1af931c0b4007e3402976389"
+        },
+        {
+          "kind": "Improved",
+          "text": "The NFT error message is clearer and ignore comment handling is improved.",
+          "topic": "Build and deployment",
+          "sha": "e0b2cebde50e28e72a4d4f4b841fffe05cc15f76"
+        }
+      ]
     }
   ]
 }

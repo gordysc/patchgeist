@@ -335,6 +335,69 @@
           "sha": "8d82dada194f2c060597f5fbde102c343ac6aea8"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 13,
+      "releases": [
+        "v16.3.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack no longer strips the async-module runtime from shared runtime chunks.",
+          "topic": "Turbopack",
+          "tag": "v16.3.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Image responses are now preserved after optimization.",
+          "topic": "Images, fonts and metadata",
+          "tag": "v16.3.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Styled-jsx styles are no longer missing in Pages Router SSR on adapter builds.",
+          "topic": "Pages Router",
+          "tag": "v16.3.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack fixes HMR for dynamic imports evaluated from layouts.",
+          "topic": "Turbopack",
+          "tag": "v16.3.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "The live headers() view of the incoming request is restored.",
+          "topic": "Caching and rendering",
+          "tag": "v16.3.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Literal exports are now allowed in use cache files.",
+          "topic": "Caching and rendering",
+          "tag": "v16.3.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "The dev validation worker now stays alive across HMR updates.",
+          "topic": "Developer experience",
+          "tag": "v16.3.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The disk LRU cache now skips 0-byte entries when initializing.",
+          "topic": "Caching and rendering",
+          "sha": "8b33bf2ff891c5eca885e86e6d9459766fa3678e"
+        },
+        {
+          "kind": "New",
+          "text": "Next.js adds rollout controls for RDC compression.",
+          "topic": "Caching and rendering",
+          "sha": "fef4c28bba9f080fce9687a7a8ee7ac3784de57e"
+        }
+      ]
     }
   ]
 }

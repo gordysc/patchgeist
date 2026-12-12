@@ -420,6 +420,24 @@
           "sha": "d858574f4c1d2c58d976abda5513fe251ad1b66a"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Server tracing now skips ignored files, which speeds up Turbopack builds.",
+          "topic": "Turbopack",
+          "sha": "8b9cdc5eef213f3ce01c2ee02baa7c93e5522cd9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Requests for unrecognized Server Actions now return client errors.",
+          "topic": "Server Actions and data",
+          "sha": "65c832c8b87963c3d6cc371b8909b9281868d473"
+        }
+      ]
     }
   ]
 }

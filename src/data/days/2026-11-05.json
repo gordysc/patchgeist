@@ -548,6 +548,36 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 25,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Request Insights now persists session history.",
+          "topic": "Developer experience",
+          "sha": "f3559326928d3d8e37d300f2114b378dc6f07572"
+        },
+        {
+          "kind": "Improved",
+          "text": "Request Insights now shows route module loading and preparation.",
+          "topic": "Developer experience",
+          "sha": "85984aa83e71e61524c6bdacc1b5df100ade2e3b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Request Insights now shows improved request and fetch details.",
+          "topic": "Developer experience",
+          "sha": "5ea3ff0386b40d69faaa561f30b88a3d707badbf"
+        },
+        {
+          "kind": "Improved",
+          "text": "The experimental prepare API does not refetch on commit because of stale inlining hints.",
+          "topic": "Routing and middleware",
+          "sha": "84bda027d3b8a32f757a6dbed1058d2da94c1d25"
+        }
+      ]
     }
   ]
 }

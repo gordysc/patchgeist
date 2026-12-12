@@ -285,6 +285,36 @@
           "sha": "4a9d5368df6450bbd2fc8dde4508c3e5d83bb19d"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack no longer server-renders pages that are only reached through a soft navigation.",
+          "topic": "Turbopack",
+          "sha": "20f58093200d0d696f61f6ab72bad59139e05c16"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The managed AGENTS.md block that Next.js writes is now padded with blank lines.",
+          "topic": "Developer experience",
+          "sha": "8a06e9e3844073e54102e92aa5c03291e4669554"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js skills are now packaged as a Claude Code plugin.",
+          "topic": "Developer experience",
+          "sha": "50f367bc21e08ef142cce8b3e9047191e746b0f4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Going back or forward now resets the Nav Inspector to its pending state.",
+          "topic": "Developer experience",
+          "sha": "583ce21786c4984cc094cdaec9b5ff075876d558"
+        }
+      ]
     }
   ]
 }

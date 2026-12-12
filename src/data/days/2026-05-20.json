@@ -271,6 +271,18 @@
           "sha": "1f8e04d34ab0c1fd9574840aa6db670e41593bfb"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "HTTP access fallbacks are now prerendered with Cache Components semantics.",
+          "topic": "Caching and rendering",
+          "sha": "5b6747ad3fd34ebcc409e3743b705524b420a122"
+        }
+      ]
     }
   ]
 }

@@ -393,6 +393,45 @@
           "sha": "96e4153100ca8a3dce7576d1128537ef8e9f946a"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 19,
+      "releases": [
+        "v16.2.6",
+        "v15.5.18"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "An incomplete fix for the segment-prefetch middleware and proxy bypass in App Router applications is completed.",
+          "topic": "Security",
+          "tag": "v16.2.6"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v15.5.18"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Turbopack now handles the middleware matcher suffix correctly.",
+          "topic": "Turbopack",
+          "sha": "f088c3d407e6b784d33a1650456e1343fee81223"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now matches proxy matchers the same way the webpack implementation does.",
+          "topic": "Turbopack",
+          "sha": "c06d94ba22d0156e8bff28c81f7874b73d80ed03"
+        },
+        {
+          "kind": "Improved",
+          "text": "The dev overlay now forces ANSI colors in code frames regardless of TTY.",
+          "topic": "Developer experience",
+          "sha": "d457e63ed6b0994792a49922a10a9fd93fb5f4a1"
+        }
+      ]
     }
   ]
 }

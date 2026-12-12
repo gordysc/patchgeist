@@ -201,6 +201,18 @@
           "sha": "bf97201f3444f4b2c4fd2124a55e0cc9af9eb192"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Next.js now warns that experimental.useCache is deprecated.",
+          "topic": "Caching and rendering",
+          "sha": "ccd47cfe53c7fef5e6b7ad472a3a020605a23608"
+        }
+      ]
     }
   ]
 }

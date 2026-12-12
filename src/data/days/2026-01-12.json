@@ -334,6 +334,36 @@
           "sha": "db5ac01abaa2aded448026fb148f857b3710bb00"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 33,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The router now tracks the search string as part of its refresh state.",
+          "topic": "App Router",
+          "sha": "90507a9ee83140d7a4623c37c212b1374f83833d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server action requests now use the router data cache.",
+          "topic": "Server Actions and data",
+          "sha": "90a4927806cbcd52d65cc9ff0330dc9bb4b6bcb7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now computes transitive side effects and uses them to trim imports.",
+          "topic": "Turbopack",
+          "sha": "17acc812237db6eee64a13844beb45a11a5758b4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now uses less memory for its aggregation numbers.",
+          "topic": "Turbopack",
+          "sha": "8b796e85c2cff1ea5f3082d52b705c6be2c732b9"
+        }
+      ]
     }
   ]
 }

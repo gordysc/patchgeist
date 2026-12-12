@@ -432,6 +432,30 @@
           "sha": "b48235859e608f0f6f65a2a4b755df23fb0e17fd"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Adapter builds now collapse several dynamic routes into one route table entry by default, and collapseAdapterRoutes can be set to false to opt out.",
+          "topic": "Build and deployment",
+          "sha": "cc27d89b5d76bea2f311a569b4c2d0eaff467283"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The source field in CSS sourcemaps is now correct.",
+          "topic": "Turbopack",
+          "sha": "0ac302d3d8d5222b41a911cb49093d315d9260ee"
+        },
+        {
+          "kind": "Fixed",
+          "text": "next info no longer reports errors when the package manager is missing.",
+          "topic": "Developer experience",
+          "sha": "090f1b72753b2d0094235d27d46ffa0da5fc7d35"
+        }
+      ]
     }
   ]
 }

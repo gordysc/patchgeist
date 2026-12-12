@@ -266,6 +266,18 @@
           "sha": "b4bab32075c8bb7cc8f060750343bdc900901e6c"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "next dev now auto-generates AGENTS.md and CLAUDE.md files.",
+          "topic": "Developer experience",
+          "sha": "bd070d06f8e738286b633b69e29e3784434faad7"
+        }
+      ]
     }
   ]
 }

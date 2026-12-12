@@ -294,6 +294,24 @@
           "sha": "e547ec1177e377385de6e97368476134e8c98b02"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Next.js updates its bundled React canary.",
+          "topic": "Other updates",
+          "sha": "98099002d56a770b783f3034e1949ebefa97edfe"
+        },
+        {
+          "kind": "Fixed",
+          "text": "next/image now gives a clearer error message when a request is rejected for targeting a private IP address.",
+          "topic": "Images, fonts and metadata",
+          "sha": "5452439f3db2a78967178ca4180b27fb48393a19"
+        }
+      ]
     }
   ]
 }

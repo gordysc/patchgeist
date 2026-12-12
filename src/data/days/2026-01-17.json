@@ -260,6 +260,30 @@
           "sha": "176bf87df0cc1f916711823a2abf9d6415306cdb"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "create-next-app no longer treats the newly created app as the workspace root when using pnpm.",
+          "topic": "Developer experience",
+          "sha": "2bf8a244817a9782ca2eae3011880e6656a31df4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The debug build paths option now escapes brackets in glob patterns correctly.",
+          "topic": "Build and deployment",
+          "sha": "e05510ab3bf91c02c7381e2c471363561ffa1198"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The edge runtime no longer fails when accessing setImmediate promisify support.",
+          "topic": "Build and deployment",
+          "sha": "6cc7273f342c6ea1408a84e78a476a6ed1b194e3"
+        }
+      ]
     }
   ]
 }

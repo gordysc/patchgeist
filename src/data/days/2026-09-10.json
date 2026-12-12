@@ -323,6 +323,36 @@
           "sha": "f9e8678047395f86bc4901237e239d8439281d72"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Next.js now warns about the fsevents bug when workers are used.",
+          "topic": "Developer experience",
+          "sha": "637b8cfa5ece38cc817db0ea04682647dbcbaad5"
+        },
+        {
+          "kind": "Improved",
+          "text": "The single-build bundle analyzer adds a table view.",
+          "topic": "Developer experience",
+          "sha": "6fbba169cd7f46cafeaf334a6a0fb3eebba20d2c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Turbopack now resolves import.meta.glob patterns that start with ../ or a leading slash.",
+          "topic": "Turbopack",
+          "sha": "ed1aab5d386d07ee2f553107dd39995251a6e44e"
+        },
+        {
+          "kind": "New",
+          "text": "A new Partial Prefetching optimizer is added.",
+          "topic": "Caching and rendering",
+          "sha": "393de1ebe0993c57e1ddd4d3f4d66a03c7fb1077"
+        }
+      ]
     }
   ]
 }

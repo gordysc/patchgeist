@@ -274,6 +274,24 @@
           "sha": "5d9e984267ef3c5126cb83f9f1560c70e9760a77"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Custom media queries are now supported in LightningCSS.",
+          "topic": "Build and deployment",
+          "sha": "4b1c74a3bc3ebe9ecae256ddd601b674e72cff0b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sync IO is now only allowed in the dynamic stage.",
+          "topic": "Caching and rendering",
+          "sha": "46681d90f0fd92bb22fbf38b43b507faad47a812"
+        }
+      ]
     }
   ]
 }

@@ -331,6 +331,18 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Caches using the use cache directive no longer block while revalidating stale data.",
+          "topic": "Caching and rendering",
+          "sha": "a6223ac95d5e5a2f542d9bb76bd41e7451a21c73"
+        }
+      ]
     }
   ]
 }

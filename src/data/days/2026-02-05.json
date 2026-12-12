@@ -421,6 +421,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Instant validation now runs in development.",
+          "topic": "App Router",
+          "sha": "2521b8adc73957cf7dfc358bea3c461b04bcfa16"
+        },
+        {
+          "kind": "Improved",
+          "text": "The type checking error message is clearer.",
+          "topic": "Developer experience",
+          "sha": "5c1b54115b746c769e72a7a2bd689ca7ffe1cc14"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js no longer inserts a build id comment in HTML output.",
+          "topic": "Build and deployment",
+          "sha": "f91113d7b3dc586b815ae3d163c79c619031bc18"
+        }
+      ]
     }
   ]
 }

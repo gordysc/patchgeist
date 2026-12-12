@@ -269,6 +269,30 @@
           "sha": "3f6250a7bb79e600d9036bbc7c8f65af43933643"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 25,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The legacy image component now supports the deployment id query string parameter.",
+          "topic": "Images, fonts and metadata",
+          "sha": "a8d460e90e431f0962325d27d82be37bd7668394"
+        },
+        {
+          "kind": "Improved",
+          "text": "The dev overlay now shows error causes.",
+          "topic": "Developer experience",
+          "sha": "d1d2912ec314a18f115e83040e84aca6f442988b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Instant validation no longer blocks on client APIs that would not block in the browser.",
+          "topic": "Caching and rendering",
+          "sha": "9fce25a59e729722d8624eaf55fc3bc8ac6ad35e"
+        }
+      ]
     }
   ]
 }

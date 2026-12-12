@@ -276,6 +276,42 @@
           "sha": "c013bcca0bb603188d6bef8b956223729dcca9f1"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 26,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Turbopack now fixes static asset skew protection for edge and prerendered pages.",
+          "topic": "Turbopack",
+          "sha": "a6d950a4450f81bc09dcbf755f305c2d54a5b6d3"
+        },
+        {
+          "kind": "Improved",
+          "text": "The dev overlay now omits error messages that look empty.",
+          "topic": "Developer experience",
+          "sha": "aa6d7c2271092417de894c2d492ea01253b8117f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Instant validation now recognizes more instant declaration patterns.",
+          "topic": "Caching and rendering",
+          "sha": "19dcd1339f946e6979acd415ec380c2fcfb3ccf2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Instant validation errors now include the declaration location of the instant config.",
+          "topic": "Developer experience",
+          "sha": "8f231d6380699d60a62fdd4f110f69b0bbbffee2"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Dev Tools now include a toggle for Instant Navigation Mode.",
+          "topic": "Developer experience",
+          "sha": "77cd1afab7fa88d27c17eb89d5f512ba6521fbc7"
+        }
+      ]
     }
   ]
 }

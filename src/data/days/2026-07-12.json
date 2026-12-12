@@ -148,6 +148,30 @@
           "sha": "21252704802a32b6a48154ffd1b6755579a928b6"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Request insights now expose dev snapshots to tools and HMR.",
+          "topic": "Developer experience",
+          "sha": "31541356c21bc389150b958379acb26aa7e97b22"
+        },
+        {
+          "kind": "Improved",
+          "text": "Request insights now derive request history and fetch data.",
+          "topic": "Developer experience",
+          "sha": "510d00b51f145d5190fa06f718c270aaa505b86a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Request insights now record local framework spans.",
+          "topic": "Developer experience",
+          "sha": "fab0afcbe447034930b2a110f9b018a9c7982a1d"
+        }
+      ]
     }
   ]
 }

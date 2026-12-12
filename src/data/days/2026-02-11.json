@@ -278,6 +278,42 @@
           "sha": "050b48a69327e7236b988335c61149f99dab0443"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 34,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new experimental flag adds support for imports with type text, following webpack.",
+          "topic": "Build and deployment",
+          "sha": "b067991e591f4965b873d4eef9a18ea1f321ca9b"
+        },
+        {
+          "kind": "New",
+          "text": "CSS URLs now support a deployment ID suffix.",
+          "topic": "Build and deployment",
+          "sha": "24c6e3e4de2e729c7e71d38173466cf9cf3d5399"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js now ships bundled docs and create-next-app generates an AGENTS.md file.",
+          "topic": "Developer experience",
+          "sha": "b9ec2e4f8d6e87ab28b5a7ec9d1bb5cb87913d9c"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Next.js CLI flags documentation is expanded.",
+          "topic": "Developer experience",
+          "sha": "34b5db7e83ab7af5ede071772a6dd6516d0dcd77"
+        },
+        {
+          "kind": "Improved",
+          "text": "The dev overlay is now wrapped in Activity.",
+          "topic": "Developer experience",
+          "sha": "2d185084c4ec71edade8b0571ab0d961927ce327"
+        }
+      ]
     }
   ]
 }

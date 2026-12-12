@@ -439,6 +439,18 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Turbopack now uses the correct default regex when analyzing require.context calls.",
+          "topic": "Turbopack",
+          "sha": "6dbba05eeb747aa14c263d5d998b3cdf7fa17420"
+        }
+      ]
     }
   ]
 }

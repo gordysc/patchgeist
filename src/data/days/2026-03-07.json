@@ -264,6 +264,18 @@
           "sha": "0da3785222c8126a2b589fe44e444aa1cac78467"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Header interpolation in next-routing is fixed.",
+          "topic": "Routing and middleware",
+          "sha": "b7b58b22117807d3695285579ba334d4d1313118"
+        }
+      ]
     }
   ]
 }

@@ -277,6 +277,30 @@
           "sha": "c0a4d3f08ee4bb592fc5bf1a4a53670645af5c2c"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "App shells now exclude caches with a stale time under 5 minutes.",
+          "topic": "Caching and rendering",
+          "sha": "83e99f0a2eb91a6604c98493dd945690108e1646"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Request Insights subscription initialization is fixed.",
+          "topic": "Developer experience",
+          "sha": "1d52ffaf1bb0be665d082121752bed7c474f50d2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The router now replays same-document traversals that happen before hydration, fixing a Back navigation race after a reload.",
+          "topic": "App Router",
+          "sha": "2ce362f312fd53e44dc360071fa056ad57f8c85a"
+        }
+      ]
     }
   ]
 }

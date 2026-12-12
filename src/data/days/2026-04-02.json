@@ -247,6 +247,24 @@
           "sha": "483dc59aa23f57a4fda0c596d3fcf2539ad65fc5"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The dev server origin check now allows multi-level .localhost subdomains.",
+          "topic": "Developer experience",
+          "sha": "daca04d09bf9aaee9e1c63324166985b643e9844"
+        },
+        {
+          "kind": "Fixed",
+          "text": "HTTP access fallbacks are now preserved during prerender recovery.",
+          "topic": "Caching and rendering",
+          "sha": "c06658e9199bccc10de1daf24cf7fe542c5ee13a"
+        }
+      ]
     }
   ]
 }

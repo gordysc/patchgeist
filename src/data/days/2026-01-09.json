@@ -308,6 +308,30 @@
           "sha": "3bb7de6408fb8399102c43a105d54b221308e211"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 22,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack now includes fewer traced files in standalone output.",
+          "topic": "Build and deployment",
+          "sha": "a61b9703a3b60fd667e5ddb5890c4cddea3310a0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now infers module side effects by default, which helps trim unused imports.",
+          "topic": "Turbopack",
+          "sha": "9aaa75f801b72e1bcb60da2a9bd3bcec9acb110f"
+        },
+        {
+          "kind": "Improved",
+          "text": "The error message for incompatible SWC plugins is clearer.",
+          "topic": "Developer experience",
+          "sha": "77c69a7115cf0befcb0b3ad0e97419ff9e8989fe"
+        }
+      ]
     }
   ]
 }

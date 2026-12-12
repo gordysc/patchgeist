@@ -509,6 +509,42 @@
           "sha": "a25356babb3ce382504927812976a514fd317013"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The page static info extractor now supports type cast expressions.",
+          "topic": "Developer experience",
+          "sha": "a226531900a0b0f449e3cbccaab0d8475b5fcfa9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack uses an async lock in its filesystem watcher.",
+          "topic": "Turbopack",
+          "sha": "844af6c901961d21deb5a36c5cb3f7262d8f1e40"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The images.maximumResponseBody setting now applies to local images too.",
+          "topic": "Images, fonts and metadata",
+          "sha": "4e08dc7bceed20349e75ec673be2f73fa8c828d1"
+        },
+        {
+          "kind": "Improved",
+          "text": "The browser dev overlay now preserves full code frames.",
+          "topic": "Developer experience",
+          "sha": "ce33784b1426fd9d886727c5ba47a6ed10f92334"
+        },
+        {
+          "kind": "New",
+          "text": "The outputHashSalt option can now be overridden in modifyConfig.",
+          "topic": "Build and deployment",
+          "sha": "26cfeb8531582f376c818e9ae921d6d65dd2c741"
+        }
+      ]
     }
   ]
 }

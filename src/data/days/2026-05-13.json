@@ -258,6 +258,24 @@
           "sha": "aeae08587ca5feee8576b66fb784e8cc66110e07"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Next.js updates its bundled React canary.",
+          "topic": "Other updates",
+          "sha": "51713ddca8991b7aaeec9b3e96c574e8dca5ff4e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Invalid dynamic usage errors are now surfaced in dev through Flight.",
+          "topic": "Developer experience",
+          "sha": "f9278fdf9281a6e6b5024d141c19ab6c7811a43a"
+        }
+      ]
     }
   ]
 }

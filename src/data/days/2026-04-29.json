@@ -352,6 +352,36 @@
           "sha": "d550bd5c1b87226d56dc3691e5e1d425d399b2bf"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Turbopack adds experimental.turbopackWorkerAssetPrefix to keep Workers same-origin when assetPrefix is a CDN.",
+          "topic": "Turbopack",
+          "sha": "668094edce26ce888e59e0f5a81966bd68d991ec"
+        },
+        {
+          "kind": "Improved",
+          "text": "Server HMR is now enabled for metadata routes such as manifest.ts and robots.ts.",
+          "topic": "Developer experience",
+          "sha": "a2fd4ea5c8cc41ce2c823b5a9032fbd8edbdaef0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Error boundaries now handle falsey values correctly.",
+          "topic": "App Router",
+          "sha": "ea541987d1735493c63b52d0b6e673d4435cbb20"
+        },
+        {
+          "kind": "Improved",
+          "text": "next/image now fires onError only once.",
+          "topic": "Images, fonts and metadata",
+          "sha": "70d98765fc1b6daaf3988808b7b7970d764db453"
+        }
+      ]
     }
   ]
 }

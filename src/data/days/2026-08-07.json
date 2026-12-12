@@ -415,6 +415,45 @@
           "sha": "ca2ba0c90bc6f2d8e2f70d27c779ae724e048bcd"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 32,
+      "releases": [
+        "v15.5.23"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Next.js 15.5.23 ports ReplyServer traversal guards to FlightClient.",
+          "topic": "Security",
+          "tag": "v15.5.23"
+        },
+        {
+          "kind": "New",
+          "text": "Turbopack rules now support type: text, and importing bindings from non-ESM modules is an error.",
+          "topic": "Turbopack",
+          "sha": "3ae062a107c7c8e377ee2ee31b1b0f93c8c891a5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pending revalidations are now flushed for forwarded Server Action error responses.",
+          "topic": "Server Actions and data",
+          "sha": "3904d0c291f7eb4c00c9ad469c653c43e9a4ce46"
+        },
+        {
+          "kind": "Improved",
+          "text": "Server Actions are now handled on dynamic PPR fallback routes.",
+          "topic": "Server Actions and data",
+          "sha": "1ab0f1ada438a699fc9a64818a2726268af5bfa2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now enables CJS tree shaking by default.",
+          "topic": "Turbopack",
+          "sha": "27c9680c326599cbb50442a2f8afca09bb99d247"
+        }
+      ]
     }
   ]
 }

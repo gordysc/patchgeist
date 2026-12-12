@@ -218,6 +218,45 @@
           "sha": "1c892e829c6adaac6dcb8808c609056eba8ce685"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 21,
+      "releases": [
+        "v16.1.6"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The minimal mode response cache now uses an LRU cache scoped by invocation ID.",
+          "topic": "Caching and rendering",
+          "tag": "v16.1.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "The LRU cache sentinel key is adjusted.",
+          "topic": "Caching and rendering",
+          "tag": "v16.1.6"
+        },
+        {
+          "kind": "New",
+          "text": "Turbopack allows a key block without a hash in SST files.",
+          "topic": "Turbopack",
+          "sha": "03899db53a83d7ca665c3f56273595f3dca195a6"
+        },
+        {
+          "kind": "New",
+          "text": "Turbopack now supports postcss.config.ts.",
+          "topic": "Turbopack",
+          "sha": "bf6784f78b6f01f26a92e05a80f40a9c81f0b617"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now handles import with type through a condition.",
+          "topic": "Turbopack",
+          "sha": "ecc2ac976b6a8dbc7a59894421b3656f97e616a4"
+        }
+      ]
     }
   ]
 }

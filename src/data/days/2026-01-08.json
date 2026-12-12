@@ -259,6 +259,30 @@
           "sha": "d763ffaf04ef97d2a7ef254fafc01d07ea5b6605"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Turbopack fixes a scope hoisting bug with modules that re-export themselves through a star export.",
+          "topic": "Turbopack",
+          "sha": "2aca54fe5d5d14f126f3e305e5b1dff37060bc76"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Relative same-host redirects now work correctly in Node middleware.",
+          "topic": "Routing and middleware",
+          "sha": "0f9b732852f49820aac65e6231ef79c0668cdbdf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Turbopack now escapes colons in output file names.",
+          "topic": "Turbopack",
+          "sha": "6bd4aaca8d265bb77ae42fa3c1f28fff06eeb33a"
+        }
+      ]
     }
   ]
 }

@@ -282,6 +282,24 @@
           "sha": "ccbad06ed8310038a91713f8ef56f9c75fbcb1ed"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 20,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Next.js updates its bundled file tracing package to fix tracing issues.",
+          "topic": "Build and deployment",
+          "sha": "70703e6f9d3ba04536b389dfc48f069db6c07e02"
+        },
+        {
+          "kind": "Improved",
+          "text": "The app shell is now extracted from static prefetches.",
+          "topic": "Caching and rendering",
+          "sha": "2aea494ef1c7ffb8879dd260bc2ae3368ec685af"
+        }
+      ]
     }
   ]
 }

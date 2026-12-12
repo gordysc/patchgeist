@@ -333,6 +333,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 22,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new experimental.cachedNavigations flag enables cached navigations.",
+          "topic": "Caching and rendering",
+          "sha": "d08f4dc08ce9733aca052befbaaed34e730dddc0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server action redirects now trigger a full page navigation when the build ID does not match.",
+          "topic": "Server Actions and data",
+          "sha": "c7df8e99205e1f84c4d27ffaee55a4137f76e308"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The router no longer falls through to a catch-all route when a static child subtree does not match.",
+          "topic": "Routing and middleware",
+          "sha": "f27b49280d56f70f2efee78e1e6afe30c61c2789"
+        }
+      ]
     }
   ]
 }

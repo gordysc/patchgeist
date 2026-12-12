@@ -251,6 +251,24 @@
           "sha": "9415853279dda1394c1f7d4114e1fe1e3ced76ec"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The agents-md prompt is improved to push agents to retrieve documentation.",
+          "topic": "Developer experience",
+          "sha": "39ce0124e4af8c32c5bf8dae05c801fac17a2954"
+        },
+        {
+          "kind": "Improved",
+          "text": "useEffectEvent is now disallowed in Server Components.",
+          "topic": "App Router",
+          "sha": "7eb2ea491ea89ea753eb2e636edf87bad67574f2"
+        }
+      ]
     }
   ]
 }

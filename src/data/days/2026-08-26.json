@@ -513,6 +513,30 @@
           "sha": "e081d6616f3be5a96c6b42eecc6410f1a5378b7e"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Next.js re-enables AVIF image optimization.",
+          "topic": "Images, fonts and metadata",
+          "sha": "1a7ccf481d9c7897d9b8560fa7ec88503fb14857"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Turbopack no longer deadlocks on re-export cycles.",
+          "topic": "Turbopack",
+          "sha": "0304c4ff8d2dff43bd8a110fb6fc61a67db57980"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js no longer reports a client-aborted RSC stream as a render error.",
+          "topic": "Caching and rendering",
+          "sha": "0c7f81e6a3f4adf114515fd85217cd9e61412f42"
+        }
+      ]
     }
   ]
 }

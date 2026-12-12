@@ -331,6 +331,24 @@
           "sha": "2a2a8aea584e45e877fdfe8fc4c905028acebd84"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Byte scanning in the uint8array helpers is faster thanks to Buffer.indexOf.",
+          "topic": "Other updates",
+          "sha": "def0e3aabfa112ada22ece9297501c52471d34bd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server internals are no longer pulled into browser bundles by the cache code.",
+          "topic": "Caching and rendering",
+          "sha": "cf83d7c0b1b608006b72f8634f3ce67547273064"
+        }
+      ]
     }
   ]
 }

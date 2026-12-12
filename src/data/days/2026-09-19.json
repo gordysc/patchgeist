@@ -312,6 +312,24 @@
           "sha": "4c79c88679bc5c88d859e4f625c1f600904d4e2b"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Turbopack now supports specifying additional roots.",
+          "topic": "Turbopack",
+          "sha": "7b58e5880cbac52ec705ee2039e963c32a854951"
+        },
+        {
+          "kind": "Improved",
+          "text": "Client route prediction now preserves closed-parameter restrictions.",
+          "topic": "Routing and middleware",
+          "sha": "59ad3de65441f7ee360bb5fd0707d69aee386fde"
+        }
+      ]
     }
   ]
 }

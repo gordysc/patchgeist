@@ -340,6 +340,48 @@
           "sha": "cffcbceaa4fc284e97256d525df334aecd865ae5"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 34,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Instant Insights now reports pipeline spans.",
+          "topic": "Developer experience",
+          "sha": "efcbb2745015f00f92534b26dcb0e76fd3a2056e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Request Insights now persists its display settings.",
+          "topic": "Developer experience",
+          "sha": "c294cb753948d17f7d5042e3cf1f7ebc063d8f51"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Turbopack now looks up the worker URL context correctly.",
+          "topic": "Turbopack",
+          "sha": "b368a504a8c66d8a2a6eff9637692deff17963cd"
+        },
+        {
+          "kind": "New",
+          "text": "A new experimental.devMemoryThresholdRestart option controls whether the dev server restarts on high memory use.",
+          "topic": "Developer experience",
+          "sha": "1de0812714a53bc38b0a663087e8d106e179090a"
+        },
+        {
+          "kind": "New",
+          "text": "Request Insights can now trace spans locally.",
+          "topic": "Developer experience",
+          "sha": "bc856629e7a0c58a0f21d572e226abd00513ca03"
+        },
+        {
+          "kind": "New",
+          "text": "Turbopack now supports import.meta.env.",
+          "topic": "Turbopack",
+          "sha": "c23d1a946c97c48e0b0098f34bdabfd79aa0be08"
+        }
+      ]
     }
   ]
 }

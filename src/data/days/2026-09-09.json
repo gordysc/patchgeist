@@ -570,6 +570,48 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 38,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Loading and template files now get the CSP nonce on their script tags.",
+          "topic": "Security",
+          "sha": "8b037a6748d6b09b040efd3354a15bc58fcf6830"
+        },
+        {
+          "kind": "Improved",
+          "text": "The React browser bailout is now enabled by default.",
+          "topic": "Other updates",
+          "sha": "67f4215574f9102339c21305c454c1fe13c0af81"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Metadata is now resolved independently across parallel routes.",
+          "topic": "Images, fonts and metadata",
+          "sha": "cd7fa80089fa8e2da02cfce7c4f0f5191bd9ecde"
+        },
+        {
+          "kind": "New",
+          "text": "Turbopack can now be built for wasm.",
+          "topic": "Turbopack",
+          "sha": "73a26bfc8484f34b6ab44d400d6b1b87ade2aa3f"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundle analyzer now records historical snapshots on each analyze run.",
+          "topic": "Developer experience",
+          "sha": "57a8476086173b1ac88e3595fef99578ed965e96"
+        },
+        {
+          "kind": "New",
+          "text": "Durable use cache entries now support client components.",
+          "topic": "Caching and rendering",
+          "sha": "3c8e9c385524359309d775f3fc39b6c2c0cedb6e"
+        }
+      ]
     }
   ]
 }

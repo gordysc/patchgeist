@@ -352,6 +352,30 @@
           "sha": "0a5d1e8059768084ab1c47d33ba13b42ff8802ed"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Next.js adds a global deployment ID value, currently only for Turbopack builds.",
+          "topic": "Build and deployment",
+          "sha": "689f6fe38eb9bd62fc8471c03af436680a3d0567"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack optimizes resolve plugin handling for better performance.",
+          "topic": "Turbopack",
+          "sha": "f1908dad17e915c544fdad1d88cb8794f05034f7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack removes the deployment ID suffix from client reference manifest chunks.",
+          "topic": "Turbopack",
+          "sha": "eb14325ed44c70671ac4d36c2fe2cb9cef67ca34"
+        }
+      ]
     }
   ]
 }

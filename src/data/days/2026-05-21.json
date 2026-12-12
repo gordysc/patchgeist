@@ -386,6 +386,30 @@
           "sha": "f84347a07ebcc12ca87451acc2421a276b14d356"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The server now responds to App Shell prefetches.",
+          "topic": "Caching and rendering",
+          "sha": "bf529933a2f666185b1075c0897adce49c3579d7"
+        },
+        {
+          "kind": "Improved",
+          "text": "experimental.cachedNavigations is now enabled by default when cacheComponents is on.",
+          "topic": "Caching and rendering",
+          "sha": "dd4058f0841b806ae8a867586ac54e12ff3f3773"
+        },
+        {
+          "kind": "Improved",
+          "text": "PPR routes are now included in dynamicRoutes regardless of their revalidate time.",
+          "topic": "Caching and rendering",
+          "sha": "2d0ed312066b0170410bbd0fd4e30dbcd75516b7"
+        }
+      ]
     }
   ]
 }

@@ -706,6 +706,63 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 21,
+      "releases": [
+        "v16.5.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Go route diagnostics and proxy packaging fixes are backported to the active LTS line.",
+          "topic": "Build and deployment",
+          "tag": "v16.5.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node file trace dependency install now works on Ubuntu 26.04.",
+          "topic": "Build and deployment",
+          "tag": "v16.5.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Go module verification for the bundled Next.js SDK is fixed.",
+          "topic": "Build and deployment",
+          "tag": "v16.5.1"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The experimental.collapseAdapterRoutes flag is removed.",
+          "topic": "Build and deployment",
+          "sha": "0abe585e39e339337811fd1197c9f1c9069238b8"
+        },
+        {
+          "kind": "New",
+          "text": "The metadata API now supports the opengraph-video file convention.",
+          "topic": "Images, fonts and metadata",
+          "sha": "d13f6870055df4f43317b7574fcce47196c3cbe9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now talks to Node.js child processes over stdin instead of loopback TCP.",
+          "topic": "Turbopack",
+          "sha": "2208ddb57e374936c1ab587948e7bf22ce7aab63"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Turbopack worker thread Node.js version checks are fixed.",
+          "topic": "Turbopack",
+          "sha": "d56b31589f2745873d731d298ef127e802826e26"
+        },
+        {
+          "kind": "Improved",
+          "text": "Instant Insights entries now get their own request ID.",
+          "topic": "Developer experience",
+          "sha": "7ac862d3cda3cf03d99e0b63c1458443d0ffc5c3"
+        }
+      ]
     }
   ]
 }

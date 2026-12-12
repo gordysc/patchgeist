@@ -205,6 +205,18 @@
           "sha": "e7e5017256eb6307ea0fa82292bf9079f1054f6a"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The devtools indicator can now be dragged correctly on touch screens.",
+          "topic": "Developer experience",
+          "sha": "27a8eb09990ce15ada9a6d844d159097ab660588"
+        }
+      ]
     }
   ]
 }

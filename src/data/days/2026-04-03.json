@@ -367,6 +367,24 @@
           "topic": "Layout and graphics"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack gets stability fixes for task cancellation and error handling.",
+          "topic": "Turbopack",
+          "sha": "be3ee02b83756b9b24c07464b94e5fb687e8b1c8"
+        },
+        {
+          "kind": "New",
+          "text": "experimental.useCache is now marked as deprecated.",
+          "topic": "Caching and rendering",
+          "sha": "739299d3efab3f6baace5e0af6b8897358893d1e"
+        }
+      ]
     }
   ]
 }

@@ -291,6 +291,30 @@
           "sha": "0a05ddf92baa0b7d3011bbdcdfc993aa64395753"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The robots.ts metadata file now supports non-standard directives through an other field.",
+          "topic": "Images, fonts and metadata",
+          "sha": "65340b27724dc2878e4fcef4b8608ad06e7b4cc8"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Turbopack trace server loads trace data faster.",
+          "topic": "Turbopack",
+          "sha": "66776bd91091f14a6ea459e0fbbd33a0a5c0db6d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Streaming now works in draft mode for cache components.",
+          "topic": "Caching and rendering",
+          "sha": "aacf6e19e710aebbfa1dbdf93558b37caa3d290b"
+        }
+      ]
     }
   ]
 }

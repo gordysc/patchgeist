@@ -319,6 +319,18 @@
           "sha": "ac84f4a4cd52735005181066e5bf549640e6904c"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 30,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The error for a file with no module type now points at the glob that matched it.",
+          "topic": "Turbopack",
+          "sha": "da8fc4fea343cb1732efb2747f30b77ef26233d6"
+        }
+      ]
     }
   ]
 }

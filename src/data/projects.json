@@ -84,5 +84,11 @@
     "name": "Vue",
     "repo": "vuejs/core",
     "description": "The progressive JavaScript framework for building web user interfaces, with reactivity, single-file components and server rendering."
+  },
+  {
+    "id": "nextjs",
+    "name": "Next.js",
+    "repo": "vercel/next.js",
+    "description": "The React framework for building full-stack web apps, with server rendering, routing and the Turbopack bundler."
   }
 ]

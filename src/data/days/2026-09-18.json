@@ -323,6 +323,18 @@
           "topic": "Layout and graphics"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Next.js adds an experimental agent feedback workflow.",
+          "topic": "Developer experience",
+          "sha": "41ef17c645cc7da6c5b0d233fcade0573b42bd28"
+        }
+      ]
     }
   ]
 }

@@ -337,6 +337,30 @@
           "sha": "6708081d6ba5c5e8c3b7a3333c22fdb1e3631d2e"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The partialFallbacks config flag is removed.",
+          "topic": "Build and deployment",
+          "sha": "d698d658d4af84f67814189cc76488917b9bdf4a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Middleware and proxy source files are now traced in the webpack build trace pipeline.",
+          "topic": "Build and deployment",
+          "sha": "f3f56ecec2f3f8cefa0f0a1323ea406740251d5c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "New apps no longer show a warning caused by incorrect image dimensions.",
+          "topic": "Images, fonts and metadata",
+          "sha": "45ef25007df4039d47207bfd01b7ef8deb4c7fa7"
+        }
+      ]
     }
   ]
 }

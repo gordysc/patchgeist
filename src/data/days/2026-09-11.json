@@ -317,6 +317,69 @@
           "sha": "04b95472f123fd270727ac7f25593ac6cfbeaa75"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 16,
+      "releases": [
+        "v16.3.5"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "next/image now skips 0-byte entries when initializing its disk LRU cache.",
+          "topic": "Images, fonts and metadata",
+          "tag": "v16.3.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A use cache prerender signal is no longer retained incorrectly.",
+          "topic": "Caching and rendering",
+          "tag": "v16.3.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "next/image now rejects empty images when reading from or writing to the disk cache.",
+          "topic": "Images, fonts and metadata",
+          "tag": "v16.3.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Standalone output with an adapter now emits whole-app server file traces.",
+          "topic": "Build and deployment",
+          "tag": "v16.3.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Loading and template files now get the CSP nonce on their script tags.",
+          "topic": "Security",
+          "tag": "v16.3.5"
+        },
+        {
+          "kind": "New",
+          "text": "A new experimental imgOptMozjpeg config option is added.",
+          "topic": "Images, fonts and metadata",
+          "sha": "deed868499de11336b8df141e84a6477e5ccf47b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Webpack loaders now have access to this.mode.",
+          "topic": "Build and deployment",
+          "sha": "30d6d8f4975839faa01edc4677f6cb300052ff75"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The dev indicator now handles pointercancel when you drag it.",
+          "topic": "Developer experience",
+          "sha": "c5741d52309a1eeca40228c6b12731d0dd645831"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Synchronous IO is now prevented from entering Cached Navigations.",
+          "topic": "Caching and rendering",
+          "sha": "79daac38ae3c13555617eb5061e49866feed7b0e"
+        }
+      ]
     }
   ]
 }

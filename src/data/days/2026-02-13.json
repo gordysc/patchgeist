@@ -367,6 +367,42 @@
           "sha": "d93a38a488c062d9234bc8cd9eb1b5f4f979e8f7"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 31,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Turbopack adds inline loader configuration through import attributes.",
+          "topic": "Turbopack",
+          "sha": "740d55cdcefe5e62a2e0f6d65cd543d4b24423cc"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fast immediates now run during prerender abort, fixing flaky I/O stack traces.",
+          "topic": "Caching and rendering",
+          "sha": "e0668e46689d75d7f2b44b8d634dcaeecfeeb741"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Parallel routes now work with deferred entries.",
+          "topic": "App Router",
+          "sha": "ba08f5fef6c71735a7d4b77d05e00fea9eeae62a"
+        },
+        {
+          "kind": "New",
+          "text": "Metadata icons now support multiple formats with the same base name, such as icon.png and icon.svg.",
+          "topic": "Images, fonts and metadata",
+          "sha": "fe39a3c440fa1463935403bdaabeaf9f509ea131"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack HMR now preserves group factory consistency for compressed modules.",
+          "topic": "Turbopack",
+          "sha": "ad7d27ec50ed44fcd473fd82fc2fe8283e70822d"
+        }
+      ]
     }
   ]
 }

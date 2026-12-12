@@ -302,6 +302,63 @@
           "sha": "06da5b71775202935f2009c2c9af2a7f311f69dd"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 19,
+      "releases": [
+        "v16.4.4"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack dev now reloads when a startup CSS update was missed.",
+          "topic": "Turbopack",
+          "tag": "v16.4.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now emits its shared-runtime bootstrap in the PPR resume so it receives the CSP nonce.",
+          "topic": "Caching and rendering",
+          "tag": "v16.4.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "The analyzer now uses route summaries as its route index.",
+          "topic": "Developer experience",
+          "tag": "v16.4.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js now uses fast-jwt instead of jsonwebtoken.",
+          "topic": "Other updates",
+          "tag": "v16.4.4"
+        },
+        {
+          "kind": "New",
+          "text": "The router adds an experimental prepare API.",
+          "topic": "Routing and middleware",
+          "sha": "5a5a4cdc5263ee3ca5a14378de78d2b97dbc4378"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Turbopack now invalidates lazy compilation state across dev sessions.",
+          "topic": "Turbopack",
+          "sha": "f699e1093d4d9ae23ed8c6d748ea841803620001"
+        },
+        {
+          "kind": "Improved",
+          "text": "The version check now handles package registries that do not serve JSON.",
+          "topic": "Developer experience",
+          "sha": "421c45e0467f209987ec15fc1d0d9cee4a3aa6bf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Navigations no longer fully rerender fully static ISR pages in next start.",
+          "topic": "Caching and rendering",
+          "sha": "b1e81fb399783908e56f3f09c2891d169a735a4c"
+        }
+      ]
     }
   ]
 }

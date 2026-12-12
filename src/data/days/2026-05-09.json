@@ -222,6 +222,18 @@
           "sha": "80263e17a395185f60dcbe7d0d80717a0ffe4124"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Instant Insights now reports errors from all potential navigations instead of a failed validation attempt when a slot is missing.",
+          "topic": "Developer experience",
+          "sha": "938c286bac984aa7275bb4c18aa0c154b443aa93"
+        }
+      ]
     }
   ]
 }

@@ -486,6 +486,36 @@
           "sha": "c31a60a4509d1d395ff999ac3560a139d868b8da"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "A race when updating the prerender manifest in dev no longer occurs.",
+          "topic": "Developer experience",
+          "sha": "269a6915ae542985a921d64cdde43a1c1114ec72"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now preserves the identity of chunk load promises.",
+          "topic": "Turbopack",
+          "sha": "6204bf03f4b9b33270b3a35064693dceae12336c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Instrumentation lifecycle spans are now emitted in the request that registered the instrumentation.",
+          "topic": "Developer experience",
+          "sha": "65675c37d9c4d1cff1ade4de4f400d906ed7dca8"
+        },
+        {
+          "kind": "Improved",
+          "text": "The request span now starts before route module preparation.",
+          "topic": "Developer experience",
+          "sha": "e3c2f6375a8dd09101305201440af0a223ddff26"
+        }
+      ]
     }
   ]
 }

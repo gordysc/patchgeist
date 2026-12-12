@@ -310,6 +310,50 @@
           "sha": "71c2f6bfca6cab72b7b9105f4154e2cfe830bf4b"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 10,
+      "releases": [
+        "v16.2.9",
+        "v16.2.8"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v16.2.9"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v16.2.8"
+        },
+        {
+          "kind": "New",
+          "text": "The dev overlay adds a cold cache indicator.",
+          "topic": "Developer experience",
+          "sha": "96d7526ce30c40ab13cea31792b6a6db2aaf058c"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Copy AI prompt on fix cards is now built dynamically from the title and link.",
+          "topic": "Developer experience",
+          "sha": "0a518a84e99919438177fc78bbf614e7a3231fa5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Shell errors are now handled when resuming Node streams.",
+          "topic": "Caching and rendering",
+          "sha": "e053b759cdada06c4c877273ab505401a2a24071"
+        },
+        {
+          "kind": "Improved",
+          "text": "Short-lived use cache entries are now staged correctly in dev.",
+          "topic": "Caching and rendering",
+          "sha": "073bb783ea757572e1294f64c916f5b7619fb33e"
+        }
+      ]
     }
   ]
 }

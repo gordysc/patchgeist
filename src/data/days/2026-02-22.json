@@ -120,6 +120,18 @@
           "sha": "3ed70babac07db2ad4c2762e6668d829dd4802f6"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "A route.replace crash with --debug-build-paths is fixed.",
+          "topic": "Build and deployment",
+          "sha": "54d12035a043c8ce9df63ee460b84d794fca2fd2"
+        }
+      ]
     }
   ]
 }

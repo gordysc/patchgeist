@@ -830,6 +830,24 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 26,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The dev server allows loopback IP origins and explains blocked HMR connections.",
+          "topic": "Developer experience",
+          "sha": "b8a2228a2599fa84c0d9843cca46cc1450395ede"
+        },
+        {
+          "kind": "Improved",
+          "text": "Every new segment now becomes a scroll target on navigation.",
+          "topic": "App Router",
+          "sha": "1f3841a3d85a422b54f97d0c9e18fe558c0aeb13"
+        }
+      ]
     }
   ]
 }

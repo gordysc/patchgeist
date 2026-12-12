@@ -327,6 +327,69 @@
           "sha": "bfff8718f1c58b80ed518bcbb44f10cf5e17122c"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 24,
+      "releases": [
+        "v16.3.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Next.js no longer validates app entry exports in files outside the app directory.",
+          "topic": "Build and deployment",
+          "tag": "v16.3.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "A catch-all index page is no longer served for every other slug.",
+          "topic": "Routing and middleware",
+          "tag": "v16.3.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack no longer traces embedded WASM loader helpers.",
+          "topic": "Turbopack",
+          "tag": "v16.3.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now retains conditions when replacing resolve request keys.",
+          "topic": "Turbopack",
+          "tag": "v16.3.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack worker chunk loading now works with an asset prefix.",
+          "topic": "Turbopack",
+          "tag": "v16.3.2"
+        },
+        {
+          "kind": "New",
+          "text": "Turbopack now reports an error when a root layout is missing.",
+          "topic": "Turbopack",
+          "sha": "ba9f073cc28919ba894d64efaaa82ee50824c0fb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Turbopack now gives eagerly imported import.meta.glob values the ESM namespace.",
+          "topic": "Turbopack",
+          "sha": "e6ad5cf81872ee6b6a42698ec319088a5cfad386"
+        },
+        {
+          "kind": "New",
+          "text": "Turbopack now isolates HMR listeners across microfrontends.",
+          "topic": "Turbopack",
+          "sha": "d820350579800ba8681dc908027442bd159e946e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Instant validation now covers the unstable navigation API.",
+          "topic": "Caching and rendering",
+          "sha": "43273a1d21a35646ec43230e05727e18ac258396"
+        }
+      ]
     }
   ]
 }

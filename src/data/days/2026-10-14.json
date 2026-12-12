@@ -518,6 +518,57 @@
           "sha": "04b9f825b6d3d9ac58f707c3c0550536cae4cce3"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 32,
+      "releases": [
+        "v16.4.1",
+        "v15.5.28"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Next.js 16.4.1 fixes an unauthenticated remote code execution issue in use cache functions that return typed arrays.",
+          "topic": "Security",
+          "tag": "v16.4.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js 16.4.1 fixes an unauthenticated remote code execution issue in the Image Optimization API with SVG files.",
+          "topic": "Security",
+          "tag": "v16.4.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js 16.4.1 fixes a denial of service issue in App Router when using Server Actions.",
+          "topic": "Security",
+          "tag": "v16.4.1"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v15.5.28"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack no longer treats file events as relevant just because their parent directory is in the watcher batch.",
+          "topic": "Turbopack",
+          "sha": "7bd26a42b583ef18654eecf9793f900782c98c50"
+        },
+        {
+          "kind": "Improved",
+          "text": "The dev server now reloads when Turbopack misses startup CSS updates.",
+          "topic": "Turbopack",
+          "sha": "f66360c7237b3a52dc0adc8672edf8d20404151e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack avoids document-wide selector scans when probing for chunk tags.",
+          "topic": "Turbopack",
+          "sha": "2251f43886faac9da45e585a77c07fa2b881f410"
+        }
+      ]
     }
   ]
 }

@@ -305,6 +305,18 @@
           "sha": "6d6b99eab27419b91bf2babcf65395381279454a"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Turbopack now has an environment variable that controls where trace output is written.",
+          "topic": "Turbopack",
+          "sha": "b91cff03adb065470238398c067e7f42a475530b"
+        }
+      ]
     }
   ]
 }

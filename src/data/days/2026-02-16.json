@@ -261,6 +261,24 @@
           "sha": "c9a7f8afa9ff15aba1b508b0560c3913aecf0c6b"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The adapter deploy environment variable is now always set during builds.",
+          "topic": "Build and deployment",
+          "sha": "960437cfcccdd0b4763ef1c4e2f9ea7697e81ecc"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The --debug-build-paths option no longer fails when routes use route groups.",
+          "topic": "Turbopack",
+          "sha": "80e849e152aa244d270cd539766e3bd69a97b6cf"
+        }
+      ]
     }
   ]
 }

@@ -415,6 +415,87 @@
           "sha": "652b5ed66796bc5a3f7de9a1602ce86d9cae67e2"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 38,
+      "releases": [
+        "v16.2.11",
+        "v15.5.21"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Next.js patches a denial of service in the App Router that is triggered through Server Actions.",
+          "topic": "Security",
+          "tag": "v16.2.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js patches a Middleware and Proxy bypass in App Router apps that use Turbopack with a single locale.",
+          "topic": "Security",
+          "tag": "v16.2.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js patches a server-side request forgery in rewrites through an attacker-controlled destination hostname.",
+          "topic": "Security",
+          "tag": "v16.2.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js patches a server-side request forgery in Server Actions on custom servers.",
+          "topic": "Security",
+          "tag": "v16.2.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js patches cache confusion of response bodies for requests that have bodies.",
+          "topic": "Security",
+          "tag": "v16.2.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js patches a denial of service in the Image Optimization API that uses SVGs.",
+          "topic": "Security",
+          "tag": "v16.2.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js patches an unauthenticated disclosure of internal Server Function endpoints.",
+          "topic": "Security",
+          "tag": "v16.2.11"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v15.5.21"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The Turbopack middleware matcher now works correctly with a single i18n locale.",
+          "topic": "Routing and middleware",
+          "sha": "6bf4df14508ad6c0cd46af50c6051ee42f2d9151"
+        },
+        {
+          "kind": "Improved",
+          "text": "Validating MPA form submissions is now faster.",
+          "topic": "Server Actions and data",
+          "sha": "019628571641dec57aaf349ba0c360e3964e6f12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Unusual rewrite parameter values are now encoded correctly.",
+          "topic": "Routing and middleware",
+          "sha": "39c4783f14d4a3984846ceb0040fd452b6c8984d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The fetch cache now keys fetch calls made with a Request and init by the effective request.",
+          "topic": "Caching and rendering",
+          "sha": "0be95ebfa19465e8cdb21755066ddb9cbf626dc3"
+        }
+      ]
     }
   ]
 }

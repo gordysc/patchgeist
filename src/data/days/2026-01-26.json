@@ -290,6 +290,92 @@
           "sha": "621c712108b1622d975b049fe5c00dfb62c29f76"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 23,
+      "releases": [
+        "v16.1.5",
+        "v16.0.11",
+        "v15.5.10",
+        "v15.4.11",
+        "v15.3.9",
+        "v15.2.9",
+        "v15.1.12",
+        "v15.0.8"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v16.1.5"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v16.0.11"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v15.5.10"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v15.4.11"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v15.3.9"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v15.2.9"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v15.1.12"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v15.0.8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Segment changes are now applied to adapter outputs.",
+          "topic": "Build and deployment",
+          "sha": "8003df97c9ab9eb04ec8c52d6941370d6670ec3d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Server actions manifests now use null-prototype objects so lookups cannot reach Object.prototype.",
+          "topic": "Security",
+          "sha": "e8ef2305b5a69a1711d5b84ed003591e4db761d3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js updates its bundled React canary.",
+          "topic": "Other updates",
+          "sha": "0efb346e58ad509a454507af715e171326c9b24b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A chunk hash mismatch in the react loadable manifest is fixed by preserving the async loader mapping.",
+          "topic": "Build and deployment",
+          "sha": "e78d35b35d527b1c8ebb7d5c18d5e223e1cfd37b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack again adds bundling support for Node.js worker threads, with errors downgraded to warnings in tracing.",
+          "topic": "Turbopack",
+          "sha": "b690af094678622f03670348e627d6f9f53ff036"
+        }
+      ]
     }
   ]
 }

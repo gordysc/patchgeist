@@ -258,6 +258,105 @@
           "sha": "c0172a38cdb3cd7a2c108d1a4165b4298297a26d"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 17,
+      "releases": [
+        "v16.2.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Next.js 16.2.0 is out with stricter route types, a redesigned default error page, a CPU profiling flag and a new images.maximumResponseBody limit.",
+          "topic": "Highlights",
+          "tag": "v16.2.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Image optimization adds an images.maximumResponseBody config option.",
+          "topic": "Images, fonts and metadata",
+          "tag": "v16.2.0"
+        },
+        {
+          "kind": "New",
+          "text": "Next.js adds an --experimental-cpu-prof flag for dev, build and start.",
+          "topic": "Developer experience",
+          "tag": "v16.2.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "revalidateTag with a profile no longer invalidates the client cache.",
+          "topic": "Caching and rendering",
+          "tag": "v16.2.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now creates junction points instead of symlinks on Windows.",
+          "topic": "Turbopack",
+          "tag": "v16.2.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "An experimental routing package now resolves adapter routes.",
+          "topic": "Build and deployment",
+          "tag": "v16.2.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Deployment adapters now produce correct outputs when Cache Components is enabled.",
+          "topic": "Build and deployment",
+          "tag": "v16.2.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "A new experimental.strictRouteTypes config enables stricter route type checking.",
+          "topic": "Routing and middleware",
+          "tag": "v16.2.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Default error pages are redesigned with a cleaner, more user-friendly UI.",
+          "topic": "Developer experience",
+          "tag": "v16.2.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Browsers no longer reuse stale RSC responses cached from previous builds.",
+          "topic": "Caching and rendering",
+          "tag": "v16.2.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Strict route types now typecheck App Router page props.",
+          "topic": "Routing and middleware",
+          "tag": "v16.2.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Cache profiles and routes are now type-checked even if the .next directory is excluded.",
+          "topic": "Developer experience",
+          "tag": "v16.2.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Using taint when it is not enabled now produces a compilation error.",
+          "topic": "Developer experience",
+          "tag": "v16.2.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js adds a maximum size limit for postponed body parsing.",
+          "topic": "Security",
+          "tag": "v16.2.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Route-level RSC requests in deployment adapters no longer return invalid HTML.",
+          "topic": "Build and deployment",
+          "sha": "56d75a0b77f2ceda8ea747810275da8e0a9a3d71"
+        }
+      ]
     }
   ]
 }

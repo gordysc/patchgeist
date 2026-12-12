@@ -380,6 +380,63 @@
           "sha": "1fb655c590291f37fff90a0e4201068e506b79cf"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 18,
+      "releases": [
+        "v16.2.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Next.js handles the TypeScript 6 deprecations for baseUrl and moduleResolution.",
+          "topic": "Developer experience",
+          "tag": "v16.2.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "create-next-app skips interactive prompts when CLI flags are provided.",
+          "topic": "Developer experience",
+          "tag": "v16.2.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "next.config.js accepts a new serverFastRefresh option.",
+          "topic": "Developer experience",
+          "tag": "v16.2.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now enables server HMR for app route handlers.",
+          "topic": "Turbopack",
+          "tag": "v16.2.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now excludes metadata routes from server HMR.",
+          "topic": "Turbopack",
+          "tag": "v16.2.2"
+        },
+        {
+          "kind": "New",
+          "text": "A new environment variable salts content-hash filenames.",
+          "topic": "Build and deployment",
+          "sha": "3e0158846e490509c6a26a4536d33777d9778101"
+        },
+        {
+          "kind": "Improved",
+          "text": "The CLI now warns when running under Rosetta 2 on Apple Silicon.",
+          "topic": "Developer experience",
+          "sha": "93dc872d0d6df3552abef6a7b598d79a9566eea2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adapters now support intermediate shells for partial fallbacks.",
+          "topic": "Build and deployment",
+          "sha": "c2914790119fe06835dd555928f4aa3616cdc613"
+        }
+      ]
     }
   ]
 }

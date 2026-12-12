@@ -419,6 +419,42 @@
           "sha": "547f9aaa7806d85a77370e3b31dfecdc027d7804"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 46,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Next.js adds experimental custom webpack support.",
+          "topic": "Build and deployment",
+          "sha": "b12b46b6fa102c061afb9bdd332ae4fcd9a28038"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Cached Navigations no longer miss content in some cases.",
+          "topic": "Caching and rendering",
+          "sha": "ec0abf410c8e8b145f87f37143c403a8d38e613f"
+        },
+        {
+          "kind": "Improved",
+          "text": "The next analyze command is promoted out of its experimental status.",
+          "topic": "Developer experience",
+          "sha": "3950aff8bb9cbb61f748c20a6c13566e99457325"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agentic upgrades now default to a separate worktree.",
+          "topic": "Developer experience",
+          "sha": "ccbd0cb5256ef87708a795abe2acc9d8e45a64d9"
+        },
+        {
+          "kind": "Improved",
+          "text": "The agent upgrade failure message is clearer when the app is missing.",
+          "topic": "Developer experience",
+          "sha": "ae91b476cba9517380c55446935be7455d0179a0"
+        }
+      ]
     }
   ]
 }

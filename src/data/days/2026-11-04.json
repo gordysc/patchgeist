@@ -404,6 +404,48 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The experimental.lockDistDir opt-out option is removed.",
+          "topic": "Build and deployment",
+          "sha": "a47959503adac8080a8b9a35f79617740d97925f"
+        },
+        {
+          "kind": "New",
+          "text": "Request Insights adds filters and pause controls.",
+          "topic": "Developer experience",
+          "sha": "fb72ef7fb1eb960236b60efc73c6a53ca68bff4a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now shows the source-mapped file in issue headers.",
+          "topic": "Turbopack",
+          "sha": "4200ce72e37ae3cc00101f3b59491464176812ce"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Effects are no longer applied when they are not needed because an expression was replaced.",
+          "topic": "Turbopack",
+          "sha": "31c07f2835f33d4d0e031b2f63c558cf0d42578d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Local tracing is now shared across development runtimes.",
+          "topic": "Developer experience",
+          "sha": "794541bf1db2972c7e1c5d7a32f1167e0e529960"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now generates require.context as a synthetic module.",
+          "topic": "Turbopack",
+          "sha": "cc65c414d283e22e587828c94770d9b12522bbb4"
+        }
+      ]
     }
   ]
 }

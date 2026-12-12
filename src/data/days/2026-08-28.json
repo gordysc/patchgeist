@@ -367,6 +367,36 @@
           "sha": "17366b1d1d18c276eaf0a144cce8c4e92f6f4145"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 25,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Next.js codemods now transform .mjs files, such as next.config.mjs.",
+          "topic": "Developer experience",
+          "sha": "6fb98fae8aa66d1c6ca5f529c888232361839599"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Optimistic routing now handles encoded dynamic params correctly.",
+          "topic": "Routing and middleware",
+          "sha": "a41e98e72534f87952990058a0b146bc99ca63ea"
+        },
+        {
+          "kind": "Improved",
+          "text": "The upgrade codemod now honors non-interactive mode in its prompts.",
+          "topic": "Developer experience",
+          "sha": "920a76735ca7c640ff8bd031440fd5e440b8d699"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Intercepted route params are now correct after Proxy rewrites.",
+          "topic": "Routing and middleware",
+          "sha": "4d36801fdbc0b6b97c497c6c1820005477b9aa6d"
+        }
+      ]
     }
   ]
 }

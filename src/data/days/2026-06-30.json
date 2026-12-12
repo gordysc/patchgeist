@@ -326,6 +326,36 @@
           "sha": "13316ff9eac87d01191a6d790e09fc7ec9b8c13b"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 22,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The code frame width used when logging to a file is now larger.",
+          "topic": "Developer experience",
+          "sha": "b429b5b69c5e8778299df2f38606e8576b9bd802"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Turbopack worker threads no longer crash with napi-rs.",
+          "topic": "Turbopack",
+          "sha": "0722c225ca05c3b11c6a706d71dc692e239edf63"
+        },
+        {
+          "kind": "Improved",
+          "text": "The upgrade command now runs non-interactively for agents and CI.",
+          "topic": "Developer experience",
+          "sha": "6ab848610ce3c478c5d4fb22ce8c187a709237f3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Build errors thrown while collecting page data now render a code frame.",
+          "topic": "Build and deployment",
+          "sha": "cfc9349332fd47c8a5786f0a8c8c5ee473b4d22e"
+        }
+      ]
     }
   ]
 }

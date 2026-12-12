@@ -306,6 +306,48 @@
           "sha": "58f03f5fe592471c422c7534ec411071ce477fe8"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 33,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Turbopack adds a rules type config that changes the type of a module.",
+          "topic": "Turbopack",
+          "sha": "99eae38f38549e030247c3f3ec59c09c5aedc5cb"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adapter outputs now inline handler dependencies instead of tracing them.",
+          "topic": "Build and deployment",
+          "sha": "c9dde8c3f71710f68cf342ad0215cef9f2daccd1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A zlib memory leak is fixed by destroying the response when a request is aborted.",
+          "topic": "Server Actions and data",
+          "sha": "abfd99455120c5636238ddebb63636b19011e556"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js updates its bundled React canary.",
+          "topic": "Other updates",
+          "sha": "3422590d0501d30a1483fddd8194eb3ab9675b2c"
+        },
+        {
+          "kind": "Improved",
+          "text": "The lock directory error message is improved.",
+          "topic": "Developer experience",
+          "sha": "af18c32bc81e500f748f18c23e47f7329d5684d9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Params a segment does not access are now omitted from client router cache keys, reducing prefetch requests.",
+          "topic": "Caching and rendering",
+          "sha": "64328fe985ed806be588b7e40dcd32b484b9125e"
+        }
+      ]
     }
   ]
 }

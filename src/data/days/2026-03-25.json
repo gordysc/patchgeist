@@ -411,6 +411,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The devtools instant navs panel can now be dragged.",
+          "topic": "Developer experience",
+          "sha": "60e71ac90c4f150982fda3ca937b1b0e4c9a7b29"
+        },
+        {
+          "kind": "Improved",
+          "text": "create-next-app now skips interactive prompts when CLI flags are provided.",
+          "topic": "Developer experience",
+          "sha": "9a6346302ab564e2d848ed0c1b77e381cd5246af"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now uses base38 instead of base40 hash encoding, which removes tilde and dot characters.",
+          "topic": "Turbopack",
+          "sha": "df88058f5eaee58771385534d10b5f75b8689f7d"
+        }
+      ]
     }
   ]
 }

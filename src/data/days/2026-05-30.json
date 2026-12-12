@@ -237,6 +237,24 @@
           "sha": "753a452940fbdf6ab45da0a925402bff8a356d58"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "next typegen now exits with a non-zero code and a clear message when it fails.",
+          "topic": "Developer experience",
+          "sha": "acb74eb551b72566217d39593e7f7fdb446d13e1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack's analyzer now handles negative numbers as constants.",
+          "topic": "Turbopack",
+          "sha": "1cd2945adb86e43fe5b1851bb5a0c7572c2e15c5"
+        }
+      ]
     }
   ]
 }

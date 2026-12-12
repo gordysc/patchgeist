@@ -254,6 +254,42 @@
           "sha": "53be4e9bef8e1787f474c2b2711ca5ebde9b401a"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 33,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The build tree view now allocates less memory.",
+          "topic": "Build and deployment",
+          "sha": "93a506076a1e025bd5bafd3a16e43732d69a0fd2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Next.js now registers the chunk groups that are chunked.",
+          "topic": "Build and deployment",
+          "sha": "c0c6790fd1d62bc0e14d9ea471e26d4ce781a65d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack garbage collection is now enabled by default on canary.",
+          "topic": "Turbopack",
+          "sha": "bdcfe429d8c80cf54115fbaba56b6a81bbad9395"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Turbopack fixes two garbage collection paths that left half-torn-down dependency edges.",
+          "topic": "Turbopack",
+          "sha": "a8d6f7a04a9ef9579a29d845bcd011ce98523e36"
+        },
+        {
+          "kind": "Improved",
+          "text": "The next/image-optimizer-transform module is now exposed as a public subpath.",
+          "topic": "Images, fonts and metadata",
+          "sha": "5da8ef12bc6b4156dd490e58e3878e06fd7f4472"
+        }
+      ]
     }
   ]
 }

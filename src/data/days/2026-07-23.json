@@ -298,6 +298,30 @@
           "sha": "fad9bb7bf0eac5884b0ad1c4c9533a9ca0f96b96"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The inert experimental.viewTransition flag is removed.",
+          "topic": "Other updates",
+          "sha": "45eb5ae0bc963d2ff6dc9a50bf48f336e80153d0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Edge server source map sources are now rewritten in Rust, and the JavaScript fallback is dropped.",
+          "topic": "Build and deployment",
+          "sha": "2c12e4aff47ab8dd9c3c4e176c702ca4cb97ace4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "next/font/google now bounds the Google Fonts fetch timeout on Turbopack.",
+          "topic": "Images, fonts and metadata",
+          "sha": "aa4f46a540b7c9176c7c2b7ef22421adb4b5688e"
+        }
+      ]
     }
   ]
 }

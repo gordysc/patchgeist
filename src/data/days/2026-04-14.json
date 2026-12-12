@@ -300,6 +300,30 @@
           "sha": "2980d50dc4a355116fc1cc81ed2342a1b16e150f"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack now enables SWC wasm plugins on Windows ARM.",
+          "topic": "Turbopack",
+          "sha": "3bbbb32fa95a5ab623362588b1cc44375d605a08"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack stops background persisting after an unrecoverable failure.",
+          "topic": "Turbopack",
+          "sha": "fff4a4d9bfe4d52ee03ce73f7cd36b9779278c66"
+        },
+        {
+          "kind": "New",
+          "text": "turbopack-trace-server gains a query CLI and an MCP API.",
+          "topic": "Turbopack",
+          "sha": "5ff5ae217b175d1b9f8a61b32685ee6506b59d35"
+        }
+      ]
     }
   ]
 }

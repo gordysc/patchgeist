@@ -263,6 +263,24 @@
           "sha": "1ed249492a100466ec80e3b7b8a3abf391a61fc5"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Turbopack removes the webp feature flag and now always builds with webp enabled.",
+          "topic": "Turbopack",
+          "sha": "5b37052460a925efc1677f3a1c96bc69e709b863"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The server error inspector no longer parses error message lines as stack frames.",
+          "topic": "Developer experience",
+          "sha": "d8bfc3c994670c367e6e31853b78f42e8b7fba85"
+        }
+      ]
     }
   ]
 }

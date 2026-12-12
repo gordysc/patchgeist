@@ -361,6 +361,18 @@
           "sha": "0ccb82fd1f0d9eb109c35cec2a760d48b8e6fa22"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack now ignores fully dynamic alternatives when tracing file paths.",
+          "topic": "Turbopack",
+          "sha": "34bfd9bbd78ed9b7628033d3207819c76d25576c"
+        }
+      ]
     }
   ]
 }

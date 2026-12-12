@@ -327,6 +327,30 @@
           "sha": "4afdad18cc992dd202f59aedcfcb6fac364e3ec4"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The image optimizer now supports request cancellation when using nsio.",
+          "topic": "Images, fonts and metadata",
+          "sha": "3d72eef06885a0453e587e88cc16891a9da06b15"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled docs now ship the error pages.",
+          "topic": "Developer experience",
+          "sha": "5a545a595660afbd1b81e31b74d7a70d9a3825dd"
+        },
+        {
+          "kind": "Improved",
+          "text": "next upgrade now writes handoff files for CI runs.",
+          "topic": "Developer experience",
+          "sha": "6d938ee4077454356a2aafd49e7eb1b257fefb16"
+        }
+      ]
     }
   ]
 }

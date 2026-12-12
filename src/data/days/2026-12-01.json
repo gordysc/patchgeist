@@ -384,6 +384,36 @@
           "sha": "55124cbde87769b5dba4a686f44ab443236cf75a"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 30,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Next.js reuses resolved parent directories when mapping traced files, speeding up output file tracing.",
+          "topic": "Build and deployment",
+          "sha": "45f6dae1844cb5973cd06469bbdf91c60cebcc14"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Bundled docs links now resolve correctly, and a local llms.txt index is included.",
+          "topic": "Developer experience",
+          "sha": "5b9d8af1c96ee68b30e2d0fdb8ec97d9efff2631"
+        },
+        {
+          "kind": "New",
+          "text": "New Request Insights list and get commands let you inspect request diagnostics.",
+          "topic": "Developer experience",
+          "sha": "b21ccf2babd93895829ae67b865011a323bce0b8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack stops idle Node.js pool workers after a timeout.",
+          "topic": "Turbopack",
+          "sha": "c4b7f5e66fbf76d603334db9ec2479787047ed88"
+        }
+      ]
     }
   ]
 }

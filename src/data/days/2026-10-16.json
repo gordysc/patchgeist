@@ -369,6 +369,30 @@
           "sha": "8aed807aa0a25e7737ac0d92b9625c25ccd98ae7"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Server Action request metadata is now passed into App Router rendering.",
+          "topic": "Server Actions and data",
+          "sha": "da8f4e9229ef139f4307d6a3441b32c053fba3ad"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Next.js upgrade CLI now respects release age when pinning its version.",
+          "topic": "Developer experience",
+          "sha": "15e8f35f336718cada887f08960736614a803648"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack's persistent cache now prefetches multi-page data blocks when reading from disk.",
+          "topic": "Turbopack",
+          "sha": "e2e7393c1f8449759aa1ae502b64fd7e946fbf37"
+        }
+      ]
     }
   ]
 }

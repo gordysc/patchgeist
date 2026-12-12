@@ -386,6 +386,51 @@
           "topic": "Layout and graphics"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 24,
+      "releases": [
+        "v16.1.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The response cache no longer corrupts its linked list when an entry is deleted from the LRU.",
+          "topic": "Caching and rendering",
+          "tag": "v16.1.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Relative redirects to the same host now work correctly in Node middleware.",
+          "topic": "Routing and middleware",
+          "tag": "v16.1.3"
+        },
+        {
+          "kind": "New",
+          "text": "Turbopack loader rules can now match on resource queries.",
+          "topic": "Turbopack",
+          "sha": "7e9d7cbd60325bf916af6e0d47c81d2071867386"
+        },
+        {
+          "kind": "Fixed",
+          "text": "next start now reports the correct Ready in time.",
+          "topic": "Developer experience",
+          "sha": "166e0ef37566825a75a03ec4ae4668b13a384253"
+        },
+        {
+          "kind": "New",
+          "text": "Turbopack adds caching to chunking.",
+          "topic": "Turbopack",
+          "sha": "c38e57fd239f140020d4b44e0b1afb29e021db66"
+        },
+        {
+          "kind": "Improved",
+          "text": "Browser errors and warnings are now logged in the terminal during development.",
+          "topic": "Developer experience",
+          "sha": "8cfdcacf376cb8088247ba870004dbd2787078cd"
+        }
+      ]
     }
   ]
 }

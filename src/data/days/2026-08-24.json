@@ -326,6 +326,30 @@
           "sha": "21b4ef650f016cc2ddcfa29c9ad2bd8f2d4e359d"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 30,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The metadata prefetch cache key now accounts for search params.",
+          "topic": "Caching and rendering",
+          "sha": "95b77e827997689d8bac8d2ad937e50b4e9ebd27"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js now writes trace files with buffered synchronous IO.",
+          "topic": "Developer experience",
+          "sha": "8911fe3612382fe97975c6e52a3dc0ad5602728c"
+        },
+        {
+          "kind": "New",
+          "text": "Next.js adds a next/cache-handlers types entrypoint.",
+          "topic": "Caching and rendering",
+          "sha": "c0dfeffa5322f944df4693280158bf5e9c0e54c2"
+        }
+      ]
     }
   ]
 }

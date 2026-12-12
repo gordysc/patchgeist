@@ -603,6 +603,42 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 34,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack separates file tracing from NFT manifest emission and adds a dev flag for it.",
+          "topic": "Turbopack",
+          "sha": "41296a5bfa5edeb45e9ac7f4e48a1b9dc50269e9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Adapter builds now resolve app page entries through a lookup map, which speeds up next build.",
+          "topic": "Build and deployment",
+          "sha": "a3943d4e1fbe8f77dc70a740d4bf3ec32c1e2cc3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack adds opt-in atomic file writes, now used for client reference manifests.",
+          "topic": "Turbopack",
+          "sha": "aba8ca3fb74900e78ba92eaaf4e71da4356debbf"
+        },
+        {
+          "kind": "Improved",
+          "text": "Opting in to the experimental testing API without Cache Components is now rejected.",
+          "topic": "Caching and rendering",
+          "sha": "63fba3ba6a79f9917a07ccff6a4833205bf00b74"
+        },
+        {
+          "kind": "Improved",
+          "text": "CSP nonces are now preserved on static fallback bootstrap scripts.",
+          "topic": "Security",
+          "sha": "44c1ab379c9f2906960818530524f026a46351c4"
+        }
+      ]
     }
   ]
 }

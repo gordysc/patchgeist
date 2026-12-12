@@ -346,6 +346,30 @@
           "sha": "0aa0324f9812acdad88741f89f3b9ba3dfaa14eb"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The TypeScript plugin check now allows the unstable retry API in the Next.js error APIs.",
+          "topic": "Developer experience",
+          "sha": "b58d98408dff54b442eae0e275c719ed5aa321c3"
+        },
+        {
+          "kind": "Improved",
+          "text": "App shells are now rendered in stages during next build.",
+          "topic": "Caching and rendering",
+          "sha": "1e63384321becd0962581dfd7eadcd11fa4da290"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack only ships top-level async support in its runtime when it is needed.",
+          "topic": "Turbopack",
+          "sha": "539efa8cad8608008dd2d55e1a9b2aeaf004b8e0"
+        }
+      ]
     }
   ]
 }

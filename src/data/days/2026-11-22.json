@@ -308,6 +308,24 @@
           "sha": "653473946c125897caf68102e76a696c4d8620ef"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack now recovers from an unreadable persistent cache at startup.",
+          "topic": "Turbopack",
+          "sha": "fa9f9ba4778da54d13eda2a9d2e2cdc9cc6e8203"
+        },
+        {
+          "kind": "Improved",
+          "text": "Go endpoint output is no longer published after its handler is removed.",
+          "topic": "Build and deployment",
+          "sha": "b0e6b20c66c49e09a3a0ef489822d10f738b58ff"
+        }
+      ]
     }
   ]
 }

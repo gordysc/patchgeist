@@ -198,6 +198,30 @@
           "sha": "d3eddcff9e9e5b7ea6a23f1f4733b28f78952306"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Dynamic route params now suspend in the dev instant shell.",
+          "topic": "Developer experience",
+          "sha": "16e5f9e685188751f1f4fb085f6e9e729f409950"
+        },
+        {
+          "kind": "Improved",
+          "text": "next/image no longer uses the deprecated url.parse API.",
+          "topic": "Images, fonts and metadata",
+          "sha": "b909772d00a0e2b446dee3544c5fa338a2963a36"
+        },
+        {
+          "kind": "Improved",
+          "text": "The instant testing API now blocks out-of-band client fetches.",
+          "topic": "Developer experience",
+          "sha": "854fdb034e2e85c630c79669901755a3d66f7935"
+        }
+      ]
     }
   ]
 }

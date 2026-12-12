@@ -325,6 +325,30 @@
           "sha": "dec8d6ebcf81c19666a3c0162a1f92ecd414c4ed"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 20,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Next.js updates its bundled React canary.",
+          "topic": "Other updates",
+          "sha": "8d88235c6de6e152fe3a317ca1fa6b3b0ee87478"
+        },
+        {
+          "kind": "New",
+          "text": "Turbopack adds an indirection layer for better caching during resolving.",
+          "topic": "Turbopack",
+          "sha": "ea81858027f401aefe5adc5b182a7c80f6748657"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack improves its module type error message.",
+          "topic": "Turbopack",
+          "sha": "13c47b3ff46ec4dc323130b7b5beec4b1df9121b"
+        }
+      ]
     }
   ]
 }

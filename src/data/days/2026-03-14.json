@@ -262,6 +262,24 @@
           "sha": "a936d8968f9d63736092a3de60b2b2c403b2ad12"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack analysis is 23% faster after moving import attributes behind a pointer.",
+          "topic": "Turbopack",
+          "sha": "baad064fd1c509fa0c7ff2dfdaec5412ded20766"
+        },
+        {
+          "kind": "Improved",
+          "text": "Partial fallbacks now complete generic shells into more specific shells.",
+          "topic": "Caching and rendering",
+          "sha": "ae3f9f518707b37f5b2eddd7a9006323ee73d143"
+        }
+      ]
     }
   ]
 }

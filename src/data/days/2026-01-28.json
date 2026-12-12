@@ -364,6 +364,51 @@
           "sha": "3ffbf6e6920c49c5992ba48ff89d84e759c0bd27"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 12,
+      "releases": [
+        "v15.5.11"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "A memory leak in the tracing span map is fixed.",
+          "topic": "Developer experience",
+          "tag": "v15.5.11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "LRU cache items now have a minimum size to prevent unbounded growth.",
+          "topic": "Caching and rendering",
+          "tag": "v15.5.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack fixes file tracing for sharp.",
+          "topic": "Turbopack",
+          "tag": "v15.5.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now supports patterns in the exports field of package.json.",
+          "topic": "Turbopack",
+          "tag": "v15.5.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack validates CSS without computing all paths.",
+          "topic": "Turbopack",
+          "tag": "v15.5.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Development builds always include unsafe-eval in the Content-Security-Policy.",
+          "topic": "Security",
+          "sha": "7a44309815f591da89903e504b5953f06b5e8827"
+        }
+      ]
     }
   ]
 }

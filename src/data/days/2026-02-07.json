@@ -223,6 +223,24 @@
           "sha": "fced23053c7bc9ecebb60461e2e894de136d32e3"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Turbopack builds no longer miss non-deferred build items.",
+          "topic": "Turbopack",
+          "sha": "e20f127a1f30d7fb7caadad9101074a355a44fea"
+        },
+        {
+          "kind": "Improved",
+          "text": "Server actions now omit unused arguments.",
+          "topic": "Server Actions and data",
+          "sha": "006c22f1c8f075a3f27d1b633c376f55fc98e05e"
+        }
+      ]
     }
   ]
 }

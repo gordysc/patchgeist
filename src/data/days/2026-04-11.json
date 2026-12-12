@@ -196,6 +196,24 @@
           "sha": "9a24dbf885dec59f0e9610599c678e9ce5ea4181"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Turbopack now resolves PostCSS config from local or project paths.",
+          "topic": "Turbopack",
+          "sha": "74cdcde87e955d33dea5ee6a35d8f47eeb90df43"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The segment explorer file pill is now more accessible.",
+          "topic": "Developer experience",
+          "sha": "8e5a36f6347528d8968da97262f372f908897bac"
+        }
+      ]
     }
   ]
 }

@@ -284,6 +284,30 @@
           "sha": "ace2f200c62d896375aecc791d897821bedc3648"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 20,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "next dev can now wait for Turbopack to shut down fully before exiting.",
+          "topic": "Developer experience",
+          "sha": "975b9cff167de754dea53852e18b36cfbbac0fb2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Tree shaking is improved through Next.js module wrappers.",
+          "topic": "Turbopack",
+          "sha": "3dc93da27e29048d601546ed610c903705f7fd6c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Export usage is now traced through client component proxies.",
+          "topic": "Turbopack",
+          "sha": "e3ababa0d5f831008c0c8951ebdbb5926f0929b2"
+        }
+      ]
     }
   ]
 }

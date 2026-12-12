@@ -371,6 +371,51 @@
           "sha": "23586b2e774c8f1e04196292ad785417d4149a70"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 18,
+      "releases": [
+        "v16.4.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Extensionless Google font URLs now work in both Turbopack and webpack.",
+          "topic": "Images, fonts and metadata",
+          "tag": "v16.4.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "proxy.ts no longer loads the app page runtime.",
+          "topic": "Routing and middleware",
+          "tag": "v16.4.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "OpenTelemetry request traces are now kept together.",
+          "topic": "Developer experience",
+          "tag": "v16.4.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Server bootstrap no longer loads standalone React.",
+          "topic": "Build and deployment",
+          "tag": "v16.4.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bundle analysis is now cached per output file.",
+          "topic": "Developer experience",
+          "sha": "ba182aa1a68185844738ed60529cdf6ff6aac683"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Navigation from global-not-found to app routes now works correctly.",
+          "topic": "App Router",
+          "sha": "4007b6bce59e418080af04aa924bbd5e832808bd"
+        }
+      ]
     }
   ]
 }

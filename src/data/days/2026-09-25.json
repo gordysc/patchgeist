@@ -322,6 +322,42 @@
           "sha": "734de5c513f858b3706b1558347ff9ac1085ab42"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 38,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Server Actions no longer hang after navigating to PPR pages.",
+          "topic": "Server Actions and data",
+          "sha": "6137b367c3c6cc8ea439adab12c992a3db813c01"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundle analyzer now suspends while loading analyzer data.",
+          "topic": "Developer experience",
+          "sha": "2757d5640b046b59ce08c930c854beb49e6f772c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The bundle analyzer treemap is no longer blurry on low-DPI displays.",
+          "topic": "Developer experience",
+          "sha": "36e51187c02bfb6cae70d3d70acbe7d7a6c74e30"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundle analyzer snapshot naming option is renamed.",
+          "topic": "Developer experience",
+          "sha": "a0ed5fa78dd5d8c629682417ea38393143b9f242"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now avoids project-wide traces from package directories.",
+          "topic": "Turbopack",
+          "sha": "08aab14b69b12e4c00e68f4ef7c6390a23d189ea"
+        }
+      ]
     }
   ]
 }

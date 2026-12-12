@@ -372,6 +372,24 @@
           "sha": "78280f762a9c2dab561787b0582978c54bb5f416"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Turbopack now exposes a version for the webpack loader API.",
+          "topic": "Turbopack",
+          "sha": "1574d39ecee06af0b4c613c7ae2f7359f7c813b8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A race during dev route discovery at startup is fixed.",
+          "topic": "Developer experience",
+          "sha": "e953bdaaaa2990168f8dd53a58cfdfa8db65fcd9"
+        }
+      ]
     }
   ]
 }

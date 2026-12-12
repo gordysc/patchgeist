@@ -310,6 +310,30 @@
           "sha": "6b61655598791c0ba4e403da330145a9cbc8aa4d"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 20,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "next build no longer hangs when synchronous IO aborts before the root chunk is flushed.",
+          "topic": "Build and deployment",
+          "sha": "006096cb75c24a5346050237ea85d36af07511ea"
+        },
+        {
+          "kind": "Improved",
+          "text": "Instant validation fix cards now include prompts, and the CLI output groups its bullets.",
+          "topic": "Developer experience",
+          "sha": "83c375edb1e6d3932b21c08cc69e3d7d9cc1f872"
+        },
+        {
+          "kind": "Improved",
+          "text": "Undocumented custom server methods are now deprecated.",
+          "topic": "Build and deployment",
+          "sha": "20ac9ce9cf599fa995583885f185dcf25e63fd6e"
+        }
+      ]
     }
   ]
 }

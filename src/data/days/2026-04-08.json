@@ -425,6 +425,69 @@
           "sha": "6b8320f4b70fd48a40ba42173ec9bc5c46f5b30e"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 35,
+      "releases": [
+        "v16.2.3",
+        "v15.5.15"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Next.js now reports stale ISR revalidation errors through onRequestError.",
+          "topic": "Caching and rendering",
+          "tag": "v16.2.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixes manifest.ts breaking HMR.",
+          "topic": "Developer experience",
+          "tag": "v16.2.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixes a styled-jsx race condition that lost styles during concurrent rendering.",
+          "topic": "Developer experience",
+          "tag": "v16.2.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack gets stability fixes for task cancellation and error handling.",
+          "topic": "Turbopack",
+          "tag": "v16.2.3"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v15.5.15"
+        },
+        {
+          "kind": "New",
+          "text": "Next.js now generates types for root params.",
+          "topic": "Routing and middleware",
+          "sha": "46e2114ea28a39aab4c04c2451aa462af14e62df"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Error messages now link to stable docs paths instead of canary docs.",
+          "topic": "Developer experience",
+          "sha": "108fe00fbdd84f497f3da9fac3855f492fa2c465"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js updates its bundled React canary.",
+          "topic": "Other updates",
+          "sha": "bdf8bea015c05e43b5fdd5564d1b4ad3db23d598"
+        },
+        {
+          "kind": "New",
+          "text": "An experimental unstableIO flag enables a new experimental unstable IO API.",
+          "topic": "Other updates",
+          "sha": "e22dc27d8f61eb4ca9dad762d4e46b1f812fdf86"
+        }
+      ]
     }
   ]
 }

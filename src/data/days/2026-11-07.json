@@ -256,6 +256,18 @@
           "sha": "79620ea1be2de9915ade0157a94a125ea67f3e09"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Cache Components config errors now link to the migration guide.",
+          "topic": "Developer experience",
+          "sha": "a3f4b3b1e38f48e5e0ca9d1350a626f6a714b548"
+        }
+      ]
     }
   ]
 }

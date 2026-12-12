@@ -182,6 +182,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The client now prefetches App Shells.",
+          "topic": "Caching and rendering",
+          "sha": "1eaa37ec842a6be552f5375fc55c83eb737dc80b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The dev server no longer gets stuck in a refresh loop in Firefox on the initial load of streaming pages.",
+          "topic": "Developer experience",
+          "sha": "ff448370b7629b9c99fe14591823d3565816694a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Recovery from notFound calls in the error pathway is improved.",
+          "topic": "App Router",
+          "sha": "0f35dab6e6839af3e4a1fea12a6dad55f35d97fd"
+        }
+      ]
     }
   ]
 }

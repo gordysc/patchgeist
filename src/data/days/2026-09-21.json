@@ -290,6 +290,42 @@
           "sha": "7c0c8e0c4d299d3c2fb26fa297b962e2783fddcb"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The agent feedback review flow is improved.",
+          "topic": "Developer experience",
+          "sha": "7516b200334ba8c2c1ce0b4eef2a6f7934f66c88"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The instant-false codemod now runs on route segment filenames.",
+          "topic": "Developer experience",
+          "sha": "9b16af819dfce876d7e4e95660a9cc85db6e0c09"
+        },
+        {
+          "kind": "Improved",
+          "text": "Revalidation errors are now split by the context they run in.",
+          "topic": "Caching and rendering",
+          "sha": "72858d7178162ff0d51fc54f37a1dbc8d1040a45"
+        },
+        {
+          "kind": "Improved",
+          "text": "Strict route matching is now enabled by default.",
+          "topic": "Routing and middleware",
+          "sha": "26bf404d923ee71764922a060939b26f2fce3a2f"
+        },
+        {
+          "kind": "Improved",
+          "text": "The agent feedback gate now surfaces connection failures.",
+          "topic": "Developer experience",
+          "sha": "e7d9685dadb89f9797b2d0731bf831d4cd916009"
+        }
+      ]
     }
   ]
 }

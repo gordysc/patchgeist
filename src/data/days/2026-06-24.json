@@ -437,6 +437,24 @@
           "sha": "81526af38549605c9656264e012af035d7fd60aa"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 28,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The Navigation Inspector styles now display correctly in dark mode.",
+          "topic": "Developer experience",
+          "sha": "05a8d8e23e2c4fb3cc40da46305aaf145cb760f9"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Navigation Inspector now surfaces an error for blocking routes.",
+          "topic": "Developer experience",
+          "sha": "ff59f108f8f15b11b2dc4ca1ba319373eeed9c1e"
+        }
+      ]
     }
   ]
 }

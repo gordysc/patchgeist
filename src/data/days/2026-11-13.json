@@ -471,6 +471,36 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 34,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Repeated prerenders no longer happen during fallback shell revalidation.",
+          "topic": "Caching and rendering",
+          "sha": "0f04e8d85fe9364c9223d9238650a768573f9ff8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adapters now receive the full-route RSC prerender classification.",
+          "topic": "Build and deployment",
+          "sha": "8935ef751babfb56a774f99e1401e8559dd07072"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js now distinguishes dynamic rendering from required prerendering.",
+          "topic": "Caching and rendering",
+          "sha": "a89183890db3ef43bcde561010932d4202570edf"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now sizes chunk items by their minified code when minifying before chunking.",
+          "topic": "Turbopack",
+          "sha": "72b74724d1f2134938c54ae53f1a8355867fc0f3"
+        }
+      ]
     }
   ]
 }

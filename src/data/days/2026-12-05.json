@@ -518,6 +518,36 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Code frames now treat double slashes as plain text in CSS.",
+          "topic": "Developer experience",
+          "sha": "ac62e169e86a548a974e1a2352f45bb1f3fd1957"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack orders idle worker threads by invested time.",
+          "topic": "Turbopack",
+          "sha": "1f07da49ee78b9edb78d96e717a70ae51a319d4c"
+        },
+        {
+          "kind": "Improved",
+          "text": "create-next-app templates now render in Geist instead of Arial.",
+          "topic": "Images, fonts and metadata",
+          "sha": "f0c7106ad1423ecf3718b128b54bc11b6fc1f401"
+        },
+        {
+          "kind": "Improved",
+          "text": "The MCP server reports config warnings even without a connected browser.",
+          "topic": "Developer experience",
+          "sha": "51b0760161feed544c10b83d4b4400088b159745"
+        }
+      ]
     }
   ]
 }

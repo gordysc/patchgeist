@@ -474,6 +474,75 @@
           "sha": "68f7a0ac26a737b6af044893d97af972f99460bc"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 30,
+      "releases": [
+        "v16.4.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Next.js 16.4.2 backports turbo-tasks snapshot consistency fixes.",
+          "topic": "Turbopack",
+          "tag": "v16.4.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js 16.4.2 backports Pages Router dev module graph chaining for Turbopack.",
+          "topic": "Turbopack",
+          "tag": "v16.4.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js 16.4.2 backports a fix that snaps the code frame window to character boundaries.",
+          "topic": "Developer experience",
+          "tag": "v16.4.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js 16.4.2 fixes two Turbopack garbage collection paths that left half-torn-down dependency edges.",
+          "topic": "Turbopack",
+          "tag": "v16.4.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js 16.4.2 makes Turbopack ignore realpath errors during module resolution, matching Node behavior.",
+          "topic": "Turbopack",
+          "tag": "v16.4.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js 16.4.2 fixes Turbopack lazy dynamic-import chunk-list collisions.",
+          "topic": "Turbopack",
+          "tag": "v16.4.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Extensionless Google font URLs now work in both bundlers.",
+          "topic": "Images, fonts and metadata",
+          "sha": "98a73ead5bf711183e07398983c5c943f86328e7"
+        },
+        {
+          "kind": "Improved",
+          "text": "The dev overlay now hides editor button labels on smaller screens.",
+          "topic": "Developer experience",
+          "sha": "edd8011d30b78ebf71a7d85534fe1ecd14f090fc"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack no longer inherits API route config from parent layouts.",
+          "topic": "Turbopack",
+          "sha": "96f545aec7187747388cb54e0d355ce480ead552"
+        },
+        {
+          "kind": "Improved",
+          "text": "Partial Prefetching gets small optimizations and fixes.",
+          "topic": "Caching and rendering",
+          "sha": "00f25a86e8b3e3adb7ea123dc35a995b443f2f62"
+        }
+      ]
     }
   ]
 }

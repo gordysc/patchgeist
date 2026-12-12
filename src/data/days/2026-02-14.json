@@ -237,6 +237,30 @@
           "sha": "b80512462f659abcfd23456221982efa99329e73"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Hoisted elements no longer break scroll-to-top on page navigations.",
+          "topic": "App Router",
+          "sha": "9662feb629fd9c1d402e558a7783bb12d5300313"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The agents-md codemod now uses require.resolve() to find the installed next version.",
+          "topic": "Developer experience",
+          "sha": "18b18e228aee0d578963bdebf5df805ab426f6e1"
+        },
+        {
+          "kind": "Improved",
+          "text": "The export error message now includes the path count.",
+          "topic": "Developer experience",
+          "sha": "ee76e305cc26fc20035bdaf556273a0246876b14"
+        }
+      ]
     }
   ]
 }

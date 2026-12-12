@@ -346,6 +346,18 @@
           "sha": "4ef3577b3405fdc0b35c4f64a527d5fdab0ea815"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 22,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Turbopack now supports character class ranges in regular expressions.",
+          "topic": "Turbopack",
+          "sha": "9dfbc93848ba8f69c4bd6c340e7d8026c6c86272"
+        }
+      ]
     }
   ]
 }

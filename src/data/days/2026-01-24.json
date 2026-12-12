@@ -204,6 +204,18 @@
           "sha": "474c9fe9a4e0c99b10d6e5cf25b161abd47a4922"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The next-codemod package adds an agents-md command that sets up docs for AI coding agents.",
+          "topic": "Developer experience",
+          "sha": "1e859c06aafad02037e6240855c61c5968c2d7ba"
+        }
+      ]
     }
   ]
 }

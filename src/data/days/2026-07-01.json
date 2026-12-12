@@ -329,6 +329,50 @@
           "sha": "9fa34499e35bfdae975433925b2baa792a5451c9"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 22,
+      "releases": [
+        "v16.2.10",
+        "v15.5.20"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v16.2.10"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v15.5.20"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js updates its bundled React canary.",
+          "topic": "Other updates",
+          "sha": "a25865f151b67204d5f50a7d477a1864d110dc2c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Early OpenTelemetry proxy tracers no longer break Cache Components prerenders.",
+          "topic": "Caching and rendering",
+          "sha": "fa71595a5e0b6703ec31f38fa81f159b5332fae3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The Navigation Inspector now works in Safari.",
+          "topic": "Developer experience",
+          "sha": "d6f4cd33a1bb481d6fe6ae3dcff3fd68369298c5"
+        },
+        {
+          "kind": "Improved",
+          "text": "The upgrade codemod now bumps eslint alongside eslint-config-next.",
+          "topic": "Developer experience",
+          "sha": "8cbc9269a4141b2fadb2f83f99845bfc489cf159"
+        }
+      ]
     }
   ]
 }

@@ -409,6 +409,42 @@
           "topic": "Code review and Git"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 32,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "create-next-app now offers a Cache Components option.",
+          "topic": "Developer experience",
+          "sha": "b882af0899031d8b5a6a5f31df6074e41c37b78b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Next.js no longer drops client references when the concatenated module ID is 0.",
+          "topic": "Turbopack",
+          "sha": "97c6aedf187f8c9f6583dc91a72061d74ed3bd98"
+        },
+        {
+          "kind": "New",
+          "text": "Static export builds now support immutable static assets.",
+          "topic": "Build and deployment",
+          "sha": "80f846c74e1caccfb3c096c99ec4a395de5f910c"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Turbopack dev server now removes more of the .next directory on startup.",
+          "topic": "Turbopack",
+          "sha": "12bf495e0e35f188d4a50eb15e7d1e90df548e81"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The default use cache handler no longer retains request context.",
+          "topic": "Caching and rendering",
+          "sha": "c5b960e2e55ca8d20c36794bfc01cf25898ac0ba"
+        }
+      ]
     }
   ]
 }

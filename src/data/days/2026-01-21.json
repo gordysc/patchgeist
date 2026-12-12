@@ -341,6 +341,30 @@
           "sha": "d6c786165b8e287f42fdd50b59962a88c200866b"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Cache behavior is now preserved for PPR fallback shells that use root params.",
+          "topic": "Caching and rendering",
+          "sha": "c986bcccf166a89861bbaecd69823baf3e8a2b40"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js updates its bundled React canary.",
+          "topic": "Other updates",
+          "sha": "7026785ff128efa2debd1b65f1008f3dc7f62a96"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack reduces memory use by shrinking amortized data structures.",
+          "topic": "Turbopack",
+          "sha": "1bdb2e20052281c614a8bfef08a6ebb66a546129"
+        }
+      ]
     }
   ]
 }

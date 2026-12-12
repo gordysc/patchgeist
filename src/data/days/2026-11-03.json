@@ -333,6 +333,81 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 33,
+      "releases": [
+        "v16.4.5",
+        "v15.5.29"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Next.js fixes cross-tenant information disclosure in use cache when called through the unstable cache API.",
+          "topic": "Security",
+          "tag": "v16.4.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js fixes a cache leak across root param values in nested use cache functions.",
+          "topic": "Security",
+          "tag": "v16.4.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js fixes cache poisoning of shared fallback shells in Cache Components through request-supplied placeholder route params.",
+          "topic": "Security",
+          "tag": "v16.4.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js fixes cross-user cache disclosure and poisoning in use cache with binary arguments.",
+          "topic": "Security",
+          "tag": "v16.4.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js fixes cross-client response injection in self-hosted apps that forward fetched responses.",
+          "topic": "Security",
+          "tag": "v16.4.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js fixes an SVG rejection bypass in image optimization.",
+          "topic": "Security",
+          "tag": "v16.4.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js fixes HttpOnly cookie exposure through an internal response header on Edge runtime routes.",
+          "topic": "Security",
+          "tag": "v16.4.5"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v15.5.29"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next build now uses the cached readlink from nft when collecting build traces.",
+          "topic": "Build and deployment",
+          "sha": "afe476c6730cf62c5f8fd90afba4326db81e1e19"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Forwarded fetch responses no longer keep stale compressed framing.",
+          "topic": "Build and deployment",
+          "sha": "2b952091250a691427581e6416e46a1c188d45f7"
+        },
+        {
+          "kind": "Improved",
+          "text": "next/image no longer falsely detects AVIF and HEIC images.",
+          "topic": "Images, fonts and metadata",
+          "sha": "84f799446cb1037a5be257caaa7eebe370d57bf4"
+        }
+      ]
     }
   ]
 }

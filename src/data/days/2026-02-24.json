@@ -406,6 +406,30 @@
           "topic": "Editing and input"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "create-next-app now recognizes more known folders when checking whether a folder is empty.",
+          "topic": "Developer experience",
+          "sha": "f74bdef4e67ea93c4a692372d5db946befe0c257"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Experimental server HMR in Turbopack now works for the Pages Router.",
+          "topic": "Turbopack",
+          "sha": "affb856d39618e75ce25ac4c16425002df27de6c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Instant validation now checks the blocking head.",
+          "topic": "Caching and rendering",
+          "sha": "c1e485ce8aef778600e75846fc2fb3757c83a319"
+        }
+      ]
     }
   ]
 }

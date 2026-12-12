@@ -336,6 +336,30 @@
           "sha": "46ff52300a6add20173e044949ffb651f4bdda99"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 25,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Next.js adds client-side fixes for errors on fully static routes.",
+          "topic": "Caching and rendering",
+          "sha": "c4608008ea9ffbcacea5e21e33f40481a7a2ef49"
+        },
+        {
+          "kind": "Improved",
+          "text": "A new bundle analyzer agent skill is available.",
+          "topic": "Developer experience",
+          "sha": "83576151e6e0b80e007ef9cb0597cd680561bdf6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Build metadata now records usage of parameter matching.",
+          "topic": "Build and deployment",
+          "sha": "e4801332c582dcffdf234857786d63edaa815d19"
+        }
+      ]
     }
   ]
 }

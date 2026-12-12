@@ -347,6 +347,36 @@
           "sha": "2b2a45c3650ff81b582adfd4222c1edaad5aeb2b"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Turbopack persistence file errors now include more context.",
+          "topic": "Turbopack",
+          "sha": "cd24304296122d8feb1d71dae824ed753d309b69"
+        },
+        {
+          "kind": "Improved",
+          "text": "A superseded Server Components HMR refresh now cancels its server-side work.",
+          "topic": "Developer experience",
+          "sha": "60ddf0966aa2b3179cde4c035e1a62a5737218d5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "next info no longer fails with experimental analyze when graph CSS chunking is used.",
+          "topic": "Developer experience",
+          "sha": "45d8c93fe037a3de50bbe96e4a58dd642099e9d9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Instrumentation now runs for Node.js Middleware without an adapter.",
+          "topic": "Routing and middleware",
+          "sha": "775ee37b5eac55881285b1c272414bc3007764fb"
+        }
+      ]
     }
   ]
 }

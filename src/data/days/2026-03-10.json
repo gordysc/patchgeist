@@ -268,6 +268,18 @@
           "sha": "cf951bae8758e387dcc2b2480ccd971cd6a15972"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "A pnpm preinstall script now fixes a circular dependency when creating the next binary.",
+          "topic": "Build and deployment",
+          "sha": "1eab3361c7c60abd35fef742ee3c89affb3ca013"
+        }
+      ]
     }
   ]
 }

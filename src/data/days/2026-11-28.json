@@ -201,6 +201,30 @@
           "sha": "0bb4dc8ea91fba18d24f2a35728b5d0ccd734a8d"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "next upgrade now shows a * for each character of a pasted secret.",
+          "topic": "Developer experience",
+          "sha": "91488f9db32a19b02e6756a4bcdb34fa487ef52f"
+        },
+        {
+          "kind": "Improved",
+          "text": "turbopackMinifyBeforeChunking is now enabled by default.",
+          "topic": "Turbopack",
+          "sha": "a34a32c64ab138618300c6e7f612a0309c9cc81d"
+        },
+        {
+          "kind": "Improved",
+          "text": "next upgrade --ci now supports a Claude subscription.",
+          "topic": "Developer experience",
+          "sha": "c9b8696e6d33fc57a9d0f5a65ef6bdcf8aa4ae85"
+        }
+      ]
     }
   ]
 }

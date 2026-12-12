@@ -246,6 +246,45 @@
           "sha": "f7ac53b6615dbb282666aeb33e5ba37da53952ee"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 26,
+      "releases": [
+        "v15.5.14"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Next.js image optimization adds an LRU disk cache with a new images.maximumDiskCacheSize option.",
+          "topic": "Images, fonts and metadata",
+          "tag": "v15.5.14"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The Pages Router now restores Content-Length and ETag headers on _next/data JSON responses.",
+          "topic": "Pages Router",
+          "tag": "v15.5.14"
+        },
+        {
+          "kind": "Fixed",
+          "text": "OpenTelemetry spans no longer miss the route when running without base-server.",
+          "topic": "Developer experience",
+          "sha": "c894f5dfb5b3373a281b56a177fd9da09d84f21a"
+        },
+        {
+          "kind": "New",
+          "text": "A new config flag enables node streams support.",
+          "topic": "Other updates",
+          "sha": "c5972721d5b0adb30b58bb37ebe200462ee5c17a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Encoded route params are now handled more completely.",
+          "topic": "Routing and middleware",
+          "sha": "78f73b27069ffe2dc1ddfb2b16013220d2a86569"
+        }
+      ]
     }
   ]
 }

@@ -335,6 +335,30 @@
           "topic": "Editing and input"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 32,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack now reports Google font file fetch failures instead of a generic Module not found error.",
+          "topic": "Images, fonts and metadata",
+          "sha": "fa8dcf34f1629dacc62f1952ee8a66a2439781a5"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundle analyzer agent skill now shows modules inside generated JS and CSS files.",
+          "topic": "Developer experience",
+          "sha": "8eabe35efc859fa2505e8a1068fc03917b78c406"
+        },
+        {
+          "kind": "Improved",
+          "text": "Custom-route metadata is now kept outside the configuration.",
+          "topic": "Routing and middleware",
+          "sha": "0e912cb9010def935bfbd07611c84c733738b733"
+        }
+      ]
     }
   ]
 }

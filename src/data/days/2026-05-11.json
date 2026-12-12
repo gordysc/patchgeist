@@ -240,6 +240,24 @@
           "sha": "cc434529cbce09b416311c0ec9d047cd16c1721c"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack now exposes hashes of source files to adapters.",
+          "topic": "Build and deployment",
+          "sha": "9a48c22c17ed834ec83c2412acf392972280243b"
+        },
+        {
+          "kind": "New",
+          "text": "The Cache disabled indicator now has an info panel explaining its status.",
+          "topic": "Developer experience",
+          "sha": "cd6f40c62ff6dda40e35b3fe003b0624c2dbc34d"
+        }
+      ]
     }
   ]
 }

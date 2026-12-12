@@ -258,6 +258,30 @@
           "sha": "7b821d1752bd9f8d29ef3ca0c4b684d64e1ba4e3"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Turbopack adds an --experimental-server-fast-refresh CLI flag.",
+          "topic": "Turbopack",
+          "sha": "5ea38767d231c741f83cdadfbe317b9d84d9209b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The deployment id header is now set correctly when proxying.",
+          "topic": "Build and deployment",
+          "sha": "522de8c34fbf8070ab4c0deb90b716f0ceb6f8e4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now passes globals to Node.js workers as well.",
+          "topic": "Turbopack",
+          "sha": "a1c12562f0e07c3a1340745e06dd13064971f7c3"
+        }
+      ]
     }
   ]
 }

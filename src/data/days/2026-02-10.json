@@ -277,6 +277,30 @@
           "sha": "2af7bc0e178aadb55145412b2d3e3dcf9eee04d5"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Webpack builds add a second cloned body to the FinalizationRegistry and use the RuntimeStyles component only there.",
+          "topic": "Build and deployment",
+          "sha": "53481e3f74d271608689ae2f0306fa33c05e4ffe"
+        },
+        {
+          "kind": "Improved",
+          "text": "Instant validation now also runs on client navigations.",
+          "topic": "App Router",
+          "sha": "f7dd09fd5fe57c5d853f2f09157b43cdafbe00af"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack adds server HMR infrastructure.",
+          "topic": "Turbopack",
+          "sha": "aac4ebb7ac78900e8676717ebb49f59cbb6f0742"
+        }
+      ]
     }
   ]
 }

@@ -273,6 +273,36 @@
           "sha": "0c1cae825f66d0b1a8540883baf098c5a6df24be"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "after callbacks scheduled after the response has ended now run correctly.",
+          "topic": "Server Actions and data",
+          "sha": "d538cfb740d62099f8035a53220b60b1bd7e72cf"
+        },
+        {
+          "kind": "New",
+          "text": "Next.js now defaults to Turbopack.",
+          "topic": "Turbopack",
+          "sha": "47d4abc1dffafecbc6c919084c9e1346270b21fb"
+        },
+        {
+          "kind": "Improved",
+          "text": "Route segment configs on metadata routes are now enforced under Cache Components.",
+          "topic": "Caching and rendering",
+          "sha": "c845bafd6cd11988ae459f11c1b97bfa4a2dc0c6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Verbose mode now emits more OpenTelemetry spans for the App Router.",
+          "topic": "App Router",
+          "sha": "73c63ae564f05e2b0c64aedebc203bf5a1104b34"
+        }
+      ]
     }
   ]
 }

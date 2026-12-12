@@ -472,6 +472,39 @@
           "sha": "2444fac8664ea2c0a1fa2671449c03e5cccfa939"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 28,
+      "releases": [
+        "v16.3.7"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "A strongly consistent read no longer hangs on a canceled task.",
+          "topic": "Turbopack",
+          "tag": "v16.3.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The bundle analyzer route selector is fixed.",
+          "topic": "Developer experience",
+          "sha": "1bf5bf7627e30ac1224baaa8fdf46417fa6100bb"
+        },
+        {
+          "kind": "Improved",
+          "text": "create-next-app now enables Cache Components by default.",
+          "topic": "Developer experience",
+          "sha": "61fb9359f1f776d39343fa610bea40b565310299"
+        },
+        {
+          "kind": "Improved",
+          "text": "Client loading metrics now include async module evaluation.",
+          "topic": "Developer experience",
+          "sha": "40a919488e772eef2385ede46c5d38e60c2e82aa"
+        }
+      ]
     }
   ]
 }

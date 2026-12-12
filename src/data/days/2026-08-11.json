@@ -326,6 +326,30 @@
           "topic": "Layout and graphics"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Optimistic routing bugs that led to repeated prefetch loops are fixed.",
+          "topic": "App Router",
+          "sha": "5942b37a42abdcbc7e0f28a087cf41d04ecf08c6"
+        },
+        {
+          "kind": "Improved",
+          "text": "import.meta.glob now accepts a module type argument.",
+          "topic": "Turbopack",
+          "sha": "7b848a4e2b021c1a7fd41185f2295027f9e79514"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now retains fewer stale cache versions and uses a TTL.",
+          "topic": "Turbopack",
+          "sha": "ae1e53a11f5379e715096b829178f4df92d35044"
+        }
+      ]
     }
   ]
 }

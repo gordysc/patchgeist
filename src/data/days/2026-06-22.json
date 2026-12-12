@@ -288,6 +288,30 @@
           "sha": "ff81679e63f44591b3c45b8455d265bf0ddf9f73"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new global opt-in enables the runtime stage of Cached Navigations.",
+          "topic": "Caching and rendering",
+          "sha": "e383590aaf1229538e4b645d03ee67727b4df094"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now sorts modules within output files by path, not by ID.",
+          "topic": "Turbopack",
+          "sha": "e169a26fdf3b2c3407bc228c233e7da0d1751fed"
+        },
+        {
+          "kind": "Improved",
+          "text": "Legacy partial prerendering code paths are removed.",
+          "topic": "Caching and rendering",
+          "sha": "e7f4e336c076a0d15ec6118128a368fc3593f58e"
+        }
+      ]
     }
   ]
 }

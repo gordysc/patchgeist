@@ -305,6 +305,30 @@
           "sha": "55f75af470afc55bd486bf0f0a54dcfeb7608f89"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Webpack builds once again emit build-complete traces.",
+          "topic": "Build and deployment",
+          "sha": "93fc35975449b941667a947e7d5d684a8b6da812"
+        },
+        {
+          "kind": "Improved",
+          "text": "Server Function logging is enabled by default again in development.",
+          "topic": "Developer experience",
+          "sha": "286e2431764add1ba9d51f74f215b54b5da76945"
+        },
+        {
+          "kind": "Improved",
+          "text": "Server Function logging skips functions marked with use cache.",
+          "topic": "Developer experience",
+          "sha": "a5f659034626b4af9aae75e09ddb58c05778f684"
+        }
+      ]
     }
   ]
 }

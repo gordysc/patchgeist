@@ -243,6 +243,24 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The image optimizer adds experimental support for the safe image optimization package.",
+          "topic": "Images, fonts and metadata",
+          "sha": "257bb842e2e23819df813e86d9d0c92d6e08e05b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Turbopack now resolves app directory entries in an order that does not depend on the filesystem.",
+          "topic": "Turbopack",
+          "sha": "56c71a2cc458002ae8ccaaedfd128623a49f8047"
+        }
+      ]
     }
   ]
 }

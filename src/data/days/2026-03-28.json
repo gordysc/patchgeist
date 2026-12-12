@@ -153,6 +153,18 @@
           "sha": "7ee19eb038aae9dfd56e490b4e8ec23c6af17e6c"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Next.js updates its bundled React canary.",
+          "topic": "Other updates",
+          "sha": "d8b5ea2d4757250c9f4650034a2eaa733f585040"
+        }
+      ]
     }
   ]
 }

@@ -243,6 +243,30 @@
           "sha": "fbc52c9ecf2d74c43b71e6dba2348b3613c084f0"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Turbopack adds a chunkLoadingGlobal config option.",
+          "topic": "Turbopack",
+          "sha": "defac920cc9b12729c69fd5bb94c908ddded10fd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Standalone builds and adapters now work when the project directory sets type to module.",
+          "topic": "Build and deployment",
+          "sha": "8f132ea9848b52e6717959d9ced4efda44ab430d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Instant Insights now favors reporting real errors over missing-slot failures.",
+          "topic": "Developer experience",
+          "sha": "e83bc9393cfc79a85a891c59559cbb1d8a815875"
+        }
+      ]
     }
   ]
 }

@@ -442,6 +442,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 32,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The ESLint link rule now handles constant and mapped hrefs.",
+          "topic": "Developer experience",
+          "sha": "c5ba5cef4a174883c5842864ada1f6bd6ad13298"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js optimizes its NFT base path mapping.",
+          "topic": "Build and deployment",
+          "sha": "88b556d37126c7f94f1ea9f892c05e001a187fd7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now releases freed memory right after project shutdown.",
+          "topic": "Turbopack",
+          "sha": "ba894dd17dfe6d5c2fb12ad6aa51cf89e596a99f"
+        }
+      ]
     }
   ]
 }

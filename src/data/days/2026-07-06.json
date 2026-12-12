@@ -413,6 +413,36 @@
           "sha": "68dfc1d61f551e2aa49e18f911545d5e4c38544f"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The new fragment scroll handler is now enabled by default.",
+          "topic": "App Router",
+          "sha": "f656c597c63e274baf54519fa99ec1c98d39761a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The dev overlay now leaves enough space between fix cards to clear the floating Copy prompt button.",
+          "topic": "Developer experience",
+          "sha": "0deb53b6130aeb7faede1dd6dd9d269fae1734ea"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack persistence skips the directory fsync on Windows.",
+          "topic": "Turbopack",
+          "sha": "66182eb3bbe2a237ed8296ee53ca2ec302807945"
+        },
+        {
+          "kind": "Improved",
+          "text": "The client now aborts superseded Server Components HMR requests.",
+          "topic": "Developer experience",
+          "sha": "5f577743340ee94e655a35a9b7bb53f57adaccdc"
+        }
+      ]
     }
   ]
 }

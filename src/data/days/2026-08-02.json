@@ -165,6 +165,18 @@
           "sha": "22057b88b091743bc0fd8d592a9264f0a6951403"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack now enables its filesystem cache for builds by default.",
+          "topic": "Turbopack",
+          "sha": "3d4d46f1c9d0ac0d011c9897c4bd919880080339"
+        }
+      ]
     }
   ]
 }

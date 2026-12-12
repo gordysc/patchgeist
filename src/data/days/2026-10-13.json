@@ -416,6 +416,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 25,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The code frame now snaps its visible window to character boundaries.",
+          "topic": "Developer experience",
+          "sha": "b0df1ae0667f3d851dc4de6a0d2d8f4bfdabf7d2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Turbopack no longer produces chunk-list collisions for lazy dynamic imports.",
+          "topic": "Turbopack",
+          "sha": "f15cf85f768e2999b62aa7c048fe06bcc76d24db"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now sizes AVIF images correctly, though it still does not optimize or encode them.",
+          "topic": "Images, fonts and metadata",
+          "sha": "1ef9f599679349652f9db35361b7f4564a9c1854"
+        }
+      ]
     }
   ]
 }

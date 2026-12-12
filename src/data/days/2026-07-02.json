@@ -261,6 +261,42 @@
           "topic": "Agents and automation"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 25,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Turbopack now supports subpath import specifiers that start with a hash and slash.",
+          "topic": "Turbopack",
+          "sha": "2aa1e457ab6025ef5277d4d59d57f477e338c6a8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Navigation is no longer reverted when a Server Action is still in flight.",
+          "topic": "Server Actions and data",
+          "sha": "db4e6231e11f0a3344c8861caecd25d87fdad5f1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A history push followed by a refresh is no longer treated like a replace.",
+          "topic": "App Router",
+          "sha": "ee7f8892ee8b67e39d9ff61b01851af79b753f96"
+        },
+        {
+          "kind": "Improved",
+          "text": "The router now prefetches links nearest the top of the document first.",
+          "topic": "App Router",
+          "sha": "c099530eb7bb756909e215e98a9a21c88a4ce77a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The metadata title is no longer dropped on soft navigation with Cache Components.",
+          "topic": "Images, fonts and metadata",
+          "sha": "27e225f46872130e83e90f9230592c73438fa74a"
+        }
+      ]
     }
   ]
 }

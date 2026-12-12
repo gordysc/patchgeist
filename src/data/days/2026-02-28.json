@@ -199,6 +199,24 @@
           "sha": "d0a2fe848daf2398769fcbb53b11bfb41085db24"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack now restricts server HMR to app pages.",
+          "topic": "Turbopack",
+          "sha": "a0a18a238e11ff80a85108876aa02db42159a97f"
+        },
+        {
+          "kind": "New",
+          "text": "An experimental config option lets Turbopack swap its node backend at runtime.",
+          "topic": "Turbopack",
+          "sha": "c5b2cf1e32ff2668e77f02e739b612f142772ce5"
+        }
+      ]
     }
   ]
 }

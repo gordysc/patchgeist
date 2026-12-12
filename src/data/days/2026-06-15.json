@@ -322,6 +322,36 @@
           "sha": "b35f3836938b04f173a3b55d3d1f22c2f2ed96a8"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Turbopack adds experimental React compiler support.",
+          "topic": "Turbopack",
+          "sha": "77f02f858336c1a049078a6a990ac56315615a70"
+        },
+        {
+          "kind": "Improved",
+          "text": "The agents docs setup now indexes bundled docs instead of downloading them into .next-docs.",
+          "topic": "Developer experience",
+          "sha": "aaea98af3b7a65ffe10f29eb3a1187beb9fed691"
+        },
+        {
+          "kind": "Improved",
+          "text": "Generated agent instructions now tell agents to keep and commit the generated agent-rules block.",
+          "topic": "Developer experience",
+          "sha": "8d2243e7b3bc8946f7e63c73c250e49bd4def780"
+        },
+        {
+          "kind": "Improved",
+          "text": "Submillisecond durations are now formatted as milliseconds.",
+          "topic": "Developer experience",
+          "sha": "61617dfc2dd8144afe5151afa4dfde2c17f26544"
+        }
+      ]
     }
   ]
 }

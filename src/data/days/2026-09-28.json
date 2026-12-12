@@ -307,6 +307,48 @@
           "sha": "b36d57558df05f6f6062e97fe1c668c3b386d2a5"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 29,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Draft Mode now works on unlisted closed routes in adapter deployments.",
+          "topic": "Build and deployment",
+          "sha": "b9adf5510621988a4946e340ba9b6b3d93c78d73"
+        },
+        {
+          "kind": "Improved",
+          "text": "The agent upgrade flow now asks the user to choose a permission.",
+          "topic": "Developer experience",
+          "sha": "543c5ec3b4494b62539e078282d6110785bf6327"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Turbopack no longer desyncs part ids when tree-shaking produces empty chunks.",
+          "topic": "Turbopack",
+          "sha": "1219f499e819ba630ad877c38cb334db736b681c"
+        },
+        {
+          "kind": "New",
+          "text": "create-next-app now includes agent feedback in its defaults.",
+          "topic": "Developer experience",
+          "sha": "ce3fe455dbfafb0ed4160adf0241687c4ea12a02"
+        },
+        {
+          "kind": "Improved",
+          "text": "CLAUDE.md symlinks are removed in favor of AGENTS.md.",
+          "topic": "Developer experience",
+          "sha": "52ee9256ae55ce0efc167cef7803f24f72bf360c"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundle analyzer source table is now virtualized.",
+          "topic": "Developer experience",
+          "sha": "2319b65b715e49c66fc036062e5c49a3a77e07ca"
+        }
+      ]
     }
   ]
 }

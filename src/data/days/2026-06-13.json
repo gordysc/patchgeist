@@ -203,6 +203,18 @@
           "sha": "7cf580c15326c94bd6cf3ee9dc8bd28cc0aeff96"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The streaming dev render no longer flashes a premature Suspense fallback.",
+          "topic": "Developer experience",
+          "sha": "66496a4c5622921809a5e84744c96a325377b841"
+        }
+      ]
     }
   ]
 }

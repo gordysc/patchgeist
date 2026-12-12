@@ -502,6 +502,42 @@
           "sha": "4bc90240e18a16179d41cc3ec49b7bb042e38bc3"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 20,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Next.js shows a better error message when Turbopack cannot be loaded.",
+          "topic": "Turbopack",
+          "sha": "462b116ad3b4977e2336f26e20af3f72139e1391"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Instant validation no longer crashes with search params.",
+          "topic": "App Router",
+          "sha": "f9d5df3b9c5cac5f8e37da57fe83979e07100f1f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A memory leak in dev mode caused by fast-set-immediate is fixed.",
+          "topic": "Developer experience",
+          "sha": "8266e03ac994419e53f42fb9ee0fe6c168b60c0c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Scroll and focus restoration in the layout router is cleaned up.",
+          "topic": "App Router",
+          "sha": "507ab36d43c0e19a36d50b169b07ff7a306ef8b6"
+        },
+        {
+          "kind": "New",
+          "text": "Turbopack now allows sitemap.ts and sitemap/page.tsx to coexist.",
+          "topic": "Turbopack",
+          "sha": "b6cf46a851e75001026592c6c0c14d84d558246f"
+        }
+      ]
     }
   ]
 }

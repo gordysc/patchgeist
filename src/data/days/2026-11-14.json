@@ -233,6 +233,30 @@
           "sha": "ccd3474411a179abac03c1b8310e8c25f7a3b1ae"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack now writes smaller and faster client reference manifests.",
+          "topic": "Turbopack",
+          "sha": "7d19c34ef7ca0cbe125655627c744dd3d1ad5808"
+        },
+        {
+          "kind": "Fixed",
+          "text": "next/image now checks the loading state of the LCP element.",
+          "topic": "Images, fonts and metadata",
+          "sha": "2471a5068f2a312ea1ae84f7f5f65bf2e2331206"
+        },
+        {
+          "kind": "Improved",
+          "text": "next dev now generates managed agent instructions and respects opt-outs.",
+          "topic": "Developer experience",
+          "sha": "8478b345b4348f31768d0b43006201cd5b4e9299"
+        }
+      ]
     }
   ]
 }

@@ -325,6 +325,30 @@
           "sha": "e7d5c0a9ef6ef2101a4fda4eb1fc4a87fd6cfeb7"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Next.js now evaluates next.config export functions inside a try catch, so config errors are handled.",
+          "topic": "Developer experience",
+          "sha": "0114ea245c0df33fbf42bec74add063a717ae926"
+        },
+        {
+          "kind": "Improved",
+          "text": "The instant error overlay now distinguishes errors that happen during navigation.",
+          "topic": "Developer experience",
+          "sha": "15d2272c8ccdd34bef15ab2a46eccd27d1574691"
+        },
+        {
+          "kind": "Improved",
+          "text": "The adapter modifyConfig hook now receives the project directory.",
+          "topic": "Build and deployment",
+          "sha": "f46db1c4a68e9785999380ff226838c5a43de10b"
+        }
+      ]
     }
   ]
 }

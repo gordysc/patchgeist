@@ -374,6 +374,42 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 32,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack now respects disabled static images in transform rules.",
+          "topic": "Turbopack",
+          "sha": "3266b88b4e3a9e30daaa5020beb1aa25e4e61554"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Static Go route rewrites now work in adapter deployments.",
+          "topic": "Routing and middleware",
+          "sha": "d2fe7545ba72587473b9809c6485dfaedd9aa240"
+        },
+        {
+          "kind": "Improved",
+          "text": "Direct route.go responses are now compressed the same way Node compresses them.",
+          "topic": "Build and deployment",
+          "sha": "2d316fa3f30e22b883c4fffd282352b0628fb671"
+        },
+        {
+          "kind": "Improved",
+          "text": "Dynamic and catch-all route.go requests are now sent directly.",
+          "topic": "Routing and middleware",
+          "sha": "5f3076cc2b02a2672daad33d2e6d422b0fd266f2"
+        },
+        {
+          "kind": "Improved",
+          "text": "The server sync IO fix cards and messages are now clearer.",
+          "topic": "Developer experience",
+          "sha": "805b7535093276f4cad41cc7fceddf3d08d45821"
+        }
+      ]
     }
   ]
 }

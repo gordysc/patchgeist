@@ -322,6 +322,30 @@
           "sha": "3821b7471ebe1eb3a5c52aa0d63bf2ddbfb01e87"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 22,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Constant inlining in shorthand properties is fixed.",
+          "topic": "Turbopack",
+          "sha": "69d11874f656f29505932a1b27b7b127c616501e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now forwards usage information across re-exports.",
+          "topic": "Turbopack",
+          "sha": "4bb6fc4b90e96c4d114ecaaf69bc1a56bd7261bb"
+        },
+        {
+          "kind": "Improved",
+          "text": "Params that can never be prerendered are no longer cached in self-hosted shells.",
+          "topic": "Caching and rendering",
+          "sha": "6866b9442c7dbaecfe5ede3b1e9c49fa778513f3"
+        }
+      ]
     }
   ]
 }

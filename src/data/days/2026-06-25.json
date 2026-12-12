@@ -447,6 +447,18 @@
           "topic": "Layout and graphics"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Dev now replicates production prefetch shells for instant navigations.",
+          "topic": "Caching and rendering",
+          "sha": "1d8e8381fd2c084cd2360492f44a7bcebfa41923"
+        }
+      ]
     }
   ]
 }

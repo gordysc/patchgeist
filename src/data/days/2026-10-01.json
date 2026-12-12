@@ -1078,6 +1078,36 @@
           "sha": "0c13396a6ba9f45e6bfb89bd17ca77101f2cca09"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 25,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Next.js adds new unstable APIs for matching route parameters.",
+          "topic": "Routing and middleware",
+          "sha": "d5d747e9005cd273245b015644400b73f16f067b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The unstable ensureStatic API no longer has stale usages left in Next.js.",
+          "topic": "Caching and rendering",
+          "sha": "4f392ad7d9dc622516aea11345f8cbb8206529f8"
+        },
+        {
+          "kind": "New",
+          "text": "The agent upgrade flow now lets you skip the React and ESLint upgrades.",
+          "topic": "Developer experience",
+          "sha": "a3526b8e9a4e0a7f4b81f43f085e11cb902849a2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now enables export name mangling by default for production builds.",
+          "topic": "Turbopack",
+          "sha": "e4ceb1397d5fe604ab6a5afcda92a59a4a1dfd2d"
+        }
+      ]
     }
   ]
 }

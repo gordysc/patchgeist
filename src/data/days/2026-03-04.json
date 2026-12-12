@@ -363,6 +363,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 30,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Turbopack can now resolve TypeScript files in the Tailwind config.",
+          "topic": "Turbopack",
+          "sha": "5b17dfeb802f5229ff1755a73b5735aa172f663f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adapters get a new flag for partial fallbacks.",
+          "topic": "Build and deployment",
+          "sha": "1c9577e3de3346554a73b26bf751c0e525d34567"
+        },
+        {
+          "kind": "Improved",
+          "text": "Cached navigations now cache the static stage of partially static initial HTML.",
+          "topic": "Caching and rendering",
+          "sha": "5a18a71bba11f5c7f3a8778ecfeaa81a22fd2b7f"
+        }
+      ]
     }
   ]
 }

@@ -354,6 +354,30 @@
           "sha": "defee2995b6cde0e775c4e28e15cd4da181e25af"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Server Components no longer swallow strings that are thrown.",
+          "topic": "Developer experience",
+          "sha": "b9ca95c62dd882eb3c0e5fc0be9b20bf0b198fb1"
+        },
+        {
+          "kind": "Improved",
+          "text": "The dev server detects rapid repeated restarts and deleted .next directories.",
+          "topic": "Developer experience",
+          "sha": "535ac3cfa0de3701c0d61d5ffbf5fc52fb5ba569"
+        },
+        {
+          "kind": "Improved",
+          "text": "The SWC plugin WASM engine now uses wasmtime instead of wasmer.",
+          "topic": "Build and deployment",
+          "sha": "a24462d9e5244f78679383e6aa41e107dd9520ac"
+        }
+      ]
     }
   ]
 }

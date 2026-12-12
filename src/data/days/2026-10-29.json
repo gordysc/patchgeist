@@ -618,6 +618,36 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "next build now lazily loads page-data helpers, reducing startup work.",
+          "topic": "Build and deployment",
+          "sha": "a2536e654a1a940af6a4c4d220f259c29827c4f7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Route handlers and deduped fetches no longer hang or crash on 204 responses.",
+          "topic": "Server Actions and data",
+          "sha": "3478b30f5819837f7bb97ef10cfebf48cf094467"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now canonicalizes async loader availability, improving performance.",
+          "topic": "Turbopack",
+          "sha": "ebcc2840285c40315b5b7ac72b508b876b38d20b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The adapter API now preserves revalidation for metadata prerenders.",
+          "topic": "Build and deployment",
+          "sha": "12469cdb56c17b89f93c3968e2644277fa3c7f45"
+        }
+      ]
     }
   ]
 }

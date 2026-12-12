@@ -395,6 +395,24 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Next.js adds statically analyzed Go route and proxy configuration.",
+          "topic": "Routing and middleware",
+          "sha": "5b4dd059cf1bcb92c89f504398ae71b40d2269b7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack docs now describe chunking defaults as minified sizes.",
+          "topic": "Turbopack",
+          "sha": "7225f6786c09b75a375b15c3d26fb9afc970e86e"
+        }
+      ]
     }
   ]
 }

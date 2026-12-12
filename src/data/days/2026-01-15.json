@@ -321,6 +321,30 @@
           "sha": "256722639d16cd65d5c813b5c083e9bb5063e0ad"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Turbopack adds support for disabling tsconfig lookup.",
+          "topic": "Turbopack",
+          "sha": "3933d47b5e6bd20b41f1de54d608318be944789e"
+        },
+        {
+          "kind": "Improved",
+          "text": "A dev validation error caused by server action bound arguments is fixed.",
+          "topic": "Server Actions and data",
+          "sha": "bd90b6c581532788f8f1492d03a2587f8e17fa88"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now runs tasks with priority based on their distance to a leaf.",
+          "topic": "Turbopack",
+          "sha": "125b7d89f497e04770cdb4abb11d7e3734b60afc"
+        }
+      ]
     }
   ]
 }

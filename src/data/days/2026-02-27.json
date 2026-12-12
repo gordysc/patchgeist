@@ -297,6 +297,30 @@
           "sha": "6f54d591c3116ee7f8ce9321ddeca286810cc142"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 22,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "next dev and next build now accept Node.js experimental inspector flags.",
+          "topic": "Developer experience",
+          "sha": "e027b6c2d660da969890c13a98c0784f931de1d6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Instant validation now lets you provide user feedback for blocking route errors.",
+          "topic": "Developer experience",
+          "sha": "c0a661eef0b2d0fff52fc8ddb07f634e4b5c4287"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Middleware now works correctly with adapters.",
+          "topic": "Build and deployment",
+          "sha": "8430d3711962588d07a03e2808eeb3cb7d40893a"
+        }
+      ]
     }
   ]
 }

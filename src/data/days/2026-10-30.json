@@ -401,6 +401,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 29,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack now drops the ASTs of tree-shaken modules.",
+          "topic": "Turbopack",
+          "sha": "6198e2a7a64dd6321a7d713e29ab33a68910b914"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Turbopack no longer panics on transient chunk group indices.",
+          "topic": "Turbopack",
+          "sha": "84112add6093585add91bfa157960e7db453908c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now adds the Pages client entry only when Pages routes exist.",
+          "topic": "Turbopack",
+          "sha": "889deb0aea7f4e0a18e3f49ae9683ea7f791ffca"
+        }
+      ]
     }
   ]
 }

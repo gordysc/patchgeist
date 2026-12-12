@@ -390,6 +390,36 @@
           "sha": "f715000a2fa80589c330f271f80683b156ae658b"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new experimental useExperimentalReact option opts into React's experimental channel.",
+          "topic": "Other updates",
+          "sha": "71b70e01b89ad9105de4816c7a814e55340edb57"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The adapter API fixes remaining OpenTelemetry issues.",
+          "topic": "Build and deployment",
+          "sha": "40296fe53f40ffe6a0e2184879bd5e294d271ce4"
+        },
+        {
+          "kind": "Improved",
+          "text": "The warning shown for file tracing problems now has clearer wording.",
+          "topic": "Developer experience",
+          "sha": "fc05e6cbacae3c0c60347a2f71b89df3880c2aca"
+        },
+        {
+          "kind": "Improved",
+          "text": "The dev overlay polishes the error header layout and the instant fix card chip.",
+          "topic": "Developer experience",
+          "sha": "c10f08333ea3c2148663bdcb763d77ae17c90435"
+        }
+      ]
     }
   ]
 }

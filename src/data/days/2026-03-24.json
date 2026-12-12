@@ -302,6 +302,24 @@
           "sha": "04f63328d604b3422910e44dd148d5515cac0e19"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new next internal post-build command compacts the Turbopack database after a build.",
+          "topic": "Turbopack",
+          "sha": "43f9017719b9983f1d4a37c0e67d3100c12b7f67"
+        },
+        {
+          "kind": "Fixed",
+          "text": "TypeScript 6 no longer reports the baseUrl deprecation for extended tsconfig files.",
+          "topic": "Developer experience",
+          "sha": "2e92c31f1a168e2d76cca15d2922e2501ff066aa"
+        }
+      ]
     }
   ]
 }

@@ -378,6 +378,36 @@
           "topic": "Layout and graphics"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 22,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new cache-handler-redis-turbo example shows Cache Components with Redis.",
+          "topic": "Caching and rendering",
+          "sha": "f173bcc884363481c44f6bae75ff87596cb7659c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Dev code frames now stay sized to the terminal after a resize.",
+          "topic": "Developer experience",
+          "sha": "0ae800ac09ab4dbfa2dac1f5c33ccfca62d400a1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The agents-md codemod now makes the docs root relative to the output file.",
+          "topic": "Developer experience",
+          "sha": "8a63e04fc253e9582f8187b861342f72fc26b0dd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Root params detection now works on Windows.",
+          "topic": "Routing and middleware",
+          "sha": "5ce27fa7f887a67365487775ceddbff8c0432824"
+        }
+      ]
     }
   ]
 }

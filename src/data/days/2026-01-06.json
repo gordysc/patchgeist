@@ -219,6 +219,36 @@
           "sha": "8add20b77f05c269b4a87b01a2a23a9194d8bc35"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new images.maximumResponseBody config option limits the size of remote image responses.",
+          "topic": "Images, fonts and metadata",
+          "sha": "00e92280d212f0056f63e8ff30617b48d41f1c7c"
+        },
+        {
+          "kind": "New",
+          "text": "Importing React taint APIs without enabling experimental.taint now fails at compile time instead of at runtime.",
+          "topic": "Developer experience",
+          "sha": "b1ce6042be0c6b2d1da4b31ad7d56192c64c695c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Strict route types now typecheck Pages Router routes when there is no App Router.",
+          "topic": "Routing and middleware",
+          "sha": "b983ce479c04c67e1dcc199580186da5a522e50a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Strict route types now validate page and route modules using the satisfies operator.",
+          "topic": "Routing and middleware",
+          "sha": "502a3d1f9648a276fce797c2940895129cb35ea7"
+        }
+      ]
     }
   ]
 }

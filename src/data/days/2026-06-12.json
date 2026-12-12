@@ -404,6 +404,36 @@
           "sha": "fa96d9ad8881e0258074a4c659d9ec0d1d7e71eb"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The client app shell now allows root params.",
+          "topic": "App Router",
+          "sha": "643e34a59183f90ae9d2db9a64673781316ce786"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now drops data while serializing in next build.",
+          "topic": "Turbopack",
+          "sha": "658d3786e73b189817e6e872ef124349ebe6e8c7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The this value is now correct in setTimeout and setInterval callbacks in the edge sandbox.",
+          "topic": "Build and deployment",
+          "sha": "660026d50b77ccc9b119abf94894cd1cd4ff7fbf"
+        },
+        {
+          "kind": "Improved",
+          "text": "Caches with a low stale time are now excluded from static prerenders.",
+          "topic": "Caching and rendering",
+          "sha": "d0562082e9a24db6a0d421d41a625889a1a56ef1"
+        }
+      ]
     }
   ]
 }

@@ -159,6 +159,18 @@
           "topic": "Android"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "revalidateTag with a profile no longer invalidates the client cache.",
+          "topic": "Caching and rendering",
+          "sha": "fa56f2c1fa02fcaeca08358725a9565a7a5997ac"
+        }
+      ]
     }
   ]
 }

@@ -341,6 +341,42 @@
           "sha": "7fc95265e16ed5e58a130ecbffa9b2c736ac5ee5"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new global config option enables Partial Prefetching.",
+          "topic": "Routing and middleware",
+          "sha": "f5af284527d86fc1542f802bbf56fe3875fafd33"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now content-hashes the polyfill sourcemap file.",
+          "topic": "Turbopack",
+          "sha": "ff865573baa9ee68ace81998606f475b138b6be6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The dev overlay issues and insight menu and tab overlay are tidied up.",
+          "topic": "Developer experience",
+          "sha": "0a074bda442386ef737d7528896dc1069c68cad2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now enables cache eviction by default.",
+          "topic": "Turbopack",
+          "sha": "7041635b106c28ed71cfe0858c2cb46c26820963"
+        },
+        {
+          "kind": "Improved",
+          "text": "Partial Prefetching now defaults to prefetching the app shell only.",
+          "topic": "Routing and middleware",
+          "sha": "16b44a85bebc3b8ade938e8e4b9dbd05ab1ab1ff"
+        }
+      ]
     }
   ]
 }

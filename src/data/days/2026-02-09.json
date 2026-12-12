@@ -350,6 +350,24 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "create-next-app now places font variables on the html element.",
+          "topic": "Developer experience",
+          "sha": "35a46b157834b5620a509712a5431d5be32cb46f"
+        },
+        {
+          "kind": "Improved",
+          "text": "The browser avoids using prefetch streams that are never closed.",
+          "topic": "App Router",
+          "sha": "839fe54b77d15a802269dea2133501c16aac08be"
+        }
+      ]
     }
   ]
 }

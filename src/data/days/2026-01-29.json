@@ -316,6 +316,42 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 32,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "GPTBot is now recognized as a known bot.",
+          "topic": "Other updates",
+          "sha": "3d0e30ef122583a449b0682447e9126b9dfa6034"
+        },
+        {
+          "kind": "Improved",
+          "text": "pages/404.js is kept so it can be dynamically rendered.",
+          "topic": "Pages Router",
+          "sha": "0e457e95a96089eea85159635d7b75838699dd87"
+        },
+        {
+          "kind": "Fixed",
+          "text": "CSRF origin matching is now case-insensitive.",
+          "topic": "Security",
+          "sha": "d67d0e53ed9c32ad17f3e5ad26102d5f2b70f6d5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fully static pages now emit and serve static RSC payloads, restoring fast navigations with Cache Components.",
+          "topic": "Caching and rendering",
+          "sha": "b0ebf2a822dd82283d2122323c3d51682dbcb13b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Prerender manifest routes are now sorted.",
+          "topic": "Build and deployment",
+          "sha": "cf07866e9984afaa13b9b86251f53e25e72507e7"
+        }
+      ]
     }
   ]
 }

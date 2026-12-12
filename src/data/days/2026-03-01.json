@@ -119,6 +119,30 @@
           "sha": "c3969a7b741822614652b9c965918dbab12608e9"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The modifyConfig adapter hook now receives the Next.js version.",
+          "topic": "Build and deployment",
+          "sha": "4d2ac245965095ae2f67aeab224bd3dc29573524"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Instant navigation now handles cookies correctly on fresh page loads.",
+          "topic": "Caching and rendering",
+          "sha": "a362fd27aad385e40f3eed283816e3578de40f74"
+        },
+        {
+          "kind": "Improved",
+          "text": "The dev overlay no longer blocks while copying error details.",
+          "topic": "Developer experience",
+          "sha": "1cc745782db7119f92f90daf2c79c470f2f561e8"
+        }
+      ]
     }
   ]
 }

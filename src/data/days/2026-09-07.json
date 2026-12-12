@@ -333,6 +333,18 @@
           "topic": "Code review and Git"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack no longer hangs on a strongly consistent read of a canceled task.",
+          "topic": "Turbopack",
+          "sha": "549476b05be8d0c58375d54a48611dc8cf479c27"
+        }
+      ]
     }
   ]
 }

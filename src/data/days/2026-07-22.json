@@ -288,6 +288,30 @@
           "sha": "c188565812a9b414ddf02f3c7d89e84f1ba53f7d"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Cached pages that use generateStaticParams no longer miss the cache in the App Shell.",
+          "topic": "Caching and rendering",
+          "sha": "63f14c6c90c4dae819966e180491eb9b0af16792"
+        },
+        {
+          "kind": "New",
+          "text": "The dev server now sends a dedicated HMR message when static params change, which no longer invalidates every use cache entry.",
+          "topic": "Caching and rendering",
+          "sha": "a07e947a273f553b51959454c05c9413f3726931"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now handles deployment skew protection correctly for component chunks.",
+          "topic": "Turbopack",
+          "sha": "5b9d43b55094bebc22b6321df24d61a43c86676b"
+        }
+      ]
     }
   ]
 }

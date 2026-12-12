@@ -486,6 +486,36 @@
           "sha": "91a7d1b4983e4794ba07eea4e5b5b91a1f1da0fd"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Next.js supports more prefetch configuration options.",
+          "topic": "Routing and middleware",
+          "sha": "a7d15733919f38bc6fe2aa8164955fbbf509c980"
+        },
+        {
+          "kind": "Improved",
+          "text": "The prefetch option is removed from the instant config.",
+          "topic": "Routing and middleware",
+          "sha": "1931877c29570715ebf4ff33629a81b32723a8ad"
+        },
+        {
+          "kind": "Improved",
+          "text": "The blocking route dev overlay and build errors have a new design.",
+          "topic": "Developer experience",
+          "sha": "e9bc6190bde91de29bb4c597a909b22d07f7c42f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Static metadata handling is simplified for better performance.",
+          "topic": "Images, fonts and metadata",
+          "sha": "7873aeaa51cb445bc345986941934c295c63e6f1"
+        }
+      ]
     }
   ]
 }

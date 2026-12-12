@@ -360,6 +360,36 @@
           "sha": "61dbfe07ca093f7cff47124045fc8849a0afe968"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Cached navigations now support rewinding vary params.",
+          "topic": "Caching and rendering",
+          "sha": "b0b4a50148fe85d445767fb8b33c2e67518b2c77"
+        },
+        {
+          "kind": "Improved",
+          "text": "Server-originated errors forwarded from the browser are no longer logged a second time.",
+          "topic": "Developer experience",
+          "sha": "60e4f3061f5e2abe68f0013b88e42fd43862f91f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The router now handles prefetches for non-RSC responses correctly.",
+          "topic": "Routing and middleware",
+          "sha": "f2ddd134e70fd66e411d829b45d4de581f1b66be"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js now logs the partialPrefetching setting during startup.",
+          "topic": "Developer experience",
+          "sha": "d11f61b14c0a91fb81fd69dba478e865ab5572ee"
+        }
+      ]
     }
   ]
 }

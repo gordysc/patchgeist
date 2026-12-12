@@ -310,6 +310,51 @@
           "sha": "4874f18c54d4cf4f6858bc425cdd2a534897ad04"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 20,
+      "releases": [
+        "v16.1.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "A crash when processing mdx files with multibyte characters is fixed.",
+          "topic": "Developer experience",
+          "tag": "v16.1.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack upgrades mimalloc and now enables it on musl-based Linux.",
+          "topic": "Turbopack",
+          "tag": "v16.1.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A significant performance issue on musl-based Linux distributions such as Alpine in Docker is fixed.",
+          "topic": "Build and deployment",
+          "tag": "v16.1.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Route handler manifests no longer inherit unrelated client components.",
+          "topic": "Build and deployment",
+          "sha": "a93c03b1426fed2fca8d87e88e031857221ed1f2"
+        },
+        {
+          "kind": "Improved",
+          "text": "create-next-app no longer errors with an out-of-the-box Netlify config.",
+          "topic": "Developer experience",
+          "sha": "b8161d9e4cb5072f86098218455a197544cbe585"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Turbopack fixes a bad performance edge case in production chunking.",
+          "topic": "Turbopack",
+          "sha": "dfe3f140d72216daccb330354d57ec6f220c8f1f"
+        }
+      ]
     }
   ]
 }

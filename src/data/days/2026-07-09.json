@@ -379,6 +379,18 @@
           "sha": "387f27d3b36d9206e0c079ea5e6fdf5c9f564f43"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "next dev and the upgrade codemod now refresh outdated agent-rules blocks.",
+          "topic": "Developer experience",
+          "sha": "86ff18a4be98bc3fd461fb7eb655c969acf5e0c1"
+        }
+      ]
     }
   ]
 }

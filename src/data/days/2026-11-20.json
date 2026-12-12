@@ -515,6 +515,24 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack now takes next/dynamic loader availability from chunking for the loadable manifest.",
+          "topic": "Turbopack",
+          "sha": "68d5df30f52d5d99f52d1fa211a0b4b5c775d328"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The node environment variable is now evaluated correctly through default process imports.",
+          "topic": "Build and deployment",
+          "sha": "e1c43bb817655d520e8a2b42fc1040bf7d6b3322"
+        }
+      ]
     }
   ]
 }

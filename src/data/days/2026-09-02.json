@@ -339,6 +339,30 @@
           "topic": "Code review and Git"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Next.js updates its bundled React canary.",
+          "topic": "Other updates",
+          "sha": "ec847d821698a6973c9459c8060281ad4d6f09cd"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack builds no longer run in a separate worker thread.",
+          "topic": "Turbopack",
+          "sha": "bcfa15d0ed595084763651d673c2097da7e7a26b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now compresses its persistent cache per family, which reduces the cache size.",
+          "topic": "Turbopack",
+          "sha": "5a0f57d9b91757614a910072d85f0b08740101a7"
+        }
+      ]
     }
   ]
 }

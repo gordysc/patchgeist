@@ -360,6 +360,36 @@
           "sha": "fd2950b691ea371cf00b678f49f0b746d57d7950"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 33,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Per-segment prefetching now works for initial loads with Cache Components.",
+          "topic": "Caching and rendering",
+          "sha": "2ba73b7a30686740cc6d4143c20fb39020e10494"
+        },
+        {
+          "kind": "New",
+          "text": "Turbopack traces now include webpack loader names.",
+          "topic": "Turbopack",
+          "sha": "34647db294e26df3385b3f01ae7a23343a98228f"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can now call reset from a global-error component.",
+          "topic": "App Router",
+          "sha": "10725f8499d1e5dbd824931cd94da3f4c0509b7b"
+        },
+        {
+          "kind": "New",
+          "text": "Error boundaries in error.js now get an unstable retry function.",
+          "topic": "App Router",
+          "sha": "9d13b676e8a3f8f8f8ecc35df7e2ea94ab95bbd3"
+        }
+      ]
     }
   ]
 }

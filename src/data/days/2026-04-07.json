@@ -198,6 +198,24 @@
           "sha": "a96fa87ee438837c805070fc1c49f288cf5997d0"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 28,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Next.js now checks the Node version before allowing workerThreads.",
+          "topic": "Build and deployment",
+          "sha": "3d21b792134b73875ad7b5e40fb31329769b2f11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack optimizes file syncing for its persistent cache.",
+          "topic": "Turbopack",
+          "sha": "b8b72ae500c1488aeb6d82590fdfc0c0298053af"
+        }
+      ]
     }
   ]
 }

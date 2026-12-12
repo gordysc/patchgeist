@@ -321,6 +321,24 @@
           "sha": "2fe8b0146139e6b9aaaee3117d214e8af4ff27a4"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Turbopack now uses posix paths for client URL manifest entries on Windows.",
+          "topic": "Turbopack",
+          "sha": "b645f4ce7d56fbe23eb9e703289d1bfdd6bd37ed"
+        },
+        {
+          "kind": "Improved",
+          "text": "The @next/playwright package is now published to npm with canary releases.",
+          "topic": "Developer experience",
+          "sha": "c300a63cc9e0b9eeea6632f0b2150114de8c5d23"
+        }
+      ]
     }
   ]
 }

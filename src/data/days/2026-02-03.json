@@ -356,6 +356,30 @@
           "sha": "63303aaa65b747dd2566e0f097b7332712769bef"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Next.js adds experimental handling for deferred entries.",
+          "topic": "Build and deployment",
+          "sha": "6d05b8373b5355401f9c4b970c14d0d59e01c385"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The agents-md codemod now works on Windows.",
+          "topic": "Developer experience",
+          "sha": "b08049ccf54ecd95033d89f82b1261e4142a2dbc"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js updates its bundled React canary.",
+          "topic": "Other updates",
+          "sha": "2f2a71d6f53d4d18cc81eac6fa25c7e160555bc9"
+        }
+      ]
     }
   ]
 }

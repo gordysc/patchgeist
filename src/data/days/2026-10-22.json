@@ -337,6 +337,36 @@
           "topic": "Agents and automation"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 31,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Bot user-agent matching is now capped at 1KB.",
+          "topic": "Security",
+          "sha": "7499b034531f3e0067ff7069cc88df2351c8adf0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Turbopack now evaluates pure constructor callees correctly.",
+          "topic": "Turbopack",
+          "sha": "10cdcda5a88d20634f7bf1e80edbc9e2ed675a99"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Turbopack now creates webpack build dependency cells in the correct order.",
+          "topic": "Turbopack",
+          "sha": "7657545d157a04c3b21112f08e4675a4ebffeb5a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack webpack loaders gain more parity with webpack for build dependencies.",
+          "topic": "Turbopack",
+          "sha": "443a9e7abf105be7b9e4bfe77200aebb2d46645f"
+        }
+      ]
     }
   ]
 }

@@ -509,6 +509,24 @@
           "sha": "5cbac0b132c3331f00b31ce911d1346f05abc457"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 34,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Turbopack webpack loaders now work when the source file exists in an additional root.",
+          "topic": "Turbopack",
+          "sha": "73469204074e801e8cb8e1e508d4c4f7a6bfa4c6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now speeds up and shares reverse postorder ranks.",
+          "topic": "Turbopack",
+          "sha": "536581c0041b8171dffc5e7567c2f066553214ee"
+        }
+      ]
     }
   ]
 }

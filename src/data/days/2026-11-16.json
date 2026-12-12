@@ -361,6 +361,42 @@
           "sha": "29a7030a29f8f4dcc0cd70e97715d19b5c6fe923"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Next.js adds experimental support for a native Go proxy.",
+          "topic": "Build and deployment",
+          "sha": "0a520df5f6d33909d7f8dcfae380d7fbfb436b42"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now opens persistent cache SST files eagerly in the background.",
+          "topic": "Turbopack",
+          "sha": "eb23ea7b824c70ca032696035e888b6f1dc6b86c"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Node.js proxy adapter output no longer includes the required-server-files manifest.",
+          "topic": "Build and deployment",
+          "sha": "210f777a2ea39795c8f91679562ab59975b7e917"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack no longer reads files that are excluded from output file traces.",
+          "topic": "Turbopack",
+          "sha": "b92d05002fbae7c0d8a73b16579ab23e70b58ab7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Detecting root convention files now tolerates dangling symlinks.",
+          "topic": "Developer experience",
+          "sha": "67c021252d40256a0d13f89ef8965c74e1ab3edb"
+        }
+      ]
     }
   ]
 }

@@ -405,6 +405,18 @@
           "sha": "6d93540a2aa48bf81ab37e47cfa1c7f475a6ea41"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Next.js now explains missing default exports in metadata image routes.",
+          "topic": "Images, fonts and metadata",
+          "sha": "fd00e804dee64f1c8c32fe6bf5db688a5a965fdb"
+        }
+      ]
     }
   ]
 }

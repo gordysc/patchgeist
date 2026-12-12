@@ -95,6 +95,18 @@
           "sha": "cc05d1cf585cc40edbb953d7674a672dd706f2ad"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new experimental flag, serverComponentsHmrCancellation, is available for Server Components hot reloading.",
+          "topic": "Developer experience",
+          "sha": "422c93ef86397f514ab7e2027e7ae642a41ad1bf"
+        }
+      ]
     }
   ]
 }

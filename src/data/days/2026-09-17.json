@@ -492,6 +492,42 @@
           "topic": "Layout and graphics"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 22,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Turbopack adds config options for tuning its garbage collection.",
+          "topic": "Turbopack",
+          "sha": "bf13ab8ac8553120dd0bdf14e98bd1b085fc2a81"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Metadata now propagates correctly for deduplicated nested caches.",
+          "topic": "Caching and rendering",
+          "sha": "d0df62e8265c07d4c1c40f0e39edd65e41a0545c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now tracks the build dependency files of webpack loaders.",
+          "topic": "Turbopack",
+          "sha": "7c366e61bea829d6384e49dfeb65030b36654df7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agent guidance now nudges toward adopting future defaults.",
+          "topic": "Developer experience",
+          "sha": "3cf1f7418ff9e3ce0f54b4c3212964e421933237"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agent guidance now nudges toward upgrading security-vulnerable Next.js versions.",
+          "topic": "Security",
+          "sha": "9bb13254ae53dbc227e12f1fd321b94032f60dda"
+        }
+      ]
     }
   ]
 }

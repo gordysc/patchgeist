@@ -354,6 +354,24 @@
           "sha": "20a4529124c7398735310f683dc20a74885055fb"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Client-side parsing of route params no longer double-encodes parts of the URL pathname.",
+          "topic": "Routing and middleware",
+          "sha": "47bcfa0956679c2a5fea0b941b76bb2d69878d9c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Back navigation between Next.js pages in dev mode no longer triggers an unwanted reload or error.",
+          "topic": "Developer experience",
+          "sha": "c8c9fc6a91ab9b4b9b9fe6abcfa2b831ccb40c12"
+        }
+      ]
     }
   ]
 }

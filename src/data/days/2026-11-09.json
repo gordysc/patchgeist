@@ -400,6 +400,39 @@
           "sha": "17d8004bc02746d3ab32aa21eb454f5d0d1a31d4"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 19,
+      "releases": [
+        "v16.4.6"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Route handler responses are now compressed automatically if not already compressed.",
+          "topic": "Build and deployment",
+          "tag": "v16.4.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack fixes garbage collection issues in dev.",
+          "topic": "Turbopack",
+          "tag": "v16.4.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Parallel route params are now resolved from the URL when predicting routes.",
+          "topic": "Routing and middleware",
+          "sha": "cb4cc5b123ff918e2ab89a6a2c865b0b2d930f40"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prerenders can no longer change the foreground response status.",
+          "topic": "Caching and rendering",
+          "sha": "c63bd7a49d577afcea8a934dc80e7dc33be8822e"
+        }
+      ]
     }
   ]
 }

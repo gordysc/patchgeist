@@ -411,6 +411,93 @@
           "sha": "4592a842b4c6455b3ab9f5afe20377719daf6537"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 24,
+      "releases": [
+        "v16.3.8",
+        "v15.5.27"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Server-side request forgery in Image Optimization is fixed.",
+          "topic": "Security",
+          "tag": "v16.3.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Information disclosure in metadata image routes via a dynamicParams bypass is fixed.",
+          "topic": "Security",
+          "tag": "v16.3.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Cache poisoning of SSG and ISR pages in self-hosted apps is fixed.",
+          "topic": "Security",
+          "tag": "v16.3.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Cache poisoning in SSG and ISR rendering no longer allows cross-user content substitution or persistent denial of service.",
+          "topic": "Security",
+          "tag": "v16.3.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A pending use cache fill no longer leaks Draft Mode content into regular responses or persisted pages.",
+          "topic": "Security",
+          "tag": "v16.3.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Nested use cache functions no longer leak cached data across root param values.",
+          "topic": "Security",
+          "tag": "v16.3.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Information disclosure through the development server's Model Context Protocol endpoint is fixed.",
+          "topic": "Security",
+          "tag": "v16.3.8"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v15.5.27"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The agentUpgrade option no longer accepts true.",
+          "topic": "Developer experience",
+          "sha": "df0228d4ff9fdcf1d0728f89ceb25660ffc3a9ec"
+        },
+        {
+          "kind": "Fixed",
+          "text": "next/image now pins DNS resolution when fetching external images.",
+          "topic": "Security",
+          "sha": "86861b2de661e935159545af96e631897b83d25c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Metadata files are now excluded from route handler type validation.",
+          "topic": "Routing and middleware",
+          "sha": "7297fe2aafa43db1fb102fc8e1d78e442cf42ed9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next data paths are now matched case-sensitively.",
+          "topic": "Routing and middleware",
+          "sha": "445ccb37b14c1368a82db3495a04f4824ffa3dd2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Image qualities are no longer mutated during validation.",
+          "topic": "Images, fonts and metadata",
+          "sha": "a5cf7ef1ddb27752a3063cd3ab8373caee02f6fc"
+        }
+      ]
     }
   ]
 }

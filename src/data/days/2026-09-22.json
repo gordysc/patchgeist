@@ -421,6 +421,62 @@
           "sha": "1c6030f386784708eeb2a3576748beead9209f87"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 30,
+      "releases": [
+        "v16.3.6",
+        "v15.5.26"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v16.3.6"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v15.5.26"
+        },
+        {
+          "kind": "New",
+          "text": "Turbopack now supports false values in the resolveAlias config.",
+          "topic": "Turbopack",
+          "sha": "95c5e39062e48c1b19d50e1236cfe63be0351025"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack optimizes CSS graph cycle removal.",
+          "topic": "Turbopack",
+          "sha": "86d3d61e8654fe1f12be98a43169eb11876ee293"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prefetching no longer loops when a predicted route redirects.",
+          "topic": "Routing and middleware",
+          "sha": "fdcb7386b339a5169ceb93dc13bbf640fdc2c4b5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The dev overlay header layout now works correctly on small screens.",
+          "topic": "Developer experience",
+          "sha": "a18b9a58ec70a6f92c8e0121e9f34771dd88d950"
+        },
+        {
+          "kind": "Improved",
+          "text": "next/og hardens its SVG serialization.",
+          "topic": "Images, fonts and metadata",
+          "sha": "51603630d7d127227ca7af74d76dffd02ab9abef"
+        },
+        {
+          "kind": "Improved",
+          "text": "Managed agent instructions now use AGENTS.md.",
+          "topic": "Developer experience",
+          "sha": "43f54d52f8092499d2e9b57e93651129cce5f0d3"
+        }
+      ]
     }
   ]
 }

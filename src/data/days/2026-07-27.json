@@ -304,6 +304,42 @@
           "sha": "cfff68071af6055a3e3bb4d447c43fe9d00509bf"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Instant Insights request timing is now recorded as a separate item in Request Insights.",
+          "topic": "Developer experience",
+          "sha": "31b78bbed91c538e6cf196faad0a37afdfae7e70"
+        },
+        {
+          "kind": "New",
+          "text": "Static segment prefetch responses now include a shell offset.",
+          "topic": "Caching and rendering",
+          "sha": "af9a3928168cb37b9cee9b2102a55fe90e3363fd"
+        },
+        {
+          "kind": "Improved",
+          "text": "The client now blocks a prefetch task until it receives a sufficient response.",
+          "topic": "Caching and rendering",
+          "sha": "bdbbb1e8876a6c8376ebdd40cafdd25a99fd8195"
+        },
+        {
+          "kind": "Improved",
+          "text": "Request Insights now uses a safe clock for its bookkeeping.",
+          "topic": "Developer experience",
+          "sha": "a619237b1c1356618f287289213031e0a95dd2a1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Byte-budgeted LRU caches now count key length toward their size.",
+          "topic": "Caching and rendering",
+          "sha": "8cd4a50f09acb3ba75c251cc8f6c153d1a8a763a"
+        }
+      ]
     }
   ]
 }

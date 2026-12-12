@@ -244,6 +244,30 @@
           "sha": "66457ac1dbe3f6fb682b4166b48a007b00df6a01"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new experimental.swcEnvOptions option configures SWC preset-env.",
+          "topic": "Build and deployment",
+          "sha": "2bf38b01154ab1b3b0de0e4a5094f4cffb6c20d2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now uses zero copy qfilter deserialization.",
+          "topic": "Turbopack",
+          "sha": "3d3405a1be8f7288df58fb2ed72feeb48b14229d"
+        },
+        {
+          "kind": "Improved",
+          "text": "The next dev server now restarts if the .next directory is deleted.",
+          "topic": "Developer experience",
+          "sha": "35f26a2fac583b84baee785d680e4acf0a217b34"
+        }
+      ]
     }
   ]
 }

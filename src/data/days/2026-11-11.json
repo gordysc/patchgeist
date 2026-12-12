@@ -455,6 +455,36 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Turbopack build caches are now portable, and location-dependent tasks are fixed.",
+          "topic": "Turbopack",
+          "sha": "bd04a62bb7f46a76a65dbc9d5c10f8ba113aeeca"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Metadata route selection now works with the debug-build-paths flag.",
+          "topic": "Developer experience",
+          "sha": "d8c05e6005630b1fc497fe4499700dbbd4630c39"
+        },
+        {
+          "kind": "Improved",
+          "text": "Route handlers that await immediates are now prerendered.",
+          "topic": "Caching and rendering",
+          "sha": "0eda7207b868b6aef91322516ad3e5a54822be6f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Next.js updates its bundled React canary.",
+          "topic": "Other updates",
+          "sha": "19a4c9097e316e773761242839e2f3e43fb7a772"
+        }
+      ]
     }
   ]
 }

@@ -523,6 +523,42 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 32,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Native bindings now enable LSE atomics on Linux arm64.",
+          "topic": "Build and deployment",
+          "sha": "342b47672d2967c3c64bef9a4b09935de5ae8633"
+        },
+        {
+          "kind": "Improved",
+          "text": "Switchyard no longer guesses a Content-Type after 103 Early Hints.",
+          "topic": "Build and deployment",
+          "sha": "694211e5c580c7314e5d70c3e170187fa6dd1b0a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Switchyard now runs Go code on at most 4 threads.",
+          "topic": "Build and deployment",
+          "sha": "04aeaa0280bfaf433c6a459ae6baedb4c81ba5cd"
+        },
+        {
+          "kind": "Improved",
+          "text": "Node crypto prerender errors now link to the crypto error page.",
+          "topic": "Developer experience",
+          "sha": "63afeee02c29793744c819671c82bbb32b1ffebb"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now diffs server HMR pulls against a Rust-owned loaded-module set.",
+          "topic": "Turbopack",
+          "sha": "7497d3d0280be31ce28cc4d9c0f8046bfc9ae390"
+        }
+      ]
     }
   ]
 }

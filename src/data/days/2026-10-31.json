@@ -298,6 +298,18 @@
           "sha": "0f53962bd2cdb2f6f2c5553c002e2e3615acd446"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Turbopack now resolves per-module data once during module graph construction.",
+          "topic": "Turbopack",
+          "sha": "a64724dc6a3aede02f9f0bf2217746e8ec537347"
+        }
+      ]
     }
   ]
 }

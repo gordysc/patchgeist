@@ -260,6 +260,30 @@
           "sha": "942dc28825d84c29bc4f7a18e43c5cb848b0d419"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The prerender worker can be inspected again with the Node inspector.",
+          "topic": "Developer experience",
+          "sha": "b8c2854dafaeeccaa2d179740101eaf80c866983"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prefetching with prefetch={true} and cachedNavigations no longer leaks params across routes.",
+          "topic": "Caching and rendering",
+          "sha": "085311e3b629f43ebb84b50b726a2a304fb94a23"
+        },
+        {
+          "kind": "Improved",
+          "text": "OpenTelemetry verbose mode spans now honor an incoming traceparent.",
+          "topic": "Other updates",
+          "sha": "a722ae9f8f4de7146889089bb0ef808db96f63cc"
+        }
+      ]
     }
   ]
 }

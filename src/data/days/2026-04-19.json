@@ -134,6 +134,18 @@
           "sha": "b07688dc2ef015bca8753205fc93a1d7c9fae74b"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new ESLint rule, no-location-assign-relative-destination, is available.",
+          "topic": "Developer experience",
+          "sha": "241ac2d62bb9d6ae86b02efd8750a0dac600e979"
+        }
+      ]
     }
   ]
 }

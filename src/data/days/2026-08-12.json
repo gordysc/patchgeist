@@ -362,6 +362,30 @@
           "sha": "33ca9580c96385457b0b833ca61d14bcc1267b40"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 26,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Next.js adds the mtime fallback back.",
+          "topic": "Other updates",
+          "sha": "52a3410d8b1ebaf2ae5ccab3fa3ee28bfc79b8bd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Debug build paths now support Pages Router entries.",
+          "topic": "Build and deployment",
+          "sha": "cb36e1d5946eb3bf6473b535e9537a54f257ba27"
+        },
+        {
+          "kind": "New",
+          "text": "Literal exports are now allowed in use cache files.",
+          "topic": "Caching and rendering",
+          "sha": "c0c64a0ab154853f4c792fb7b22a81d1b04ce073"
+        }
+      ]
     }
   ]
 }

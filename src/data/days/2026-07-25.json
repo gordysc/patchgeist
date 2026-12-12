@@ -192,6 +192,56 @@
           "sha": "6850fa56841afc8b1178fe16b6e61ffdfc854ab2"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 19,
+      "releases": [
+        "v16.2.12",
+        "v15.5.22"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v16.2.12"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v15.5.22"
+        },
+        {
+          "kind": "Improved",
+          "text": "Dev validation now runs in process when using Webpack, so source frames resolve correctly.",
+          "topic": "Developer experience",
+          "sha": "e1fbb1800fcaaba6c6c8b08d2a8f9d4f0387d10a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The sandbox now releases one-shot timeout ids after they run.",
+          "topic": "Other updates",
+          "sha": "d2ee326a0b46e7c2f11f47ed7c45f3b8430d7346"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The dev overlay now symbolicates frames correctly for project paths that need percent-encoding.",
+          "topic": "Developer experience",
+          "sha": "b51ca60fd42029e4ae1fa0c6939c7ef1e7137c84"
+        },
+        {
+          "kind": "Improved",
+          "text": "The dev validation worker now reads chunk source maps from disk.",
+          "topic": "Developer experience",
+          "sha": "4bfd5c7170802e2192b46dc584757481476fd00f"
+        },
+        {
+          "kind": "Improved",
+          "text": "The source map lookup now retries with a plain path.",
+          "topic": "Developer experience",
+          "sha": "c1617dedc87e44c7e3e0816672fd17dd3f605ce2"
+        }
+      ]
     }
   ]
 }

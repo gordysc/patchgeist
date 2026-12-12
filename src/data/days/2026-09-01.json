@@ -411,6 +411,18 @@
           "sha": "80c5ce687ba4ba4df405bcd7d3c3730ce2e7350b"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The use cache wrapper no longer includes special handling for the Edge runtime.",
+          "topic": "Caching and rendering",
+          "sha": "9c626ac94b8bcd8195e4f4d789824f90e0c95fe5"
+        }
+      ]
     }
   ]
 }

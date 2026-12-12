@@ -366,6 +366,24 @@
           "sha": "6960391407ae5880f210aff20993caebcdfbcc64"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Turbopack now handles export * as X from the same module in scope-hoisted modules.",
+          "topic": "Turbopack",
+          "sha": "dab281a3abd0f18efa47a0d47d18d0aa4a6d5de3"
+        },
+        {
+          "kind": "Improved",
+          "text": "next build now applies sourcemaps by default during prerender.",
+          "topic": "Build and deployment",
+          "sha": "59c73aecc9b26fdde5d6cd525ccc433123e7f55a"
+        }
+      ]
     }
   ]
 }

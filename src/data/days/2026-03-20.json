@@ -299,6 +299,51 @@
           "sha": "70d1c586ce828135f13f9ff9d6cce842a13f8b4c"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 22,
+      "releases": [
+        "v16.2.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Deployment adapter outputs are now correct for dynamic metadata routes.",
+          "topic": "Images, fonts and metadata",
+          "tag": "v16.2.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server Actions now work in standalone mode with cacheComponents.",
+          "topic": "Server Actions and data",
+          "tag": "v16.2.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Layout segment optimization now moves app-page imports to the server-utility transition.",
+          "topic": "App Router",
+          "tag": "v16.2.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now lazily requires metadata and handles top-level await.",
+          "topic": "Turbopack",
+          "tag": "v16.2.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now respects eval true in worker thread constructors.",
+          "topic": "Turbopack",
+          "tag": "v16.2.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Turbopack now fixes the webpack loader runner layer.",
+          "topic": "Turbopack",
+          "sha": "cbf12d18457cbe62cbb8f57f4e485110b6630e42"
+        }
+      ]
     }
   ]
 }

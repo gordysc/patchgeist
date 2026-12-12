@@ -392,6 +392,50 @@
           "sha": "3184d55536d77753e64c766861faeeba8f93485d"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 14,
+      "releases": [
+        "v15.5.12"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v15.5.12"
+        },
+        {
+          "kind": "New",
+          "text": "A new experimental flag exposes the testing API in production builds.",
+          "topic": "Developer experience",
+          "sha": "12f8545000b5234d6561ef3b65fb9caa888c7362"
+        },
+        {
+          "kind": "Improved",
+          "text": "Forwarded errors now include the owner stack when it is available.",
+          "topic": "Developer experience",
+          "sha": "99c8038e3309863f385ed983fd72081c813c1941"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Signal-based exit codes now prevent the inspector from blocking process exit.",
+          "topic": "Developer experience",
+          "sha": "178a4c719f193e1f3a4c4131e2862909fadb9716"
+        },
+        {
+          "kind": "New",
+          "text": "Next.js adds an Instant Navigation Testing API.",
+          "topic": "App Router",
+          "sha": "5fbb9aa954c45ed0811201e9e727f14a8affa627"
+        },
+        {
+          "kind": "Improved",
+          "text": "The unstable prefetch option is renamed to unstable instant.",
+          "topic": "App Router",
+          "sha": "812996cc60f2753905c3b1e9a1e15c0c8d71b5bc"
+        }
+      ]
     }
   ]
 }

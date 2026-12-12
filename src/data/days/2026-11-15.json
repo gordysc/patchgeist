@@ -254,6 +254,18 @@
           "sha": "979a0240e9d6f85634d7a5b2ddbd8b0aeef64399"
         }
       ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "next typegen and next build now remove stale .next/dev/types.",
+          "topic": "Developer experience",
+          "sha": "60f1fa8269884c6c217c6564a0b7ff71058dd871"
+        }
+      ]
     }
   ]
 }
