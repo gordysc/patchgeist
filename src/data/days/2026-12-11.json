@@ -382,7 +382,16 @@
           "text": "Rust apps can connect to Azure and Amazon Bedrock.",
           "topic": "Rust integrations",
           "sha": "5e182e053d58bbaf020ec73af63bce84acbf90c0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The terminal helper package @opencode/pty 0.6.1 uses protocol version 9.",
+          "topic": "Terminal",
+          "tag": "process-daemon-v0.6.1"
         }
+      ],
+      "releases": [
+        "process-daemon-v0.6.1"
       ]
     },
     {
@@ -454,7 +463,55 @@
           "text": "Temporary threads can use a fixed set of dynamically supplied tools.",
           "topic": "Tools",
           "sha": "92553c756226a4cbf733ea8ae4d6b4804acabb98"
+        },
+        {
+          "kind": "Improved",
+          "text": "GPT-6.3 Astra is the default in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI.",
+          "topic": "Models",
+          "tag": "rust-v0.177.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Bedrock and Vertex AI hide unsupported persistent reasoning options.",
+          "topic": "Models",
+          "tag": "rust-v0.177.3"
+        },
+        {
+          "kind": "New",
+          "text": "The release links to a comparison of the code changes without listing individual features.",
+          "topic": "Release notes",
+          "tag": "rust-v0.177.1"
+        },
+        {
+          "kind": "New",
+          "text": "The release links to a comparison of the code changes without listing individual features.",
+          "topic": "Release notes",
+          "tag": "rust-v0.176.1"
+        },
+        {
+          "kind": "New",
+          "text": "Search installed ChatGPT plugins in Cloud and mention them with autocomplete.",
+          "topic": "Plugins",
+          "tag": "rust-v0.177.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Switch between conversations and tasks without losing live output or editor state.",
+          "topic": "Workspace",
+          "tag": "rust-v0.177.0"
+        },
+        {
+          "kind": "New",
+          "text": "Vim mode understands counts such as 3w and 2dd.",
+          "topic": "Editing and input",
+          "tag": "rust-v0.177.0"
         }
+      ],
+      "releases": [
+        "rust-v0.177.3",
+        "rust-v0.177.1",
+        "rust-v0.176.1",
+        "rust-v0.177.0"
       ]
     },
     {
@@ -644,7 +701,28 @@
           "text": "Local MCP servers defined in configuration files run on the machine where the agents work.",
           "topic": "MCP settings",
           "sha": "69e0169be443601ffb5eee5036b644b4a7d610b6"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Extensions that register tools late must declare a pending namespace. The codemode tool no longer reports which tools a script names.",
+          "topic": "Extensions",
+          "tag": "v1.10.0"
+        },
+        {
+          "kind": "New",
+          "text": "OpenAI and Codex connections now offer GPT-6.3 Astra.",
+          "topic": "Models",
+          "tag": "v1.10.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Long transcripts redraw faster by reusing unchanged rows.",
+          "topic": "Performance",
+          "tag": "v1.10.0"
         }
+      ],
+      "releases": [
+        "v1.10.0"
       ]
     },
     {
@@ -782,7 +860,22 @@
           "text": "Old workspace facts are no longer attributed to you as direct quotes.",
           "topic": "Plugins and memory",
           "sha": "889d493a9fd04fb9b2941e9000be077ef7f5c896"
+        },
+        {
+          "kind": "New",
+          "text": "Search old conversations for commands, failures and file activity.",
+          "topic": "Search",
+          "tag": "v2026.12.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Interrupted chats can recover after a restart when session data is temporarily unavailable.",
+          "topic": "Sessions",
+          "tag": "v2026.12.9"
         }
+      ],
+      "releases": [
+        "v2026.12.9"
       ]
     }
   ]

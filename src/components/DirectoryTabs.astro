@@ -1,14 +1,15 @@
 ---
 import { base } from '../feed';
-import { Building, FolderGit2 } from '@lucide/astro';
+import { Building, FolderGit2, Bookmark, Star } from '@lucide/astro';
 interface Props {
   orgs?: boolean;
+  lists?: boolean;
 }
-const { orgs } = Astro.props;
+const { orgs, lists } = Astro.props;
 ---
 
 <nav class="filters tabs" aria-label="Browse by">
-  <a href={base + 'projects/'} aria-current={!orgs ? 'page' : undefined}>
+  <a href={base + 'projects/'} aria-current={!orgs && !lists ? 'page' : undefined}>
     <FolderGit2 size={17} />
     Projects
   </a>
@@ -16,4 +17,30 @@ const { orgs } = Astro.props;
     <Building size={17} />
     Organizations
   </a>
+  <a href={base + 'watchlists/'} aria-current={lists ? 'page' : undefined}>
+    <Bookmark size={17} />
+    Watchlists
+  </a>
+  <a class="my-feed" href={base + '?view=following'} aria-label="Following" title="Following">
+    <Star size={16} />
+    <span>Following</span>
+  </a>
 </nav>
+<style>
+  .my-feed {
+    margin-left: auto;
+    color: var(--accent);
+  }
+  @media (max-width: 640px) {
+    .tabs a.my-feed {
+      flex: 0 0 34px;
+      padding: 0;
+    }
+    .tabs a.my-feed svg {
+      display: block;
+    }
+    .my-feed span {
+      display: none;
+    }
+  }
+</style>

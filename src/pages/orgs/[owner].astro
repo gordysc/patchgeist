@@ -1,7 +1,10 @@
 ---
-import { organizations } from '../../feed';
+import { organizations, repoPath } from '../../feed';
 import Layout from '../../components/Layout.astro';
 import Feed from '../../components/Feed.astro';
+import Follow from '../../components/Follow';
+import Logo from '../../components/Logo.astro';
+import { orgRSS } from '../../subscriptions';
 export function getStaticPaths() {
   return Object.keys(organizations).map((owner) => ({ params: { owner } }));
 }
@@ -13,6 +16,18 @@ const { owner } = Astro.params;
   title={owner + ' updates — Patchgeist'}
   subtitle="Updates across tracked projects."
   section="Projects"
+  feedPath={orgRSS(owner)}
 >
+  <div class="wrap profile">
+    <div class="members">
+      {organizations[owner]!.map((p) => (
+        <a href={repoPath(p.repo)}>
+          <Logo project={p} />
+          {p.name}
+        </a>
+      ))}
+    </div>
+    <Follow client:load target={'@' + owner} name={'@' + owner} />
+  </div>
   <Feed owner={owner} />
 </Layout>

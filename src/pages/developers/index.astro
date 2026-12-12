@@ -1,0 +1,215 @@
+---
+import { ArrowUpRight, Copy } from '@lucide/astro';
+import Layout from '../../components/Layout.astro';
+import Badge from '../../components/Badge.astro';
+import Logo from '../../components/Logo.astro';
+import { base, projects, latest, repoPath } from '../../feed';
+import { labels } from '../../tags';
+const api = base + 'api/v1/';
+const example = new URL(api + 'latest.json', Astro.site).href;
+const endpoints = [
+  ['index', 'Dates, available archive months and links to each resource.'],
+  ['projects', 'Tracked repositories, logo URLs and RSS subscriptions.'],
+  ['latest', 'The latest complete archive day.'],
+  ['days/' + latest, 'One UTC day. Use a YYYY-MM-DD date from the index.'],
+  ['months/' + latest.slice(0, 7), 'A compact month with source hashes and tags for offline search.'],
+  [
+    'projects/' + projects[0].repo.toLowerCase(),
+    'One project’s history. Replace the owner and repository as needed.',
+  ],
+  ['breaking', 'Compatibility notices across all projects.'],
+  ['digests/daily', 'The Daily Brief archive, newest first.'],
+  ['digests/weekly', 'The latest seven days and dated Friday editions.'],
+];
+const code = `const response = await fetch('${example}');
+if (!response.ok) throw new Error(response.statusText);
+const { date, entries } = await response.json();
+
+for (const { repo, highlights } of entries) {
+  for (const change of highlights) {
+    if (change.tags.includes('voice')) {
+      console.log(date, repo, change.text, change.source);
+    }
+  }
+}`;
+---
+
+<Layout
+  heading="Developer tools"
+  title="JSON API and README badges — Patchgeist"
+  subtitle="Use Patchgeist in your own projects."
+  section="Tools"
+>
+  <div class="wrap developer">
+    <nav class="filters tabs" aria-label="Developer resources">
+      <a href="#json">JSON API</a>
+      <a href="#badges">README badges</a>
+      <a href={base + 'feeds/'}>RSS feeds</a>
+    </nav>
+    <section id="json">
+      <h2>Read the public archive</h2>
+      <p>
+        These static JSON files update with the site. No API key is required. Dates are in UTC. Cache
+        responses between daily updates and filter the data in your app.
+      </p>
+      <div class="resources">
+        {endpoints.map(([key, description]) => {
+          const path = api + key + '.json';
+          return (
+            <div class="endpoint">
+              <a href={path}>
+                <code>{path}</code>
+                <ArrowUpRight size={14} />
+              </a>
+              <span>{description}</span>
+              <button class="square" data-copy={path} aria-label={'Copy ' + key + ' URL'} title="Copy URL">
+                <Copy size={16} />
+              </button>
+            </div>
+          );
+        })}
+      </div>
+      <h3>Find voice updates in JavaScript</h3>
+      <p>
+        Each day contains project entries. A highlight has a <code>kind</code>, text, tags, and either a
+        commit <code>sha</code> or a release <code>tag</code>. Daily and project results also give you a{' '}
+        <code>stage</code>, the original <code>source</code> and a link to the highlight.
+      </p>
+      <div class="example">
+        <pre tabindex="0" aria-label="JavaScript example"><code>{code}</code></pre>
+        <button class="action" data-snippet={code}>
+          <Copy size={15} />
+          Copy example
+        </button>
+      </div>
+      <details>
+        <summary>Available topic tags</summary>
+        <div class="tag-links">
+          {Object.entries(labels).map(([id, label]) => (
+            <a href={base + '?tag=' + id} title={label}>
+              {id}
+            </a>
+          ))}
+        </div>
+      </details>
+    </section>
+    <section id="badges">
+      <h2>Add a badge to your README</h2>
+      <p>
+        Copy the Markdown for your project. The badge links to its history and shows the most recent day with
+        updates.
+      </p>
+      {projects.map((project, i) => (
+        <details open={i === 0}>
+          <summary>
+            <Logo project={project} />
+            {project.name}
+          </summary>
+          <Badge project={project} />
+          <a class="raw" href={repoPath(project.repo) + 'badge.svg'}>
+            Open SVG <ArrowUpRight size={14} />
+          </a>
+        </details>
+      ))}
+    </section>
+  </div>
+</Layout>
+<style>
+  .developer {
+    margin-top: 30px;
+    max-width: 810px;
+  }
+  section {
+    scroll-margin: 24px;
+  }
+  section + section {
+    margin-top: 40px;
+  }
+  h3 {
+    font-size: 19px;
+    margin-top: 36px;
+  }
+  p {
+    margin: 12px 0 18px;
+    line-height: 1.65;
+    color: var(--type);
+  }
+  a:not(.tabs a) {
+    color: var(--accent);
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+  .resources,
+  .example {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 6px 18px;
+  }
+  .endpoint {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 32px;
+    gap: 15px;
+    align-items: center;
+    font-size: 14px;
+    padding: 12px 0;
+  }
+  .endpoint + .endpoint {
+    border-top: 1px solid var(--line);
+  }
+  .endpoint span {
+    line-height: 1.5;
+    color: var(--type);
+  }
+  .endpoint a {
+    overflow-wrap: anywhere;
+  }
+  .example {
+    padding: 18px;
+  }
+  pre {
+    overflow: auto;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0 0 15px;
+  }
+  details {
+    padding: 16px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  details[open] summary {
+    margin-bottom: 16px;
+  }
+  summary {
+    cursor: pointer;
+    font-weight: 660;
+  }
+  summary :global(img) {
+    display: inline;
+    vertical-align: middle;
+    margin: 0 8px;
+  }
+  .raw {
+    margin-top: 12px;
+    font-size: 14px;
+  }
+  .tag-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  @media (max-width: 710px) {
+    .endpoint {
+      grid-template-columns: minmax(0, 1fr) 32px;
+      gap: 5px;
+    }
+    .endpoint button {
+      grid-column: 2;
+      grid-row: 1;
+    }
+    .endpoint span {
+      grid-column: 1/3;
+    }
+  }
+</style>

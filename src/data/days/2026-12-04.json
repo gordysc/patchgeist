@@ -151,7 +151,28 @@
           "text": "Shell commands run on the machine identified by the working directory.",
           "topic": "Connected machines",
           "sha": "16ec6fb1a921503fb3090bd1598f81e9438e2660"
+        },
+        {
+          "kind": "Fixed",
+          "text": "MCP tools stay listed after a connection drops and reconnect on the next call.",
+          "topic": "Connections",
+          "tag": "v2.4.5"
+        },
+        {
+          "kind": "New",
+          "text": "Answer agent questions with a click or a number key.",
+          "topic": "Desktop",
+          "tag": "v2.4.5"
+        },
+        {
+          "kind": "New",
+          "text": "Run a scheduled automation immediately from its timer controls.",
+          "topic": "Automation",
+          "tag": "v2.4.5"
         }
+      ],
+      "releases": [
+        "v2.4.5"
       ]
     },
     {
@@ -193,7 +214,28 @@
           "text": "Host apps can store MCP tool catalogs between sessions.",
           "topic": "Administration",
           "sha": "2e0b97875813f52bc024e5cf375a8c662d276203"
+        },
+        {
+          "kind": "New",
+          "text": "Browse local tasks and connected Cloud tasks together in Agent Command Center.",
+          "topic": "Workspace",
+          "tag": "rust-v0.174.0"
+        },
+        {
+          "kind": "New",
+          "text": "Review a diff beside your chat and open citations with the relevant lines highlighted.",
+          "topic": "Code review and Git",
+          "tag": "rust-v0.174.0"
+        },
+        {
+          "kind": "New",
+          "text": "Choose how much reasoning to show in new chats from the Sessions settings.",
+          "topic": "Settings",
+          "tag": "rust-v0.174.0"
         }
+      ],
+      "releases": [
+        "rust-v0.174.0"
       ]
     },
     {

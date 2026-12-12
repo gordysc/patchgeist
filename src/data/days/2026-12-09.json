@@ -214,7 +214,47 @@
           "text": "OpenCode can use company identities for sign-in.",
           "topic": "Sign-in",
           "sha": "7dd7f48befdb803da3ee19d458d65fef847bada2"
+        },
+        {
+          "kind": "Improved",
+          "text": "The desktop tab bar stays responsive with many open tabs.",
+          "topic": "Desktop",
+          "tag": "v2.5.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Model and agent pickers reflect changes made from another client.",
+          "topic": "Sessions",
+          "tag": "v2.5.1"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Git and URL plugins need an exact source in the allow rule. Wildcards no longer match them.",
+          "topic": "Plugin policy",
+          "tag": "v2.5.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Open directories share one connection per remote MCP server.",
+          "topic": "Connections",
+          "tag": "v2.5.0"
+        },
+        {
+          "kind": "New",
+          "text": "Desktop Home search finds sessions by title across the whole server.",
+          "topic": "Files and search",
+          "tag": "v2.5.0"
+        },
+        {
+          "kind": "New",
+          "text": "Copilot Auto offers Efficiency, Balance and Intelligence options.",
+          "topic": "Models",
+          "tag": "v2.5.0"
         }
+      ],
+      "releases": [
+        "v2.5.1",
+        "v2.5.0"
       ]
     },
     {
@@ -262,7 +302,34 @@
           "text": "Hooks can opt in to receive the top-level folders of the workspace.",
           "topic": "Tools and editing",
           "sha": "b47747ab4c08969e66dfbdb6ba31efb91cd54dfe"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The codex cloud and codex apply commands were removed. Use codex exec --cloud for non-interactive Cloud runs.",
+          "topic": "Commands",
+          "tag": "rust-v0.175.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The -c and --config options only accept legacy settings. Use dedicated flags or config.toml for other settings.",
+          "topic": "Configuration",
+          "tag": "rust-v0.175.0"
+        },
+        {
+          "kind": "New",
+          "text": "Run Cloud tasks from scripts, resume Cloud threads and stream the results as JSON.",
+          "topic": "Automation",
+          "tag": "rust-v0.175.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The diff view includes untracked files and changes outside the current subdirectory.",
+          "topic": "Code review and Git",
+          "tag": "rust-v0.175.0"
         }
+      ],
+      "releases": [
+        "rust-v0.175.0"
       ]
     },
     {
@@ -410,7 +477,28 @@
           "text": "Signed-in users can give agents access to Radius tools through Pi.",
           "topic": "MCP integrations",
           "sha": "c14a2799e14b41e4f4edf4449820d15b361d72ad"
+        },
+        {
+          "kind": "New",
+          "text": "Sign in with Google AI Ultra to use supported Gemini models on your plan.",
+          "topic": "Accounts",
+          "tag": "v1.9.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The model picker ranks loaded llama.cpp models above cached copies and drafts.",
+          "topic": "Models",
+          "tag": "v1.9.0"
+        },
+        {
+          "kind": "New",
+          "text": "Codemode scripts can look up available namespaces and tools, including MCP servers.",
+          "topic": "Tools",
+          "tag": "v1.9.0"
         }
+      ],
+      "releases": [
+        "v1.9.0"
       ]
     },
     {
@@ -418,7 +506,7 @@
       "commitCount": 11,
       "highlights": [
         {
-          "kind": "Improved",
+          "kind": "Breaking",
           "text": "Zed removed the Inline Assistant.",
           "topic": "Highlights",
           "sha": "d68056de83980c92283bc9db0479ab0576e06b15"
@@ -446,7 +534,40 @@
           "text": "Maintainers can rehearse a GPUI release without publishing it.",
           "topic": "Development",
           "sha": "58e0af4de4c7afbb90857dc927184b238b6d2ca3"
+        },
+        {
+          "kind": "New",
+          "text": "Hold Alt while browsing themes to compare the highlighted theme with your current one.",
+          "topic": "Themes",
+          "tag": "v1.32.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Switch between staged and unstaged changes in the single-file diff toolbar.",
+          "topic": "Code review and Git",
+          "tag": "v1.32.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Closing remote files frees more memory.",
+          "topic": "Performance",
+          "tag": "v1.32.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Typing is more responsive on macOS 14 and later.",
+          "topic": "Performance",
+          "tag": "v1.32.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Recreate existing development containers to apply corrected read-only bind mounts.",
+          "topic": "Development containers",
+          "tag": "v1.32.0"
         }
+      ],
+      "releases": [
+        "v1.32.0"
       ]
     },
     {
@@ -506,7 +627,41 @@
           "text": "Refreshing sessions no longer blocks catalog responses.",
           "topic": "Mobile and connections",
           "sha": "92a58b61ba1311d09176dcfacac3c5e76bebd3af"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Backups preserve committed Codex data.",
+          "topic": "Backups",
+          "tag": "v2026.12.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "If an updated system service fails to start, OpenClaw restores the previous package.",
+          "topic": "Updates",
+          "tag": "v2026.12.7"
+        },
+        {
+          "kind": "New",
+          "text": "Invite someone to read, suggest or send messages in a single chat without sharing your whole workspace.",
+          "topic": "Sharing",
+          "tag": "v2026.12.6"
+        },
+        {
+          "kind": "New",
+          "text": "Follow active chats with Live Activities on iPhone.",
+          "topic": "Mobile",
+          "tag": "v2026.12.6"
+        },
+        {
+          "kind": "New",
+          "text": "Receive inbox activity through supported chat apps or web push notifications.",
+          "topic": "Notifications",
+          "tag": "v2026.12.6"
         }
+      ],
+      "releases": [
+        "v2026.12.7",
+        "v2026.12.6"
       ]
     }
   ]

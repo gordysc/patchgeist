@@ -1,0 +1,69 @@
+---
+import { Copy, Rss } from '@lucide/astro';
+import Layout from '../../components/Layout.astro';
+import SubscriptionBuilder from '../../components/SubscriptionBuilder';
+import { organizations, projects } from '../../catalog';
+import {
+  dailyRSS,
+  weeklyRSS,
+  orgRSS,
+  projectRSS,
+  siteRSS,
+  warningRSS,
+  releaseRSS,
+  topicRSS,
+} from '../../subscriptions';
+import { topics } from '../../tags';
+const sections = [
+  {
+    heading: 'Patchgeist',
+    items: [
+      ['All updates', siteRSS],
+      ['Daily Brief', dailyRSS],
+      ['Weekly digest', weeklyRSS],
+      ['Breaking changes', warningRSS],
+      ['Published releases', releaseRSS],
+    ],
+  },
+  { heading: 'Projects', items: projects.map((p) => [p.name, projectRSS(p.repo)]) },
+  {
+    heading: 'Organizations',
+    items: Object.keys(organizations).map((owner) => ['@' + owner, orgRSS(owner)]),
+  },
+  { heading: 'Topics', items: topics.map(([id, label]) => [label, topicRSS(id)]) },
+];
+---
+
+<Layout
+  heading="RSS feeds"
+  title="RSS feeds — Patchgeist"
+  section="Tools"
+  subtitle="Get the updates you want in your reader."
+>
+  <div class="wrap feeds-layout">
+    <SubscriptionBuilder client:load site={Astro.site!.href} />
+    <div class="subscriptions">
+      {sections.map(({ heading, items }, i) => (
+        <details open={i === 0}>
+          <summary>{heading}</summary>
+          {items.map(([name, path]) => (
+            <div>
+              <a href={path}>
+                <Rss size={14} />
+                {name}
+              </a>
+              <button
+                class="square"
+                data-copy={path}
+                title="Copy feed link"
+                aria-label={'Copy ' + name + ' RSS link'}
+              >
+                <Copy size={16} />
+              </button>
+            </div>
+          ))}
+        </details>
+      ))}
+    </div>
+  </div>
+</Layout>

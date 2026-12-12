@@ -18,7 +18,28 @@ const repo = 'https://github.com/gordysc/patchgeist';
       <p>
         Patchgeist checks GitHub after midnight UTC and picks out changes from the previous day. We look for
         things you can see or use, like a new shortcut, a faster search or a fix for a crash. Busy days get
-        more coverage.
+        more coverage. For a quick read, try the <a href={base + 'digests/'}>Daily Brief</a> or the{' '}
+        <a href={base + 'digests/weekly/'}>weekly digest</a>.
+      </p>
+      <h2>How do I follow a topic?</h2>
+      <p>
+        Choose <strong>Topics</strong> on the changelog, then pick a time range. Try{' '}
+        <a href={base + '?tag=voice&days=7'}>voice updates from the past week</a>. Select both Voice and
+        Mobile to find changes that mention both. Search includes the full text of every archived highlight.
+      </p>
+      <p>
+        Use <strong>Copy view</strong> to share your filters. You can also{' '}
+        <a href={base + 'feeds/'}>subscribe by topic</a> in your RSS reader.
+      </p>
+      <h2>Where are my follows saved?</h2>
+      <p>
+        Star a project or organization to add it to <a href={base + '?view=following'}>Following</a>. Your
+        browser remembers your choices, saved watchlists and the latest archive day you visited. When you come
+        back, you can catch up on new entries. Clearing site data resets these preferences.
+      </p>
+      <p>
+        Share a <a href={base + 'watchlists/'}>watchlist</a> to give someone the same set of projects. The
+        link includes the list name and projects. Each reader can save a separate copy.
       </p>
       <h2>Has a change shipped?</h2>
       <p>Look beside the project name to see where an update came from.</p>
@@ -33,14 +54,20 @@ const repo = 'https://github.com/gordysc/patchgeist';
           <Tag size={18} /> Version number
         </dt>
         <dd>
-          These highlights come from a published GitHub release. Select the version to read the full release
+          These highlights come from a stable GitHub release. Select the version to read the full release
           notes.
         </dd>
       </dl>
-      <h2>Check a summary</h2>
       <p>
-        A language model running on GitHub Actions drafts the daily summaries. It can miss details or get them
-        wrong. Select any highlight to read the original commit or release on GitHub. If you spot a mistake,{' '}
+        When both appear on one day, look for a version or the Development label on each highlight. Choose{' '}
+        <a href={base + '?source=releases'}>Releases</a> to see only published versions.
+      </p>
+      <h2>How reliable are the summaries?</h2>
+      <p>
+        A language model running on GitHub Actions drafts the daily summaries. Topic tags and{' '}
+        <a href={base + '?kind=breaking'}>breaking change alerts</a> use wording in summaries and source
+        notes. These automated labels and summaries can miss details or get them wrong. Select any highlight
+        to read the original commit or release on GitHub. If you spot a mistake,{' '}
         <a href={repo + '/issues/new'}>report it</a> with a link to the source.
       </p>
     </div>
@@ -48,6 +75,9 @@ const repo = 'https://github.com/gordysc/patchgeist';
       <h2>Follow along</h2>
       <a href={base + 'projects/'}>
         Browse projects <ArrowUpRight size={16} />
+      </a>
+      <a href={base + 'developers/'}>
+        API and README badges <ArrowUpRight size={16} />
       </a>
       <button data-dialog="subscribe">
         <Rss size={16} /> Subscribe via RSS

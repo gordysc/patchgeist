@@ -1,11 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { knownTag } from '../src/tags.ts';
 import { readdir, readFile } from 'node:fs/promises';
 import projects from '../src/data/projects.json' with { type: 'json' };
 import {
   pending,
   commitsFor,
   releaseHistory,
+  publishedNotes,
   releaseCandidates,
   shortlist,
   validate,
@@ -22,6 +24,7 @@ test('unique project routes, public GitHub path format and display details', () 
         'index',
         'ghost',
         'courier',
+        'sleeping',
         'manor-day',
         'manor-night',
         'mobile-day',
@@ -33,7 +36,7 @@ test('unique project routes, public GitHub path format and display details', () 
     assert.ok(!['.', '..'].includes(p.repo.split('/')[1]));
     assert.ok(!ids.has(p.id) && !repos.has(p.repo.toLowerCase()), 'Duplicate project ' + p.id);
     assert.ok(p.name.trim() && p.name.length <= 40 && p.description.trim() && p.description.length <= 220);
-    assert.ok([undefined, 'commits', 'releases'].includes(p.source));
+    assert.ok([undefined, 'releases'].includes(p.source));
     ids.add(p.id);
     repos.add(p.repo.toLowerCase());
   }
@@ -48,23 +51,29 @@ test('every archived highlight has a valid source and project', async () => {
     for (const { project, commitCount, highlights, releases } of entries) {
       const config = projects.find((p) => p.id === project);
       assert.ok(config && highlights.length);
-      if (config.source === 'releases') {
-        assert.equal(commitCount, undefined);
+      const commits = highlights.filter((h) => h.sha);
+      const tags = highlights.filter((h) => h.tag);
+      if (config.source === 'releases') assert.equal(commits.length, 0);
+      if (tags.length) {
         assert.ok(releases.length && releases.every((tag) => typeof tag === 'string' && tag.trim()));
         assert.equal(releases.length, new Set(releases).size);
-        assert.deepEqual(new Set(highlights.map((h) => h.tag)), new Set(releases));
-      } else {
-        assert.equal(releases, undefined);
-        assert.ok(Number.isInteger(commitCount) && commitCount >= highlights.length);
-        assert.equal(new Set(highlights.map((h) => h.sha)).size, highlights.length);
-      }
-      for (const { sha, tag, kind, text } of highlights) {
-        if (releases) assert.equal(sha, undefined);
-        else {
-          assert.equal(tag, undefined);
-          assert.match(sha, /^[a-f0-9]{40}$/);
+        assert.deepEqual(new Set(tags.map((h) => h.tag)), new Set(releases));
+      } else assert.equal(releases, undefined);
+      if (commits.length) {
+        assert.ok(Number.isInteger(commitCount) && commitCount >= commits.length);
+        assert.equal(new Set(commits.map((h) => h.sha)).size, commits.length);
+      } else assert.equal(commitCount, undefined);
+      for (const { sha, tag, kind, text, tags: topics } of highlights) {
+        if (topics !== undefined) {
+          assert.ok(
+            Array.isArray(topics) && topics.every((t) => typeof t === 'string' && knownTag(t)),
+            'Unknown tag in ' + file,
+          );
+          assert.equal(new Set(topics).size, topics.length, 'Duplicate tag in ' + file);
         }
-        assert.ok(['New', 'Improved', 'Fixed'].includes(kind));
+        if (tag) assert.equal(sha, undefined);
+        else assert.match(sha, /^[a-f0-9]{40}$/);
+        assert.ok(['New', 'Improved', 'Fixed', 'Breaking'].includes(kind));
         assert.ok(text.trim().length > 0);
       }
     }
@@ -120,9 +129,14 @@ test('quiet days and upstream failures are distinct', async () => {
     [],
   );
   await assert.rejects(
-    digest('2026-01-01', async () => {
-      throw new Error('GitHub unavailable');
-    }),
+    digest(
+      '2026-01-01',
+      async () => {
+        throw new Error('GitHub unavailable');
+      },
+      undefined,
+      async () => new Map(),
+    ),
   );
 });
 
@@ -146,17 +160,20 @@ test('only stable releases count, by publication day across pages', async () => 
     created_at: '2026-11-30T00:00:00Z',
     published_at: '2026-12-01T23:59:59Z',
   };
-  const history = await releaseHistory('example/app', async (url) =>
-    url.searchParams.get('page') === '1'
-      ? [
-          item,
-          { ...item, tag_name: 'rc', prerelease: true },
-          ...Array(98).fill({ ...item, tag_name: 'draft', draft: true }),
-        ]
-      : [
-          { ...item, tag_name: 'v2', body: null },
-          { ...item, tag_name: 'v3', published_at: '2026-12-02T00:00:00Z' },
-        ],
+  const history = await releaseHistory(
+    'example/app',
+    async (url) =>
+      url.searchParams.get('page') === '1'
+        ? [
+            item,
+            { ...item, tag_name: 'rc', prerelease: true },
+            ...Array(98).fill({ ...item, tag_name: 'draft', draft: true }),
+          ]
+        : [
+            { ...item, tag_name: 'v2', body: null },
+            { ...item, tag_name: 'v3', published_at: '2026-12-02T00:00:00Z' },
+          ],
+    false,
   );
   assert.deepEqual([...history.keys()], ['2026-12-01', '2026-12-02']);
   assert.deepEqual(
@@ -227,4 +244,89 @@ test('component prefixes and long issue-linked titles retain meaningful changes'
   );
   assert.equal(items.find((item) => item.sha === 'zed').kind, 'Fixed');
   assert.equal(items.find((item) => item.sha === 'pi').text, longTitle);
+});
+
+test('upgrade warnings survive heading changes, invalid summaries and large release notes', () => {
+  const notes = [
+    '## Changes',
+    ...Array(40).fill('- Improved search for project files.'),
+    '## Breaking changes',
+    '### Extensions',
+    '- Extensions must now declare their permissions.',
+    '## Fixes',
+    '- Corrected the reading order.',
+  ].join('\n');
+  const candidates = releaseCandidates('v2', notes);
+  assert.equal(candidates[0].kind, 'Breaking');
+  assert.equal(candidates.filter((x) => x.kind === 'Breaking').length, 1);
+  assert.equal(validate({}, candidates)[0].tag, 'v2');
+  assert.equal(
+    shortlist(new Map([['abc', 'feat(api)!: Change the project settings format']]))[0].kind,
+    'Breaking',
+  );
+  assert.equal(
+    shortlist(new Map([['abc', 'fix: Prevent a breaking change in tag handling']]))[0].kind,
+    'Fixed',
+  );
+});
+
+test('a release does not imply same-day commits shipped', async () => {
+  const result = await digest(
+    '2026-12-01',
+    async (repo) =>
+      repo === 'openai/codex' ? new Map([['sha', 'feat: Add file previews for images']]) : new Map(),
+    async (_, candidates) => validate({ change0: candidates[0].text }, candidates),
+    async (repo) =>
+      repo === 'openai/codex' ? new Map([['v2', '- Added multiple workspace tabs.']]) : new Map(),
+  );
+  const [entry] = result.entries;
+  assert.equal(entry.commitCount, 1);
+  assert.deepEqual(entry.releases, ['v2']);
+  assert.deepEqual(
+    entry.highlights.map((h) => h.tag ?? h.sha),
+    ['v2', 'sha'],
+  );
+});
+
+test('linked changelogs use the pinned tag in the same upstream repository', async () => {
+  const notes = await publishedNotes(
+    'openclaw/openclaw',
+    'v1.2.3',
+    '<!-- openclaw-release-publication:docs-v1 --> https://example.org/',
+    async (url) => {
+      assert.equal(
+        url.href,
+        'https://api.github.com/repos/openclaw/openclaw/contents/CHANGELOG/1.2.3.md?ref=v1.2.3',
+      );
+      return { encoding: 'base64', content: Buffer.from('Notes').toString('base64') };
+    },
+  );
+  assert.equal(notes, 'Notes');
+});
+
+test('authenticated release pagination requests only changelog fields and rejects incomplete responses', async () => {
+  const pages = [];
+  const history = await releaseHistory(
+    'example/tool',
+    async (url, options) => {
+      assert.equal(url.pathname, '/graphql');
+      const {
+        variables: { cursor, owner, name },
+      } = JSON.parse(options.body);
+      assert.equal(owner, 'example');
+      assert.equal(name, 'tool');
+      pages.push(cursor);
+      const nodes = [{ tag_name: cursor ? 'v1' : 'v2', body: 'Notes', published_at: '2026-10-02T01:00:00Z' }];
+      return {
+        data: { repository: { releases: { nodes, pageInfo: { hasNextPage: !cursor, endCursor: 'older' } } } },
+      };
+    },
+    true,
+  );
+  assert.deepEqual(pages, [null, 'older']);
+  assert.equal(history.get('2026-10-02').size, 2);
+  await assert.rejects(
+    releaseHistory('example/tool', async () => ({ errors: [{ message: 'partial' }] }), true),
+    /partial/,
+  );
 });

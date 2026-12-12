@@ -1,0 +1,27 @@
+---
+import { Copy } from '@lucide/astro';
+import { repoPath, type Project } from '../feed';
+interface Props {
+  project: Project;
+}
+const { project } = Astro.props;
+const link = new URL(repoPath(project.repo), Astro.site).href;
+const badge = link + 'badge.svg';
+const markdown = '[![' + project.name + ' changelog on Patchgeist](' + badge + ')](' + link + ')';
+---
+
+<div class="badge-example">
+  <a href={link}>
+    <img
+      src={repoPath(project.repo) + 'badge.svg'}
+      alt={project.name + ' changelog on Patchgeist'}
+      width="203"
+      height="24"
+    />
+  </a>
+  <code>{markdown}</code>
+  <button class="action" data-snippet={markdown}>
+    <Copy size={15} />
+    Copy Markdown
+  </button>
+</div>

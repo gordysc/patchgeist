@@ -1,24 +1,41 @@
 ---
 import '@fontsource-variable/dm-sans';
 import '../styles/global.css';
+import '../styles/reader.css';
 import { ArrowUpRight, Copy, Moon, Rss, Sun, X } from '@lucide/astro';
-import { base } from '../feed';
+import { base } from '../catalog';
+import Courier from './Courier.astro';
+import { siteRSS } from '../subscriptions';
 
 interface Props {
   heading: string;
   title: string;
   subtitle: string;
   description?: string;
-  section?: 'Changelog' | 'Projects' | 'About';
+  section?: 'Changelog' | 'Projects' | 'About' | 'Digests' | 'Tools';
+  feedPath?: string;
+  card?: { path: string; alt: string };
+  lost?: boolean;
 }
-const { heading, title, subtitle, description = subtitle, section = 'Changelog' } = Astro.props;
+const {
+  heading,
+  title,
+  subtitle,
+  description = subtitle,
+  section = 'Changelog',
+  feedPath = siteRSS,
+  card,
+  lost,
+} = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
-const image = new URL(base + 'patchgeist-card.png', Astro.site);
+const image = new URL(card?.path ?? base + 'patchgeist-card.png', Astro.site);
 const imageAlt =
+  card?.alt ??
   'Patchgeist — Daily changelogs in plain English. A pixel art ghost carries a letter above a moonlit manor.';
-const rss = new URL(base + 'rss.xml', Astro.site);
+const rss = new URL(feedPath, Astro.site);
 const links = [
   { label: 'Changelog', href: base },
+  { label: 'Digests', href: base + 'digests/' },
   { label: 'Projects', href: base + 'projects/' },
   { label: 'About', href: base + 'about/' },
 ];
@@ -50,17 +67,23 @@ const source = 'https://github.com/gordysc/patchgeist';
     <meta name="twitter:image" content={image.href} />
     <meta name="twitter:image:alt" content={imageAlt} />
     <link rel="alternate" type="application/rss+xml" title="Patchgeist" href={rss} />
+    {lost && <meta name="robots" content="noindex" />}
     <script is:inline>
+      document.documentElement.dataset.season = ['winter', 'spring', 'summer', 'autumn'][
+        Math.floor(((new Date().getMonth() + 1) % 12) / 3)
+      ];
+      let mode = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
       try {
-        if (
-          (localStorage.getItem('theme') ||
-            (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')) === 'dark'
-        )
-          document.documentElement.dataset.theme = 'dark';
+        const saved = localStorage.getItem('theme');
+        if (saved === 'dark' || saved === 'light') mode = saved;
       } catch {}
+      document.documentElement.dataset.theme = mode;
     </script>
   </head>
   <body>
+    <a class="skip" href="#main">
+      Skip to content
+    </a>
     <header>
       <nav class="wrap">
         <a class="brand" href={base}>
@@ -91,12 +114,12 @@ const source = 'https://github.com/gordysc/patchgeist';
           <Moon />
           <Sun />
         </button>
-        <button class="primary" data-dialog="subscribe">
+        <button class="primary" data-dialog="subscribe" aria-label="RSS feed">
           <Rss size={17} /> RSS feed
         </button>
       </nav>
     </header>
-    <main>
+    <main id="main">
       <section class="sky">
         <picture>
           <source media="(max-width: 540px)" srcset={base + 'mobile-day.png'} />
@@ -111,13 +134,7 @@ const source = 'https://github.com/gordysc/patchgeist';
             <h1>{heading}</h1>
             <p>{subtitle}</p>
           </div>
-          <div class="spirit" aria-hidden="true">
-            <img src={base + 'courier.svg'} alt="" />
-            <i></i>
-            <i></i>
-            <i></i>
-            <i></i>
-          </div>
+          <Courier />
         </div>
       </section>
       <slot />
@@ -126,14 +143,22 @@ const source = 'https://github.com/gordysc/patchgeist';
       <a href={source} target="_blank" rel="noopener">
         Patchgeist on GitHub <ArrowUpRight size={15} />
       </a>
-      <a href={rss}>
-        <Rss size={15} /> RSS feed
-      </a>
+      <nav aria-label="More from Patchgeist">
+        <a href={base + 'watchlists/'}>Watchlists</a>
+        <a href={base + 'developers/'}>API &amp; badges</a>
+        <a href={base + 'feeds/'}>
+          <Rss size={15} /> RSS feeds
+        </a>
+      </nav>
     </footer>
 
     <dialog id="subscribe" aria-labelledby="rss-title">
       <h2 id="rss-title">Follow with RSS</h2>
-      <p>Add this link to your feed reader to get new updates from every tracked project.</p>
+      <p>
+        {feedPath === siteRSS
+          ? 'Get updates from every tracked project in your feed reader.'
+          : 'Add this feed to your reader for updates from this section.'}
+      </p>
       <a href={rss}>
         {rss.href}
         <ArrowUpRight size={16} />
@@ -141,13 +166,16 @@ const source = 'https://github.com/gordysc/patchgeist';
       <button class="primary" data-copy={rss.href}>
         <Copy size={16} /> Copy feed link
       </button>
+      <a class="all-feeds" href={base + 'feeds/'}>
+        Browse feeds or build your own
+      </a>
     </dialog>
     <template id="close">
       <button class="square close" aria-label="Close">
         <X size={20} />
       </button>
     </template>
-    <div role="status" hidden></div>
+    <div id="feedback" role="status" hidden></div>
     <script src="../controls.ts"></script>
   </body>
 </html>

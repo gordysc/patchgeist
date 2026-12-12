@@ -1,0 +1,102 @@
+---
+import { Activity, CodeXml, Tag } from '@lucide/astro';
+import { archive, latest, byProject, displayDate, releasePath, repoPath, shift, type Project } from '../feed';
+import Badge from './Badge.astro';
+interface Props {
+  project: Project;
+}
+const { project } = Astro.props;
+const history = byProject[project.id] ?? [];
+const source = history.find((row) => row.entry.releases)?.entry;
+const activity = new Map(history.map(({ date, entry }) => [date, entry.highlights.length]));
+const end = latest || new Date().toISOString().slice(0, 10);
+const start = shift(end, -new Date(end).getUTCDay() - 7 * 19);
+const saved = new Set(archive.map((day) => day.date));
+const days = Array.from({ length: 140 }, (_, i) => shift(start, i));
+const peak = Math.max(1, ...days.map((day) => activity.get(day) ?? 0));
+const total = days.reduce((n, day) => n + (activity.get(day) ?? 0), 0);
+const home = repoPath(project.repo);
+---
+
+<section class="activity" aria-label="Project activity">
+  <div class="activity-summary">
+    <h2>
+      <Activity size={18} /> Project activity
+    </h2>
+    <p>
+      {total} {total === 1 ? 'change' : 'changes'} over {days.filter((day) => activity.has(day)).length}{' '}
+      active days in the past 20 weeks.
+    </p>
+    {source?.releases && (
+      <a class="recent-release" href={releasePath(project.repo, source.releases[0])}>
+        <Tag size={15} /> Latest release in the archive {source.releases[0]}
+      </a>
+    )}
+    <button class="embed" data-dialog="embed">
+      <CodeXml size={15} />
+      Get README badge
+    </button>
+  </div>
+  <div class="activity-calendar">
+    <div class="months" aria-hidden="true">
+      {days.map((day, i) => {
+        if (i % 7 !== 0 || Number(day.slice(-2)) > 7) return null;
+        return (
+          <span style={{ gridColumnStart: Math.min(19, 1 + i / 7) }}>
+            {new Date(day).toLocaleString('en-US', { month: 'short', timeZone: 'UTC' })}
+          </span>
+        );
+      })}
+    </div>
+    <div class="heatmap">
+      {days.map((day) => {
+        const n = activity.get(day) ?? 0;
+        const label =
+          displayDate(day, 'medium') +
+          ' · ' +
+          (saved.has(day) ? n + (n === 1 ? ' change' : ' changes') : 'Outside the archive');
+        return n ? (
+          <a
+            href={home + '?date=' + day + '#updates'}
+            data-level={Math.ceil((n * 4) / peak)}
+            aria-label={label}
+            title={label}
+          ></a>
+        ) : (
+          <span
+            data-level={saved.has(day) ? 0 : undefined}
+            aria-hidden="true"
+            title={day <= end ? label : undefined}
+          ></span>
+        );
+      })}
+    </div>
+    <div class="heat-key">
+      <span data-caption>Choose a day to view changes</span> Less{' '}
+      {[0, 1, 2, 3, 4].map((n) => (
+        <i data-level={n}></i>
+      ))}{' '}
+      More
+    </div>
+  </div>
+</section>
+<dialog id="embed" aria-labelledby="embed-title">
+  <h2 id="embed-title">README badge</h2>
+  <p>Show the date of the latest {project.name} update. The badge links to its changelog.</p>
+  <Badge project={project} />
+</dialog>
+<script>
+  const map = document.querySelector<HTMLElement>('.heatmap');
+  const caption = document.querySelector<HTMLElement>('[data-caption]');
+  if (map && caption) {
+    const original = caption.textContent;
+    for (const event of ['mouseover', 'focusin'])
+      map.addEventListener(event, (e) => {
+        if (e.target instanceof HTMLElement) caption.textContent = e.target.title || original;
+      });
+    for (const event of ['mouseleave', 'focusout'])
+      map.addEventListener(event, () => {
+        caption.textContent = original;
+      });
+  }
+</script>

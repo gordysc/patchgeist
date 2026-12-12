@@ -2,6 +2,7 @@
 import { ArrowUpRight, ChevronRight, GitPullRequest } from '@lucide/astro';
 import projects from '../../data/projects.json';
 import { base, repoPath, ownerOf, feed, displayDate } from '../../feed';
+import Follow from '../../components/Follow';
 import Layout from '../../components/Layout.astro';
 import DirectoryTabs from '../../components/DirectoryTabs.astro';
 import Logo from '../../components/Logo.astro';
@@ -24,6 +25,7 @@ import Logo from '../../components/Logo.astro';
             <h2>
               <a href={repoPath(p.repo)}>{p.name}</a>
             </h2>
+            <Follow client:load target={p.id} name={p.name} />
             <a class="repo" href={'https://github.com/' + p.repo} target="_blank" rel="noopener">
               {p.repo}
               <ArrowUpRight size={14} />

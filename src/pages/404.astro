@@ -1,0 +1,102 @@
+---
+import { ArrowLeft, Search } from '@lucide/astro';
+import Layout from '../components/Layout.astro';
+import { base } from '../catalog';
+---
+
+<Layout
+  heading="Lost in transit"
+  title="Page not found — Patchgeist"
+  subtitle="This letter has no forwarding address."
+  section="Tools"
+  lost
+>
+  <div class="wrap missing">
+    <div class="number" aria-hidden="true">
+      <svg width="96" height="120" viewBox="0 0 8 10" shape-rendering="crispEdges">
+        <path
+          fill="currentColor"
+          d="M4 0h3v6h1v2H7v2H5V8H0V4h1V3h1V2h1V1h1zM4 3v1H3v1H2v1h3V3z"
+          fill-rule="evenodd"
+        />
+      </svg>
+      <div class="letter">
+        <svg width="160" height="120" viewBox="0 0 32 24" shape-rendering="crispEdges">
+          <path fill="#392366" d="M0 4h2V2h28v2h2v16h-2v2H2v-2H0z" />
+          <path fill="#ffb74d" d="M2 4h28v16H2z" />
+          <path
+            fill="#e6803c"
+            d="M2 5h3v2h3v2h3v2h3v2h4v-2h3V9h3V7h3V5h3v3h-3v2h-3v2h-3v2h-3v2h-4v-2h-3v-2H8v-2H5V8H2z"
+          />
+          <path fill="#ffe39a" d="M3 4h26v1h-2v2h-3v2h-3v2h-3v2h-4v-2h-3V9H8V7H5V5H3z" />
+          <path fill="#e6803c" d="M3 18h3v-2h3v-2h2v2H9v2H6v2H3zm18-4h2v2h3v2h3v2h-3v-2h-3v-2h-2z" />
+        </svg>
+        <img src={base + 'ghost.svg'} width="42" height="42" alt="" />
+      </div>
+      <svg width="96" height="120" viewBox="0 0 8 10" shape-rendering="crispEdges">
+        <path
+          fill="currentColor"
+          d="M4 0h3v6h1v2H7v2H5V8H0V4h1V3h1V2h1V1h1zM4 3v1H3v1H2v1h3V3z"
+          fill-rule="evenodd"
+        />
+      </svg>
+    </div>
+    <h2>404 · Page not found</h2>
+    <p>Try the latest changelog or look up a project.</p>
+    <div class="recovery">
+      <a class="primary" href={base}>
+        <ArrowLeft size={16} />
+        Changelog
+      </a>
+      <a class="action" href={base + 'projects/'}>
+        <Search size={16} />
+        Projects
+      </a>
+    </div>
+  </div>
+</Layout>
+<style>
+  .missing {
+    text-align: center;
+    margin-block: clamp(40px, 7vw, 100px);
+  }
+  .number,
+  .recovery {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    align-items: center;
+  }
+  .number {
+    color: var(--accent);
+    margin: 0 auto 30px;
+    width: min(380px, 90%);
+  }
+  .number > svg {
+    width: 25%;
+    height: auto;
+    filter: drop-shadow(0 7px var(--tint));
+  }
+  .letter {
+    position: relative;
+    width: 42%;
+    transform: rotate(-8deg);
+  }
+  .letter svg {
+    width: 100%;
+    height: auto;
+  }
+  .letter img {
+    position: absolute;
+    top: 34%;
+    left: 36%;
+    width: 28%;
+    height: auto;
+    image-rendering: pixelated;
+  }
+  .missing p {
+    color: var(--dim);
+    line-height: 1.5;
+    margin: 12px auto 22px;
+  }
+</style>

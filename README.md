@@ -1,6 +1,17 @@
 # Patchgeist
 
-[Patchgeist](https://patchgeist.com/) is a daily changelog for developer tools and open source projects. Browse [projects](https://patchgeist.com/projects/), [organizations](https://patchgeist.com/orgs/) or [subscribe via RSS](https://patchgeist.com/rss.xml). Each highlight links to its source commit or published release.
+[Patchgeist](https://patchgeist.com/) is a daily changelog for developer tools and open source projects. Each highlight links to its source commit or stable GitHub release. Astro builds the site from the committed archive. Preact handles filtering, search, follows and watchlists in the browser.
+
+## Read and share
+
+- [Voice over the past week](https://patchgeist.com/?tag=voice&days=7) searches full changelogs, including changes outside the front-page previews. Pick **Topics** to combine tags. Each selected tag must match the same highlight. A week covers the latest archived UTC date and the six preceding dates.
+- Open [projects](https://patchgeist.com/projects/) or [organizations](https://patchgeist.com/orgs/) to follow a team or tool. A project's activity chart counts published highlights. Select a day to read its changelog.
+- The [Daily Brief](https://patchgeist.com/digests/) picks up to five highlights across projects and topics. The [weekly digest](https://patchgeist.com/digests/weekly/) rolls forward daily. Dated weekly editions and their RSS feed cover Saturday through Friday.
+- [Watchlists](https://patchgeist.com/watchlists/) group projects behind a shareable URL. Shared links include the list name and project IDs. Readers decide whether to save a copy. Following, saved lists, reading progress and theme preferences stay in browser storage.
+- [Build an RSS feed](https://patchgeist.com/feeds/) for projects, organizations, topics, releases or [breaking changes](https://patchgeist.com/feeds/breaking.xml). All combinations of the original nine projects have static feeds. New projects get individual, pair and community list feeds. OPML supports every selection.
+- [Developer tools](https://patchgeist.com/developers/) includes README badges and the [public JSON index](https://patchgeist.com/api/v1/index.json). Monthly JSON files double as the search archive, fetched as needed.
+
+Use **Copy view** to share a search or a filter. Press `/` to search. Combine `?tag=voice,mobile` with `days=7`, `days=30` or `date=YYYY-MM-DD`, add `q=mic` for text, `kind=new,fixed` for either change type, and `source=releases` or `source=commits` for one stage. The same filters work on project and organization pages. The personal views `?view=following` and `?since=last` use the reader’s own browser state.
 
 ## Run locally
 
@@ -9,21 +20,23 @@ Use Node.js 26 and npm. If you use nvm, run `nvm install` from the project direc
 ```sh
 npm ci
 npm run dev
-npm test
-npm run check
-npm run build
+npm run verify
 npm run preview
 ```
 
-To propose a project, see [CONTRIBUTING.md](CONTRIBUTING.md). The directory, organization pages and filters come from [projects.json](src/data/projects.json). A project URL such as `/anomalyco/rune/?date=2026-12-11` works as a bookmark. A full daily recap lives at a URL like `/anomalyco/rune/2026-12-11/`.
+`npm run verify` runs the Node tests, Astro type checks, the production build and output checks for the generated feeds, API, links, badges and share images. Use `npm run preview` to inspect the build.
+
+To propose a project, a topic correction or a community watchlist, see [CONTRIBUTING.md](CONTRIBUTING.md). The directory, organization pages and filters come from [projects.json](src/data/projects.json). A project URL such as `/anomalyco/rune/?date=2026-12-11` works as a bookmark. A full daily recap lives at a URL like `/anomalyco/rune/2026-12-11/`.
 
 ## Daily updates
 
 At 01:23 UTC the [Pages workflow](.github/workflows/pages.yml) fetches changes for the previous completed UTC day. It catches up on up to seven missed days per run. To fill an earlier gap, run **Publish Patchgeist** from Actions with a date in YYYY-MM-DD format. Existing files are never overwritten.
 
-By default, the generator counts unique commits on each repository’s default branch across all pages. It skips routine maintenance when selecting highlights, favors visible changes and chooses more examples on busy days. Some changes may still be waiting for a release.
+By default, the generator reads both the default branch and stable GitHub releases. It counts unique commits across all pages, skips routine maintenance when choosing highlights and gives busy days more coverage. A same-day release can contain different changes. Every highlight carries its own commit hash or release tag.
 
-For projects with `"source": "releases"`, including Claude Code and Antigravity CLI, the generator groups stable GitHub releases by UTC publication date. It samples release note bullets and links each highlight to its version. Drafts and prereleases are excluded. Versions without usable notes still get a link.
+The generator groups stable releases by UTC publication date and excludes drafts and prereleases. It samples release notes and includes a link even when a version has no usable notes. Projects with `"source": "releases"`, including Claude Code and Antigravity CLI, skip commits entirely.
+
+Breaking change alerts use explicit compatibility signals in upstream titles, headings and release notes. Check the original source before upgrading. The build assigns [topic tags](src/tags.ts) from the text of each summary. Editors can override tags on individual highlights.
 
 The generator sends small batches of public commit subjects or release notes to Qwen2.5 3B Instruct running locally in a pinned llama.cpp container on the GitHub runner. No hosted AI key is needed. The script attaches the original hash or version to each selected summary. Automated summaries may contain mistakes.
 
@@ -39,7 +52,7 @@ docker stop patchgeist-model
 
 Every push to main runs tests, Astro checks and a static build for GitHub Pages. The custom domain is configured in GitHub Pages, with DNS in Route 53. The required **Verify site** check runs on pull requests. The daily workflow also runs this check on a temporary branch before fast-forwarding main and publishing the verified archive in the same run. A concurrent update to main prevents a stale fast-forward. Rerun the workflow to catch up.
 
-The shared Astro layout renders Open Graph and X card metadata with each page’s own title, description and canonical URL. The shared [preview image](public/patchgeist-card.png) is a 1200 × 630 PNG using the site’s ghost, manor and DM Sans typeface.
+The shared Astro layout renders Open Graph and X card metadata with each page’s own title, description and canonical URL. The homepage uses the [shared preview image](public/patchgeist-card.png). Project and dated changelog pages get their own 1200 × 630 PNGs at build time, rendered with local artwork, DM Sans and `@napi-rs/canvas`. The dated cards include the project logo, date, change count and up to two highlights.
 
 ## License
 

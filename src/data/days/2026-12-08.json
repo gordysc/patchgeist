@@ -148,7 +148,34 @@
           "text": "Branch search handles names typed with combining accents.",
           "sha": "cf9720cd6e52277d3dad64136e097384e63792d7",
           "topic": "Tools and workflows"
+        },
+        {
+          "kind": "New",
+          "text": "Approve a headless host from a device that is already signed in.",
+          "topic": "Connections",
+          "tag": "v0.1.15"
+        },
+        {
+          "kind": "New",
+          "text": "On the web, Cmd+Enter sends a message and opens the next thread.",
+          "topic": "Threads",
+          "tag": "v0.1.15"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pin favorite environments to the top of the list across your workspace.",
+          "topic": "Workspace",
+          "tag": "v0.1.15"
+        },
+        {
+          "kind": "New",
+          "text": "Install and sign in to Claude Code, Codex and Antigravity from the welcome page.",
+          "topic": "Getting started",
+          "tag": "v0.1.15"
         }
+      ],
+      "releases": [
+        "v0.1.15"
       ]
     },
     {
@@ -202,7 +229,34 @@
           "text": "The AI library adds transcription support.",
           "topic": "Tools and models",
           "sha": "3746faa4efcb6fe85de9791203b8e01807e543fc"
+        },
+        {
+          "kind": "New",
+          "text": "On supported Gemini APIs, the read tool can open audio and video files.",
+          "topic": "Attachments",
+          "tag": "v2.4.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sessions can recover when a provider rejects too many attachments or an oversized request.",
+          "topic": "Sessions",
+          "tag": "v2.4.6"
+        },
+        {
+          "kind": "New",
+          "text": "Paste an image to mention the attachment by name in the desktop composer.",
+          "topic": "Desktop",
+          "tag": "v2.4.6"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The experimental speed selector, /speed and /fast commands and model_speeds flag were removed.",
+          "topic": "Models",
+          "tag": "v2.4.6"
         }
+      ],
+      "releases": [
+        "v2.4.6"
       ]
     },
     {
@@ -488,7 +542,22 @@
           "text": "Stopping a chat now closes its child MCP processes.",
           "topic": "Interface",
           "sha": "500547fa8059069cb0c864f7d33185184ca74872"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Clients stay connected during certificate renewal if a replacement certificate is unusable.",
+          "topic": "Connections",
+          "tag": "v2026.12.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "WhatsApp rechecks sender limits before delivering queued messages.",
+          "topic": "Messaging",
+          "tag": "v2026.12.5"
         }
+      ],
+      "releases": [
+        "v2026.12.5"
       ]
     }
   ]

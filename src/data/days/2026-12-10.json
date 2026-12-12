@@ -422,7 +422,28 @@
           "text": "Mention suggestions take account of the places already attached to your message.",
           "topic": "Conversations",
           "sha": "5a32becda7dede7a6bb683d9b7302110844b7670"
+        },
+        {
+          "kind": "New",
+          "text": "Radius memberships provide access to inference in Pi.",
+          "topic": "Models",
+          "tag": "v1.9.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Exported sessions now count the same token usage and cost as the session view.",
+          "topic": "Sessions",
+          "tag": "v1.9.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resizing long transcripts with non-ASCII text is faster.",
+          "topic": "Performance",
+          "tag": "v1.9.1"
         }
+      ],
+      "releases": [
+        "v1.9.1"
       ]
     },
     {
@@ -512,7 +533,22 @@
           "text": "Idle sessions now save memories before automatically shortening conversation history.",
           "topic": "Agents",
           "sha": "2fd27eae7d0efa3ffbef1f3b3ca231dbc94862b7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Slack answers return to the channel where you asked, even after an acknowledgement.",
+          "topic": "Messaging",
+          "tag": "v2026.12.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Claude CLI delivers its answer even if another note arrives while it works.",
+          "topic": "Messaging",
+          "tag": "v2026.12.8"
         }
+      ],
+      "releases": [
+        "v2026.12.8"
       ]
     }
   ]

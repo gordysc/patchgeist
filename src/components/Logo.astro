@@ -1,15 +1,14 @@
 ---
-import { base } from '../feed';
+import { logoPath } from '../catalog';
 interface Props {
   project: { id: string; name: string };
 }
 const { project } = Astro.props;
-const files = import.meta.glob('/public/*.{svg,png,webp}', { query: '?url' });
-const file = Object.keys(files).find((key) => key.startsWith('/public/' + project.id + '.'));
+const file = logoPath(project);
 ---
 
 {file ? (
-  <img class={'logo ' + project.id} src={base + file.slice(8)} alt="" />
+  <img class={'logo ' + project.id} src={file} alt="" />
 ) : (
   <span class="logo fallback" aria-hidden="true">
     {project.name[0]}

@@ -1,0 +1,17 @@
+---
+import Layout from '../../components/Layout.astro';
+import DirectoryTabs from '../../components/DirectoryTabs.astro';
+import Watchlists from '../../components/Watchlists';
+---
+
+<Layout
+  title="Watchlists — Patchgeist"
+  heading="Watchlists"
+  subtitle="Collect projects and share a feed."
+  section="Projects"
+>
+  <div class="wrap directory">
+    <DirectoryTabs lists />
+    <Watchlists client:load />
+  </div>
+</Layout>

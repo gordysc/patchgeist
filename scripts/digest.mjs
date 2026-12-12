@@ -62,56 +62,159 @@ export async function commitsFor(repo, date, get = request) {
   return changes;
 }
 
-// GitHub can list a release created as a draft well before it was published.
-// Scan all pages once per repository and index by publication day in UTC.
-export async function releaseHistory(repo, get = request) {
+// A REST page of binary-heavy releases can include tens of megabytes of asset
+// metadata. With a token, ask for just the fields the digest needs.
+export async function* releasePages(repo, get = request, authenticated = !!process.env.GITHUB_TOKEN) {
+  if (!authenticated) {
+    for (let page = 1; ; page++) {
+      const url = new URL('https://api.github.com/repos/' + repo + '/releases?per_page=100&page=' + page);
+      const rows = await get(url, { headers: githubHeaders() });
+      yield rows;
+      if (rows.length < 100) return;
+    }
+  }
+  const [owner, name] = repo.split('/');
+  const query = `query($owner:String!,$name:String!,$cursor:String) {
+    repository(owner:$owner,name:$name) {
+      releases(first:100,after:$cursor) {
+        nodes { draft:isDraft prerelease:isPrerelease published_at:publishedAt tag_name:tagName body:description }
+        pageInfo { hasNextPage endCursor }
+      }
+    }
+  }`;
+  let cursor = null;
+  for (;;) {
+    const { data, errors } = await get(new URL('https://api.github.com/graphql'), {
+      method: 'POST',
+      headers: { ...githubHeaders(), 'Content-Type': 'application/json' },
+      body: JSON.stringify({ query, variables: { owner, name, cursor } }),
+    });
+    const page = data?.repository?.releases;
+    if (errors?.length || !page)
+      throw new Error(
+        'Could not read releases for ' + repo + ': ' + (errors?.[0]?.message ?? 'missing repository'),
+      );
+    yield page.nodes;
+    if (!page.pageInfo.hasNextPage) return;
+    if (!page.pageInfo.endCursor || page.pageInfo.endCursor === cursor)
+      throw new Error('Missing release cursor for ' + repo);
+    cursor = page.pageInfo.endCursor;
+  }
+}
+
+// A release may be drafted well before it is published. Read every page once
+// and group stable versions by actual publication date in UTC.
+export async function releaseHistory(repo, get = request, authenticated) {
   const days = new Map();
-  for (let page = 1; ; page++) {
-    const url = new URL('https://api.github.com/repos/' + repo + '/releases?per_page=100&page=' + page);
-    const rows = await get(url, { headers: githubHeaders() });
+  for await (const rows of releasePages(repo, get, authenticated)) {
     for (const { draft, prerelease, tag_name, body, published_at } of rows) {
       if (draft || prerelease || !published_at || !tag_name) continue;
       const date = published_at.slice(0, 10);
       if (!days.has(date)) days.set(date, new Map());
       days.get(date).set(tag_name, body ?? '');
     }
-    if (rows.length < 100) return days;
   }
+  return days;
 }
 
 const histories = new Map();
+// Some release posts point to the full changelog in the project repository.
+// Read only the expected file at that tag, never a URL supplied by a release author.
+export async function publishedNotes(repo, tag, body, get = request) {
+  if (
+    repo !== 'openclaw/openclaw' ||
+    !/^v[0-9.]+$/.test(tag) ||
+    !body.includes('openclaw-release-publication:docs-v1')
+  )
+    return body;
+  const url = new URL('https://api.github.com/repos/' + repo + '/contents/CHANGELOG/' + tag.slice(1) + '.md');
+  url.searchParams.set('ref', tag);
+  const file = await get(url, { headers: githubHeaders() });
+  return file.encoding === 'base64' ? Buffer.from(file.content, 'base64').toString('utf8') : '';
+}
+
 export async function releasesFor(repo, date) {
   if (!histories.has(repo)) histories.set(repo, releaseHistory(repo));
-  return (await histories.get(repo)).get(date) ?? new Map();
+  const releases = new Map();
+  for (const [tag, body] of (await histories.get(repo)).get(date) ?? []) {
+    releases.set(tag, await publishedNotes(repo, tag, body));
+  }
+  return releases;
+}
+
+// Keep upgrade warnings grounded in the source, even if a rewrite loses the label.
+export function isBreaking(title) {
+  return (
+    /^(?:[\w-]+(?:\([^)]*\))?!:|\[?breaking(?:[ -]changes?)?\]?(?:\s|:|$))/i.test(title) ||
+    /\b(?:drop(?:ped|s)? support for|no longer supports?|incompatible with (?:older|previous)|migration required|requires? (?:a )?manual migration)\b/i.test(
+      title,
+    ) ||
+    /\b(?:removed|deprecated) (?:the )?[\w.-]+ (?:flag|command|endpoint|api)\b/i.test(title) ||
+    /^(?:remove[ds]?|deprecate[ds]?) (?:the )?(?:legacy )?.{0,68}\b(?:commands?|options?|flags?|endpoints?|apis?|support for)(?=[.,:]|$| and | in | for )/i.test(
+      title,
+    )
+  );
 }
 
 export function releaseCandidates(tag, notes) {
   const candidates = [];
   let inCode = false;
+  const headings = [];
   for (const line of notes.split(/\r?\n/)) {
     if (/^\s*(```|~~~)/.test(line)) inCode = !inCode;
-    if (inCode || !/^\s*[-*+]\s+/.test(line)) continue;
+    if (inCode) continue;
+    const heading = line.match(/^(#{1,6})\s+(.+)/);
+    if (heading) {
+      headings.length = heading[1].length - 1;
+      headings.push(heading[2].replace(/[*_]/g, ''));
+      continue;
+    }
+    if (!/^\s*[-*+]\s+/.test(line)) continue;
     const text = line
       .replace(/^\s*[-*+]\s+/, '')
       .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
       .replace(/[`*]/g, '')
       .replace(/\s+by @\S+ in https:\/\/github.com\/\S+$/i, '')
+      .replace(/\s*\(\s*#\d+[^)]*\).*$/, '')
       .trim();
-    if (text.length < 12 || /^(thanks|full changelog|new contributors|https?:)/i.test(text)) continue;
-    const kind = /^(added|new|introduc|support for)/i.test(text)
-      ? 'New'
-      : /^(fix|resolv|correct|prevent)/i.test(text)
+    if (
+      text.length < 12 ||
+      /^(thanks|full changelog|new contributors|https?:|#\d+\s|chore|ci:|test:|docs:|refactor:|bump )/i.test(
+        text,
+      )
+    )
+      continue;
+    const breaking =
+      headings.some((h) =>
+        /^(?:breaking|incompatible changes|upgrade notes|migration required)\b/i.test(h),
+      ) || isBreaking(text);
+    if (
+      !breaking &&
+      headings.some((h) =>
+        /^(?:changelog|thanks|contributors|documentation|chores|release verification|new contributors)$/i.test(
+          h,
+        ),
+      )
+    )
+      continue;
+    const kind = breaking
+      ? 'Breaking'
+      : /^(fix|resolv|correct|prevent)/i.test(text) || headings.some((h) => /^(?:bug )?fixes$/i.test(h))
         ? 'Fixed'
-        : 'Improved';
-    candidates.push({ tag, text: text.slice(0, 720), kind, topic: topicFor(text) });
+        : /^(added|new|introduc|support for|feat[(:])/i.test(text) ||
+            headings.some((h) => /^(?:new features|added)$/i.test(h))
+          ? 'New'
+          : 'Improved';
+    candidates.push({ tag, text: text.slice(0, 600), kind, topic: topicFor(text) });
   }
-  // Sample each category before filling the remaining slots in editorial order.
+  // Keep all upgrade warnings ahead of routine changes in the model's queue.
+  const warnings = candidates.filter((item) => item.kind === 'Breaking');
   const limit = Math.min(24, Math.max(8, Math.ceil(Math.sqrt(candidates.length) * 2.5)));
   const first = kinds.map((kind) => candidates.find((item) => item.kind === kind)).filter(Boolean);
-  return [...new Set([...first, ...candidates])].slice(0, limit);
+  return [...new Set([...warnings, ...first, ...candidates])].slice(0, Math.max(limit, warnings.length));
 }
 
-const kinds = ['New', 'Improved', 'Fixed'];
+const kinds = ['Breaking', 'New', 'Improved', 'Fixed'];
 const topics = [
   [
     'Accessibility and languages',
@@ -154,11 +257,13 @@ export function shortlist(commits) {
     const text = (raw ?? title).replace(/(?:\s*\((?:(?:closes )?#\d+|[A-Z]+-\d+)\))+\s*$/i, '').trim();
     if (text.length < 12 || text.length > 380 || /https?:|[<>]|^\[bot\]/i.test(text)) continue;
     const kind =
-      /^(feat|feature)$/i.test(type) || /^(add|introduce|allow|support)\b/i.test(text)
-        ? 'New'
-        : /^(fix|bugfix)$/i.test(type) || /^(fix|resolve|prevent)\b/i.test(text)
-          ? 'Fixed'
-          : 'Improved';
+      isBreaking(title) || isBreaking(text)
+        ? 'Breaking'
+        : /^(feat|feature)$/i.test(type) || /^(add|introduce|allow|support)\b/i.test(text)
+          ? 'New'
+          : /^(fix|bugfix)$/i.test(type) || /^(fix|resolve|prevent)\b/i.test(text)
+            ? 'Fixed'
+            : 'Improved';
     let score =
       /\b(you|users?|drag|drop|open|click|select|resize|search|settings|menu|keyboard|scroll|voice|touch|screen|theme|text|files?|faster|no longer|now|window|mobile|chat|photos?)\b/i.test(
         text,
@@ -186,6 +291,7 @@ export function shortlist(commits) {
       )
     )
       score -= 5;
+    if (kind === 'Breaking') score += 100;
     pool.push({
       sha,
       text,
@@ -205,6 +311,7 @@ export function shortlist(commits) {
     if (!item || selected.length >= limit || selected.includes(item)) return;
     if (!selected.some((other) => similar(other.text, item.text))) selected.push(item);
   }
+  for (const item of ranked.filter((i) => i.kind === 'Breaking')) pick(item);
   for (const kind of kinds) pick(ranked.find((item) => item.kind === kind));
   // Balance topics before taking second and subsequent changes from the same area.
   for (let n = 1; n <= 6 && selected.length < limit; n++) {
@@ -244,22 +351,21 @@ export function validate(items, candidates) {
   const result = [];
   for (const [index, candidate] of candidates.entries()) {
     const direct = candidate.sha && candidate.text.length <= 140 && clearSubject(candidate);
-    const text = direct || items['change' + index];
+    let text = direct || items['change' + index];
     if (
       typeof text !== 'string' ||
       text.length < 12 ||
       text.length > 175 ||
-      /[<>\n`]|https?:|www\.|::|\w_\w/i.test(text)
-    )
-      continue;
-    if (
-      !direct &&
-      /\b(no longer|never|not|without)\b/i.test(candidate.text) &&
-      !/\b(no longer|never|not|without|prevents?|stops?)\b/i.test(text)
-    )
-      continue;
-    if (result.some((other) => similar(other.text, text))) continue;
-    if (text.match(/\d+/g)?.some((n) => !candidate.text.includes(n))) continue;
+      /[<>\n`]|https?:|www\.|::|\w_\w/i.test(text) ||
+      (!direct &&
+        /\b(no longer|never|not|without)\b/i.test(candidate.text) &&
+        !/\b(no longer|never|not|without|prevents?|stops?)\b/i.test(text)) ||
+      text.match(/\d+/g)?.some((n) => !candidate.text.includes(n))
+    ) {
+      if (candidate.kind !== 'Breaking') continue;
+      text = 'Review the upstream compatibility notice before upgrading.';
+    }
+    if (result.some((other) => other.kind === candidate.kind && similar(other.text, text))) continue;
     const { kind, sha, tag, topic } = candidate;
     result.push({ kind, text: text.trim(), ...(tag ? { tag } : { sha }), topic });
   }
@@ -308,7 +414,8 @@ async function summarize(project, candidates) {
 async function summarizeBatches(project, candidates, writeSummary) {
   const highlights = [];
   for (let i = 0; i < candidates.length; i += 6) {
-    highlights.push(...(await writeSummary(project, candidates.slice(i, i + 6))));
+    const batch = candidates.slice(i, i + 6);
+    highlights.push(...(await writeSummary(project, batch)));
   }
   return highlights;
 }
@@ -321,29 +428,36 @@ export async function digest(
 ) {
   const entries = [];
   for (const project of projects) {
-    if (project.source === 'releases') {
-      const releases = await fetchReleases(project.repo, date);
-      if (!releases.size) continue;
-      const highlights = [];
-      for (const [tag, notes] of releases) {
-        const items = await summarizeBatches(project, releaseCandidates(tag, notes), writeSummary);
-        if (!items.length)
-          items.push({
-            kind: 'New',
-            text: 'A new version is available. Read the release notes on GitHub.',
-            tag,
-          });
-        highlights.push(...items);
-      }
-      entries.push({ project: project.id, releases: [...releases.keys()], highlights });
-    } else {
+    const releases = await fetchReleases(project.repo, date);
+    const highlights = [];
+    for (const [tag, notes] of releases) {
+      const items = await summarizeBatches(project, releaseCandidates(tag, notes), writeSummary);
+      if (!items.length)
+        items.push({
+          kind: 'New',
+          text: 'A new version is available. See the full change list on GitHub.',
+          tag,
+        });
+      highlights.push(...items);
+    }
+    let commitCount;
+    if (project.source !== 'releases') {
       const changes = await fetchCommits(project.repo, date);
       const candidates = shortlist(changes);
-      if (!candidates.length) continue;
-      const highlights = await summarizeBatches(project, candidates, writeSummary);
-      if (!highlights.length) throw new Error('No valid summaries for ' + project.name);
-      entries.push({ project: project.id, commitCount: changes.size, highlights });
+      if (candidates.length) {
+        const items = await summarizeBatches(project, candidates, writeSummary);
+        if (!items.length) throw new Error('No valid summaries for ' + project.name);
+        highlights.push(...items);
+        commitCount = changes.size;
+      }
     }
+    if (!highlights.length) continue;
+    entries.push({
+      project: project.id,
+      ...(commitCount ? { commitCount } : {}),
+      ...(releases.size ? { releases: [...releases.keys()] } : {}),
+      highlights,
+    });
     console.log(date, project.name, entries.at(-1).highlights.length, 'highlights');
   }
   return { date, entries };

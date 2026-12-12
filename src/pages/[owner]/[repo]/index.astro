@@ -1,12 +1,18 @@
 ---
+import { ArrowUpRight } from '@lucide/astro';
 import projects from '../../../data/projects.json';
 import Layout from '../../../components/Layout.astro';
 import Feed from '../../../components/Feed.astro';
-import { routeParams } from '../../../feed';
+import Follow from '../../../components/Follow';
+import Logo from '../../../components/Logo.astro';
+import Activity from '../../../components/Activity.astro';
+import { routeParams, orgPath, ownerOf, repoPath } from '../../../feed';
+import { projectRSS } from '../../../subscriptions';
 export function getStaticPaths() {
   return projects.map((project) => ({ params: routeParams(project.repo), props: { project } }));
 }
 const { project } = Astro.props;
+const owner = ownerOf(project.repo);
 ---
 
 <Layout
@@ -16,6 +22,27 @@ const { project } = Astro.props;
     project.source === 'releases' ? 'Release notes, in plain English.' : 'Daily updates, in plain English.'
   }
   description={project.description}
+  feedPath={projectRSS(project.repo)}
+  card={{
+    path: repoPath(project.repo) + 'card.png',
+    alt: project.name + ' changelog on Patchgeist. ' + project.description,
+  }}
 >
+  <div class="wrap">
+    <div class="profile">
+      <Logo project={project} />
+      <div>
+        <p>{project.description}</p>
+        <div class="profile-links">
+          <a href={orgPath(owner)}>More from @{owner}</a>
+          <a href={'https://github.com/' + project.repo}>
+            {project.repo} <ArrowUpRight size={14} />
+          </a>
+        </div>
+      </div>
+      <Follow client:load target={project.id} name={project.name} />
+    </div>
+    <Activity project={project} />
+  </div>
   <Feed selected={project.id} />
 </Layout>

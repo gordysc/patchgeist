@@ -334,7 +334,22 @@
           "text": "OpenRouter video model listings identify models that reject reference images.",
           "topic": "Models and apps",
           "sha": "25f8c456690ee295db4debec71eba1c462791ad7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The extended-stable Gateway update preserves the selected model when a subagent returns a result.",
+          "topic": "Gateway",
+          "tag": "v2026.10.35"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The Gateway can recover complete ACP replies after disconnecting.",
+          "topic": "Gateway",
+          "tag": "v2026.10.35"
         }
+      ],
+      "releases": [
+        "v2026.10.35"
       ]
     }
   ]

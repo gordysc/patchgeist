@@ -1,0 +1,371 @@
+---
+import { ArrowUpRight, ArrowRight, CalendarDays, Link, MailOpen, Rss, TriangleAlert } from '@lucide/astro';
+import Layout from './Layout.astro';
+import Logo from './Logo.astro';
+import { ChangeLabel } from './ReaderUI';
+import { base, displayDate, repoPath } from '../feed';
+import { digestPath, storyPath, daily, weekly } from '../digests';
+import { weeklyRSS, dailyRSS, warningRSS } from '../subscriptions';
+import type { Edition } from '../editions';
+interface Props {
+  edition?: Edition;
+  dated?: boolean;
+}
+const { edition, dated = false } = Astro.props;
+const isWeekly = edition?.weekly ?? Astro.url.pathname.includes('/weekly/');
+const title = isWeekly ? 'Weekly digest' : 'Daily Brief';
+const archive = isWeekly ? weekly : daily;
+const label = edition
+  ? isWeekly
+    ? displayDate(edition.start, 'medium') + ' – ' + displayDate(edition.end, 'medium')
+    : displayDate(edition.end, 'full')
+  : '';
+const path =
+  edition && (!isWeekly || archive.some((e) => e.end === edition.end))
+    ? digestPath(edition.end, isWeekly)
+    : base + 'digests/weekly/';
+const index = archive.findIndex((e) => e.end === edition?.end);
+const previous = archive[index + 1];
+const next = index > 0 ? archive[index - 1] : undefined;
+const selected = edition?.stories ?? [];
+const warnings = edition?.warnings.filter((w) => !selected.includes(w)) ?? [];
+---
+
+<Layout
+  section="Digests"
+  heading={title}
+  title={title + (label ? ' · ' + label : '') + ' — Patchgeist'}
+  subtitle={isWeekly ? 'Seven days of project highlights.' : 'Today’s highlights, in plain English.'}
+  description={
+    selected
+      .slice(0, 2)
+      .map((s) => s.entry.name + ' · ' + s.item.text)
+      .join(' ') || 'Concise summaries of changes to your developer tools.'
+  }
+  feedPath={isWeekly ? weeklyRSS : dailyRSS}
+>
+  <div class="wrap editions">
+    <nav aria-label="Digest frequency" class="filters tabs">
+      <a href={base + 'digests/'} aria-current={!isWeekly ? 'page' : undefined}>
+        <MailOpen size={16} />
+        Daily Brief
+      </a>
+      <a href={base + 'digests/weekly/'} aria-current={isWeekly ? 'page' : undefined}>
+        <CalendarDays size={16} />
+        Weekly digest
+      </a>
+    </nav>
+    <div class="issue">
+      <div>
+        <div class="issue-heading">
+          <h2>{label || 'No editions yet'}</h2>
+          {edition && (
+            <button class="square" data-copy={path} title="Copy digest link" aria-label="Copy digest link">
+              <Link size={17} />
+            </button>
+          )}
+        </div>
+        {edition && selected.length > 0 ? (
+          <article class="letter">
+            <div class="letter-mast">
+              <span>
+                Selected from {edition.count} {edition.count === 1 ? 'change' : 'changes'}
+                {edition.versions > 0
+                  ? ' including ' + edition.versions + (edition.versions === 1 ? ' release' : ' releases')
+                  : ''}
+                .
+              </span>
+              <div class="stamp" aria-hidden="true">
+                <img src={base + 'ghost.svg'} width="28" height="28" alt="" />
+              </div>
+            </div>
+            {selected.map((story) => (
+              <section class="story">
+                <div class="story-meta">
+                  <a href={repoPath(story.entry.repo)}>
+                    <Logo project={story.entry} />
+                    {story.entry.name}
+                  </a>
+                  <ChangeLabel kind={story.item.kind} />
+                  <span>
+                    {isWeekly && displayDate(story.date, 'medium') + ' · '}
+                    {story.item.tag ?? 'Development'}
+                  </span>
+                </div>
+                <h3>
+                  <a href={storyPath(story)}>
+                    {story.item.text}
+                    <ArrowUpRight size={17} />
+                  </a>
+                </h3>
+              </section>
+            ))}
+            {warnings.length > 0 && (
+              <section class="alerts">
+                <h3>
+                  <TriangleAlert size={17} /> Before you upgrade
+                </h3>
+                {warnings.map((row) => (
+                  <a href={storyPath(row)}>
+                    <strong>{row.entry.name}</strong> {row.item.text}
+                  </a>
+                ))}
+                <a class="subscribe-warning" href={warningRSS}>
+                  Subscribe to breaking changes <Rss size={14} />
+                </a>
+              </section>
+            )}
+          </article>
+        ) : (
+          <div class="empty">
+            <img width="106" src={base + 'sleeping.svg'} alt="" />
+            <h2>No changes to report</h2>
+            <a href={base} class="primary">
+              Browse all updates
+            </a>
+          </div>
+        )}
+        {edition && (
+          <nav class="adjacent" aria-label="Adjacent editions">
+            {previous && (
+              <a href={digestPath(previous.end, isWeekly)}>← {displayDate(previous.end, 'medium')}</a>
+            )}
+            {next && (
+              <a class="next" href={digestPath(next.end, isWeekly)}>
+                {displayDate(next.end, 'medium')} <ArrowRight size={16} />
+              </a>
+            )}
+          </nav>
+        )}
+      </div>
+      <aside>
+        <h2>{isWeekly ? 'Weekly editions' : 'Every morning'}</h2>
+        <p>
+          {isWeekly
+            ? 'The live digest covers the last seven archived days. Each dated edition covers Saturday through Friday.'
+            : 'Get up to five highlights from the previous UTC day, with a mix of projects and topics.'}
+        </p>
+        <button class="action" data-dialog="subscribe">
+          <Rss size={15} /> Subscribe with RSS
+        </button>
+        <h2>Past editions</h2>
+        {dated && (
+          <a class="latest-issue" href={base + 'digests/' + (isWeekly ? 'weekly/' : '')}>
+            Back to latest <ArrowRight size={14} />
+          </a>
+        )}
+        {archive.length ? (
+          <div class="history">
+            {archive.map((issue) => (
+              <a
+                href={digestPath(issue.end, isWeekly)}
+                aria-current={edition?.end === issue.end ? 'page' : undefined}
+              >
+                {displayDate(issue.end, 'long')}
+              </a>
+            ))}
+          </div>
+        ) : (
+          <p>The first week is still in progress.</p>
+        )}
+      </aside>
+    </div>
+  </div>
+</Layout>
+
+<style>
+  .editions {
+    margin-top: 28px;
+  }
+  .issue {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 235px;
+    gap: 45px;
+  }
+  .issue-heading,
+  .story-meta,
+  .letter-mast {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .issue-heading {
+    justify-content: space-between;
+    margin-bottom: 16px;
+  }
+  .letter {
+    padding: 20px 32px 12px;
+  }
+  .letter-mast {
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--dim);
+    justify-content: space-between;
+    padding-bottom: 16px;
+  }
+  .letter-mast span {
+    max-width: 75%;
+  }
+  .stamp {
+    padding: 7px;
+    background: var(--tint);
+    border: 2px dashed var(--accent);
+    transform: rotate(8deg);
+    position: relative;
+    image-rendering: pixelated;
+  }
+  .stamp::before {
+    content: '';
+    width: 50px;
+    height: 12px;
+    border-block: 2px solid var(--dim);
+    background: linear-gradient(transparent 42%, var(--dim) 42% 58%, transparent 58%);
+    position: absolute;
+    left: -44px;
+    top: 15px;
+    opacity: 0.35;
+  }
+  .story {
+    border-top: 1px solid var(--line);
+    padding: 22px 0 24px;
+  }
+  .story-meta {
+    flex-wrap: wrap;
+    gap: 6px 12px;
+  }
+  .story-meta a {
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  .story-meta :global(.logo) {
+    width: 24px;
+    height: 24px;
+  }
+  .story-meta span {
+    font-size: 13px;
+    color: var(--dim);
+    margin-left: auto;
+    overflow-wrap: anywhere;
+  }
+  .story h3 {
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: 520;
+    line-height: 1.5;
+    letter-spacing: -0.014em;
+  }
+  .story h3 a {
+    display: inline;
+  }
+  .story h3 :global(svg) {
+    display: inline;
+    vertical-align: middle;
+    color: var(--accent);
+    margin-left: 6px;
+  }
+  .story:first-of-type h3 {
+    font-size: clamp(22px, 2.2vw, 28px);
+    letter-spacing: -0.035em;
+    font-weight: 680;
+    line-height: 1.27;
+  }
+  .alerts {
+    padding: 20px 0;
+    border-top: 1px solid var(--line);
+  }
+  .alerts h3 {
+    color: var(--danger);
+    font-size: 18px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+  .alerts a {
+    display: block;
+    margin-top: 14px;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  .alerts a:hover {
+    text-decoration: underline;
+  }
+  .alerts .subscribe-warning,
+  .latest-issue {
+    display: inline-flex;
+    color: var(--accent);
+    font-size: 14px;
+    font-weight: 600;
+  }
+  aside {
+    padding-top: 5px;
+  }
+  aside h2 {
+    font-size: 19px;
+    margin-bottom: 12px;
+  }
+  aside p {
+    line-height: 1.55;
+    font-size: 15px;
+    color: var(--dim);
+  }
+  aside button {
+    margin: 16px 0 30px;
+  }
+  .history {
+    margin-top: 10px;
+    display: grid;
+    gap: 6px;
+    max-height: 400px;
+    overflow: auto;
+    padding: 5px;
+  }
+  .history a {
+    font-size: 15px;
+    color: var(--type);
+    padding: 6px 0;
+  }
+  .history a:hover,
+  .history [aria-current] {
+    color: var(--accent);
+    font-weight: 650;
+  }
+  @media (max-width: 800px) {
+    .issue {
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+  }
+  @media (max-width: 540px) {
+    .letter {
+      padding: 16px 16px 8px;
+    }
+    .letter-mast {
+      font-size: 14px;
+    }
+    .stamp::before {
+      width: 24px;
+      left: -18px;
+    }
+    .story h3 {
+      font-size: 16px;
+    }
+    .story-meta span {
+      margin: 0;
+    }
+    .story-meta a {
+      font-size: 15px;
+    }
+    .issue-heading {
+      gap: 5px;
+    }
+    .issue-heading h2 {
+      font-size: 18px;
+    }
+    .story {
+      padding: 18px 0;
+    }
+    .tabs a {
+      font-size: 14px;
+    }
+  }
+</style>

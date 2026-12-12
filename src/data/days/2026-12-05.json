@@ -124,7 +124,34 @@
           "text": "Generated videos are easier to save on iOS.",
           "sha": "aacb49720148c1c64c472c24c18e63847ac7336f",
           "topic": "Chat"
+        },
+        {
+          "kind": "New",
+          "text": "Copy a chat table as a PNG image on the web.",
+          "topic": "Sharing",
+          "tag": "v0.1.14"
+        },
+        {
+          "kind": "New",
+          "text": "Unlock password-protected file previews.",
+          "topic": "Files and search",
+          "tag": "v0.1.14"
+        },
+        {
+          "kind": "New",
+          "text": "Connect Jira Cloud as a standalone issue tracker.",
+          "topic": "Issue tracking",
+          "tag": "v0.1.14"
+        },
+        {
+          "kind": "New",
+          "text": "EPUB books support captions and read-along narration.",
+          "topic": "Reading",
+          "tag": "v0.1.14"
         }
+      ],
+      "releases": [
+        "v0.1.14"
       ]
     },
     {
@@ -384,7 +411,22 @@
           "text": "Plugins can keep selected tools loaded within a shared limit.",
           "topic": "Search and models",
           "sha": "d85e7260003906657add460b2ce9810f58f94f7c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Interrupted plugin installs wait for capability approval before loading.",
+          "topic": "Plugins",
+          "tag": "v2026.12.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Switching to a backup model after a rate limit avoids repeating commands.",
+          "topic": "Models",
+          "tag": "v2026.12.3"
         }
+      ],
+      "releases": [
+        "v2026.12.3"
       ]
     }
   ]

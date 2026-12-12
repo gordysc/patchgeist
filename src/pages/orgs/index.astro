@@ -2,6 +2,7 @@
 import { ArrowUpRight, ChevronRight } from '@lucide/astro';
 import { base, repoPath, organizations } from '../../feed';
 import DirectoryTabs from '../../components/DirectoryTabs.astro';
+import Follow from '../../components/Follow';
 import Layout from '../../components/Layout.astro';
 import Logo from '../../components/Logo.astro';
 ---
@@ -20,6 +21,7 @@ import Logo from '../../components/Logo.astro';
           <h2>
             <a href={base + 'orgs/' + owner + '/'}>@{owner}</a>
           </h2>
+          <Follow client:load target={'@' + owner} name={'@' + owner} />
           <a class="repo" href={'https://github.com/' + owner} target="_blank" rel="noopener">
             GitHub
             <ArrowUpRight size={14} />

@@ -226,7 +226,28 @@
           "text": "Automatic recovery for MCP connections is now always on.",
           "topic": "Navigation",
           "sha": "d418ec4b7d5a381bddd8e511d370603104fda3ee"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The recommended_api flag was removed. Models use their recommended API by default.",
+          "topic": "Models",
+          "tag": "v2.4.4"
+        },
+        {
+          "kind": "New",
+          "text": "Open settings in a separate window and browse themes by color swatch.",
+          "topic": "Desktop",
+          "tag": "v2.4.4"
+        },
+        {
+          "kind": "New",
+          "text": "Paste a session ID in the command palette to open it directly.",
+          "topic": "Sessions",
+          "tag": "v2.4.4"
         }
+      ],
+      "releases": [
+        "v2.4.4"
       ]
     },
     {
@@ -423,7 +444,40 @@
           "text": "Only owners can access the Plugins tab in Super Admin.",
           "topic": "Administration",
           "sha": "d36733a79b2a1868a309ea4baa2610b380654e46"
+        },
+        {
+          "kind": "Breaking",
+          "text": "On Windows, extensions launching Git Bash must pass commands through the shell environment variable. WSL launchers are exempt.",
+          "topic": "Windows",
+          "tag": "v1.8.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "New sessions use the working directory’s default location. Pass sessionDir explicitly to keep the previous location.",
+          "topic": "Sessions",
+          "tag": "v1.8.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Custom OpenRouter image models using chat completions must change their API name to openrouter-chat-images.",
+          "topic": "Providers",
+          "tag": "v1.8.0"
+        },
+        {
+          "kind": "New",
+          "text": "Pi can use the stateless MCP protocol with servers that reject initialization.",
+          "topic": "Connections",
+          "tag": "v1.8.0"
+        },
+        {
+          "kind": "New",
+          "text": "The model picker can show cached models before llama.cpp loads them.",
+          "topic": "Models",
+          "tag": "v1.8.0"
         }
+      ],
+      "releases": [
+        "v1.8.0"
       ]
     },
     {
@@ -513,7 +567,22 @@
           "text": "Media generation tools can show the provider’s current list of available models.",
           "topic": "Models",
           "sha": "7a0fceb44597f9e6168c39ef5645d03cb3613f76"
+        },
+        {
+          "kind": "Improved",
+          "text": "In-place upgrades need less disk space because they skip a full copy of your state.",
+          "topic": "Updates",
+          "tag": "v2026.12.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Chats with small context windows can continue after compaction.",
+          "topic": "Conversations",
+          "tag": "v2026.12.2"
         }
+      ],
+      "releases": [
+        "v2026.12.2"
       ]
     }
   ]

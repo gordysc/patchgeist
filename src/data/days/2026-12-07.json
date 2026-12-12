@@ -408,7 +408,22 @@
           "text": "Accepted reports from other agents survive a pause in the session.",
           "topic": "Tools",
           "sha": "33fe585d344933b1759f174e0e5108eb676d11a8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restarting keeps accepted follow-ups and results from child tasks.",
+          "topic": "Sessions",
+          "tag": "v2026.12.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Transcription and media generation respect the caller’s model policy.",
+          "topic": "Permissions",
+          "tag": "v2026.12.4"
         }
+      ],
+      "releases": [
+        "v2026.12.4"
       ]
     }
   ]

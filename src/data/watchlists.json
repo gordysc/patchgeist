@@ -1,0 +1,6 @@
+[
+  { "name": "Terminal coding agents", "projects": ["opencode", "codex", "claude-code", "antigravity-cli", "pi"] },
+  { "name": "AI coding workspaces", "projects": ["t3code", "opencode", "zed"] },
+  { "name": "Built with Rust", "projects": ["rune", "codex", "zed"] },
+  { "name": "Personal agents", "projects": ["pi", "openclaw"] }
+]

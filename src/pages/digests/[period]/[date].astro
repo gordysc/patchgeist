@@ -1,0 +1,12 @@
+---
+import Digest from '../../../components/Digest.astro';
+import { daily, weekly } from '../../../digests';
+export function getStaticPaths() {
+  return [...daily, ...weekly].map((edition) => ({
+    params: { period: edition.weekly ? 'weekly' : 'daily', date: edition.end },
+    props: { edition },
+  }));
+}
+---
+
+<Digest edition={Astro.props.edition} dated />

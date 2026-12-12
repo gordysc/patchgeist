@@ -1,48 +1,31 @@
-import projects from './data/projects.json';
-
-type Entry = {
-  project: string;
-  commitCount?: number;
-  releases?: string[];
-  highlights: {
-    kind: 'New' | 'Improved' | 'Fixed';
-    text: string;
-    sha?: string;
-    tag?: string;
-    topic?: string;
-  }[];
-};
-type Day = { date: string; entries: Entry[] };
+import { tagsFor } from './tags';
+// Build-time archive. Client-side readers load older months only when needed.
+import { byId } from './catalog';
+import type { Day, Update } from './model';
+export * from './catalog';
+export * from './model';
 
 const days = import.meta.glob<Day>('./data/days/*.json', { eager: true, import: 'default' });
-export const feed = Object.values(days)
+export const archive: Day[] = Object.values(days)
+  .map((day) => ({
+    ...day,
+    entries: day.entries.map((e) => ({
+      ...e,
+      highlights: e.highlights.map((item) => ({ ...item, tags: tagsFor(item) })),
+    })),
+  }))
+  .sort((a, b) => b.date.localeCompare(a.date));
+export const latest = archive[0]?.date ?? '';
+export const earliest = archive.at(-1)?.date ?? '';
+export const feed = archive
   .filter((day) => day.entries.length)
-  .sort((a, b) => b.date.localeCompare(a.date))
   .map((day) => ({
     date: day.date,
-    entries: day.entries.map((entry) => {
-      const project = projects.find((p) => p.id === entry.project);
+    entries: day.entries.map((entry): Update => {
+      const project = byId.get(entry.project);
       if (!project) throw new Error('Unknown project ' + entry.project);
       return { ...entry, ...project, anchor: entry.project + '-' + day.date };
     }),
   }));
-
-export const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
-export const displayDate = (date: string, style: 'full' | 'medium' = 'full') =>
-  new Date(date).toLocaleDateString('en-US', { dateStyle: style, timeZone: 'UTC' });
-
-export const ownerOf = (repo: string) => repo.split('/')[0].toLowerCase();
-export const organizations = Object.groupBy(projects, (p) => ownerOf(p.repo));
-
-export const repoPath = (repo: string) => base + repo.toLowerCase() + '/';
-export const dayPath = (repo: string, date: string) => repoPath(repo) + date + '/';
-export const commitsPath = (repo: string, date: string) =>
-  'https://github.com/' + repo + '/commits?since=' + date + 'T00:00:00Z&until=' + date + 'T23:59:59Z';
-export const routeParams = (slug: string) => {
-  const [owner, repo] = slug.toLowerCase().split('/');
-  return { owner, repo };
-};
-export type Update = (typeof feed)[number]['entries'][number];
-
-export const releasePath = (repo: string, tag: string) =>
-  'https://github.com/' + repo + '/releases/tag/' + encodeURIComponent(tag);
+export const timeline = feed.flatMap(({ date, entries }) => entries.map((entry) => ({ date, entry })));
+export const byProject = Object.groupBy(timeline, (row) => row.entry.id);
