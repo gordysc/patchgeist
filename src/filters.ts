@@ -11,17 +11,27 @@ const empty = one('.empty');
 const step = 3;
 let limit = step;
 
-let date = '';
+const picker = one<HTMLDialogElement>('#dates');
+const available = days.map(day => day.dataset.date!);
+const latest = available[0];
+const params = new URLSearchParams(location.search);
+const iso = (date: Date) => date.toISOString().slice(0,10);
+const shift = (day: string, n: number) => iso(new Date(Date.parse(day) + n * 86400000));
+const format = (day: string, dateStyle: 'medium' | 'full') =>
+  new Date(day).toLocaleDateString('en-US', {dateStyle, timeZone:'UTC'});
+let date = available.find(day => day === params.get('date')) ?? '';
+let range = !date && ['7','30'].includes(params.get('days') ?? '') ? Number(params.get('days')) : 0;
+let month = (date || latest || '').slice(0,7);
 
 function update(reset = true) {
   if (reset) limit = step;
   const query = search.value.trim().toLowerCase();
+  const first = range && latest ? shift(latest, 1 - range) : '';
   let count = 0;
   for (const day of days) {
     let found = false;
     for (const entry of day.querySelectorAll('article')) {
-      entry.hidden = !!((date && day.dataset.date !== date) ||
-
+      entry.hidden = !!((date && day.dataset.date !== date) || day.dataset.date! < first ||
         !entry.textContent.toLowerCase().includes(query));
       const details = entry.querySelector('details');
       if (details && query) details.open = !entry.hidden && details.textContent.toLowerCase().includes(query);
@@ -29,8 +39,8 @@ function update(reset = true) {
     }
     day.hidden = !found || ++count > limit;
   }
-  dateButton.hidden = !date;
-  one('#clear-date span').textContent = date;
+  dateButton.hidden = !(date || range);
+  one('#clear-date span').textContent = date ? format(date, 'medium') : 'Last ' + range + ' days';
   more.hidden = count <= limit;
   empty.hidden = count > 0;
 }
@@ -38,6 +48,7 @@ function update(reset = true) {
 function revealLink() {
   const entry = document.getElementById(location.hash.slice(1));
   if (entry?.matches('article')) {
+    range = 0;
     date = search.value = '';
     limit = Math.max(step, days.indexOf(entry.closest('.day')!) + 1);
     update(false);
@@ -48,8 +59,8 @@ window.addEventListener('hashchange', revealLink);
 revealLink();
 more.onclick = () => { limit += step; update(false); };
 search.oninput = () => update();
-dateButton.onclick = () => { date = ''; update(); };
-one('#clear').onclick = () => { date = search.value = ''; update(); search.focus(); };
+dateButton.onclick = () => apply();
+one('#clear').onclick = () => { search.value = ''; apply(); search.focus(); };
 document.addEventListener('keydown', e => {
   if (e.key === '/' && !e.ctrlKey && !e.metaKey && e.target !== search && !document.querySelector('dialog[open]')) {
     e.preventDefault();
@@ -57,8 +68,78 @@ document.addEventListener('keydown', e => {
   }
 });
 
-for (const button of all('[data-day]')) button.onclick = () => {
-  date = button.dataset.day!;
-  button.closest('dialog')!.close();
+function apply(value = '', span = 0) {
+  date = value;
+  range = span;
+  const url = new URL(location.href);
+  url.hash = '';
+  url.searchParams.delete('date');
+  url.searchParams.delete('days');
+  if (date) url.searchParams.set('date', date);
+  if (range) url.searchParams.set('days', String(range));
+  history.replaceState(null, '', url);
+  picker.close();
   update();
+  one('.calendar').focus();
+}
+
+const grid = one('.grid');
+const prev = one<HTMLButtonElement>('#prev');
+const next = one<HTMLButtonElement>('#next');
+const presets = all('.presets button') as HTMLButtonElement[];
+for (const button of presets) button.onclick = () => apply('', Number(button.value));
+
+function renderMonth() {
+  const start = new Date(month + '-01');
+  one('.month strong').textContent = start.toLocaleDateString('en-US', {month:'long',year:'numeric',timeZone:'UTC'});
+  prev.disabled = month <= available.at(-1)!.slice(0,7);
+  next.disabled = month >= latest.slice(0,7);
+  for (const button of presets)
+    button.setAttribute('aria-pressed', String(!date && range === Number(button.value)));
+  const first = range ? shift(latest, 1 - range) : '';
+  grid.replaceChildren();
+  for (let i = 0; i < 31; i++) {
+    const day = shift(iso(start), i);
+    if (!day.startsWith(month)) break;
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = String(i + 1);
+    if (!i) button.style.gridColumnStart = String(start.getUTCDay() + 1);
+    button.disabled = !available.includes(day);
+    button.dataset.day = day;
+    button.setAttribute('aria-label', format(day,'full'));
+    button.setAttribute('aria-pressed', String(date === day || (!!range && day >= first && day <= latest && !button.disabled)));
+    button.onclick = () => apply(day);
+    grid.append(button);
+  }
+}
+
+function changeMonth(step: number) {
+  const start = new Date(month + '-01');
+  start.setUTCMonth(start.getUTCMonth() + step);
+  month = iso(start).slice(0,7);
+  renderMonth();
+}
+prev.onclick = () => changeMonth(-1);
+next.onclick = () => changeMonth(1);
+one('.calendar').onclick = () => {
+  month = (date || latest).slice(0,7);
+  renderMonth();
+  picker.showModal();
+  grid.querySelector<HTMLButtonElement>('[data-day="' + (date || latest) + '"]')?.focus({focusVisible: false} as FocusOptions);
+};
+grid.onkeydown = e => {
+  const arrow: Record<string, number> = { ArrowLeft:-1, ArrowRight:1, ArrowUp:-7, ArrowDown:7 };
+  const day = (e.target as HTMLElement).dataset.day;
+  if (!day || !arrow[e.key]) return;
+  e.preventDefault();
+  const change = arrow[e.key];
+  const target = shift(day,change);
+  const nextDay = change < 0 ? available.find(d => d <= target) : available.findLast(d => d >= target);
+  if (!nextDay) return;
+  if (!nextDay.startsWith(month)) {
+    month = nextDay.slice(0,7);
+    renderMonth();
+  }
+  grid.querySelector<HTMLButtonElement>('[data-day="' + nextDay + '"]')?.focus();
 };

@@ -68,7 +68,7 @@ header nav { display: flex; align-items: center; gap: 26px; height: 72px; font-s
 .sky .wrap { height: clamp(210px,16vw,258px); display: flex; align-items: center; position: relative; padding-bottom: 2%; }
 h1 { font-size: clamp(46px,4.2vw,64px); letter-spacing: -.063em; font-weight: 820; line-height: 1.1; }
 .sky p { margin-top: 12px; color: #494064; font-size: clamp(18px,1.45vw,22px); letter-spacing: -.025em; font-weight: 480; }
-[data-theme=dark] .valley { filter: brightness(.6) saturate(1.25) hue-rotate(-12deg); }
+[data-theme=dark] .valley { filter: brightness(.68) saturate(1.45) hue-rotate(-10deg); }
 [data-theme=dark] .sky, [data-theme=dark] .sky p { color: white; }
 .spirit { position: absolute; right: 11%; top: 42%; transform: translateY(-50%); width: clamp(112px, 9vw, 144px); }
 .spirit img { width: 100%; }
@@ -127,9 +127,6 @@ dialog p { color: var(--type); line-height: 1.6; margin: 16px 0; }
 dialog a { color: var(--accent); font-weight: 600; }
 dialog a:hover { text-decoration: underline; }
 .close { position: absolute; right: 17px; top: 18px; }
-.dates { margin-top: 18px; display: grid; gap: 4px; max-height: 50vh; overflow: auto; }
-.dates button { justify-content: start; padding: 10px; border-radius: 7px; }
-.dates button:hover { background: var(--tint); }
 [role=status] { position: fixed; inset: auto 50% 25px auto; transform: translateX(50%); padding: 10px 16px; background: var(--ink); color: var(--surface); border-radius: 9px; }
 @media (max-width: 900px) {
   .spirit { right: 6%; }
@@ -229,3 +226,27 @@ h1 { overflow-wrap: anywhere; }
   .sky .wrap > div:first-child { max-width: 78%; }
   .sky h1 { font-size: clamp(25px,7.4vw,37px); }
 }
+#dates { width: min(396px, calc(100% - 26px)); padding: 24px; }
+.presets { display: flex; gap: 6px; margin-top: 20px; }
+.presets button { flex: auto; font-size: 13px; height: 35px; border: 1px solid var(--line); border-radius: 8px; }
+.presets [aria-pressed=true] { background: var(--tint); color: var(--accent); border-color: var(--accent); }
+.month { display: flex; justify-content: space-between; align-items: center; margin-block: 20px 12px; }
+.month strong { letter-spacing: -.02em; }
+button:disabled { cursor: default; color: var(--dim); opacity: .44; }
+button.square:disabled { background: transparent; }
+.week, .grid { display: grid; grid-template-columns: repeat(7,1fr); text-align: center; }
+.week { font-size: 13px; font-weight: 600; color: var(--dim); margin-bottom: 9px; }
+.grid { gap: 4px; }
+.grid button { position: relative; aspect-ratio: 1; border-radius: 10px; font-size: 15px; }
+.grid button:enabled { background: var(--tint); color: var(--accent); }
+.grid button:is([aria-pressed=true],:enabled:hover) { background: var(--button); color: white; }
+.grid button:enabled::after, .legend i { content: ''; width: 4px; height: 4px; border-radius: 50%; background: currentColor; }
+.grid button:enabled::after { position: absolute; bottom: 10%; }
+.legend { display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 13px; color: var(--dim); margin-top: 20px; }
+.legend i { color: var(--accent); width: 6px; height: 6px; }
+@media (max-width: 380px) {
+  #dates { padding: 20px 14px; }
+  .grid { gap: 2px; }
+  .presets button { font-size: 12px; }
+}
+[data-theme=dark] .sky::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(115deg, #281c63b8 18%, #4c379152 73%, #38307650); }

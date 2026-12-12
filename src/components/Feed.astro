@@ -2,6 +2,7 @@
 import { ArrowUpRight, CalendarDays, ChevronDown, GitCommitHorizontal, LayoutGrid, Link, Search, X } from '@lucide/astro';
 import projects from '../data/projects.json';
 import { feed as archive, base, ownerOf, organizations, displayDate } from '../feed';
+import Calendar from './Calendar.astro';
 import Logo from './Logo.astro';
 import Highlights from './Highlights.astro';
 
@@ -29,8 +30,8 @@ const feed = selected || owner
             <input id="search" type="search" aria-label="Search updates" placeholder="Search updates" />
             <kbd>/</kbd>
           </label>
-          <button class="square calendar" data-dialog="dates" title="Filter by date" aria-label="Filter by date"><CalendarDays size={19} /></button>
-          <button id="clear-date" hidden><span></span><X size={15} /></button>
+          <button class="square calendar" disabled={!feed.length} title="Filter by date" aria-label="Filter by date"><CalendarDays size={19} /></button>
+          <button id="clear-date" title="Clear date filter" hidden><span></span><X size={15} /></button>
         </div>
         <div id="results">
           {feed.map((day, index) => (
@@ -66,11 +67,5 @@ const feed = selected || owner
         </div>
         <button class="more" hidden>Show older updates <ChevronDown size={16} /></button>
       </div>
-    <dialog id="dates" aria-labelledby="dates-title">
-      <h2 id="dates-title">Filter by date</h2>
-      <div class="dates">
-        <button data-day="">All dates</button>
-        {feed.map(day => <button data-day={day.date}>{displayDate(day.date)}</button>)}
-      </div>
-    </dialog>
+<Calendar />
 <script src="../filters.ts"></script>
