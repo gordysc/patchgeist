@@ -90,5 +90,11 @@
     "name": "Next.js",
     "repo": "vercel/next.js",
     "description": "The React framework for building full-stack web apps, with server rendering, routing and the Turbopack bundler."
+  },
+  {
+    "id": "hex",
+    "name": "Hex",
+    "repo": "anomalyco/hex",
+    "description": "Local voice dictation for Mac, Windows, and Linux."
   }
 ]
