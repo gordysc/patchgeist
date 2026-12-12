@@ -15,7 +15,7 @@ npm run build
 npm run preview
 ```
 
-To propose a project, see [CONTRIBUTING.md](CONTRIBUTING.md). The directory, organization pages and filters come from [projects.json](src/data/projects.json). A project URL such as `/projects/rune/?date=2026-12-11` works as a bookmark.
+To propose a project, see [CONTRIBUTING.md](CONTRIBUTING.md). The directory, organization pages and filters come from [projects.json](src/data/projects.json). A project URL such as `/anomalyco/rune/?date=2026-12-11` works as a bookmark. A full daily recap lives at a URL like `/anomalyco/rune/2026-12-11/`.
 
 ## Daily updates
 
@@ -35,4 +35,4 @@ docker stop patchgeist-model
 
 Every push to main runs tests, Astro checks and a static build for GitHub Pages. The custom domain is configured in GitHub Pages, with DNS in Route 53. The required **Verify site** check runs on pull requests. The daily workflow also runs this check on a temporary branch before fast-forwarding main and publishing the verified archive in the same run. A concurrent update to main prevents a stale fast-forward. Rerun the workflow to catch up.
 
-The first eight days include manually edited highlights. Project icons come from [Rune](https://github.com/anomalyco/rune/blob/dev/www/public/favicon.svg) and [T3 Code](https://github.com/pingdotgg/t3code/blob/main/assets/prod/logo.svg) and belong to their respective owners.
+The first nine days include manually edited highlights. Project icons come from [Rune](https://github.com/anomalyco/rune/blob/dev/www/public/favicon.svg) and [T3 Code](https://github.com/pingdotgg/t3code/blob/main/assets/prod/logo.svg) and belong to their respective owners.

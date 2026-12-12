@@ -1,25 +1,45 @@
 ---
 import { ArrowUpRight, ChevronRight } from '@lucide/astro';
-import { base, organizations } from '../../feed';
+import { base, repoPath, organizations } from '../../feed';
 import DirectoryTabs from '../../components/DirectoryTabs.astro';
 import Layout from '../../components/Layout.astro';
 import Logo from '../../components/Logo.astro';
 ---
-<Layout heading="Organizations" title="Organizations — Patchgeist" subtitle="Follow projects from the same team." directory>
+
+<Layout
+  heading="Organizations"
+  title="Organizations — Patchgeist"
+  subtitle="Follow projects from the same team."
+  directory
+>
   <div class="wrap directory">
     <DirectoryTabs orgs />
     {Object.entries(organizations).map(([owner, members]) => (
       <article>
         <div class="project">
-          <h2><a href={base + 'orgs/' + owner + '/'}>@{owner}</a></h2>
-          <a class="repo" href={'https://github.com/' + owner} target="_blank" rel="noopener">GitHub<ArrowUpRight size={14}/></a>
+          <h2>
+            <a href={base + 'orgs/' + owner + '/'}>@{owner}</a>
+          </h2>
+          <a class="repo" href={'https://github.com/' + owner} target="_blank" rel="noopener">
+            GitHub
+            <ArrowUpRight size={14} />
+          </a>
         </div>
         <div class="members">
-          {members!.map(p => <a href={base + 'projects/' + p.id + '/'}><Logo project={p}/>{p.name}</a>)}
+          {members!.map((p) => (
+            <a href={repoPath(p.repo)}>
+              <Logo project={p} />
+              {p.name}
+            </a>
+          ))}
         </div>
         <div class="project-links">
-          <a href={base + 'orgs/' + owner + '/'}>View updates <ChevronRight size={16}/></a>
-          <span>{members!.length} tracked {members!.length === 1 ? 'project' : 'projects'}</span>
+          <a href={base + 'orgs/' + owner + '/'}>
+            View updates <ChevronRight size={16} />
+          </a>
+          <span>
+            {members!.length} tracked {members!.length === 1 ? 'project' : 'projects'}
+          </span>
         </div>
       </article>
     ))}

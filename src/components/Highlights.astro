@@ -1,52 +1,32 @@
 ---
-import { ArrowUpRight, ChevronDown, Sparkles, Wrench, Zap } from '@lucide/astro';
-import type { feed } from '../feed';
-
-interface Props { entry: (typeof feed)[number]['entries'][number] }
-const { entry } = Astro.props;
+import { ArrowUpRight, Sparkles, Wrench, Zap } from '@lucide/astro';
+import type { Update } from '../feed';
+interface Props {
+  repo: string;
+  items: Update['highlights'];
+}
+const { repo, items } = Astro.props;
 const icon = { New: Sparkles, Improved: Zap, Fixed: Wrench };
-const count = entry.highlights.length >= 10 ? 5 : 3;
-const more = entry.highlights.slice(count);
-const groups = Object.groupBy(more, item => item.topic || 'Other updates');
-const first = entry.highlights.slice(0, count);
 ---
+
 <ul>
-  {first.map(({ kind, sha, text }) => {
+  {items.map(({ kind, sha, text }) => {
     const Icon = icon[kind];
     return (
       <li>
-        <a href={'https://github.com/' + entry.repo + '/commit/' + sha} target="_blank" rel="noopener" title="View commit on GitHub">
-          <span class={'kind ' + kind}><Icon size={14} /> {kind}</span>
-          <span>{text}</span><ArrowUpRight size={15} class="go" />
+        <a
+          href={'https://github.com/' + repo + '/commit/' + sha}
+          target="_blank"
+          rel="noopener"
+          title="View commit on GitHub"
+        >
+          <span class={'kind ' + kind}>
+            <Icon size={14} /> {kind}
+          </span>
+          <span>{text}</span>
+          <ArrowUpRight size={15} class="go" />
         </a>
       </li>
     );
   })}
 </ul>
-{more.length > 0 && (
-  <details>
-    <summary>
-      <span class="expand">Show {more.length} more {more.length === 1 ? 'change' : 'changes'}</span>
-      <span class="collapse">Show fewer changes</span>
-      <ChevronDown size={16} />
-    </summary>
-    {Object.entries(groups).map(([topic, changes]) => (
-      <section>
-        <h4>{topic}</h4>
-        <ul>
-          {changes!.map(({kind,sha,text}) => {
-            const Icon = icon[kind];
-            return (
-              <li>
-                <a href={'https://github.com/' + entry.repo + '/commit/' + sha} target="_blank" rel="noopener" title="View commit on GitHub">
-                  <span class={'kind ' + kind}><Icon size={14} /> {kind}</span>
-                  <span>{text}</span><ArrowUpRight size={15} class="go" />
-                </a>
-              </li>
-            );
-          })}
-        </ul>
-      </section>
-    ))}
-  </details>
-)}

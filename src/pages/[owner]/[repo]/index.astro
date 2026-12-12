@@ -1,0 +1,19 @@
+---
+import projects from '../../../data/projects.json';
+import Layout from '../../../components/Layout.astro';
+import Feed from '../../../components/Feed.astro';
+import { routeParams } from '../../../feed';
+export function getStaticPaths() {
+  return projects.map((project) => ({ params: routeParams(project.repo), props: { project } }));
+}
+const { project } = Astro.props;
+---
+
+<Layout
+  heading={project.name}
+  title={project.name + ' changelog — Patchgeist'}
+  subtitle="Daily updates, in plain English."
+  description={project.description}
+>
+  <Feed selected={project.id} />
+</Layout>

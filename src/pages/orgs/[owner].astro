@@ -3,10 +3,16 @@ import { organizations } from '../../feed';
 import Layout from '../../components/Layout.astro';
 import Feed from '../../components/Feed.astro';
 export function getStaticPaths() {
-  return Object.keys(organizations).map(owner => ({ params: { owner } }));
+  return Object.keys(organizations).map((owner) => ({ params: { owner } }));
 }
 const { owner } = Astro.params;
 ---
-<Layout heading={'@' + owner} title={owner + ' updates — Patchgeist'} subtitle="Updates across tracked projects." directory>
+
+<Layout
+  heading={'@' + owner}
+  title={owner + ' updates — Patchgeist'}
+  subtitle="Updates across tracked projects."
+  directory
+>
   <Feed owner={owner} />
 </Layout>

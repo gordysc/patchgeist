@@ -1,32 +1,44 @@
 ---
 import { ArrowUpRight, ChevronRight, GitPullRequest } from '@lucide/astro';
 import projects from '../../data/projects.json';
-import { base, ownerOf, feed, displayDate } from '../../feed';
+import { base, repoPath, ownerOf, feed, displayDate } from '../../feed';
 import Layout from '../../components/Layout.astro';
 import DirectoryTabs from '../../components/DirectoryTabs.astro';
 import Logo from '../../components/Logo.astro';
 ---
+
 <Layout heading="Projects" title="Projects — Patchgeist" subtitle="Browse the projects we follow." directory>
   <div class="wrap directory">
     <DirectoryTabs />
-    {projects.map(p => {
-      const latest = feed.find(day => day.entries.some(entry => entry.id === p.id));
+    {projects.map((p) => {
+      const latest = feed.find((day) => day.entries.some((entry) => entry.id === p.id));
       return (
         <article>
           <div class="project">
             <Logo project={p} />
-            <h2><a href={base + 'projects/' + p.id + '/'}>{p.name}</a></h2>
-            <a class="repo" href={'https://github.com/' + p.repo} target="_blank" rel="noopener">{p.repo}<ArrowUpRight size={14}/></a>
+            <h2>
+              <a href={repoPath(p.repo)}>{p.name}</a>
+            </h2>
+            <a class="repo" href={'https://github.com/' + p.repo} target="_blank" rel="noopener">
+              {p.repo}
+              <ArrowUpRight size={14} />
+            </a>
           </div>
           <p>{p.description}</p>
-          <a class="owner" href={base + 'orgs/' + ownerOf(p.repo) + '/'}>@{ownerOf(p.repo)}</a>
+          <a class="owner" href={base + 'orgs/' + ownerOf(p.repo) + '/'}>
+            @{ownerOf(p.repo)}
+          </a>
           <div class="project-links">
-            <a href={base + 'projects/' + p.id + '/'}>View changelog <ChevronRight size={16}/></a>
-            {latest && <span>Updated {displayDate(latest.date,'medium')}</span>}
+            <a href={repoPath(p.repo)}>
+              View changelog <ChevronRight size={16} />
+            </a>
+            {latest && <span>Updated {displayDate(latest.date, 'medium')}</span>}
           </div>
         </article>
       );
     })}
-    <a class="contribute" href="https://github.com/gordysc/patchgeist/blob/main/CONTRIBUTING.md"><GitPullRequest size={18} /> Suggest a project on GitHub <ArrowUpRight size={15}/></a>
+    <a class="contribute" href="https://github.com/gordysc/patchgeist/blob/main/CONTRIBUTING.md">
+      <GitPullRequest size={18} /> Suggest a project on GitHub <ArrowUpRight size={15} />
+    </a>
   </div>
 </Layout>

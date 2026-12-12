@@ -7,55 +7,55 @@
       "highlights": [
         {
           "kind": "New",
-          "text": "Added text selection features on iOS, including drag handles and edit menu. Undo gestures now work.",
+          "text": "You can drag text selection handles, open the edit menu and use undo gestures on iOS.",
           "sha": "8cbec8400fe9bdd403339b0aa82c710d45bb467a",
           "topic": "Mobile"
         },
         {
           "kind": "Improved",
-          "text": "Improved image and app-icon handling, using pure-integer 2x2 mipmaps.",
+          "text": "Rune uses simpler integer calculations to resize app icons and prepare smaller copies of an image.",
           "sha": "d8d121464cd4bb3d986637a23ad56243f5f80cbb",
           "topic": "Files and search"
         },
         {
           "kind": "Fixed",
-          "text": "Fixed text layout issues on synchronous fallback registration.",
+          "text": "Text layout updates when a new fallback font becomes available.",
           "sha": "6e789ba9c41d79d31ec8ce5d6255e62d259d1c7a",
           "topic": "Editing and input"
         },
         {
           "kind": "New",
-          "text": "Replaced Lua-based rune-luau and luau-panel with pure-Rust rune-psychoscript.",
+          "text": "Rune replaced its Luau scripting tools with a scripting engine written in Rust.",
           "sha": "7e6567fd6bef958a2fd28b03584e065e8eb62803",
           "topic": "Other updates"
         },
         {
           "kind": "New",
-          "text": "Added new window-local-only features for shared-windows.",
+          "text": "Refreshing one window can now leave the other windows idle.",
           "sha": "aa259234dea007abc3de4e48e532630b6b525506",
           "topic": "Desktop"
         },
         {
           "kind": "New",
-          "text": "You can preview drag movements in-app as you move a thread.",
+          "text": "A preview follows the pointer when you drag something inside an app.",
           "sha": "712f5f507bb70315cb80fdd646dbaeb9750b9d34",
           "topic": "Editing and input"
         },
         {
           "kind": "New",
-          "text": "Text fields on iOS can now be typed into through UITextInput.",
+          "text": "Text fields on iOS now use the system’s text input tools.",
           "sha": "2b2a2d333e99c7947807e4980552f6a7e9179368",
           "topic": "Mobile"
         },
         {
           "kind": "New",
-          "text": "Scroll viewports auto-scroll during in-app drags.",
+          "text": "Dragging an item near the edge of a scrollable area makes it scroll automatically.",
           "sha": "3e160e88976c0267ee4589f3ab2e29d8b4868db0",
           "topic": "Editing and input"
         },
         {
           "kind": "Fixed",
-          "text": "Topmost window z-order is resolved for cross-window drags.",
+          "text": "Dragging between overlapping windows targets the window on top.",
           "sha": "31d028cfd531c378625b6e700c01c83c245c5b71",
           "topic": "Editing and input"
         }
@@ -67,31 +67,31 @@
       "highlights": [
         {
           "kind": "New",
-          "text": "iOS terminal now uses official libghostty-vt, like web and Android.",
+          "text": "The iOS terminal now uses the same Ghostty terminal engine as Android and the web.",
           "sha": "08acacd321992e44731d4424fa267a3e787b6a3f",
           "topic": "Mobile"
         },
         {
           "kind": "Improved",
-          "text": "Server stops re-snapshotting unused repositories, improving efficiency.",
+          "text": "After each turn, the server skips taking new snapshots of repositories that stayed untouched.",
           "sha": "59d84c03d6246a62afc5148c590b307b8ffd1560",
           "topic": "Performance"
         },
         {
           "kind": "Fixed",
-          "text": "Mobile sharing issue fixed, no longer drops when backgrounded.",
+          "text": "Android shares now reach T3 even if the system closed the app in the background.",
           "sha": "7c34669e94dd59cb22f2e2b1aeffa042d1b31687",
           "topic": "Mobile"
         },
         {
           "kind": "Fixed",
-          "text": "Voice setup error fixed, no longer reports unplugged microphones.",
+          "text": "Voice setup waits for the device list before reporting a saved microphone as unplugged.",
           "sha": "7b6a2c96f646830f10183339c2031141dd2801ca",
           "topic": "Voice and media"
         },
         {
           "kind": "Improved",
-          "text": "Server search snippets scanning improved, faster results.",
+          "text": "Search previews skip unnecessary work on long runs of Japanese katakana.",
           "sha": "dc116144649abb7e6c2ebc487b15fe6ee8cf4f71",
           "topic": "Files and search"
         },
@@ -103,79 +103,79 @@
         },
         {
           "kind": "Fixed",
-          "text": "Opening a closed tab now restores side chats without deleting them.",
+          "text": "Reopening a closed tab no longer brings back a side chat you deleted.",
           "sha": "8b9558986e8703bfb91c44ae0ae1b5052d732598",
           "topic": "Workspace"
         },
         {
           "kind": "Fixed",
-          "text": "Diff files remain folded after being expanded.",
+          "text": "New files in a diff stay collapsed even if you expanded a different file.",
           "sha": "51c35570b29dc28611585d55b14e71a880f09f0d",
           "topic": "Code review and Git"
         },
         {
           "kind": "Fixed",
-          "text": "Keyboard focus is maintained during SQLite paging load.",
+          "text": "The SQLite viewer keeps keyboard focus while loading the next page.",
           "sha": "58fdc24e67a79c7fc5bbfa27a94978a4e6526963",
           "topic": "Editing and input"
         },
         {
           "kind": "Fixed",
-          "text": "French accents are correctly identified in voice language filters.",
+          "text": "Voice language search finds French even when your keyboard enters accents separately.",
           "sha": "a067c0fd1c36aefb6afbe0e6c19e08b8aa24dbc7",
           "topic": "Accessibility and languages"
         },
         {
           "kind": "Fixed",
-          "text": "Late launcher replies no longer interrupt running agents.",
+          "text": "A late response from the launcher no longer stops running Claude agents.",
           "sha": "e3cfabeaf925390fc951c247932289549f9364f9",
           "topic": "Agents and automation"
         },
         {
           "kind": "Fixed",
-          "text": "Unicode footnotes are preserved across Markdown file chunks.",
+          "text": "Footnotes with Unicode characters survive when Markdown files are read in sections.",
           "sha": "e00ef1f0eeca006ae43be6dd54be6ca069ea0a4a",
           "topic": "Files and search"
         },
         {
           "kind": "Fixed",
-          "text": "Kept keyboard focus in chapter and zoom buttons of EPUB reader at limits.",
+          "text": "The EPUB reader keeps keyboard focus on chapter and zoom buttons when you reach their limits.",
           "sha": "39d3eaa0bdf4663c7ec869e6f766e5f9df70462f",
           "topic": "Editing and input"
         },
         {
           "kind": "Fixed",
-          "text": "Removed install lock left behind by interrupted binary updates.",
+          "text": "An interrupted update no longer leaves a lock that blocks another install.",
           "sha": "85b38005d922fcbd2c30fd32fd0d76c66f06b041",
           "topic": "Other updates"
         },
         {
           "kind": "Fixed",
-          "text": "Kept Commits menu and Diff panel skeleton anchored during loading.",
+          "text": "The Commits menu and loading preview stay in place while a diff loads.",
           "sha": "a1ed7da8643435b5da66a831bdf9b0c398d232a3",
           "topic": "Code review and Git"
         },
         {
           "kind": "Fixed",
-          "text": "Stopped failed retries after 10 minutes for Claude.",
+          "text": "Claude turns that are still retrying no longer count as failures after ten minutes.",
           "sha": "5dea97de40d63e89da137e3132775167d78557e4",
           "topic": "Agents and automation"
         },
         {
           "kind": "Fixed",
-          "text": "Removed Back stop when closing Settings from directly opened thread.",
+          "text": "Closing Settings in a thread opened by a direct link no longer adds an extra Back step.",
           "sha": "065277a899d82979b7b431afd9586ec439693ee8",
           "topic": "Workspace"
         },
         {
           "kind": "Fixed",
-          "text": "Kept literal paths when linking existing voice models in speech.",
+          "text": "Linking an existing voice model preserves its exact file path.",
           "sha": "9b6695525cfd2e4a44b29ac9d91ebf2dc7e9d0cb",
           "topic": "Voice and media"
         },
         {
           "kind": "Improved",
-          "text": "You can skip the run history scan when finding a scheduled turn.",
+          "text": "Finding a scheduled turn no longer requires scanning the full run history.",
           "sha": "88df74df7af0a81db4a81275355f9c4643efbee3",
           "topic": "Performance"
         }

@@ -1,6 +1,7 @@
 ---
 import { ChevronLeft, ChevronRight } from '@lucide/astro';
 ---
+
 <dialog id="dates" aria-labelledby="dates-title">
   <h2 id="dates-title">Filter by date</h2>
   <div class="presets">
@@ -9,11 +10,21 @@ import { ChevronLeft, ChevronRight } from '@lucide/astro';
     <button value="30">Last 30 days</button>
   </div>
   <div class="month">
-    <button class="square" id="prev" aria-label="Previous month"><ChevronLeft size={18}/></button>
+    <button class="square" id="prev" aria-label="Previous month">
+      <ChevronLeft size={18} />
+    </button>
     <strong aria-live="polite"></strong>
-    <button class="square" id="next" aria-label="Next month"><ChevronRight size={18}/></button>
+    <button class="square" id="next" aria-label="Next month">
+      <ChevronRight size={18} />
+    </button>
   </div>
-  <div class="week" aria-hidden="true">{['Su','Mo','Tu','We','Th','Fr','Sa'].map(label => <span>{label}</span>)}</div>
+  <div class="week" aria-hidden="true">
+    {['Su', 'Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa'].map((label) => (
+      <span>{label}</span>
+    ))}
+  </div>
   <div class="grid" role="group" aria-label="Choose a day with updates"></div>
-  <div class="legend"><i></i> Updates available</div>
+  <div class="legend">
+    <i></i> Updates available
+  </div>
 </dialog>

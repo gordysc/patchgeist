@@ -15,6 +15,7 @@ const { heading, title, subtitle, description = subtitle, directory = false } = 
 const rss = new URL(base + 'rss.xml', Astro.site);
 const source = 'https://github.com/gordysc/patchgeist';
 ---
+
 <!doctype html>
 <html lang="en">
   <head>
@@ -27,7 +28,10 @@ const source = 'https://github.com/gordysc/patchgeist';
     <link rel="alternate" type="application/rss+xml" title="Patchgeist" href={rss} />
     <script is:inline>
       try {
-        if ((localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')) === 'dark')
+        if (
+          (localStorage.getItem('theme') ||
+            (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')) === 'dark'
+        )
           document.documentElement.dataset.theme = 'dark';
       } catch {}
     </script>
@@ -35,18 +39,47 @@ const source = 'https://github.com/gordysc/patchgeist';
   <body>
     <header>
       <nav class="wrap">
-        <a class="brand" href={base}><img src={base + 'ghost.svg'} width="33" height="33" alt="" />Patchgeist</a>
-        <a class:list={['nav-link', {selected: !directory}]} aria-current={!directory ? 'page' : undefined} href={base}>Changelog</a>
-        <a class:list={['nav-link', {selected: directory}]} aria-current={directory ? 'page' : undefined} href={base + 'projects/'}>Projects</a>
-        <button class="nav-link" data-dialog="about">About</button>
+        <a class="brand" href={base}>
+          <img src={base + 'ghost.svg'} width="33" height="33" alt="" />
+          Patchgeist
+        </a>
+        <a
+          class:list={['nav-link', { selected: !directory }]}
+          aria-current={!directory ? 'page' : undefined}
+          href={base}
+        >
+          Changelog
+        </a>
+        <a
+          class:list={['nav-link', { selected: directory }]}
+          aria-current={directory ? 'page' : undefined}
+          href={base + 'projects/'}
+        >
+          Projects
+        </a>
+        <button class="nav-link" data-dialog="about">
+          About
+        </button>
         <span class="divider"></span>
-        <button class="square theme" aria-label="Toggle dark mode" title="Toggle dark mode"><Moon /><Sun /></button>
-        <button class="primary" data-dialog="subscribe"><Rss size={17} /> RSS feed</button>
+        <button class="square theme" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <Moon />
+          <Sun />
+        </button>
+        <button class="primary" data-dialog="subscribe">
+          <Rss size={17} /> RSS feed
+        </button>
       </nav>
     </header>
     <main>
       <section class="sky">
-        <img class="valley" alt="" src={base + 'valley.png'} fetchpriority="high" />
+        <picture>
+          <source media="(max-width: 540px)" srcset={base + 'mobile-day.png'} />
+          <img class="manor day-art" alt="" src={base + 'manor-day.png'} />
+        </picture>
+        <picture>
+          <source media="(max-width: 540px)" srcset={base + 'mobile-night.png'} />
+          <img class="manor night-art" alt="" src={base + 'manor-night.png'} />
+        </picture>
         <div class="wrap">
           <div>
             <h1>{heading}</h1>
@@ -54,30 +87,54 @@ const source = 'https://github.com/gordysc/patchgeist';
           </div>
           <div class="spirit" aria-hidden="true">
             <img src={base + 'courier.svg'} alt="" />
-            <i></i><i></i><i></i><i></i>
+            <i></i>
+            <i></i>
+            <i></i>
+            <i></i>
           </div>
         </div>
       </section>
       <slot />
     </main>
     <footer class="wrap">
-      <a href={source} target="_blank" rel="noopener">Patchgeist on GitHub <ArrowUpRight size={15} /></a>
-      <a href={rss}><Rss size={15} /> RSS feed</a>
+      <a href={source} target="_blank" rel="noopener">
+        Patchgeist on GitHub <ArrowUpRight size={15} />
+      </a>
+      <a href={rss}>
+        <Rss size={15} /> RSS feed
+      </a>
     </footer>
 
     <dialog id="about" aria-labelledby="about-title">
       <h2 id="about-title">About Patchgeist</h2>
-      <p>Patchgeist turns a day of open source activity into a handful of highlights. We check each project’s default branch after midnight UTC.</p>
-      <p>Automated summaries can miss details. Some may still be waiting for a release. Select any highlight to read the original commit on GitHub.</p>
-      <a href={source} target="_blank" rel="noopener">See how it works <ArrowUpRight size={16} /></a>
+      <p>
+        Patchgeist turns a day of open source activity into a handful of highlights. We check each project’s
+        default branch after midnight UTC.
+      </p>
+      <p>
+        Automated summaries can miss details, and some changes may still be waiting for a release. Select any
+        highlight to read the original commit on GitHub.
+      </p>
+      <a href={source} target="_blank" rel="noopener">
+        See how it works <ArrowUpRight size={16} />
+      </a>
     </dialog>
     <dialog id="subscribe" aria-labelledby="rss-title">
       <h2 id="rss-title">Follow with RSS</h2>
       <p>Add this link to your feed reader to get new updates from every tracked project.</p>
-      <a href={rss}>{rss.href}<ArrowUpRight size={16} /></a>
-      <button class="primary" data-copy={rss.href}><Copy size={16} /> Copy feed link</button>
+      <a href={rss}>
+        {rss.href}
+        <ArrowUpRight size={16} />
+      </a>
+      <button class="primary" data-copy={rss.href}>
+        <Copy size={16} /> Copy feed link
+      </button>
     </dialog>
-    <template id="close"><button class="square close" aria-label="Close"><X size={20} /></button></template>
+    <template id="close">
+      <button class="square close" aria-label="Close">
+        <X size={20} />
+      </button>
+    </template>
     <div role="status" hidden></div>
     <script src="../controls.ts"></script>
   </body>

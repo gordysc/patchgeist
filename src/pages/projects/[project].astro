@@ -1,12 +1,24 @@
 ---
 import projects from '../../data/projects.json';
-import Layout from '../../components/Layout.astro';
-import Feed from '../../components/Feed.astro';
+import { repoPath } from '../../feed';
 export function getStaticPaths() {
-  return projects.map(p => ({params: { project: p.id }, props: { project: p }}));
+  return projects.map((project) => ({ params: { project: project.id }, props: { project } }));
 }
 const { project } = Astro.props;
+const url = repoPath(project.repo);
 ---
-<Layout heading={project.name} title={project.name + ' changelog — Patchgeist'} subtitle="Daily updates, in plain English." description={project.description}>
-  <Feed selected={project.id} />
-</Layout>
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>{project.name} has moved</title>
+    <meta name="robots" content="noindex" />
+    <link rel="canonical" href={new URL(url, Astro.site)} />
+    <script is:inline define:vars={{ url }}>
+      location.replace(url + location.search + location.hash);
+    </script>
+  </head>
+  <body>
+    <a href={url}>Open the {project.name} changelog</a>
+  </body>
+</html>

@@ -1,10 +1,17 @@
 ---
 import { base } from '../feed';
-interface Props { project: { id: string; name: string } }
+interface Props {
+  project: { id: string; name: string };
+}
 const { project } = Astro.props;
-const files = import.meta.glob('/public/*.{svg,png,webp}', {query: '?url'});
-const file = Object.keys(files).find(key => key.startsWith('/public/' + project.id + '.'));
+const files = import.meta.glob('/public/*.{svg,png,webp}', { query: '?url' });
+const file = Object.keys(files).find((key) => key.startsWith('/public/' + project.id + '.'));
 ---
-{file
-  ? <img class={'logo ' + project.id} src={base + file.slice(8)} alt="" />
-  : <span class="logo fallback" aria-hidden="true">{project.name[0]}</span>}
+
+{file ? (
+  <img class={'logo ' + project.id} src={base + file.slice(8)} alt="" />
+) : (
+  <span class="logo fallback" aria-hidden="true">
+    {project.name[0]}
+  </span>
+)}

@@ -1,71 +1,152 @@
 ---
-import { ArrowUpRight, CalendarDays, ChevronDown, GitCommitHorizontal, LayoutGrid, Link, Search, X } from '@lucide/astro';
+import {
+  ArrowRight,
+  ArrowUpRight,
+  CalendarDays,
+  ChevronDown,
+  GitCommitHorizontal,
+  LayoutGrid,
+  Link,
+  Search,
+  X,
+} from '@lucide/astro';
 import projects from '../data/projects.json';
-import { feed as archive, base, ownerOf, organizations, displayDate } from '../feed';
+import {
+  feed as archive,
+  base,
+  repoPath,
+  dayPath,
+  commitsPath,
+  ownerOf,
+  organizations,
+  displayDate,
+} from '../feed';
 import Calendar from './Calendar.astro';
 import Logo from './Logo.astro';
 import Highlights from './Highlights.astro';
 
-interface Props { selected?: string; owner?: string }
+interface Props {
+  selected?: string;
+  owner?: string;
+}
 const { selected, owner } = Astro.props;
 const choices = owner ? organizations[owner]! : projects;
-const current = projects.find(p => p.id === selected);
-const feed = selected || owner
-  ? archive.map(day => ({ ...day, entries: day.entries.filter(entry => selected ? entry.id === selected : ownerOf(entry.repo) === owner) })).filter(day => day.entries.length)
-  : archive;
+const current = projects.find((p) => p.id === selected);
+const feed =
+  selected || owner
+    ? archive
+        .map((day) => ({
+          ...day,
+          entries: day.entries.filter((entry) =>
+            selected ? entry.id === selected : ownerOf(entry.repo) === owner,
+          ),
+        }))
+        .filter((day) => day.entries.length)
+    : archive;
 ---
-      <div class="wrap">
-        {current && <div class="context"><a href={base + 'orgs/' + ownerOf(current.repo) + '/'}>More from @{ownerOf(current.repo)}</a><a href={'https://github.com/' + current.repo}>{current.repo}<ArrowUpRight size={14}/></a></div>}
-        <div class="controls">
-          <nav class="filters" aria-label="Filter by project">
-            <a href={owner ? base + 'orgs/' + owner + '/' : base} aria-current={!selected ? 'page' : undefined}><LayoutGrid size={16} /> All projects</a>
-            {choices.map(p => (
-              <a href={base + 'projects/' + p.id + '/'} aria-current={selected === p.id ? 'page' : undefined}>
-                <Logo project={p} />{p.name}
-              </a>
-            ))}
-          </nav>
-          <label class="search">
-            <Search size={18} />
-            <input id="search" type="search" aria-label="Search updates" placeholder="Search updates" />
-            <kbd>/</kbd>
-          </label>
-          <button class="square calendar" disabled={!feed.length} title="Filter by date" aria-label="Filter by date"><CalendarDays size={19} /></button>
-          <button id="clear-date" title="Clear date filter" hidden><span></span><X size={15} /></button>
+
+<div class="wrap">
+  {current && (
+    <div class="context">
+      <a href={base + 'orgs/' + ownerOf(current.repo) + '/'}>More from @{ownerOf(current.repo)}</a>
+      <a href={'https://github.com/' + current.repo}>
+        {current.repo}
+        <ArrowUpRight size={14} />
+      </a>
+    </div>
+  )}
+  <div class="controls">
+    <nav class="filters" aria-label="Filter by project">
+      <a href={owner ? base + 'orgs/' + owner + '/' : base} aria-current={!selected ? 'page' : undefined}>
+        <LayoutGrid size={16} /> All projects
+      </a>
+      {choices.map((p) => (
+        <a href={repoPath(p.repo)} aria-current={selected === p.id ? 'page' : undefined}>
+          <Logo project={p} />
+          {p.name}
+        </a>
+      ))}
+    </nav>
+    <label class="search">
+      <Search size={18} />
+      <input id="search" type="search" aria-label="Search updates" placeholder="Search updates" />
+      <kbd>/</kbd>
+    </label>
+    <button
+      class="square calendar"
+      disabled={!feed.length}
+      title="Filter by date"
+      aria-label="Filter by date"
+    >
+      <CalendarDays size={19} />
+    </button>
+    <button id="clear-date" title="Clear date filter" hidden>
+      <span></span>
+      <X size={15} />
+    </button>
+  </div>
+  <div id="results">
+    {feed.map((day, index) => (
+      <section class="day" data-date={day.date}>
+        <div class="dateline">
+          <h2>
+            <time datetime={day.date}>{displayDate(day.date)}</time>
+          </h2>
+          {index === 0 && <span class="latest">Latest</span>}
         </div>
-        <div id="results">
-          {feed.map((day, index) => (
-            <section class="day" data-date={day.date}>
-              <div class="dateline">
-                <h2><time datetime={day.date}>{displayDate(day.date)}</time></h2>
-                {index === 0 && <span class="latest">Latest</span>}
+        {day.entries.map((entry) => {
+          const url = 'https://github.com/' + entry.repo;
+          const preview = entry.highlights.slice(0, entry.highlights.length >= 10 ? 5 : 3);
+          const hiddenText = entry.highlights
+            .slice(preview.length)
+            .map((row) => row.text)
+            .join(' ');
+          return (
+            <article data-project={entry.id} data-rest={hiddenText} id={entry.anchor}>
+              <div class="project">
+                <Logo project={entry} />
+                <h3>
+                  <a href={dayPath(entry.repo, day.date)}>{entry.name}</a>
+                </h3>
+                <a class="repo" href={url} target="_blank" rel="noopener">
+                  {entry.repo} <ArrowUpRight size={14} />
+                </a>
+                <a class="commits" href={commitsPath(entry.repo, day.date)} target="_blank" rel="noopener">
+                  <GitCommitHorizontal size={18} />
+                  {entry.commitCount} {entry.commitCount === 1 ? 'commit' : 'commits'}
+                </a>
+                <span class="divider"></span>
+                <button
+                  class="share square"
+                  data-copy={dayPath(entry.repo, day.date)}
+                  title="Copy link"
+                  aria-label={'Copy link to ' + entry.name + ' on ' + day.date}
+                >
+                  <Link size={17} />
+                </button>
               </div>
-              {day.entries.map(entry => {
-                const url = 'https://github.com/' + entry.repo;
-                return (
-                  <article data-project={entry.id} id={entry.anchor}>
-                    <div class="project">
-                      <Logo project={entry} />
-                      <h3><a href={base + 'projects/' + entry.id + '/'}>{entry.name}</a></h3>
-                      <a class="repo" href={url} target="_blank" rel="noopener">{entry.repo} <ArrowUpRight size={14} /></a>
-                      <a class="commits" href={url + '/commits?since=' + day.date + 'T00:00:00Z&until=' + day.date + 'T23:59:59Z'} target="_blank" rel="noopener">
-                        <GitCommitHorizontal size={18} />{entry.commitCount} {entry.commitCount === 1 ? 'commit' : 'commits'}
-                      </a>
-                      <span class="divider"></span>
-                      <button class="share square" data-copy={'#' + entry.anchor} title="Copy link" aria-label={'Copy link to ' + entry.name + ' on ' + day.date}><Link size={17} /></button>
-                    </div>
-                    <Highlights entry={entry} />
-                  </article>
-                )
-              })}
-            </section>
-          ))}
-        </div>
-        <div class="empty" hidden>
-          <h2>{feed.length ? 'No matching updates' : 'No updates yet'}</h2>
-          <button class="primary" id="clear" hidden={!feed.length}>Clear filters</button>
-        </div>
-        <button class="more" hidden>Show older updates <ChevronDown size={16} /></button>
-      </div>
+              <Highlights repo={entry.repo} items={preview} />
+              <div class="view-details">
+                <a href={dayPath(entry.repo, day.date)}>
+                  {hiddenText ? 'View all ' + entry.highlights.length + ' changes' : 'View changelog'}
+                  <ArrowRight size={16} />
+                </a>
+              </div>
+            </article>
+          );
+        })}
+      </section>
+    ))}
+  </div>
+  <div class="empty" hidden>
+    <h2>{feed.length ? 'No matching updates' : 'No updates yet'}</h2>
+    <button class="primary" id="clear" hidden={!feed.length}>
+      Clear filters
+    </button>
+  </div>
+  <button class="more" hidden>
+    Show older updates <ChevronDown size={16} />
+  </button>
+</div>
 <Calendar />
 <script src="../filters.ts"></script>

@@ -1,10 +1,19 @@
 ---
 import { base } from '../feed';
 import { Building, FolderGit2 } from '@lucide/astro';
-interface Props { orgs?: boolean }
+interface Props {
+  orgs?: boolean;
+}
 const { orgs } = Astro.props;
 ---
+
 <nav class="filters tabs" aria-label="Browse by">
-  <a href={base + 'projects/'} aria-current={!orgs ? 'page' : undefined}><FolderGit2 size={17}/>Projects</a>
-  <a href={base + 'orgs/'} aria-current={orgs ? 'page' : undefined}><Building size={17}/>Organizations</a>
+  <a href={base + 'projects/'} aria-current={!orgs ? 'page' : undefined}>
+    <FolderGit2 size={17} />
+    Projects
+  </a>
+  <a href={base + 'orgs/'} aria-current={orgs ? 'page' : undefined}>
+    <Building size={17} />
+    Organizations
+  </a>
 </nav>
