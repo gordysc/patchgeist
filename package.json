@@ -11,7 +11,8 @@
     "preview": "astro preview",
     "digest": "node scripts/digest.mjs",
     "check": "astro check",
-    "test": "node --test scripts/*.test.mjs"
+    "test": "node --test scripts/*.test.mjs",
+    "verify": "npm test && npm run check && npm run build"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.20",

@@ -25,7 +25,7 @@ jobs:
     timeout-minutes: 30
     permissions:
       contents: write
-      actions: write
+      statuses: write
     steps:
       - uses: actions/checkout@v7
         with:
@@ -39,7 +39,9 @@ jobs:
         env:
           DAY: ${{ inputs.date }}
           GITHUB_TOKEN: ${{ github.token }}
-      - name: Verify the generated commit before advancing main
+      - run: npm ci
+      - run: npm run verify
+      - name: Record the verified archive and advance main
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -51,9 +53,12 @@ jobs:
             branch="daily/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
             git push origin "HEAD:refs/heads/$branch"
             trap 'git push origin --delete "$branch"' EXIT
-            url=$(gh workflow run verify.yml --ref "$branch")
-            echo "$url"
-            gh run watch "${url##*/}" --exit-status --interval 5
+            # Bot pushes do not start push workflows. Report the same verification
+            # suite on the new SHA so main still requires a passing check.
+            gh api "repos/$GITHUB_REPOSITORY/statuses/$(git rev-parse HEAD)" \
+              -f state=success -f context="Verify site" \
+              -f description="Tests, Astro checks and static build passed" \
+              -f target_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --silent
             git push origin HEAD:main
           fi
   build:
@@ -70,9 +75,7 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
-      - run: npm test
-      - run: npm run check
-      - run: npm run build
+      - run: npm run verify
       - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
