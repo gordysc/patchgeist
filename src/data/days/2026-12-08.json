@@ -150,6 +150,346 @@
           "topic": "Tools and workflows"
         }
       ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 137,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The desktop app can display MCP apps.",
+          "topic": "Highlights",
+          "sha": "1eac5b253dd42cd2e3560834be5569edf4789aff"
+        },
+        {
+          "kind": "New",
+          "text": "Close projects from Settings or the session sidebar.",
+          "topic": "Highlights",
+          "sha": "8bb36e8210a5b1f0ca564ab87f207a5f1cc0ff44"
+        },
+        {
+          "kind": "Improved",
+          "text": "The new navigation skips server grouping when you use a single server.",
+          "topic": "Highlights",
+          "sha": "0a00bd481b776371f8e764d5dbe2c72fdf7f6333"
+        },
+        {
+          "kind": "New",
+          "text": "Experimental settings include a switch for MCP apps.",
+          "topic": "Tools and models",
+          "sha": "769bf6bef91fc554cabf0766f09725f19bbbe44a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Remote MCP servers share a connection pool by default.",
+          "topic": "Tools and models",
+          "sha": "383873d1b2f0f0d93e9efd69e047176ce7f79867"
+        },
+        {
+          "kind": "New",
+          "text": "Copilot Auto supports multiple tiers.",
+          "topic": "Tools and models",
+          "sha": "a1464e14ee0ff67b664a958dc66b315276919aad"
+        },
+        {
+          "kind": "New",
+          "text": "Developers can call speech models through the AI library.",
+          "topic": "Tools and models",
+          "sha": "1e6e8dc1ce1a5efa4dc849946fbc963517a6bf37"
+        },
+        {
+          "kind": "New",
+          "text": "The AI library adds transcription support.",
+          "topic": "Tools and models",
+          "sha": "3746faa4efcb6fe85de9791203b8e01807e543fc"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 80,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Connected apps can attach another environment while Codex is working.",
+          "topic": "Highlights",
+          "sha": "6ee6193ecb0bd3fc4ed7175c17c8aeee36298a4c"
+        },
+        {
+          "kind": "New",
+          "text": "Codex supports Enterprise consumption plans.",
+          "topic": "Highlights",
+          "sha": "e95ce115961057321db135be91ceaf8280c5e39d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Apps can start loading pages of thread history before the live thread finishes indexing.",
+          "topic": "Highlights",
+          "sha": "06767c17ff73f6de41aaa5f9b560148900c8b782"
+        },
+        {
+          "kind": "New",
+          "text": "Code Mode tools can specify the structure of their results.",
+          "topic": "Tools",
+          "sha": "06e3d9bbb00953e87a7c53742c8ed4055f1626c7"
+        },
+        {
+          "kind": "New",
+          "text": "Windows launchers can provide named pipes for MCP connections.",
+          "topic": "Tools",
+          "sha": "fd7b067b5f953869e75cb57731c2eb39e802bc9e"
+        },
+        {
+          "kind": "New",
+          "text": "The Cloud CLI can connect even when a task needs to run locally.",
+          "topic": "Tools",
+          "sha": "44bad110a3b971f06f9e133e81f6cd6af0986770"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.340"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pasting twice in quick succession no longer loses text.",
+          "topic": "Highlights",
+          "tag": "v2.1.340"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resuming after an interruption restores messages that were missing mid-response.",
+          "topic": "Highlights",
+          "tag": "v2.1.340"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A stalled Git command no longer freezes Claude Code when you quit or resume.",
+          "topic": "Highlights",
+          "tag": "v2.1.340"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Intel Linux containers on Apple silicon Macs can run Claude Code without crashing.",
+          "topic": "Desktop and administration",
+          "tag": "v2.1.340"
+        },
+        {
+          "kind": "New",
+          "text": "Administrators can set a fixed reasoning effort for their organization.",
+          "topic": "Desktop and administration",
+          "tag": "v2.1.340"
+        },
+        {
+          "kind": "New",
+          "text": "Eligible Vertex AI organizations can use Google sign-in through /login.",
+          "topic": "Desktop and administration",
+          "tag": "v2.1.340"
+        },
+        {
+          "kind": "Improved",
+          "text": "Claude now warns when an organization’s plugin fails to install or a transcript can’t be saved.",
+          "topic": "Desktop and administration",
+          "tag": "v2.1.340"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.5.26"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Search remote conversations from /resume or by typing a conversation mention.",
+          "topic": "Highlights",
+          "tag": "1.5.26"
+        },
+        {
+          "kind": "New",
+          "text": "Manage credentials inside remote chats with /credentials.",
+          "topic": "Highlights",
+          "tag": "1.5.26"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Remote Control machine list puts online devices first.",
+          "topic": "Highlights",
+          "tag": "1.5.26"
+        },
+        {
+          "kind": "New",
+          "text": "ACP now connects to HTTP-based MCP servers in its default mode.",
+          "topic": "Tools",
+          "tag": "1.5.26"
+        },
+        {
+          "kind": "Improved",
+          "text": "Tools supplied by ACP clients load when needed.",
+          "topic": "Tools",
+          "tag": "1.5.26"
+        },
+        {
+          "kind": "Improved",
+          "text": "File summaries show enough of the parent folder to distinguish files with the same name.",
+          "topic": "Tools",
+          "tag": "1.5.26"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Remote plugin commands work even without a local marketplace.",
+          "topic": "Tools",
+          "tag": "1.5.26"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 321,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Use @ to mention files and folders outside the current working directory.",
+          "topic": "Highlights",
+          "sha": "47bca3d7832386010c73952d5904da6e71d2e1b4"
+        },
+        {
+          "kind": "New",
+          "text": "See who else is viewing a session, with each person listed once.",
+          "topic": "Highlights",
+          "sha": "f905ef236a1c7eabd610966a321aa7c320dccbaa"
+        },
+        {
+          "kind": "New",
+          "text": "Arrange a conversation and its open views in a grid of panes.",
+          "topic": "Highlights",
+          "sha": "90f53d4f2afcaef9bbd0250b3a6e268d44513c0a"
+        },
+        {
+          "kind": "New",
+          "text": "Open a mentioned file in the Files pane directly from its chip.",
+          "topic": "Files and navigation",
+          "sha": "adaa8a0e1186753faa308e7ab40124fbbc804234"
+        },
+        {
+          "kind": "Improved",
+          "text": "Folder and session location pickers open as popovers on desktop and sheets on mobile.",
+          "topic": "Files and navigation",
+          "sha": "dd28f67f448de47a262a2902b2daf18f1193a4c1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Phone selection menus mark the current choice with a check.",
+          "topic": "Files and navigation",
+          "sha": "965251646c3c093e45b704b0a624db43eb0e1258"
+        },
+        {
+          "kind": "New",
+          "text": "Connect machines running Pi’s environment agent through a Radius account.",
+          "topic": "Files and navigation",
+          "sha": "1adcb53600b12fcdb8f526e1ca0d716ed0d88155"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Language models can use a provider’s search tools to find tools on demand.",
+          "topic": "Highlights",
+          "sha": "6f7e232ea02dc46923c552e28fabb6b896bba0ad"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Wayland, the editor highlights the active input segment and moves the cursor to it.",
+          "topic": "Highlights",
+          "sha": "b918b8eb8585e6bde4576d3ccbc18537355f1e73"
+        },
+        {
+          "kind": "Fixed",
+          "text": "An unexpected Tailwind settings format no longer crashes Zed.",
+          "topic": "Highlights",
+          "sha": "9c4be0217f90527a842a388200f8ef0bd88dacdd"
+        },
+        {
+          "kind": "Improved",
+          "text": "The old Rules Library opens only when migrating settings.",
+          "topic": "Settings",
+          "sha": "56a9b857580e74df3411d63afd608fd2dab34d7d"
+        },
+        {
+          "kind": "Improved",
+          "text": "The interface limits how much image data it reads from files and links.",
+          "topic": "Settings",
+          "sha": "8cfe0494c9c6352eed6865dceb3d6321f5c42ac4"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 422,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Archive several sessions at once or filter the list by person or group.",
+          "topic": "Highlights",
+          "sha": "b535d7ad6ec7f616eb2f07bcfde0cc877d65acf6"
+        },
+        {
+          "kind": "New",
+          "text": "Start a live Talk conversation from New Session.",
+          "topic": "Highlights",
+          "sha": "ae46ed23940108c763012b12aeef425d9cfa3ce7"
+        },
+        {
+          "kind": "New",
+          "text": "Agents can choose when to participate in group conversations.",
+          "topic": "Highlights",
+          "sha": "a209782ad190c75f6ff01e7a9f4ad7a1c409f287"
+        },
+        {
+          "kind": "Improved",
+          "text": "When saved records have no match, search checks supplied conversation files.",
+          "topic": "Chat and search",
+          "sha": "98882e5dd0963d9d2747d45ab2e60151e2151822"
+        },
+        {
+          "kind": "Fixed",
+          "text": "New iPhone chats take their name from the first message.",
+          "topic": "Chat and search",
+          "sha": "9dee35aaaee017c8bba4517694224b2726c11e2a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Live chat shows each delegated tool call only once.",
+          "topic": "Chat and search",
+          "sha": "19563fbf1a91d52a551698055a602a125b6ff91e"
+        },
+        {
+          "kind": "New",
+          "text": "Custom usage footers can include response time.",
+          "topic": "Interface",
+          "sha": "0cec497736ddc8c5dd9ed7399f9aa6b91c5653ac"
+        },
+        {
+          "kind": "New",
+          "text": "Preview browser tab and Home Screen icons.",
+          "topic": "Interface",
+          "sha": "5e9d475b1b863fcac658cefa4a25a240a9353a82"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stopping a chat now closes its child MCP processes.",
+          "topic": "Interface",
+          "sha": "500547fa8059069cb0c864f7d33185184ca74872"
+        }
+      ]
     }
   ]
 }

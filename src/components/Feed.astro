@@ -4,24 +4,15 @@ import {
   ArrowUpRight,
   CalendarDays,
   ChevronDown,
-  GitCommitHorizontal,
   LayoutGrid,
   Link,
   Search,
   X,
 } from '@lucide/astro';
 import projects from '../data/projects.json';
-import {
-  feed as archive,
-  base,
-  repoPath,
-  dayPath,
-  commitsPath,
-  ownerOf,
-  organizations,
-  displayDate,
-} from '../feed';
+import { feed as archive, base, repoPath, dayPath, ownerOf, organizations, displayDate } from '../feed';
 import Calendar from './Calendar.astro';
+import Sources from './Sources.astro';
 import Logo from './Logo.astro';
 import Highlights from './Highlights.astro';
 
@@ -31,7 +22,9 @@ interface Props {
 }
 const { selected, owner } = Astro.props;
 const choices = owner ? organizations[owner]! : projects;
+const shortcuts = choices.slice(0, 3);
 const current = projects.find((p) => p.id === selected);
+if (current && !shortcuts.includes(current)) shortcuts[shortcuts.length - 1] = current;
 const feed =
   selected || owner
     ? archive
@@ -60,13 +53,41 @@ const feed =
       <a href={owner ? base + 'orgs/' + owner + '/' : base} aria-current={!selected ? 'page' : undefined}>
         <LayoutGrid size={16} /> All projects
       </a>
-      {choices.map((p) => (
+      {shortcuts.map((p) => (
         <a href={repoPath(p.repo)} aria-current={selected === p.id ? 'page' : undefined}>
           <Logo project={p} />
           {p.name}
         </a>
       ))}
+      {choices.length > shortcuts.length && (
+        <button
+          class="more-projects"
+          aria-label="More projects"
+          data-dialog="switcher"
+          aria-haspopup="dialog"
+        >
+          <span>More</span>
+          <ChevronDown size={16} />
+        </button>
+      )}
     </nav>
+    {choices.length > shortcuts.length && (
+      <dialog id="switcher" aria-labelledby="switcher-title">
+        <h2 id="switcher-title">Choose a project</h2>
+        <nav aria-label="All project feeds">
+          <a href={base} aria-current={!selected ? 'page' : undefined}>
+            <LayoutGrid size={22} />
+            All projects
+          </a>
+          {choices.map((p) => (
+            <a href={repoPath(p.repo)} aria-current={selected === p.id ? 'page' : undefined}>
+              <Logo project={p} />
+              {p.name}
+            </a>
+          ))}
+        </nav>
+      </dialog>
+    )}
     <label class="search">
       <Search size={18} />
       <input id="search" type="search" aria-label="Search updates" placeholder="Search updates" />
@@ -85,7 +106,7 @@ const feed =
       <X size={15} />
     </button>
   </div>
-  <div id="results">
+  <div id="results" data-latest={archive[0]?.date} data-earliest={archive.at(-1)?.date}>
     {feed.map((day, index) => (
       <section class="day" data-date={day.date}>
         <div class="dateline">
@@ -103,7 +124,7 @@ const feed =
             .join(' ');
           return (
             <article data-project={entry.id} data-rest={hiddenText} id={entry.anchor}>
-              <div class="project">
+              <div class:list={['project', { released: entry.releases }]}>
                 <Logo project={entry} />
                 <h3>
                   <a href={dayPath(entry.repo, day.date)}>{entry.name}</a>
@@ -111,10 +132,7 @@ const feed =
                 <a class="repo" href={url} target="_blank" rel="noopener">
                   {entry.repo} <ArrowUpRight size={14} />
                 </a>
-                <a class="commits" href={commitsPath(entry.repo, day.date)} target="_blank" rel="noopener">
-                  <GitCommitHorizontal size={18} />
-                  {entry.commitCount} {entry.commitCount === 1 ? 'commit' : 'commits'}
-                </a>
+                <Sources entry={entry} date={day.date} />
                 <span class="divider"></span>
                 <button
                   class="share square"
@@ -125,7 +143,7 @@ const feed =
                   <Link size={17} />
                 </button>
               </div>
-              <Highlights repo={entry.repo} items={preview} />
+              <Highlights repo={entry.repo} items={preview} showTags={(entry.releases?.length ?? 0) > 1} />
               <div class="view-details">
                 <a href={dayPath(entry.repo, day.date)}>
                   {hiddenText ? 'View all ' + entry.highlights.length + ' changes' : 'View changelog'}

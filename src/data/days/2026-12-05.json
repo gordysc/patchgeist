@@ -126,6 +126,266 @@
           "topic": "Chat"
         }
       ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 35,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Models that accept audio or video can read those files.",
+          "topic": "Highlights",
+          "sha": "c9b95e762c9d86f2edbf41cf11fc71eee62927c8"
+        },
+        {
+          "kind": "New",
+          "text": "Mention an attached media file directly in a prompt with @.",
+          "topic": "Highlights",
+          "sha": "d257125e95e63a602d72506e492242d35866a747"
+        },
+        {
+          "kind": "New",
+          "text": "Step through images in a reply with the arrow keys.",
+          "topic": "Highlights",
+          "sha": "5b2875caf8c39163786e06fdcbad434b052fed55"
+        },
+        {
+          "kind": "Improved",
+          "text": "The app shows when an automation starts after you select Run now.",
+          "topic": "Navigation",
+          "sha": "0cf4becdfa9d9622e1feb233d1803a78ab0bf512"
+        },
+        {
+          "kind": "New",
+          "text": "Hide keyboard shortcut hints beneath the terminal prompt.",
+          "topic": "Navigation",
+          "sha": "bd37a06be2fd7e7db39cb9ca8cfb6512785d16d9"
+        },
+        {
+          "kind": "New",
+          "text": "The Rust command-line client has an experimental automations dialog.",
+          "topic": "Navigation",
+          "sha": "5018d7a469e71f35df31a30c72bf5517dbe127a0"
+        },
+        {
+          "kind": "Improved",
+          "text": "An experimental model picker update is available in the Rust client.",
+          "topic": "Navigation",
+          "sha": "099198d904c28ab802c5866ecb3236711b270d17"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 29,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Adjust how many subagents can work at once for the current session.",
+          "topic": "Highlights",
+          "sha": "6c99dacf69f7456ca8acc22f0fa9c53e10aec493"
+        },
+        {
+          "kind": "New",
+          "text": "The settings tool can change reasoning effort.",
+          "topic": "Highlights",
+          "sha": "a4f5ee362b77f5d11d0ddd4a82d408f2d8fe08dc"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Windows, choosing a local provider preserves the draft you started with.",
+          "topic": "Highlights",
+          "sha": "47d3db8a15da62466f22fc8a5f80643524319ee4"
+        },
+        {
+          "kind": "New",
+          "text": "A built-in skill helps match Codex settings to the task.",
+          "topic": "Settings",
+          "sha": "7f86de879dcab9814af7e7b5c8620bd9c14cda7f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Disconnect messages are clearer when Codex is idle.",
+          "topic": "Settings",
+          "sha": "dba4920b862478979ea97a4cc77b9e0a4fd8b0af"
+        },
+        {
+          "kind": "Improved",
+          "text": "The terminal status line shows pending Cloud model selections.",
+          "topic": "Settings",
+          "sha": "c29b9840f65983f4b23aca30ff84fb55c2b94208"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.5.25"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Set an optional setup script when creating or editing a cloud project.",
+          "topic": "Highlights",
+          "tag": "1.5.25"
+        },
+        {
+          "kind": "Improved",
+          "text": "Preview theme colors across the terminal before saving your choice.",
+          "topic": "Highlights",
+          "tag": "1.5.25"
+        },
+        {
+          "kind": "New",
+          "text": "Supported tmux sessions can opt into inline Kitty graphics.",
+          "topic": "Highlights",
+          "tag": "1.5.25"
+        },
+        {
+          "kind": "Improved",
+          "text": "The graphics override variable is now named AGY_CLI_GRAPHICS.",
+          "topic": "Terminal and tools",
+          "tag": "1.5.25"
+        },
+        {
+          "kind": "Improved",
+          "text": "Remote connections detect full-color support in more terminals.",
+          "topic": "Terminal and tools",
+          "tag": "1.5.25"
+        },
+        {
+          "kind": "Improved",
+          "text": "Plugin validation checks tool names against the supported length and character limits.",
+          "topic": "Terminal and tools",
+          "tag": "1.5.25"
+        },
+        {
+          "kind": "Improved",
+          "text": "Swarm conversations flag unknown mentions and reject placeholder names.",
+          "topic": "Terminal and tools",
+          "tag": "1.5.25"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 113,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "On Windows, Pi can recover a window without closing the whole app.",
+          "topic": "Highlights",
+          "sha": "cdbf45f8fc777e3e0a86523bbda31bc778b41f41"
+        },
+        {
+          "kind": "Improved",
+          "text": "Windows pages can tell the host app when you are signed out.",
+          "topic": "Highlights",
+          "sha": "3bdf6a9d8de4404cc2c8b8a716e110d06d42d18c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi avoids showing a stale panel when you change views before it opens.",
+          "topic": "Highlights",
+          "sha": "41c565cd69de2542a876de9def037c984aefe534"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Open terminal output in an editor tab.",
+          "topic": "Highlights",
+          "sha": "1cb7fa678005406068c89fec64bece391960b15b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Select Mermaid source code without copying placeholder text for the diagram.",
+          "topic": "Highlights",
+          "sha": "76de8c16600ce7f21da4f74d3b6ac05ef759a08e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Running a Rust documentation test no longer picks up unrelated items.",
+          "topic": "Highlights",
+          "sha": "58980fdf5e00bceff462c4e6422c51abdfa50564"
+        },
+        {
+          "kind": "Improved",
+          "text": "The terminal waits until selection text is needed before building it.",
+          "topic": "Performance",
+          "sha": "7c643f4538453dab53a963456a0eed06f12fc8c2"
+        },
+        {
+          "kind": "Improved",
+          "text": "The editor looks up tasks just once for each file and language when refreshing run buttons.",
+          "topic": "Performance",
+          "sha": "56c528cfb6dbde41ff0f84bc202c18ce2b33dac1"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 563,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Drag a session into a draft to refer to it in chat.",
+          "topic": "Highlights",
+          "sha": "4d5ea950dd879ad51382c71398b0cd6e9b085c7d"
+        },
+        {
+          "kind": "New",
+          "text": "Search session history for commands, failures and file activity.",
+          "topic": "Highlights",
+          "sha": "9580a58c978c9127fd4e1547b0e930c08f28b5a7"
+        },
+        {
+          "kind": "New",
+          "text": "The control panel displays LaTeX equations in Markdown.",
+          "topic": "Highlights",
+          "sha": "ed982e0e3ba6bc911223bad5cfce6b168fea96e0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Signing in to a plugin takes you back to the original conversation.",
+          "topic": "Plugins",
+          "sha": "d540ee61450be0175552be484175af02448b71b9"
+        },
+        {
+          "kind": "New",
+          "text": "Open details of a plugin checkpoint from its receipt in chat.",
+          "topic": "Plugins",
+          "sha": "33599f736a3788b106064ea18e63d041803416ce"
+        },
+        {
+          "kind": "New",
+          "text": "Include the current plugin page as context for your next message.",
+          "topic": "Plugins",
+          "sha": "9b5f2dab83d4fd58aea62e57593ee20dd4f1a7cd"
+        },
+        {
+          "kind": "Improved",
+          "text": "Chat can continue when a plugin installed from its card is ready.",
+          "topic": "Plugins",
+          "sha": "fa4c94f650863ba3cc2fdc2c8fba892a5182b4d4"
+        },
+        {
+          "kind": "New",
+          "text": "Exclude generated files from workspace searches.",
+          "topic": "Search and models",
+          "sha": "9a67adf063de3ed8db763c420cc18dcd48b0db07"
+        },
+        {
+          "kind": "Improved",
+          "text": "Plugins can keep selected tools loaded within a shared limit.",
+          "topic": "Search and models",
+          "sha": "d85e7260003906657add460b2ce9810f58f94f7c"
+        }
+      ]
     }
   ]
 }

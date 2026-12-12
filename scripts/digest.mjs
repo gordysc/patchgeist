@@ -36,10 +36,15 @@ async function request(url, options) {
   }
 }
 
-export async function commitsFor(repo, date, get = request) {
-  const url = new URL('https://api.github.com/repos/' + repo + '/commits');
+function githubHeaders() {
   const headers = { Accept: 'application/vnd.github+json' };
   if (process.env.GITHUB_TOKEN) headers.Authorization = 'Bearer ' + process.env.GITHUB_TOKEN;
+  return headers;
+}
+
+export async function commitsFor(repo, date, get = request) {
+  const url = new URL('https://api.github.com/repos/' + repo + '/commits');
+  const headers = githubHeaders();
   const changes = new Map();
   for (let page = 1; ; page++) {
     url.search = new URLSearchParams({
@@ -55,6 +60,55 @@ export async function commitsFor(repo, date, get = request) {
     if (rows.length < 100) break;
   }
   return changes;
+}
+
+// GitHub can list a release created as a draft well before it was published.
+// Scan all pages once per repository and index by publication day in UTC.
+export async function releaseHistory(repo, get = request) {
+  const days = new Map();
+  for (let page = 1; ; page++) {
+    const url = new URL('https://api.github.com/repos/' + repo + '/releases?per_page=100&page=' + page);
+    const rows = await get(url, { headers: githubHeaders() });
+    for (const { draft, prerelease, tag_name, body, published_at } of rows) {
+      if (draft || prerelease || !published_at || !tag_name) continue;
+      const date = published_at.slice(0, 10);
+      if (!days.has(date)) days.set(date, new Map());
+      days.get(date).set(tag_name, body ?? '');
+    }
+    if (rows.length < 100) return days;
+  }
+}
+
+const histories = new Map();
+export async function releasesFor(repo, date) {
+  if (!histories.has(repo)) histories.set(repo, releaseHistory(repo));
+  return (await histories.get(repo)).get(date) ?? new Map();
+}
+
+export function releaseCandidates(tag, notes) {
+  const candidates = [];
+  let inCode = false;
+  for (const line of notes.split(/\r?\n/)) {
+    if (/^\s*(```|~~~)/.test(line)) inCode = !inCode;
+    if (inCode || !/^\s*[-*+]\s+/.test(line)) continue;
+    const text = line
+      .replace(/^\s*[-*+]\s+/, '')
+      .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+      .replace(/[`*]/g, '')
+      .replace(/\s+by @\S+ in https:\/\/github.com\/\S+$/i, '')
+      .trim();
+    if (text.length < 12 || /^(thanks|full changelog|new contributors|https?:)/i.test(text)) continue;
+    const kind = /^(added|new|introduc|support for)/i.test(text)
+      ? 'New'
+      : /^(fix|resolv|correct|prevent)/i.test(text)
+        ? 'Fixed'
+        : 'Improved';
+    candidates.push({ tag, text: text.slice(0, 720), kind, topic: topicFor(text) });
+  }
+  // Sample each category before filling the remaining slots in editorial order.
+  const limit = Math.min(24, Math.max(8, Math.ceil(Math.sqrt(candidates.length) * 2.5)));
+  const first = kinds.map((kind) => candidates.find((item) => item.kind === kind)).filter(Boolean);
+  return [...new Set([...first, ...candidates])].slice(0, limit);
 }
 
 const kinds = ['New', 'Improved', 'Fixed'];
@@ -97,12 +151,12 @@ export function shortlist(commits) {
   for (const [sha, title] of commits) {
     if (/^(merge |revert|chore|ci|build|test|docs|style|refactor|deps|bump )/i.test(title)) continue;
     const [, type, scope, raw] = title.match(/^(\w+)(?:\(([^)]*)\))?!?:\s*(.+)/) || [];
-    const text = (raw ?? title).replace(/(?:\s*\((?:closes )?#\d+\))+\s*$/i, '').trim();
-    if (text.length < 12 || text.length > 140 || /https?:|[<>]|^\[bot\]/i.test(text)) continue;
+    const text = (raw ?? title).replace(/(?:\s*\((?:(?:closes )?#\d+|[A-Z]+-\d+)\))+\s*$/i, '').trim();
+    if (text.length < 12 || text.length > 380 || /https?:|[<>]|^\[bot\]/i.test(text)) continue;
     const kind =
-      /^(feat|feature)$/i.test(type) || /^(add|introduce|allow)\b/i.test(title)
+      /^(feat|feature)$/i.test(type) || /^(add|introduce|allow|support)\b/i.test(text)
         ? 'New'
-        : /^(fix|bugfix)$/i.test(type) || /^(fix|resolve|prevent)\b/i.test(title)
+        : /^(fix|bugfix)$/i.test(type) || /^(fix|resolve|prevent)\b/i.test(text)
           ? 'Fixed'
           : 'Improved';
     let score =
@@ -132,7 +186,17 @@ export function shortlist(commits) {
       )
     )
       score -= 5;
-    pool.push({ sha, text, kind, score, topic: topicFor(title), scope: scope?.slice(0, 35) });
+    pool.push({
+      sha,
+      text,
+      kind,
+      score,
+      topic: topicFor(title),
+      scope: (scope ?? (type && !/^(feat|feature|fix|bugfix|perf)$/i.test(type) ? type : undefined))?.slice(
+        0,
+        35,
+      ),
+    });
   }
   const ranked = pool.sort((a, b) => b.score - a.score);
   const limit = Math.min(30, Math.max(3, Math.ceil(Math.sqrt(pool.length) * 1.35)));
@@ -179,7 +243,7 @@ function clearSubject({ text, scope }) {
 export function validate(items, candidates) {
   const result = [];
   for (const [index, candidate] of candidates.entries()) {
-    const direct = clearSubject(candidate);
+    const direct = candidate.sha && candidate.text.length <= 140 && clearSubject(candidate);
     const text = direct || items['change' + index];
     if (
       typeof text !== 'string' ||
@@ -196,8 +260,8 @@ export function validate(items, candidates) {
       continue;
     if (result.some((other) => similar(other.text, text))) continue;
     if (text.match(/\d+/g)?.some((n) => !candidate.text.includes(n))) continue;
-    const { kind, sha, topic } = candidate;
-    result.push({ kind, text: text.trim(), sha, topic });
+    const { kind, sha, tag, topic } = candidate;
+    result.push({ kind, text: text.trim(), ...(tag ? { tag } : { sha }), topic });
   }
   return result;
 }
@@ -241,21 +305,46 @@ async function summarize(project, candidates) {
   return validate(JSON.parse(response.choices[0].message.content), candidates);
 }
 
-export async function digest(date, fetchCommits = commitsFor, writeSummary = summarize) {
+async function summarizeBatches(project, candidates, writeSummary) {
+  const highlights = [];
+  for (let i = 0; i < candidates.length; i += 6) {
+    highlights.push(...(await writeSummary(project, candidates.slice(i, i + 6))));
+  }
+  return highlights;
+}
+
+export async function digest(
+  date,
+  fetchCommits = commitsFor,
+  writeSummary = summarize,
+  fetchReleases = releasesFor,
+) {
   const entries = [];
   for (const project of projects) {
-    const changes = await fetchCommits(project.repo, date);
-    const candidates = shortlist(changes);
-    if (!candidates.length) continue;
-    const highlights = [];
-    for (let i = 0; i < candidates.length; i += 6) {
-      const batch = await writeSummary(project, candidates.slice(i, i + 6));
-      highlights.push(...batch);
+    if (project.source === 'releases') {
+      const releases = await fetchReleases(project.repo, date);
+      if (!releases.size) continue;
+      const highlights = [];
+      for (const [tag, notes] of releases) {
+        const items = await summarizeBatches(project, releaseCandidates(tag, notes), writeSummary);
+        if (!items.length)
+          items.push({
+            kind: 'New',
+            text: 'A new version is available. Read the release notes on GitHub.',
+            tag,
+          });
+        highlights.push(...items);
+      }
+      entries.push({ project: project.id, releases: [...releases.keys()], highlights });
+    } else {
+      const changes = await fetchCommits(project.repo, date);
+      const candidates = shortlist(changes);
+      if (!candidates.length) continue;
+      const highlights = await summarizeBatches(project, candidates, writeSummary);
+      if (!highlights.length) throw new Error('No valid summaries for ' + project.name);
+      entries.push({ project: project.id, commitCount: changes.size, highlights });
     }
-    if (!highlights.length) throw new Error('No valid summaries for ' + project.name);
-    entries.push({ project: project.id, commitCount: changes.size, highlights });
-    for (const item of highlights)
-      console.log(JSON.stringify([date, project.name, item.text, changes.get(item.sha)]));
+    console.log(date, project.name, entries.at(-1).highlights.length, 'highlights');
   }
   return { date, entries };
 }

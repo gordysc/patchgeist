@@ -105,6 +105,346 @@
           "topic": "Search and navigation"
         }
       ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 117,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Turn off automatic update checks in desktop settings.",
+          "topic": "Highlights",
+          "sha": "b2f1864f33b9589fc5b1499e2d6d16239c2765c5"
+        },
+        {
+          "kind": "New",
+          "text": "Agents can cancel work running in the background.",
+          "topic": "Highlights",
+          "sha": "889fb674cf79eebf7311a331d2306b9588df553f"
+        },
+        {
+          "kind": "Improved",
+          "text": "The new question interface is available in all builds.",
+          "topic": "Highlights",
+          "sha": "c5146b7d5e0d0fe81b0e50424199c2eae14ee3b4"
+        },
+        {
+          "kind": "New",
+          "text": "Open paths to connected machines directly from messages.",
+          "topic": "Connected machines",
+          "sha": "511936582b7791da548b478033c82b54d7f4d513"
+        },
+        {
+          "kind": "New",
+          "text": "The server can read files on paired machines.",
+          "topic": "Connected machines",
+          "sha": "e8b0c74e8727570de8a98272d693f34978b8bb88"
+        },
+        {
+          "kind": "Improved",
+          "text": "Copy and move operations between machines now accept local paths.",
+          "topic": "Connected machines",
+          "sha": "3505f570e419f5ea09d014e4c354c43aa4be9a72"
+        },
+        {
+          "kind": "Improved",
+          "text": "Shell commands run on the machine identified by the working directory.",
+          "topic": "Connected machines",
+          "sha": "16ec6fb1a921503fb3090bd1598f81e9438e2660"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 72,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Export the full contents of local message boards.",
+          "topic": "Highlights",
+          "sha": "396cf6b0d1c84b426aa6c7b5771d4e111393d12d"
+        },
+        {
+          "kind": "New",
+          "text": "Choose keyboard shortcuts for scrolling one row at a time in full-screen chat.",
+          "topic": "Highlights",
+          "sha": "3345ba01d121319f3cff949abf8bba484e4bcb12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Plugin checkouts on Windows support long file paths.",
+          "topic": "Highlights",
+          "sha": "938b777722a8c3d2cd3c1f408015328d46e73122"
+        },
+        {
+          "kind": "New",
+          "text": "Administrators can set a list of approved inference providers.",
+          "topic": "Administration",
+          "sha": "30df62b823e62280a9a3bfc8624c693ae2c640cb"
+        },
+        {
+          "kind": "New",
+          "text": "Host apps can disable local storage of MCP sign-in credentials.",
+          "topic": "Administration",
+          "sha": "39071d768b31a4390b4c2b89d38d54af3e3460e2"
+        },
+        {
+          "kind": "New",
+          "text": "Host apps can store MCP tool catalogs between sessions.",
+          "topic": "Administration",
+          "sha": "2e0b97875813f52bc024e5cf375a8c662d276203"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.337"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Install a plugin directly from a Git address in the terminal.",
+          "topic": "Highlights",
+          "tag": "v2.1.337"
+        },
+        {
+          "kind": "New",
+          "text": "Move a running skill to the background in supported desktop, cloud and remote sessions.",
+          "topic": "Highlights",
+          "tag": "v2.1.337"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pasting an indented multi-line command into shell mode now runs it correctly.",
+          "topic": "Highlights",
+          "tag": "v2.1.337"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Claude keeps track of the current branch after summarizing a conversation when Git responds slowly.",
+          "topic": "Git and editing",
+          "tag": "v2.1.337"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Expanding a long pasted shell command no longer runs it twice.",
+          "topic": "Git and editing",
+          "tag": "v2.1.337"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Large diffs with tabs no longer freeze the display when syntax highlighting is off.",
+          "topic": "Git and editing",
+          "tag": "v2.1.337"
+        },
+        {
+          "kind": "New",
+          "text": "Terminal extensions can display clickable image cards.",
+          "topic": "Customization",
+          "tag": "v2.1.337"
+        },
+        {
+          "kind": "New",
+          "text": "Extension panels can scroll vertically and show progress indicators.",
+          "topic": "Customization",
+          "tag": "v2.1.337"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.5.24"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Dictate messages in remote sessions using /voice or /record.",
+          "topic": "Highlights",
+          "tag": "1.5.24"
+        },
+        {
+          "kind": "New",
+          "text": "Open the color picker or switch schemes directly with /theme.",
+          "topic": "Highlights",
+          "tag": "1.5.24"
+        },
+        {
+          "kind": "New",
+          "text": "The Rex terminal supports inline images and full color over SSH.",
+          "topic": "Highlights",
+          "tag": "1.5.24"
+        },
+        {
+          "kind": "Improved",
+          "text": "Remote sessions now use remote skills and slash commands consistently.",
+          "topic": "Remote sessions",
+          "tag": "1.5.24"
+        },
+        {
+          "kind": "Improved",
+          "text": "Connecting over SSH takes fewer requests to identify your terminal.",
+          "topic": "Remote sessions",
+          "tag": "1.5.24"
+        },
+        {
+          "kind": "Improved",
+          "text": "Remote Control loads branches from multiple repositories in parallel.",
+          "topic": "Remote sessions",
+          "tag": "1.5.24"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Starting a new session no longer unexpectedly resumes an unrelated interrupted chat.",
+          "topic": "Remote sessions",
+          "tag": "1.5.24"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 344,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The Active sidebar lists working, failed and unread sessions with the newest first.",
+          "topic": "Highlights",
+          "sha": "8aa51edd7d3eb1d808f6d10f97c1e395ef4eb807"
+        },
+        {
+          "kind": "New",
+          "text": "When moving a session, you can switch its working folder to match its destination.",
+          "topic": "Highlights",
+          "sha": "5df22a1e0ff12e7eda557fa7d041af15104ec081"
+        },
+        {
+          "kind": "Improved",
+          "text": "A page follows a moved item to its new address while keeping your selected view.",
+          "topic": "Highlights",
+          "sha": "8bad13a867fec2a7aad55995571ad22b18eb26ce"
+        },
+        {
+          "kind": "Improved",
+          "text": "People lists identify every workspace owner.",
+          "topic": "Navigation and sharing",
+          "sha": "3c3922c57df5661eaa4d9aca6a3cec37737b12d0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The app switcher includes a direct link to Pi settings.",
+          "topic": "Navigation and sharing",
+          "sha": "8af7748c008c5bada5ada0eb0462d226aaa9d42c"
+        },
+        {
+          "kind": "New",
+          "text": "New installations open in a dedicated Home app.",
+          "topic": "Navigation and sharing",
+          "sha": "07af28de33ad37b4533349318b1e10b4ebfcfb48"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pinned Zed shortcuts group correctly on the Windows taskbar.",
+          "topic": "Highlights",
+          "sha": "b072420167828aed5432cf6bb5d4d612da63b89d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Images in agent conversations no longer cause a memory leak.",
+          "topic": "Highlights",
+          "sha": "1a851b9fd32756e5652e08bbdf3677bc96ee58c0"
+        },
+        {
+          "kind": "New",
+          "text": "Open the conversation import dialog from the sidebar.",
+          "topic": "Highlights",
+          "sha": "0b8441ede10b8d5ca5b074dbe8f18333185b4512"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Window controls in the title bar use the correct height.",
+          "topic": "Windows",
+          "sha": "17f31e432f1b933ff1e1cbcc71b009896a8788b3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Opening a folder with Zed.exe no longer changes your saved command-line preferences.",
+          "topic": "Windows",
+          "sha": "cbe8228fc696f69a39b13e707e0f9dde6f3ac0e7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Zed looks up runnable tasks only for visible run indicators.",
+          "topic": "Performance",
+          "sha": "d21ee128d0220ded9d88b66ebe783b3950dcb89a"
+        },
+        {
+          "kind": "Improved",
+          "text": "The notebook kernel picker loads when you open its menu.",
+          "topic": "Performance",
+          "sha": "e0c88ef2133859cfe0259df9db2b80570588cda4"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 504,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The update screen shows earlier updates, how long each step took and a diagnostic report.",
+          "topic": "Highlights",
+          "sha": "462159a2dc7067bc7d4a222c249b8407a49abcd5"
+        },
+        {
+          "kind": "New",
+          "text": "Unread automation results appear under the clock.",
+          "topic": "Highlights",
+          "sha": "83c9bbfcbca6af65ba2f2e73c602b21b5b1cbe7c"
+        },
+        {
+          "kind": "New",
+          "text": "On iOS, open pull requests from chat and filter the pull request labels.",
+          "topic": "Highlights",
+          "sha": "bc5685c3b82a41f2d47ae9145eb6b4649c6a6e4e"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Customize section is now called ClawHub.",
+          "topic": "Workspace",
+          "sha": "1649feee8c39f1f933258eceb3c7134a7afec839"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Quick Chat drafts stay with the original agent after a restart.",
+          "topic": "Workspace",
+          "sha": "f879d6c3665255f8bb49e4ca37cdcdc7fe8c462f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Sidebar totals include visible work by child agents.",
+          "topic": "Workspace",
+          "sha": "530b3f7717c0c4722931d1fbf44232ebb663dcc9"
+        },
+        {
+          "kind": "New",
+          "text": "Choose llmman in the Models account picker.",
+          "topic": "Accounts",
+          "sha": "3fced64ed321702c0483b8289f3aebe755879d93"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Gateway model checks identify the account that answered.",
+          "topic": "Accounts",
+          "sha": "be31c0ccc2e8a76c9f76c30dd7fa142e86666cbf"
+        }
+      ]
     }
   ]
 }

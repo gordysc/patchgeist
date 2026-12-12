@@ -126,6 +126,216 @@
           "topic": "Writing and navigation"
         }
       ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 41,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "An experimental Code Mode console remembers state between commands.",
+          "topic": "Highlights",
+          "sha": "8688d2f7d4b706852ffb888705b3fc06b4aed8a1"
+        },
+        {
+          "kind": "Improved",
+          "text": "The side panel has a context-sensitive add menu and a simpler empty view.",
+          "topic": "Highlights",
+          "sha": "7afed493a932f476bf2553974c077aa152fe594a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Windows, OpenCode waits for a previous lock folder to finish disappearing.",
+          "topic": "Highlights",
+          "sha": "24856e2a4ce316c184d8ff133e940535ce9a4255"
+        },
+        {
+          "kind": "New",
+          "text": "Code Mode can use decision models to classify inputs.",
+          "topic": "Tools",
+          "sha": "f1e5f7bfe6c5b8d6c3206e474fe8846dc0ba9fee"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The Dropbox MCP connection no longer sends an unrelated Code Mode option.",
+          "topic": "Tools",
+          "sha": "766a0cf18fdf4e49f6f372ee0ff74c3a7943a92e"
+        },
+        {
+          "kind": "New",
+          "text": "Machine connections now offer more control over relay settings and priority.",
+          "topic": "Tools",
+          "sha": "f3f9d97bc6d583da77989c8257d23fa56d6e7dfb"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex can look up model choices for a subagent when needed.",
+          "topic": "Highlights",
+          "sha": "0e02d02001f336d53cc018d1cf10644e579b641b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Image previews update when the terminal’s character size changes.",
+          "topic": "Highlights",
+          "sha": "57a86aa4a619b4df16421777106c529f88d16776"
+        },
+        {
+          "kind": "Improved",
+          "text": "Showing a preview of a code change takes less work in the terminal.",
+          "topic": "Highlights",
+          "sha": "41d73c61e13f2397a2bd3f9af5533ca3c943e435"
+        },
+        {
+          "kind": "Improved",
+          "text": "The terminal combines queued requests to redraw the screen.",
+          "topic": "Terminal and agents",
+          "sha": "ca488c0f0bf7217d80781f39b3b39242bcf1fd29"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agent instructions now include the configured limit on simultaneous agents.",
+          "topic": "Terminal and agents",
+          "sha": "719e50622e5f0c7d32180eb0a13cf05d2b7c11be"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 115,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Pi uses the same model picker wherever you choose a model.",
+          "topic": "Highlights",
+          "sha": "231784c50b00f6b83844aa8279a9877a3d88df69"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Windows, screen readers skip the page behind an open overlay.",
+          "topic": "Highlights",
+          "sha": "0d9e3e23d47bc2dd0d83cdf7a640bfedbdc0ee2c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Long transcripts scroll within the active Super Admin tab.",
+          "topic": "Highlights",
+          "sha": "bac24f052b9b18d694848e9fb0ba342955eb3745"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Interface loading errors name the plugin that needs an update.",
+          "topic": "Plugin development",
+          "sha": "7f01b0204771266f2ee98646d287e6720fa6315b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Plugin names now follow a consistent lowercase, hyphenated format.",
+          "topic": "Plugin development",
+          "sha": "f978c1a78d1b4e33cc5ee5171fa6822c9da8ceae"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "On Windows, mouse wheel settings take effect without restarting Zed.",
+          "topic": "Highlights",
+          "sha": "a8167781ba7d1da68baa180feb89355b3c532f0a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The code actions menu opens next to its button.",
+          "topic": "Highlights",
+          "sha": "f721a93a71ff682ce3a183e5c6967d3235a1a251"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agents use Git Bash as their shell when it’s available.",
+          "topic": "Highlights",
+          "sha": "b21f7e9d6703ae971b8c253ccfbbf349ac377089"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Floating elements stay in place when their anchor changes.",
+          "topic": "Editor",
+          "sha": "4934a63c0a0bfb0bd84981a46fcb67fd26cdeff8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Unfolding a file that is already expanded skips an unnecessary refresh.",
+          "topic": "Editor",
+          "sha": "2a9371cbfc3b2a16b0eaa0e943355cd467336680"
+        },
+        {
+          "kind": "Improved",
+          "text": "Context servers receive a cancellation notice when a request times out.",
+          "topic": "Editor",
+          "sha": "344bcda06a42124147911e689684d48a8853ef6b"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 458,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Talk can play a sound when its status changes.",
+          "topic": "Highlights",
+          "sha": "f202a511c8491426306a8d4ff215939dddb8ae5c"
+        },
+        {
+          "kind": "New",
+          "text": "Expand and pin portals beside the sidebar and keep permanent apps open across restarts.",
+          "topic": "Highlights",
+          "sha": "c0f0970b9b4a45d4eec0f20ed922d03323f7fcfe"
+        },
+        {
+          "kind": "Improved",
+          "text": "Find backups in Settings instead of Systems.",
+          "topic": "Highlights",
+          "sha": "78f222db6735d6bef10e9d15ebfea011fe2e5599"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Ended calls stay ended when the device clock moves backward.",
+          "topic": "Calls and messages",
+          "sha": "fc2b6db9ba3f8addc1e3933da2e6bf2d8f91ed4c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Background activity notices no longer cut emoji in half.",
+          "topic": "Calls and messages",
+          "sha": "3d03d3c2001a943b7e649093dcf5e13a58ecbf9b"
+        },
+        {
+          "kind": "New",
+          "text": "Qwen4 Max can use the reasoning preferences from its profile.",
+          "topic": "Models and apps",
+          "sha": "7921c349e0822b69bf7c5834cab13a98f433e9a6"
+        },
+        {
+          "kind": "Improved",
+          "text": "OpenClaw checks whether you can reinstall an archived app’s connector.",
+          "topic": "Models and apps",
+          "sha": "debc2745d0fbbf8ea9d3e78beddb784f48ff978b"
+        },
+        {
+          "kind": "Improved",
+          "text": "OpenRouter video model listings identify models that reject reference images.",
+          "topic": "Models and apps",
+          "sha": "25f8c456690ee295db4debec71eba1c462791ad7"
+        }
+      ]
     }
   ]
 }

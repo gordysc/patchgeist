@@ -126,6 +126,290 @@
           "topic": "Mobile and desktop"
         }
       ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 79,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Automations can choose the model their subagent uses.",
+          "topic": "Highlights",
+          "sha": "f79e084080110e833ea03d21b9ee65f7f3b1dc77"
+        },
+        {
+          "kind": "New",
+          "text": "Check OpenCode Go usage in Settings or with /usage on desktop.",
+          "topic": "Highlights",
+          "sha": "9b7204c48a8de9f6e79542994ddd65349d9112fa"
+        },
+        {
+          "kind": "Improved",
+          "text": "The activity indicator shows subagent providers, with model and effort details on hover.",
+          "topic": "Highlights",
+          "sha": "65d023de3aa8f407743901e12e521d0ea9bcccab"
+        },
+        {
+          "kind": "New",
+          "text": "Open Settings in a separate window with Ctrl or Command, Shift and comma.",
+          "topic": "Navigation and tools",
+          "sha": "e970aa86c972cc3c2d29589e0a56f3f4b73067f9"
+        },
+        {
+          "kind": "New",
+          "text": "The Lab includes a playground for trying the new sidebar.",
+          "topic": "Navigation and tools",
+          "sha": "736eee925684b26e042bfbd55df105dc49ea63d6"
+        },
+        {
+          "kind": "New",
+          "text": "Multiple cells can run at once in the interactive coding console.",
+          "topic": "Navigation and tools",
+          "sha": "a12589a5a810bbfca301833cd6301f02f3b8be42"
+        },
+        {
+          "kind": "Improved",
+          "text": "Each interactive session starts with its own empty global workspace.",
+          "topic": "Navigation and tools",
+          "sha": "7042df2fa6ccd05f64b354fde8aaff384d517e2e"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 50,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Open Dot conversations in the Codex terminal.",
+          "topic": "Highlights",
+          "sha": "2233acc357b9f60c7076f6873042c5c41d3846ff"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pasting an image path containing quotation marks now works in the terminal.",
+          "topic": "Highlights",
+          "sha": "6056f5980426da1a38a57067a34f2115b4ac249a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Switching between terminal panes no longer breaks loading earlier messages.",
+          "topic": "Highlights",
+          "sha": "aea60fb80a6236f7c214239622ab127bf1089018"
+        },
+        {
+          "kind": "New",
+          "text": "Account settings offer localized voice previews.",
+          "topic": "Agents and settings",
+          "sha": "0e0ee30f69c930bcbcbc32dcf4c0fb27797233f0"
+        },
+        {
+          "kind": "New",
+          "text": "A parent agent can limit which environments its child agents use.",
+          "topic": "Agents and settings",
+          "sha": "ad43b59fb88042ce069a6060fc926f4e94dd67a7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Interrupted conversation compression can retry.",
+          "topic": "Agents and settings",
+          "sha": "5d62ee3f3025880bfbcc0fd509ef8418ea84c72b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Web search events no longer receive duplicate IDs.",
+          "topic": "Agents and settings",
+          "sha": "42252e2da9d7184eac130c6e60f4f46a06be343e"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.339"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Choose Haiku 5.5 from the model menu on Bedrock, Vertex and Foundry.",
+          "topic": "Highlights",
+          "tag": "v2.1.339"
+        },
+        {
+          "kind": "New",
+          "text": "Code Mode supports remote control, background sessions and forking.",
+          "topic": "Highlights",
+          "tag": "v2.1.339"
+        },
+        {
+          "kind": "New",
+          "text": "Watch live command output during a Remote Control session.",
+          "topic": "Highlights",
+          "tag": "v2.1.339"
+        },
+        {
+          "kind": "Improved",
+          "text": "The terminal asks before continuing a conversation under a different account or organization.",
+          "topic": "Accounts and sessions",
+          "tag": "v2.1.339"
+        },
+        {
+          "kind": "New",
+          "text": "You can dismiss future account mismatch prompts from the dialog.",
+          "topic": "Accounts and sessions",
+          "tag": "v2.1.339"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Claude no longer removes worktrees that contain recent work or active workflows.",
+          "topic": "Accounts and sessions",
+          "tag": "v2.1.339"
+        },
+        {
+          "kind": "Improved",
+          "text": "Self-hosted runners warn at startup when they can’t copy the host configuration.",
+          "topic": "Accounts and sessions",
+          "tag": "v2.1.339"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 193,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Share a workspace, change roles and revoke invitations from one panel.",
+          "topic": "Highlights",
+          "sha": "fe9b609a2a79295561db9bc8d983490ada1d393c"
+        },
+        {
+          "kind": "New",
+          "text": "Agents can create, edit, reorder and remove notes.",
+          "topic": "Highlights",
+          "sha": "54aedfa419f30db6c8a79d17f25923284c64a36b"
+        },
+        {
+          "kind": "Improved",
+          "text": "The New menu recommends items based on where you are in Pi.",
+          "topic": "Highlights",
+          "sha": "b9fac7e5fffc2daa5e24bbf63d403083de20fdc0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Roles granted through an invitation now identify the link and who created it.",
+          "topic": "Sessions and sharing",
+          "sha": "ee489e1767c8da2f8bb0da3c17820ce848856c72"
+        },
+        {
+          "kind": "Improved",
+          "text": "New sessions start with the model selected in the closest applicable settings.",
+          "topic": "Sessions and sharing",
+          "sha": "d4281b717e2406ff1c539a5257b9222f90dc9267"
+        },
+        {
+          "kind": "New",
+          "text": "Agents can create projects using the coding tools.",
+          "topic": "Sessions and sharing",
+          "sha": "e30614ad5750c4f399f978ac392ac3fbb3e84115"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "All Mermaid diagram types now use the editor’s theme.",
+          "topic": "Highlights",
+          "sha": "ee81223d903a756a4b815a463bfc27bc18a0c9bd"
+        },
+        {
+          "kind": "New",
+          "text": "Language servers can suggest which completion to select first.",
+          "topic": "Highlights",
+          "sha": "f75f0d5f5008a654213d25511ebade1ecabf090f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Searching agent conversations skips hidden link destinations.",
+          "topic": "Highlights",
+          "sha": "7b60a6b30f77d62c47625c3e2cfe6e9e6cf62dfa"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Numbers stay inside centered input fields.",
+          "topic": "Editing",
+          "sha": "02ca32e83cf35cf412dba615b9de773c137c7ae7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On macOS, clicking ends the current text composition.",
+          "topic": "Editing",
+          "sha": "fb4fcc2084f0fe9015d68f2abac6b162c85bfd93"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Zed can find the system installation of Node.js again.",
+          "topic": "Editing",
+          "sha": "a0ff17c7fc123215fd9d2af191ba678755f99ffe"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 404,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "See what caused the conversation to take up more space in the model’s context.",
+          "topic": "Highlights",
+          "sha": "8a563dffece3ad98f712e79836898da73ad2b901"
+        },
+        {
+          "kind": "New",
+          "text": "On iOS, comment directly on the image you’re viewing in chat.",
+          "topic": "Highlights",
+          "sha": "574d03426b2ee635e6a044bcde3c2f567ee614d2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Interactive widgets appear while the response is still being written.",
+          "topic": "Highlights",
+          "sha": "0c40dbb60e1124cac8c2acc2a28353484dd89568"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Global search is back in the mobile menu.",
+          "topic": "Mobile and messaging",
+          "sha": "05ef680c394a1fdbcbb7c532a4ebd0698fa66cf2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Telegram photos remain visible in replies sent together.",
+          "topic": "Mobile and messaging",
+          "sha": "75a0ecc2463a953d13f70de52c9b82da805d01e2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The browser releases the mouse button when a drag fails.",
+          "topic": "Tools",
+          "sha": "bb1dc69c2c2cd8321f3b37e4b4d406945c92ac50"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A restriction on one ClawRouter model no longer blocks related models.",
+          "topic": "Tools",
+          "sha": "e58ffe93dc1f5673b057c091049df87ec6a5d6a4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Accepted reports from other agents survive a pause in the session.",
+          "topic": "Tools",
+          "sha": "33fe585d344933b1759f174e0e5108eb676d11a8"
+        }
+      ]
     }
   ]
 }

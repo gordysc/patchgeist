@@ -1,9 +1,10 @@
 ---
-import { ArrowLeft, ArrowRight, ArrowUpRight, GitCommitHorizontal, Link } from '@lucide/astro';
+import { ArrowLeft, ArrowRight, Link } from '@lucide/astro';
 import Layout from '../../../components/Layout.astro';
 import Highlights from '../../../components/Highlights.astro';
+import Sources from '../../../components/Sources.astro';
 import Logo from '../../../components/Logo.astro';
-import { base, feed, commitsPath, dayPath, displayDate, ownerOf, repoPath, routeParams } from '../../../feed';
+import { base, feed, dayPath, displayDate, ownerOf, repoPath, routeParams } from '../../../feed';
 
 export function getStaticPaths() {
   const updates = feed.flatMap(({ date, entries }) => entries.map((entry) => ({ date, entry })));
@@ -43,11 +44,7 @@ const owner = ownerOf(entry.repo);
           <Logo project={entry} />
           <a href={base + 'orgs/' + owner + '/'}>@{owner}</a>
         </div>
-        <a class="source" href={commitsPath(entry.repo, date)} target="_blank" rel="noopener">
-          <GitCommitHorizontal size={18} />
-          {entry.commitCount} {entry.commitCount === 1 ? 'commit' : 'commits'}
-          <ArrowUpRight size={14} />
-        </a>
+        <Sources entry={entry} date={date} full />
         <nav aria-label="Jump to topic">
           {sections.map(([topic, items], i) => (
             <a href={'#topic-' + i}>
@@ -65,7 +62,7 @@ const owner = ownerOf(entry.repo);
           {sections.map(([topic, items], i) => (
             <section id={'topic-' + i}>
               <h3>{topic}</h3>
-              <Highlights repo={entry.repo} items={items!} />
+              <Highlights repo={entry.repo} items={items!} showTags={(entry.releases?.length ?? 0) > 1} />
             </section>
           ))}
         </article>

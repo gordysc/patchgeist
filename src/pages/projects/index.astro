@@ -25,6 +25,7 @@ import Logo from '../../components/Logo.astro';
             </a>
           </div>
           <p>{p.description}</p>
+          {p.source === 'releases' && <span class="release-label">Official release notes</span>}
           <a class="owner" href={base + 'orgs/' + ownerOf(p.repo) + '/'}>
             @{ownerOf(p.repo)}
           </a>

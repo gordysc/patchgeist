@@ -13,13 +13,22 @@ let limit = step;
 
 const picker = one<HTMLDialogElement>('#dates');
 const available = days.map((day) => day.dataset.date!);
-const latest = available[0];
+const { latest = '', earliest = '' } = one('#results').dataset;
 const params = new URLSearchParams(location.search);
 const iso = (date: Date) => date.toISOString().slice(0, 10);
 const shift = (day: string, n: number) => iso(new Date(Date.parse(day) + n * 86400000));
 const format = (day: string, dateStyle: 'medium' | 'full') =>
   new Date(day).toLocaleDateString('en-US', { dateStyle, timeZone: 'UTC' });
-let date = available.find((day) => day === params.get('date')) ?? '';
+// A requested day can have updates elsewhere in the archive but none for this project.
+const requested = params.get('date') ?? '';
+let date =
+  /^\d{4}-\d{2}-\d{2}$/.test(requested) &&
+  requested >= earliest &&
+  requested <= latest &&
+  Number.isFinite(Date.parse(requested)) &&
+  iso(new Date(requested)) === requested
+    ? requested
+    : '';
 let range = !date && ['7', '30'].includes(params.get('days') ?? '') ? Number(params.get('days')) : 0;
 let month = (date || latest || '').slice(0, 7);
 
@@ -44,7 +53,7 @@ function update(reset = true) {
   dateButton.hidden = !(date || range);
   one('#clear-date span').textContent = date ? format(date, 'medium') : 'Last ' + range + ' days';
   more.hidden = count <= limit;
-  for (const link of document.querySelectorAll<HTMLAnchorElement>('.filters a')) {
+  for (const link of document.querySelectorAll<HTMLAnchorElement>('.filters a, #switcher a')) {
     link.search = date ? '?date=' + date : range ? '?days=' + range : '';
   }
   empty.hidden = count > 0;
@@ -114,7 +123,7 @@ function renderMonth() {
     year: 'numeric',
     timeZone: 'UTC',
   });
-  prev.disabled = month <= available.at(-1)!.slice(0, 7);
+  prev.disabled = month <= earliest.slice(0, 7);
   next.disabled = month >= latest.slice(0, 7);
   for (const button of presets)
     button.setAttribute('aria-pressed', String(!date && range === Number(button.value)));
@@ -151,9 +160,10 @@ one('.calendar').onclick = () => {
   month = (date || latest).slice(0, 7);
   renderMonth();
   picker.showModal();
-  grid
-    .querySelector<HTMLButtonElement>('[data-day="' + (date || latest) + '"]')
-    ?.focus({ focusVisible: false } as FocusOptions);
+  const focusDay =
+    grid.querySelector<HTMLButtonElement>('[data-day="' + (date || latest) + '"]:enabled') ??
+    grid.querySelector<HTMLButtonElement>('button:enabled');
+  focusDay?.focus({ focusVisible: false } as FocusOptions);
 };
 grid.onkeydown = (e) => {
   const arrow: Record<string, number> = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -7, ArrowDown: 7 };

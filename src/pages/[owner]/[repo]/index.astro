@@ -12,7 +12,9 @@ const { project } = Astro.props;
 <Layout
   heading={project.name}
   title={project.name + ' changelog — Patchgeist'}
-  subtitle="Daily updates, in plain English."
+  subtitle={
+    project.source === 'releases' ? 'Release notes, in plain English.' : 'Daily updates, in plain English.'
+  }
   description={project.description}
 >
   <Feed selected={project.id} />

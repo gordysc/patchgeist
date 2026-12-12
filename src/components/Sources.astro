@@ -1,0 +1,34 @@
+---
+import { ArrowUpRight, GitCommitHorizontal, Tag } from '@lucide/astro';
+import { commitsPath, releasePath, type Update } from '../feed';
+
+interface Props {
+  entry: Update;
+  date: string;
+  full?: boolean;
+}
+const { entry, date, full } = Astro.props;
+---
+
+{entry.releases ? (
+  <div class:list={[full ? 'release-list' : 'commits', 'versions']}>
+    {entry.releases.map((tag) => (
+      <a
+        href={releasePath(entry.repo, tag)}
+        target="_blank"
+        rel="noopener"
+        title={'Release notes for ' + tag}
+      >
+        <Tag size={15} />
+        {tag}
+        {full && <ArrowUpRight size={14} />}
+      </a>
+    ))}
+  </div>
+) : (
+  <a class={full ? 'source' : 'commits'} href={commitsPath(entry.repo, date)} target="_blank" rel="noopener">
+    <GitCommitHorizontal size={18} />
+    {entry.commitCount} {entry.commitCount === 1 ? 'commit' : 'commits'}
+    {full && <ArrowUpRight size={14} />}
+  </a>
+)}

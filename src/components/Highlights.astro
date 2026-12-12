@@ -1,29 +1,33 @@
 ---
 import { ArrowUpRight, Sparkles, Wrench, Zap } from '@lucide/astro';
-import type { Update } from '../feed';
+import { releasePath, type Update } from '../feed';
 interface Props {
   repo: string;
+  showTags?: boolean;
   items: Update['highlights'];
 }
-const { repo, items } = Astro.props;
+const { repo, items, showTags } = Astro.props;
 const icon = { New: Sparkles, Improved: Zap, Fixed: Wrench };
 ---
 
 <ul>
-  {items.map(({ kind, sha, text }) => {
+  {items.map(({ kind, sha, tag, text }) => {
     const Icon = icon[kind];
     return (
       <li>
         <a
-          href={'https://github.com/' + repo + '/commit/' + sha}
+          href={tag ? releasePath(repo, tag) : 'https://github.com/' + repo + '/commit/' + sha}
           target="_blank"
           rel="noopener"
-          title="View commit on GitHub"
+          title={tag ? 'View release ' + tag + ' on GitHub' : 'View commit on GitHub'}
         >
           <span class={'kind ' + kind}>
             <Icon size={14} /> {kind}
           </span>
-          <span>{text}</span>
+          <span>
+            {text}
+            {tag && showTags && <small class="tag-reference"> {tag}</small>}
+          </span>
           <ArrowUpRight size={15} class="go" />
         </a>
       </li>

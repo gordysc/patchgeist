@@ -168,6 +168,352 @@
           "topic": "Documents"
         }
       ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 74,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Choose where links open by default and Shift-click to use the other option.",
+          "topic": "Highlights",
+          "sha": "6e0fef168b7c644e3ca6ca41b9304695bf0cbcbe"
+        },
+        {
+          "kind": "Improved",
+          "text": "OpenCode now loads skills from MCP servers by default.",
+          "topic": "Highlights",
+          "sha": "a1f13aede49c5cc32fa964b786668c10a235469f"
+        },
+        {
+          "kind": "New",
+          "text": "Connect models through Kong AI Gateway.",
+          "topic": "Highlights",
+          "sha": "3e3c22bd3a82545c5c2bc0479721a379bd9273d9"
+        },
+        {
+          "kind": "New",
+          "text": "Portkey is available as a model provider.",
+          "topic": "Providers and files",
+          "sha": "e160cfd4488c3f75e425267d35228d0c5f1e4340"
+        },
+        {
+          "kind": "New",
+          "text": "DeepInfra can supply image generation models.",
+          "topic": "Providers and files",
+          "sha": "25b701f3f03fd5a4571aa78a11f01dea935481aa"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agents receive a file path for pasted attachments.",
+          "topic": "Providers and files",
+          "sha": "a1448f1df7c5b75cb5bf60bd19c3bcf018fab5da"
+        },
+        {
+          "kind": "Improved",
+          "text": "The terminal shows the full plan notice during sign-in.",
+          "topic": "Providers and files",
+          "sha": "4b81bbc7ab24e69c8a89a9e63d394aadbacfe96c"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 82,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Mention skills from installed plugins in Cloud conversations.",
+          "topic": "Highlights",
+          "sha": "929bb598ff917f81d641f3a90fd578b926da3e68"
+        },
+        {
+          "kind": "New",
+          "text": "Use g and G to navigate the Agent Command Center.",
+          "topic": "Highlights",
+          "sha": "bd7e23d85fa559dd5f9d0017dd03bc2a5f639d1b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The Windows background service now records its process ID correctly at startup.",
+          "topic": "Highlights",
+          "sha": "817abdd01dd379e71502ade6049e2fe3153c151d"
+        },
+        {
+          "kind": "New",
+          "text": "Mention uploaded skills in Cloud conversations from the terminal.",
+          "topic": "Cloud",
+          "sha": "712ccf9ba31831506daa7ef906eb08e3b0586b3d"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can show a read-only preview of a native Cloud thread.",
+          "topic": "Cloud",
+          "sha": "dc32e51ed0ea4560d1c7bab85791ff237936d108"
+        },
+        {
+          "kind": "New",
+          "text": "Local terminal sessions can opt into Search MCP.",
+          "topic": "Tools and search",
+          "sha": "42c3109a4ca523391f6e78d705031068bfab1b23"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can show cards for hosted MCP tools used during a turn.",
+          "topic": "Tools and search",
+          "sha": "90b3e291d7c820c7d754a4a50f62e09dfba7c7c1"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.345"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Press P in the workflow list to resume interrupted work without rerunning agents that already finished.",
+          "topic": "Highlights",
+          "tag": "v2.1.345"
+        },
+        {
+          "kind": "New",
+          "text": "In supported terminals, select text in full-screen mode by clicking one end and Shift-clicking the other.",
+          "topic": "Highlights",
+          "tag": "v2.1.345"
+        },
+        {
+          "kind": "Improved",
+          "text": "Subscribers see a reminder that fast mode spends usage credits.",
+          "topic": "Highlights",
+          "tag": "v2.1.345"
+        },
+        {
+          "kind": "New",
+          "text": "Eligible enterprise accounts can sign in with Workforce Identity or Microsoft Entra ID.",
+          "topic": "Accounts and models",
+          "tag": "v2.1.345"
+        },
+        {
+          "kind": "Improved",
+          "text": "Claude warns when a configured region doesn’t match a Bedrock or Vertex model.",
+          "topic": "Accounts and models",
+          "tag": "v2.1.345"
+        },
+        {
+          "kind": "New",
+          "text": "Hooks can read which model is running and how much context it supports.",
+          "topic": "Accounts and models",
+          "tag": "v2.1.345"
+        },
+        {
+          "kind": "New",
+          "text": "Usage monitoring includes each request’s cost and a consistent model name across providers.",
+          "topic": "Accounts and models",
+          "tag": "v2.1.345"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.5.28"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Sign in, check your login status or sign out with dedicated terminal commands.",
+          "topic": "Highlights",
+          "tag": "1.5.28"
+        },
+        {
+          "kind": "New",
+          "text": "Supported terminals can show a progress indicator when a session needs your attention.",
+          "topic": "Highlights",
+          "tag": "1.5.28"
+        },
+        {
+          "kind": "New",
+          "text": "Choose which usage indicators to show in settings.",
+          "topic": "Highlights",
+          "tag": "1.5.28"
+        },
+        {
+          "kind": "New",
+          "text": "Supported enterprise and Vertex AI accounts can choose separate planning and execution models.",
+          "topic": "Agents",
+          "tag": "1.5.28"
+        },
+        {
+          "kind": "New",
+          "text": "Remote agent sessions now have a live swarm board and a tray of active tasks.",
+          "topic": "Agents",
+          "tag": "1.5.28"
+        },
+        {
+          "kind": "Improved",
+          "text": "Subagent details follow the latest messages until you scroll up.",
+          "topic": "Agents",
+          "tag": "1.5.28"
+        },
+        {
+          "kind": "Improved",
+          "text": "The CLI limits its default CPU use on machines with many cores.",
+          "topic": "Performance",
+          "tag": "1.5.28"
+        },
+        {
+          "kind": "Improved",
+          "text": "Opening or rewinding a conversation shows a loading indicator while it switches.",
+          "topic": "Performance",
+          "tag": "1.5.28"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 129,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Open HTML files and PDFs in a separate viewing pane.",
+          "topic": "Highlights",
+          "sha": "6757e045210d96bacc3e4c0367f884053926e5d5"
+        },
+        {
+          "kind": "New",
+          "text": "Play audio and video in the Files pane.",
+          "topic": "Highlights",
+          "sha": "2d39829e4ad0aaebe810b1fab7fe8aa6aa988058"
+        },
+        {
+          "kind": "New",
+          "text": "The packaged Windows app can update itself through MSIX.",
+          "topic": "Highlights",
+          "sha": "f9534c3d2fdd26a8a1255d70d3f6c74958e8deaa"
+        },
+        {
+          "kind": "New",
+          "text": "The Files pane displays pictures directly.",
+          "topic": "Files",
+          "sha": "537fb0d59084df3e3477e5217f3e5b9e51382064"
+        },
+        {
+          "kind": "Improved",
+          "text": "Open a file and the file browser stays visible above it.",
+          "topic": "Files",
+          "sha": "fee8e475050ef5abe4602c22b9d72ee04effdcc4"
+        },
+        {
+          "kind": "New",
+          "text": "Browse any folder allowed by the machine’s rules, including Pi’s data folder.",
+          "topic": "Files",
+          "sha": "e8b8cf7ded1ba162ef47154fe8f47d6b5b14f1d9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Replies display references to people and files as clickable chips.",
+          "topic": "Conversations",
+          "sha": "b0e1f39b2432373757e0231e5e1d26ad30cf2227"
+        },
+        {
+          "kind": "Improved",
+          "text": "Mention suggestions take account of the places already attached to your message.",
+          "topic": "Conversations",
+          "sha": "5a32becda7dede7a6bb683d9b7302110844b7670"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Start a new branch of a conversation with external agents that support session forking.",
+          "topic": "Highlights",
+          "sha": "f556ceff869b3b4b21a36eb2732c4ca189b999a3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The debugger’s session menu stays visible when docked on the side, and controls wrap in narrow panes.",
+          "topic": "Highlights",
+          "sha": "9d8742092a526bc4ed23267ffca6d72cbbd701bf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The editor no longer crashes when line wrapping splits a folded section’s placeholder.",
+          "topic": "Highlights",
+          "sha": "fa851cb00024c339db871f2231833117fbfa2b45"
+        },
+        {
+          "kind": "Improved",
+          "text": "Zed stops processing conflict markers once the file is no longer in conflict.",
+          "topic": "Highlights",
+          "sha": "f15d484002262ecfe82c9c801a99a37d0dd0abd4"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 323,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Reorder models within each provider.",
+          "topic": "Highlights",
+          "sha": "7a03a785aa507652454e0d9695507d7cda5145ff"
+        },
+        {
+          "kind": "New",
+          "text": "Google AI Ultra subscribers can search the web.",
+          "topic": "Highlights",
+          "sha": "6f4e62b6f35d849fe71b061f52a81d98bec2d463"
+        },
+        {
+          "kind": "Improved",
+          "text": "Projects use a grouped list like the one for sessions.",
+          "topic": "Highlights",
+          "sha": "d1f05be6e939f6b536942e5578d3fe45690862cb"
+        },
+        {
+          "kind": "Improved",
+          "text": "OpenClaw explains why Discord refused to deliver a notification by direct message.",
+          "topic": "Accounts and notifications",
+          "sha": "ccad59895732c24fd6e5af386d9f6dbf01a9813a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Sign-in messages explain when the Gateway version is incompatible.",
+          "topic": "Accounts and notifications",
+          "sha": "c976e8c22994c36629ff8e705912c2ef780fda33"
+        },
+        {
+          "kind": "Improved",
+          "text": "Account verification messages are clearer when the service is unavailable.",
+          "topic": "Accounts and notifications",
+          "sha": "16cc2b55123e0d481cb039375919567c692e3cd6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Command-line agents can read GitHub through the MCP connection.",
+          "topic": "Agents",
+          "sha": "3900581c83a0fa7c80772e01bd23a8fe8a7d4ebf"
+        },
+        {
+          "kind": "New",
+          "text": "ACP agents connected over HTTP can use the OpenClaw tools available for the current turn.",
+          "topic": "Agents",
+          "sha": "faa5c20fe15c53617b0c3c748f8bafd6785f39fb"
+        },
+        {
+          "kind": "Improved",
+          "text": "Idle sessions now save memories before automatically shortening conversation history.",
+          "topic": "Agents",
+          "sha": "2fd27eae7d0efa3ffbef1f3b3ca231dbc94862b7"
+        }
+      ]
     }
   ]
 }

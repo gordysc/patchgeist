@@ -300,6 +300,490 @@
           "topic": "Reading and accessibility"
         }
       ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 229,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Group sessions by date in the new navigation.",
+          "topic": "Highlights",
+          "sha": "12e2d54b42d92fcfccf81b9042703dff5205fc30"
+        },
+        {
+          "kind": "New",
+          "text": "Find Claude Agent under Anthropic when connecting a provider in the app.",
+          "topic": "Highlights",
+          "sha": "e6f7171b139d9135b5e1a58c92674496246a185f"
+        },
+        {
+          "kind": "New",
+          "text": "OpenCode supports OpenAI’s video reading tool.",
+          "topic": "Highlights",
+          "sha": "74caeeb1f1b4e1f784161ce09dd6c4f843ae1264"
+        },
+        {
+          "kind": "New",
+          "text": "The server can read text aloud using speech models from xAI and Zen.",
+          "topic": "Voice and media",
+          "sha": "bc1dbdf145e75e355213aca8f4116361daf4eee6"
+        },
+        {
+          "kind": "New",
+          "text": "An experimental server endpoint can turn speech into text.",
+          "topic": "Voice and media",
+          "sha": "6eefd4e929541e1411f23d7893eb7bd6b9d8b2c3"
+        },
+        {
+          "kind": "New",
+          "text": "Google image models are available through the Interactions API.",
+          "topic": "Voice and media",
+          "sha": "552a8c4c5e037fa3642ad2353b3bc61dceaed571"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Rust command-line client brings subagent selection into one picker.",
+          "topic": "Terminal and agents",
+          "sha": "0e91052a8073bda41e1995d7bade4aa84b9eefbb"
+        },
+        {
+          "kind": "Improved",
+          "text": "A new prompt for Kimi keeps lookups in the main conversation.",
+          "topic": "Terminal and agents",
+          "sha": "eee9fd7a6097d0bc03296c85c9e82b44db5ef271"
+        },
+        {
+          "kind": "New",
+          "text": "The terminal connection menu also lists Claude Agent under Anthropic.",
+          "topic": "Terminal and agents",
+          "sha": "1f522140201a3acf1e77206a3893ef5d3ec2e556"
+        },
+        {
+          "kind": "New",
+          "text": "The Rust AI library can generate images and videos as live streams or queued jobs.",
+          "topic": "Rust integrations",
+          "sha": "32590647bc5bda9800fb8cc2d69208ecd082701e"
+        },
+        {
+          "kind": "New",
+          "text": "Speech transcription in the Rust library supports timestamps and speaker identification.",
+          "topic": "Rust integrations",
+          "sha": "ff7bdb18f8ba616a98d5747e4c6470cfa5d7c1e8"
+        },
+        {
+          "kind": "New",
+          "text": "The Rust library adds support for Gemini and Vertex AI.",
+          "topic": "Rust integrations",
+          "sha": "e1776aa57e2b75c5c5e250a63bc58265c38c10c3"
+        },
+        {
+          "kind": "New",
+          "text": "Rust apps can connect to Azure and Amazon Bedrock.",
+          "topic": "Rust integrations",
+          "sha": "5e182e053d58bbaf020ec73af63bce84acbf90c0"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 69,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Save a second ChatGPT login in Codex.",
+          "topic": "Highlights",
+          "sha": "61e5349ac9cecf55bab7fae21fa0c5b69b72871d"
+        },
+        {
+          "kind": "New",
+          "text": "GPT-6.3 Astra appears in the Codex model catalog.",
+          "topic": "Highlights",
+          "sha": "219674a394f68f29af6b2a10225c5bd176c9b74c"
+        },
+        {
+          "kind": "Improved",
+          "text": "If the terminal can’t reconnect, you can choose to retry or exit.",
+          "topic": "Highlights",
+          "sha": "9d1dc7f69ed9eea8120ce7e102953b71fafe36db"
+        },
+        {
+          "kind": "New",
+          "text": "Switch persistent mode on or off with /persistent.",
+          "topic": "Terminal",
+          "sha": "e772c24ad7380369691ec9129377ea0fd520bae8"
+        },
+        {
+          "kind": "Improved",
+          "text": "The terminal shows when a persistent turn is active and lets you steer it with Tab.",
+          "topic": "Terminal",
+          "sha": "f884ef7f4b3ba095b725dfd76e4b98c5b314a27b"
+        },
+        {
+          "kind": "New",
+          "text": "Cloud prompts can use built-in ChatGPT skills.",
+          "topic": "Cloud and plugins",
+          "sha": "b023716cf4dfa0ddca9bb53abddc649fbd7bc04c"
+        },
+        {
+          "kind": "New",
+          "text": "Install or remove remote plugins with a record of what each bundle installed.",
+          "topic": "Cloud and plugins",
+          "sha": "f2f97bcf3d365a5025aad242376794df3694a88e"
+        },
+        {
+          "kind": "New",
+          "text": "Developers can filter the list of skills by plugin.",
+          "topic": "Cloud and plugins",
+          "sha": "d1026723b47cd525b0bf30b20c42f0ba0a5565da"
+        },
+        {
+          "kind": "New",
+          "text": "Extensions can respond when a thread reconnects.",
+          "topic": "Cloud and plugins",
+          "sha": "ef01c8ab6782d9c9b4aa51786d08aee3d3104e74"
+        },
+        {
+          "kind": "Improved",
+          "text": "Apps reading a conversation can wait to load images and output until they need them.",
+          "topic": "Tools",
+          "sha": "f3de87a2ab0c1f90c235aa32793ffb1e94140389"
+        },
+        {
+          "kind": "New",
+          "text": "Temporary threads can use a fixed set of dynamically supplied tools.",
+          "topic": "Tools",
+          "sha": "92553c756226a4cbf733ea8ae4d6b4804acabb98"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.346"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new macOS option lets sandboxed commands create or clone repositories inside a project.",
+          "topic": "Highlights",
+          "tag": "v2.1.346"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Deleting a background session leaves another session’s shared worktree and unsaved changes intact.",
+          "topic": "Highlights",
+          "tag": "v2.1.346"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Claude no longer misses the next message after you cancel a summary or shell command.",
+          "topic": "Highlights",
+          "tag": "v2.1.346"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Summarizing from an earlier point in a conversation keeps messages that predate a previous summary.",
+          "topic": "Conversation history",
+          "tag": "v2.1.346"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Long conversations handle large changes to CLAUDE.md without rejecting the next prompt for being too long.",
+          "topic": "Conversation history",
+          "tag": "v2.1.346"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stopping a cloud session no longer causes it to repeat an earlier message.",
+          "topic": "Conversation history",
+          "tag": "v2.1.346"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Claude is less likely to undo your manual edits when you refer to part of a file it wrote.",
+          "topic": "Conversation history",
+          "tag": "v2.1.346"
+        },
+        {
+          "kind": "Improved",
+          "text": "Uninstalling a plugin warns you if saved settings or secrets might still be present.",
+          "topic": "Agents and tools",
+          "tag": "v2.1.346"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Subagents no longer finish without a result just because they started a monitor.",
+          "topic": "Agents and tools",
+          "tag": "v2.1.346"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Long-running commands respect timeouts above ten minutes in the SDK, cloud and non-interactive sessions.",
+          "topic": "Agents and tools",
+          "tag": "v2.1.346"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.5.29"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Filter diff searches by file path, including or excluding names with wildcards.",
+          "topic": "Highlights",
+          "tag": "1.5.29"
+        },
+        {
+          "kind": "New",
+          "text": "Press C in a full-screen transcript to copy the selected prompt without leaving the transcript.",
+          "topic": "Highlights",
+          "tag": "1.5.29"
+        },
+        {
+          "kind": "New",
+          "text": "Static reports and tables from embedded HTML widgets can appear directly in the terminal.",
+          "topic": "Highlights",
+          "tag": "1.5.29"
+        },
+        {
+          "kind": "Improved",
+          "text": "Cloud attachments above 8 MiB are rejected before upload. Voice recordings are exempt.",
+          "topic": "Cloud sessions",
+          "tag": "1.5.29"
+        },
+        {
+          "kind": "Improved",
+          "text": "The remote swarm board shows its saved state immediately while checking for updates.",
+          "topic": "Cloud sessions",
+          "tag": "1.5.29"
+        },
+        {
+          "kind": "Improved",
+          "text": "Remote Control prevents accidental sign-outs by keeping account and plan changes on the host.",
+          "topic": "Cloud sessions",
+          "tag": "1.5.29"
+        },
+        {
+          "kind": "Improved",
+          "text": "New MCP configuration files are readable only by the local owner.",
+          "topic": "Plugins and settings",
+          "tag": "1.5.29"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The usage panel distinguishes missing quota data from an exhausted allowance.",
+          "topic": "Plugins and settings",
+          "tag": "1.5.29"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 229,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "While an agent is working, send a message to steer it or queue it for later.",
+          "topic": "Highlights",
+          "sha": "4cc55cd03c62c6fc2ffb9f32e1adb338eaf41d13"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds GPT-6.3 Astra to its model lineup.",
+          "topic": "Highlights",
+          "sha": "03808d77c76d3a2c2ea28237e3478fd48b360e2f"
+        },
+        {
+          "kind": "New",
+          "text": "Type @ to pick a skill found on the machine running your session.",
+          "topic": "Highlights",
+          "sha": "9b5521d69f4d0cdf54953a6b30e8f3e7e9f609bb"
+        },
+        {
+          "kind": "New",
+          "text": "Start a message with / to choose a prompt template. Pi fills it in when you send.",
+          "topic": "Prompts and editing",
+          "sha": "cd63ef16aa2293824d6428635252fe03d79f4959"
+        },
+        {
+          "kind": "Improved",
+          "text": "Code appears as plain text while the agent writes it, then gets syntax highlighting.",
+          "topic": "Prompts and editing",
+          "sha": "430bc9e1119e50e5fb2e7119536562af5d71cfe7"
+        },
+        {
+          "kind": "New",
+          "text": "Drag the coding sidebar’s edge to resize it. Each browser remembers its own width.",
+          "topic": "Prompts and editing",
+          "sha": "bed7d94d37c7e76cd498f64fc40586e35a9dc317"
+        },
+        {
+          "kind": "Improved",
+          "text": "Collapse the coding sidebar and reopen it at the same width.",
+          "topic": "Prompts and editing",
+          "sha": "b3c1f72a45ec518671083a232d83ae1ed3a13ec0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Settings explains why an MCP entry failed to load and marks disabled files.",
+          "topic": "MCP settings",
+          "sha": "2ed3c813b0dd383f736367417d68e9c3cda524a9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Viewing MCP file settings no longer starts a session worker.",
+          "topic": "MCP settings",
+          "sha": "2b81d3acaa3302db5503c78e6a3f358c164380ab"
+        },
+        {
+          "kind": "New",
+          "text": "Local MCP servers defined in configuration files run on the machine where the agents work.",
+          "topic": "MCP settings",
+          "sha": "69e0169be443601ffb5eee5036b644b4a7d610b6"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "C++ code highlights built-in types used in function-style casts.",
+          "topic": "Highlights",
+          "sha": "4617e17e05838f2de6d9977400ec56096be5d760"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Development containers handle initialization commands written as a single string on Windows.",
+          "topic": "Highlights",
+          "sha": "7195139d1d1d4f67f8a0e7d893b9f009fcb3016f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Zed asks whether you trust a worktree before opening its development container.",
+          "topic": "Highlights",
+          "sha": "002a87ba0982b2112a7afdd6afa9e3b03d25e83a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Commit links now decode the revision they point to.",
+          "topic": "Git and models",
+          "sha": "7a4505974c05f34cd65e91d4fc1c87cb2462d4bd"
+        },
+        {
+          "kind": "Improved",
+          "text": "Git rejects branch names and revisions that begin with a dash.",
+          "topic": "Git and models",
+          "sha": "58c721ddd0da6f43b1949ca4fb7d1df6694c0a44"
+        },
+        {
+          "kind": "Improved",
+          "text": "Zed omits earlier reasoning when a Chat Completions model doesn’t support it between messages.",
+          "topic": "Git and models",
+          "sha": "1e20d4d9d8384613cd0245463ba6576b79ba1c37"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 310,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "On iOS, jump from a forwarded message to the original conversation.",
+          "topic": "Highlights",
+          "sha": "6347a17de950c827939a71bf114a7ed77b6bc4b1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Conversation and branch summaries now use your language.",
+          "topic": "Highlights",
+          "sha": "4de9b108d76196718ca513e1ec8c0e2f5e1478c1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "You can ask an agent to resume or clear its current goal.",
+          "topic": "Highlights",
+          "sha": "396d1eb4c0e46639fe9b3b4a3c84ab07ace01590"
+        },
+        {
+          "kind": "Improved",
+          "text": "Supported local models can use a second model to draft responses faster.",
+          "topic": "Models and usage",
+          "sha": "49292719317436fa6e6fadb7dd1dd099eacfc0d5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Cost estimates for OpenAI Chat Completions now account for Fast mode.",
+          "topic": "Models and usage",
+          "sha": "9374e2f73641351eb1265f101c9460c8726126d6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "GPT-6.3 Astra can respond through the bundled Codex server.",
+          "topic": "Models and usage",
+          "sha": "fb0759e90cc593dc01e107ddda7c022a3c0ba91b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Choosing a native model preserves the permissions of the current chat.",
+          "topic": "Models and usage",
+          "sha": "76e460edbb14ca15a2b5de036a3a1f3a0a1e1dcc"
+        },
+        {
+          "kind": "Improved",
+          "text": "Automatic retries after a usage reset are limited to the active chat.",
+          "topic": "Models and usage",
+          "sha": "c65ddd21acca8bea3d8f6c3aeb9456f77dd46ceb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restoring an archived session updates the interface immediately.",
+          "topic": "Workspace",
+          "sha": "d4daede2b8b40ce25278ba0a8af0284f3f934721"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Clicking elsewhere clears selected sessions in the sidebar.",
+          "topic": "Workspace",
+          "sha": "9b89e616d1ec30ab034e058757ea46bb344c6e0a"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can preview saved model account names immediately.",
+          "topic": "Workspace",
+          "sha": "0bbfa8c51950e7cb5198060cf5bccc1ab4f8d0fd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The Remote access screen keeps long role names readable.",
+          "topic": "Workspace",
+          "sha": "8cc95628dfaf2037016bdfe49224960958a52ab0"
+        },
+        {
+          "kind": "New",
+          "text": "The Plugins page can link directly to a category or collection.",
+          "topic": "Plugins and memory",
+          "sha": "4878caeabf20cba0e2d9cf532b8e2d73d47be586"
+        },
+        {
+          "kind": "New",
+          "text": "Plugins can use the host’s utility model to complete text.",
+          "topic": "Plugins and memory",
+          "sha": "7c106623bbca3537adbad762ab975b671c9ecd18"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Old workspace facts are no longer attributed to you as direct quotes.",
+          "topic": "Plugins and memory",
+          "sha": "889d493a9fd04fb9b2941e9000be077ef7f5c896"
+        }
+      ]
     }
   ]
 }

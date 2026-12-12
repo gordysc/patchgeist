@@ -2,8 +2,15 @@ import projects from './data/projects.json';
 
 type Entry = {
   project: string;
-  commitCount: number;
-  highlights: { kind: 'New' | 'Improved' | 'Fixed'; text: string; sha: string; topic?: string }[];
+  commitCount?: number;
+  releases?: string[];
+  highlights: {
+    kind: 'New' | 'Improved' | 'Fixed';
+    text: string;
+    sha?: string;
+    tag?: string;
+    topic?: string;
+  }[];
 };
 type Day = { date: string; entries: Entry[] };
 
@@ -36,3 +43,6 @@ export const routeParams = (slug: string) => {
   return { owner, repo };
 };
 export type Update = (typeof feed)[number]['entries'][number];
+
+export const releasePath = (repo: string, tag: string) =>
+  'https://github.com/' + repo + '/releases/tag/' + encodeURIComponent(tag);

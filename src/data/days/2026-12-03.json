@@ -180,6 +180,341 @@
           "topic": "Performance"
         }
       ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 107,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Run an automation immediately from the automations list.",
+          "topic": "Highlights",
+          "sha": "ea18497b5271ed93cb5b415171c7d821960ea7bb"
+        },
+        {
+          "kind": "New",
+          "text": "Use -p as a shorter way to enter a prompt on the command line.",
+          "topic": "Highlights",
+          "sha": "df92333cbb0d67ab639ec0252afebfd361d5d16a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Session summaries update after a change is reverted.",
+          "topic": "Highlights",
+          "sha": "52db6c52fe5f7e251d0b131e59ab279f08b0d835"
+        },
+        {
+          "kind": "New",
+          "text": "Hover over a reply’s duration to see when it was sent.",
+          "topic": "Navigation",
+          "sha": "cb0fa62ee47943812be69f186ad52922e2c1d126"
+        },
+        {
+          "kind": "Improved",
+          "text": "The session list in the new navigation responds faster.",
+          "topic": "Navigation",
+          "sha": "6a441e6934d2f124e65394fa489f5650b2223859"
+        },
+        {
+          "kind": "New",
+          "text": "The new navigation adds Home search, archive controls and layout options.",
+          "topic": "Navigation",
+          "sha": "f2975e462c900d3cb9557a39ac79703b3e803822"
+        },
+        {
+          "kind": "Improved",
+          "text": "Automatic recovery for MCP connections is now always on.",
+          "topic": "Navigation",
+          "sha": "d418ec4b7d5a381bddd8e511d370603104fda3ee"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 73,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Image edits can use references from multiple environments.",
+          "topic": "Highlights",
+          "sha": "8259e7cda143e81b6249419da6f9edafc24ca911"
+        },
+        {
+          "kind": "New",
+          "text": "Run Cloud tasks without an interactive prompt through codex exec.",
+          "topic": "Highlights",
+          "sha": "0fce23f169002c1a4c81b8b5ee21aba831f8e523"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pasting images from the clipboard works again in Windows Subsystem for Linux terminals.",
+          "topic": "Highlights",
+          "sha": "e6a7862259f202b94bee752e717eb5ea0ca63ff3"
+        },
+        {
+          "kind": "New",
+          "text": "List filters can use Vim editing when enabled.",
+          "topic": "Terminal",
+          "sha": "5fa0bf091be6dfd0ad40ad437248f4d78d084ecf"
+        },
+        {
+          "kind": "Improved",
+          "text": "The sidebar explains file previews more clearly.",
+          "topic": "Terminal",
+          "sha": "d258ee61879462f4697a34e3bc3612c4511a0df7"
+        },
+        {
+          "kind": "New",
+          "text": "The shared background server can now work with local open source models.",
+          "topic": "Terminal",
+          "sha": "c3bef1e9ccd418f58ffd60064f67b0c378784818"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.336",
+        "v2.1.335"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Find commands by searching inside /help.",
+          "topic": "Highlights",
+          "tag": "v2.1.336"
+        },
+        {
+          "kind": "New",
+          "text": "Click file names and labeled links in the desktop terminal on macOS and Linux.",
+          "topic": "Highlights",
+          "tag": "v2.1.336"
+        },
+        {
+          "kind": "New",
+          "text": "Answer a teammate agent’s permission request from Remote Control.",
+          "topic": "Highlights",
+          "tag": "v2.1.336"
+        },
+        {
+          "kind": "New",
+          "text": "Enterprise administrators can supply shared hooks and status line settings.",
+          "topic": "Organization settings",
+          "tag": "v2.1.336"
+        },
+        {
+          "kind": "New",
+          "text": "Supported Bedrock proxy users can sign in with their organization’s identity provider.",
+          "topic": "Organization settings",
+          "tag": "v2.1.336"
+        },
+        {
+          "kind": "Improved",
+          "text": "The status screen shows the AWS profile chosen by your organization.",
+          "topic": "Organization settings",
+          "tag": "v2.1.336"
+        },
+        {
+          "kind": "New",
+          "text": "Linux desktop users can open the desktop app with /desktop.",
+          "topic": "Terminal",
+          "tag": "v2.1.335"
+        },
+        {
+          "kind": "New",
+          "text": "Tab completes arguments for commands including /model, /effort and /color.",
+          "topic": "Terminal",
+          "tag": "v2.1.335"
+        },
+        {
+          "kind": "New",
+          "text": "Paid accounts can add a remote MCP connector from the terminal.",
+          "topic": "Terminal",
+          "tag": "v2.1.335"
+        },
+        {
+          "kind": "New",
+          "text": "Cloud sessions can load plugins and extensions from a repository’s skills folder.",
+          "topic": "Terminal",
+          "tag": "v2.1.335"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.5.23"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The adaptive color scheme follows changes in your terminal’s appearance.",
+          "topic": "Highlights",
+          "tag": "1.5.23"
+        },
+        {
+          "kind": "New",
+          "text": "ACP clients can branch a session into a separate conversation.",
+          "topic": "Highlights",
+          "tag": "1.5.23"
+        },
+        {
+          "kind": "New",
+          "text": "Run shell commands in a remote session with ! and watch output as it arrives.",
+          "topic": "Highlights",
+          "tag": "1.5.23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Full-screen scrolling responds more consistently to trackpads and mouse wheels.",
+          "topic": "Terminal and tools",
+          "tag": "1.5.23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Expanding a side question keeps the prompt and task tray on screen.",
+          "topic": "Terminal and tools",
+          "tag": "1.5.23"
+        },
+        {
+          "kind": "Improved",
+          "text": "Edit the default editor mode directly in the settings list.",
+          "topic": "Terminal and tools",
+          "tag": "1.5.23"
+        },
+        {
+          "kind": "Improved",
+          "text": "Plugin validation recognizes the Agent Plugins 1.1.0 format.",
+          "topic": "Terminal and tools",
+          "tag": "1.5.23"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 359,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Session rows indicate whether work is in progress, unread, idle or failed.",
+          "topic": "Highlights",
+          "sha": "af18c619bc7c11b58f1db2647faf3b1e06a843b2"
+        },
+        {
+          "kind": "New",
+          "text": "Hover, focus or tap a failed session indicator to see what went wrong.",
+          "topic": "Highlights",
+          "sha": "79bca2ed716de0cb91aaaef69c809d0b378a0122"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Super Admin view redraws only the tab that changed.",
+          "topic": "Highlights",
+          "sha": "f3744ef6035fbdc629483f6997f29022ed7332c2"
+        },
+        {
+          "kind": "New",
+          "text": "The admin navigation tree shows status indicators beside sessions.",
+          "topic": "Administration",
+          "sha": "95f506bdd56e1af6b4479464d4aa5dd7e64523bc"
+        },
+        {
+          "kind": "Improved",
+          "text": "Only owners can access the Plugins tab in Super Admin.",
+          "topic": "Administration",
+          "sha": "d36733a79b2a1868a309ea4baa2610b380654e46"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Set a limit on the amount of terminal output an agent receives.",
+          "topic": "Highlights",
+          "sha": "0df3247a974614936f54feb8eab682ba61ced894"
+        },
+        {
+          "kind": "Improved",
+          "text": "Conversation titles stay in sync with external agents.",
+          "topic": "Highlights",
+          "sha": "08e8710c4f748e4cc7744d24ba0c2627f3af807c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Cutting text on the last line of a file works correctly.",
+          "topic": "Highlights",
+          "sha": "f685a8b36469fd45ae958387024e42961b1c3573"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Project search starts with the selection from the focused side of a split diff.",
+          "topic": "Search and Git",
+          "sha": "95da82609153baead930e68fd862219dccc39dc1"
+        },
+        {
+          "kind": "Improved",
+          "text": "File diffs handle tab reuse and selecting multiple items more consistently.",
+          "topic": "Search and Git",
+          "sha": "cebf2de43bfb71cbc8ef1127b523216a788e3d58"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Closing a window with a commit open releases its memory.",
+          "topic": "Search and Git",
+          "sha": "0c0ee2bec512cfeff3a97c1587e6968fd1223a4c"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 413,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Sign in to the Antigravity CLI from Installed agents.",
+          "topic": "Highlights",
+          "sha": "56380808b4b48933245717cede1724d3c89c59e1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Slack shows progress updates as rows in its native progress card.",
+          "topic": "Highlights",
+          "sha": "8f1c989c994fe90fe864c5a91aca503a0bad683c"
+        },
+        {
+          "kind": "New",
+          "text": "Open a specific ClawHub example as a chat draft.",
+          "topic": "Highlights",
+          "sha": "b83d5dd9e61169422a236d578317c87f14476c29"
+        },
+        {
+          "kind": "New",
+          "text": "A model profile is available for Haiku 5.5.",
+          "topic": "Models",
+          "sha": "65464c94a162837a0fddfabf3a8130ea6b81b801"
+        },
+        {
+          "kind": "New",
+          "text": "A model profile is available for Sonnet 5.5.",
+          "topic": "Models",
+          "sha": "a804cbbba931af08ef0c38efe6b53a72125ac00f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex uses the response length defaults in its model profile.",
+          "topic": "Models",
+          "sha": "ae8b3e85bed8bef4d05fe808791f407bad2e1e20"
+        },
+        {
+          "kind": "New",
+          "text": "Media generation tools can show the provider’s current list of available models.",
+          "topic": "Models",
+          "sha": "7a0fceb44597f9e6168c39ef5645d03cb3613f76"
+        }
+      ]
     }
   ]
 }

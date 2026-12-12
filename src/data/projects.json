@@ -10,5 +10,49 @@
     "name": "T3 Code",
     "repo": "pingdotgg/t3code",
     "description": "A workspace for running coding agents like Codex and Claude Code from a computer or phone."
+  },
+  {
+    "id": "opencode",
+    "name": "OpenCode",
+    "repo": "anomalyco/opencode",
+    "description": "An open source coding agent for the terminal, desktop and editor."
+  },
+  {
+    "id": "codex",
+    "name": "Codex",
+    "repo": "openai/codex",
+    "description": "OpenAI’s coding agent for working with code, running tests and reviewing changes."
+  },
+  {
+    "id": "claude-code",
+    "name": "Claude Code",
+    "repo": "anthropics/claude-code",
+    "description": "Anthropic’s coding agent for exploring projects, editing files and automating development tasks.",
+    "source": "releases"
+  },
+  {
+    "id": "antigravity-cli",
+    "name": "Antigravity CLI",
+    "repo": "google-antigravity/antigravity-cli",
+    "description": "Google’s terminal client for delegating coding tasks to Antigravity agents.",
+    "source": "releases"
+  },
+  {
+    "id": "pi",
+    "name": "Pi",
+    "repo": "earendil-works/pi",
+    "description": "A toolkit for working with AI agents, including a customizable terminal coding assistant."
+  },
+  {
+    "id": "zed",
+    "name": "Zed",
+    "repo": "zed-industries/zed",
+    "description": "A fast, collaborative code editor with built-in support for AI agents."
+  },
+  {
+    "id": "openclaw",
+    "name": "OpenClaw",
+    "repo": "openclaw/openclaw",
+    "description": "A personal AI assistant that connects to the apps and messaging services you use."
   }
 ]

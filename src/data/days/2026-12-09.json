@@ -162,6 +162,352 @@
           "topic": "Terminal and files"
         }
       ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 96,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Select multiple sidebar items to act on them together.",
+          "topic": "Highlights",
+          "sha": "2f7c3fdb9649fbaf4c9d67ffab441ecac55c9ed3"
+        },
+        {
+          "kind": "New",
+          "text": "Sign in to LiteLLM with single sign-on and discover its available models.",
+          "topic": "Highlights",
+          "sha": "278c16f01bc6b88034239e19b3c8f4eafa0a22c2"
+        },
+        {
+          "kind": "New",
+          "text": "An experimental settings page lets you choose models for subagents and titles.",
+          "topic": "Highlights",
+          "sha": "7b3f87e45dc02fd45b796b5176fd42247b6b3e6a"
+        },
+        {
+          "kind": "New",
+          "text": "An experimental model menu shows speed presets and offers.",
+          "topic": "Navigation",
+          "sha": "9f1851937bf09e866c4f8e411f21907d8c2b817c"
+        },
+        {
+          "kind": "New",
+          "text": "A preview feature displays media mentioned in a reply.",
+          "topic": "Navigation",
+          "sha": "4ebe6735ca0b23b25b5373c7ae86305732643fba"
+        },
+        {
+          "kind": "Improved",
+          "text": "The new navigation refines session rows and which sessions appear.",
+          "topic": "Navigation",
+          "sha": "99c1c070bbadf0d3c53cc36d0bc90ef4a6a1530d"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Google AI Ultra sign-in flow displays Google’s terms for unpaid services.",
+          "topic": "Sign-in",
+          "sha": "7eb6677742aa0b33cdbe3a8456c13a8762aa1d77"
+        },
+        {
+          "kind": "New",
+          "text": "OpenCode can use company identities for sign-in.",
+          "topic": "Sign-in",
+          "sha": "7dd7f48befdb803da3ee19d458d65fef847bada2"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 83,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Vim mode in the terminal now accepts numeric repeat counts.",
+          "topic": "Highlights",
+          "sha": "9eeec3ba020abf53d4b0192ad689ed9c917eb6f8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex falls back to built-in web search when a thread can’t use Search MCP.",
+          "topic": "Highlights",
+          "sha": "61a862e6b87b200f7719750c487f7739bcbc8768"
+        },
+        {
+          "kind": "New",
+          "text": "Choose from your account’s plugin catalog in the Cloud picker.",
+          "topic": "Highlights",
+          "sha": "12bf8906b756512aac0102d76b2048c5b9a06dec"
+        },
+        {
+          "kind": "New",
+          "text": "Vim users can use P, X and S in normal mode.",
+          "topic": "Tools and editing",
+          "sha": "c2ac3c5ebd16d5cb9f52b41d2cc8f93153396ef9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Apps can update their list of available tools while an MCP call is running.",
+          "topic": "Tools and editing",
+          "sha": "049a8e9e37e3ccc3bb3f5f0e86a52ccb9614b00b"
+        },
+        {
+          "kind": "New",
+          "text": "Host apps can limit which tools are available at each step of a model’s work.",
+          "topic": "Tools and editing",
+          "sha": "8ea4b9cb10a2303b883f585ef4c665cb96619695"
+        },
+        {
+          "kind": "New",
+          "text": "Hooks can opt in to receive the top-level folders of the workspace.",
+          "topic": "Tools and editing",
+          "sha": "b47747ab4c08969e66dfbdb6ba31efb91cd54dfe"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.341"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Claude no longer drops images from some conversations.",
+          "topic": "Highlights",
+          "tag": "v2.1.341"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Scheduled tasks avoid duplicate runs across sessions and recover after background restarts.",
+          "topic": "Highlights",
+          "tag": "v2.1.341"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Turning off telemetry no longer prevents account plugins and skills from syncing.",
+          "topic": "Highlights",
+          "tag": "v2.1.341"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restarting a background session no longer repeats its first prompt or tool call.",
+          "topic": "Sessions",
+          "tag": "v2.1.341"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Claude can summarize conversations containing many large images more reliably.",
+          "topic": "Sessions",
+          "tag": "v2.1.341"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Sharing a remote MCP server across sessions no longer causes repeated sign-in requests.",
+          "topic": "Sessions",
+          "tag": "v2.1.341"
+        },
+        {
+          "kind": "New",
+          "text": "Gateways can use a helper command to supply short-lived request headers.",
+          "topic": "Sessions",
+          "tag": "v2.1.341"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.5.27"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "ACP clients can send audio, video and PDFs in prompts.",
+          "topic": "Highlights",
+          "tag": "1.5.27"
+        },
+        {
+          "kind": "Improved",
+          "text": "Large diffs respond more quickly to scrolling and cursor movement.",
+          "topic": "Highlights",
+          "tag": "1.5.27"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The adaptive color scheme is available again in the theme picker.",
+          "topic": "Highlights",
+          "tag": "1.5.27"
+        },
+        {
+          "kind": "Improved",
+          "text": "The plugin catalog reuses recent results to speed up opening, scrolling and search.",
+          "topic": "Navigation and performance",
+          "tag": "1.5.27"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Typing in the plugin list no longer makes it jump to the center.",
+          "topic": "Navigation and performance",
+          "tag": "1.5.27"
+        },
+        {
+          "kind": "Improved",
+          "text": "Switching conversations through /resume loads details only once.",
+          "topic": "Navigation and performance",
+          "tag": "1.5.27"
+        },
+        {
+          "kind": "Improved",
+          "text": "Remote Control uses less memory when showing very large tool outputs.",
+          "topic": "Navigation and performance",
+          "tag": "1.5.27"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 240,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Choose your own display language in Pi.",
+          "topic": "Highlights",
+          "sha": "c4548120518618ff34965f9f21c803aa000bd06c"
+        },
+        {
+          "kind": "New",
+          "text": "The interface is now available in German.",
+          "topic": "Highlights",
+          "sha": "5629911b91f2266136f192c247acca08cf42c7f7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pi can use a folder’s CLAUDE.md instructions when it has no AGENTS.md.",
+          "topic": "Highlights",
+          "sha": "5e8ff8af3cde73cf3bcb7b1c4661d17669cc89ac"
+        },
+        {
+          "kind": "New",
+          "text": "Add MCP servers in Settings.",
+          "topic": "MCP integrations",
+          "sha": "1006418a4a5e667bde1f041e42cc21efcd2f903f"
+        },
+        {
+          "kind": "New",
+          "text": "Connect to MCP servers through Pi’s sign-in flow.",
+          "topic": "MCP integrations",
+          "sha": "29932a1a467af052be8ab15645f7885c5e217715"
+        },
+        {
+          "kind": "New",
+          "text": "Agents can call MCP tools from Code Mode.",
+          "topic": "MCP integrations",
+          "sha": "f735d99705ca62a67e421a79235bf586adb7b522"
+        },
+        {
+          "kind": "Improved",
+          "text": "Signed-in users can give agents access to Radius tools through Pi.",
+          "topic": "MCP integrations",
+          "sha": "c14a2799e14b41e4f4edf4449820d15b361d72ad"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Zed removed the Inline Assistant.",
+          "topic": "Highlights",
+          "sha": "d68056de83980c92283bc9db0479ab0576e06b15"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A dependency update addresses a crash on Linux machines that lack a required processor instruction.",
+          "topic": "Highlights",
+          "sha": "16c77d8d8390221b0ddb24199de746143cf8cbf9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Web requests in the UI framework now respect timeouts and stop when cancelled.",
+          "topic": "Highlights",
+          "sha": "c6e642ca02a6442954dfb352d7b23ea243aa257b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Zed now uses its GPUI framework from a separate repository.",
+          "topic": "Development",
+          "sha": "2b464f8cac9596dbcd4179fdca4b08b61b1c5040"
+        },
+        {
+          "kind": "New",
+          "text": "Maintainers can rehearse a GPUI release without publishing it.",
+          "topic": "Development",
+          "sha": "58e0af4de4c7afbb90857dc927184b238b6d2ca3"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 466,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Manage automations directly from the sidebar.",
+          "topic": "Highlights",
+          "sha": "927d3d766d0f62c0d9568248e5b4a208ad82db89"
+        },
+        {
+          "kind": "New",
+          "text": "Microsoft Teams messages can display pie charts and bar charts.",
+          "topic": "Highlights",
+          "sha": "28ecf572a9a334c818c470ccba89a510d42f8080"
+        },
+        {
+          "kind": "New",
+          "text": "Select part of a conversation and add it as a comment in Home.",
+          "topic": "Highlights",
+          "sha": "22b5d03ab6ba5225193be1cf605f894b5f7b10f5"
+        },
+        {
+          "kind": "New",
+          "text": "Rebase a pull request branch from chat when you have permission to update it.",
+          "topic": "Projects and Git",
+          "sha": "17e5ae2b106a6599559a486c38640f3f4256648e"
+        },
+        {
+          "kind": "New",
+          "text": "Projects in the sidebar can display custom groups.",
+          "topic": "Projects and Git",
+          "sha": "7c189ee12d305cd4649c347ea8e99bf82c2e87f1"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Sessions hub has a redesigned worktree list.",
+          "topic": "Projects and Git",
+          "sha": "da0991399a3484561c03d1d214f00d02ba640d1d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Chat status on iOS shows all reported Gateway problems.",
+          "topic": "Mobile and connections",
+          "sha": "2202a4b5f471342dd0ec948b2adf8ea3a9e67a1b"
+        },
+        {
+          "kind": "Improved",
+          "text": "The iOS app checks previously downloaded chat images before downloading them again.",
+          "topic": "Mobile and connections",
+          "sha": "a7a75bb205087ce5012ae781c4ca89de9be41c57"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Refreshing sessions no longer blocks catalog responses.",
+          "topic": "Mobile and connections",
+          "sha": "92a58b61ba1311d09176dcfacac3c5e76bebd3af"
+        }
+      ]
     }
   ]
 }
