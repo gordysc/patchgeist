@@ -1,0 +1,210 @@
+{
+  "date": "2026-06-08",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Separated infrastructure, telemetry and testing tools from the rest of the codebase.",
+          "sha": "0e4a43519fe4fa85ce60aa8d6d53c067e56d2fca"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 28,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Restored npm proxy agent patch.",
+          "sha": "89e2a23b5bf5f6d27e5a1f3ac02deda750b3ef68"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Avoided sticky prompt tool overrides.",
+          "sha": "f43209bb8c950e1e8b764329644780b9faee647a"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 32,
+      "releases": [
+        "rust-v0.138.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Local image attachments and standalone image generations now expose their saved file paths to the model.",
+          "tag": "rust-v0.138.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "TUI config write failures now show the underlying cause.",
+          "tag": "rust-v0.138.0"
+        },
+        {
+          "kind": "New",
+          "text": "App-server integrations can now read account token usage, and Codex auth supports v2 personal access tokens in CLI and app-server flows.",
+          "tag": "rust-v0.138.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Forked threads now keep user-renamed titles instead of falling back to the original first-prompt name.",
+          "tag": "rust-v0.138.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses cached remote plugin catalog for plugin list.",
+          "sha": "381f0de531e0bc7759863295fc333dd0087b4faf"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports oneOf and allOf in tool input schemas.",
+          "sha": "b89d91f6ffee5474f23a97b23b401644c4e087d5"
+        },
+        {
+          "kind": "New",
+          "text": "Codex reports editor and pager environment.",
+          "sha": "0473a5cc522cd8d0a798595c0a08ce661eb2a0ab"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds v2 agent residency lru.",
+          "sha": "4e803a017c958dd37eb251372ba810232d3e84ba"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.169"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added /cd command to move a session to a new working directory without breaking the prompt cache mid-session.",
+          "tag": "v2.1.169"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Up/Down arrows jumping to command history past the wrapped rows of a long input line.",
+          "tag": "v2.1.169"
+        },
+        {
+          "kind": "Improved",
+          "text": "Background sessions are now told that shared-checkout edits are blocked until they enter a worktree.",
+          "tag": "v2.1.169"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a ~30-50ms UI stall at the start of each turn for macOS users logged in with claude.ai credentials.",
+          "tag": "v2.1.169"
+        },
+        {
+          "kind": "New",
+          "text": "Added a tip suggesting claude agents when running multiple concurrent sessions.",
+          "tag": "v2.1.169"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed claude agents --json omitting blocked and just-dispatched background sessions.",
+          "tag": "v2.1.169"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 16,
+      "releases": [
+        "v0.79.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added project trust gating for project-local settings, resources, instructions, and packages.",
+          "tag": "v0.79.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed inherited autocomplete suggestions to refresh after editor cursor movement.",
+          "tag": "v0.79.0"
+        },
+        {
+          "kind": "New",
+          "text": "Exported coding-agent package asset path helpers from the public API.",
+          "tag": "v0.79.0"
+        },
+        {
+          "kind": "New",
+          "text": "Public exports now include RPC extension UI request/response types and package asset path helpers.",
+          "tag": "v0.79.0"
+        },
+        {
+          "kind": "New",
+          "text": "The interactive footer now shows the latest prompt cache hit rate (CH).",
+          "tag": "v0.79.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /reload to persist project trust when an implicitly trusted session creates a project .pi directory.",
+          "tag": "v0.79.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now shows security advisories in prompt widget.",
+          "sha": "dce3e28516bb6bee1c9802bcea379fa32171381d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Extract region from inference profile ARNs.",
+          "sha": "8cef3c8d7f1c73c820bd4a1689823e65161f3e86"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 30,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed error prompt darkened background exceeding window boundaries on Linux.",
+          "sha": "112d16057c773b29aaba5073afaec253813f38b3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed SSH askpass on Windows by invoking cli.exe directly.",
+          "sha": "2b2536de0f9de56da870fbff320412178756245e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed stale Git UI on reftable repositories on Linux.",
+          "sha": "300fde7b709ce5638bdea34eba3b070fe5bc9b19"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed retained notification subscriptions leaking dropped language servers.",
+          "sha": "3f16f7b9082f8828e4d6ae207d2349b1ef932517"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 125,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added commentary text emission to Claude CLI streaming parser.",
+          "sha": "d03952ccd482739f862b9227fa33edb27aec9e43"
+        },
+        {
+          "kind": "New",
+          "text": "Exposed content versions in skill prompts.",
+          "sha": "81234fbf127ef21e077829a6afa1a11f192404d6"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "date": "2026-03-14",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added scroll to bottom pill in chat view.",
+          "sha": "2bb71f41c34ef1fc2444901a64242f84601075bc"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Unify focus ring styles across sidebar and app.",
+          "sha": "8b8e8b38e57ab782d085e5ecf2ae970f6e796a3f"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Handled multiline web paste in prompt composer.",
+          "sha": "689d9e14eade9001568c46c602092eb01fe7e746"
+        },
+        {
+          "kind": "Improved",
+          "text": "Ensured that compaction message is tracked as agent initiated.",
+          "sha": "88226f30610d6038a431796a8ae5917199d49c74"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Persist future network host approvals across sessions.",
+          "sha": "6dc04df5e6ffdf7d85c935864c71eede3f214515"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex enforces errors on overriding built-in model providers.",
+          "sha": "ae0a6510e19c1d65aaa1ef1824826832ac9e160a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex moves plugin/skill instructions into dev msg and reorder.",
+          "sha": "d272f4505874fafef4753830b40d751674e8fd9b"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.76"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added MCP elicitation support — MCP servers can now request structured input mid-task via an interactive dialog (form fields or browser URL).",
+          "tag": "v2.1.76"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /voice not working on Windows when installed via npm.",
+          "tag": "v2.1.76"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved blockquote readability on dark terminal themes — text is now italic with a left bar instead of dim.",
+          "tag": "v2.1.76"
+        },
+        {
+          "kind": "New",
+          "text": "Added /effort slash command to set model effort level.",
+          "tag": "v2.1.76"
+        },
+        {
+          "kind": "New",
+          "text": "Added worktree.sparsePaths setting for claude --worktree in large monorepos to check out only the directories you need via git sparse-checkout.",
+          "tag": "v2.1.76"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed voice mode swallowing keypresses while a permission dialog or plan editor was open.",
+          "tag": "v2.1.76"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 39,
+      "releases": [
+        "v0.58.1",
+        "v0.58.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added pi uninstall alias for pi install --uninstall convenience.",
+          "tag": "v0.58.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed WSL clipboard image fallback to properly handle missing clipboard utilities and permission errors.",
+          "tag": "v0.58.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed models.json provider compat flags not being honored when loading custom model definitions.",
+          "tag": "v0.58.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Windows shell and path handling for package manager operations and autocomplete to properly handle drive letters and mixed path separators.",
+          "tag": "v0.58.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed editor paste to preserve literal content instead of normalizing newlines.",
+          "tag": "v0.58.1"
+        },
+        {
+          "kind": "New",
+          "text": "Claude Opus 4.6, Sonnet 4.6, and related Bedrock models now use a 1M token context window (up from 200K).",
+          "tag": "v0.58.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed editor scroll indicator rendering crash in narrow terminal widths.",
+          "tag": "v0.58.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Raised Claude Opus 4.6, Sonnet 4.6, and related Bedrock model context windows from 200K to 1M tokens.",
+          "tag": "v0.58.0"
+        },
+        {
+          "kind": "New",
+          "text": "Extensions can supply deterministic session IDs via newSession().",
+          "tag": "v0.58.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added custom session ID support in newSession() for extensions that need deterministic session paths.",
+          "tag": "v0.58.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed tab characters in editor and input paste not being normalized to spaces.",
+          "tag": "v0.58.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Clear stale scrollback on session switch.",
+          "sha": "fa26f15e689bda17019f82236db7fe6e22e634ce"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed GitHub downloads failing if the destination path exists.",
+          "sha": "e48230190816c5a0ca918d023ed30fd4f2b4197a"
+        },
+        {
+          "kind": "New",
+          "text": "Added more UI refinements to sidebar.",
+          "sha": "e79429b51b626e0120278b694351cd34a83386be"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 268,
+      "releases": [
+        "v2026.3.13-1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Redesign chat settings UI.",
+          "tag": "v2026.3.13-1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Used full-session token count for post-compaction sanity check.",
+          "tag": "v2026.3.13-1"
+        },
+        {
+          "kind": "Improved",
+          "text": "This release exists to recover the broken v2026.3.13 tag/release path.",
+          "tag": "v2026.3.13-1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Avoided injecting memory file twice on case-insensitive mounts.",
+          "tag": "v2026.3.13-1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rephrase session reset prompt to avoid Azure content filter.",
+          "tag": "v2026.3.13-1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved lastAccountId and lastThreadId on session reset.",
+          "tag": "v2026.3.13-1"
+        },
+        {
+          "kind": "New",
+          "text": "Added browser session selection.",
+          "sha": "5c40c1c78a36782f6fbee7e8e2a33d9f0bcec239"
+        },
+        {
+          "kind": "New",
+          "text": "Added reasoning stream support to streaming cards.",
+          "sha": "9e8df16732b1a8e3f4135d15567cd0ed1247b454"
+        },
+        {
+          "kind": "Improved",
+          "text": "Dropped chrome-relay auto-creation, simplify to user profile only.",
+          "sha": "b1d87370179e224754c81040ac1764e8bdcd9677"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Cleared stale lockout state when user re-authenticates.",
+          "sha": "e490f450f3efbab4231c773406c8c1271432940c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Respected exec-approvals.json settings in gateway prompter.",
+          "sha": "25f458a9076f20a9641ccc31eace7c032b63c919"
+        }
+      ]
+    }
+  ]
+}

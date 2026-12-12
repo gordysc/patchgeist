@@ -1,0 +1,156 @@
+{
+  "date": "2026-01-19",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 90,
+      "releases": [
+        "v1.1.26"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added proper variant support to copilot.",
+          "tag": "v1.1.26"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed incorrect model variants for Grok models.",
+          "tag": "v1.1.26"
+        },
+        {
+          "kind": "Improved",
+          "text": "Increase maximum batch tool limit from 10 to 25.",
+          "tag": "v1.1.26"
+        },
+        {
+          "kind": "Improved",
+          "text": "Format only edited file in Cargo workspace instead of entire workspace.",
+          "tag": "v1.1.26"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed favicon from application.",
+          "tag": "v1.1.26"
+        },
+        {
+          "kind": "New",
+          "text": "Added ability to select project directory text to web.",
+          "sha": "bfa986d45e31eeeb66b86201c5e8fb470949677e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Sets input mode based on whether mouse vs keyboard is in use to prevent mouse events firing.",
+          "sha": "091e88c1e157c53552e215efd05122ddd973de4f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "List component jumping when mouse happens to be under the list and keyboard navigating.",
+          "sha": "72cb7ccc00438625e58900efa780a004eda5a826"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed terminal interface regression related to image paste in WSL.",
+          "sha": "a803467f526c1a5a4c92d13d47da78512f4c9efe"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 21,
+      "releases": [
+        "v0.49.2"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added \"quiet startup\" setting to /settings.",
+          "tag": "v0.49.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed pi exiting with code 0 when cancelling resume session selection.",
+          "tag": "v0.49.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "HTML export now includes JSONL download button, jump-to-last-message on click, and fixed missing labels.",
+          "tag": "v0.49.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added widget placement option for extension widgets via widgetPlacement in pi.addWidget().",
+          "tag": "v0.49.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented crash on OAuth authentication failure.",
+          "sha": "d6bb66a494f97ca22cf8ef03c798771cf55777f7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved model scope toggle.",
+          "sha": "2217cde74cfb5b68305c9ffb1396ff8d5f9ca7ed"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now shows errors from write tool in UI.",
+          "sha": "46545276e3c44537848695cceef577ea7166d087"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 22,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed teacher prompt formatting.",
+          "sha": "3e309abe59f47587e33b580d9639cfc86e685934"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed fast scrolling during mouse mode.",
+          "sha": "6c712d88e4bd46d5aabf852fcbcd67a6ceffaf78"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed inverted char boundary check causing invalid offsets.",
+          "sha": "376e9585696bd50b5352e0a971dc032fa065f61d"
+        },
+        {
+          "kind": "New",
+          "text": "Added a 'rejected patch' field to example specs, for DPO examples.",
+          "sha": "50a90d35b268d27d0b38620b98f50576ea8587bd"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 102,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added fuzzy search to session and agent pickers.",
+          "sha": "dd18765b508d2d01f3f701fe4afb81ba984437a4"
+        },
+        {
+          "kind": "New",
+          "text": "Added cost summaries to /usage + mac menu.",
+          "sha": "3ce1ee84ace49d5c9ef44b9e1a093e640090cfef"
+        },
+        {
+          "kind": "New",
+          "text": "Migrate android node to gateway ws.",
+          "sha": "e6a4cf01eee300417e5c42368de557fe2253bb63"
+        }
+      ]
+    }
+  ]
+}

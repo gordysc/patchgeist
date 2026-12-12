@@ -1,0 +1,94 @@
+{
+  "date": "2026-07-19",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The client now uses a lighter connection check.",
+          "sha": "2640e6dcfcb6a5ba2f01f20295ce8bacd2fdb05e"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 29,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added OpenAI image generation.",
+          "sha": "04f0a771a363a826421b62764d8c1669ee216282"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Track terminal interface command completion separately from output.",
+          "sha": "854a82dbfda67b549831c032c9d172c687d1bb30"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.215"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Claude no longer runs the /verify and /code-review skills on its own.",
+          "tag": "v2.1.215"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Added support for the Responses API with OpenCode Go.",
+          "sha": "75cb0b873af17e4f0d95b21d82ab6996084b978e"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed several small performance inefficiencies in hot paths.",
+          "sha": "ac5538b7239196b7413da76a6258bc9ac4a017fe"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 279,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Quick Chat power features — voice dictation, paste-to-app, model/reasoning control.",
+          "sha": "45f6543c9ace017a7eb9ec2292a7bd2afd666095"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Showed attributed sender identity properly in chat.",
+          "sha": "c6f7ddff1a55113b81d9a1e4fafa354f2c405561"
+        },
+        {
+          "kind": "New",
+          "text": "Who's-online roster menu on the footer facepile.",
+          "sha": "c69d6e148e2a09a9445a4cdee4f0c5355056bc89"
+        }
+      ]
+    }
+  ]
+}

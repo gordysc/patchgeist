@@ -1,0 +1,238 @@
+{
+  "date": "2026-09-19",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added new GitHub user 'yordis' to VOUCHED.td.",
+          "sha": "7810fb263f5a92b9d438d1eabf408d2ac705e944"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored providers settings heading.",
+          "sha": "8dd02470b1e7603b8d36a21ae27c510480351f18"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Aligned built-in theme colors with desktop.",
+          "sha": "0f1b572b9865256dd61e245b4dd09f6a7b15f0e1"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 63,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Restored mobile tab interactions.",
+          "sha": "7020944359f9d6500d743ad7ba03d5d441e475bf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Honor session permissions in skill and MCP discovery.",
+          "sha": "728b2b60528aa09c43f97c3d15f4cc937a5eb99f"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 70,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles standalone network proxy policy initialization correctly.",
+          "sha": "29a57861e31aecb97c7d2d8420bc3ed234d58e8c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex restores rich tool details in persisted terminal interface transcripts.",
+          "sha": "4abcb8d1dacc1343c7695acf815b096089e5fe9e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex makes local child process launch settings explicit.",
+          "sha": "3801fc8deaaffab2a7a90c378a5db9b03b377f86"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.278"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added an Auto mode server row to /status showing whether this session's auto mode classifier runs on the server.",
+          "tag": "v2.1.278"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed auto mode for Claude API and Enterprise users, and on Bedrock, Vertex, Foundry and gateways, to default to the server-side classifier.",
+          "tag": "v2.1.278"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.2.7"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed disabled plugins disappearing from the /plugin list after enabled-only customization queries, and hardened plugin ID path validation on uninstall.",
+          "tag": "1.2.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the CLI startup banner for enterprise accounts to display the active Google Cloud Project ID beneath the signed-in account and plan tier.",
+          "tag": "1.2.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved model API retry responsiveness by capping per-attempt retry backoff at 30 seconds instead of waiting up to 4 minutes between attempts.",
+          "tag": "1.2.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed starting the CLI unpinning conversations or marking them unread in the desktop app.",
+          "tag": "1.2.7"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 19,
+      "releases": [
+        "v0.86.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Custom providers now receive normalized transcript context and must read prompts and tools from its messages.",
+          "tag": "v0.86.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Tool call arguments and result details are restricted to JSON compatible values, and JsonValue arrays are read-only.",
+          "tag": "v0.86.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "User bash handlers now fail closed on errors or invalid results instead of falling through to local execution.",
+          "tag": "v0.86.0"
+        },
+        {
+          "kind": "New",
+          "text": "Per-model compaction budgets — Configure reserved and recent-token budgets by model.",
+          "tag": "v0.86.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed GitHub Copilot GPT models.",
+          "tag": "v0.86.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reduced --continue startup time by checking candidate session headers in modification-time order and stopping after the newest matching session.",
+          "tag": "v0.86.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added inherited native deferred tool loading for Fireworks Messages models.",
+          "tag": "v0.86.0"
+        },
+        {
+          "kind": "New",
+          "text": "Offline Radius model catalog — Select Radius models immediately, with cached and live catalogs overlaid when available.",
+          "tag": "v0.86.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The session picker now loads its results progressively.",
+          "sha": "dfbf793b785120c10a25804492ff26713e459bb6"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Windows task path handling for worktree variables with spaces.",
+          "sha": "01448f565e52f5b370b40718663e9649b16990f0"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for the \"...\" entry in hidden files.",
+          "sha": "916fc2b8cb3a815cbef4a3b40e13081be72036b6"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 503,
+      "releases": [
+        "v2026.9.5"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Subagent continuation — Inherit the active model at spawn, enforce fork limits against current context, and resume tasks after output-limited tool calls.",
+          "tag": "v2026.9.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "More flexible live voice — Used GPT Live across calls and meetings, choose account-specific Talk defaults, and change voices during an active Talk or Discord call.",
+          "tag": "v2026.9.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agent setup and teams — Start from role templates and a team preset, show every agent and its sessions in team mode, and use a roster-first Agents home.",
+          "tag": "v2026.9.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Group conversations — Coordinate bounded multi-agent group threads across channels and share selected sessions read-only with a paired team Gateway.",
+          "tag": "v2026.9.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Activity and run artifacts — Showed rolling session recaps, Git changes and PR previews, and select assistant-delivered files by the run that produced them.",
+          "tag": "v2026.9.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Native desktop layout — Unify Tauri setup, Quick Chat themes, title bars, and window controls.",
+          "tag": "v2026.9.5"
+        },
+        {
+          "kind": "New",
+          "text": "Users can now choose a device-local text size.",
+          "sha": "2b341cd3cef75ce4b728d0587d95c9b98fd75c6a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented clipped keyboard focus rings on tool summaries.",
+          "sha": "02f00874afd787b3a7f7ff36fa1bfcffe02a54bb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Showed About in native connection settings.",
+          "sha": "0a3302711b257a4f3eda4b8e77a601500567bb61"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hid Cmd+K search while composing session prompts.",
+          "sha": "a37efbafbec59a00bb1c2e78ad1b2f5927bb01c1"
+        }
+      ]
+    }
+  ]
+}

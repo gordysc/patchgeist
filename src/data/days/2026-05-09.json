@@ -1,0 +1,208 @@
+{
+  "date": "2026-05-09",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 6,
+      "releases": [
+        "v0.0.23"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added keybindings settings editor.",
+          "tag": "v0.0.23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Avoided timeline timer rerender commits.",
+          "tag": "v0.0.23"
+        },
+        {
+          "kind": "Improved",
+          "text": "Made changed-files header sticky in chat timeline.",
+          "tag": "v0.0.23"
+        },
+        {
+          "kind": "New",
+          "text": "Added configurable sidebar thread preview count.",
+          "tag": "v0.0.23"
+        },
+        {
+          "kind": "New",
+          "text": "Added process and trace diagnostics views.",
+          "tag": "v0.0.23"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reduced timeline row rerenders.",
+          "tag": "v0.0.23"
+        },
+        {
+          "kind": "Improved",
+          "text": "Collapse long user messages by default.",
+          "sha": "99efaa0faae572344f2bcb7cfc97becc6420e645"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 71,
+      "releases": [
+        "v1.14.44",
+        "v1.14.43",
+        "v1.14.42"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed upgrades failing while adding usage tracking to existing workspaces.",
+          "tag": "v1.14.44"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Included tool image attachments in ACP updates and session replays.",
+          "tag": "v1.14.43"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept provider and config API responses working when auth loaders add non-JSON options to providers.",
+          "tag": "v1.14.43"
+        },
+        {
+          "kind": "New",
+          "text": "Added HTTP API response compression for large non-streaming responses.",
+          "tag": "v1.14.42"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed detached sessions so they are claimed by the source project again.",
+          "tag": "v1.14.42"
+        },
+        {
+          "kind": "Improved",
+          "text": "Simplified TUI keybinding config into a flat keybind format.",
+          "tag": "v1.14.42"
+        },
+        {
+          "kind": "New",
+          "text": "Added an interactive split-footer mode for opencode run.",
+          "tag": "v1.14.42"
+        },
+        {
+          "kind": "New",
+          "text": "Added workspace sync so adapter-backed workspaces can be discovered and registered automatically.",
+          "tag": "v1.14.42"
+        },
+        {
+          "kind": "Improved",
+          "text": "Showed retrying sessions as active in the project sidebar.",
+          "tag": "v1.14.42"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Guard messages.data in session.sync against undefined.",
+          "sha": "6c2dfd2f52099d952cfe78613d55370b9fb9fefd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Accept routing params in message list.",
+          "sha": "77da433e0aacaa991123723b8c5f79c6464eb98b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Subagent inherits parent agent's deny rules (Plan Mode security bypass).",
+          "sha": "b8ca71d309349147c160105d9c171b850b138f2e"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex adds role-aware plugin share context APIs.",
+          "sha": "479491ed892568f70fe9489ec23e97cdd107f501"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex avoids blocking terminal interface on agent metadata hydration.",
+          "sha": "90c0bec50c9439da7a9359b9eb0ec0e24add32ef"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex moves file watcher out of core.",
+          "sha": "c579da41b16dc88b62d9cb2611f70ccdb7ac2735"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.138",
+        "v2.1.137"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "This patch includes internal fixes.",
+          "tag": "v2.1.138"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the VS Code extension failing to activate on Windows.",
+          "tag": "v2.1.137"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pi adds session affinity and compat fixes for Fireworks provider caching.",
+          "sha": "99dc6fcec8cb32aeba0aaf66e21db91bcdbdeb60"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a Copy Tag action to the git graph context menu.",
+          "sha": "715df4a70c9ac6f520f5597b83a038a9d962dbb0"
+        },
+        {
+          "kind": "New",
+          "text": "Added terminal title editors lazily.",
+          "sha": "26cf1759301d231413a725f8a893521a137f8823"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a bug where Zed incorrectly keeps a removed pane as the active pane.",
+          "sha": "c8f09caee42ea4e27991ca55257f6f9c7d7c67d2"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 1272,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added local chat context windows.",
+          "sha": "4cdf19eabe612a37f410fb8d85a8b4c895667c3f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Undefined tar EOF races and skip live volatile files.",
+          "sha": "9eaca28ef715a3546da393b19053250ee8ff5aff"
+        }
+      ]
+    }
+  ]
+}

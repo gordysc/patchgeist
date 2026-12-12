@@ -1,0 +1,243 @@
+{
+  "date": "2026-01-30",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 93,
+      "releases": [
+        "v1.1.47",
+        "v1.1.46",
+        "v1.1.45",
+        "v1.1.44",
+        "v1.1.43"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v1.1.47"
+        },
+        {
+          "kind": "New",
+          "text": "Added transitions, spacing improvements, scroll fade effects, and prompt area updates.",
+          "tag": "v1.1.46"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed unused experimental keys from TUI.",
+          "tag": "v1.1.46"
+        },
+        {
+          "kind": "Improved",
+          "text": "Free model layout improvements in app.",
+          "tag": "v1.1.45"
+        },
+        {
+          "kind": "Improved",
+          "text": "The notes for v1.1.44 list no user-facing changes.",
+          "tag": "v1.1.44"
+        },
+        {
+          "kind": "Improved",
+          "text": "The notes for v1.1.43 list no user-facing changes.",
+          "tag": "v1.1.43"
+        },
+        {
+          "kind": "Fixed",
+          "text": "ACP sessions no longer include the question tool.",
+          "sha": "1a6461e8bca36d7559fa00071179149947334eb2"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 47,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Updated file search directory when session CWD changes.",
+          "sha": "13e85b1549ae08c824a16cce57c194837d922cce"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds feature-gated /plan slash command to switch to Plan mode.",
+          "sha": "11958221a3354fe7941671cc2c4a24ffd73c29a7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hid /approvals from the slash-command list.",
+          "sha": "0fac2744f744abfeabd71a18695a54f4f1006a2b"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.27"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added tool call failures and denials to debug logs.",
+          "tag": "v2.1.27"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /context command not displaying colored output.",
+          "tag": "v2.1.27"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sessions are now automatically linked to PRs when created via gh pr create.",
+          "tag": "v2.1.27"
+        },
+        {
+          "kind": "New",
+          "text": "Added --from-pr flag to resume sessions linked to a specific GitHub PR number or URL.",
+          "tag": "v2.1.27"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 35,
+      "releases": [
+        "v0.50.6",
+        "v0.50.5",
+        "v0.50.4"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added ctx.getSystemPrompt() to extension context for accessing the current effective system prompt.",
+          "tag": "v0.50.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed terminal cursor remaining hidden after exiting TUI via stop() when a render was pending.",
+          "tag": "v0.50.6"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v0.50.5"
+        },
+        {
+          "kind": "New",
+          "text": "The /copy command now works over remote connections using the OSC 52 terminal escape sequence.",
+          "tag": "v0.50.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Read tool now handles macOS filenames with curly quotes (U+2019) and NFD Unicode normalization.",
+          "tag": "v0.50.4"
+        },
+        {
+          "kind": "New",
+          "text": "Alternative keybindings for word navigation (cursor word left/right) in the editor.",
+          "tag": "v0.50.4"
+        },
+        {
+          "kind": "New",
+          "text": "Headless clients can now set the session display name programmatically.",
+          "tag": "v0.50.4"
+        },
+        {
+          "kind": "New",
+          "text": "Added OSC 52 clipboard support for SSH/mosh sessions.",
+          "tag": "v0.50.4"
+        },
+        {
+          "kind": "New",
+          "text": "Routed requests through Vercel's AI Gateway with provider failover and load balancing.",
+          "tag": "v0.50.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "IsImageLine should detect image escape sequences anywhere in line.",
+          "sha": "283ad4d3708c6e34f59734f4614906e4b26bf882"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pi now uses startsWith short-circuit in isImageLine.",
+          "sha": "abd0c47b03214c65c23e5fad8329dcd388cd1b84"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds ctrl+b/ctrl+f cursor navigation keybindings.",
+          "sha": "902473797d101dd57b6eab644027cea36e37bc10"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 29,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added debug command to copy and paste agent threads.",
+          "sha": "3d7fe6e1f815b49af2d6db21ce1d1c9a4b750bd1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Restored cursor position when dismissing buffer search.",
+          "sha": "609e915b10833210b3d3905e636dd36c394de46a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed missing directories in path prompt when show hidden is enabled.",
+          "sha": "0ede074c0554a544c2f90d368900b82c5f2b663f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed closed pane items not reopening due to stale preview state.",
+          "sha": "316a9702d419d3a8994d46effefaf70b0369fc84"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 63,
+      "releases": [
+        "v2026.1.29"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The Gateway no longer supports unauthenticated access. Tailscale Serve identity remains supported.",
+          "tag": "v2026.1.29"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Telegram — Handled video note attachments in media extraction.",
+          "tag": "v2026.1.29"
+        },
+        {
+          "kind": "Improved",
+          "text": "Onboarding — Strengthen security warning copy for beta + access control expectations.",
+          "tag": "v2026.1.29"
+        },
+        {
+          "kind": "Improved",
+          "text": "Routed browser control via gateway/node.",
+          "tag": "v2026.1.29"
+        },
+        {
+          "kind": "Improved",
+          "text": "Routed browser.request via node proxies when available.",
+          "tag": "v2026.1.29"
+        },
+        {
+          "kind": "Improved",
+          "text": "Browser — Fell back to URL matching for extension relay target resolution.",
+          "tag": "v2026.1.29"
+        },
+        {
+          "kind": "New",
+          "text": "Refresh session list after chat commands in Web UI.",
+          "sha": "0b7aa8cf1d2a318795ee23dc1ef10fc9873a365f"
+        }
+      ]
+    }
+  ]
+}

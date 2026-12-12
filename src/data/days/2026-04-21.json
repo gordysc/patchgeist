@@ -1,0 +1,157 @@
+{
+  "date": "2026-04-21",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Notifications now have a close button.",
+          "sha": "3a1daa87ac103da0c176426e82eb576d87046bdf"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 44,
+      "releases": [
+        "v1.14.20"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a setting to hide the session progress bar while the agent is working.",
+          "tag": "v1.14.20"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a system theme regression in the TUI.",
+          "tag": "v1.14.20"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed local dynamic imports on Windows when running under Node, improving plugin and tool loading.",
+          "tag": "v1.14.20"
+        },
+        {
+          "kind": "New",
+          "text": "Added GET /config to the experimental HTTP API.",
+          "tag": "v1.14.20"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updated desktop file and MetaInfo file.",
+          "sha": "8043cfa68dcf97547ede3e26a9325af55583e1e4"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 48,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports more plugin MCP file shapes.",
+          "sha": "6e9e2c2eef2f4a1d282bb024323633a138a17aa8"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds a built-in Amazon Bedrock model provider.",
+          "sha": "cefcfe43b93719f97cde6901881896ba45b637d0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex moves external agent config out of core.",
+          "sha": "833212115e18e9eb75b0a75dcecf4034b8bab6ac"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "You can set the width of images displayed inline by tools.",
+          "sha": "97a38bf65217d89619b3386c620333a97ee391b7"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 60,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed agent default model not picking up after authentication resolve.",
+          "sha": "51fc26da220e80873d05afd0a5d4fb43f4b6cee3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed autoscroll sometimes obscuring the current row behind a sticky header.",
+          "sha": "1e6e44874edeabc377e40be217224a20d36bc31a"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 249,
+      "releases": [
+        "v2026.4.20"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Webchat/images — Treated inline image attachments as media for empty-turn gating while still ignoring metadata-only blank turns.",
+          "tag": "v2026.4.20"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agents/compaction — Sent opt-in start and completion notices during context compaction.",
+          "tag": "v2026.4.20"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for tiered model pricing from cached catalogs and configured models, and include bundled Moonshot Kimi K2.6/K2.5 cost estimates for token-usage reports.",
+          "tag": "v2026.4.20"
+        },
+        {
+          "kind": "Improved",
+          "text": "Defaulted bundled Moonshot setup, web search, and media-understanding surfaces to kimi-k2.6 while keeping kimi-k2.5 available for compatibility.",
+          "tag": "v2026.4.20"
+        },
+        {
+          "kind": "Improved",
+          "text": "Cron — Split runtime execution state into jobs-state.json so jobs.json stays stable for git-tracked job definitions.",
+          "tag": "v2026.4.20"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stopped rejecting third-party context engines whose info.id differs from the registered plugin slot id.",
+          "tag": "v2026.4.20"
+        },
+        {
+          "kind": "New",
+          "text": "Added experimental skill workshop.",
+          "sha": "c742a706bf2b6dc5b63152c77177957013eb37ed"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Telegram media file delivery.",
+          "sha": "f1df354222f8c05bcc8ef7d6780238a8ad2bceea"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for searchable select, restore hint in search haystack.",
+          "sha": "9fd0f7cd349dc6dec03508395db5c3d3226963d2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Plain-prose security disclaimer, searchable pickers for search/plugins/model-provider.",
+          "sha": "4fdd005b88967a2eca5e20b600b8ffae3ce57b39"
+        }
+      ]
+    }
+  ]
+}

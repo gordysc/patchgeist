@@ -1,0 +1,225 @@
+{
+  "date": "2026-05-20",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 42,
+      "releases": [
+        "v1.15.6"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a diff viewer in the TUI for reviewing changes.",
+          "tag": "v1.15.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Plugin file load errors no longer break the rest of plugin loading.",
+          "tag": "v1.15.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Collapsed single-child directories in the diff viewer file tree.",
+          "tag": "v1.15.6"
+        },
+        {
+          "kind": "New",
+          "text": "Added shell mode to the run prompt.",
+          "tag": "v1.15.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Zed editor context now only activates inside Zed terminals.",
+          "tag": "v1.15.6"
+        },
+        {
+          "kind": "New",
+          "text": "Added a native app menu on Windows.",
+          "tag": "v1.15.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updated directory and path fields of imported session.",
+          "sha": "66d409d679ed895a4a134ad73ae64d35a0983f3c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Gate Zed context on terminal env.",
+          "sha": "43c24d8d0f42f22c8ceba19e75ccadc6fc66c301"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Message nav hovercard and active state.",
+          "sha": "14e9e5d9d64949372be0bb1c612c3b62da77a289"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 62,
+      "releases": [
+        "rust-v0.132.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "App-server turns can preserve requested image fidelity.",
+          "tag": "rust-v0.132.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The session picker is easier to trust: renamed threads now show name (thread-id) in resume hints, and pasted text works in the picker search box.",
+          "tag": "rust-v0.132.0"
+        },
+        {
+          "kind": "New",
+          "text": "The Python SDK now supports first-class authentication.",
+          "tag": "rust-v0.132.0"
+        },
+        {
+          "kind": "New",
+          "text": "TUI startup is faster because terminal capability probes are now batched instead of waiting on several serial checks before the first interactive frame.",
+          "tag": "rust-v0.132.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "List marketplaces considered by plugin discovery.",
+          "sha": "60b45d92d9fc9af8337182839f3d5989a859c333"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 28,
+      "releases": [
+        "v0.75.4"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Exported image resize utilities from the package root for SDK consumers.",
+          "tag": "v0.75.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed default system prompt boundaries to use explicit XML tags for clearer file separation.",
+          "tag": "v0.75.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved terminal theme detection for light/dark and truecolor handling.",
+          "tag": "v0.75.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed HTML share/export sidebar clicks for shared tool entries to scroll to the rendered tool call.",
+          "tag": "v0.75.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed theme palettes to set explicit text colors and avoid terminal-default color drift.",
+          "tag": "v0.75.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed truecolor detection to align terminal image rendering and interactive theme decisions.",
+          "tag": "v0.75.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi keeps fork session id aligned.",
+          "sha": "dce24ac9ff98d4d4df7a7a6129468932f2c50508"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 28,
+      "releases": [
+        "v1.3.5"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The built in open agent tool and several deprecated xAI, OpenCode, Ling and OpenAI models were removed.",
+          "tag": "v1.3.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added the ability to create Terminal Threads in the Sidebar and Agent Panel.",
+          "tag": "v1.3.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed n/N and /# selecting text after cmd+f search.",
+          "sha": "068d64edd637be2e7e2a44b99ef4965550885b67"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved agent terminal notification visibility logic.",
+          "sha": "1103bd80556dc77ee7cfdeed8504ac30c923865b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a crash affecting the editor window.",
+          "sha": "952119de41c420a2da104928dbce6f65804385d5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed pty info change detection race.",
+          "sha": "43b7ca9cc24f2d5ba06e47940235ddb020939b80"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 147,
+      "releases": [
+        "v2026.5.19"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Control UI — Kept the chat delete confirmation popover clamped inside the visible viewport on small screens.",
+          "tag": "v2026.5.19"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agents — Clarify that fixes should default to clean bounded refactors, lean internals, and explicit plugin SDK/API deprecation paths.",
+          "tag": "v2026.5.19"
+        },
+        {
+          "kind": "Improved",
+          "text": "Gateway — Overlap startup logging and plugin-service startup with channel sidecars to reduce restart ready latency while preserving /readyz sidecar gating.",
+          "tag": "v2026.5.19"
+        },
+        {
+          "kind": "Improved",
+          "text": "Plugins/admin-http-rpc — Allowed trusted admin HTTP RPC clients to start and wait for web QR login flows.",
+          "tag": "v2026.5.19"
+        },
+        {
+          "kind": "Improved",
+          "text": "Mac app — Refine Voice & Talk recognition-language and wake-phrase settings so they use the same compact card rows as the rest of Settings.",
+          "tag": "v2026.5.19"
+        },
+        {
+          "kind": "New",
+          "text": "Skills — Added a meme-maker skill for curated template search, local SVG/PNG rendering, Imgflip hosted rendering, and Know Your Meme provenance links.",
+          "tag": "v2026.5.19"
+        },
+        {
+          "kind": "New",
+          "text": "Added realtime voice bootstrap context.",
+          "sha": "48a14e41e233657639a777554ce4671a46cd2ba3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept message-tool delivery in session lock.",
+          "sha": "65030f31649b279401abc9950359ddecfb81cce2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "date": "2026-03-08",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 6,
+      "releases": [
+        "v0.0.5"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed codex binary path setting having no effect.",
+          "tag": "v0.0.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Enforced minimum Codex CLI version (≥0.37.0) before starting sessions.",
+          "tag": "v0.0.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Renamed Open PR action label to View PR.",
+          "tag": "v0.0.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Avoided duplicating streamed assistant completion text.",
+          "sha": "57aa6bf16cd0dcfbe9037a5ca29ad61bdd2a857e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed extra dot from working indicator.",
+          "sha": "cba0f23a9e003a522c0f92f5391f15f0879a98f2"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 37,
+      "releases": [
+        "v1.2.22"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Allowed beta channel to share database with stable channel.",
+          "tag": "v1.2.22"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed broken MCP toggling in TUI.",
+          "tag": "v1.2.22"
+        },
+        {
+          "kind": "Improved",
+          "text": "Canonicalize current working directory after changing directories in TUI.",
+          "tag": "v1.2.22"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed sidebar background color when collapsed.",
+          "tag": "v1.2.22"
+        },
+        {
+          "kind": "Improved",
+          "text": "Trimmed retained desktop terminal buffers.",
+          "tag": "v1.2.22"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prune and evict stale app session caches.",
+          "sha": "a139e9297d2a269308c66efbc7ed2b7a53a59a16"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 12,
+      "releases": [
+        "rust-v0.112.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a new model-selection surface update so the latest model catalog changes are surfaced in the TUI picker flow.",
+          "tag": "rust-v0.112.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed JS REPL state handling so previously-initialized bindings persist after a failed cell.",
+          "tag": "rust-v0.112.0"
+        },
+        {
+          "kind": "New",
+          "text": "Merged executable permission profiles into per-turn sandbox policy for zsh-fork skill execution.",
+          "tag": "rust-v0.112.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Ensured Linux bubblewrap sandbox runs always unshare the user namespace to keep isolation consistent even for root-owned invocations.",
+          "tag": "rust-v0.112.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles terminal interface context window display before first TokenCount correctly.",
+          "sha": "e8d7ede83cf09c99134866f19e5378c546d53191"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles inverted Windows PTY TerminateProcess handling correctly.",
+          "sha": "a30edb6c17201358273b76a4fd81d2b6ce3c2c54"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports always allow option for mcp tool calls.",
+          "sha": "a4a9536fd7477a4c323999c01afb4743766bf2ac"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Updated the Anthropic model used for context compaction.",
+          "sha": "758e9eccc30b247ca2bb521f5b90457339c73b1b"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enabled extended reasoning for Anthropic models in Copilot.",
+          "sha": "dde76cd5f8a1cad88f7231681cf146f2bb697ea5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Disabled the IME on Windows when text input is unexpected.",
+          "sha": "4031db17df9bc09d263e1b7d116c2cc2f27a45e3"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 389,
+      "releases": [
+        "v2026.3.7"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Choose an authentication mode explicitly when the Gateway has both a token and a password.",
+          "tag": "v2026.3.7"
+        },
+        {
+          "kind": "New",
+          "text": "Web UI/i18n — Added Spanish (es) locale support in the Control UI.",
+          "tag": "v2026.3.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Telegram/topic agent routing — Support per-topic agentId overrides in forum groups and DM topics so topics can route to dedicated agents with isolated sessions.",
+          "tag": "v2026.3.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agents/tool-result truncation — Preserved important tail diagnostics by using head+tail truncation for oversized tool results while keeping configurable truncation options.",
+          "tag": "v2026.3.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Tools/Web search — Switched Perplexity provider to Search API with structured results plus new language/region/time filters.",
+          "tag": "v2026.3.7"
+        },
+        {
+          "kind": "New",
+          "text": "Added SecretRef support for gateway.auth.token with auth-mode guardrails.",
+          "tag": "v2026.3.7"
+        },
+        {
+          "kind": "New",
+          "text": "Added safer password-file input for gateway run.",
+          "sha": "4062aa5e5d476283594fb27b01a356be0a152b0b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Removed mic and screen foreground services.",
+          "sha": "46145fde198835a960680ef62a1f687eb01ea854"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Wait for extension tabs after relay drop.",
+          "sha": "bcb0d1b8b4ff7ad78911c1d72e504c2fd6ccc02c"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed compaction model override via config.",
+          "sha": "caf1b84822a01a4a008219ae415931e078a04ba4"
+        }
+      ]
+    }
+  ]
+}

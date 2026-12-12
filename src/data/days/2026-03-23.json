@@ -1,0 +1,178 @@
+{
+  "date": "2026-03-23",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added license field to npm package.",
+          "sha": "843d6d8678c917a434c63834a98ceb99e5367530"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 28,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Prevented stale session hover preview on refocus.",
+          "sha": "5ea95451dd485b15696877a9dd82c30a532b68e0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored keyboard project switching in open sidebar.",
+          "sha": "afe9b9727415ea046dc08990f981e00e27ec4a43"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now uses serde to differenciate inter agent communication.",
+          "sha": "191fd9fd16e8f4ea43adb438122fb13f1b2ed674"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 10,
+      "releases": [
+        "v0.62.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Resource provenance now comes from sourceInfo across commands, skills, prompts and tools, replacing older path and location fields.",
+          "tag": "v0.62.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Tool renderers must return a component when defined, and custom resource loaders no longer provide path metadata.",
+          "tag": "v0.62.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now distinguishes between slash commands with identical names.",
+          "sha": "a8a58ff26b2efc1986a71257097c04e0acad9326"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 42,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed terminal block missing first line via f32 tolerance.",
+          "sha": "aa63f8e901dcc4a111c93de69e70e52d96e5d890"
+        },
+        {
+          "kind": "New",
+          "text": "Added \"move to new window\" action.",
+          "sha": "1ee4d245087b450c72b5f736244768d73927489d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed focus replacement field when opening replace (Ctrl+H).",
+          "sha": "4b1a2f3ad80f7a9ebd49c6fb3bbaa07766efb08a"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 441,
+      "releases": [
+        "v2026.3.23",
+        "v2026.3.22"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Waited for existing-session browser tabs to become usable after attach instead of treating the initial Chrome MCP handshake as ready.",
+          "tag": "v2026.3.23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reuse an already-running loopback browser after a short initial reachability miss instead of immediately falling back to relaunch detection.",
+          "tag": "v2026.3.23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Made openclaw doctor --fix remove stale plugins.allow and plugins.entries refs left behind after plugin removal.",
+          "tag": "v2026.3.23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Voice-call/Plivo — Stabilize Plivo v2 replay keys so webhook retries and replay protection stop colliding on valid follow-up deliveries.",
+          "tag": "v2026.3.23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Gateway/auth — Required auth for canvas routes and admin scope for agent session reset, so anonymous canvas access and non-admin reset requests fail closed.",
+          "tag": "v2026.3.23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Diagnostics/cache trace — Strip credential fields from cache-trace JSONL output while preserving non-sensitive diagnostic fields and image redaction metadata.",
+          "tag": "v2026.3.23"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Plugin installation now checks ClawHub before npm for unqualified package names.",
+          "tag": "v2026.3.22"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The legacy Chrome extension relay and its configuration options have been removed.",
+          "tag": "v2026.3.22"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The built-in image generation tool replaces the bundled Nano Banana Pro skill.",
+          "tag": "v2026.3.22"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Plugins must use the public plugin SDK and update how they describe messaging tools.",
+          "tag": "v2026.3.22"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Existing Matrix users need to follow the migration instructions for the new Matrix plugin.",
+          "tag": "v2026.3.22"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Legacy Clawdbot and Moltbot environment variables and automatic detection of old Moltbot state files were removed.",
+          "tag": "v2026.3.22"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Voice call webhooks now require provider signatures and have tighter limits on request size and duration.",
+          "tag": "v2026.3.22"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Enabled bundled Brave web search plugin by default.",
+          "sha": "0ea3c4d5d80d217eececa01d6b7caa97f90a3faf"
+        },
+        {
+          "kind": "New",
+          "text": "Added slash plugin installs.",
+          "sha": "abbd1b6b8a9066499459d0f3f75e3701595b51ec"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Block remote-host file URLs in loaders.",
+          "sha": "4fd7feb0fd4ec16c48ed983980dba79a09b3aaf5"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "date": "2026-09-15",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 52,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Paste as text no longer doubles the pasted text.",
+          "sha": "96bddf81258090690bfcf4e6a6414aa0dcf1910a"
+        },
+        {
+          "kind": "New",
+          "text": "Redesign the Android agent activity card.",
+          "sha": "ea6af5924b3d55265826641233a1eda0bfc9a2e7"
+        },
+        {
+          "kind": "New",
+          "text": "Queue messages sent client-side while the agent is working.",
+          "sha": "cc839c42b1adfddd059142bb6d7151719080c4ea"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 36,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Match session title placeholder to tab label.",
+          "sha": "b629b458f70ab46d0c2097007ee111e9b3de1fc2"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 55,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports image references by file ID in inputs and tool outputs.",
+          "sha": "7b8b17b97a5f08f088852e8bc9ae388cff38c714"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles retry classification for throttling and quota errors correctly.",
+          "sha": "31ffe2bc9adccfe5fd3d29208250f796a13aa7a0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Retire the personality feature flag and document deprecated settings.",
+          "sha": "883af106b957d21cba92121f70ce68bf58ecea50"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves MCP App UI metadata in tool-call events and history.",
+          "sha": "b71af39fe655331774844194b22d9d48dc49dc62"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds an account Summary tab to Analytics.",
+          "sha": "9bd49c9dccc82491bb1ce5084f6fc6bba646d75b"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.273",
+        "v2.1.272"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added forking a session started with claude --remote-control or /remote-control from the Claude app.",
+          "tag": "v2.1.273"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed skills synced from claude.ai staying available after your organization turns Skills off.",
+          "tag": "v2.1.273"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed sign-in with a Claude account to also request access to your claude.ai plugins.",
+          "tag": "v2.1.273"
+        },
+        {
+          "kind": "New",
+          "text": "Added a notification when an MCP server disconnects mid-session and automatic reconnection gives up, pointing at /mcp.",
+          "tag": "v2.1.273"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed auto mode stopping for approval when the Artifact tool uploads a file you attached to the chat in a cloud or Remote Control session.",
+          "tag": "v2.1.273"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a long-running session recreating a stub .git/info/exclude after the repository's .git directory was removed or moved away.",
+          "tag": "v2.1.273"
+        },
+        {
+          "kind": "Improved",
+          "text": "Version 2.1.272 includes bug fixes and reliability improvements.",
+          "tag": "v2.1.272"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.2.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed the /hooks command and hook inspection utilities omitting hooks bundled inside enabled plugins when listing active hooks.json configurations.",
+          "tag": "1.2.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed proactive feedback prompts triggering prematurely during the first few turns of a session or on transient, recovered tool errors.",
+          "tag": "1.2.3"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Clipboard failures now appear as errors.",
+          "sha": "60e7e76bd7ea25cad1dd6f3f1ce0d18814a42759"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Improved mouse tracking for normal windows.",
+          "sha": "db7f9ceed788ebfcbbcb18e65927172f1dd7dde9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed paste in deleted diff hunks.",
+          "sha": "a95da07db20cf36bd750ecc4bdfecdf2b29e3f0f"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for the \"...\" entry in read only files.",
+          "sha": "169a2b11ab17407c987aa78187c91a7c665fb2d5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic related to context menus in WASM.",
+          "sha": "69af529edc8f34277ed432953120ef71c555d949"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 497,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Removed raw model ID tooltips from dropdown options.",
+          "sha": "ed01ccfd17a34fb0f401bc2fbc8c63ac22fd4122"
+        },
+        {
+          "kind": "New",
+          "text": "Showed cited source previews in Android chat.",
+          "sha": "03c158fb469c93cd9d4253cc577de512297ddcb1"
+        },
+        {
+          "kind": "New",
+          "text": "Unify Tauri setup and Quick Chat themes.",
+          "sha": "4971b9f5184ef200eb6aa6bac098dd493b4f45d5"
+        }
+      ]
+    }
+  ]
+}

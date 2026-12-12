@@ -1,0 +1,197 @@
+{
+  "date": "2026-06-06",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added more detail to relay authorization diagnostics.",
+          "sha": "3ea6adf17d5528d9c90ed53b6dead650d5931941"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added search to auth logout command.",
+          "sha": "3f0ef9b71c49d6a5b8535bf5b7c1a88682c23fac"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Background agent prompting, lets kill this sleep behavior oml.",
+          "sha": "b9131aa69ce6e1fabce59f7a3ee1ef857d7fc398"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports v2 personal access tokens.",
+          "sha": "df7818c7d138ad081f5bd1fa584646c116da7022"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Send Codex product SKU to plugin-service.",
+          "sha": "cdc8ec065e224c74683cf3a134772e64fb0c0c63"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex enforces managed permission profile allowlists.",
+          "sha": "2f108f9fd970ed73df7e984d3a661acc02f33abc"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.168",
+        "v2.1.167",
+        "v2.1.166"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Version 2.1.168 includes bug fixes and reliability improvements.",
+          "tag": "v2.1.168"
+        },
+        {
+          "kind": "Improved",
+          "text": "Version 2.1.167 includes bug fixes and reliability improvements.",
+          "tag": "v2.1.167"
+        },
+        {
+          "kind": "New",
+          "text": "Added fallbackModel setting to configure up to three fallback models tried in order when the primary model is overloaded or unavailable.",
+          "tag": "v2.1.166"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed voice mode requiring /login to clear a stale auth check after toggling /voice.",
+          "tag": "v2.1.166"
+        },
+        {
+          "kind": "Improved",
+          "text": "Claude agents: typing a URL into the list now filters to the session whose first prompt contained it.",
+          "tag": "v2.1.166"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hardened cross-session messaging: messages relayed via SendMessage from other Claude sessions no longer carry user authority.",
+          "tag": "v2.1.166"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a recurring \"image could not be processed\" error and extra token usage when an unprocessable image was sent in a session.",
+          "tag": "v2.1.166"
+        },
+        {
+          "kind": "Improved",
+          "text": "Claude update now announces the target version before downloading instead of going silent.",
+          "tag": "v2.1.166"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.0.6"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added shell-style path auto-completion for /open and /add-dir.",
+          "tag": "1.0.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a bug where entering a prompt immediately after pressing Esc (to interrupt an active agent stream) caused the newly typed input to be swallowed or rejected.",
+          "tag": "1.0.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skipped subagent conversations from /resume, keeping the standalone conversation picker focused purely on direct user initiated conversations.",
+          "tag": "1.0.6"
+        },
+        {
+          "kind": "New",
+          "text": "Added optimistic rendering for user chat prompt submissions, injecting messages immediately into the viewport to eliminate perceived input lag.",
+          "tag": "1.0.6"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi makes trust input traversal portable.",
+          "sha": "ff3e9df5f5b32368c20b0ef553a6834b3dee9350"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 5,
+      "releases": [
+        "v1.5.4"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed crash that could occur when unsplitting a side by side diff view.",
+          "tag": "v1.5.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Acp: Fix for certain ACP Registry agent downloads not starting.",
+          "tag": "v1.5.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a crash that could occur while streaming agent edits containing multibyte characters.",
+          "tag": "v1.5.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Wayland IME handling with multiple windows.",
+          "sha": "137e677a0561eb7284cfad1bedccea70155e2473"
+        },
+        {
+          "kind": "New",
+          "text": "Added Sourcehut icon for Sourcehut hosting provider.",
+          "sha": "6e9465a4288c332208643892e23b9d35d7be5c79"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 235,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed chat history races across agent switches.",
+          "sha": "ea7e214bd4ef4d05d1d7ba0969d8f3d78ace0ddd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed iOS onboarding success screen.",
+          "sha": "af50a5959d3abd0c2c8550b8d76799c16ddbaaed"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Sent TTS audio as voice messages.",
+          "sha": "cd806101cdf74a4978ed639824d210f30355837f"
+        }
+      ]
+    }
+  ]
+}

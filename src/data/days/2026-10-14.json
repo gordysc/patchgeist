@@ -1,0 +1,296 @@
+{
+  "date": "2026-10-14",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 113,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Traces keep ~40% more history and no longer block the event loop.",
+          "sha": "4befc863f54a3341911c346c8822286ec37e54af"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pull request filters no longer offer the Scratch folder.",
+          "sha": "cb395ee13b5b5ddd4352e7c3d4216181501cc2e5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Threads woken by notifications no longer load their whole history.",
+          "sha": "d0a73b56c21ca1b7f39ab28d0fe46db99eec8f67"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Requested teams now show in pull request reviewers.",
+          "sha": "6c142934188fa83bcc1d9cb44b425ced82d66468"
+        },
+        {
+          "kind": "New",
+          "text": "View visual replies full screen with zoom.",
+          "sha": "aba3a6ddc0d2625739cb65c333f6052a4a35bc71"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 40,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Restored option arrow session tab navigation.",
+          "sha": "5fa0a4238647dc25df137cb3df7e0d7eb8454d67"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Treat empty configured provider and model names as omitted.",
+          "sha": "35bb8e44ef30b12a338b589ea9c37c8faeb1d496"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Default the Windows service to port 45278.",
+          "sha": "3943b84ef00e83dbc3c48e6a92b02f0d88fb35f9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Adds support for Figma Git installs and dev releases.",
+          "sha": "5aabb619c0d98e238ada03f4d763d36d36539a99"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps API route handlers out of route modules.",
+          "sha": "7291f3e07a66fe66c5b8b608071aad2ef6f27e49"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 57,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles session lookup and resume after rollout compression correctly.",
+          "sha": "76ed3b484d62ccceb9fa512ff4dd139f421814c3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now shows daybreak notices after the session header.",
+          "sha": "f10ec115b73ef7d153deb986b347f6ab4a170241"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now forwards turn metadata to image generation and edit requests.",
+          "sha": "9e7b2a577f4ab1a098194126555e82869e9bb473"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex reports terminal completion states and blocking reasons.",
+          "sha": "dec54912f9dbd307ebbe8beeb3509a6da30dbf96"
+        },
+        {
+          "kind": "Improved",
+          "text": "Extract terminal interface user-turn submission into a dedicated module.",
+          "sha": "57b5e89be8efbf72bdf9f4502d1d046e369cd85d"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.300",
+        "v2.1.299"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added support for rewriting a workflow agent's prompt and model in the agent.spawn mod hook.",
+          "tag": "v2.1.300"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed cloud sessions telling Claude that an organization policy blocked a host when the session's own network settings did.",
+          "tag": "v2.1.300"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the note Claude 3 models get about an @-mentioned PDF, so they less often answer without reading it.",
+          "tag": "v2.1.300"
+        },
+        {
+          "kind": "New",
+          "text": "Added /advisor on Claude Platform on AWS.",
+          "tag": "v2.1.300"
+        },
+        {
+          "kind": "New",
+          "text": "Added virtualText to a mod's prompt decorations: text drawn in the prompt box that never enters the draft or the submitted prompt.",
+          "tag": "v2.1.300"
+        },
+        {
+          "kind": "New",
+          "text": "Added a dir prop on a mod's Text for right-to-left text: on Windows and in VS Code's terminal its rows read in that direction and sit flush right.",
+          "tag": "v2.1.300"
+        },
+        {
+          "kind": "New",
+          "text": "Added the skill's frontmatter, source, plugin name and file path to what a mod's skill.prompt hook receives.",
+          "tag": "v2.1.299"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the error for a denied cloud session.",
+          "tag": "v2.1.299"
+        },
+        {
+          "kind": "New",
+          "text": "Added a \"safe mode\" line to the agents view peek panel for background sessions started with --safe-mode.",
+          "tag": "v2.1.299"
+        },
+        {
+          "kind": "New",
+          "text": "Added $.prompt.media so a prompt.submit hook of a mod installed by managed settings can read the bytes of an image or document attached to the prompt.",
+          "tag": "v2.1.299"
+        },
+        {
+          "kind": "New",
+          "text": "Added a field to the attribution block in Claude Code sessions behind a Claude apps gateway.",
+          "tag": "v2.1.299"
+        },
+        {
+          "kind": "New",
+          "text": "Added size, weight, mono and tabular to a mod's Text and named spacing steps (xs to xl) to its Box.",
+          "tag": "v2.1.299"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.3.5"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added syntax highlighting to the /diff file view, with token colors for each color scheme and a background tint on added and removed lines.",
+          "tag": "1.3.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved /diff performance on very large files by rendering only the rows on screen, so scrolling, expanding folds, and opening the whole file no longer freeze the CLI.",
+          "tag": "1.3.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed colors being reduced to 256 colors in iTerm2 over SSH, where COLORTERM is not forwarded.",
+          "tag": "1.3.5"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pi now uses chat Completions for the kimi-coding provider.",
+          "sha": "b06c1f2cf1dea6af8748ddeee18c23587d2cb7c6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi keeps empty quoted prompt template arguments.",
+          "sha": "9fe3f371622cad9cc1a3cbf044288abd0252192f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now uses 500K context window for Codex GPT-6.1 Sol.",
+          "sha": "5712b134edc54875c21707260362336e04b811d5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi resolves model references through one provider selection policy.",
+          "sha": "d7f7e0dfee05acabd61451362c3375b36862b458"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 17,
+      "releases": [
+        "v1.24.2"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Improved Agent Panel terminal support by allowing Terminal tabs to be dragged into it.",
+          "tag": "v1.24.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed hanging during remote project search.",
+          "tag": "v1.24.2"
+        },
+        {
+          "kind": "New",
+          "text": "Improved memory and CPU usage while the agent responds in long threads.",
+          "tag": "v1.24.2"
+        },
+        {
+          "kind": "New",
+          "text": "Improved custom Amazon Bedrock model support with configurable tool use, images, and thinking.",
+          "tag": "v1.24.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added file counts to section headers in the Git Panel.",
+          "tag": "v1.24.2"
+        },
+        {
+          "kind": "New",
+          "text": "Improved Git Panel file actions for multiple selected files.",
+          "tag": "v1.24.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Gemini requests failing after a tool returns an image.",
+          "sha": "bc98c8f042315b9cfcd21d5aa93eedfadc5dc597"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed archive loop when a thread's worktree folder was deleted.",
+          "sha": "df134bf1ecdf00e4784ae6c1192368147fb19cd9"
+        },
+        {
+          "kind": "New",
+          "text": "Added inactive v2 connection and auth foundation.",
+          "sha": "a90dedb0e5225c872fdfdb67c5353b2cc01b596b"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 863,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Reused the command broker for isolated file reads.",
+          "sha": "0eb61c3408f5d19c0b373cf9ca04d1ed3c1fc48a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Selected an available checkout for new project sessions.",
+          "sha": "da65be64a3216fa78420099e41b9182c6ef29515"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reduced database work in warm chat turns.",
+          "sha": "c26671a4b173e362aba14b348702d96c41f7ff79"
+        },
+        {
+          "kind": "Improved",
+          "text": "Retain one detached transcript hydration window.",
+          "sha": "bc68b6b39265b1635a6866bdeea1623dad5fdf60"
+        }
+      ]
+    }
+  ]
+}

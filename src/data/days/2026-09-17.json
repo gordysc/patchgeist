@@ -1,0 +1,279 @@
+{
+  "date": "2026-09-17",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 51,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pull request files can be marked as viewed.",
+          "sha": "03950089ffa5cecf0ce731227f58551f6437495f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented overlapping text and UI on Android chat messages.",
+          "sha": "8db3c250f41e8f1d0b36da6b5a5093821e72d4f3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Unify Android Material layouts and native controls.",
+          "sha": "e106fe95cc814797cfb3dad6d78c062e96d0060f"
+        },
+        {
+          "kind": "New",
+          "text": "Command palette search matches thread IDs.",
+          "sha": "712f8cad32bf8961c3c4b53497dd65c32672d59d"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled rich text composer by default.",
+          "sha": "d359e94cabca4722029359c77d60cb6d13da1e59"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 52,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Keeps upgrade as a search keyword.",
+          "sha": "a0571a8b141f3a886e80c46c0e13f61adf1466fc"
+        },
+        {
+          "kind": "New",
+          "text": "Added reload command.",
+          "sha": "0018f08832c385e272e0dc48ec90cc3dbe2fa772"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Uses muted worktree icon in session timeline.",
+          "sha": "5a02ec776ed249c99636bda7f34c0d4fd95b7ef0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Mute session tab hover and active backgrounds.",
+          "sha": "c303a1172549c5672a68f49265b76cd5771530f3"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 57,
+      "releases": [
+        "rust-v0.155.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added experimental /voice conversations with live transcripts and microphone controls on supported builds, enabled through /experimental.",
+          "tag": "rust-v0.155.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed missed tmux resizes, transcript viewport restoration, and stale history appearing after switching threads.",
+          "tag": "rust-v0.155.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added Touch ID verification for MCP requests in local TUI sessions on supported Macs.",
+          "tag": "rust-v0.155.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added task hiding, archiving, and deletion in the agents overview, plus worktree ownership details and confirmed deletion of clean managed worktrees.",
+          "tag": "rust-v0.155.0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds OAuth credential management for model provider gateways.",
+          "sha": "a129392ebb87946cf435613d1c43af906193ca87"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles daemon socket isolation checks for private tmp mounts correctly.",
+          "sha": "1bd1bfa7ca4cd15f0dbf5efb8a28b9142c961d37"
+        },
+        {
+          "kind": "Improved",
+          "text": "Broaden compaction fallback to the current model.",
+          "sha": "5492c2b06e9d3e1c09cf65e5923930a6b57b4e9e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Record active plugin inventory in turn analytics.",
+          "sha": "a1efb59c4a1721c42b9a974baf23b375c068e61c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves web search actions and results in exec JSON output.",
+          "sha": "f8c6026c38682c628e71d1ae4978ba643499250a"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.275",
+        "v2.1.274"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a send-now key (ctrl+enter, or ctrl+x ctrl+s) that interrupts the current turn and sends all queued messages at once.",
+          "tag": "v2.1.275"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a restored memory file's age note changing between requests after a compaction or resume.",
+          "tag": "v2.1.275"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed the startup notice that told you a one-off scheduled routine had run since your last session.",
+          "tag": "v2.1.275"
+        },
+        {
+          "kind": "New",
+          "text": "Added syncing of the skills and plugins enabled on your claude.ai account to terminal sessions signed in with it.",
+          "tag": "v2.1.275"
+        },
+        {
+          "kind": "New",
+          "text": "Added a startup warning when a configured otelHeadersHelper fails, so sessions that silently export no telemetry are noticed.",
+          "tag": "v2.1.275"
+        },
+        {
+          "kind": "New",
+          "text": "Added the signed-in account to Claude apps gateway sign-in: when the gateway names it, you confirm it before the credential is saved, and /status shows it.",
+          "tag": "v2.1.275"
+        },
+        {
+          "kind": "New",
+          "text": "Added a visible warning when memory usage is critical, with steps to free memory or restart safely.",
+          "tag": "v2.1.274"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed an active /goal being lost when resuming (--continue / --resume) a session that had compacted.",
+          "tag": "v2.1.274"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved safety checks before removing an agent worktree that contains submodule checkouts.",
+          "tag": "v2.1.274"
+        },
+        {
+          "kind": "New",
+          "text": "Added click-to-expand for collapsed teammate and agent messages in fullscreen mode.",
+          "tag": "v2.1.274"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a per-turn slowdown when a language server publishes project-wide diagnostics for thousands of files.",
+          "tag": "v2.1.274"
+        },
+        {
+          "kind": "New",
+          "text": "Added a Claude apps gateway warning when a replica has more requests open than the 256 it sends upstream at once, and a startup log line showing that limit.",
+          "tag": "v2.1.274"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.2.5"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed the Interrupted hint only appearing when Esc was pressed locally in the terminal.",
+          "tag": "1.2.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved background task naming so a task keeps the name it was given when sent to the background.",
+          "tag": "1.2.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the artifact viewer leaving markdown text stuck at its original width after a terminal resize.",
+          "tag": "1.2.5"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added an experimental lightweight agent.",
+          "sha": "7e19507681dca4c293afadfb5a0cabb85d428350"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 19,
+      "releases": [
+        "v1.20.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed payment errors from non-Zed model providers incorrectly prompting users to upgrade to Zed Pro instead of displaying the original provider error message.",
+          "tag": "v1.20.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed different snippet extensions for the same language cancel each other.",
+          "tag": "v1.20.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed keyboard navigation in ACP elicitation forms.",
+          "sha": "68ec865bfd13752328b781c376429e6c4ef29fa5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed casing of libX11-devel SUSE package in script/linux.",
+          "sha": "74646bf29c1a3d1cdb178930d810ecc5a8a6bece"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved pending keystrokes indicator to include untimed chords.",
+          "sha": "534319bd0581672584e0433d376902e2d06b3559"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed traffic lights animation during fullscreen exit.",
+          "sha": "613a80b9e9ce55079deb0e5f135f6ed29c88aa58"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 472,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Prevented Control UI theme flash during startup.",
+          "sha": "e5e4115ca91a419bc4cfee3c8975663e0e52d9e6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Showed chat replies after Voice input.",
+          "sha": "7f1ada25af86fb9c33d2bca98690ae9e7826d1fb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stopped canceled Google Chat sends after preparation.",
+          "sha": "213d5133e76d5863a0cf36d20079ee82ea157538"
+        }
+      ]
+    }
+  ]
+}

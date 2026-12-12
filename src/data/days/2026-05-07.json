@@ -1,0 +1,268 @@
+{
+  "date": "2026-05-07",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Render skill calls as inline chips.",
+          "sha": "11f40556de8a37c7f16486c23fb6bce058275557"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 39,
+      "releases": [
+        "v1.14.41",
+        "v1.14.40"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Added a macOS Settings menu entry.",
+          "tag": "v1.14.41"
+        },
+        {
+          "kind": "Improved",
+          "text": "Warping a session to another workspace can now carry over your uncommitted file changes.",
+          "tag": "v1.14.41"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored formatter output handling so formatting still works when formatters write to stdout or stderr.",
+          "tag": "v1.14.41"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for .well-known/opencode configs that point to a separate remote config file.",
+          "tag": "v1.14.40"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Returned consistent not-found errors for missing sessions.",
+          "tag": "v1.14.40"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Apply CORS headers before auth so browser clients can reach legacy server endpoints.",
+          "tag": "v1.14.40"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored web terminal CSP allowances.",
+          "tag": "v1.14.40"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved assistant text when replaying signed reasoning blocks.",
+          "tag": "v1.14.40"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Cloudflare AI Gateway provider options for OpenAI-compatible models.",
+          "tag": "v1.14.40"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Guard undefined contents in diff renderer to fix share viewer SSR crash.",
+          "sha": "fea9a0bd4c1c9d9b66af84a43936a84626d723d8"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed silent install and only user-wide scope.",
+          "sha": "b8799be3c802693e431e7c48737d481290d7d385"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 36,
+      "releases": [
+        "rust-v0.129.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The TUI now supports modal Vim editing in the composer.",
+          "tag": "rust-v0.129.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "/copy works better in tmux, Alt+Enter and modified Delete/Backspace keys behave correctly, and Windows typing/paste latency was reduced.",
+          "tag": "rust-v0.129.0"
+        },
+        {
+          "kind": "New",
+          "text": "TUI workflows are easier to resume and copy from with a redesigned resume/fork picker, raw scrollback mode, /ide context injection, and workspace-aware /diff.",
+          "tag": "rust-v0.129.0"
+        },
+        {
+          "kind": "New",
+          "text": "The status line can show theme-aware colors plus optional PR and branch-change summaries, and /keymap debug helps inspect terminal key events.",
+          "tag": "rust-v0.129.0"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can now access plugin share metadata in shareContext.",
+          "sha": "114bac1409f6ce498e19dad732d4fc01289aa0ed"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now shows plugin hooks in plugin details.",
+          "sha": "40e282849c8bdd896ab0c8e07a9198f769e92df6"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.133"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added sandbox.bwrapPath and sandbox.socatPath managed settings (Linux/WSL) to specify custom bubblewrap and socat binary locations.",
+          "tag": "v2.1.133"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed parallel sessions all dead-ending at 401 after a refresh-token race wiped shared credentials.",
+          "tag": "v2.1.133"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved focus mode behavior.",
+          "tag": "v2.1.133"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed subagents not discovering project, user, or plugin skills via the Skill tool.",
+          "tag": "v2.1.133"
+        },
+        {
+          "kind": "Improved",
+          "text": "Claude --help now lists --remote-control alongside --remote-control-session-name-prefix.",
+          "tag": "v2.1.133"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 31,
+      "releases": [
+        "v0.74.0",
+        "v0.73.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Updated repository links and package names for the move to the Earendil Works organization.",
+          "tag": "v0.74.0"
+        },
+        {
+          "kind": "New",
+          "text": "JSONC-style models.json parsing: models.json now allows comments and trailing commas.",
+          "tag": "v0.73.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed pi -p treating prompts that start with YAML frontmatter as extension flags instead of user messages.",
+          "tag": "v0.73.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Kimi For Coding model resolution for the Kimi K2 P6 alias.",
+          "tag": "v0.73.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed HTML session exports to strip skill wrapper XML from rendered user messages.",
+          "tag": "v0.73.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi keeps kitty image redraws inside terminal interface.",
+          "sha": "b8712457d2c46987b5f8ad33de5465d2cb3a47e3"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now supports renamed self-update package.",
+          "sha": "5e1e4c3c88329fcd34366dc9cda6d3debeacb33f"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 29,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Handled out of order old text/new text in edit file tool.",
+          "sha": "42017bcad2631b6bafef52942899b4989d2c0c72"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed race-condition for LSP tool registration.",
+          "sha": "7556cf8ced19cae275fb4d6678858050d4d51df4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed DirectX atlas panic after GPU device recovery.",
+          "sha": "7d19e899889fc2e4a7999e9ce77a4bd438e3dc3b"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 243,
+      "releases": [
+        "v2026.5.7"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Native commands — Honored owner enforcement for native command handlers.",
+          "tag": "v2026.5.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Added support for openai/chat-latest as an explicit direct API-key model override for trying the moving ChatGPT Instant API alias without changing the stable default model.",
+          "tag": "v2026.5.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Active Memory — Required admin scope for global memory toggles.",
+          "tag": "v2026.5.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Gateway/sessions — Cleared cached skills snapshots during /new and sessions.reset so long-lived channel sessions rebuild the visible skill list after skills change.",
+          "tag": "v2026.5.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Plugins/install — Used the same absolute POSIX npm lifecycle shell for managed plugin install, rollback, repair, and uninstall npm operations as staged package updates.",
+          "tag": "v2026.5.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Audit Discord voice-channel permissions in channels capabilities and channels status --probe.",
+          "tag": "v2026.5.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Avoided google chat space ids as channels.",
+          "sha": "b00c9943bd4731c431045b8878d53b88c23c94ef"
+        },
+        {
+          "kind": "Improved",
+          "text": "Defer Codex dynamic tools behind search.",
+          "sha": "3f217964d1f9063d7ad5ea8851eaac02b8c31b5c"
+        }
+      ]
+    }
+  ]
+}

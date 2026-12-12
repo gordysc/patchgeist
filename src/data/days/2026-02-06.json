@@ -1,0 +1,190 @@
+{
+  "date": "2026-02-06",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 68,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added models.dev schema ref for model autocomplete in opencode.json.",
+          "sha": "576a681a4facafc42159dd1044b4abb40546bfdf"
+        },
+        {
+          "kind": "New",
+          "text": "Added macOS support for displaying only installed editors & added sublime text editor.",
+          "sha": "8069197329d2d1b958d8e7f63daaf9662a97027d"
+        },
+        {
+          "kind": "New",
+          "text": "Added specific system prompt for Trinity model.",
+          "sha": "95ad6758af9049dd031a04c5af5bfbb7ed231884"
+        },
+        {
+          "kind": "New",
+          "text": "Restored footer to session view.",
+          "sha": "449c5b44b7732f79573c6641fb6950feebfd6a0f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Always show project menu button for mobile a11y.",
+          "sha": "9b20679a610af778e4f0fb741baed524edb2514a"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Removed the execution policy feature flag.",
+          "sha": "4521a6e85230be406d87b5a89dbd931643a3d532"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Removed the remote compaction feature flag.",
+          "sha": "dd80e332c45aefc935d68fe067026ccf40312ccd"
+        },
+        {
+          "kind": "Improved",
+          "text": "Log an event (info only) when we receive a file watcher event.",
+          "sha": "e5c1a2d6fb17eb3babf23070ea9c282301bc0b4c"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.34",
+        "v2.1.33"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed a crash when agent teams setting changed between renders.",
+          "tag": "v2.1.34"
+        },
+        {
+          "kind": "New",
+          "text": "Added TeammateIdle and TaskCompleted hook events for multi-agent workflows.",
+          "tag": "v2.1.33"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed agent teammate sessions in tmux to send and receive messages.",
+          "tag": "v2.1.33"
+        },
+        {
+          "kind": "Improved",
+          "text": "Errors from invalid managed settings are now surfaced.",
+          "tag": "v2.1.33"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed warnings about agent teams not being available on your current plan.",
+          "tag": "v2.1.33"
+        },
+        {
+          "kind": "New",
+          "text": "Added plugin name to skill descriptions and /skills menu for better discoverability.",
+          "tag": "v2.1.33"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 37,
+      "releases": [
+        "v0.52.7"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Custom models now merge with built in models by ID instead of replacing the entire provider model list.",
+          "tag": "v0.52.7"
+        },
+        {
+          "kind": "New",
+          "text": "Per-model overrides in models.json via modelOverrides.",
+          "tag": "v0.52.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed compromised auth lock files being handled gracefully instead of crashing auth storage initialization.",
+          "tag": "v0.52.7"
+        },
+        {
+          "kind": "New",
+          "text": "Models.json provider models now merge with built-in models by id, so custom models can be added or replace matching built-ins without full provider replacement.",
+          "tag": "v0.52.7"
+        },
+        {
+          "kind": "New",
+          "text": "Added modelOverrides in models.json to customize individual built-in models per provider without full provider replacement.",
+          "tag": "v0.52.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi runs extension shutdown via clean terminal interface shutdown path.",
+          "sha": "92fdb53c106d8424589cd2e3a5e62cda5ba3cdec"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi guards google oauth node http imports for browser bundlers.",
+          "sha": "b0a8d798446e491aa5e376d3998fd89678de7591"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 39,
+      "releases": [
+        "v0.222.4"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed a bug that caused Copilot Chat to not report any available models.",
+          "tag": "v0.222.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed previous selection not restoring when filename editor blurs.",
+          "sha": "fe0f7f3536cc5237935d2b1b8bfff9337e50ce8e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic with LSP folds on disappearing excerpts.",
+          "sha": "52099b45e7d80ae1b94b088c98ec623c52daf960"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for setting thinking effort for Zed provider.",
+          "sha": "9860106b8e74dcc2149fe051bd62a851c811fb27"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 65,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Updated default model to Claude Opus 4.6.",
+          "sha": "48b0fd8d88823b712a2ea49930bc25862875de66"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Gateway canvas host bypasses auth and serves files unauthenticated.",
+          "sha": "47538bca4d8ac702c7545b218e183fced155dfff"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Sign message text instead of JSON body.",
+          "sha": "57326f72e6118e120ebca53fd0406bc074424a6c"
+        }
+      ]
+    }
+  ]
+}

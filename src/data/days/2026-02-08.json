@@ -1,0 +1,124 @@
+{
+  "date": "2026-02-08",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Improved the message input box and updated the React compiler setup.",
+          "sha": "f0ac59306842c0392b2e11ac35ebf24763131de4"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 20,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Toast when session is missing on prompt-submit.",
+          "sha": "c639200edea00927cdc91ee17ab03a59ecb01368"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Respected terminal toggle keybind when terminal is focused.",
+          "sha": "ecaeb9e6027c6be2d3f848812dc41c22342e9917"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Codex now waits before saving the rollout file.",
+          "sha": "b3de6c7f2b5fd5f8e5a2cf98e06f1615d858329b"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 24,
+      "releases": [
+        "v0.52.9"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Extensions can trigger a full runtime reload via ctx.reload(), useful for hot-reloading configuration or restarting the agent.",
+          "tag": "v0.52.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed fd/rg download failing on Windows due to unzip not being available.",
+          "tag": "v0.52.9"
+        },
+        {
+          "kind": "New",
+          "text": "/export HTML now includes collapsible tool input schemas (parameter names, types, and descriptions), improving session review and sharing workflows.",
+          "tag": "v0.52.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed extension source parsing so dot-prefixed local paths are treated as local paths instead of git URLs.",
+          "tag": "v0.52.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Corrected opencode context windows for Claude Sonnet 4 and 4.5.",
+          "tag": "v0.52.9"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds -ne, -ns, -np aliases for --no-extensions, --no-skills, --no-prompt-templates.",
+          "sha": "5b36cacaf3c80eb640f637f0efa323a5d59c780f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "List available agents in unknown-agent error.",
+          "sha": "dae2eb5bfa09a680eea63d9e39d5303375a5cec7"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed disabled MCP servers disappearing from UI after restart.",
+          "sha": "a96d777988bf78f2846c71fe452ebd8dffeeac39"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reset external files dragged after successful drag-drop on macOS.",
+          "sha": "87c92f3db314061f79d6945a9bd8d22227915d4f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Returned early if no grammars are added.",
+          "sha": "f1f8c5523b93cde2a9c3813fcbb4532b0e2f7950"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 46,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enhance context overflow error handling in user-facing text.",
+          "sha": "ea423bbbfd263cb1e1fbb2a4136a3c3b81d9305c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Smooth chat refresh scroll and suppress new-messages badge flash.",
+          "sha": "bc475f0172d15a896596d35969441ff57e1356f2"
+        }
+      ]
+    }
+  ]
+}

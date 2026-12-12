@@ -1,0 +1,75 @@
+{
+  "date": "2026-03-21",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Only models that support reasoning receive thinking settings.",
+          "sha": "cc818f803268881ce556fba1b0069d9b92225302"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles plugin explicit mention context management. correctly.",
+          "sha": "06e06ab173a7912de1661f6678eaf8d1c04da170"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added scripts for measuring startup performance in terminal and RPC modes.",
+          "sha": "80f527ec22428d23b66db9f48ea96ea96139d2a3"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed incorrect rainbow bracket matching in Markdown.",
+          "sha": "e8d2627ef594347afd790b302b59130e0c72f076"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 93,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Resolved any model ID dynamically.",
+          "sha": "5137a51307469721e509df011f0fbcfee1a5d21a"
+        },
+        {
+          "kind": "New",
+          "text": "Notify user when context compaction starts and completes.",
+          "sha": "2b68d20ab31c7df0ade98ece4aac671152606ebb"
+        },
+        {
+          "kind": "New",
+          "text": "Pluggable system prompt section for memory plugins.",
+          "sha": "fd2b3ed6af9c3ec6ee9e5e0f16410cf286159002"
+        },
+        {
+          "kind": "New",
+          "text": "Auto-rename DM topics on first message.",
+          "sha": "466debb75c0b5b8819dfbe52977e67741cb023e7"
+        }
+      ]
+    }
+  ]
+}

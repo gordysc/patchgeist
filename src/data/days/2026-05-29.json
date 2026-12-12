@@ -1,0 +1,208 @@
+{
+  "date": "2026-05-29",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The release workflow now installs the Electron runtime.",
+          "sha": "e3accd6e957910649a9cca1b3280c6bbbf638690"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 42,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added session switcher plugin.",
+          "sha": "8f8b161cae248687810e80477ef3baa561e099bb"
+        },
+        {
+          "kind": "New",
+          "text": "Improved mobile leaderboard layout.",
+          "sha": "e9966b651f46abf1322b1eabe860dfccd5f804de"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved mobile charts.",
+          "sha": "fb6275e04a6456f300d9033a2824feb142e283c0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Allowed pid 0 in Pty.Info for Windows ConPTY.",
+          "sha": "29d17b9055e2993bb4b7e23bd8bf15d84f2d5792"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 41,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Codex now uses session wording in /rename confirmation.",
+          "sha": "62039e8d356a3e983c5a4af82e09458810fc3355"
+        },
+        {
+          "kind": "Improved",
+          "text": "Filter plugin install suggestions by installed apps.",
+          "sha": "8e5f5616976d98c5e035b7f67fe0632e3a4337bf"
+        },
+        {
+          "kind": "Improved",
+          "text": "Require model for standalone web search.",
+          "sha": "1f93706e994d3f39a9155dff5d41c4141dc67c4c"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.157",
+        "v2.1.156"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added autocomplete for /plugin arguments: subcommands, installed plugin names, and plugins from known marketplaces.",
+          "tag": "v2.1.157"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed claude agents pressing Esc not cancelling a slow \"opening…\", leaving the list unresponsive.",
+          "tag": "v2.1.157"
+        },
+        {
+          "kind": "Improved",
+          "text": "Plugins in .claude/skills directories are now automatically loaded, no marketplace required.",
+          "tag": "v2.1.157"
+        },
+        {
+          "kind": "Improved",
+          "text": "EnterWorktree can now switch between Claude-managed worktrees mid-session.",
+          "tag": "v2.1.157"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed background sessions re-attached after a sleep/wake not telling the model the correct date.",
+          "tag": "v2.1.157"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the --resume session picker leaving its contents on the terminal after exiting in fullscreen mode.",
+          "tag": "v2.1.157"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed an issue when using Opus 4.8 where thinking blocks were modified, leading to API errors.",
+          "tag": "v2.1.156"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 30,
+      "releases": [
+        "v0.78.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "--name / -n sets the session display name before startup across interactive, print, JSON, and RPC modes.",
+          "tag": "v0.78.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed OpenAI Codex Responses SSE streams to abort response body reads after terminal events.",
+          "tag": "v0.78.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added a resume command hint when exiting interactive sessions.",
+          "tag": "v0.78.0"
+        },
+        {
+          "kind": "New",
+          "text": "Built-in file tool titles render OSC 8 file:// hyperlinks when the terminal supports them.",
+          "tag": "v0.78.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi keeps hardware cursor marker during slash-command autocomplete.",
+          "sha": "c8df99a795e9d8d5d030d6b7f0327f3ed7193f5d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed leading spaces from resume session hint.",
+          "sha": "778f519b23fcdb8e2dfa2a87251e9cf328b0d59e"
+        },
+        {
+          "kind": "New",
+          "text": "Hyperlink file paths in tool titles.",
+          "sha": "42ce989a62df55c78425c8c6c0ac69691b3ee080"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds startup session name flag.",
+          "sha": "ce554ad3dec5c675a737cc3bc4f5a62809b4c166"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 30,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Removed the unused --nc command-line flag.",
+          "sha": "ef5da3ccc25cab62bb6d719da717a2ce12769df7"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for specifying reasoning effort.",
+          "sha": "122619624d95f7d2c95d280610a4e80459eb9e86"
+        },
+        {
+          "kind": "New",
+          "text": "Added new area labels to track mapping.",
+          "sha": "2ea99a81f1582b24b4650a86451f4c199693ce08"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed task modal fallback when LSP tasks are empty.",
+          "sha": "7f4a99aa95dd3328e227dc25c6b747d63b3adb9f"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 670,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added policy file comparison command.",
+          "sha": "08beb6b0e88f2a1b041dd0e7956f4aadaccb413b"
+        },
+        {
+          "kind": "New",
+          "text": "Added skills index.",
+          "sha": "12214147094567aa7b996a7e517411663e1f8a89"
+        },
+        {
+          "kind": "New",
+          "text": "Added talk tab realtime playback.",
+          "sha": "6897711d1991921837b788be13827a33cfcc07a5"
+        },
+        {
+          "kind": "New",
+          "text": "Added agent coordination tools.",
+          "sha": "61031d1b1cec097806a078318e9bbbd86ea35069"
+        }
+      ]
+    }
+  ]
+}

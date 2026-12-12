@@ -1,0 +1,248 @@
+{
+  "date": "2026-01-21",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 103,
+      "releases": [
+        "v1.1.30",
+        "v1.1.29"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added session list and session fork support to ACP.",
+          "tag": "v1.1.30"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed metadata matching to use model.id instead of model.api.id to support legacy model identifiers.",
+          "tag": "v1.1.30"
+        },
+        {
+          "kind": "Improved",
+          "text": "Persisted loaded model and mode when loading ACP sessions.",
+          "tag": "v1.1.30"
+        },
+        {
+          "kind": "Improved",
+          "text": "Made the models.dev domain configurable for offline environments.",
+          "tag": "v1.1.30"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed renaming non-git projects affecting other projects.",
+          "tag": "v1.1.30"
+        },
+        {
+          "kind": "New",
+          "text": "Added caching support for Claude with Bedrock custom inference profiles.",
+          "tag": "v1.1.29"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed keybind search dialog height in app.",
+          "tag": "v1.1.29"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adjusted skill tool description to clarify available skills.",
+          "tag": "v1.1.29"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed session title prompt to respond in user's language.",
+          "tag": "v1.1.29"
+        },
+        {
+          "kind": "New",
+          "text": "Added Laravel Pint as a PHP formatter.",
+          "tag": "v1.1.29"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Removed terminal button border to align with close button.",
+          "sha": "13405aedea6e9e3b617bb131a90f0ad05f16baf3"
+        },
+        {
+          "kind": "New",
+          "text": "Added Traditional Chinese language support & rename 'Chinese' to 'Chinese (Simplified)'.",
+          "sha": "23daac21703f9d67a62b7438e6dd1e5fed5ca559"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 34,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Display raw command on user shell.",
+          "sha": "a22a61e6780cbdbfa58c6c1cc407263be1960e66"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reject ask user question tool in Execute and Custom.",
+          "sha": "0523a259c848c583b3960066160066312e43278c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Don't ask for approval for just fix.",
+          "sha": "ebc88f29f8730788674b3963f54b60781824bcdf"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.15"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed the \"Context left until auto-compact\" warning not disappearing after running /compact.",
+          "tag": "v2.1.15"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved UI rendering performance with React Compiler.",
+          "tag": "v2.1.15"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed MCP stdio server timeout not killing child process, which could cause UI freezes.",
+          "tag": "v2.1.15"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi now uses dynamic paths in error messages.",
+          "sha": "69d02b8a5fce07041f77aba64c6ebbc8589827ab"
+        },
+        {
+          "kind": "New",
+          "text": "Don't add space after directory completion for @ file attachments.",
+          "sha": "b7cef51f3f5068f61f144bd5c5130a295a3e0c16"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented duplicate URL display for autolinked emails.",
+          "sha": "620239bd3fd37437189ee76a6fcde71eb99c9691"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 30,
+      "releases": [
+        "v0.220.2"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Agent: Made the act of stopping a terminal tool call in the agent panel also cancel the thread generation.",
+          "tag": "v0.220.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed UI overlap between IME marked text and terminal content.",
+          "tag": "v0.220.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added keyboard navigation between the views in the new session picker.",
+          "tag": "v0.220.2"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added the total and per-file number of lines added and removed in a thread.",
+          "tag": "v0.220.2"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Improved the UX for discarding partial edits by allowing the user to quickly restore the file to its original content.",
+          "tag": "v0.220.2"
+        },
+        {
+          "kind": "New",
+          "text": "Improved performance of project search in remote projects.",
+          "tag": "v0.220.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed poetry environment discovery on Linux.",
+          "sha": "5751aeb4a36d693ff4154fbcd1e95fc9cf049f6e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed buffer diff crash that could occur during the stage all operation.",
+          "sha": "8c8639ffcce20547f6fee194b814caa5af20b9c6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed remote project search include/exclude filters for multiple worktrees.",
+          "sha": "a608ee66d3842cdc2df44ab8e31b387715cea5bd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed One Light terminal cyan color.",
+          "sha": "db37fb0a7defe07a6ecfcdb90d6963eb46f103bc"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 210,
+      "releases": [
+        "v2026.1.20"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Invalid or unknown configuration entries prevent the Gateway from starting.",
+          "tag": "v2026.1.20"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Emit message-flow diagnostics across channels via shared dispatch.",
+          "tag": "v2026.1.20"
+        },
+        {
+          "kind": "Improved",
+          "text": "Auto-enable bundled channel/provider plugins when configuration is present.",
+          "tag": "v2026.1.20"
+        },
+        {
+          "kind": "Improved",
+          "text": "Synced plugin sources on channel switches and update npm-installed plugins during clawdbot update.",
+          "tag": "v2026.1.20"
+        },
+        {
+          "kind": "Improved",
+          "text": "Shared npm plugin update logic between clawdbot update and clawdbot plugins update.",
+          "tag": "v2026.1.20"
+        },
+        {
+          "kind": "Improved",
+          "text": "Repo — Removed the Peekaboo git submodule now that the SPM release is used.",
+          "tag": "v2026.1.20"
+        },
+        {
+          "kind": "New",
+          "text": "Added copy-as-markdown in chat.",
+          "sha": "03916ed10e5f78a4c45465120e676c704a746f60"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed SSH agent auth without identity file.",
+          "sha": "fd918bf6bf6ecaf8c09c488969ec39e4402551b9"
+        }
+      ]
+    }
+  ]
+}

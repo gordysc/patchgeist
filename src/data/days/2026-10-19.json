@@ -1,0 +1,202 @@
+{
+  "date": "2026-10-19",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 266,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Users can now choose the in-app browser's search engine.",
+          "sha": "1451e7cb23034d29774338608368a15d8845df36"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Long pull request lists no longer hide thread details controls.",
+          "sha": "3dd9706af0b36786c4c3a194495cbbaab61707f4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Android thread pane no longer ends short after switching threads.",
+          "sha": "4ac8fa41625c5276bcd36dc18c60f68391c8fd3e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Built-in browser sites can no longer post notifications without permission.",
+          "sha": "30448e37e98344764d4e81a7efc843c2c02cf247"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored missing Start Menu shortcut.",
+          "sha": "5cf38542aff1d92b5ffc97b8345ef99ac55906d6"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 101,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Keeps composer focus rings unclipped and keyboard-only.",
+          "sha": "16a68872b3e7bd35c9e9c5016e1474dac474a09a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Disabled animated wheel scrolling on linux.",
+          "sha": "161cbad85b5c404212dc66aa539bca14c16c3306"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Shows subagent and shell completions as their own rows.",
+          "sha": "295ec7dbd9c81dd7562e026a49ed41246013e566"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps table frame visible over header.",
+          "sha": "31bd0b172be6bc2eaebfe4e4b94cc93db362c639"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 64,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports catalog templates for approved command prefixes.",
+          "sha": "d9a36f6ec7044b6f1e5d2ce7fd364660dc26efee"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles recall of command-line initial prompts in the terminal interface correctly.",
+          "sha": "0d337e5fe78860b25053bb2eb37c3876e566c428"
+        },
+        {
+          "kind": "Improved",
+          "text": "Record OAuth provenance and login identity for account tokens.",
+          "sha": "896604a12d0c7edea37b59ed340dd4e282172fa5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Deduplicate native agent messages in Guardian review context.",
+          "sha": "e64530972398604464a6aa0d1ace7b9399e9e942"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reduced path storage in the file-search index.",
+          "sha": "aeec726de8c08c7a13ecaf7e4e46d592e25a8222"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.304"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a transcript line when a plugin that runs first skips one of your mod's hooks, naming the event and the plugin.",
+          "tag": "v2.1.304"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed how write results and rejected edits show paths outside the working directory.",
+          "tag": "v2.1.304"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the lines shown when a mod written in the session loads, reloads or fails to load.",
+          "tag": "v2.1.304"
+        },
+        {
+          "kind": "New",
+          "text": "Added the names of the tools called earlier to the compaction summary in the transcript view (Ctrl+O).",
+          "tag": "v2.1.304"
+        },
+        {
+          "kind": "New",
+          "text": "Added e.isReadOnly to a mod's tool.check event, set when the tool call is read-only.",
+          "tag": "v2.1.304"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a plugin keeping a headless run going past --max-turns, Stop, or ended input by spawning subagents or re-running a finished one.",
+          "tag": "v2.1.304"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Detected Rex terminal for OSC 8 hyperlinks.",
+          "sha": "0ed1b0431444f1e9321c5cf3a9e0acd04da11f89"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi resolves windows shells from installation directories.",
+          "sha": "61060ddf8c17b1755a4d4208613e1e36f2a632be"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 13,
+      "releases": [
+        "v1.24.3"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Gemini 4 Argon to the Google AI models.",
+          "tag": "v1.24.3"
+        },
+        {
+          "kind": "New",
+          "text": "Added explicit ACP v2 session close.",
+          "sha": "1f32ec0ceafddd6a368db8aef9d169a6569a1c23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed missing IME composition underline in single-line editors.",
+          "sha": "faf96952a23dd229cc74c85c6017e50ea9328db5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Preserved ACP updates before session creation.",
+          "sha": "32f70854ff94250a2a455acf09377f1e196bb566"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 967,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Showed live change totals in chat details.",
+          "sha": "ad8ea30c28dac87b5ef0a49be16788113767aa10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Used published authority for foreign voice writes.",
+          "sha": "2346b98de9ccd857c11eb052eedffbd1654d2b69"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Opened Subagents from the chat header status.",
+          "sha": "f0888343a18697c86437691982bccd7ce2e3dff1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Collect legacy-store syntax facts once per file.",
+          "sha": "8c968d596cf28d98dbfe1f2d18f7b995a5824f6f"
+        }
+      ]
+    }
+  ]
+}

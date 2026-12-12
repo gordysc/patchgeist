@@ -1,0 +1,165 @@
+{
+  "date": "2026-02-01",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 33,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Removed extra padding between search and results in dialog-select.",
+          "sha": "94baf1f721a3be3c42ebfa08902ebec897e732cb"
+        },
+        {
+          "kind": "New",
+          "text": "Added UI for skill tool in session view.",
+          "sha": "9b8b9e28e26598102f29220060892aeb657882af"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Removed outer backtick wrapper in session transcript tool formatting.",
+          "sha": "cc1d3732bc610b7dcd9a16ef98be1bd7738b3811"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports loading skills from.agents/skills.",
+          "sha": "39a6a84097ec4bdf180f42e5690f71159faa5670"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex makes skills prompt explicit about relative-path lookup.",
+          "sha": "aab3705c7efbf12218f13cc9153bf7ecaee6f7ed"
+        },
+        {
+          "kind": "New",
+          "text": "Fire tracking events for skill invocation.",
+          "sha": "b164ac6d1e9df800ea241e1a01d06474a43a815c"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 55,
+      "releases": [
+        "v0.51.0",
+        "v0.50.9",
+        "v0.50.8"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Custom tool execute callbacks now take the abort signal before the update callback.",
+          "tag": "v0.51.0"
+        },
+        {
+          "kind": "New",
+          "text": "Android/Termux support: Pi now runs on Android via Termux.",
+          "tag": "v0.51.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed models.json validation requiring fields documented as optional.",
+          "tag": "v0.51.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added Android/Termux support with graceful clipboard fallback.",
+          "tag": "v0.51.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added Linux ARM64 musl (Alpine Linux) support via clipboard dependency update.",
+          "tag": "v0.51.0"
+        },
+        {
+          "kind": "New",
+          "text": "Named session filter: /resume picker now supports filtering to show only named sessions via Ctrl+N.",
+          "tag": "v0.51.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added titlebar-spinner.ts example extension that shows a braille spinner animation in the terminal title while the agent is working.",
+          "tag": "v0.50.9"
+        },
+        {
+          "kind": "New",
+          "text": "Added cacheRetention stream option with provider-specific mappings for prompt cache controls, defaulting to short retention.",
+          "tag": "v0.50.9"
+        },
+        {
+          "kind": "New",
+          "text": "Added newSession, tree, and fork keybinding actions for /new, /tree, and /fork commands.",
+          "tag": "v0.50.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed clipboard image paste on WSL2/WSLg writing invalid PNG files when clipboard provides image/bmp format.",
+          "tag": "v0.50.8"
+        },
+        {
+          "kind": "New",
+          "text": "Added retry.maxDelayMs setting to cap maximum server-requested retry delay.",
+          "tag": "v0.50.8"
+        },
+        {
+          "kind": "New",
+          "text": "Added sticky column tracking for vertical cursor navigation so the editor restores the preferred column when moving across short lines.",
+          "tag": "v0.50.8"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for running Pi on Android through Termux.",
+          "sha": "cb850676e75e99113a3f42c1814cc32cd1d49cb2"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Respected search settings in buffer search.",
+          "sha": "aafecf043a78530825a7524f7c7cacdd0c173cc6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rewrite Windows PlatformTextSystem for better performance.",
+          "sha": "fb428b5a503af5238e68fcacbaa0492eb55e0d5c"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 94,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Updated chat layout and session management.",
+          "sha": "f8575c401cc0577f905b9efa320bbd50fff1ac2e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updated compaction safeguard to respect context window tokens.",
+          "sha": "5d3c898a9496670f876a03cbd8368a9833f84148"
+        },
+        {
+          "kind": "Improved",
+          "text": "Harden web tools and file parsing.",
+          "sha": "b796f6ec016ababbc806e59c3afce0f7b192bbb2"
+        },
+        {
+          "kind": "New",
+          "text": "Added timeout to SSE client fetch calls.",
+          "sha": "411d5fda587c5ae44735550f9a23fe224de5da9f"
+        }
+      ]
+    }
+  ]
+}

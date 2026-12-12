@@ -1,0 +1,152 @@
+{
+  "date": "2026-06-18",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Adapt destructive menu icon to dark mode.",
+          "sha": "b7b00bfb9dde73f1152dccab3b8e25919346700d"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The shortcut for background work now checks whether that feature is available.",
+          "sha": "2892e97c578183302fe0fbc200ab05c9684c821a"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 46,
+      "releases": [
+        "rust-v0.141.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Selected executor plugins can activate their stdio MCP servers per thread.",
+          "tag": "rust-v0.141.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Plugin capabilities now route consistently by authentication mode, deduplicate conflicting App/MCP declarations, and preserve remote marketplace ordering.",
+          "tag": "rust-v0.141.0"
+        },
+        {
+          "kind": "New",
+          "text": "Remote executors now use authenticated, end-to-end encrypted Noise relay channels.",
+          "tag": "rust-v0.141.0"
+        },
+        {
+          "kind": "New",
+          "text": "Cross-platform remote execution now preserves executor-native working directories and shells.",
+          "tag": "rust-v0.141.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles goal-first live threads missing from thread/list correctly.",
+          "sha": "e8dd1b45cbfe241abf85c6696f7ab07e85a0c5d5"
+        },
+        {
+          "kind": "New",
+          "text": "Opt ChatGPT auth into agent identity.",
+          "sha": "ec848dde0e0b264ee6d703a43baeeae624bba98e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reuse parsed plugin skills during session startup.",
+          "sha": "e83b7841b0789d6f8b3252092d44e51a6e0e54ba"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves remote plugin download status errors.",
+          "sha": "406062c3af8b27c8e1b4b83c485ebe1ae0df874c"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 46,
+      "releases": [
+        "v0.79.7"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "/settings can choose separate light and dark themes and follow terminal color-scheme changes.",
+          "tag": "v0.79.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /model autocomplete and model selection searches to match provider/model queries regardless of whether the provider or model token is typed first.",
+          "tag": "v0.79.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reserved / in theme names for automatic light/dark theme settings.",
+          "tag": "v0.79.7"
+        },
+        {
+          "kind": "New",
+          "text": "Warp terminals now get inline image rendering through Kitty graphics detection.",
+          "tag": "v0.79.7"
+        },
+        {
+          "kind": "New",
+          "text": "Pi update now updates pi only, with pi update --all for updating pi and packages together.",
+          "tag": "v0.79.7"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled Mistral prompt caching.",
+          "sha": "651d10d90b4bd80c85c3a09e18a719e4d5dc4c13"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can now access edit-diff for extensions.",
+          "sha": "2b46f388635f61a3fab2eed241998a61d67e7753"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added the git blame toggle to gutter context menu.",
+          "sha": "0a2f8b5b5c1c1bdf9ce9bffea5d30ab49f378cb9"
+        },
+        {
+          "kind": "New",
+          "text": "Added in-thread search bar.",
+          "sha": "10628c3d2cafc50f78a8861d7d6882b6ecd439ce"
+        },
+        {
+          "kind": "New",
+          "text": "Adds support for slashes in selected model IDs.",
+          "sha": "770d5a8aa313c5af66c584532de61365144b093a"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 349,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Updated chat screenshot copy.",
+          "sha": "1fc97cf05dfdbf6cb36d25b07200592366f5d170"
+        }
+      ]
+    }
+  ]
+}

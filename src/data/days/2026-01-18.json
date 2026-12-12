@@ -1,0 +1,128 @@
+{
+  "date": "2026-01-18",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 37,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Removed max-width of session name tooltip.",
+          "sha": "53c77e29df4b7da3b53cc8b049487a55a64cf55e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed jdtls download on Windows.",
+          "sha": "10433cb45b6ed932368fb147032d671eaed0d273"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved file attachment metadata during session replay.",
+          "sha": "095a64291d8713f7a9b6b2931d28911dc5df9059"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Adjust session list tooltip trigger and delay.",
+          "sha": "ded9bd26bba4d9c23d614519088083f006114bb4"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Codex preserves slash command order in search.",
+          "sha": "aeaff26451ec9b230550a4f1855d731e719ca608"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 34,
+      "releases": [
+        "v0.49.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added undo support in interactive mode with Ctrl+- hotkey.",
+          "tag": "v0.49.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed IME candidate window appearing in wrong position when filtering menus with Input Method Editor.",
+          "tag": "v0.49.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "API keys in models.json can now be retrieved via shell command using ! prefix.",
+          "tag": "v0.49.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added strictResponsesPairing compat option for custom OpenAI Responses models on Azure.",
+          "tag": "v0.49.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now handles IME candidate window positioning in menu selectors correctly.",
+          "sha": "b4f833c2592f2618d546340e22e37e827a0ddaa5"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds legacy terminal support for Ctrl+symbol keys.",
+          "sha": "fb1242829d2e41f6077226b28d5a0fa3d26932c7"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds undo support to Editor with the Ctrl+- hotkey.",
+          "sha": "bacf334bc4152ba8c6c7ff883a9333fce6b7d3f6"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds session path toggle and deletion to /resume.",
+          "sha": "26fe0483141c7b626c2cc17e371db7deda919409"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now uses hash fragments for share URLs.",
+          "sha": "8b23c0a45ed3768b1e7f8dace0e45bbae52e7635"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Shows language server path in language server menu.",
+          "sha": "e476af6417576903700f8a7645a7de3315b5ff6c"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 297,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added fuzzy search to model picker.",
+          "sha": "de44e0ad336201ce75a9bd1828f0533203ab339c"
+        },
+        {
+          "kind": "New",
+          "text": "Added hybrid memory search.",
+          "sha": "ccb30665f7c5e2e386aa5db28f4c8c461ca60773"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prioritize exact substring matches over fuzzy in model search.",
+          "sha": "950f8a04ea550a51c98719a04fc8929217353dff"
+        }
+      ]
+    }
+  ]
+}

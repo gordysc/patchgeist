@@ -1,0 +1,253 @@
+{
+  "date": "2026-09-22",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 43,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Users can now choose how new worktrees initialize submodules.",
+          "sha": "0141bc2bf5fcf52a563240a6bce4b58050496db5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resolved t3.json inside the project settings resolver.",
+          "sha": "742173a13250bcba880b700aaead34e1b0810dff"
+        },
+        {
+          "kind": "New",
+          "text": "Showed settings scope as a sentence at the top of the page.",
+          "sha": "242816af805b048aec653d6cc359ecc784ef98c5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Read panel animation settings in the composer.",
+          "sha": "7c2702d68ae2e10fa9d3a08c996ed47c393dcffd"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 53,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Install git plugins from branch subdirectories.",
+          "sha": "3a2203eaacd47f1f059d31f86561b0e9372e9ce1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Run session HTTP hooks on the AI SDK route.",
+          "sha": "60673aaef38f395811c9616fdde80e53b8660bd3"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 76,
+      "releases": [
+        "rust-v0.156.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Choose an optional fullscreen UI with /tui for your next launch.",
+          "tag": "rust-v0.156.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed clipboard forwarding in tmux and SSH sessions and preserve tab indentation when terminals send pasted text as individual keystrokes.",
+          "tag": "rust-v0.156.0"
+        },
+        {
+          "kind": "New",
+          "text": "Explore account usage, token totals, and plugin and skill activity through the /usage analytics dashboard.",
+          "tag": "rust-v0.156.0"
+        },
+        {
+          "kind": "New",
+          "text": "Filtered tasks by status and create worktree sessions from the agent command center.",
+          "tag": "rust-v0.156.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles escape navigation in read-only agent sessions correctly.",
+          "sha": "2c087a0cc2ef1d731086a1d0cb0081bdd792cc4d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now shows a voice badge in the agents overview.",
+          "sha": "58d722cb5d2acfc8c5ebeb7c596d18b6562fdc85"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds GPT-6 Sol and Luna to the model catalog.",
+          "sha": "49e95cc73f4eb2999b1d14f863c009168df6122b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex retries transient OpenAI file blob upload failures.",
+          "sha": "2c3295306f9f70531841cf9bb674bfd386a52735"
+        },
+        {
+          "kind": "Improved",
+          "text": "Route terminal interface voice controls through the app.",
+          "sha": "72ec34ee9aced612c4fac9a4b0acc49825324a7d"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.280"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Claude Opus 5.5 (claude-opus-5-5), now the default Opus model — 1M context, $4/$20 per Mtok with $0.20/Mtok cache reads.",
+          "tag": "v2.1.280"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a click that only brought the terminal window to the front also triggering the item under the pointer.",
+          "tag": "v2.1.280"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved /ultrareview uploads: renamed copies of key files.",
+          "tag": "v2.1.280"
+        },
+        {
+          "kind": "New",
+          "text": "Added mouse support to more lists in fullscreen mode: the wheel scrolls the /skills list, and a skill's state options in /plugin can be clicked.",
+          "tag": "v2.1.280"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the session feedback survey showing no hover highlight on light and ANSI themes.",
+          "tag": "v2.1.280"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed auto mode retrying an action over and over when a safety check declined to review it.",
+          "tag": "v2.1.280"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.2.8"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed the startup banner displaying a Google Cloud Project ID for consumer (non-enterprise) sign-ins.",
+          "tag": "1.2.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed PDF and audio tool outputs and attachments failing with unsupported mime type errors on custom models configured in settings.json.",
+          "tag": "1.2.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed voice dictation sessions longer than 4 minutes failing with a deadline error and erasing the drafted transcription.",
+          "tag": "1.2.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a stack-overflow crash when loading or compacting conversations containing background-task, subagent-management, messaging, or scheduling steps.",
+          "tag": "1.2.8"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 20,
+      "releases": [
+        "v0.87.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Latest frontier models — Use Claude Opus 5.5, GPT-6 Sol, and GPT-6 Luna through supported providers.",
+          "tag": "v0.87.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed inherited image-only user messages being rejected by some OpenAI-compatible providers because they included an empty text part.",
+          "tag": "v0.87.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed the default xAI model to Grok 4.7.",
+          "tag": "v0.87.1"
+        },
+        {
+          "kind": "New",
+          "text": "Grok 4.7 by default for xAI — New xAI sessions now default to Grok 4.7.",
+          "tag": "v0.87.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added a storage backend that saves durable records as JSON Lines.",
+          "sha": "898ab804050730e9dcefb4443875d5a932aa6a32"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed crash when a row highlight's anchors are reversed.",
+          "sha": "a982949071beaa4ad5464bf7f9a8e7db66400e95"
+        },
+        {
+          "kind": "New",
+          "text": "Added subagent model selection.",
+          "sha": "e5221fa2956cd8ec88b459de0258a71fea5294de"
+        },
+        {
+          "kind": "New",
+          "text": "Added Grok 4.7 to Supergrok and XAi.",
+          "sha": "16c9aa7ea6d897a8044d9501cde1b295256722f2"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 499,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Colour and animate the highest effort settings.",
+          "sha": "5681fc8927ccce113c5a6ad0dcdc3d715a98e650"
+        },
+        {
+          "kind": "Improved",
+          "text": "Loaded Side chat and Talk transcript views asynchronously.",
+          "sha": "b419a4add99ff917504ed26168babdbde6ac7ab6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Opened browser cards after delayed panel renders.",
+          "sha": "3cab8df827e4d4b5aa5db14f3b328067589653e3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept chat search compact and centered.",
+          "sha": "f292d532422239d577f350da356eeadfad100cb7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept mobile goal controls above expanded text.",
+          "sha": "b3757443acae4bce4848edf0020b189bf2b5a639"
+        }
+      ]
+    }
+  ]
+}

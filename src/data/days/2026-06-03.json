@@ -1,0 +1,218 @@
+{
+  "date": "2026-06-03",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Included standard Linux AppImage icons for Niri/Noctalia.",
+          "sha": "f0116e44b6806a949fbd449b4548f3cfc6638510"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 50,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added skill registry and file agent loading.",
+          "sha": "889e0f9545149b4f317ccbcca8038f838d19d5d3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Route question responses by session directory.",
+          "sha": "f4851e3bd9982be95bd1fb4b69514b4ef5a9e239"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 30,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles multiline paste in /goal edit correctly.",
+          "sha": "a2a9e767f7fc5c4fa9dc6c91c6907612dda72cf3"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.162"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed claude agents truncating long session names at 40 columns.",
+          "tag": "v2.1.162"
+        },
+        {
+          "kind": "Improved",
+          "text": "/effort now confirms when your chosen level will persist as the default for new sessions.",
+          "tag": "v2.1.162"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed replies from the agents view that fail to send being lost.",
+          "tag": "v2.1.162"
+        },
+        {
+          "kind": "Improved",
+          "text": "Remote Control now shows as a persistent footer pill (with a link to the session) instead of a startup message.",
+          "tag": "v2.1.162"
+        },
+        {
+          "kind": "Improved",
+          "text": "--tools: explicitly listing Grep/Glob now provides the dedicated search tools on native builds with embedded search (previously these names were silently ignored).",
+          "tag": "v2.1.162"
+        },
+        {
+          "kind": "Improved",
+          "text": "Renamed Windsurf to Devin Desktop in the /ide menu, /terminal-setup, and /scroll-speed, following the editor's rebrand.",
+          "tag": "v2.1.162"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.0.5"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added --model to set model when launching CLI.",
+          "tag": "1.0.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a bug that metadata was written in the current directory as opposed to ~/.gemini/antigravity-cli/cache when running using -p.",
+          "tag": "1.0.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Integrated the permissioning system with the rest of Antigravity.",
+          "tag": "1.0.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added /permissions command which allows to add/edit/remove permissions rules for each of the three configs above directly inside the CLI.",
+          "tag": "1.0.5"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pi adds a space between the skill and user messages.",
+          "sha": "e9a9322199ab58038f69c830bbe440552e0ae8c1"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 43,
+      "releases": [
+        "v1.5.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "ACP extensions were removed and installed extensions migrate to servers from the ACP registry.",
+          "tag": "v1.5.3"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Retired GPT 5.2 and GPT 5.3 Codex models were removed from ChatGPT subscriptions.",
+          "tag": "v1.5.3"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Made the Skill Creator window resizable and its contents scrollable when the window is smaller than the form.",
+          "tag": "v1.5.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed failed branch fetches preventing other Git state from updating.",
+          "tag": "v1.5.3"
+        },
+        {
+          "kind": "New",
+          "text": "Improved Git Graph commit tooltips.",
+          "tag": "v1.5.3"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added a notification indicator to collapsed project headers in the sidebar when a thread completes.",
+          "tag": "v1.5.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a UTF-8 boundary panic in the agent streaming parser.",
+          "sha": "19b7625a67351a5a574b73f010145b1d050559c2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed paste crash.",
+          "sha": "1125a45d79c30fe1c894d735455549866d3d7bc4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic in uncommitted diffs for events.",
+          "sha": "08934fa5508d9bbe1357211acc3a8b5ad5cb3b43"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 187,
+      "releases": [
+        "v2026.6.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Memory — Kept vector-disabled FTS indexes from resolving embedding providers during sync and search.",
+          "tag": "v2026.6.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "iOS — Supported native iPad display layouts.",
+          "tag": "v2026.6.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skills — Let proposals carry approved support files under standard skill folders, with scanner, hash, and rollback safeguards.",
+          "tag": "v2026.6.1"
+        },
+        {
+          "kind": "New",
+          "text": "Plugins — Added a SecretRef provider integration manifest contract.",
+          "tag": "v2026.6.1"
+        },
+        {
+          "kind": "New",
+          "text": "Android — Added installed-app inspection commands, notification picker helpers, and updated-system-app classification.",
+          "tag": "v2026.6.1"
+        },
+        {
+          "kind": "New",
+          "text": "Providers — Added MiniMax M3 model support.",
+          "tag": "v2026.6.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Cleared chat stream before terminal commits.",
+          "sha": "c2d7b4a486b1fe179f3c0aaee1a78f79c550c9f7"
+        }
+      ]
+    }
+  ]
+}

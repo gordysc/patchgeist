@@ -1,0 +1,189 @@
+{
+  "date": "2026-07-22",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Restored Copy Link in chat link context menu.",
+          "sha": "e5fba263e6820350e4edc7e5d93955aabef53df1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Moved mobile working timer into the thread timeline.",
+          "sha": "7e2bb475042ccfd196779831e69f5b19a38a2423"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Don't drop sticky PR fallback when remote URL can't be resolved.",
+          "sha": "9a0a07167f0623c3a7db0ffeff2e3939760309df"
+        },
+        {
+          "kind": "New",
+          "text": "Added remote server updates and standalone service management.",
+          "sha": "ab4a88386d5227706fadc4feb045dfb3e7fe6e1d"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 48,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Hy3 to Go model lineup.",
+          "sha": "411eff73f026d4950c07947c4d983788cb615baa"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Shows providers in Mini model search.",
+          "sha": "4204b9d087b681d93072535144102b0b64111e47"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Set mini terminal title on Linux.",
+          "sha": "0e08b7330f4ec82b80c00eacda3fd08478eab04b"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 61,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enabled git attribution across Codex entry points.",
+          "sha": "88eb3a2b8a925aaec939fadb9bb04a324926ae9d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses path URIs in shell approval keys.",
+          "sha": "a59a419afa3492c58eb3d4865bf8ab1fd8c68330"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles network access rendering in sandbox prompts correctly.",
+          "sha": "06782eded78ff6e76d5139c2704988da99d2df42"
+        },
+        {
+          "kind": "Improved",
+          "text": "Track multi-agent mode in world state.",
+          "sha": "0da13c6c993cbb6de3ce88591b316a40cbd411b1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves user input when MCP startup is interrupted.",
+          "sha": "d7e8f4c3dccc1647c88330efa73e58030d0b164d"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.218"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added screen-reader announcements of deleted text for word and line deletions (Option+Delete, Ctrl+W, Cmd+Backspace, Ctrl+U, Ctrl+K) in --ax-screen-reader mode.",
+          "tag": "v2.1.218"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /context reporting stale pre-compact token usage after compacting from the message picker.",
+          "tag": "v2.1.218"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved sandbox command restrictions for IDE interactions.",
+          "tag": "v2.1.218"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Changed /code-review to run as a background subagent, so review work no longer fills your conversation and keeps stacked slash commands as its review target.",
+          "tag": "v2.1.218"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed multi-line paste collapsing into one line with j in place of newlines in terminals that encode pasted newlines as Ctrl+J.",
+          "tag": "v2.1.218"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Windows paths with \\u-prefixed segments (like C:\\Users\\unicorn) being corrupted into CJK characters in tool inputs.",
+          "tag": "v2.1.218"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Apps can now access session metadata to bash tools.",
+          "sha": "bb3d7d399c06e5fe284f34eb66b15b037ab18649"
+        },
+        {
+          "kind": "Improved",
+          "text": "Write tui debug/crash logs into the configured pi agent dir.",
+          "sha": "fe42ba5b386a655b20a95205ff7c162126ac1f45"
+        },
+        {
+          "kind": "New",
+          "text": "Derive generated model types from JSON.",
+          "sha": "5dc40fee330023200e35938fdced2ae0735b5310"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds kimi Code subscription OAuth login.",
+          "sha": "a5afc3f171e422e08a2ccc342827719f9952f38a"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 30,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed right-click context menus failing to appear at pixel-snapped scroll positions.",
+          "sha": "547a6cd599a1649cb78d32447185a993f97a6c85"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed git file context menu focus issue.",
+          "sha": "948486f8494fefe194561b41a4c02a678bf04c4c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed musl linking failure in bundle-linux by setting CC for musl target.",
+          "sha": "9aa48e46e92b656cd19667a17b937c10e37d559c"
+        },
+        {
+          "kind": "New",
+          "text": "Added wrapper type for language servers in settings.",
+          "sha": "c4c55bade4fda1038f3e46bc54c80932ee6f8022"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 199,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Give non-default profiles their own gateway log file.",
+          "sha": "f5562748decc3a125bee597ba3816e95cce97fa1"
+        },
+        {
+          "kind": "New",
+          "text": "Inspect chat images in an accessible lightbox.",
+          "sha": "0226ad50fac70e3dd428ad3f674a12af539f92b0"
+        }
+      ]
+    }
+  ]
+}

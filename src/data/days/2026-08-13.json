@@ -1,0 +1,183 @@
+{
+  "date": "2026-08-13",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Nest mobile task settings in bottom sheets.",
+          "sha": "85389b9883a2c7b31022573563b59981d697c3b4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Showed a real settings cog in the Android sidebar header.",
+          "sha": "bad1143b02f7b585d1fe1335b3d9a97983ce8d8b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept diff file lists scrollable past expanded files.",
+          "sha": "6bc6cb6be4ebecd5bd7a3b7b88f07cb61815ded5"
+        },
+        {
+          "kind": "New",
+          "text": "Added bil0000 to VOUCHED contributors list.",
+          "sha": "9513e62e240bdf1da285e4f3304bc52787125671"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 64,
+      "releases": [
+        "v1.18.18"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed xhigh reasoning effort for xai models.",
+          "tag": "v1.18.18"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Selected the Kimi system prompt correctly for official Moonshot and Kimi providers.",
+          "tag": "v1.18.18"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Unify v2 server and session lifecycle.",
+          "sha": "154f298fe9a6e41a09229ab3a1dd10e0856e73e4"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 63,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Apps can now access model upgrade retirement times.",
+          "sha": "5cc65ecb9831917397b9728b708880132d0d58ce"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented unread events from blocking in-process requests.",
+          "sha": "6fc6b9d6d2580d62622fc9884b5f5707f6505a5e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Tag current time reminders in model context.",
+          "sha": "3ba52d6075bb69795d008d427139c28fdebdb436"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves approval policies for auto-reviewed models.",
+          "sha": "1992f8c0183c6990c82649ef974913cb15a6eef5"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.232",
+        "v2.1.231"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added /config rows for \"Dialog expiry\" and \"Messages from your other sessions\" (cross-session inbound accept/hold/refuse).",
+          "tag": "v2.1.232"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed nested git repositories inheriting trust from a parent directory.",
+          "tag": "v2.1.232"
+        },
+        {
+          "kind": "Improved",
+          "text": "Type @ in the prompt to mention another Claude session by name.",
+          "tag": "v2.1.232"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Remote Control sessions appearing unreachable to newly attached clients while idle.",
+          "tag": "v2.1.232"
+        },
+        {
+          "kind": "Improved",
+          "text": "SendMessage now delivers to a bare name that exactly matches one live session, instead of asking to confirm with a ref first.",
+          "tag": "v2.1.232"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Remote Control bridge sessions not restoring conversation history when the session worker restarts.",
+          "tag": "v2.1.232"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed MCP OAuth sign-in failing with a redirect URI mismatch for servers that use a pre-registered OAuth client.",
+          "tag": "v2.1.231"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi now uses pi user agent for Kimi Coding requests.",
+          "sha": "9d2ec7ffabe927bfad2214c1cee25b6632a78dcf"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Made file scanner less eager in non-git-tracked directory trees.",
+          "sha": "18be72fd68510984fe6f67d0d21de4e38a836747"
+        },
+        {
+          "kind": "Improved",
+          "text": "Made terminal hyperlinks display correctly with changing content.",
+          "sha": "b41505358fd9e80c746855c2533940643f2138ea"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 328,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "One channel picker and one model picker across the Control UI.",
+          "sha": "edcf197483810e6eab2618a6bb7b83d13d4c0a7e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept remote input out of chat composer.",
+          "sha": "9f263b2b190fc8eecba5297a1e6b67343ae9e096"
+        },
+        {
+          "kind": "New",
+          "text": "Opened bare pair command without a chat turn.",
+          "sha": "e647794c206ef0aa1b8d077e97d96aefff767420"
+        },
+        {
+          "kind": "New",
+          "text": "View your machine's screen from the iOS and Android apps.",
+          "sha": "2a8b322ebf52d6d32dbf1170fc4344fee158a474"
+        },
+        {
+          "kind": "New",
+          "text": "Added fullscreen mode to Desktop preview.",
+          "sha": "9ee74069b0249d9ce8e9c07ba7969971a057ae47"
+        }
+      ]
+    }
+  ]
+}

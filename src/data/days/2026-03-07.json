@@ -1,0 +1,256 @@
+{
+  "date": "2026-03-07",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 13,
+      "releases": [
+        "v0.0.4",
+        "v0.0.3",
+        "v0.0.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed crash when rendering code blocks with unsupported languages.",
+          "tag": "v0.0.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed bun run dev:desktop from not terminating properly on SIGINT/SIGTERM/SIGHUP.",
+          "tag": "v0.0.4"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v0.0.3"
+        },
+        {
+          "kind": "New",
+          "text": "Added production favicon assets and update marketing page icon links.",
+          "tag": "v0.0.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Soften chat composer focus border in ChatView.",
+          "tag": "v0.0.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Enforce minimum Codex CLI version (≥0.37.0) before starting sessions.",
+          "sha": "c97c6b7836ce888b24a157de8eb4aea761028979"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 36,
+      "releases": [
+        "v1.2.21"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "New session uses agent model/variant.",
+          "tag": "v1.2.21"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed PTY session handle leak.",
+          "tag": "v1.2.21"
+        },
+        {
+          "kind": "Improved",
+          "text": "Preserved original line endings in edit tool.",
+          "tag": "v1.2.21"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Git path resolution for modified files across Git Bash, MSYS2, and Cygwin on Windows.",
+          "tag": "v1.2.21"
+        },
+        {
+          "kind": "New",
+          "text": "Added project git init API.",
+          "tag": "v1.2.21"
+        },
+        {
+          "kind": "Improved",
+          "text": "Guard session-header current() against undefined when options is empty.",
+          "tag": "v1.2.21"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Point GitHub PR search tool at current repository.",
+          "sha": "28bb16ca2a374439973d4f3f4b71d72f7fdae9cd"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Respected reject policy by approval source for skill scripts.",
+          "sha": "b0ce16c47a892a17e9c165aa7333984b3c2995d3"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports managed network allowlist controls.",
+          "sha": "25fa9741660dfc95fffb23b67e52af4f56e30187"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex avoids invoking git before project trust is established.",
+          "sha": "5deaf9409b3c4d39115d88dbe1aa6c2f9c22868e"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.71"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added cron scheduling tools for recurring prompts within a session.",
+          "tag": "v2.1.71"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed forked conversations (/fork) sharing the same plan file.",
+          "tag": "v2.1.71"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved startup time by deferring native image processor loading to first use.",
+          "tag": "v2.1.71"
+        },
+        {
+          "kind": "New",
+          "text": "Added /loop command to run a prompt or slash command on a recurring interval.",
+          "tag": "v2.1.71"
+        },
+        {
+          "kind": "New",
+          "text": "Added voice:pushToTalk keybinding to make the voice activation key rebindable in keybindings.json (default: space).",
+          "tag": "v2.1.71"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed false-positive permission prompts for compound bash commands containing heredoc commit messages.",
+          "tag": "v2.1.71"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 27,
+      "releases": [
+        "v0.57.1",
+        "v0.57.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Tree branch folding and segment-jump navigation in /tree, with Ctrl+←/Ctrl+→ and Alt+←/Alt+→ shortcuts while ←/→ and Page Up/Page Down remain available for paging.",
+          "tag": "v0.57.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed tmux startup guidance and keyboard setup warnings for modified key handling.",
+          "tag": "v0.57.1"
+        },
+        {
+          "kind": "New",
+          "text": "Digit keybindings (0-9) in the TUI keybinding system, including modified combos like ctrl+1.",
+          "tag": "v0.57.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added digit keys (0-9) to the keybinding system.",
+          "tag": "v0.57.1"
+        },
+        {
+          "kind": "Breaking",
+          "text": "RPC now requires strict LF delimited JSON, so clients must not split records on other Unicode separators.",
+          "tag": "v0.57.0"
+        },
+        {
+          "kind": "New",
+          "text": "RPC mode now uses strict LF-only JSONL framing for robust payload handling.",
+          "tag": "v0.57.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Overlay compositing in extension UIs now uses focus order so focused overlays render on top while preserving stack semantics for show/hide behavior.",
+          "tag": "v0.57.0"
+        },
+        {
+          "kind": "New",
+          "text": "Extension UIs can use non-capturing overlays with explicit focus control via OverlayOptions.nonCapturing and OverlayHandle.focus() / unfocus() / isFocused().",
+          "tag": "v0.57.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now uses shell for external editor on windows.",
+          "sha": "ad11058e37de54c166d562f13053484ac26ce32c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Autocomplete highlight follows first prefix match as user types.",
+          "sha": "e3decbcdd6ab265405cb203401400e7417380795"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed mouse cursor hiding when clicking git entry in project diff.",
+          "sha": "ba8f4d839af31b5d1cadc43f9a802915c4e4126d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed retain cycle in on app quit.",
+          "sha": "5c481c686a7eb542047ed231c1b95c15bdc95b8b"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 277,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Prevented replay after ack crash windows.",
+          "sha": "708187f28c3babfcc80a2fb598668207716535bb"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for minimax-portal coding plan vlm routing for image tool.",
+          "sha": "dab0e97c222c4dc3faebfd3f7fef219ea965041a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Exposed safeguard preserve and quality settings.",
+          "sha": "4c0b873a4dd215072dfe44d75030f512f79904a1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Require admin for chat config writes.",
+          "sha": "5f8f58ae25e2a78f31b06edcf26532d634ca554e"
+        },
+        {
+          "kind": "New",
+          "text": "Added HEIC media regression and doc fix.",
+          "sha": "6017b738b1ab87cee16192e99cb597e2fc095da0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "date": "2026-11-08",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The app menu now places About, Check for Updates, and Settings in the expected order.",
+          "sha": "686f738370d04b8babd3f76610b7851b3e61a788"
+        },
+        {
+          "kind": "Improved",
+          "text": "Split diff view now shows added or deleted files in a single column.",
+          "sha": "3e0cf8fe58d592cdda1ec5533461192edcfcdb47"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 42,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Html tools take a file path, so agents stop retyping pages.",
+          "sha": "d6c2b09c52e96a71e22124a734190cc0d14ca25f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex tool calls no longer wait on reasoning summaries.",
+          "sha": "af65a55dc77f7a2adaae28a9a80032a2f4d61da1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Boring sidebar threads drag onto the composer again.",
+          "sha": "3fa57b92a238cdd8e079af925b673b2f99618b98"
+        },
+        {
+          "kind": "Fixed",
+          "text": "File chip tooltips show the whole path.",
+          "sha": "78756043c21003262e184b3c166e93505320ac32"
+        },
+        {
+          "kind": "New",
+          "text": "Moved a scheduled task to another thread.",
+          "sha": "8e6a7323050ea8d2891f745f7e624e84f9fd8d9a"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 33,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Shows an error when opening a path in the default app fails.",
+          "sha": "088682cb1e83af3e251dcc07f31194ab92c3153d"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Apps can now access agent tree IDs and environment removal.",
+          "sha": "c9b4267c370a755da12ec1c8648c2451163212b7"
+        },
+        {
+          "kind": "New",
+          "text": "Codex allows model overrides for incremental Code Mode tool messages.",
+          "sha": "c3936b4b8a66b590b1ee4edd2276314899c87e8a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles MCP startup tracking when attaching to shared app servers correctly.",
+          "sha": "ee51bb132e8e530869e5cf352b1597b99bedb7d4"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pi now shows image thumbnails in collapsed activity steps.",
+          "sha": "f064465d10d6a8e5c19f687bba1b5b5499b51680"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now shows message and step times in the transcript.",
+          "sha": "05cd1b8a48c3128244f86f62181cf1d0aa00151c"
+        },
+        {
+          "kind": "New",
+          "text": "Loopback alone is no longer the owner.",
+          "sha": "7d073328e44337d3292a7db9b0f0308f679c5e97"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now shows p2 activity in a right-hand panel.",
+          "sha": "9a3bd02d9d719b946552ea428a96c14485c6c988"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Table previews support range selection, jumping to edges and navigating by page.",
+          "sha": "d2a4fb6ded7c470be25d1541281da3882495b65b"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 334,
+      "releases": [
+        "v2026.11.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Model routing and providers — Respected disabled reasoning, tier-suffixed settings, aliases, catalog readiness, quota reset periods, and provider request context.",
+          "tag": "v2026.11.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Optional diagnostic content capture now bounds attribute and candidate payload sizes and omits oversized image data.",
+          "tag": "v2026.11.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Memory and embeddings — Bound assembled recall context, accept the memory-search limit alias, and forward the Azure OpenAI embedding API version correctly.",
+          "tag": "v2026.11.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Scheduled account continuity — Preserved account selection and delivery continuity for required scheduling repairs.",
+          "tag": "v2026.11.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reduced memory held by live search catalogs.",
+          "sha": "c1dbd2b6eebc59ed6db9d9756df1d0555d5407f9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Gateway-method turns compact large-window sessions at the 200k default.",
+          "sha": "3d6914aaad58c3f02ad23c6e4677801a6f100f4c"
+        }
+      ]
+    }
+  ]
+}

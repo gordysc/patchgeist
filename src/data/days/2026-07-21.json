@@ -1,0 +1,249 @@
+{
+  "date": "2026-07-21",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Remote projects always show which environment they use.",
+          "sha": "c0bb2373450231e3931937d2f703e35ce906ed85"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 57,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Prevented autocomplete search flicker.",
+          "sha": "3304e7982762dcafe228ff6db67c3710c248537a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Refresh model catalog every five minutes.",
+          "sha": "023f76f6fc5fea9e1ae8442d4c0e0bbb0e92f0e5"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 69,
+      "releases": [
+        "rust-v0.145.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added experimental paginated thread history with efficient resume, search, persisted names, sub-agent support, and memories.",
+          "tag": "rust-v0.145.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved Windows execution and sandbox reliability.",
+          "tag": "rust-v0.145.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added secure, clickable inline visualization links in the terminal UI.",
+          "tag": "rust-v0.145.0"
+        },
+        {
+          "kind": "New",
+          "text": "Expanded /import to migrate Cursor and Claude Code settings, MCP servers, plugins, sessions, commands, and project-scoped memories.",
+          "tag": "rust-v0.145.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles windows terminal interface navigation key handling correctly.",
+          "sha": "bbad09a83b1fd9d7e507d688fcd266a7889d7df6"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds backend client support for Codex user settings.",
+          "sha": "98c3bbdc798a9d9b301db3a92d7118c5281d5b3e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Migrate agent identity to the shared HTTP client.",
+          "sha": "1b77da35cc5d8cd358148a5ae4f6be128850c85b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Scale skill metadata budgets with model context windows.",
+          "sha": "37eef7baccebaeb00e42a88b323054cdbfe418c5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Loaded paginated model context across rollout lineages.",
+          "sha": "5bfd74d36cb1c019f50c747ad52fd652dc6741a3"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.217"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added warnings when transcript writes are failing or when session saving is off due to an inherited environment variable, instead of losing transcripts silently.",
+          "tag": "v2.1.217"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Windows auto-update failures that could leave claude.exe missing.",
+          "tag": "v2.1.217"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved footer PR badge links to be clickable hyperlinks even when terminal support can't be detected.",
+          "tag": "v2.1.217"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed background session isolation not canonicalizing symlinked working directories.",
+          "tag": "v2.1.217"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a memory leak where truncated MCP tool outputs kept the full untruncated result in memory for the rest of the session.",
+          "tag": "v2.1.217"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.1.5"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added an --effort flag to select a model's reasoning-effort variant when launching the CLI.",
+          "tag": "1.1.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a crash when triggering Authenticate on a remote MCP server in the /mcp panel.",
+          "tag": "1.1.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added stable, user-facing model slugs that appear in the /model picker and are accepted by --model.",
+          "tag": "1.1.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the file-view and file-search tools failing with invalid-UTF-8 errors when a multi-byte character was split at a truncation boundary.",
+          "tag": "1.1.5"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 31,
+      "releases": [
+        "v0.81.1",
+        "v0.81.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Resilient compaction and branch summaries.",
+          "tag": "v0.81.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed interactive startup waiting for background model catalog refresh while computing the footer provider count.",
+          "tag": "v0.81.1"
+        },
+        {
+          "kind": "New",
+          "text": "Verifiable release source archives — GitHub releases now include deterministic, checksummed source archives with instructions for rebuilding standalone binaries.",
+          "tag": "v0.81.1"
+        },
+        {
+          "kind": "New",
+          "text": "Local llama.cpp model management — Connect to a llama.cpp router, search and download Hugging Face models, and explicitly load or unload models with live progress.",
+          "tag": "v0.81.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed persisted remote model catalogs from overriding newer bundled catalogs after an upgrade.",
+          "tag": "v0.81.0"
+        },
+        {
+          "kind": "New",
+          "text": "Full provider extensions — Extensions can register complete pi-ai providers with authentication, model refresh, filtering, and custom streaming.",
+          "tag": "v0.81.0"
+        },
+        {
+          "kind": "New",
+          "text": "Exported message and tool execution lifecycle event types from the package root.",
+          "tag": "v0.81.0"
+        },
+        {
+          "kind": "New",
+          "text": "Expanded usage accounting — Tool, compaction, and branch-summary usage is persisted and included in session totals.",
+          "tag": "v0.81.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added Qwen Token Plan and Qwen Token Plan China to built-in provider setup, default model resolution, and provider documentation.",
+          "tag": "v0.81.0"
+        },
+        {
+          "kind": "New",
+          "text": "Updated generated image models.",
+          "sha": "c23b58a6d899799beba1eb4f6a291241ad92cb17"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 34,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed overflow of placeholder text and message editor controls.",
+          "sha": "613777018f5bcc6324307c1186adb66aa2050fe4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed toggle soft wrap not working while the search bar is focused.",
+          "sha": "c5e0fb8ffdb98187be08eae9956852df9ffe4da3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed toggling diagnostics off not allowing to toggle them back.",
+          "sha": "0129767b65ce31751079d023d1fdf097ff1138a7"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 277,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Chat rewind/fork actions and branch switcher with branch-safe outbox.",
+          "sha": "b36342ee6fae06bd43197ced62231e74e3fd2048"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Clarify oversized config mutation file errors.",
+          "sha": "f0793b7e60103d408e6e9bd1a6034a03168f6cd7"
+        },
+        {
+          "kind": "New",
+          "text": "Give logged-in users their own chat bubble color.",
+          "sha": "b521a85d85f6290f49d747848f818c14e3230be5"
+        }
+      ]
+    }
+  ]
+}

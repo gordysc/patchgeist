@@ -1,0 +1,149 @@
+{
+  "date": "2026-10-17",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 391,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The open thread's chat chrome no longer re-renders on every streaming tick.",
+          "sha": "4b1024dafe4766ea7c59546936c21ce0fab8acb3"
+        },
+        {
+          "kind": "Improved",
+          "text": "A provider status push no longer re-renders every provider card and model row.",
+          "sha": "db5919d87daffd2d2db16e72602a586feb002adb"
+        },
+        {
+          "kind": "Improved",
+          "text": "Opening an image preview no longer re-renders the chat view.",
+          "sha": "2fae0f9841448e6edb93d0ebe4cbaf2d546bb38c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Toggling a client setting no longer re-renders every settings row.",
+          "sha": "da0792efb1974df29b0949abb0b7e6479210a9c1"
+        },
+        {
+          "kind": "New",
+          "text": "Step reasoning effort from the keyboard.",
+          "sha": "2993dfc069115ed590d00741dd58013889387793"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 36,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Made the mobile menu and copy buttons keyboard accessible.",
+          "sha": "a4163798cd19fb252f22ed95c56227195a23744e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Link header GitHub item to the repository root.",
+          "sha": "07e7254280550ea35f9e52f2abe1261d322a1043"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports typed content in contextual prompt fragments.",
+          "sha": "ce0323f2f2d3b25e82806cd555237da3db4e1897"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves model catalog caches across header credential rotation.",
+          "sha": "ffd3429d754991183433b4d41b67551e5656ba27"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.4.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Links in agent replies now open the full address even when it contains a semicolon.",
+          "tag": "1.4.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed an MCP server continuing to show as Ready in /mcp after its process exited unexpectedly.",
+          "tag": "1.4.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /title and /remote-control rejecting on and off when typed with uppercase letters.",
+          "tag": "1.4.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed large structured tool outputs (such as JSON results from MCP tools) bypassing the per-step token limit while still being counted as truncated.",
+          "tag": "1.4.1"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Moved Durable’s SQLite drivers into Chord.",
+          "sha": "c268154ca1171c2f9eefe75d3d7372a68aada2d5"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added hot reloading with Subsecond.",
+          "sha": "670a779a5ed9e7161c97aa4f998d395c207d5631"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 929,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Searched the web with the standalone Search API.",
+          "sha": "51aa1b76d5d3dde7b4972e09f28f6495b081a7d6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Mount model picker choices on first open.",
+          "sha": "10991181a07a316294214a16a2cbf40a1e587c98"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Shared agent preparation for usage and voice writers.",
+          "sha": "31ff09df04d659509206c24705a80f5e00ab72dd"
+        },
+        {
+          "kind": "New",
+          "text": "Attribute session list and chat history response bytes.",
+          "sha": "9c2b2ad89ddd542f0edfe395d0981395a33d42e0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skipped no-op async-context frames and redundant Tool Search hashing.",
+          "sha": "5563f0d9cbe1701d62afa42e64874f55a60c2488"
+        }
+      ]
+    }
+  ]
+}

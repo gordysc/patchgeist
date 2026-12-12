@@ -1,0 +1,234 @@
+{
+  "date": "2026-05-18",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 62,
+      "releases": [
+        "v1.15.5"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added --replay and --replay-limit to show recent history when resuming interactive runs.",
+          "tag": "v1.15.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed plugin tools using ask so tool calls complete correctly.",
+          "tag": "v1.15.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Preview the native OpenAI runtime path behind an experimental flag.",
+          "tag": "v1.15.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Sorted the v2 session list by most recently updated.",
+          "tag": "v1.15.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept file references scoped to the current workspace.",
+          "tag": "v1.15.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added notification permission for renderer.",
+          "sha": "418c0ea04aece3a341c90be1a87f823380aaf994"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hid prompt placeholder for whitespace input.",
+          "sha": "6849059b007c75480d0d76231608a4be3b3c40d6"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 40,
+      "releases": [
+        "rust-v0.131.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Removed obsolete tool paths, feature flags, configuration gates and legacy hooks.",
+          "tag": "rust-v0.131.0"
+        },
+        {
+          "kind": "New",
+          "text": "@ mentions now search files, directories, plugins, and skills in one picker, backed by app-server plugin metadata.",
+          "tag": "rust-v0.131.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed several TUI interaction and rendering issues.",
+          "tag": "rust-v0.131.0"
+        },
+        {
+          "kind": "New",
+          "text": "Plugin workflows gained marketplace CLI commands, version-aware sharing, share checkout, clearer shared-workspace buckets, and default-enabled plugin hooks.",
+          "tag": "rust-v0.131.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added codex doctor for support-ready diagnostics across runtime, auth, terminal, network, config, and local state.",
+          "tag": "rust-v0.131.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Included plugin id in plugin MCP tool metadata.",
+          "sha": "a66e0e9c4b2978121ed1cd4242f7f62dd027423f"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 31,
+      "releases": [
+        "v0.75.3",
+        "v0.75.2",
+        "v0.75.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed undici 8 HTTP/2 destroyed-session races crashing the Node CLI by preserving the previous HTTP/1.1-only fetch dispatcher behavior.",
+          "tag": "v0.75.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Windows external editor handoff so vim/nvim can receive input after opening from the TUI.",
+          "tag": "v0.75.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Windows npm-family command execution to use cross-spawn instead of parsing .cmd shim internals.",
+          "tag": "v0.75.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Bun-compiled release binaries failing to start when Bun's built-in undici shim lacks npm undici's install export.",
+          "tag": "v0.75.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed config selectors to scale their visible row count to terminal height.",
+          "tag": "v0.75.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed npm-family package commands on Windows to avoid shell argument splitting when install prefixes contain spaces.",
+          "tag": "v0.75.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed JSON parse failures for compressed fetch responses under Node 26.0 by installing undici fetch globals alongside pi's global dispatcher.",
+          "tag": "v0.75.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now uses cross-spawn for Windows shims.",
+          "sha": "64150668b882f50bf2dc73557e154847f1f9d11f"
+        },
+        {
+          "kind": "New",
+          "text": "Improved terminal theme detection.",
+          "sha": "f10cf57e96addf6ba8e2ed3e859e68a911923756"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated the default system prompt to also use xml boundaries instead of using ## so that agents are less likely to ingest a prompt with unclear boundaries.",
+          "sha": "7577d3b8d52b24879b6dc95d93c9e6876fc3c1fa"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Scroll shared tool entries to rendered tool calls.",
+          "sha": "64248840f87662c1a1aedf3568209ffde575ab94"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added update system settings.",
+          "sha": "62c01be72eb72b4a87f13d1fcdb8217a077950e9"
+        },
+        {
+          "kind": "New",
+          "text": "Added action to toggle all diff hunks.",
+          "sha": "7a37888f7bc93146ee435ca404dc4b6923ddb71a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adds support for additional session directories.",
+          "sha": "c3951af24fff4942fdd941d814f1d8c84e25b9e3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed an issue when switching between OpenAI and Anthropic models.",
+          "sha": "1dc07b40b99be515c3133882ab387b4f21d717ba"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 286,
+      "releases": [
+        "v2026.5.18"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Mac app — Kept the Settings sidebar always visible and remove the redundant titlebar hide/show control.",
+          "tag": "v2026.5.18"
+        },
+        {
+          "kind": "Improved",
+          "text": "Realtime, voice, and mobile — Android Talk Mode moves to realtime Gateway relay voice sessions.",
+          "tag": "v2026.5.18"
+        },
+        {
+          "kind": "Improved",
+          "text": "Gateway — Overlap startup logging and plugin-service startup with channel sidecars to reduce restart ready latency while preserving /readyz sidecar gating.",
+          "tag": "v2026.5.18"
+        },
+        {
+          "kind": "Improved",
+          "text": "Plugins/admin-http-rpc — Allowed trusted admin HTTP RPC clients to start and wait for web QR login flows.",
+          "tag": "v2026.5.18"
+        },
+        {
+          "kind": "New",
+          "text": "Skills — Added a meme-maker skill for curated template search, local SVG/PNG rendering, Imgflip hosted rendering, and Know Your Meme provenance links.",
+          "tag": "v2026.5.18"
+        },
+        {
+          "kind": "Improved",
+          "text": "QA and release validation — Personal-agent packs, Codex-vs-Pi parity, runtime tool coverage, Docker/package install/update lanes, and release evidence gates were expanded.",
+          "tag": "v2026.5.18"
+        },
+        {
+          "kind": "New",
+          "text": "Added Dock menu shortcuts.",
+          "sha": "bd69510662c2e02897ff4ee562dd90610d7259b3"
+        },
+        {
+          "kind": "Improved",
+          "text": "OAuth login fixes plus OpenClaw User-Agent attribution.",
+          "sha": "5f1df99a9c23ece1c371a5818607914db5963349"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Yield event loop during fallback vector search.",
+          "sha": "d761b98adc6ff2c824b95d0b2a7a54dfa1177d18"
+        }
+      ]
+    }
+  ]
+}

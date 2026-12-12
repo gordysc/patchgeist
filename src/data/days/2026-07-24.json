@@ -1,0 +1,273 @@
+{
+  "date": "2026-07-24",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Claude Opus 5 model.",
+          "sha": "41a430a88e8dde9c428f59d54dd328aa6a66a8fd"
+        },
+        {
+          "kind": "New",
+          "text": "Collapse large git diffs by default to make chat more readable.",
+          "sha": "51672b6ecb9d927d57d0b12dd071ca0d4a34ef36"
+        },
+        {
+          "kind": "Improved",
+          "text": "Increase light-mode contrast for user message bubbles.",
+          "sha": "15e875a2d9bdda2fc08909c4b1582a363d288403"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 76,
+      "releases": [
+        "v1.18.5"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added support for the current server terminal transport.",
+          "tag": "v1.18.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved grep symlink paths in search results.",
+          "tag": "v1.18.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rendered current-server session timelines.",
+          "tag": "v1.18.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved Claude adaptive thinking handling across more response shapes.",
+          "tag": "v1.18.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved Mistral reasoning history across turns.",
+          "tag": "v1.18.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for current-server session actions, including prompts and commands.",
+          "tag": "v1.18.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored directory-scoped session status for v1 servers.",
+          "sha": "a48912cbb10f972cd9b9be8a5f3bace296df0f4f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Made prompt input agent toggle reactive.",
+          "sha": "ce7f54d5e7f1f36cc41858560fd6eb29ec96e5ce"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 35,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports agent Plugins manifests.",
+          "sha": "a28374e0dbb4119659fb68f8c73de48e01838a5e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Apps can now access workspace plugin publish capability.",
+          "sha": "32329b289d05eb6a3f8e35c267ceb25ba46716a2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Track remote plugin IDs in skill invocation analytics.",
+          "sha": "0d2a0aa76ba8cabb468501a04d050834ec2ef80d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex refreshes MCP runtimes when session auth changes.",
+          "sha": "6c729ef1c1dcfbcbe1bd9d0c2dddde24377ae899"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex avoids duplicating deferred sources in tool search.",
+          "sha": "3947f0d0c3e255bade02e241c16cb43d284c0e65"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.219"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Claude Opus 5 (claude-opus-5), now the default Opus model — 1M context, fast mode at $10/$50 per Mtok.",
+          "tag": "v2.1.219"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the /model picker showing the merged Opus row as plain \"Opus\" instead of \"Opus (1M context)\".",
+          "tag": "v2.1.219"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed the /model picker to highlight only the newest model's name.",
+          "tag": "v2.1.219"
+        },
+        {
+          "kind": "New",
+          "text": "Added structured failure categories to self-hosted runner spawn and session failures, so hook errors, runner crashes and config errors can be told apart.",
+          "tag": "v2.1.219"
+        },
+        {
+          "kind": "New",
+          "text": "Added the workflowSizeGuideline settings key so the advisory Dynamic workflow size guideline can be set from any settings file.",
+          "tag": "v2.1.219"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed copy-on-select inside GNU screen printing base64 into the terminal instead of copying the selection.",
+          "tag": "v2.1.219"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.1.6"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed switching from a custom agent back to the default agent via /agents.",
+          "tag": "1.1.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Custom Agents (Markdown Format).",
+          "tag": "1.1.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved plugin skill discovery by aggregating skills from both skills.json and the skills/ directory instead of using only one, matching user-customization behavior.",
+          "tag": "1.1.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved support for markdown-based custom agents so custom agent management and selection behave more consistently.",
+          "tag": "1.1.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the message list dropping its header when rewinding or resetting conversation steps.",
+          "tag": "1.1.6"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 15,
+      "releases": [
+        "v0.82.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Session-aware, streaming bash integrations — Bash tools receive current session/model metadata, while direct RPC bash commands stream correlated output.",
+          "tag": "v0.82.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed inherited editor scroll indicators overflowing narrow terminals.",
+          "tag": "v0.82.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed inherited generated model catalogs to expose only provider-verified reasoning effort levels from models.dev.",
+          "tag": "v0.82.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed slow Ctrl+G external-editor startup when the system temporary directory contains many entries.",
+          "tag": "v0.82.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /copy on Wayland to fall back to X11 or OSC 52 when wl-copy fails.",
+          "tag": "v0.82.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed scoped model IDs containing brackets to resolve as literal exact matches before glob matching.",
+          "tag": "v0.82.0"
+        },
+        {
+          "kind": "New",
+          "text": "Updated generated image models.",
+          "sha": "e8d97fee1a9cc583c60c77d52ecca0e755b274ec"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now supports anthropic bearer token env.",
+          "sha": "24e5cc04f413206956cfd21839a7026de673f354"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed agent terminal close behavior with keyboard shortcuts.",
+          "sha": "104ccf4bb6eace1b7b01a9929c301f362f0c67f9"
+        },
+        {
+          "kind": "New",
+          "text": "Added agent.compaction model setting for context compaction.",
+          "sha": "9a5344b9eb49d4734b00bce786d4bf0c5f70f3a0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed crash when copying and pasting using multiple cursors.",
+          "sha": "e12992cae3c0405a6e89e7b1190e95e843845c2e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed deadlock in performance profiler and reenable it.",
+          "sha": "c16d19c94dbc1c62752b736186ab8fd6f1cd25c6"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 171,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added OpenClaw browser batch CLI subcommand.",
+          "sha": "b88eeddeed1581817b715febc38b66c142d3ee09"
+        },
+        {
+          "kind": "Improved",
+          "text": "Unify sidebar footer into a full-width identity card.",
+          "sha": "1603781bb0d4032fa906caaa0f8104fa2dcd7ed9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Chat bubbles overlap after switching to the dashboard face.",
+          "sha": "70a8c2a1c99d061134c26216f88568e0e4cff560"
+        }
+      ]
+    }
+  ]
+}

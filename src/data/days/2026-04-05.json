@@ -1,0 +1,109 @@
+{
+  "date": "2026-04-05",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added WebSocket disconnect recovery and slow RPC toast UX.",
+          "sha": "f2cd53f232198f597bf492504cab5d9151a5abca"
+        },
+        {
+          "kind": "Improved",
+          "text": "Used active worktree path for workspace saves.",
+          "sha": "cf2c628bc005f3c88911a6fcb957f56e6d1ce45f"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "File reads now separate the content marker from the first line of text.",
+          "sha": "3a0e00dd7f9192730f6d0eeee37ae0a5fb023927"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed an intermittent failure in the Windows permission escalation test.",
+          "sha": "b5edeb98a0f3a7a0f43243f6ae06bc7de6cfacc0"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 9,
+      "releases": [
+        "v0.65.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed bash output truncation by line count to always persist full output to a temp file.",
+          "tag": "v0.65.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Theme file watcher now handles async fs.watch error events instead of crashing the process.",
+          "tag": "v0.65.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "RpcClient now forwards subprocess stderr to parent process in real-time.",
+          "tag": "v0.65.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed piped stdin runs with --mode json to preserve JSONL output instead of falling back to plain text.",
+          "tag": "v0.65.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed handling of sessions with no working directory.",
+          "sha": "080af6fc062f41be2d0a4862a741d54ed4bc130a"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed profile selector not repainting after cycling with Shift+Tab.",
+          "sha": "77ee72e665da02d33ca661d97fc58b1c97d81ca2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated more sidebar interactions to use the MultiWorkspace's explicit project groups.",
+          "sha": "1ebcde8164933e6a729fc5f76a23b7d2e7b7f422"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 603,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added prompt supplement integration.",
+          "sha": "c11e7a742049fce189a01c720a64f0347cf8ae79"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stopped reply speaker on voice teardown.",
+          "sha": "628fc2119257de7f8dd1b44e4a1be3970ab06eec"
+        }
+      ]
+    }
+  ]
+}

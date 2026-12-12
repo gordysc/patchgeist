@@ -1,0 +1,203 @@
+{
+  "date": "2026-08-24",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 30,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Made Windows file links clickable in chat.",
+          "sha": "a09f92171186677796ccdc28148406c7491601ce"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Thread delete no longer fails on already-removed worktrees.",
+          "sha": "e6a109b9f74552eb735968986845e500b98c3c73"
+        },
+        {
+          "kind": "New",
+          "text": "Image attachments upload before messages are sent.",
+          "sha": "e9f50c3efcb02a199042364ead292e164274e716"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Land the first thread open above the composer on Android.",
+          "sha": "f9a726e6231d76124e7210492745a40380c74df3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Opened agent file links in the file viewer.",
+          "sha": "99960383d094b850f0001d3067fa604aa3adf7d6"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 109,
+      "releases": [
+        "v1.18.22"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Kept model provider headers visible while scrolling the model picker.",
+          "tag": "v1.18.22"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Removed outdated OpenCode Go first-month discount messaging and pricing.",
+          "tag": "v1.18.22"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updated the Amazon Bedrock provider for compatibility fixes.",
+          "tag": "v1.18.22"
+        },
+        {
+          "kind": "New",
+          "text": "Added home session actions.",
+          "sha": "3f807d88361ba791370dfdf912e9d367c0a96e1d"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 51,
+      "releases": [
+        "rust-v0.149.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "rust-v0.149.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Increase the app-server model refresh interval.",
+          "sha": "4ef1d4b89bd419c976b04fefa0fd36844e898340"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reload Multi-Agent V2 children through their parent.",
+          "sha": "d21794d6ba794673f2f754cc01bdb7dabc538f8c"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds structured full approval reviews to extensions.",
+          "sha": "333beecd41281b1350688b417a2f20c66e2a743e"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 23,
+      "releases": [
+        "v0.84.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Google thinking level types were renamed to distinguish provider settings from normalized levels.",
+          "tag": "v0.84.3"
+        },
+        {
+          "kind": "New",
+          "text": "PowerShell tool — Use optional native PowerShell command execution on Windows.",
+          "tag": "v0.84.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the default Cerebras model referencing an unavailable Z.AI model.",
+          "tag": "v0.84.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed inherited Anthropic, Azure OpenAI, Google, Mistral, and OpenAI adapters to send Pi's default User-Agent unless overridden.",
+          "tag": "v0.84.3"
+        },
+        {
+          "kind": "New",
+          "text": "Added a /thinking selector and searchable default choices to the model and thinking selectors.",
+          "tag": "v0.84.3"
+        },
+        {
+          "kind": "New",
+          "text": "Model and thinking controls — Select thinking levels with /thinking, search defaults, keep selections session-scoped, and persist them explicitly with Ctrl+S.",
+          "tag": "v0.84.3"
+        },
+        {
+          "kind": "New",
+          "text": "Added explicit operations for changing session state.",
+          "sha": "852142daa0286322247b3219ba64cbf234e009ea"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 22,
+      "releases": [
+        "v1.16.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed a potential filesystem sandbox escape when running extensions.",
+          "tag": "v1.16.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed GitHub Copilot Chat authentication and API routing for GitHub Enterprise Cloud.",
+          "tag": "v1.16.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed an issue where Flatpak CLI launches would open unrelated/nonexistent files due to a bug in argument construction.",
+          "tag": "v1.16.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented crash when selecting collapsed sections.",
+          "sha": "507a1b994c883a199d536155ce59332fcb100f92"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed macOS workspace session restore when closing window via X button.",
+          "sha": "99b0ed6b55017fe110557af7408afff9a6cd9e71"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adds support for Windows Restart Manager shutdown.",
+          "sha": "7f2a2c3c3ee2f23f28772dee7661fb98d3910990"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed fold at level folding function arguments and not function body.",
+          "sha": "a170a12414771c45ccb8271f14a93553ea742115"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 276,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Searched sessions and catalogs from command palette.",
+          "sha": "798c21af7b964cd3a57c9ed3666ae6ade4a6cf02"
+        },
+        {
+          "kind": "New",
+          "text": "User-selectable accent color for the Control UI.",
+          "sha": "8e6c34fba3db56414b08e9e985c150713b80c4f5"
+        },
+        {
+          "kind": "New",
+          "text": "Loaded owner sessions before shared roster.",
+          "sha": "b0e8a985ee11ac94aa76513f4da6b5693334c409"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "date": "2026-09-23",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 44,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Capture Live Activities and agent notifications in showcase screenshots.",
+          "sha": "11e91f126405883c0194da5b1e3ad39d81c48966"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved nested scroll behavior in chat timeline.",
+          "sha": "68607c5a99147710b92228e0642f6c0a642e32a6"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 57,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Shows API error messages in toasts.",
+          "sha": "2e4abeb25dab5cacbae659387b4f632b8a84e586"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps Windows upgrades and uninstalls from fighting the running binary.",
+          "sha": "8ce629be225b551416d3009e87f02031824c5747"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps Console sign-in visible when a Zen API key is stored.",
+          "sha": "3bf8a5a8cfb4826d9c06f35898b6cb42670385cf"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 86,
+      "releases": [
+        "rust-v0.156.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Choose GPT-6 Sol or GPT-6 Luna from the model picker.",
+          "tag": "rust-v0.156.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles no-reparse directory opens on Windows 10 correctly.",
+          "sha": "5f371ba30ae4a4bf4527eb0729ab6b36e3a0c123"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports model catalog overrides for MCP resource tool specs.",
+          "sha": "b2aa42e6f10374515040a993df0d88bcb716318c"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports model-specific descriptions for agent message board tools.",
+          "sha": "f2654ea6c9a33d5e224d35e8503bca209c963608"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds extension hooks for model requests and response streams.",
+          "sha": "8de2d336b880bed7e6135fedfc2e65e722a744b3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Materialize rollout persistence for pending inter-agent messages.",
+          "sha": "b4b055cfc8fccc0040d13aa4304cf9ba61c2e27e"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.281"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Claude apps gateway support for newer Claude Desktop keys in desktop policy blocks.",
+          "tag": "v2.1.281"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed resuming a very large session sometimes restoring only its last few messages.",
+          "tag": "v2.1.281"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the time to resume long sessions that read many files.",
+          "tag": "v2.1.281"
+        },
+        {
+          "kind": "New",
+          "text": "Added an auto mode recommendation to /insights that estimates how many permission prompts auto mode could have handled in your recent sessions.",
+          "tag": "v2.1.281"
+        },
+        {
+          "kind": "New",
+          "text": "Added MCP URL-mode elicitation on 2026-07-28 protocol connections, so servers can ask Claude Code to open a browser-based flow.",
+          "tag": "v2.1.281"
+        },
+        {
+          "kind": "New",
+          "text": "Added \"attribution\": false in settings.json to hide all commit and PR attribution.",
+          "tag": "v2.1.281"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.2.9"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Vim numeric count multipliers so counts apply to operators, motions, and actions in Normal and Visual modes.",
+          "tag": "1.2.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed markdown table column alignment when a table cell contains file links that wrap across lines.",
+          "tag": "1.2.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the artifact viewer to show a Left/Right pan hint in the footer when a wide diagram overflows the window.",
+          "tag": "1.2.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the browser companion page title to read Antigravity CLI instead of Antigravity Cli.",
+          "tag": "1.2.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed headless (-p / --prompt) runs cancelling still-running background tasks about 5 seconds after the agent went idle.",
+          "tag": "1.2.9"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pi unifies image and classifier model infrastructure.",
+          "sha": "a328aa89ad6e6dc5c5628ff896769532ed3d29df"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can now access provider stream events to extensions.",
+          "sha": "002fc8385268300ca91a5fc95f935c2afbbdac02"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 24,
+      "releases": [
+        "v1.21.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added SuperGrok sign-in so SuperGrok subscribers can use Grok models in the Agent Panel.",
+          "tag": "v1.21.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the macOS traffic light animation when exiting fullscreen.",
+          "tag": "v1.21.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added Cut, Copy, and Paste context menu actions to the commit message editor.",
+          "tag": "v1.21.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added the agent: rename selected thread action for renaming the active Terminal Thread from the Agent Panel.",
+          "tag": "v1.21.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added a prompt to install the Emmet extension when opening files in Emmet-supported languages.",
+          "tag": "v1.21.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for DeepSeek Flash 4.1.",
+          "tag": "v1.21.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added macOS lookup support for Markdown preview.",
+          "sha": "5299a14401fdcf82a11d2af8117af1d77ef68441"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved visibility of keyboard selection for the agent conversation in WorkspaceSidebar.",
+          "sha": "a39324bf99fff457ee605c37509603eb55b0faed"
+        },
+        {
+          "kind": "New",
+          "text": "Added ACP session notice support.",
+          "sha": "a3ccafef66af0cba780cdc39b160b7d306de400f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Helix buffer picker opening in wrong pane.",
+          "sha": "573b5d66bb0351e08061e0ac8a8228e58d6120cb"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 510,
+      "releases": [
+        "v2026.9.6"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Skills on Windows — Kept workspace watchers working after their root directory is recreated.",
+          "tag": "v2026.9.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Usage — Restored a complete 30-day history view with creator breakdowns, date selection, and totals that include sessions beyond the visible list.",
+          "tag": "v2026.9.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "GitHub reader — Opened public issues, pull requests, commits, comments, and diffs beside chat.",
+          "tag": "v2026.9.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Remote workspaces — Used Agent documents, attachments, Memory files, and Skills on paired-node workspaces while preserving file-access and install policy.",
+          "tag": "v2026.9.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Local decisions — Supported ONNX-backed local decision models with provider setup guides.",
+          "tag": "v2026.9.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Restart recovery — Recover stranded conversations, preserve active work during Node restarts, and keep sibling completion replay attached to its original requester input.",
+          "tag": "v2026.9.6"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled native live web search.",
+          "sha": "051c8871bc2bb5e3be498b94516e1206b3cf5181"
+        },
+        {
+          "kind": "Improved",
+          "text": "Selected prepared session rows once per read.",
+          "sha": "f6a3ed707c252fb50af9e1375d3d0dacd1d65515"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved original filenames in chat attachment downloads.",
+          "sha": "ec5cf0c7e3583a94063115b8964889b965418bab"
+        },
+        {
+          "kind": "New",
+          "text": "Edit personal instructions on multi-user gateways.",
+          "sha": "bdd47f252a33146c8c4dd055a9ce1c6d7e0c31df"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reused message text encodings during fanout.",
+          "sha": "90cb6a4bffc2ad3ac7a08fc0af9c086322c977d0"
+        }
+      ]
+    }
+  ]
+}

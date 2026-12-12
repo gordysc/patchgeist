@@ -1,0 +1,327 @@
+{
+  "date": "2026-01-13",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 74,
+      "releases": [
+        "v1.1.18",
+        "v1.1.17",
+        "v1.1.16"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added fullscreen view to permission prompt.",
+          "tag": "v1.1.18"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Corrected desktop health check endpoint URL to /global/health.",
+          "tag": "v1.1.18"
+        },
+        {
+          "kind": "New",
+          "text": "Added provider icons to desktop application.",
+          "tag": "v1.1.18"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented question tool keybindings when dialog is open.",
+          "tag": "v1.1.17"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed the symlinkBinary function call that replaces the wrapper script.",
+          "tag": "v1.1.17"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Homebrew auto-upgrade functionality.",
+          "tag": "v1.1.17"
+        },
+        {
+          "kind": "New",
+          "text": "Added nova-2 to region prefix models.",
+          "tag": "v1.1.16"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed max completion tokens error for Cloudflare provider.",
+          "tag": "v1.1.16"
+        },
+        {
+          "kind": "Improved",
+          "text": "Respected agent task permission for nested sub-agents.",
+          "tag": "v1.1.16"
+        },
+        {
+          "kind": "New",
+          "text": "Added missing args to Windows Tauri CLI spawn.",
+          "tag": "v1.1.16"
+        },
+        {
+          "kind": "Improved",
+          "text": "Handled write errors when updating schema in OpenCode config.",
+          "tag": "v1.1.16"
+        },
+        {
+          "kind": "Improved",
+          "text": "Made environment file reads ask user for permission instead of blocking.",
+          "tag": "v1.1.16"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updated User-Agent string to latest Chrome version in webfetch.",
+          "sha": "774c24e76ed96769b304d3ce5acb8440fcf7f3c9"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 29,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Updated heuristic for tool call summary to detect file modifications.",
+          "sha": "3c8fb90bf0ee58ce4267b35301660817cd029c2a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prompt for unsafe commands on Windows.",
+          "sha": "ddae70bd62614bb28579d693c8f6ba2d7d1d4628"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now shows in-flight coalesced tool calls in transcript overlay.",
+          "sha": "12779c7c07f36578d25ef793fbb814a1b26c77f9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Drop session span at end of the session.",
+          "sha": "51d75bb80a91f79964199967c5e83c2f64c2ed25"
+        },
+        {
+          "kind": "Improved",
+          "text": "Handled image paste from empty paste events.",
+          "sha": "18b737910c7bbc2364a466ba329257cbb37d4cc7"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.6"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added search functionality to /config command for quickly filtering settings.",
+          "tag": "v2.1.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed rate limit options menu incorrectly auto-opening when resuming a previous session.",
+          "tag": "v2.1.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed terminal title to \"Claude Code\" on startup for better window identification.",
+          "tag": "v2.1.6"
+        },
+        {
+          "kind": "New",
+          "text": "Added an error display when the editor fails during Ctrl+G.",
+          "tag": "v2.1.6"
+        },
+        {
+          "kind": "New",
+          "text": "Added Updates section to /doctor showing auto-update channel and available npm versions (stable/latest).",
+          "tag": "v2.1.6"
+        },
+        {
+          "kind": "New",
+          "text": "Added automatic discovery of skills from nested .claude/skills directories when working with files in subdirectories.",
+          "tag": "v2.1.6"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 72,
+      "releases": [
+        "v0.45.7",
+        "v0.45.6",
+        "v0.45.5",
+        "v0.45.4",
+        "v0.45.3",
+        "v0.45.2",
+        "v0.45.1",
+        "v0.45.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Exported highlightCode and getLanguageFromPath for extensions.",
+          "tag": "v0.45.7"
+        },
+        {
+          "kind": "New",
+          "text": "Ctx.ui.custom() now accepts overlayOptions for overlay positioning and sizing (anchor, margins, offsets, percentages, absolute positioning).",
+          "tag": "v0.45.6"
+        },
+        {
+          "kind": "New",
+          "text": "Ctx.ui.custom() now accepts onHandle callback to receive the OverlayHandle for controlling overlay visibility.",
+          "tag": "v0.45.6"
+        },
+        {
+          "kind": "New",
+          "text": "Extension example: doom-overlay/ - DOOM game running as an overlay at 35 FPS (auto-downloads WAD on first run).",
+          "tag": "v0.45.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The changelog appears on upgrades and stays hidden on fresh installations.",
+          "tag": "v0.45.5"
+        },
+        {
+          "kind": "New",
+          "text": "Extension example: summarize.ts for summarizing conversations using custom UI and an external model.",
+          "tag": "v0.45.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed API key resolution after model switches by using provider argument.",
+          "tag": "v0.45.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Replaced sharp with wasm-vips for image processing (resize, PNG conversion).",
+          "tag": "v0.45.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Light theme colors adjusted for WCAG AA compliance (4.5:1 contrast ratio against white backgrounds).",
+          "tag": "v0.45.4"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v0.45.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Extensions now load correctly in compiled Bun binary by using jiti for module resolution with proper alias handling.",
+          "tag": "v0.45.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "/share now outputs buildwithpi.ai session preview URLs instead of shittycodingagent.ai.",
+          "tag": "v0.45.1"
+        },
+        {
+          "kind": "New",
+          "text": "Amazon Bedrock provider support (experimental, tested with Anthropic Claude models only).",
+          "tag": "v0.45.0"
+        },
+        {
+          "kind": "New",
+          "text": "/scoped-models: Alt+Up/Down to reorder enabled models.",
+          "tag": "v0.45.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi applies message transforms for bedrock tool calls.",
+          "sha": "b74535dc8536e637d14fbf45b940e7f9c4327306"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds questionnaire tool for multi-question input.",
+          "sha": "a7a863c7923d4cb687e28320306ce645085fcb46"
+        },
+        {
+          "kind": "New",
+          "text": "Emit session header in json print mode.",
+          "sha": "fe0cf49e3faa6b9ffc342e88aba7b7583799b22f"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 30,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed crash when pasting after copy and trim in visual line mode.",
+          "sha": "0ecefe031ee8a5bd43d6d9a3e94e110cd1febf64"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Failed to load environment variables error message after self-update on Linux.",
+          "sha": "271bcf65ef8759591006e5127ca2da9d16a925fd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed terminal opening in / when no project is open.",
+          "sha": "d76258da9a48d8e92e803c4ccae1b91dda270e95"
+        },
+        {
+          "kind": "New",
+          "text": "Added remote timeout debugging commands.",
+          "sha": "4e368d485c267b3f26e3a7410b77e086fa16157e"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 206,
+      "releases": [
+        "v2026.1.12-2",
+        "v2026.1.12"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The npm package includes the missing memory module again.",
+          "tag": "v2026.1.12-2"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Chat providers are now called channels in commands and settings. Older configuration keys migrate automatically.",
+          "tag": "v2026.1.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Messaging — Enforced context isolation for message tool sends.",
+          "tag": "v2026.1.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Plugins — Restored full voice-call plugin parity (Telnyx/Twilio, streaming, inbound policies, tools/CLI).",
+          "tag": "v2026.1.12"
+        },
+        {
+          "kind": "New",
+          "text": "Memory — Added vector search for agent memories (Markdown-only) with SQLite index, chunking, lazy sync + file watch, and per-agent enablement/fallback.",
+          "tag": "v2026.1.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agents — Strengthen memory recall guidance.",
+          "tag": "v2026.1.12"
+        },
+        {
+          "kind": "New",
+          "text": "Agents — Added compaction mode config with optional safeguard summarization and per-agent model fallbacks.",
+          "tag": "v2026.1.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Preserved chat scroll when scrolled up.",
+          "sha": "7ce902b0967f6ef507ebcf43cf8eedead3ab93e7"
+        }
+      ]
+    }
+  ]
+}

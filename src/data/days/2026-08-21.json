@@ -1,0 +1,208 @@
+{
+  "date": "2026-08-21",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Users can now choose external project icons.",
+          "sha": "44e4a7071d84c95f4d273cc3c6c9682166502745"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated user count in AGENTS.md.",
+          "sha": "45a2c4b2a680ab1056b64a3be52c1848eec36084"
+        },
+        {
+          "kind": "New",
+          "text": "Double-click chat header title to rename thread.",
+          "sha": "837f6b871a88db0986c98a5a5ebc6bd80b4f2546"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Launcher shortcuts no longer hijack the empty composer.",
+          "sha": "b381fdb12cb7cb241e2b8aca84941375f3fb43f4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Showed the full path in file link tooltips.",
+          "sha": "6d3bf01b4f021eb3fbd2feaf07fcacaa4f55881d"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 118,
+      "releases": [
+        "v1.18.21",
+        "v1.18.20"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Continue responses when a model reports an unknown finish reason instead of stopping early.",
+          "tag": "v1.18.21"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept file search results visible while the next search is loading.",
+          "tag": "v1.18.21"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Register the archive session command in both desktop layouts.",
+          "tag": "v1.18.21"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Surfaced resumable subagent failures instead of returning an empty result.",
+          "tag": "v1.18.20"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Answer permission requests triggered by subagents during opencode run.",
+          "tag": "v1.18.20"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Retried xAI capacity and temporary unavailability stream errors.",
+          "tag": "v1.18.20"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved model label during location boot.",
+          "sha": "1864bc41617c3cc158c51203746b81f2e31f58de"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved timeline bottom after session switch.",
+          "sha": "9a89851ceaf95a9fbe1b0d05c99ad36d5c254e59"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 57,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles elevated Windows sandbox setup activation correctly.",
+          "sha": "41ab01a2eaff4d4c0fc88d56a0027d1244c33e82"
+        },
+        {
+          "kind": "Improved",
+          "text": "Apps can now access browser and computer-use requirements through app-server.",
+          "sha": "0f1a30b5c245913e953e761d27ef0a9e177df565"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds browser and computer use configuration.",
+          "sha": "95118dff65321f36af6408383a605618f2fab0be"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex runs allowlisted executor plugin stop hooks.",
+          "sha": "8b61c50ebe21a433b763847ade6ec7a103028089"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.239"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added the one-time fullscreen renderer offer on Bedrock, Vertex, Foundry and other previously excluded setups.",
+          "tag": "v2.1.239"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a raw crash dump when starting Claude Code from a directory that no longer exists.",
+          "tag": "v2.1.239"
+        },
+        {
+          "kind": "Improved",
+          "text": "Cost estimates (/cost, status line, --max-budget-usd) now include the 1.1× US-only-inference premium for data-residency workspaces.",
+          "tag": "v2.1.239"
+        },
+        {
+          "kind": "Improved",
+          "text": "The usage-limit message shown when your monthly spend limit is already used up now also says when your session or weekly limit resets.",
+          "tag": "v2.1.239"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed slash-command panels in fullscreen mode covering the latest messages.",
+          "tag": "v2.1.239"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed custom theme overrides for the effort/ultracode status badge colors being ignored.",
+          "tag": "v2.1.239"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi preserves managed state file permissions.",
+          "sha": "c49906ec77788625aacbdc53ebca6fbe65bd20f5"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 22,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Prevented auto save formatting on read only files.",
+          "sha": "907ed09c9f4476caf250e6ce4bbffb23b4622f3b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented context menu binding flicker.",
+          "sha": "4c763e1563523c503282394bef9c6c08d9e10457"
+        },
+        {
+          "kind": "Improved",
+          "text": "Restored fallback language highlighting for untagged code blocks.",
+          "sha": "a7e23df67bfcfb5440b5db2752c3ef4544a09236"
+        },
+        {
+          "kind": "New",
+          "text": "Added action to toggle diff base.",
+          "sha": "1ea16c1ab9dd6d36649e002dc60995634da04daf"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 293,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Declutter Automations across desktop and mobile.",
+          "sha": "f94f9453147f0d8109937439ae7c6403fa62fbd3"
+        },
+        {
+          "kind": "New",
+          "text": "Added brand icons for all provider auth choices.",
+          "sha": "fb95562e9614b3f7a7ca0ead1c7bcb0c93c6da84"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept chat pinned as composer grows.",
+          "sha": "a5e9b3189d0acd769868951656e5fc6ff1647ba5"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "date": "2026-05-14",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Remote repository refreshes now back off after failures.",
+          "sha": "4120e94598c7e4237ce9ecfd53d0449eeb0e0d40"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 75,
+      "releases": [
+        "v1.14.50"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added instance.directory and instance.workspace query support to the v2 model and provider calls.",
+          "tag": "v1.14.50"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Returned proper busy errors when a session is already running prompt or shell work.",
+          "tag": "v1.14.50"
+        },
+        {
+          "kind": "Improved",
+          "text": "Restored markdown rendering for session output by default.",
+          "tag": "v1.14.50"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Made small model fallback optional.",
+          "sha": "9818c9e8d04aa9ff0a0257bef9ee44ded0590673"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 32,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex adds plugin marketplace CLI commands.",
+          "sha": "74a1b46a0077b2da52df45120d57fb4c0bba319f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Block appserver startup if state db can't be opened.",
+          "sha": "53a36fc1c20ac8b6cc26afd71cc2c1989d80cd8b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Unqueue plugin list and read requests.",
+          "sha": "8c7a176b55d9949774954508e4a504298f98df82"
+        },
+        {
+          "kind": "Improved",
+          "text": "Preferred the model list fetched from the backend for SIWC users.",
+          "sha": "f13e21ef432cdb61c8c7653890b1316ac84ebea2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Ignore fsmonitor config in Git metadata reads.",
+          "sha": "6ec8c4a6ecb17bc3ab10d0c5edf75494b50cab7e"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.142"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed background sessions disappearing and daemon reconnect failing after macOS sleep/wake.",
+          "tag": "v2.1.142"
+        },
+        {
+          "kind": "Improved",
+          "text": "The /plugin details pane and claude plugin details now show LSP servers a plugin provides.",
+          "tag": "v2.1.142"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fast mode now uses Opus 4.7 by default (previously Opus 4.6).",
+          "tag": "v2.1.142"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed background agents crash-looping when the Claude-in-Chrome extension is connected without a shared tab.",
+          "tag": "v2.1.142"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /plugin browse pane showing \"0 installs\" for newly published plugins.",
+          "tag": "v2.1.142"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed claude agents deadlocking on Windows with network-drive working directories.",
+          "tag": "v2.1.142"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Ignore generic GitHub tokens for Copilot auth.",
+          "sha": "a8af0b5e99e3309c5cbc3301c276302512789ca5"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 26,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed tool paths preferring files in subdirectories named after the project root.",
+          "sha": "9fe2931297c38a39296c46188f51537351f0fb57"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed GPUI crash when using cached view with Input.",
+          "sha": "a221a86d490e6ade04ca3480c4aeb76dda190a6f"
+        },
+        {
+          "kind": "New",
+          "text": "Added setting to hide stage/restore buttons.",
+          "sha": "80b11f48399765a207afa5e2c6aa592dd9307cff"
+        },
+        {
+          "kind": "Improved",
+          "text": "Allowed to switch between changes and history tab with keyboard.",
+          "sha": "c937fc6e33a37b267283caf324256e6fbae32ac5"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 235,
+      "releases": [
+        "v2026.5.12"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "CLI/plugins — Kept bare plugin and parent-command help on the lightweight path.",
+          "tag": "v2026.5.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Gateway, browser, Slack, node pairing, sandbox, and transcript paths picked up a broad security/provenance hardening pass.",
+          "tag": "v2026.5.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Plugin installs and updates are harder to wedge, with pnpm 11 support, peer-dependency preservation, safer runtime scans, and source/git install fixes.",
+          "tag": "v2026.5.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Browser CLI — Request the existing operator.admin gateway scope explicitly for browser control commands.",
+          "tag": "v2026.5.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "UI and reply delivery improved across Control UI, WebChat, TUI, rich-only replies, session history, and streaming auto-scroll.",
+          "tag": "v2026.5.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Externalize Slack, OpenShell sandbox, and Anthropic Vertex so their runtime dependency cones install only when those plugins are installed.",
+          "tag": "v2026.5.12"
+        },
+        {
+          "kind": "New",
+          "text": "Added browser-local Control UI text size setting.",
+          "sha": "52370c59980b4c3dce7e1bde22a256d3dfd6b5a7"
+        },
+        {
+          "kind": "New",
+          "text": "Added automated message header to maintainer notifications.",
+          "sha": "1f45b37fe17cf4fa292437f3c586183ccde3e421"
+        },
+        {
+          "kind": "Improved",
+          "text": "Render provider errors in chat history.",
+          "sha": "f6c00456dc52887491115fcf332fb8d265ad4e5b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Discover slugged daily memory files alongside date-only files.",
+          "sha": "b79c41d25220fdd87d296743fd4ad9b6499cb9f5"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "date": "2026-08-10",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 25,
+      "releases": [
+        "v0.0.33"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Remembered recently used sites in the Browser panel.",
+          "tag": "v0.0.33"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reconnects no longer shift the thread list.",
+          "tag": "v0.0.33"
+        },
+        {
+          "kind": "Improved",
+          "text": "Moved project settings to contextual project routes.",
+          "tag": "v0.0.33"
+        },
+        {
+          "kind": "New",
+          "text": "Made sidebar artwork theme-aware.",
+          "tag": "v0.0.33"
+        },
+        {
+          "kind": "New",
+          "text": "Drag pinned threads into your own order.",
+          "tag": "v0.0.33"
+        },
+        {
+          "kind": "New",
+          "text": "Sidebar v2 is now the default sidebar.",
+          "tag": "v0.0.33"
+        },
+        {
+          "kind": "New",
+          "text": "Added duplicate action to the T3 Code default theme.",
+          "sha": "b91a000a17ddb4937397151a0a39a07990ad6473"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved built-in theme contrast.",
+          "sha": "0a7c662d39329eeb3cffe00d66a31f1a8241b3d7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stopped Android user bubbles with code blocks from overlapping.",
+          "sha": "d440442db6cd1c45696ba551a71ee6575cc23f37"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Account for Windows window controls in PR page header.",
+          "sha": "a7b0366cbe1e9eabc9e37eb079a38f6b6691f999"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 39,
+      "releases": [
+        "v1.18.16"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Ignore unknown top-level config fields instead of failing config parsing.",
+          "tag": "v1.18.16"
+        },
+        {
+          "kind": "Improved",
+          "text": "Opened the project menu with a right-click in Home.",
+          "tag": "v1.18.16"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fell back to listing and matching local directories when the project picker server does not support search.",
+          "tag": "v1.18.16"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps model variant across new session.",
+          "sha": "eec55fa5f843f733760f05e7cd28d1623d6808e1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored web search failure details.",
+          "sha": "5e16a5dc6689d2fd89e17eecabb3c0798cbafe28"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Route all Muse family models to the Meta system prompt.",
+          "sha": "b9f3b382fcfd82b57103b29b77572f112ce9e1e5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Derive fallback message for empty AI SDK provider errors.",
+          "sha": "16aad9e6ad6e43ac421cb911032d6162baef413b"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 39,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports MCP form input in full-access user threads.",
+          "sha": "4b0e2a0bffcc9ca4781dd38e27032591d25e8996"
+        },
+        {
+          "kind": "Improved",
+          "text": "Apps can now access plugin ownership in MCP server status.",
+          "sha": "78d3665d1569b6b0cf227a8668a837f8d6c79aab"
+        },
+        {
+          "kind": "Improved",
+          "text": "Apps can now access the session ID to shell commands.",
+          "sha": "97729885d4707a123db31ae80f5fb0eeda6b7706"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses the shared environment scrubber in git-utils.",
+          "sha": "92cbfb4d2431bdc53dc03507aea2dc5b8e932e40"
+        },
+        {
+          "kind": "Improved",
+          "text": "Ignore Unix socket proxy settings on Windows.",
+          "sha": "9742cc8ed5def37a4575263733f70a01ca22047b"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.227"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed feature flags being evaluated without the user's subscription tier when a session started with an expired login token.",
+          "tag": "v2.1.227"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved performance: fewer event-loop stalls on file-not-found suggestions and at-mention size checks.",
+          "tag": "v2.1.227"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /tui bringing back a conversation that had been rewound to before its first message.",
+          "tag": "v2.1.227"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 22,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi now handles prompt formatting for current working directory correctly.",
+          "sha": "3dd4623eee136edb2a7a470aa8d4744519a84246"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added copy path actions to the context menu.",
+          "sha": "6634c945d3af826e6466d6da3eee0782c62b5a8d"
+        },
+        {
+          "kind": "New",
+          "text": "Added per-window frame-duration and present-interval histograms.",
+          "sha": "9e236090b9a31338caf233d440f724922b58d7e1"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 329,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added generated image actions.",
+          "sha": "bad30d5a7419623500ac84fc1741db04b6b8b754"
+        },
+        {
+          "kind": "New",
+          "text": "Moved chat view toggles into a header session menu.",
+          "sha": "9d77e5c3b75bf90f8a0e08a7495307d5491b7c65"
+        }
+      ]
+    }
+  ]
+}

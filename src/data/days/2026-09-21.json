@@ -1,0 +1,225 @@
+{
+  "date": "2026-09-21",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 31,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pull request embed chip shows the state icon.",
+          "sha": "2c2fa8cd7ded97be76587ae1cfce54ee0a65f544"
+        },
+        {
+          "kind": "New",
+          "text": "Answer pull request actions on the row at once.",
+          "sha": "371b52d9dad76876f84609a4cd0f80eaa757b69c"
+        },
+        {
+          "kind": "New",
+          "text": "Undo settle, snooze and archive, with a mod+z shortcut.",
+          "sha": "5781b5240bd5d2e21c651f6b228975ac40cbd67b"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed more attachments without raising the image payload budget.",
+          "sha": "2b178231ebfa597947efb4ec31bf60e0bb9e3128"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Match thread notification icons to sidebar status.",
+          "sha": "30e3649c3281fe88b3d8d125293f1bb58132a3c2"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 41,
+      "releases": [
+        "v1.18.32"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Bedrock image attachments so they are only hoisted for Claude, Nova, and Llama 4 models.",
+          "tag": "v1.18.32"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Together AI streaming usage reporting.",
+          "tag": "v1.18.32"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Tell the model search is synchronous.",
+          "sha": "4c944a86d7dce7e05b5e660c2f9619bbff637542"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Say plainly that catalog tools and search only work inside execute.",
+          "sha": "f90beeb9b817217a51dfd901ba847577e5194fb0"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 69,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports model-catalog overrides for Code Mode tool messages.",
+          "sha": "5aa4939be4ed6ae20f843a8f1b273bf6fb8ac23f"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports caller-provided MITM CAs in the network proxy.",
+          "sha": "e4dba902abb7775b747b03f1e9056ec6cdad403a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles realtime V3 transcript reconciliation for handoffs correctly.",
+          "sha": "d1e3f9dfe3d5f6105b7e4c3958b9bf2ac6c32818"
+        },
+        {
+          "kind": "Improved",
+          "text": "Increase OpenAI file blob upload timeout from 60 seconds to 5 minutes.",
+          "sha": "171dd0d39c4b5fffc3e27c870f77c47670951f09"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex honors the configured product SKU in remote plugin requests.",
+          "sha": "3fd5160cd6c78f2051bb54359d53f09207171733"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 16,
+      "releases": [
+        "v0.87.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The inherited stop-after-turn option was replaced by finishTurn, which now handles errors and aborted responses too.",
+          "tag": "v0.87.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Session entries and extension events gained new required shapes, so exhaustive TypeScript consumers must handle them.",
+          "tag": "v0.87.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "SessionManager is now authoritative for session context, and settled handlers no longer start nested runs during dispatch.",
+          "tag": "v0.87.0"
+        },
+        {
+          "kind": "New",
+          "text": "Canonical session context and extension boundaries — Edit model context without rewriting history and add actionable lifecycle hooks.",
+          "tag": "v0.87.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed context handlers that filter or slice messages dropping the prompt and tool declarations.",
+          "tag": "v0.87.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi keeps prompt and tool state across context handlers.",
+          "sha": "aef5fc429b9895d3f3a39acb8a8c4789696d3891"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Omit empty text parts from multimodal user messages.",
+          "sha": "1b6ddca87ca041e3b02b387d5a321eb77fc39eca"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 20,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed files opened by UNC path getting no language servers.",
+          "sha": "a51d23c93d15cf04c5d5cae2ecbf5b71404b71b7"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for the \"...\" entry in terminal.path hyperlink regexes.",
+          "sha": "63b29c2edd8ddcd63bad760dcae3b91cb2161d45"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed provider-owned terminal lifecycle.",
+          "sha": "656e3aed84e0febc2107d31f5752df157d83bb63"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented multibuffer items from switching active repository.",
+          "sha": "418f89714891f9d8105a3e92e60b9a7a5084d232"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 694,
+      "releases": [
+        "v2026.7.35"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Resource and lifecycle safety — Bound catalog, history, media, stderr, API, and provider waits.",
+          "tag": "v2026.7.35"
+        },
+        {
+          "kind": "Improved",
+          "text": "Message and session integrity — Preserved queued, imported, streamed, and tool-result messages across retries, hooks, recovery, and channel lifecycle transitions.",
+          "tag": "v2026.7.35"
+        },
+        {
+          "kind": "Improved",
+          "text": "Gateway reliability — Close failed HTTP and Responses streams, bound expensive reads and history queries, and settle shutdown work before reporting completion.",
+          "tag": "v2026.7.35"
+        },
+        {
+          "kind": "Improved",
+          "text": "Channel delivery — Repair Discord, Matrix, Telegram, Slack, WhatsApp, LINE, Feishu, Zalo, and meeting-plugin edge cases that could lose, corrupt, or stall messages.",
+          "tag": "v2026.7.35"
+        },
+        {
+          "kind": "Improved",
+          "text": "Provider and media robustness — Bound provider requests and diagnostics, reject malformed payloads, and preserve valid tool schemas and response lifecycles.",
+          "tag": "v2026.7.35"
+        },
+        {
+          "kind": "New",
+          "text": "Added composer corner-shape theme token.",
+          "sha": "6404f5bde3d4abdb0f545b6cbda4b4e6913d9b53"
+        },
+        {
+          "kind": "New",
+          "text": "Personalize USER bootstrap with authenticated profiles.",
+          "sha": "d61156bb5cfa22e15d19121d6ab4c073bfeac33e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Defer voice transports until a call starts.",
+          "sha": "25cf34dd30278c1e82b592752472114599918efb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Distinguish Voice with a microphone icon.",
+          "sha": "5cdc987d2339ce645d2cf67534494108ae7e6897"
+        },
+        {
+          "kind": "New",
+          "text": "Configured providers and verify search in Settings.",
+          "sha": "f7dae76bee98e557f6c4fafb4c4f2136034c8d64"
+        }
+      ]
+    }
+  ]
+}

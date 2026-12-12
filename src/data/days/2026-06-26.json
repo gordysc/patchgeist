@@ -1,0 +1,157 @@
+{
+  "date": "2026-06-26",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Stabilized chat scroll anchoring after send.",
+          "sha": "24abab789ec68c6aba865a34e0901f8be8743595"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed native composer lag with revision-gated updates.",
+          "sha": "6245c547c2d88e26434ac7b8e08213f2d9ef8577"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 64,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Enabled auto-accept in session settings.",
+          "sha": "28a00ad6afaa3f96f561ad3aeb62f8b2aea170bb"
+        },
+        {
+          "kind": "New",
+          "text": "Added new session workspace controls.",
+          "sha": "4a8fee3b2d4d245cd761f5215dd84b50c0a44f98"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 35,
+      "releases": [
+        "rust-v0.142.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The notes for rust-v0.142.3 list no user-facing changes.",
+          "tag": "rust-v0.142.3"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports npm marketplace plugin sources.",
+          "sha": "6509f3148a248f5da6c03cdf008f2ad70526cd31"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles terminal rollout event durability correctly.",
+          "sha": "f5f812389ee49ab4c9ef1237781ea1013e733fdc"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex lets codex consult user-level code-review-* skills.",
+          "sha": "ac85409b7b137843e1ec59d9ecaa063e88c60e6c"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds process-owned code-mode session client.",
+          "sha": "ab16046c88b2ea9e9af849ab6662129c6becb151"
+        },
+        {
+          "kind": "New",
+          "text": "Codex allows CCA image generation and web search extensions.",
+          "sha": "0d4351c1b80cae3a40a2d0d64d4e87ca1d5c4afa"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.195"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed voice dictation on macOS capturing silence in long-running sessions after the default input device changes.",
+          "tag": "v2.1.195"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved claude agents completed list to fill available vertical space.",
+          "tag": "v2.1.195"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed hook matchers with hyphenated identifiers accidentally substring-matching — they now exact-match.",
+          "tag": "v2.1.195"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed background agent daemons running unreachable when the control socket fails to start, blocking restarts.",
+          "tag": "v2.1.195"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added an experimental orchestrator to Pi.",
+          "sha": "87ad8243cb92eda6af97eca68224893fdb092521"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed procfs file descriptor leak in PTY process tracking.",
+          "sha": "7854e4535ddb8fee8f0d72b46bbf98c28a1f4463"
+        },
+        {
+          "kind": "New",
+          "text": "Added expand/collapse all to context menu.",
+          "sha": "02aabb9cef26b5ccd2c7350b2d0d283d56f43af0"
+        },
+        {
+          "kind": "New",
+          "text": "Added font size settings and actions.",
+          "sha": "46ff888db8530df7798451eff82f428d2e033eab"
+        },
+        {
+          "kind": "New",
+          "text": "Added missing windows dependency feature.",
+          "sha": "eb877503230a2beba1105d1ecb9320d1f555347e"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 76,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Selected recent sessions without full sort.",
+          "sha": "41c00a65d6fb4e48b00a3811c461c9edb5eb2eb3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Track mobile release SHAs with refs.",
+          "sha": "ff35f3bb2cd6c9cc0fd8e28676b0d812e8e92725"
+        }
+      ]
+    }
+  ]
+}

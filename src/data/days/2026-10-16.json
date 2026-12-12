@@ -1,0 +1,279 @@
+{
+  "date": "2026-10-16",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 49,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Windows terminal kill no longer waits on timeouts.",
+          "sha": "47d98aca3a145507949f0ce2b3ab3fad096c76ca"
+        },
+        {
+          "kind": "New",
+          "text": "Drag a linked pull request into the composer as a context chip.",
+          "sha": "b67ac65b74feae961f5bdb39e65027bebb99f0cf"
+        },
+        {
+          "kind": "Improved",
+          "text": "Expanding a wide ignored folder no longer classifies every child.",
+          "sha": "ccca13dcf4a70a45954a3a1a6de8306a67ef9a6f"
+        },
+        {
+          "kind": "New",
+          "text": "Added mweinbach to the VOUCHED team.",
+          "sha": "55a823413b31764ca3f41cfa4d38b8d38cd189e3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A slow but healthy Codex no longer shows as Unavailable.",
+          "sha": "cfafb4bb54d244e4612f5681aad3832ea64cb0fb"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 55,
+      "releases": [
+        "v1.19.3",
+        "v1.19.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Configured model reasoning options to generate reasoning variants, replacing catalog variants while preserving your configured variant overrides.",
+          "tag": "v1.19.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed upgrades for installs managed by yarn.",
+          "tag": "v1.19.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Skipped 1.x updates for Homebrew Core installs.",
+          "tag": "v1.19.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The install script refuses to install 2.x versions.",
+          "tag": "v1.19.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Shows the model's provider and match TUI model resolution in the composer.",
+          "sha": "141a155906217829f5da0185ef272a02ee4e248a"
+        },
+        {
+          "kind": "New",
+          "text": "Added experimental voice session endpoint.",
+          "sha": "d4a6223d017e17f1beaa91d3e6ecc6511c5132ad"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Respell variants when config changes a catalog model's package.",
+          "sha": "538f8b1da624a4c0b343562af79a85c4c95f88a4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Don't crash auth login when no browser opener is available.",
+          "sha": "c3a73eca343b1868b0b5706771bbd7b26f6d4fab"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 26,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enabled BuildBuddy for voice release builds.",
+          "sha": "835d3049f03ea71491299b2548c5ab8fa932f897"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex keeps terminal interface session selections bound to their backend.",
+          "sha": "440312f11396a58b312dd31798ec3393810d8ff8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex distinguishes MCP approval cancellation reasons.",
+          "sha": "a083a1e49ea499b0dd37afa36f4d8c70d5536056"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds an opt-in tool for copying files between environments.",
+          "sha": "e7de1f444089c29ac002e3df08d940f6de8a2613"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.302"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a notice to /design-sync and /design-login that standalone Claude Design (claude.ai/design) closes by December 14, 2026.",
+          "tag": "v2.1.302"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /autocompact and /effort saving to the wrong model when a gateway names Opus 4 or 4.1 with a prefix.",
+          "tag": "v2.1.302"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed the ← for agents footer hint to hide 10 seconds after a session opens.",
+          "tag": "v2.1.302"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed rows in the agents view staying blank after moving down a long list or folding a section.",
+          "tag": "v2.1.302"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the Read tool loading an image file of any size, or a pipe or device named like an image, entirely into memory.",
+          "tag": "v2.1.302"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a \"Prompt is too long\" error when stopping a turn while the conversation was being compacted.",
+          "tag": "v2.1.302"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.4.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added the alt+m shortcut (Option+m on macOS when Option is set to act as Alt) to send a message using the opposite of your Queued Messages setting in /config.",
+          "tag": "1.4.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed plugin MCP servers that use a variable in a request header.",
+          "tag": "1.4.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added terminal status reporting over OSC 7501: in terminals that support it, the tab or window shows whether the CLI is working, waiting for your input, done, or failed.",
+          "tag": "1.4.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed links to directories disappearing from agent responses.",
+          "tag": "1.4.0"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Accept functions for HarnessOptions.models and settings.",
+          "sha": "7ec1f648e9b21391ab2a886d3ef8325945660d6d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Removed fixed output limits from summary requests.",
+          "sha": "6fcb48670fc0e6672a644f3b2691010321734426"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added v2 session resume and replay.",
+          "sha": "4f70271800ce8fcfb5955f59f19a8b42bdaf7e19"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed trust scope paths when connecting to Windows hosts from Unix.",
+          "sha": "5504e87bfdaa90b3b4852a814940ece148f5fe1d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed crash when mentioning a file with a line break in its name.",
+          "sha": "9535c9d29d80199a27e8ad9b35e1c95b71837ff4"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 1057,
+      "releases": [
+        "v2026.10.4"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Gateway shutdown and restart no longer hang on a stalled transcript worker or in-flight session lifecycle events.",
+          "tag": "v2026.10.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Headless browser pages keep responding to clicks while a site waits for a passkey.",
+          "tag": "v2026.10.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Agents — Manual compaction settles the active run instead of aborting it.",
+          "tag": "v2026.10.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Gateway keeps running after the computer sleeps or the system clock jumps, instead of restarting itself because its ownership heartbeat looked stale.",
+          "tag": "v2026.10.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Gateway — Bound transcript-worker shutdown waits and wait for session lifecycle publication during shutdown.",
+          "tag": "v2026.10.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Tlon group DMs no longer treat other participants as the owner, closing an owner-impersonation path.",
+          "tag": "v2026.10.4"
+        },
+        {
+          "kind": "New",
+          "text": "Preview live skill files from chat links.",
+          "sha": "646647245f1ac802d5eaf04899cccfa228969720"
+        },
+        {
+          "kind": "Improved",
+          "text": "Kept JSON5 out of chat boot.",
+          "sha": "abb1009e8bb776c530db610f6c7f42de2b87c361"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed web search hiding an expired provider sign-in behind a generic error.",
+          "sha": "44b487a6ae6c76c2fe2844c8a7a9e0965cfa2b63"
+        },
+        {
+          "kind": "New",
+          "text": "Schedule weekly mobile store releases with Discord results.",
+          "sha": "a567b8ec01c3d66a5a27ff2a54b86d307d19a52e"
+        },
+        {
+          "kind": "New",
+          "text": "Lift plugin theme backgrounds toward the shared cap above default visibility.",
+          "sha": "6d83619d7a89f88ac7ce4b7e5a4849cd87066fcf"
+        }
+      ]
+    }
+  ]
+}

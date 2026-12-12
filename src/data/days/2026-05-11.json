@@ -1,0 +1,173 @@
+{
+  "date": "2026-05-11",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed the project grouping selector in settings.",
+          "sha": "447236d51f4d6835482f6707d627dbc8a39eb553"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 72,
+      "releases": [
+        "v1.14.48",
+        "v1.14.47"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Preserved original image attachments instead of resizing them before sending them to the model.",
+          "tag": "v1.14.48"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Model changes now persist reliably across session activity.",
+          "tag": "v1.14.47"
+        },
+        {
+          "kind": "Improved",
+          "text": "Scout can now materialize configured reference repositories up front so they are ready to search.",
+          "tag": "v1.14.47"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored prompt editing keybindings in the TUI textarea, including aliases like esc and enter.",
+          "tag": "v1.14.47"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed branching a session with its full history.",
+          "sha": "518264fcd9aa7f9ac0a67fc73a47a140520c2cae"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Better handle patch file support when rendering patch/edit tools.",
+          "sha": "c933504d9c7074104d74ee1e15fa3b09d1afa84e"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled customize-opencode by default, link full schema.",
+          "sha": "df386bd6512aac7020ca788fc909cb7e7ccd61d2"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 46,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports managed app tool approval requirements.",
+          "sha": "d0fa2d81d894c38bf4ab14f3d025ce19f8b5cbd8"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.139"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added /scroll-speed command to tune mouse wheel scroll speed with a live preview.",
+          "tag": "v2.1.139"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a bug where a hook writing to the terminal could corrupt an on-screen interactive prompt.",
+          "tag": "v2.1.139"
+        },
+        {
+          "kind": "Improved",
+          "text": "/context now shows the providing plugin's name for plugin-sourced skills.",
+          "tag": "v2.1.139"
+        },
+        {
+          "kind": "New",
+          "text": "Added agent view (Research Preview): a single list of every Claude Code session — running, blocked on you, or done.",
+          "tag": "v2.1.139"
+        },
+        {
+          "kind": "New",
+          "text": "Added /goal command: set a completion condition and Claude keeps working across turns until it's met.",
+          "tag": "v2.1.139"
+        },
+        {
+          "kind": "Improved",
+          "text": "Compaction prompt now asks the model to preserve sensitive user instructions.",
+          "tag": "v2.1.139"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi restores terminal on uncaught exception.",
+          "sha": "9d84e28692f9483eea5a950ca017174cb641867a"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 32,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Enabled agent panel terminal for staff.",
+          "sha": "27fe33ceada236c6f2875acb31cd07191f69c959"
+        },
+        {
+          "kind": "Improved",
+          "text": "Enabled experimental system prompt for staff.",
+          "sha": "480210d1567d62b66be47f76b65049fab4c28b00"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Windows installer task arguments syntax.",
+          "sha": "7bdcb6172263dc05c0b59be76e09f3e89e23e4f1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed local files not opening with focus on remote workspaces.",
+          "sha": "1107bc8b092bea1ab6cd78351a0b294028f9732f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Preserve tool call ID/name across DashScope empty delta chunks.",
+          "sha": "febc3ebcb4df347e1e273b5ccb428940672e9fb2"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 1738,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added browser and tool profile quick settings.",
+          "sha": "3247b091d6ffbd5a3662213b5528a6d95c8baa48"
+        },
+        {
+          "kind": "New",
+          "text": "Added per-agent message action allowlists.",
+          "sha": "5e8e77ed83ebf9b651578f76a27c561097aeb76d"
+        },
+        {
+          "kind": "New",
+          "text": "Added per-agent message cross-context policy.",
+          "sha": "b978b53dbb9e006493e637132652a5b09caf9503"
+        }
+      ]
+    }
+  ]
+}

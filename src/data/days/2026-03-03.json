@@ -1,0 +1,246 @@
+{
+  "date": "2026-03-03",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 57,
+      "releases": [
+        "v0.0.0-alpha.9",
+        "v0.0.0-alpha.8",
+        "v0.0.0-alpha.7",
+        "v0.0.0-alpha.6"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v0.0.0-alpha.9"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v0.0.0-alpha.8"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v0.0.0-alpha.7"
+        },
+        {
+          "kind": "New",
+          "text": "Added Lexical-based composer editor with file mention pills.",
+          "tag": "v0.0.0-alpha.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed chat scroll restoration across thread switches.",
+          "tag": "v0.0.0-alpha.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Serve fallback project favicon when no icon file exists.",
+          "tag": "v0.0.0-alpha.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Persisted composer drafts per thread and reuse hidden draft threads.",
+          "tag": "v0.0.0-alpha.6"
+        },
+        {
+          "kind": "New",
+          "text": "Added Zed editor support across open-in flow.",
+          "sha": "4a08686e749cca58dbab30307ab8445a3d5bef33"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed npm publish command process invocation.",
+          "sha": "9fdec3c2c8fbc1647843bb2f49a45224daa5aa30"
+        },
+        {
+          "kind": "New",
+          "text": "Added VS Code open support and stabilize chat autoscroll.",
+          "sha": "ecb4a1efa43ae762b4314895505371033170faae"
+        },
+        {
+          "kind": "Improved",
+          "text": "Extract slash model option filtering into shared app settings helper.",
+          "sha": "09b32ac9dd43baab32b87c91f47f2a1651d1b1e8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Restored Open PR toast action after PR creation.",
+          "sha": "77c81b7468003e7b7d56fd4dd123c499fdf3e073"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 43,
+      "releases": [
+        "v1.2.16"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Warp to the open menu.",
+          "tag": "v1.2.16"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed terminal rendering and interaction issues in the application.",
+          "tag": "v1.2.16"
+        },
+        {
+          "kind": "Improved",
+          "text": "Normalized trailing slashes in auth login URLs.",
+          "tag": "v1.2.16"
+        },
+        {
+          "kind": "Improved",
+          "text": "Showed human-readable message for HTML error responses.",
+          "tag": "v1.2.16"
+        },
+        {
+          "kind": "Improved",
+          "text": "Upgrade OpenTUI to v0.1.86 and enable markdown rendering by default.",
+          "tag": "v1.2.16"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed keybindings to navigate between child sessions.",
+          "tag": "v1.2.16"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Disabled session navigation commands when no parent session.",
+          "sha": "18850c4f911aaeb73846220e1139c1d07113b306"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 45,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Collapse parsed command summaries when any stage is unknown.",
+          "sha": "c2d008aca59697aff3a65949e7ffed06bd715dea"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Scope file search gitignore to repository context.",
+          "sha": "745c48b0881561403ff30f418f698b53306a217f"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Propagate focus in extension editor for cursor positioning.",
+          "sha": "d4084a7ad60e609eed7b3045213c1ddfbfa1636b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updated antigravity gemini 3.1 models and headers.",
+          "sha": "7bd4c45d819e22864265f4622fe1c0b43debc198"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Strip all control characters from session display text.",
+          "sha": "be66fe65bc2ee3ef1076cc32e18139f3918c1d89"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 34,
+      "releases": [
+        "v0.225.12"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed a bug that prevented settings files from opening on remotes.",
+          "tag": "v0.225.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Linux: Reduce crashes in the face of transient GPU errors.",
+          "tag": "v0.225.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Linux: Select a more appropriate GPU.",
+          "tag": "v0.225.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed support for remote Git worktrees.",
+          "sha": "0a1a92131fc7bbe6b80c7b590d672814d7bbff5e"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 326,
+      "releases": [
+        "v2026.3.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "New local installations start with the messaging tool profile.",
+          "tag": "v2026.3.2"
+        },
+        {
+          "kind": "Breaking",
+          "text": "ACP dispatch is now enabled by default.",
+          "tag": "v2026.3.2"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Plugins must register explicit HTTP routes in place of the removed handler API.",
+          "tag": "v2026.3.2"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Zalo Personal now handles sign-in and messaging without a separate command-line client.",
+          "tag": "v2026.3.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Voice-call/runtime lifecycle — Prevented EADDRINUSE loops by resetting failed runtime promises.",
+          "tag": "v2026.3.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Secrets/SecretRef coverage — Expanded SecretRef support across the full supported user-supplied credential surface (64 targets total).",
+          "tag": "v2026.3.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Telegram/DM streaming — Use sendMessageDraft for private preview streaming, keep reasoning/answer preview lanes separated in DM reasoning-stream mode.",
+          "tag": "v2026.3.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Browser/Extension navigation reattach — Preserved debugger re-attachment when relay is temporarily disconnected by deferring relay attach events until reconnect/re-announce.",
+          "tag": "v2026.3.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added X-Content-Type-Options nosniff header to media route.",
+          "sha": "a8dd9ffea174cbc8a034acd1c3bb3c7a40c72da9"
+        },
+        {
+          "kind": "New",
+          "text": "Added tailscale serve discovery fallback for remote gateways.",
+          "sha": "4aa548cf7de9a6c3d9620d5f1c3c4af49cece7ac"
+        }
+      ]
+    }
+  ]
+}

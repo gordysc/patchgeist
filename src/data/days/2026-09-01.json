@@ -1,0 +1,336 @@
+{
+  "date": "2026-09-01",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 43,
+      "releases": [
+        "v0.0.38"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added mobile composer attachment menu with video support.",
+          "tag": "v0.0.38"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved browser recording quality.",
+          "tag": "v0.0.38"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skipped full-message reads while streaming.",
+          "tag": "v0.0.38"
+        },
+        {
+          "kind": "New",
+          "text": "Added video playback with native iOS controls.",
+          "tag": "v0.0.38"
+        },
+        {
+          "kind": "New",
+          "text": "Added native image and PDF previews.",
+          "tag": "v0.0.38"
+        },
+        {
+          "kind": "New",
+          "text": "Added expand/collapse all control to the files surface.",
+          "tag": "v0.0.38"
+        },
+        {
+          "kind": "New",
+          "text": "Added configurable quit shortcut confirmation.",
+          "sha": "9d1879b142a2f5d01383357646a4679d1a2bd202"
+        },
+        {
+          "kind": "Improved",
+          "text": "Defer pull request line stats until visible.",
+          "sha": "3c73fa7ce02b7ee6b2904ec58e47c06262aebf5d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preview host files and stream videos across clients.",
+          "sha": "beae2147a9487ec47ac992319f2216914b4cb62d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved theme when toggling advanced colors.",
+          "sha": "0222aa255d11babd242dbe5ed0947e5fc5eaefee"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 71,
+      "releases": [
+        "v1.18.26"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Claude 5 sessions now tolerate stale thinking blocks instead of failing after prompt or tool changes.",
+          "tag": "v1.18.26"
+        },
+        {
+          "kind": "Improved",
+          "text": "Azure CLI sign-in now asks for the resource name directly instead of querying Azure management APIs.",
+          "tag": "v1.18.26"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Bedrock GPT-5.6 models now accept none reasoning effort.",
+          "tag": "v1.18.26"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stopped Azure model discovery from logging to stdout.",
+          "sha": "216ba8f05f72ad502f3a807c5513ac2e93d02586"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Follow file tree order in review navigation.",
+          "sha": "a6f75d483ae6de1904d255a69f63c1a3a2ff5199"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 58,
+      "releases": [
+        "rust-v0.152.1",
+        "rust-v0.152.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Guardian approval review now honors Node REPL policies provided through model metadata.",
+          "tag": "rust-v0.152.1"
+        },
+        {
+          "kind": "New",
+          "text": "The terminal UI and codex exec show credential-refresh progress, including Amazon Bedrock reauthentication.",
+          "tag": "rust-v0.152.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Automatic approval reviews can retain longer messages and a larger conversation transcript.",
+          "tag": "rust-v0.152.0"
+        },
+        {
+          "kind": "New",
+          "text": "Vim mode supports / and ? searches within drafts, highlighted matches, and repeat navigation with n and N.",
+          "tag": "rust-v0.152.0"
+        },
+        {
+          "kind": "New",
+          "text": "Rate-limit banners offer actions for checking usage, managing credits, resetting limits, and managing plans.",
+          "tag": "rust-v0.152.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Vim-enabled composers now start fresh drafts in Insert mode.",
+          "tag": "rust-v0.152.0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports remote marketplaces in the plugin CLI.",
+          "sha": "6b59cefcbb35951c197a235dc94dbe700f2fbc7c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Upgrade Git marketplaces from merged configuration.",
+          "sha": "68c9556cdf14c069e289904ed087f62205c4ba91"
+        },
+        {
+          "kind": "Improved",
+          "text": "Included app link metadata in MCP approval elicitations.",
+          "sha": "a30fa3d830475ce83bd1b4e4e584e40e135436e9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Scope session MCP approvals to app account links.",
+          "sha": "2393b5c9208aab4233cf5e9b1c57d1a17425bef6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bound Git root discovery for metadata enrichment.",
+          "sha": "8436b749a410133c58ec61fe89db07496ca22033"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.258",
+        "v2.1.257"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Claude Code failing to launch on macOS 12 (Monterey), a regression introduced in 2.1.255.",
+          "tag": "v2.1.258"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed remote and scheduled sessions failing with \"user messages must have non-empty content\" after a re-sent permission approval could not be applied.",
+          "tag": "v2.1.258"
+        },
+        {
+          "kind": "New",
+          "text": "Added s in /effort to change effort for the current session only, matching /model.",
+          "tag": "v2.1.257"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed keybindings.json rebinds of Ctrl+G being ignored in claude agents.",
+          "tag": "v2.1.257"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved claude self-hosted-runner --configure-git to also enable git push negotiation.",
+          "tag": "v2.1.257"
+        },
+        {
+          "kind": "New",
+          "text": "Added a /doctor warning for stale sandbox mask files left by a killed session.",
+          "tag": "v2.1.257"
+        },
+        {
+          "kind": "New",
+          "text": "Added Claude Fable 5.1 (claude-fable-5-1), now the default Fable model — 1M context, $10/$50 per Mtok with $0.25/Mtok cache reads.",
+          "tag": "v2.1.257"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a background session's state.json detail repeating its own dispatch prompt after a scheduled wake-up.",
+          "tag": "v2.1.257"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.1.23"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed commands with subcommands (such as models or agents) hanging on an inherited, unclosed standard input pipe instead of executing immediately.",
+          "tag": "1.1.23"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reduced subagent streaming overhead by sending subagent trajectory metadata once per subtrajectory instead of with every step.",
+          "tag": "1.1.23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed CLI crashes caused by prompt hooks by catching hook panics and rejecting nil completion configurations in model requests.",
+          "tag": "1.1.23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed tool invocations and results omitting tool-call IDs when reconstructing request history for Gemini models.",
+          "tag": "1.1.23"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 32,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Updated harness.md to fork changes defined in wp08.",
+          "sha": "1df998a96ce918cd836a294336bad23981e13c84"
+        },
+        {
+          "kind": "New",
+          "text": "Require explicit named branches for session forks.",
+          "sha": "f8da63be590e14080dc06eed8c8986bc2eec8310"
+        },
+        {
+          "kind": "New",
+          "text": "Adjust terminal interface selections in thinking-mode, models and scoped models.",
+          "sha": "f2a622789947b5b4297af6ac3b0091978cdd4216"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added multi-select to git panel for bulk stage, unstage, and discard.",
+          "sha": "f8c278352fcc4289de66db79b599c98c1a57d351"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented panic while reporting Wayland errors.",
+          "sha": "a49de953a850f7ee1f5d847e7908733c07e516ee"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved visibility and wording around close panel on toggle setting.",
+          "sha": "8ce383f221307d304e6875ed17336d96f9c68b72"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 629,
+      "releases": [
+        "v2026.8.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Docker image builds — Prevented dependency installation from failing on missing package-lifecycle files.",
+          "tag": "v2026.8.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Session visibility default — Let unsandboxed sessions work with other sessions of the same agent by default.",
+          "tag": "v2026.8.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Browser control without a running Gateway — Let supported macOS and Linux Chrome extension builds wake their paired local relay for authenticated CDP clients.",
+          "tag": "v2026.8.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Readable Beam links — Shared transcripts through readable /beam/ URLs named after their sessions, with existing access checks and contextual navigation preserved.",
+          "tag": "v2026.8.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "More dependable voice — Kept internal reasoning out of speech, preserve tool-generated audio through delivery, and keep later browser Talk turns working after call setup.",
+          "tag": "v2026.8.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Source-file fidelity — Preserved UTF-8 BOMs, line endings, fuzzy-match context bytes, and end-of-file state when applying patches.",
+          "tag": "v2026.8.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved repair guidance in combined search.",
+          "sha": "b82d5ca1df98c91a2f9f16445a6d3d5ddc8c93cb"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for Fable 5.1 from shared model metadata.",
+          "sha": "0a9b08c13ac096e9a7ea95a22c2d6afcca90d79d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved ignored files during worktree preparation.",
+          "sha": "4561ff89c9fa0de546185b4a41a471eeebf15502"
+        }
+      ]
+    }
+  ]
+}

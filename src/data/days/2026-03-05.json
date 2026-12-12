@@ -1,0 +1,280 @@
+{
+  "date": "2026-03-05",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Copy Thread ID action to thread context menu.",
+          "sha": "eb59853596b9ea2547c1bde87d2cd9b59a6fef95"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed chat attachment height on narrow timeline resizes.",
+          "sha": "a76413594e772f476b98ba6384d0efe9906e75ff"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved changed-files tree UX and harden attachment path handling.",
+          "sha": "5c03804bac20c305159c2a42c6da7126166e8960"
+        },
+        {
+          "kind": "Improved",
+          "text": "Scope changed-files tree PR to relevant files.",
+          "sha": "6841fa17d44e089b4cef03645efd6419a06f7611"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 37,
+      "releases": [
+        "v1.2.18"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added options to auth login command to skip interactive questions.",
+          "tag": "v1.2.18"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed locale error in app.",
+          "tag": "v1.2.18"
+        },
+        {
+          "kind": "Improved",
+          "text": "Handled SIGHUP signal and kill process gracefully.",
+          "tag": "v1.2.18"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fork Ghostty for web-based terminal implementation.",
+          "tag": "v1.2.18"
+        },
+        {
+          "kind": "New",
+          "text": "Added desktop deep link support for creating new sessions.",
+          "tag": "v1.2.18"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved agent selection logic passing in configured models and variants correctly.",
+          "sha": "a60e715fc6b1e90e7bfcf8ee6db6d6d1c30643f6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved question dock state across session switches.",
+          "sha": "07348d14a2013b25434b91aecb30a82546bed1c5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "File path truncation in session turn.",
+          "sha": "6c9ae5ce9fb83ebfe175d763d33df2a778db7f64"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 32,
+      "releases": [
+        "rust-v0.111.0",
+        "rust-v0.110.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Fast mode is now enabled by default, and the TUI header shows whether the session is running in Fast or Standard mode.",
+          "tag": "rust-v0.111.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resuming a thread now preserves its stored git context and keeps apps enabled, avoiding broken state after codex resume.",
+          "tag": "rust-v0.111.0"
+        },
+        {
+          "kind": "New",
+          "text": "Expanded image workflow support for clients.",
+          "tag": "rust-v0.111.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added a direct Windows installer script to published release artifacts.",
+          "tag": "rust-v0.110.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed @ file mentions so parent-directory .gitignore rules no longer hide valid repository files.",
+          "tag": "rust-v0.110.0"
+        },
+        {
+          "kind": "New",
+          "text": "Expanded the TUI multi-agent flow with approval prompts, /agent-based enablement, clearer prompts, ordinal nicknames, and role-labeled handoff context.",
+          "tag": "rust-v0.110.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added a persisted /fast toggle in the TUI and app-server support for fast and flex service tiers.",
+          "tag": "rust-v0.110.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved macOS Seatbelt network and unix socket handling.",
+          "sha": "9203f17b0e3968a8c0761f869b1f0879a3b302b5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now shows speed in session header.",
+          "sha": "1ce1712aebb457febfe1bbb96b9b33f8a617cec2"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports local ESM file imports.",
+          "sha": "ff0341dc94f1c476d7ca525b7dc5c379868aedae"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.69"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added agent name display in terminal title when using claude --agent.",
+          "tag": "v2.1.69"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed worktree file copy on Windows.",
+          "tag": "v2.1.69"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved --worktree startup by eliminating a git subprocess on the startup path.",
+          "tag": "v2.1.69"
+        },
+        {
+          "kind": "New",
+          "text": "Added Ctrl+U on an empty bash prompt (!) to exit bash mode, matching escape and backspace.",
+          "tag": "v2.1.69"
+        },
+        {
+          "kind": "New",
+          "text": "Added /reload-plugins command to activate pending plugin changes without restarting.",
+          "tag": "v2.1.69"
+        },
+        {
+          "kind": "New",
+          "text": "Added the /claude-api skill for building applications with the Claude API and Anthropic SDK.",
+          "tag": "v2.1.69"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 30,
+      "releases": [
+        "v0.56.2",
+        "v0.56.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added gpt-5.4 model availability for openai, openai-codex, azure-openai-responses, and opencode providers.",
+          "tag": "v0.56.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed model selector filter not accepting typed characters in VS Code 1.110+ due to missing Kitty CSI-u printable decoding in the Input component.",
+          "tag": "v0.56.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated the default models for the openai and openai-codex providers to gpt-5.4.",
+          "tag": "v0.56.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added gpt-5.3-codex fallback model availability for github-copilot until upstream model catalogs include it.",
+          "tag": "v0.56.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed editor/footer visibility drift during terminal resize by forcing full redraws when terminal width or height changes.",
+          "tag": "v0.56.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed extension alias fallback resolution to use ESM-aware resolution for jiti aliases in global installs.",
+          "tag": "v0.56.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed markdown blockquote rendering to isolate blockquote styling from default text style, preventing style leakage.",
+          "tag": "v0.56.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi keeps mistral browser-safe.",
+          "sha": "863135d42986cdb032d4f46fec7b81a2ac84817b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preferred workspace dist files for extension aliases.",
+          "sha": "84655e814c0aff8de933febc77d8b63b7c199e47"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 31,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed deadlock when LLM API returns an error while streaming tool input.",
+          "sha": "38e7f41c94260bc0decbfd93f52dffbf1ce867e4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed crash in start display link.",
+          "sha": "41cfb82b1a18075afe4a1ecd4aad062e954a06cc"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed env load issues on Windows due to quoting.",
+          "sha": "c091c90fafa165eee0123e3670efdefe2f8a1fad"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 72,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added HTTP timeout to prevent per-chat queue deadlocks.",
+          "sha": "ba223c776634963d5226c1f901487685e93859f7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Avoided false global rate-limit classification from generic cooldown text.",
+          "sha": "8ac7ce73b34a3adbb6b54f568b74b626479fc89d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Archive old transcript on daily/scheduled reset to prevent orphaned files.",
+          "sha": "709dc671e442f3977645b06fa7b294750e30516b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Skipped compaction API call when session has no real messages.",
+          "sha": "6c0376145fbefa545ba4bf91df46c45d627f54b2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "date": "2026-07-28",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added appearance settings category.",
+          "sha": "4f584da0f84666bda0cd399721115b0001cc0308"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented diff panel scroll jumping.",
+          "sha": "3c50a6488503f3ca73e0abe6e50ebdf5cb1a8167"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stashed prompts now survive switching providers.",
+          "sha": "f2d2fb2f2444bcabc31bf906b5b334aee0d9d79c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Link inline code file paths in chat markdown.",
+          "sha": "55dd01612efc51e19de479da5a0e348cbe2521e3"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 75,
+      "releases": [
+        "v1.18.9",
+        "v1.18.8"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added collapsible model provider sections in V2 settings.",
+          "tag": "v1.18.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed home session loading so the session list can update without suspending the whole page.",
+          "tag": "v1.18.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed the extra vertical borders from the V2 home projects view.",
+          "tag": "v1.18.9"
+        },
+        {
+          "kind": "New",
+          "text": "Added a shortcut to open the project selector in new sessions.",
+          "tag": "v1.18.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stops sending deprecated sampling defaults to newer Gemini models.",
+          "tag": "v1.18.8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved compatibility with newer MCP servers and OAuth flows.",
+          "tag": "v1.18.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Tab keyboard navigation now follows the visible tab order.",
+          "tag": "v1.18.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved web search consent flow.",
+          "sha": "30d09a7d7eb4d95261ec6f9fe13e3da9eb651ff8"
+        },
+        {
+          "kind": "New",
+          "text": "Added adaptive session tabs.",
+          "sha": "37a1b80d5a14711bc240df0e7d73fbfb915980cf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Install AppStream metainfo in Linux packages.",
+          "sha": "1274408b89498d7a366362ff7e610573ff740d88"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 40,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports plaintext collaboration tool messages.",
+          "sha": "03edf16f0bce2c454fc9a8ddb382e9c23c114f7f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Apps can now access plugin eligibility metadata in app-server summaries.",
+          "sha": "12b961d4c545f4871efba3a9fd4ea1c1f747eaf4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses the shared HTTP client for terminal interface network checks.",
+          "sha": "8bbdf6c8f9ecf4833479c64a4794c9ed6c2dab9b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Tag reports with the selected turn's model and effort.",
+          "sha": "8f00b9a04cb542ad19a79f9f6c32348421741602"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.1.8"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added the --json-schema flag to enforce a custom JSON schema on the structured output, accepting either an inline schema string or a path to a schema file.",
+          "tag": "1.1.8"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi now shows tool expansion status.",
+          "sha": "0d008b746892ad33d3fe15c0c4bc86a14369e0e8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reset model selector selection to top row when filtering.",
+          "sha": "f1ea6c0d05a5707a483268dbd42f8c60f38377ed"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Helix append escape cursor restore.",
+          "sha": "945764f95355a4635e2d0327881ac4586799adc6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed unexpected argument ' ' upon trying to debug while cargo is indexing.",
+          "sha": "a5d1afa534aa3e0451b8debb3ae997a902d5ab52"
+        },
+        {
+          "kind": "Improved",
+          "text": "Handled Helix jump labels before IME input.",
+          "sha": "50ac7dc925bb3a9ed19bd1c5ba446fbb001a4146"
+        },
+        {
+          "kind": "Improved",
+          "text": "Enabled project panel undo everywhere except stable.",
+          "sha": "a8b57a2529abcfe263e4e9b38cbd61b60705d9ef"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 458,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Memories search tab to Memory settings.",
+          "sha": "d74e2214d366e83587fbf1a603d12845ff5ee2e2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept explicit navigation ahead of chat canonicalization.",
+          "sha": "c475209abc1c9c080ee8edaf5a14b9b1b53c62b3"
+        },
+        {
+          "kind": "New",
+          "text": "Talk settings page with catalog-driven realtime pickers.",
+          "sha": "7a1aa4eb4f442ad8a98a38901f826e9166edd8f4"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled Computer Control by default and diagnose stale Accessibility grants.",
+          "sha": "5c6bccff4a1016a7f64cb768df917fc900d443c8"
+        },
+        {
+          "kind": "New",
+          "text": "Surface watched-session awareness to the model.",
+          "sha": "895bf61ea0d37fdf7d1caa6e8e0c2d8ddd393f50"
+        }
+      ]
+    }
+  ]
+}

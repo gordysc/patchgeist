@@ -1,0 +1,254 @@
+{
+  "date": "2026-10-08",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 98,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "HTML pages in a thread no longer trap scrolling on Android.",
+          "sha": "61b9790816a8af359ab7e8ba0b52a3481353b18d"
+        },
+        {
+          "kind": "New",
+          "text": "Tell users when a CLI update unlocks a new model.",
+          "sha": "7b57b723d3b7490b50fffbd99fe89c6aa98fae1f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Relay client install waits out a brief Windows file lock.",
+          "sha": "bd565bd1794f49f176ad137555faa46224716138"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Centered scrollers no longer shift when the scrollbar appears.",
+          "sha": "07a8b9ece40bc20a5f84ce78d12f621518065863"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 50,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Made the web app installable as a PWA.",
+          "sha": "a2e3dd288485bce130f8beb943a4833a57103225"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Batch untracked file diffs instead of spawning git per file.",
+          "sha": "a67cf4c3fd2974b44ee4a17642633deef6308db2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Focus session search when the Home shortcut opens Home.",
+          "sha": "a80ca68c9639976bb8318dd775137ea1cd54c46a"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 57,
+      "releases": [
+        "rust-v0.162.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added tools for creating and listing managed Git worktrees from trusted local projects when the worktrees feature is enabled.",
+          "tag": "rust-v0.162.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Respected server model and reasoning-summary defaults for new TUI threads while retaining explicit launch overrides.",
+          "tag": "rust-v0.162.0"
+        },
+        {
+          "kind": "New",
+          "text": "Pinned tasks in the agent Command Center with p and keep them in a shared Pinned group when supported by the server.",
+          "tag": "rust-v0.162.0"
+        },
+        {
+          "kind": "New",
+          "text": "Configured live web access and remote compaction capabilities for custom Responses-compatible model providers.",
+          "tag": "rust-v0.162.0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds configurable default plugin activation policy.",
+          "sha": "89d68bc8d2cdcaa1695cf55e9273208093153cb2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Recover gRPC code-mode sessions after missing-session errors.",
+          "sha": "137f25f6439ce8be758f15dbd1e1b297c6cd0c3b"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.295",
+        "v2.1.294"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a warning to claude plugin install, enable, disable and marketplace add when the settings file they write to does not load.",
+          "tag": "v2.1.295"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the /advisor dialog showing a checkmark on a saved advisor model that is no longer available.",
+          "tag": "v2.1.295"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved what Claude is told when a large file it sends fails to upload with no reason given.",
+          "tag": "v2.1.295"
+        },
+        {
+          "kind": "New",
+          "text": "Added a line on stderr, when it is a terminal, that says what a claude -p run is waiting for when it stays open after its last turn.",
+          "tag": "v2.1.295"
+        },
+        {
+          "kind": "New",
+          "text": "Added a \"Backgrounding cancelled\" message when you stop the turn while ← is waiting for the current tool to finish.",
+          "tag": "v2.1.295"
+        },
+        {
+          "kind": "New",
+          "text": "Added onFailure: \"block\" for command and HTTP hooks: a hook that can't start, times out, or exits with an unexpected code blocks the action instead of letting it through.",
+          "tag": "v2.1.295"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed prompt and agent hooks allowing actions they were instructed to block.",
+          "tag": "v2.1.294"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.3.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed a timer the agent scheduled with a wake-up condition keeping a CPU core at 100% until it expired when the condition could no longer be met.",
+          "tag": "1.3.2"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi now uses models.dev metadata for Claude 5.5 models.",
+          "sha": "ce950d78f424dcaf9f5d6a03ce80ab141130eb1d"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now supports npm 12 pack JSON output.",
+          "sha": "6fb2e7815167e6b19006fc526d1a5d0f5f998787"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Skipped git checkpoints for threads that can't restore them.",
+          "sha": "4ce1fdd576202ee74323684be0ba176ac1fe967c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic when EGL fails without reporting an error.",
+          "sha": "19c69782eb3c1d99b79878d82efa935d565910f9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed text duplication when converting case with multiple cursors in one word.",
+          "sha": "34d68ec5e6f3c01d159539022d9153e11f0a6cbf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed hover hiding delay when symbol range is zero-width.",
+          "sha": "cb981d5ac6ad8f491e86181a7b326342dc069206"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 413,
+      "releases": [
+        "v2026.9.9"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Windows — Restored junction-backed session creation, native empty-workspace initialization, and MXC sandbox readiness and wire compatibility.",
+          "tag": "v2026.9.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "GPT-6.1 Sol support — Update the managed Codex app-server and its embedded model catalog so native Codex sessions can discover and run GPT-6.1 Sol.",
+          "tag": "v2026.9.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Windows session recovery — Bind session creation to the physical SQLite store identity so junction-backed stores publish correctly.",
+          "tag": "v2026.9.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Cross-platform reliability — Prevented Node process-exit hangs, preserve node work during metadata updates, and restore native Windows workspace and sandbox startup.",
+          "tag": "v2026.9.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Safer updates — Inspect live WAL ownership without unstable full-database copies and retain published 2026.9.8 updater compatibility.",
+          "tag": "v2026.9.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "No intentional capability changes beyond enabling the already-advertised GPT-6.1 Sol model on the managed Codex runtime.",
+          "tag": "v2026.9.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skill Workshop shows each skill with its changes, files, and history in one view.",
+          "sha": "a42afa5518014532b7a3aa3bdf69d6891d7ce491"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented chat stalls during progress-card saves.",
+          "sha": "b2d00be586ee0d2ebf2fd3e2bc1423fc4fc3951d"
+        },
+        {
+          "kind": "New",
+          "text": "Users can now choose unlocked Lobsterdex tab icons.",
+          "sha": "73fb34cfcf81597f6419eaa1961c18fbd53019f1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept voice replies and locally held answers in place, and fold injected CLI context.",
+          "sha": "85f4efc70fd1e778291167c872deb8ef09f27e33"
+        },
+        {
+          "kind": "Improved",
+          "text": "Native chat stalls less on each streaming event.",
+          "sha": "a07a06ec94d2eda4ba1a7cab869395d5222092bf"
+        }
+      ]
+    }
+  ]
+}

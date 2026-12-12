@@ -1,0 +1,197 @@
+{
+  "date": "2026-01-11",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 20,
+      "releases": [
+        "v1.1.13"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added ability to fork sessions in desktop app.",
+          "tag": "v1.1.13"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed command palette incorrectly highlighting items on mouse hover.",
+          "tag": "v1.1.13"
+        },
+        {
+          "kind": "Improved",
+          "text": "Ensured Codex built-in plugin is always available.",
+          "tag": "v1.1.13"
+        },
+        {
+          "kind": "Improved",
+          "text": "Tracked file modifications in ACP.",
+          "tag": "v1.1.13"
+        },
+        {
+          "kind": "Improved",
+          "text": "Passed sessionID to chat.system.transform.",
+          "tag": "v1.1.13"
+        },
+        {
+          "kind": "New",
+          "text": "Image Preview support for Image Attachments.",
+          "sha": "025ed04da0aed68a17c47f7a814068c97767a361"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Slash command autocomplete highlighted row jumping.",
+          "sha": "43c2da24d01bcda5d2452f1ec90af0b0980f630a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Command palette mouse hover highlights wrong item.",
+          "sha": "a457828a67548288276f120de2fd5bf4e60baed9"
+        },
+        {
+          "kind": "New",
+          "text": "Added mouse hover and click support to autocomplete.",
+          "sha": "a803cf8aee73bac2209e00ea3c3a9aac655e7fb8"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports remote arm64 builds, as well.",
+          "sha": "6a57d7980bca3121ca6d0e9b795304ec2d294208"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.4"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed \"Help improve Claude\" setting fetch to refresh OAuth and retry when it fails due to a stale OAuth token.",
+          "tag": "v2.1.4"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 61,
+      "releases": [
+        "v0.42.5"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Reduced flicker by only re-rendering changed lines.",
+          "tag": "v0.42.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "TUI renders with wrong dimensions after suspend/resume if terminal was resized while suspended.",
+          "tag": "v0.42.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Cursor position tracking when content shrinks with unchanged remaining lines.",
+          "tag": "v0.42.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Custom footer extensions now see model changes.",
+          "sha": "e68058cc4f0b686e486157ce530a941b3e639a21"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Footer git branch not updating after external branch switches.",
+          "sha": "c99730568589b327f29b728be6098f7a05c21ee1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Loaded keybindings before --resume session picker.",
+          "sha": "23a4fd11597e7ea717c6436924b7b09613fef79a"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Windows IME composition string being displayed incorrectly.",
+          "sha": "af6385a29355dd2859e9751ebd76e418dd6a249a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed DeleteToPreviousSubwordStart and DeleteToNextSubwordEnd interaction with newlines.",
+          "sha": "e0b89694f36dc8a85ded2b18f3268688559ff655"
+        },
+        {
+          "kind": "Improved",
+          "text": "Verify validity of the symlink files.",
+          "sha": "5ba62584156074eb70181d38bd7294fd1c2e525d"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 207,
+      "releases": [
+        "v2026.1.10"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "CLI/Status — Expanded tables to full terminal width.",
+          "tag": "v2026.1.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "CLI — Clawdbot status now table-based + shows OS/update/gateway/daemon/agents/sessions.",
+          "tag": "v2026.1.10"
+        },
+        {
+          "kind": "New",
+          "text": "CLI — Added clawdbot update (safe-ish git checkout update) + --update shorthand.",
+          "tag": "v2026.1.10"
+        },
+        {
+          "kind": "New",
+          "text": "Onboarding/Models — Added first-class Z.AI (GLM) auth choice (zai-api-key) + --zai-api-key flag.",
+          "tag": "v2026.1.10"
+        },
+        {
+          "kind": "New",
+          "text": "Added catalog-backed default model picker to onboarding + configure.",
+          "tag": "v2026.1.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Terminal/Table — ANSI-safe wrapping to prevent table clipping/color loss.",
+          "tag": "v2026.1.10"
+        },
+        {
+          "kind": "New",
+          "text": "Added per-DM history limit overrides.",
+          "sha": "54abf4b0d7d8c58452fe12516da91290c9502654"
+        },
+        {
+          "kind": "Improved",
+          "text": "Note Discord message tool channel actions.",
+          "sha": "bab4f8e628b6ba4aa3391bfbf1c455ce1133d227"
+        },
+        {
+          "kind": "New",
+          "text": "Added compaction headroom for memory writes.",
+          "sha": "a3747b1ee3ae3d1bcdb29a7306daf48c7236d0bf"
+        }
+      ]
+    }
+  ]
+}

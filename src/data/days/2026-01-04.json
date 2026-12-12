@@ -1,0 +1,163 @@
+{
+  "date": "2026-01-04",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 52,
+      "releases": [
+        "v1.1.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Permission events now use updated, asked and replied payloads with request IDs and pattern lists.",
+          "tag": "v1.1.1"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The permission event was renamed from updated to asked, and the response field is now reply.",
+          "tag": "v1.1.1"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Permission requests now include patterns approved for future requests when always is selected.",
+          "tag": "v1.1.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented main model thinking variant from applying to small model.",
+          "sha": "554572bc39d2ad52d1f092ef16675f95a0ceda6b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented session list rows from wrapping to 2 lines.",
+          "sha": "88c306efd297ff862ea425586a55f6d357817d4e"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 97,
+      "releases": [
+        "v0.34.2",
+        "v0.34.1",
+        "v0.34.0",
+        "v0.33.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v0.34.2"
+        },
+        {
+          "kind": "New",
+          "text": "Hook API: ctx.ui.setTitle(title) allows hooks to set the terminal window/tab title.",
+          "tag": "v0.34.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Expanded keybinding documentation to list all 32 supported symbol keys with notes on ctrl+symbol behavior.",
+          "tag": "v0.34.1"
+        },
+        {
+          "kind": "New",
+          "text": "New example hook: tools.ts - Interactive /tools command to enable/disable tools with session persistence.",
+          "tag": "v0.34.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed image placeholders after copy & paste, replaced with inserting image file paths directly.",
+          "tag": "v0.34.0"
+        },
+        {
+          "kind": "New",
+          "text": "New example hook: pirate.ts - Demonstrates systemPromptAppend to make the agent speak like a pirate.",
+          "tag": "v0.34.0"
+        },
+        {
+          "kind": "New",
+          "text": "Hook errors now display full stack traces for easier debugging.",
+          "tag": "v0.34.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Pi TUI key detection helpers were removed, so use matchesKey with a key identifier instead.",
+          "tag": "v0.33.0"
+        },
+        {
+          "kind": "New",
+          "text": "Clipboard image paste support via Ctrl+V.",
+          "tag": "v0.33.0"
+        },
+        {
+          "kind": "New",
+          "text": "Configurable keybindings via ~/.pi/agent/keybindings.json.",
+          "tag": "v0.33.0"
+        },
+        {
+          "kind": "New",
+          "text": "/quit and /exit slash commands to gracefully exit the application.",
+          "tag": "v0.33.0"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now shows final completed list in chat when plan finishes.",
+          "sha": "5b634ddf751449a5c0923ba8e7e7e593a5f8b145"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Tool registry now contains ALL built-in tools.",
+          "sha": "2849623afcbea98e24f6f9e6dc96de6312e3a6e8"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added alignment setting to code completion context menu detail text.",
+          "sha": "24572649d6f16c74d79d0ca186d900223f2c5ae5"
+        },
+        {
+          "kind": "New",
+          "text": "Added clipboard pasting support for DIB images on Windows.",
+          "sha": "48a109264bec9f1ef457e93f3d4ad2d78c7bf548"
+        },
+        {
+          "kind": "New",
+          "text": "Added ability to queue messages.",
+          "sha": "69ecd31b02cb587b1b627702e7deeb8a0709fe49"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the merging of adjacent selection edits.",
+          "sha": "ce99e7ef26e1226d678c2c7e91e6a6e1099e8659"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 145,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Updated onboard ASCII art to seafood shack lobster theme.",
+          "sha": "e8de7d083d2190a386a87bc69200220c9e6725e6"
+        },
+        {
+          "kind": "New",
+          "text": "Added image model config + tool.",
+          "sha": "78998dba9e2a9abb65672964ad12602d9cde66ed"
+        },
+        {
+          "kind": "New",
+          "text": "Opened app when tapping foreground service notification.",
+          "sha": "7200dabfb24acee65386144f308c438c3e8da951"
+        }
+      ]
+    }
+  ]
+}

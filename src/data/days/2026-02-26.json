@@ -1,0 +1,247 @@
+{
+  "date": "2026-02-26",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 99,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Improved chat layout responsiveness and adopt new sidebar primitives.",
+          "sha": "ad9bc6c1df40ac41ee9f50405bb17bbea6b08674"
+        },
+        {
+          "kind": "Improved",
+          "text": "Dont search when input is empty.",
+          "sha": "77bf5213dfbd14688b5c9cd16d97e06ae6335c11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Refined Electron header drag regions and diff panel layout.",
+          "sha": "da6706777b69500e7544613e1db91371bee94ac0"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 23,
+      "releases": [
+        "v1.2.15"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed most segfaults on Windows with Bun v1.3.10 stable.",
+          "tag": "v1.2.15"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed interactive shell flag from sidecar spawn to prevent hang on macOS.",
+          "tag": "v1.2.15"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed permissions and questions handling from child sessions in the app.",
+          "tag": "v1.2.15"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented filename and diff count overlap in session changes.",
+          "sha": "a0b3bbffd5459b81fcb59dbe30f0fd62cc8ec414"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 41,
+      "releases": [
+        "rust-v0.106.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Steering is always on in the terminal composer, and the separate feature flag has been removed.",
+          "tag": "rust-v0.106.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added a direct install script for macOS and Linux and publish it as a GitHub release asset, using the existing platform payload (including codex and rg).",
+          "tag": "rust-v0.106.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Ctrl-C handling for sub-agents in the TUI.",
+          "tag": "rust-v0.106.0"
+        },
+        {
+          "kind": "New",
+          "text": "Made 5.3-codex visible in the CLI model list for API users.",
+          "tag": "rust-v0.106.0"
+        },
+        {
+          "kind": "New",
+          "text": "Improved memory behavior with diff-based forgetting and usage-aware memory selection.",
+          "tag": "rust-v0.106.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses model catalog default for reasoning summary fallback.",
+          "sha": "ba41e84a509b5a777002f75d63c6178b534accc8"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds git info to memories.",
+          "sha": "a6065d30f4446f2f048c596d0f993f3c9d5e8fab"
+        },
+        {
+          "kind": "New",
+          "text": "Included available decisions in command approval requests.",
+          "sha": "14116ade8d8eb8066cb84b65b63f640a3cdd72e7"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.61",
+        "v2.1.59"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed concurrent writes corrupting config file on Windows.",
+          "tag": "v2.1.61"
+        },
+        {
+          "kind": "New",
+          "text": "Added /copy command to show an interactive picker when code blocks are present.",
+          "tag": "v2.1.59"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed shell commands not showing a clear error message when the working directory has been deleted.",
+          "tag": "v2.1.59"
+        },
+        {
+          "kind": "Improved",
+          "text": "Claude automatically saves useful context to auto-memory.",
+          "tag": "v2.1.59"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 5,
+      "releases": [
+        "v0.55.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added gemini-3.1-pro-preview model support to the google-gemini-cli provider.",
+          "tag": "v0.55.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Windows VT input initialization in ESM by loading koffi via createRequire.",
+          "tag": "v0.55.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed subagent extension example to resolve user agents from the configured agent directory instead of hardcoded paths.",
+          "tag": "v0.55.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed adaptive thinking for Claude Sonnet 4.6 in Anthropic and Bedrock providers, and clamped unsupported xhigh effort values to supported levels.",
+          "tag": "v0.55.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Prepared Pi 0.55.1 for release.",
+          "sha": "a753e2413544c845eac075540343086b7b9a163a"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 35,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added fast mode toggle in agent panel.",
+          "sha": "6a749380aa45d2c2e6eb3307e67ab6739cc0a1ce"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Windows remote server.",
+          "sha": "1d6a2c67fb1b8c7da6ecb629abcca800a0be90a5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a panic when searching the split diff.",
+          "sha": "1ad9d59dc96169fb3ffba8cd8c5396897f2d534e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic in diff hunk rendering.",
+          "sha": "845328662d59aaedf2e25edcdeb7a3d0b15c2249"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 413,
+      "releases": [
+        "v2026.2.25"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Heartbeat messages can once again go to direct chats by default.",
+          "tag": "v2026.2.25"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Voice-call/TTS tools — Hide the tts tool when the message provider is voice.",
+          "tag": "v2026.2.25"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved streaming delivery handling and markdown rendering quality in the native Android chat UI.",
+          "tag": "v2026.2.25"
+        },
+        {
+          "kind": "New",
+          "text": "UI/Chat compose — Added mobile stacked layout for compose action buttons on small screens to improve send/session controls usability.",
+          "tag": "v2026.2.25"
+        },
+        {
+          "kind": "Improved",
+          "text": "Remind agents to call config.schema before config edits or config-field questions to avoid guessing.",
+          "tag": "v2026.2.25"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Agents/Model fallback — Continue fallback traversal on unrecognized errors when candidates remain, while still throwing the original unknown error on the last candidate.",
+          "tag": "v2026.2.25"
+        },
+        {
+          "kind": "New",
+          "text": "Added embedded pi project settings policy.",
+          "sha": "38b6cee0203a6bcb11754f169ba0f350c854da8f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Recorded iOS talk voice directive hint removal.",
+          "sha": "85b075d0ccc27e41c981779e0afe55c680967d74"
+        },
+        {
+          "kind": "New",
+          "text": "Added forward-compat fallback for google-gemini-cli gemini-3.1-pro/flash-preview.",
+          "sha": "17578d77e1d90ec96401bbe1e32d03fdf318bcd7"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "date": "2026-02-11",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 34,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added context menu to delete threads from sidebar.",
+          "sha": "169d06f05b543433278a123b3512fddad05f9f2a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed \"Open in editor\" to respect worktree path.",
+          "sha": "c5cbe159935680f201e90eee73619d79b7eb0ad1"
+        },
+        {
+          "kind": "New",
+          "text": "Added light mode support for git branch picker and default branch label.",
+          "sha": "e9cfe372bfaa35357b6c9402c5f1ff778fd72f3d"
+        },
+        {
+          "kind": "New",
+          "text": "Added branch/env picker toolbar and create branch flow.",
+          "sha": "3047974fdc759674eeac3969456656e3b8bf40d1"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 51,
+      "releases": [
+        "v1.1.59",
+        "v1.1.58",
+        "v1.1.57"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added translations support to the application.",
+          "tag": "v1.1.59"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed sidebar remounting issue.",
+          "tag": "v1.1.59"
+        },
+        {
+          "kind": "Improved",
+          "text": "I don't have access to git commands.",
+          "tag": "v1.1.59"
+        },
+        {
+          "kind": "New",
+          "text": "Added mode-specific input placeholders to improve context-aware prompts.",
+          "tag": "v1.1.58"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented home wordmark corruption in height-constrained terminals.",
+          "tag": "v1.1.58"
+        },
+        {
+          "kind": "Improved",
+          "text": "Kept /share command available to copy existing share link.",
+          "tag": "v1.1.58"
+        },
+        {
+          "kind": "New",
+          "text": "Added additional context overflow cases and remove overcorrecting ones.",
+          "tag": "v1.1.57"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed terminal copy/paste functionality.",
+          "tag": "v1.1.57"
+        },
+        {
+          "kind": "Improved",
+          "text": "Defaulted session sidebar to auto.",
+          "tag": "v1.1.57"
+        },
+        {
+          "kind": "Improved",
+          "text": "Enhance Windows app resolution and UI loading states.",
+          "tag": "v1.1.57"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented language select label truncation.",
+          "sha": "dd1862cc2b8f90453a2c3a644b6ebb7fc2629896"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 48,
+      "releases": [
+        "rust-v0.99.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enabled snapshotting of the shell environment and rc files.",
+          "tag": "rust-v0.99.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Running direct shell commands no longer interrupts an in-flight turn.",
+          "tag": "rust-v0.99.0"
+        },
+        {
+          "kind": "New",
+          "text": "Image attachments now accept GIF and WebP inputs in addition to existing formats.",
+          "tag": "rust-v0.99.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added /statusline to configure which metadata appears in the TUI footer interactively.",
+          "tag": "rust-v0.99.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now shows non-file layer content in /debug-config.",
+          "sha": "f6dd9e37e770cdab2bc11c8798a2c3ac9e31bd2f"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now uses more powerful machines for building Windows releases.",
+          "sha": "444324175e61ddb419bd9e80c2b417440aa37879"
+        },
+        {
+          "kind": "Improved",
+          "text": "Increased file watcher debounce duration from 1s to 10s.",
+          "sha": "81c534102edc200e5662ff4d6473f67d0401f0f5"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 32,
+      "releases": [
+        "v0.223.3"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Edit Prediction: Added support for multiple edit prediction providers.",
+          "tag": "v0.223.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed \"too many file descriptors\" error on macOS.",
+          "tag": "v0.223.3"
+        },
+        {
+          "kind": "New",
+          "text": "Added Azure as a supported Git provider.",
+          "tag": "v0.223.3"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added the ability to send selections from terminals into the Agent thread.",
+          "tag": "v0.223.3"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added automatic blocking for certain known-bad tool uses.",
+          "tag": "v0.223.3"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Improved wording of confirmation label text in agent thread.",
+          "tag": "v0.223.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed sccache --show-stats not working sometimes on windows.",
+          "sha": "11d812cd87176daed5678aba8e312e8c5e1d91e4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed double-close of fd in read fd on linux.",
+          "sha": "38800907ccca38ea45e6e3fdb102b3a351263dbf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed terminal pane showing welcome screen during loading.",
+          "sha": "3938403a01414fee7a667f903b72cab0684143b7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed another WrapPointCursor panic in spacer blocks.",
+          "sha": "40b468e69e5dcad58ea916e8a2984c3aa62890e1"
+        },
+        {
+          "kind": "New",
+          "text": "Added click with modifier to set default for side-by-side diff toolbar buttons.",
+          "sha": "6f09ead50e57f013884ec3c26400fa6383d7cd20"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 58,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Escape raw HTML in chat messages instead of rendering it.",
+          "sha": "bebba124e884d47156fc08f8ac017f459b75bec6"
+        }
+      ]
+    }
+  ]
+}

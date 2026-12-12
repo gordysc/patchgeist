@@ -1,0 +1,215 @@
+{
+  "date": "2026-09-28",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Prevented Windows PTY helper crashes in watch mode.",
+          "sha": "b21f3b71913370a1a650a61fd9082f992d40e657"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Made Linux URL handlers discoverable with the app icon.",
+          "sha": "7733bc839e23e19467a70b11a0bcedf6ffe8f1a3"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 46,
+      "releases": [
+        "v1.18.33"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "MCP browser launch failures are now reported when the launcher exits immediately.",
+          "tag": "v1.18.33"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Cloudflare AI Gateway models now honor provider response and stream timeouts.",
+          "tag": "v1.18.33"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Gemini thinking defaults and effort options now match the supported controls across model generations.",
+          "tag": "v1.18.33"
+        },
+        {
+          "kind": "New",
+          "text": "Added daily model rankings.",
+          "sha": "661b7c5548b17e711a3da3a9545616f34caf11f5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Polish Go limits chart on mobile.",
+          "sha": "3c893f0a166cfc433819b4eff65d2e6c7696a1c9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Wait for agent and model before auto-submitting --prompt.",
+          "sha": "8c1ce954d0171860a2c64f96d7ec5ec40c5e8f54"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 42,
+      "releases": [
+        "rust-v0.158.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Configured copy-on-select and right-click paste in the fullscreen TUI.",
+          "tag": "rust-v0.158.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Terminal input approval is enabled by default for commands running with elevated permissions.",
+          "tag": "rust-v0.158.0"
+        },
+        {
+          "kind": "New",
+          "text": "Image generation and editing can explicitly request transparent backgrounds, and edits now accept file-backed conversation images.",
+          "tag": "rust-v0.158.0"
+        },
+        {
+          "kind": "New",
+          "text": "Connected to MCP servers that require pre-registered OAuth client secrets.",
+          "tag": "rust-v0.158.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex resolves windows sandbox PowerShell fallbacks on the exec server.",
+          "sha": "f5430515a8acf9251f60cacae6c86ae43686c960"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reuse the HTTP connection pool for remote plugin requests.",
+          "sha": "bfdb1571780b326ce978696de12b1d81b5e978f2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skipped remote Git discovery for Guardian diff paths.",
+          "sha": "46d2585ea4347fe93446db57ec3e07ef234907e8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex avoids collecting unused Git metadata in skill analytics.",
+          "sha": "011f803f3cd44802354873de259778913c56ef94"
+        },
+        {
+          "kind": "Improved",
+          "text": "Surface realtime voice catalog failures in the terminal interface.",
+          "sha": "15c08beee2d917f8d4f10bae1917bbcee21308df"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.284"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Claude Sonnet 5.5 (claude-sonnet-5-5), now the default Sonnet model on the Anthropic API — 1M context, $2/$10 per Mtok with $0.20/Mtok cache reads.",
+          "tag": "v2.1.284"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed claude mcp add reporting success when managed settings restrict MCP servers to plugins.",
+          "tag": "v2.1.284"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved claude plugin marketplace add to say when it replaces a marketplace already added under the same name from a different source, and how to undo it.",
+          "tag": "v2.1.284"
+        },
+        {
+          "kind": "New",
+          "text": "Added /mcp reconnect all in the interactive terminal to retry every MCP server that failed to connect or needs authentication at once.",
+          "tag": "v2.1.284"
+        },
+        {
+          "kind": "New",
+          "text": "Added /rate-limit-options to /help and the command menu for claude.ai subscribers.",
+          "tag": "v2.1.284"
+        },
+        {
+          "kind": "New",
+          "text": "Added a \"Yes, but ask again next time\" answer to auto mode's prompt before a read outside the working directories.",
+          "tag": "v2.1.284"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Paste Finder file paths instead of icons.",
+          "sha": "fd889a2741891ee45116cb6131052d7fad220886"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 25,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed paste crash with out-of-order marks.",
+          "sha": "2280e5d95e777c942733e14778b4adf69b126895"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic when showing pending input in a read-only buffer.",
+          "sha": "5becf8b5910fd538ccc5489e8edd3fde32917fad"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for customizable soft wrap indentation.",
+          "sha": "4f70d91bda7ec5f5600a000a0dc34391d9f1e96f"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 592,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Showed the web conversation in native chat windows.",
+          "sha": "f319fd36a3c8820ca7031512dfb31d434065bd7d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Finish remote session turns faster when files did not change.",
+          "sha": "1730d1cba7d3729fa6ef99b4b35b84f6cdcfa8db"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Opened voice setup before history admission.",
+          "sha": "3da238d5e385f4f36e75f1aa64a9744298093989"
+        },
+        {
+          "kind": "New",
+          "text": "Showed open and running sessions beside online people.",
+          "sha": "8e57f5447edd469333772292f2fafb2f913f99a9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Started worker launch helpers faster on session hosts.",
+          "sha": "ed911c3e467792a94eb2167ecbaea0728ddff92a"
+        }
+      ]
+    }
+  ]
+}

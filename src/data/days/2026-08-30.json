@@ -1,0 +1,90 @@
+{
+  "date": "2026-08-30",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pick, share, and receive files in threads.",
+          "sha": "86c9a9288b5704e79bbe68fb0834d56036456f3e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Opened agent images in expanded preview.",
+          "sha": "8f525af5afa93dff58775030d9b503d3bda36b7b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reduced title bar scroll fade height.",
+          "sha": "6e324b9bbfc72e694c3c16abeb59716c37fc02d5"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Sanitize empty Bedrock tool input keys.",
+          "sha": "1a3aee39def27d4376c4f0f12edd6288595d091e"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex adds vim search motions to the composer.",
+          "sha": "63d213884daea50e4f74efc192cdc44f549b67d5"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Removed legacy session RPC facade.",
+          "sha": "984846b785cf9e6d7e14dc7346c266d032cee49b"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 456,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Avoided voice session expiry while waiting for microphone access.",
+          "sha": "6f3b26f6a3bbd7c67c75574d1cc291a5e8243858"
+        },
+        {
+          "kind": "New",
+          "text": "Added secure PWA approval notifications and preferences.",
+          "sha": "20a61477998cbf78f2906639a49f5dda7ec1476b"
+        },
+        {
+          "kind": "New",
+          "text": "Added CRT terminal theme.",
+          "sha": "ee6dfc34e6a031867154c5baa53a5c6d637e2b97"
+        },
+        {
+          "kind": "Improved",
+          "text": "Loaded web chat history in larger, faster batches.",
+          "sha": "cd3543fe715dabbb86d6f090293ef350233d7e0b"
+        },
+        {
+          "kind": "New",
+          "text": "Name share URLs after their sessions.",
+          "sha": "6c93c1cb4ffc1d4deafca33ac5885da31445500a"
+        }
+      ]
+    }
+  ]
+}

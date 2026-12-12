@@ -1,0 +1,190 @@
+{
+  "date": "2026-11-02",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 25,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Hidden overlay panels now stay out of macOS Spaces.",
+          "sha": "9d3146896ebfc2464c8c1ef116ea4716b36bc561"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 62,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The pull request code tab derives its file model once per diff load.",
+          "sha": "30084f0018c5751a07291222e8d04e16d513700a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Files with brackets in their names attach on Android.",
+          "sha": "b12ab30950b7231c50410703befb922464292e8b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Connection diagnosis no longer blames the host while this device's sign-in loads.",
+          "sha": "a821f039c159174b08aab8d1f39b5c8e588d416e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved scroll position when expanding work details.",
+          "sha": "ec3ebdbb67680845bbc596ec475649bcc3ae1fc5"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 54,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Web permissions now match the URL that was actually requested.",
+          "sha": "805a4b8200274b036d241878ac5b12c46771ad3e"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 59,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles model selection after provider setup correctly.",
+          "sha": "4515bc6df0c06654dfce43f03de98e5b494a3ce7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex keeps HTTP fallback active for the rest of the session.",
+          "sha": "44604499214999fd863013ab85947a6cb9283391"
+        },
+        {
+          "kind": "New",
+          "text": "Codex allows hosted child threads to inherit a root session ID.",
+          "sha": "52b45262754bbe8712c9d385e7a5705b406fdec9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Respected delivery boundaries for injected agent messages.",
+          "sha": "ac21e5879025b7f8f2e3f6c060db207348a270e2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex moves agent message-board backend construction into the extension.",
+          "sha": "9da07658e28a8bd4b31063abec183f302a279882"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 60,
+      "releases": [
+        "v1.5.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Tool arguments now use JSON Schema validation, so TypeBox-only features no longer apply and validation errors use pi-schema wording.",
+          "tag": "v1.5.0"
+        },
+        {
+          "kind": "New",
+          "text": "Pi update can update Pi through a wrapper or another package manager.",
+          "tag": "v1.5.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updated the built-in model catalog to models.dev v2.",
+          "tag": "v1.5.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "/model and /scoped-models now show a model's name next to its ID when the name adds words the ID lacks.",
+          "tag": "v1.5.0"
+        },
+        {
+          "kind": "New",
+          "text": "Extension update changelogs: see what changed in installed extension packages on the next fresh launch after an update.",
+          "tag": "v1.5.0"
+        },
+        {
+          "kind": "New",
+          "text": "GPT-6.1 Terra: available through OpenAI, Azure OpenAI Responses, and OpenAI Codex, with tool search, mid-conversation thinking-level changes, and thinking off.",
+          "tag": "v1.5.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added persisted session-entry messageId and ISO timestamp to MarkdownTransformContext.",
+          "tag": "v1.5.0"
+        },
+        {
+          "kind": "New",
+          "text": "Issue triage UI shows untriaged issues and agent conversations.",
+          "sha": "00967748dc5a71e939214f962906d3c2d06b7c2a"
+        },
+        {
+          "kind": "New",
+          "text": "Example 59-chat keeps its messages in a table.",
+          "sha": "3c7a9ca0e7f1305c5b3a2606179a944a53ca97fd"
+        },
+        {
+          "kind": "New",
+          "text": "Chord v2 web and terminal surfaces (slice 11).",
+          "sha": "5bc41451654be22e79cc1a89ccc54a37f6d56691"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi keeps root $defs in Anthropic non-strict tool schemas.",
+          "sha": "4a6a58eb5978ebc46df5a2590e65959d7fe1cbf5"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed remote windows merging during session restoration.",
+          "sha": "7a349ce42df27b03c3ac16d478c88b8e1411607e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Windows shell detection for uppercase executable names.",
+          "sha": "b41a8b60a470e05b3bbb65512d47e7538dbb00e0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed SVG images in remote Markdown previews.",
+          "sha": "1d76f828eebf82e1e72d61ee542c51432730522b"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 464,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Report the screen recording duration and fps actually used.",
+          "sha": "9d149b2cec639504779b23b9bdc0341775670fc3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Report curated memory files excluded by provenance.",
+          "sha": "53a06f68e7297e78c065ca8ac526944d28113efa"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Name incompatible settings in thread rotation refusals.",
+          "sha": "ccac42bac50d3cde4119f1a80b30d0e3a0b24db2"
+        }
+      ]
+    }
+  ]
+}

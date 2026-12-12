@@ -1,0 +1,183 @@
+{
+  "date": "2026-04-04",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Proxy browser OTLP traces through the server.",
+          "sha": "04a1ae77e6b120c6d9b6a51768a1e411afe970be"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 14,
+      "releases": [
+        "v1.3.15",
+        "v1.3.14"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Prevented npm installs from failing when Arborist hits the compiled binary's node-gyp path.",
+          "tag": "v1.3.15"
+        },
+        {
+          "kind": "New",
+          "text": "Added macOS managed preferences for MDM-enforced config.",
+          "tag": "v1.3.14"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed revert chains so restoring an earlier message also restores the right snapshot state.",
+          "tag": "v1.3.14"
+        },
+        {
+          "kind": "Improved",
+          "text": "Restored git-backed review modes, including uncommitted and branch diffs.",
+          "tag": "v1.3.14"
+        },
+        {
+          "kind": "New",
+          "text": "Added a one-time confirmation before sharing a session for the first time.",
+          "tag": "v1.3.14"
+        },
+        {
+          "kind": "New",
+          "text": "Added file mentions in review comments.",
+          "tag": "v1.3.14"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed redundant Kimi skill section.",
+          "sha": "c08fa5675fd57daad60a6cf9bbb6f593e2c66f7a"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added headers that track the history of the context window.",
+          "sha": "9e19004bc2c445bcb0e67b931541f4401d93a9a3"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.92"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The /tag command has been removed.",
+          "tag": "v2.1.92"
+        },
+        {
+          "kind": "New",
+          "text": "Added per-model and cache-hit breakdown to /cost for subscription users.",
+          "tag": "v2.1.92"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed subagent spawning permanently failing with \"Could not determine pane count\" after tmux windows are killed or renumbered during a long-running session.",
+          "tag": "v2.1.92"
+        },
+        {
+          "kind": "Improved",
+          "text": "/release-notes is now an interactive version picker.",
+          "tag": "v2.1.92"
+        },
+        {
+          "kind": "New",
+          "text": "Added interactive Bedrock setup wizard accessible from the login screen when selecting \"3rd-party platform\".",
+          "tag": "v2.1.92"
+        },
+        {
+          "kind": "Improved",
+          "text": "Remote Control session names now use your hostname as the default prefix, overridable with --remote-control-session-name-prefix.",
+          "tag": "v2.1.92"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed /vim command (toggle vim mode via /config → Editor mode).",
+          "tag": "v2.1.92"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Resource collision precedence, user/project skills override package skills.",
+          "sha": "a7acef92a78c1ac57b97562ed0843fbfcae25e24"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now forwards rpcClient subprocess stderr to parent in real-time.",
+          "sha": "72a43dc0636e30fd93958aa3b006a4d202f24b58"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Handled async fs.watch error events in theme watcher.",
+          "sha": "5e5eeb9603fdd78d07aad81dcd724d992de2e928"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added reasoning effort field to OpenAI compatible model configuration.",
+          "sha": "49ebe4bd6197003cc5dec97c1989a4b2a70601c8"
+        },
+        {
+          "kind": "New",
+          "text": "Added display handle implementation for Windows, update it for macOS.",
+          "sha": "5375ca0ae27bf11713cf319358ac289db16cc749"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 896,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added chat thinking selector.",
+          "sha": "3017a71bb7662b6fe12a3ffd531f48eea7fa831c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reused native base URL for Kimi web search.",
+          "sha": "b6b1d5dd6c00ce40e89d0ec9fa368ea3849d7db9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented overview access grid layout overlap on resize.",
+          "sha": "96aea0a6d601c9764cafa13a05d8e4eb3b080b1f"
+        },
+        {
+          "kind": "New",
+          "text": "Added qwen provider and video generation.",
+          "sha": "e3ac0f43df3e4b436cf9b680d9fd00a9c6767f0a"
+        },
+        {
+          "kind": "New",
+          "text": "Added task batching support via HEARTBEAT.md.",
+          "sha": "103bebd651a5fe4e123fe4e7a1c0d66a9181327d"
+        }
+      ]
+    }
+  ]
+}

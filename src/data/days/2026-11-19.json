@@ -1,0 +1,343 @@
+{
+  "date": "2026-11-19",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 35,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The WebGL fallback now renders correctly and recovers after browser graphics resets.",
+          "sha": "b6f5d00259b24c631ed9e2c8f26a47595b89b183"
+        },
+        {
+          "kind": "Improved",
+          "text": "Decorated Wayland windows now have rounded bottom corners.",
+          "sha": "5f68f577fb210c81ed3c4664237ad19c30b77324"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 275,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Thread shell item counts no longer sum every run the thread has had.",
+          "sha": "2bba2564cafd651a1ca36de1b2b8492ad9124498"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SVG text with font-variation-settings no longer crashes Android.",
+          "sha": "2c2191789ae7f07b8b2d485f138b4dc7fefce9da"
+        },
+        {
+          "kind": "New",
+          "text": "Pull request files follow the same review order as web.",
+          "sha": "210996207d3c9327c1dcbb12cd958abdfa72e5ae"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Middle-click paste ignores the GNOME key outside GNOME.",
+          "sha": "5db8cca50a03e23dcc1cabb869962db7228652e3"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 76,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Shows the composer focus ring only when focus arrives by keyboard.",
+          "sha": "19ee066471316a14ac307c7b5d6afbd7c9fd4807"
+        },
+        {
+          "kind": "New",
+          "text": "Added previous and next match buttons to conversation search.",
+          "sha": "88c90d08add7dd899a0caefc15609fdbb1d4b2ed"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Opened PowerShell 7 from Open in PowerShell on Windows.",
+          "sha": "09cc0c7a59e08dda5fdfb09696f565b52f3cd10e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Respected repository line endings and symlinks in git diffs.",
+          "sha": "0a297bf15de78acc4dce99b837b7e5879c1ff20b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Spawn Windows pipe processes suspended before joining their job.",
+          "sha": "773b9d0ec297a3ebf8a794b17b4e4da6efdc1a5e"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 68,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Prevented remote app-server shutdown from hanging on a full queue.",
+          "sha": "ab00c6d640e19d771d77859dc3eeff66f8a9168f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex shares slash command argument range mapping in the terminal interface.",
+          "sha": "d0264b756e02078c16eb51e96556a2a494421887"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex refreshes plugin recommendations after installed state changes.",
+          "sha": "6a8a81166aa243fe210382dfe988d94a70a4bef2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex refreshes open sidebar file previews when files change.",
+          "sha": "81ef12b6174a0a04cb8f6ee337fcde61686a6ab8"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.329",
+        "v2.1.328"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a trust dialog warning that says where a folder's hooks are declared.",
+          "tag": "v2.1.329"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed repeated sign-outs on macOS when Claude Code could read the Keychain but not save to it.",
+          "tag": "v2.1.329"
+        },
+        {
+          "kind": "Improved",
+          "text": "Self-hosted runner: Fixed --push-outcome-on-release sometimes deleting a session's branch on the git host.",
+          "tag": "v2.1.329"
+        },
+        {
+          "kind": "New",
+          "text": "Added this session's scheduled tasks, /loop wakeups, the goal and this conversation's forks to /tasks.",
+          "tag": "v2.1.329"
+        },
+        {
+          "kind": "New",
+          "text": "Added a warning in the conversation, in Claude Desktop and other non-interactive hosts, when hooks in managed settings fail to load.",
+          "tag": "v2.1.329"
+        },
+        {
+          "kind": "New",
+          "text": "Added a \"Server message\" row to a server's page in /mcp that shows the JSON-RPC error message of a remote HTTP MCP server that refuses the connection.",
+          "tag": "v2.1.329"
+        },
+        {
+          "kind": "New",
+          "text": "Added auto mode for Claude Opus 4.6 and Sonnet 4.6 on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude apps gateway.",
+          "tag": "v2.1.328"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a paste or a terminal's reply being typed into the prompt when a slow connection cut it in two.",
+          "tag": "v2.1.328"
+        },
+        {
+          "kind": "Improved",
+          "text": "Self-hosted runner: Added --repository-folder to name the folder that sessions use for a repository at --capacity 1, in place of its path under the base folder.",
+          "tag": "v2.1.328"
+        },
+        {
+          "kind": "New",
+          "text": "Added a warning when a message from a session that skips permission prompts may be held and dropped by a cloud session.",
+          "tag": "v2.1.328"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for apps that embed Claude Code to switch on the policy plugin's allowManagedModsOnly option.",
+          "tag": "v2.1.328"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Claude being told that cloud sessions can never reply.",
+          "tag": "v2.1.328"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.5.13",
+        "1.5.12"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed agents starting a swarm on their own when you hadn't typed /swarm.",
+          "tag": "1.5.13"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved mouse selection in Markdown tables in the full screen (altscreen) rendering mode and the artifact viewer: a drag that starts in a table now follows its columns.",
+          "tag": "1.5.13"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed model pickers in editors connected through agy acp.",
+          "tag": "1.5.13"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed custom models in settings.json ignoring modelFeatures flags set to false.",
+          "tag": "1.5.13"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Ctrl and Alt shortcuts.",
+          "tag": "1.5.13"
+        },
+        {
+          "kind": "New",
+          "text": "Added split view to the Remote Control browser view.",
+          "tag": "1.5.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed agent turns stopping with an error after a brief connection problem.",
+          "tag": "1.5.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved Markdown headings in agent responses and artifacts.",
+          "tag": "1.5.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved /fork for conversations whose artifact folder has grown large.",
+          "tag": "1.5.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the Remote Control browser view crashing on a conversation that contains @ mentions pasted back from a Markdown export.",
+          "tag": "1.5.12"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A session's sidebar status shows working while any of its conversations runs.",
+          "sha": "653f332b6fe22e2e927dd3d553d20234a3de27f0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi keeps the SIGTSTP listener tied to terminal ownership.",
+          "sha": "3107a58d2e9a1b426a94bf877bd58dd1282cd1ae"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Send Codex system prompt as leading developer item.",
+          "sha": "edfe6b2ef32283d31efc9e26db86fe48be19d3b2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Flush stdout before exiting after stopping a terminal interface.",
+          "sha": "7c05885bc401d24f6ac0f250f5aa5a07a419899a"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed removal of registry agent versions that are still in use.",
+          "sha": "07278eddc4ac21de2adb5e3e4ca860285c5825e6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adds support for global skills over SSH, WSL, and dev containers.",
+          "sha": "0cc1ffb6b324165ec173a016c5548520c1eeb7ec"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed regex replacement of capture groups before non-ASCII text.",
+          "sha": "10c56fa0c69915a09ebc4cdf17b1e2bc53ac4db0"
+        },
+        {
+          "kind": "New",
+          "text": "Added proxy events, TCP port and Unix socket grants, and hidden paths.",
+          "sha": "2cc3c8ec76ee8b0d6b6cf7c114a605592c94e45a"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 310,
+      "releases": [
+        "v2026.11.6"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Knowledge on Windows — Restored Knowledge writes on Windows.",
+          "tag": "v2026.11.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reliable long-running model turns — Preserved append-only provider history, exact Responses tool-argument bytes, and final replies from long, tool-heavy Claude CLI turns.",
+          "tag": "v2026.11.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Better conversation continuity — Kept loaded chat history visible during compaction and allow iOS Talk turns to continue beyond the previous 30-second cutoff.",
+          "tag": "v2026.11.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Automation continuity — Kept scheduled automations running when their chat identifier changes.",
+          "tag": "v2026.11.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Skipped unnecessary declaration builds during ordinary Git updates while preserving explicit build settings and release-build behavior.",
+          "tag": "v2026.11.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Large file reads — Stopped scanning after the requested text page instead of loading the whole file, while preserving continuation and text-encoding handling.",
+          "tag": "v2026.11.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Made plugin and skill install cards more compact in chat.",
+          "sha": "6fe02fc7d4b908dc67f7b9c1ec578f8077126ef3"
+        },
+        {
+          "kind": "New",
+          "text": "Shared an agent as a template from the agent menu.",
+          "sha": "fce78dba5855749c11e62869c7742fe7bceae407"
+        },
+        {
+          "kind": "Improved",
+          "text": "Defer transcript search snippets and retain reader scope.",
+          "sha": "c4737e7cc8a545d8b0a0e5419c2153589ce9aca8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Greet new agent users in their selected language.",
+          "sha": "f03cea11e22279aff7be580296b1fc025537614c"
+        }
+      ]
+    }
+  ]
+}

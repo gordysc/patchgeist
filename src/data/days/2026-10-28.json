@@ -1,0 +1,257 @@
+{
+  "date": "2026-10-28",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 110,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "A key press now redraws a resting macOS window immediately.",
+          "sha": "9d64f0e9a404a318595be96eb029fe8e8847d811"
+        },
+        {
+          "kind": "Improved",
+          "text": "Comboboxes can show a borderless search field and an option list sized to the window.",
+          "sha": "f605937e4aa246694a7a71fbb671cad5cd3e7d69"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can blur their own content behind an element.",
+          "sha": "1fb3993fb3f009253df85889c3baad72eb88bb90"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 113,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Android split content keeps a gap at the screen edge.",
+          "sha": "949929dda5df97bc2084290fbe761c41b23665f7"
+        },
+        {
+          "kind": "New",
+          "text": "Showed T3 Connect tunnel usage and push full accounts to T3 Chat.",
+          "sha": "9f33a1c8361e18f553b387cbb5d3c2c62d56f8ba"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reduced remote reconnect and command delays.",
+          "sha": "9910c0e87469a44a18ce5c381533fc0a06c81ef1"
+        },
+        {
+          "kind": "New",
+          "text": "Mark PR files viewed with shift-click.",
+          "sha": "ff424802edd1560fd99fe163e678b67ec09f69b3"
+        },
+        {
+          "kind": "New",
+          "text": "F6 moves between workspace areas, and the sidebar is keyboard navigable.",
+          "sha": "2525252c968317a80b2e8b9e774915918196aaeb"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 51,
+      "releases": [
+        "v1.19.5",
+        "process-daemon-v0.3.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Failed TUI worker requests now return an error instead of leaving the caller hanging.",
+          "tag": "v1.19.5"
+        },
+        {
+          "kind": "New",
+          "text": "The OpenCode terminal package 0.3.2 is available on npm with protocol version 7.",
+          "tag": "process-daemon-v0.3.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Shows the current language in the footer select.",
+          "sha": "587f2cbb8245854fc5a2d5a231cf614b523beaf8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Document Bedrock Mantle base URL per model.",
+          "sha": "410644a1a1f860a3b50cc39ac372e0041ecb3c6d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Let search be awaited or chained like a Promise.",
+          "sha": "711802c3a3f2709d49bd193eff2c87da25435b36"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Always list OpenCode free models in the model picker.",
+          "sha": "77a0fd6f3b247235b09941d55ff0faf72be1dae4"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 59,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles app-server thread listener startup and shutdown races correctly.",
+          "sha": "575cc5351efff4380396c0d76f0e93886e4c1806"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds google Cloud Vertex AI setup to terminal interface onboarding.",
+          "sha": "f91edce53b09d71b9ac38aaf05134c9a657a8be8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Loaded terminal interface plugin mentions from installed plugins.",
+          "sha": "f5f1d598566c97f504bf31260287980d29339992"
+        },
+        {
+          "kind": "Improved",
+          "text": "Declare the image generation result type in code mode.",
+          "sha": "d359945843dbb73b89204b1f793f7737ba39f821"
+        },
+        {
+          "kind": "Improved",
+          "text": "Limit concurrent image availability checks to eight.",
+          "sha": "55503b23d4cfcef7ad2dd0acf409143832ec01d2"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.4.9"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added image pasting through your terminal's own paste shortcut.",
+          "tag": "1.4.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed invisible U+FFF9 and U+FFFA characters reaching the terminal around wrapped code in agent replies.",
+          "tag": "1.4.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved agy plugin validate to warn when a plugin's name isn't lowercase kebab-case.",
+          "tag": "1.4.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved the position indicator under long /diff lists to say what it counts.",
+          "tag": "1.4.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed always-allow rules for multi-line commands.",
+          "tag": "1.4.9"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 78,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pi adds prompt template documentation eval.",
+          "sha": "9628c84809ab657ff47237bc63e3052cac4587fa"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 17,
+      "releases": [
+        "v1.26.2"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Improved ACP configuration defaults to apply only to new conversations, preserving session settings when reopening existing conversations.",
+          "tag": "v1.26.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed hangs when restoring agent threads with subagents.",
+          "tag": "v1.26.2"
+        },
+        {
+          "kind": "New",
+          "text": "Improved fuzzy searching in agent model and configuration option pickers for Zed Agent and third-party ACP agents, while keeping search preparation off the UI thread.",
+          "tag": "v1.26.2"
+        },
+        {
+          "kind": "New",
+          "text": "Improved debugger hovers with an expandable, keyboard-accessible variable tree.",
+          "tag": "v1.26.2"
+        },
+        {
+          "kind": "New",
+          "text": "Improved OpenCode compatibility when replaying DeepSeek reasoning and disabling thinking for Google models.",
+          "tag": "v1.26.2"
+        },
+        {
+          "kind": "New",
+          "text": "Improved fuzzy search ranking in the File Finder.",
+          "tag": "v1.26.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed crash when expanding an ACP subagent card.",
+          "sha": "c693e6a893571ed3345d112cede845a64cb9eeb4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed local file opens with remote workspaces.",
+          "sha": "fae4b2ea4fb339a2fb91b2b4c51a591172ba946e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed auto-compaction not repeating during long turns.",
+          "sha": "2daea4d488629f501e643557c71e169911ae4225"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed npm-based registry agents failing to launch after a broken install.",
+          "sha": "8767f1530c93cd2d34bc227fef58017af4dc3857"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 423,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Agents can no longer grow pages past a read-sized budget, and can extract sections instead.",
+          "sha": "ff2d7187a57c449db6190e3b7dc933f30bf2ac37"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reused budgeted JSON when encoding chat history.",
+          "sha": "70beb83502dfedfbc9b695cb92e185fcb2534b78"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keyboard shortcut hints show on phones without a keyboard.",
+          "sha": "75b14157733c0c72c00e4b8b5ef6b180ac10af49"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept workspace file-size error prefix private.",
+          "sha": "67a7001050ff57c67f73123713670e3e0af234ad"
+        }
+      ]
+    }
+  ]
+}

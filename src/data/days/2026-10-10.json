@@ -1,0 +1,187 @@
+{
+  "date": "2026-10-10",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 124,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Users can now choose the microphone order for voice input.",
+          "sha": "2a4ee339827e480da6ad0139585cf634a46ff73e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Muse turns no longer fail on Windows.",
+          "sha": "953edeec9dcddd7afc582926eb1b65cfd82dc784"
+        },
+        {
+          "kind": "New",
+          "text": "Added provider wizard no longer shifts sideways while it grows.",
+          "sha": "500cb4266f2bb290aba2c2038295500ff7b25188"
+        },
+        {
+          "kind": "New",
+          "text": "Draft screen project picker is searchable.",
+          "sha": "b744bded016b15b9b5ade552a3e28270ac20176f"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Copilot fallback routing now follows the packages listed on models.dev.",
+          "sha": "823ac87f583336c39449444920144d346a1e3d6c"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Codex keeps startup modals protected when terminal input draining times out.",
+          "sha": "34f33e4ada8f417203d87f3b5858c97add8dad6b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex keeps agent command center rows stable across progress updates.",
+          "sha": "1badea29abf49e56530a778ac3bb2d3da3bc4d5e"
+        },
+        {
+          "kind": "New",
+          "text": "Codex allows model catalogs to override incremental tool notices.",
+          "sha": "e4490eff65d9f4dcd986f140e81927058bfa296d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Verify reset notification during code-mode host recovery.",
+          "sha": "b871a1b9f6eb58aa21ec6c307b5b08b1ba5b2613"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.3.3"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added support for a root-level agents.json in plugins, so a plugin can declare its subagents the same way it declares skills and rules with skills.json and rules.json.",
+          "tag": "1.3.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed an expired or revoked sign-in showing an unclear error mid-session.",
+          "tag": "1.3.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved error messages: a request that fails with an HTML error page.",
+          "tag": "1.3.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /diff showing the error from git diff HEAD instead of the real cause.",
+          "tag": "1.3.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a stopped subagent staying in the active agents list while it still had an approval pending.",
+          "tag": "1.3.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /keybindings silently doing nothing when the configured editor can't be found.",
+          "tag": "1.3.3"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The scheduler now keeps ownership records only for live work.",
+          "sha": "ea448f454af474f3e2fe9733b331e17b0662f5d6"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed markdown preview font setting fallback values.",
+          "sha": "96984225abc235519e66b5c6c9ed23b87621f868"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 511,
+      "releases": [
+        "v2026.10.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Workboard sidebar navigation and personal board pinning.",
+          "tag": "v2026.10.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved admitted chat, cron, and Gateway turns during model-catalog updates.",
+          "tag": "v2026.10.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Let the selected memory plugin own the pre-compaction memory flush.",
+          "tag": "v2026.10.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added Claude Haiku 5.5 support.",
+          "tag": "v2026.10.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Plugins installed from local folders or links can now use isolated state and separate queues.",
+          "tag": "v2026.10.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Migrated existing agents to local Claws.",
+          "tag": "v2026.10.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added Solid chat render lifecycle.",
+          "sha": "de691c1ec3c0f4e84e449a7b9d1991504fd9daed"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skipped the public-reader bounce on proxy chat reloads.",
+          "sha": "430f975aacee445525c4663aa88ed1590f2f08b1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Opened device capture directly for Android photo attachments.",
+          "sha": "0d3cfe67d3a36523e7f608d3fb21266c5db3d8c3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept routed CLI prompts off the owner's side in chat history.",
+          "sha": "97e81ce0d5d96449449b545b80fb0c989c591c78"
+        }
+      ]
+    }
+  ]
+}

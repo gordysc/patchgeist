@@ -1,0 +1,345 @@
+{
+  "date": "2026-11-17",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Mouse-wheel scrolling can pass from a nested area to the surrounding scroll region.",
+          "sha": "10a39584cc1ff739477be52e333a742a024ac956"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Screen readers now announce each control once and navigate web prompts line by line.",
+          "sha": "32eb78110365d89ad21b620d7ccc0753f9bb8c02"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Checkboxes, tabs, switches, radio buttons, and menu options now announce their labels once.",
+          "sha": "cca5df6fafb4721d96fe105f126ebfd2ec351bb6"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 189,
+      "releases": [
+        "v0.1.10"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A quote in a sent message shows as an inset card.",
+          "tag": "v0.1.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "New worktrees refresh their index once, so captures and status stop re-hashing every file.",
+          "tag": "v0.1.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "T3 Connect device approval.",
+          "tag": "v0.1.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Cmd+F now searches the page in the integrated browser.",
+          "tag": "v0.1.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Focused the primary action when confirmation dialogs open.",
+          "tag": "v0.1.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Imported ACP sessions show their native history.",
+          "tag": "v0.1.10"
+        },
+        {
+          "kind": "New",
+          "text": "Theme CSS can hold 100,000 characters.",
+          "sha": "9d28fc921be19a7314376f6438242dcb838eb221"
+        },
+        {
+          "kind": "Fixed",
+          "text": "File search keeps Git-ignored files a.ignore re-includes.",
+          "sha": "54ad956ff229045bc6d9a844457426d009c10250"
+        },
+        {
+          "kind": "New",
+          "text": "Drag file pills into Explorer on Windows.",
+          "sha": "9830b857dea6aa402af0bcbaa77601e2284300d5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "MCP app full screen header clears the native window controls.",
+          "sha": "2df750e0c94559c9e917d68826f642499e9c9a1c"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 93,
+      "releases": [
+        "v1.19.6"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Sessions with many images no longer send oversized requests.",
+          "tag": "v1.19.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "OpenCode 1 now offers the upgrade to OpenCode 2.0.",
+          "tag": "v1.19.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps the browser pane live while resizing panels on macOS.",
+          "sha": "09b7b1e726ec4098ab063b51c76d2ecdc30003e7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Shows either the variant or the budget on a model row, never both.",
+          "sha": "887f6cd44bbb5e68826ef53e76047b7e9e34c3ca"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reload Recent only when a root session is created.",
+          "sha": "1addb95724f086c34b1cda9ba4f18da568bc2966"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Focus the composer after switching session tabs by shortcut.",
+          "sha": "9c6b33783c7c2e5ed6ba04dd929b3e7360588070"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored fading notice dividers in the new timeline.",
+          "sha": "a60a9d01545cd8953d4101814a69b4c05311b690"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 95,
+      "releases": [
+        "rust-v0.169.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "rust-v0.169.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses the local session index in the multi-backend resume picker.",
+          "sha": "ea6b64fd12b804ca1fbce54f772df6ac44d538ad"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds reusable per-agent reviewer conversations to Guardian v3.",
+          "sha": "18d82cf7eb77d4047d79909e1ecae0b5ee22f0af"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles node launcher detection in the standalone installer correctly.",
+          "sha": "53cd1894aa94185668d76e212e793e7950294f24"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex shares picker setup for the terminal interface status line and terminal title.",
+          "sha": "7d7af7b903a82123ce9362f8ac5a7048d924918d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Log macOS user verification enrollment failure diagnostics.",
+          "sha": "8011b92bc82d4cc1b6dc3f35c0cd28768c797c97"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.327"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a line when a resumed session's earlier messages can't be loaded.",
+          "tag": "v2.1.327"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed claude mcp add and claude mcp remove with project scope deleting other top-level keys from .mcp.json.",
+          "tag": "v2.1.327"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed some pre-started background sessions to be discarded after an account change.",
+          "tag": "v2.1.327"
+        },
+        {
+          "kind": "New",
+          "text": "Added a confirmation before /install-github-app changes a repository.",
+          "tag": "v2.1.327"
+        },
+        {
+          "kind": "New",
+          "text": "Added a note in /config when other settings override a row.",
+          "tag": "v2.1.327"
+        },
+        {
+          "kind": "New",
+          "text": "Added x-claude-code-managed-settings-checksum to the gateway hint headers.",
+          "tag": "v2.1.327"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.5.10"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added accept-edits mode to --remote-agent sessions: Shift+Tab now switches between the default mode and accept-edits instead of doing nothing.",
+          "tag": "1.5.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed agy acp leaving a session's subagents and background tasks.",
+          "tag": "1.5.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved click-to-expand in the full screen (altscreen) rendering mode: items you can click.",
+          "tag": "1.5.10"
+        },
+        {
+          "kind": "New",
+          "text": "Added a Quote button to the Remote Control browser view: select text in an agent response and click Quote to add it to your next message as a quote.",
+          "tag": "1.5.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Auto mode asking for approval to read files outside the workspace even when Non-Workspace Access is turned on in /config.",
+          "tag": "1.5.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the agent writing LF line endings when it appends to a file that uses CRLF line endings, as is common on Windows.",
+          "tag": "1.5.10"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi now uses codex's context windows for GPT-6.2 (500K Sol, 272K Astra).",
+          "sha": "cead615b48b80d1c61eecab2f0b576d16eeaf4c5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi lets a top-level navigation open a relayed image or file.",
+          "sha": "9534ecad5cf5c28565120c1a371eadd50bbeec0f"
+        },
+        {
+          "kind": "New",
+          "text": "Slice 1 redo and slice 26, the release build and the p3 command.",
+          "sha": "5f89cc0a7df669813650bfdac498f8ff865e8233"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added action to fold document at the current line's indentation.",
+          "sha": "df5cf7b71828ae0677283ce40af03a0632fe8659"
+        },
+        {
+          "kind": "New",
+          "text": "Added Extra High thinking level for Gemini 4 Hydrogen.",
+          "sha": "698368515d17a602dd51ea61297e5412ce06f52f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed missing Vue prop completions when Emmet is enabled.",
+          "sha": "a701d985a8caac9c26f33e61afff4e102a32b303"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 355,
+      "releases": [
+        "v2026.11.5"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "More reliable model fallback — A configured primary account no longer blocks Claude CLI fallback, and OpenAI sessions recover from compaction item conflicts.",
+          "tag": "v2026.11.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Restart-safe conversations — Queued messages, send permissions, and final chat writes are retained across Gateway restarts.",
+          "tag": "v2026.11.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Telegram widgets — Interactive widgets now render in Telegram messages, including private-chat topics.",
+          "tag": "v2026.11.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Gateway reload — Configuration updates no longer hang when the file watcher wins the reload race.",
+          "tag": "v2026.11.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Content boundaries — Binary attachments no longer become garbled prompt text, and authenticated browser CDP URLs stay out of tool results.",
+          "tag": "v2026.11.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Safer updates — Failed Doctor or Gateway startup rolls back an activated update, while restored npm packages remain readable by non-root services.",
+          "tag": "v2026.11.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stopped listing chat attachments the Files panel can't open.",
+          "sha": "1b1d483d6b63d533da803e738830613824746c11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reduced allocations for limited UTF-8 file reads.",
+          "sha": "b655ceb82a783754e08578435f1c6292faf0fae0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved scrolling in touch dashboard panels.",
+          "sha": "91614b5c377897783779a55ad82f3e6cb594cb2a"
+        },
+        {
+          "kind": "New",
+          "text": "List a plugin section's pages in its own sidebar.",
+          "sha": "7338e1c1e4c1bd2a664e1964c3cb360d556083b8"
+        }
+      ]
+    }
+  ]
+}

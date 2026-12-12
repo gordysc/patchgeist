@@ -1,0 +1,228 @@
+{
+  "date": "2026-03-17",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added configurable model for git text generation.",
+          "sha": "579a69eb7756b2169d26299d36f936838db39caa"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed sidebar project drag clipping with variable-height items.",
+          "sha": "9ee8c4f5430a221d6569ba9c2f984d8501ec4fe5"
+        },
+        {
+          "kind": "New",
+          "text": "Added copy workspace path button to thread action menu.",
+          "sha": "d430a0624b570561a4d8eedc7c277fb6c31c46e1"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Avoided prompt tooltip Switch on startup.",
+          "sha": "dbbe931a18378215765706ef77750d1ca961d7d4"
+        },
+        {
+          "kind": "New",
+          "text": "Added prompt schema validation debug logs.",
+          "sha": "fee3c196c51329dec4a93095fc01a85d9e7b5dbb"
+        },
+        {
+          "kind": "New",
+          "text": "Added missing model lab names.",
+          "sha": "350df0b26130bb4873234697e3a9d3bde3bfce44"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 39,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now shows effective model in spawn agent event.",
+          "sha": "e8add54e5dda2fc6f49757aa939378a21b8515e9"
+        },
+        {
+          "kind": "New",
+          "text": "Codex saves the most recent model and reasoning effort in SQLite.",
+          "sha": "8e258eb3f57a42477b5811a54321263185136a6a"
+        },
+        {
+          "kind": "New",
+          "text": "Rename to get more explicit close agent.",
+          "sha": "4ed19b07664d28ef67592ab5d77aa30d13d3aba0"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.78",
+        "v2.1.77"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added effort, maxTurns, and disallowedTools frontmatter support for plugin-shipped agents.",
+          "tag": "v2.1.78"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed voice mode not working on WSL2 with WSLg (Windows 11).",
+          "tag": "v2.1.78"
+        },
+        {
+          "kind": "Improved",
+          "text": "Response text now streams line-by-line as it's generated.",
+          "tag": "v2.1.78"
+        },
+        {
+          "kind": "New",
+          "text": "Added StopFailure hook event that fires when the turn ends due to an API error (rate limit, auth failure, etc.).",
+          "tag": "v2.1.78"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed voice mode modifier-combo push-to-talk keybindings requiring a hold instead of activating immediately.",
+          "tag": "v2.1.78"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved memory usage and startup time when resuming large sessions.",
+          "tag": "v2.1.78"
+        },
+        {
+          "kind": "New",
+          "text": "Added allowRead sandbox filesystem setting to re-allow read access within denyRead regions.",
+          "tag": "v2.1.77"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed paste being lost when typing immediately after pasting.",
+          "tag": "v2.1.77"
+        },
+        {
+          "kind": "Improved",
+          "text": "Increased default maximum output token limits for Claude Opus 4.6 to 64k tokens, and the upper bound for Opus 4.6 and Sonnet 4.6 models to 128k tokens.",
+          "tag": "v2.1.77"
+        },
+        {
+          "kind": "Improved",
+          "text": "/copy now accepts an optional index: /copy N copies the Nth-latest assistant response.",
+          "tag": "v2.1.77"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed memory growth in long-running sessions from progress messages surviving compaction.",
+          "tag": "v2.1.77"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed ordered list numbers not rendering in terminal UI.",
+          "tag": "v2.1.77"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 29,
+      "releases": [
+        "v0.59.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Custom tools appear in the default system prompt only when they provide a prompt snippet.",
+          "tag": "v0.59.0"
+        },
+        {
+          "kind": "New",
+          "text": "Better terminal integration via OSC 133 command-executed markers.",
+          "tag": "v0.59.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed footer branch detection for Git repositories using reftable storage so branch names still appear correctly in the footer.",
+          "tag": "v0.59.0"
+        },
+        {
+          "kind": "New",
+          "text": "Better provider retry behavior when providers return error messages as responses.",
+          "tag": "v0.59.0"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can now access local bash operations.",
+          "sha": "9651e4114dd38ebcffd729b1892797841d690c2b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Corrected Bedrock Claude 4.6 context window to 200k.",
+          "sha": "d70dfbeb3ec4924b801307ce09de534313616d83"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 43,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed project search tooltip keybinding hint disappearing.",
+          "sha": "5d7e10e2e85b3924b86ae93fdd3b2e148cba3d43"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved sidebar design and behavior.",
+          "sha": "9f3e3be65f231d050a2618fb2555b4eb0bf1023a"
+        },
+        {
+          "kind": "New",
+          "text": "Added an option to disable the formatter.",
+          "sha": "4a3f891c2fb0dfbd9e92731772d8e508357f011b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Allowed all settings in the thread to apply immediately.",
+          "sha": "546c70aeca9d7c6948a7eb1277c0b761235aeb1c"
+        },
+        {
+          "kind": "New",
+          "text": "Added stream options.include usage for OpenAI-compatible API token usage.",
+          "sha": "905d28cc5406860984db6dce1e947773a2c68bfb"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 438,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added /plugins chat command.",
+          "sha": "cc88b4a72df055e5c340a8d176b62b7087a871c2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Break Synology Chat plugin-sdk reexport cycle.",
+          "sha": "2f65ae1b80d320ed2c2c5835f3cd12565e6264a5"
+        },
+        {
+          "kind": "New",
+          "text": "Derive bundled web search providers from plugins.",
+          "sha": "7fa3825e80cb888c58b116066cda3ca870802a9c"
+        }
+      ]
+    }
+  ]
+}

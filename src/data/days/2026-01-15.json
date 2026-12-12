@@ -1,0 +1,225 @@
+{
+  "date": "2026-01-15",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 98,
+      "releases": [
+        "v1.1.23",
+        "v1.1.21"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added input limit for compaction.",
+          "tag": "v1.1.23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed sidebar toggle on desktop.",
+          "tag": "v1.1.23"
+        },
+        {
+          "kind": "Improved",
+          "text": "Ensured agent exists before processing title in session summary.",
+          "tag": "v1.1.23"
+        },
+        {
+          "kind": "Improved",
+          "text": "More defensive handling of project list to prevent errors.",
+          "tag": "v1.1.23"
+        },
+        {
+          "kind": "Improved",
+          "text": "Filtered dead worktrees from git worktree list.",
+          "tag": "v1.1.23"
+        },
+        {
+          "kind": "Improved",
+          "text": "Loaded models.dev in development mode.",
+          "tag": "v1.1.23"
+        },
+        {
+          "kind": "New",
+          "text": "Added error message to prompt users to reauthenticate with Copilot.",
+          "tag": "v1.1.21"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed plan path permissions.",
+          "tag": "v1.1.21"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed duplicate path import in session module.",
+          "tag": "v1.1.21"
+        },
+        {
+          "kind": "New",
+          "text": "Added check in case provider doesn't exist in models list.",
+          "tag": "v1.1.21"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Center the initially selected session in the session list.",
+          "sha": "08ca1237cc25634e2af97a62d036a48a80dc8d6e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Increase delay on session list tooltips.",
+          "sha": "520c47e81d543cd2fe2f51af12bd7f48b831d16c"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Improved stdin prompt decoding.",
+          "sha": "b4d240c3aec93a956db2d8bab65f10f45f5f402b"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports SKILL.toml file.",
+          "sha": "42fa4c237f2b70f07f8759a731455f9453daf363"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds agent roles to collab tools.",
+          "sha": "05b960671dcd3ab062a1214b93447851ea432636"
+        },
+        {
+          "kind": "New",
+          "text": "Codex allows explicitly disabling web search.",
+          "sha": "169201b1b50c5b6b86f4e26613042575aba01034"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 23,
+      "releases": [
+        "v0.46.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Gpt-5.2-codex models for GitHub Copilot and OpenCode Zen providers.",
+          "tag": "v0.46.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Scoped models (--models or enabledModels) now remember the last selected model across sessions instead of always starting with the first model in the scope.",
+          "tag": "v0.46.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "UI keybinding hints now respect configured keybindings across components.",
+          "tag": "v0.46.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed signature support for non-Anthropic models in Amazon Bedrock provider.",
+          "tag": "v0.46.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "/skill prompts now include the skill path.",
+          "tag": "v0.46.0"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now shows loaded prompt templates in init.",
+          "sha": "6a3633ca53e7cd91a4965bf7f7f01b0880bd3332"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now handles tree indentation after filtering correctly.",
+          "sha": "3a89ebbe7cb056014c1730176eb42359a5b28e4b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Set coding agent CLI process title.",
+          "sha": "5f8d21daf7148c1121c0f9ba3b9abb4bb088c831"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 36,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added dynamic padding to prevent glyph clipping in text rendering on macOS.",
+          "sha": "83ca31055cf3e56aa8a704ac49e1686434f4e640"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed emoji on Linux when using High DPI.",
+          "sha": "95c698d31de714d1382dc9dee7bad62bd710eba6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic caused by polling ended stream.",
+          "sha": "20163f1bc43b834ba8c2006f20ff1f485ae4b2de"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed utf8 slicing panic in truncate line.",
+          "sha": "3ed6c68f3b3c25e35aab2a69433b68a316e5258c"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 252,
+      "releases": [
+        "v2026.1.14-1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Agents — Skipped thinking/final tag stripping inside Markdown code spans.",
+          "tag": "v2026.1.14-1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Chrome extension relay takeover mode + remote browser control via clawdbot browser serve.",
+          "tag": "v2026.1.14-1"
+        },
+        {
+          "kind": "New",
+          "text": "Plugins — Added onboarding plugin install flow.",
+          "tag": "v2026.1.14-1"
+        },
+        {
+          "kind": "New",
+          "text": "Added clawdbot browser extension install/path and copy extension path to clipboard.",
+          "tag": "v2026.1.14-1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Defaulted browser.defaultProfile to chrome (existing Chrome takeover mode).",
+          "tag": "v2026.1.14-1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Daemon progress + web search setup.",
+          "sha": "a39bb4310c454bb03f4f9b37a46d72df5123da39"
+        },
+        {
+          "kind": "New",
+          "text": "Added capability for clawdbot to react.",
+          "sha": "0e1dcf9cb4f55ea66d58f0f7dc0dc2149f47cd7b"
+        },
+        {
+          "kind": "New",
+          "text": "Offer local plugin install in git checkouts.",
+          "sha": "5599603bdb18ba13ad51c8906a590abce1d23c44"
+        }
+      ]
+    }
+  ]
+}

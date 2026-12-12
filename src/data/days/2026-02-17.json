@@ -1,0 +1,220 @@
+{
+  "date": "2026-02-17",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Guarded branch sync when no active thread is selected.",
+          "sha": "6d8d39a5d18bb233497c94ff3e930ac5e70c6970"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 74,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Keeps Escape handling local to prompt input on macOS desktop.",
+          "sha": "0186a8506340f6f6715262d4986c45740fb488d5"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 34,
+      "releases": [
+        "rust-v0.103.0",
+        "rust-v0.102.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "App listings include branding, labels and metadata so clients can display richer cards without extra requests.",
+          "tag": "rust-v0.103.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added a more unified permissions flow.",
+          "tag": "rust-v0.102.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed remote image attachments so they persist correctly across resume/backtrack and history replay in the TUI.",
+          "tag": "rust-v0.102.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added a model/rerouted notification so clients can detect and render model reroute events explicitly.",
+          "tag": "rust-v0.102.0"
+        },
+        {
+          "kind": "New",
+          "text": "Expanded app-server fuzzy file search with explicit session-complete signaling so clients can stop loading indicators reliably.",
+          "tag": "rust-v0.102.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed screen reader regression in CLI.",
+          "sha": "08f689843f48f20c075179b9a279649cb55fbe9e"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds --search to just log.",
+          "sha": "31d4bfdde029214bfc49e9d50498c540074dc789"
+        },
+        {
+          "kind": "Improved",
+          "text": "Exit session on Ctrl+C in cwd change prompt.",
+          "sha": "709e2133bb1177b1af7fcae8ba909026a64f15d2"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.45"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added support for Claude Sonnet 4.6.",
+          "tag": "v2.1.45"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed excessive .claude.json.backup files accumulating on every startup.",
+          "tag": "v2.1.45"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved startup performance by removing eager loading of session history for stats caching.",
+          "tag": "v2.1.45"
+        },
+        {
+          "kind": "New",
+          "text": "Added spinnerTipsOverride setting to customize spinner tips.",
+          "tag": "v2.1.45"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for reading enabledPlugins and extraKnownMarketplaces from --add-dir directories.",
+          "tag": "v2.1.45"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 8,
+      "releases": [
+        "v0.53.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Settings setters now update memory immediately and queue disk writes, so callers needing durable changes must await flush.",
+          "tag": "v0.53.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "AuthStorage construction is now private, so callers must use its factory methods.",
+          "tag": "v0.53.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added Anthropic claude-sonnet-4-6 model fallback entry to generated model definitions.",
+          "tag": "v0.53.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed project settings persistence to preserve unrelated external edits via merge-on-write, while still applying in-memory changes for modified keys.",
+          "tag": "v0.53.0"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds claude sonnet 4.6 model fallback.",
+          "sha": "0245b524e90110d96fe0693884daa22ef2b6834b"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 49,
+      "releases": [
+        "v0.223.5",
+        "v0.223.4"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added BYOK support for Claude Sonnet 4.6.",
+          "tag": "v0.223.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a potential crash around multibyte characters in edit predictions.",
+          "tag": "v0.223.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic that could occur when navigating external code.",
+          "tag": "v0.223.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agent: Fix permission options not rendering on terminal commands.",
+          "tag": "v0.223.4"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Removed the endpoint for retrieving a snapshot of the collaboration server.",
+          "sha": "e269569241d7b3d143d29a78a829be6810f6bb4c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed duplicate word in agent system prompt template.",
+          "sha": "a1b181f30f8edb29e080987b0b9851d1f785a083"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved buffer into editor highlights performance.",
+          "sha": "c26784f094d6a520f3bde70199c8d1f43e2fa9ef"
+        },
+        {
+          "kind": "New",
+          "text": "Added git worktree remove/rename API.",
+          "sha": "91b319139ec8e00419e2533f6aed3df8f92247c7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed newline below when selection is at the end of an multibuffer excerpt.",
+          "sha": "014bf4c332d58ae9e23166d658d594272588daad"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 291,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added initial message debounce for better push notifications.",
+          "sha": "7ffc8f9f7ccf0fa80d9708102344932a9a62b93d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved chat.history context under hard caps.",
+          "sha": "81fd771cb9989dbafea74f8912016a2cf8017ff2"
+        },
+        {
+          "kind": "New",
+          "text": "Added default stagger controls for scheduled jobs.",
+          "sha": "c26cf6aa830c739e009e93d6b44162407ea1fb25"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "date": "2026-07-31",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added settings sidebar search.",
+          "sha": "e5c75470678e33ca2bd1001d9d93493fe437972a"
+        },
+        {
+          "kind": "New",
+          "text": "Added thread snoozing.",
+          "sha": "a041981276b4c789fed8132e3b8a320749bf25e8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Threads with open PRs no longer auto-settle.",
+          "sha": "491219bf1f4db7144b747fe02af0cbc075668b12"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 52,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added session request hook.",
+          "sha": "98229d466d14157725946b27a4032d7a3d599bc8"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 35,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex adds acknowledged user message submission to core.",
+          "sha": "bf7804c25418a71f3dacf43c3a13d8778f1757e4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Track image preparation details in turn analytics.",
+          "sha": "1bef1689769b63ef7bb8c2e4118ec90b7afd475c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Loaded local session pickers from the state DB first.",
+          "sha": "d62353a3127335172479112e8a775f9fbb36a44c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex keeps effective tool exposure in the registry.",
+          "sha": "775fb21d2af9b9936618fe22dd62e6f0cb3ba4a3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses the step-scoped router for tool execution.",
+          "sha": "66ebeb703710ae9e298b62d88d709b67777c91b4"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.1.9"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed stop hooks that always block hanging the agent forever.",
+          "tag": "1.1.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved permission grants so a pattern approved at a prompt is recorded for the rest of the conversation.",
+          "tag": "1.1.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed deleting into a collapsed paste placeholder removing one character at a time.",
+          "tag": "1.1.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed PostToolUse hooks firing on non-tool steps such as user input and model responses.",
+          "tag": "1.1.9"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 85,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pi adds remote session client coordination.",
+          "sha": "a3ec51d2a18c69bd1c74a0a70075497794f47257"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi makes SQLite session operations linear.",
+          "sha": "57583617eff0df1b26f022e208de74bf8aa769a6"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds scrollbar thumb theme color.",
+          "sha": "b3ed27b3fe33ad006df66709ccf7f2edb33871eb"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed inline terminal clipping its first line of output.",
+          "sha": "0b3621db47895cc0993aa2b934177b4aa1ba7548"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed dropping Windows files onto a WSL remote.",
+          "sha": "1ac840ab2f3ef68c832ad8b4c7789a8d7f5e04a2"
+        },
+        {
+          "kind": "New",
+          "text": "Added diff base setting for showing changes since the default branch.",
+          "sha": "5e1fd392f67e27fa1da91bad43eef7db1a5dec23"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 590,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Collapse sidebar search behind header action.",
+          "sha": "f0170ca238987c21bea15c92be65ab9f3103a323"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Finalize Chat tool calls from authoritative terminals.",
+          "sha": "4a8ce9c3365bef476a7c01b44a85b160bd6bcde9"
+        }
+      ]
+    }
+  ]
+}

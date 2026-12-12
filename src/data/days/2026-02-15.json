@@ -1,0 +1,168 @@
+{
+  "date": "2026-02-15",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 64,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added configurable shortcuts for new chat and open-in-editor.",
+          "sha": "ef4ce2e1ec3a6e08ccc392b802462519cbb706bc"
+        },
+        {
+          "kind": "New",
+          "text": "Added inline branch creation to branch picker search.",
+          "sha": "9bd663be7fc67ebde62ea0268b53b2e9e48ef3a1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Respected chat scroll position during streaming updates.",
+          "sha": "7fc53dadc7d66483cdeac70f233059490785c9e2"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 19,
+      "releases": [
+        "v1.2.5",
+        "v1.2.4",
+        "v1.2.3"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added keyboard shortcut Shift+Tab to the application.",
+          "tag": "v1.2.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed an issue viewing new files opened from the file tree.",
+          "tag": "v1.2.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Only navigate prompt history at input boundaries.",
+          "tag": "v1.2.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added db command for database inspection and querying.",
+          "tag": "v1.2.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed stack overflow issue in file tree component.",
+          "tag": "v1.2.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Derive all IDs from file paths during JSON migration.",
+          "tag": "v1.2.4"
+        },
+        {
+          "kind": "New",
+          "text": "Added WAL checkpoint on database open.",
+          "tag": "v1.2.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Ensured Anthropic models on OpenRouter also have variant support.",
+          "tag": "v1.2.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The JSON migration now derives identifiers from file paths.",
+          "sha": "2bab5e8c39f4ed70dbfe6d971728d8d899b88e4f"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "SQLite logs now identify the process that wrote each entry.",
+          "sha": "fce4ad9cf42592f825e3bc8eca40db5b069a6ccf"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Removed dependency on bm25. Use exact prefix match in settings UI search instead.",
+          "sha": "ae5abf0b268d7ce34f1bc401f996acd6709a162c"
+        },
+        {
+          "kind": "New",
+          "text": "Added content about the theme builder.",
+          "sha": "28c82ecad6d023606e103a4221c8b7879cd88dd0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed to remove non-functional folding creases from the gutter.",
+          "sha": "87ff3eb62597cc658c765001d8bd084eb85f2065"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 647,
+      "releases": [
+        "v2026.2.14"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Preserved agent identity (name and icon) when cron jobs deliver outbound messages.",
+          "tag": "v2026.2.14"
+        },
+        {
+          "kind": "New",
+          "text": "Telegram — Added poll sending via openclaw message poll (duration seconds, silent delivery, anonymity controls).",
+          "tag": "v2026.2.14"
+        },
+        {
+          "kind": "New",
+          "text": "Added sandbox.browser.binds to configure browser-container bind mounts separately from exec containers.",
+          "tag": "v2026.2.14"
+        },
+        {
+          "kind": "New",
+          "text": "Discord — Added debug logging for message routing decisions to improve --debug tracing.",
+          "tag": "v2026.2.14"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Agents — Deliver tool result media (screenshots, images, audio) to channels regardless of verbose level.",
+          "tag": "v2026.2.14"
+        },
+        {
+          "kind": "Fixed",
+          "text": "CLI/Plugins — Ensured openclaw message send exits after successful delivery across plugin-backed channels so one-shot sends do not hang.",
+          "tag": "v2026.2.14"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hid BOOTSTRAP in agent files after onboarding completes.",
+          "sha": "b4f14d6f7aa0850e1c06bb01d16f320073500d2d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Apply telegram voice transcript body substitution.",
+          "sha": "2fc479b4274a87a1698b053b18e31930134a2635"
+        },
+        {
+          "kind": "New",
+          "text": "Added shared bind-aware fs path resolver.",
+          "sha": "eafda6f52671197b7b03a3a457f61c7c4c517926"
+        }
+      ]
+    }
+  ]
+}

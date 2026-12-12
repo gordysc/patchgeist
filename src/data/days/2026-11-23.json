@@ -1,0 +1,375 @@
+{
+  "date": "2026-11-23",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 291,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Web accessibility now exposes values and combobox roles to screen readers.",
+          "sha": "8a9e2d97dc5752ce56c5ef188c3c6563dd507ab6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Text fields now pass non-browser function keys to the app.",
+          "sha": "e0222c7b598d2e77dbb089d87351f6998b6835da"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 244,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Removed the changed-files card under assistant turns.",
+          "sha": "1c6d41a9ba15d53976b56e3863a84d650f48033f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Message search no longer stalls on threads with large cancelled runs.",
+          "sha": "b13c74e361abf80b163d94d257c0f8846f291aa4"
+        },
+        {
+          "kind": "New",
+          "text": "Launch videos can stage file edits, commits and MCP sign-in.",
+          "sha": "33892531040025bda4d4ea1a01036745cee6125b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Theme set publishes the file named on the command line.",
+          "sha": "9ec2d4b0679c533fe685ca9725cb3c426d56d37e"
+        },
+        {
+          "kind": "New",
+          "text": "Server metrics read event-loop delay and GC in every window.",
+          "sha": "2936aa4341ba015e7a0e0c10d58415ec8b1054fd"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 80,
+      "releases": [
+        "v2.4.1",
+        "v2.4.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed compaction retaining more recent history than keep.tokens.",
+          "tag": "v2.4.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Config-Only Providers Show Their Models: Providers you set up only in your config.",
+          "tag": "v2.4.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "MacOS 12 Session Fix: OpenCode can save assistant messages again on the older SQLite version included with macOS 12.",
+          "tag": "v2.4.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /models hiding models from config-only providers such as Ollama when no /connect login exists.",
+          "tag": "v2.4.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed occasional extra cache cost in long goal sessions after a compaction.",
+          "tag": "v2.4.1"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The image generation tool was renamed, and existing permission rules migrate but saved approvals must be granted again.",
+          "tag": "v2.4.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Plugins pinned to latest, a version range or a Git branch now update automatically.",
+          "tag": "v2.4.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "GitHub Copilot now requires its dedicated token variable or OAuth instead of the old token variable.",
+          "tag": "v2.4.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "MCP servers now try the newest protocol first, with a legacy option for incompatible servers.",
+          "tag": "v2.4.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The TUI theme name now selects the new theme, and the classic theme name restores the previous look.",
+          "tag": "v2.4.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Chat links now open in the browser pane, and browser deny rules block all agent browser calls.",
+          "tag": "v2.4.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "OpenCode Go sign in is now grouped with OpenCode when a Go key is saved.",
+          "tag": "v2.4.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The session archive shortcut changed, and composer shortcuts now match attach and stop actions.",
+          "tag": "v2.4.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Code Mode session tools now use nested rename and move paths.",
+          "tag": "v2.4.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "TUI plugins now require OpenTUI 0.9.4 and receive block objects instead of Markdown tokens.",
+          "tag": "v2.4.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The SDK no longer waits for plugins to load before serving requests.",
+          "tag": "v2.4.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Desktop voice requires a matching server that reports each voice model engine.",
+          "tag": "v2.4.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Assistant message parts now use separate storage rows, with a temporary setting to restore the old format.",
+          "tag": "v2.4.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Shows Windows tool paths relative to the project.",
+          "sha": "23fd3da78601f3afd94b9845db815bbf11edf408"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps the model list in place when unfavoriting with the mouse.",
+          "sha": "3bae667b6fc0c7f3c65d76af433f29052932013e"
+        },
+        {
+          "kind": "New",
+          "text": "Added internal experimental session cwd.",
+          "sha": "21d5ab15d72cce0bc2669a873c32b0d34bbe9bb3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Drop the ring around focused file viewers, tool output, error details, What's New and the terminal.",
+          "sha": "16ba7065443b3a54574d5fb9f64f4e47371b8fd1"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 75,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports model and reasoning effort overrides in remote exec.",
+          "sha": "56bb44c05c9b2056642ed356cf847f004519cc95"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles project config diagnostics after an unknown setting correctly.",
+          "sha": "1589e80b28536af91aef8c8c1671d4c3c428e571"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex honors explicit plugin disablement without a global default.",
+          "sha": "d4af2452f7b5e39aadd7abd75b6e141059a4cc5d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves the terminal interface logo's aspect ratio across terminal cell sizes.",
+          "sha": "7a1325c191aa7642babd09cdd03297d2274263e6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Defer tool search indexing until the first search.",
+          "sha": "8a64bc9c7e0e524e75950b644f0cc7f4b660c175"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.331"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS.",
+          "tag": "v2.1.331"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a rewind deleting files after a restore had failed.",
+          "tag": "v2.1.331"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved typing speed in screen reader mode, most of all in long sessions.",
+          "tag": "v2.1.331"
+        },
+        {
+          "kind": "New",
+          "text": "Added a notice when tap-mode voice dictation stops by itself, after 15 seconds without recognized speech or at its 2-minute limit.",
+          "tag": "v2.1.331"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a Remote Control message sometimes showing above the reply that was finishing when it was sent.",
+          "tag": "v2.1.331"
+        },
+        {
+          "kind": "New",
+          "text": "Added optionalDependencies to plugin manifests: plugins that install with the plugin listing them and can be disabled or uninstalled on their own.",
+          "tag": "v2.1.331"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.5.15"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed agy acp ending a session/prompt turn as soon as the agent's initial reply finished while non-daemon background tasks or subagents were still running.",
+          "tag": "1.5.15"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved text contrast in the tokyo night color scheme so expanded thoughts, tool output, and dimmed hints stand apart from agent responses while staying easy to read.",
+          "tag": "1.5.15"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved permission prompts in the Remote Control browser view by bolding the target folder path, command pattern, or domain in \"always allow\" option labels.",
+          "tag": "1.5.15"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /config showing a false ⚠ terminal does not support alt screen warning under Rendering Mode in Windows PowerShell and Command Prompt consoles when TERM is unset.",
+          "tag": "1.5.15"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed local conversation storage to keep all saved conversations in ~/.gemini/antigravity-cli/conversations by default.",
+          "tag": "1.5.15"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 45,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Sharing now defaults to the current user.",
+          "sha": "8433532f955cb7aa5268bfc70b0faf77f5579ebf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Corrected the fallbacks for unsaved bash output files.",
+          "sha": "8209929fb553e7a8c91dc0894569f9ec43dd201f"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds classifier model support to Radius provider.",
+          "sha": "f25aecaa1d1a955cefe6f496bb54e4d3840ce85c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi no longer crashes when it cannot write a temporary file.",
+          "sha": "943a99e3c2e1f119fcd633741363a200e0677999"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 34,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed remote completion trigger context and stale completion refreshes.",
+          "sha": "1a391ced25745cbc82de8169eddb0e5b36a83935"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a panic when an animation chain gets shorter.",
+          "sha": "a4227490e1ddd5846670e0347023c45c1d91eb61"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed stale completion position in remote projects.",
+          "sha": "e224d55b90b976b951e23e34fa1072dd7c0a839c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adds support for per-message reasoning effort.",
+          "sha": "10113795dffdde78b274c9455fc9c1f3234bf564"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 217,
+      "releases": [
+        "v2026.11.7"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Stop and steering — Answer messages sent after Stop, preserve steering through long-running tools, and let users steer while a Code Mode shell command runs.",
+          "tag": "v2026.11.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Conversation recovery — Recover interrupted replies and child results across Gateway restarts without losing pending work.",
+          "tag": "v2026.11.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Responsive Gateway — Kept chats, readiness checks, and unrelated sessions responsive during slow filesystem operations, large recovery packs, and page extraction.",
+          "tag": "v2026.11.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Browser pairing — Pair another browser with a short code approved on the Gateway host, with clearer instructions while approval is pending.",
+          "tag": "v2026.11.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Knowledge search — Find current records using superseded wording and match canonically equivalent Unicode keyword spellings.",
+          "tag": "v2026.11.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reliable automations — Let an automation’s owner conversation repair failures, and distinguish recovered or intentionally skipped runs from genuine failures.",
+          "tag": "v2026.11.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Started automatic compaction at 85% of the window on every route.",
+          "sha": "94ede227df4e5e663252313f8d05e5003360f095"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Wait for the page to see a theme change before reading tab favicons.",
+          "sha": "59b0aec099f5751ab221d724e339402eb111e828"
+        }
+      ]
+    }
+  ]
+}

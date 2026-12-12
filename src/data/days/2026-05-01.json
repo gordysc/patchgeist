@@ -1,0 +1,191 @@
+{
+  "date": "2026-05-01",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Enabled touch scrolling in file picker modal.",
+          "sha": "4ef361da737175900b503cb457754e74111fe8a5"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 49,
+      "releases": [
+        "v1.14.31"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Restoring saved messages no longer crashes the app when a model is missing.",
+          "tag": "v1.14.31"
+        },
+        {
+          "kind": "Improved",
+          "text": "Azure setup now prompts for the resource name when needed and saves it with the API key.",
+          "tag": "v1.14.31"
+        },
+        {
+          "kind": "Improved",
+          "text": "Invalid remote MCP URLs now fail with a clear error instead of breaking setup.",
+          "tag": "v1.14.31"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed an issue if tool returned image and empty text and it caused api errors.",
+          "sha": "563177c6ac738e5899a1d401f578e840a16a32ad"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented Model response Interruption when opening settings dialog.",
+          "sha": "a9d399699eb6d3edae544b942a098bf0e5895aed"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Scope Zed editor context to containing workspaces.",
+          "sha": "4c70ea28d2a44941ea65729863d0fa6e965321ce"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 42,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Emit image view as core item.",
+          "sha": "aed74e5ee446ea7f209d04e178d739dfbf4d4c75"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex enforces animations = false for screen readers.",
+          "sha": "227bee0445c58121771c52bb0dd4ec7a91b43bae"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex moves apply-patch file changes into turn items.",
+          "sha": "f476338f93f504e0d8a0bd768b5e83bf62f6e184"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.126"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed pasting an image larger than 2000px breaking the session.",
+          "tag": "v2.1.126"
+        },
+        {
+          "kind": "Improved",
+          "text": "Claude auth login now accepts the OAuth code pasted into the terminal when the browser callback can't reach localhost (WSL2, SSH, containers).",
+          "tag": "v2.1.126"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /plugin Uninstall reporting \"Enabled\" instead of \"Uninstalled\".",
+          "tag": "v2.1.126"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Japanese/Korean/Chinese text rendering as garbled characters on Windows in no-flicker mode.",
+          "tag": "v2.1.126"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed plan-mode tools being unavailable in interactive sessions launched with --channels.",
+          "tag": "v2.1.126"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bounded total size of file-modified reminders when a linter touches many files at once.",
+          "tag": "v2.1.126"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 15,
+      "releases": [
+        "v0.72.0",
+        "v0.71.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Provider model definitions now map reasoning effort through the model level thinking map setting.",
+          "tag": "v0.72.0"
+        },
+        {
+          "kind": "New",
+          "text": "Pi.registerProvider() now respects per-model baseUrl settings.",
+          "tag": "v0.72.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now correctly identifies and applies available updates.",
+          "tag": "v0.72.0"
+        },
+        {
+          "kind": "New",
+          "text": "Agent loop can now exit gracefully after a completed turn via shouldStopAfterTurn.",
+          "tag": "v0.72.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added websocket-cached to the transport setting options for the OpenAI Codex provider used with ChatGPT subscription auth.",
+          "tag": "v0.71.1"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds model thinking level metadata.",
+          "sha": "80f06d3636312a87ad7a9b5d74a726ad62c24d34"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi honors registered model base urls.",
+          "sha": "ddb8ed0c73a98e331ad142ac8d88505f5c0ca51b"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Windows icon resource for bin zed.exe.",
+          "sha": "9155bf4e1795131339ccf9e5e8e491d35ab9cfdd"
+        },
+        {
+          "kind": "New",
+          "text": "Added ability to auto watch screens.",
+          "sha": "6b28db5ef5ea7e90ba6d267b6f1be3e4de00a46a"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 600,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added fast voice-call realtime context.",
+          "sha": "ef186a06d9f15b6fb64eea3a36b592514d635a30"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Created dashboard sessions from New Chat.",
+          "sha": "2e50f167cefa2486def693a76d926e74802d7014"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "date": "2026-02-05",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 62,
+      "releases": [
+        "v1.1.53",
+        "v1.1.52"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added session usage tracking to ACP.",
+          "tag": "v1.1.53"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed unhandled errors when aborting with queued messages.",
+          "tag": "v1.1.53"
+        },
+        {
+          "kind": "Improved",
+          "text": "Loaded user plugins after built-in plugins.",
+          "tag": "v1.1.53"
+        },
+        {
+          "kind": "Improved",
+          "text": "User plugins override built-in plugins for the same provider.",
+          "tag": "v1.1.53"
+        },
+        {
+          "kind": "New",
+          "text": "Added button to open files in external applications.",
+          "tag": "v1.1.53"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled Claude 3.5 Sonnet (new) model support.",
+          "tag": "v1.1.52"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed image reading with OpenAI-compatible providers like Kimi K2.5.",
+          "tag": "v1.1.52"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bundle GitLab auth plugin directly instead of dynamic install.",
+          "tag": "v1.1.52"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed plugin installation to use direct package.json manipulation instead of bun add.",
+          "tag": "v1.1.52"
+        },
+        {
+          "kind": "New",
+          "text": "Added models.dev schema reference for model autocomplete in opencode.json.",
+          "tag": "v1.1.52"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for remote server connections in terminal and fix GLIBC compatibility.",
+          "tag": "v1.1.52"
+        },
+        {
+          "kind": "New",
+          "text": "Added model name suggestions when editing the OpenCode configuration file.",
+          "sha": "9ef319f25fee3dbefae9fcbe27ef4c69ceca1293"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 51,
+      "releases": [
+        "rust-v0.98.0",
+        "rust-v0.97.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Steer mode is now stable and enabled by default, so Enter sends immediately during running tasks while Tab explicitly queues follow-up input.",
+          "tag": "rust-v0.98.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed model-instruction handling when changing models mid-conversation or resuming with a different model, ensuring the correct developer instructions are applied.",
+          "tag": "rust-v0.98.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed resumeThread() argument ordering in the TypeScript SDK so resuming with local images no longer starts an unintended new session.",
+          "tag": "rust-v0.98.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added live skill update detection, so skill file changes are picked up without restarting.",
+          "tag": "rust-v0.97.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed jitter in the TUI apps/connectors picker by stabilizing description-column rendering.",
+          "tag": "rust-v0.97.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added a session-scoped “Allow and remember” option for MCP/App tool approvals, so repeated calls to the same tool can be auto-approved during the session.",
+          "tag": "rust-v0.97.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for mixed text and image content in dynamic tool outputs for app-server integrations.",
+          "tag": "rust-v0.97.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated explorer role default model.",
+          "sha": "040ecee7154556924e3b66b4b52253a51afc731f"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds /statusline command for interactive status line configuration.",
+          "sha": "b0e5a6305b83ff20779d4820353d36b80cbd5896"
+        },
+        {
+          "kind": "New",
+          "text": "Codex allows text + image content items for dynamic tool outputs.",
+          "sha": "5ea107a08857e44001fe156a67b7d8536d5db66b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fix(core) switching model appends model instructions.",
+          "sha": "e482978261b787716859fb8c0a54022e8183cbf8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Ensured resume args precede image args.",
+          "sha": "1dc06b6ffcc8e9d90511f721d23dd1f61619b06c"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.32"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added \"Summarize from here\" to the message selector, allowing partial conversation summarization.",
+          "tag": "v2.1.32"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed @ file completion showing incorrect relative paths when running from a subdirectory.",
+          "tag": "v2.1.32"
+        },
+        {
+          "kind": "Improved",
+          "text": "Claude Opus 4.6 is now available!",
+          "tag": "v2.1.32"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated --resume to re-use --agent value specified in previous conversation by default.",
+          "tag": "v2.1.32"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 51,
+      "releases": [
+        "v0.52.6",
+        "v0.52.5",
+        "v0.52.4",
+        "v0.52.3",
+        "v0.52.2",
+        "v0.52.1",
+        "v0.52.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The exit command was removed, so use quit to leave Pi.",
+          "tag": "v0.52.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /quit being shadowed by fuzzy slash command autocomplete matches from skills by adding /quit to built-in command autocomplete.",
+          "tag": "v0.52.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed thinking level capability detection so Anthropic Opus 4.6 models expose xhigh in selectors and cycling.",
+          "tag": "v0.52.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed extensions setting not respecting package.json pi.extensions manifest when directory is specified directly.",
+          "tag": "v0.52.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed git package parsing fallback for unknown hosts so enterprise git sources like git:github.tools.sap/org/repo are treated as git packages instead of local paths.",
+          "tag": "v0.52.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Bedrock default model ID from us.anthropic.claude-opus-4-6-v1:0 to us.anthropic.claude-opus-4-6-v1.",
+          "tag": "v0.52.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Bedrock Opus 4.6 model metadata (IDs, cache pricing) and added missing EU profile.",
+          "tag": "v0.52.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated default model for anthropic provider to claude-opus-4-6.",
+          "tag": "v0.52.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated default model for openai-codex provider to gpt-5.3-codex.",
+          "tag": "v0.52.2"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v0.52.1"
+        },
+        {
+          "kind": "New",
+          "text": "Claude Opus 4.6 model support.",
+          "tag": "v0.52.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed custom message expand state not being respected.",
+          "tag": "v0.52.0"
+        },
+        {
+          "kind": "New",
+          "text": "GPT-5.3 Codex model support (OpenAI Codex provider only).",
+          "tag": "v0.52.0"
+        },
+        {
+          "kind": "New",
+          "text": "SSH URL support for git packages.",
+          "tag": "v0.52.0"
+        },
+        {
+          "kind": "New",
+          "text": "Model selectors now display the selected model name.",
+          "tag": "v0.52.0"
+        },
+        {
+          "kind": "New",
+          "text": "Updated default models to Opus 4.6 and GPT-5.3 Codex.",
+          "sha": "028fff13abb9d33ed5a0f4b90f9e780b213cdac1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Set opus 4.6 context window to 200k.",
+          "sha": "c07277b9ac03223c431363b3418215b09a3fe5f5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fallback parse git URLs for unknown hosts.",
+          "sha": "5a30e16305967f2ebd79e6b21c26a36cc1126125"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Respected ignore files in skill loader.",
+          "sha": "f89b49baeb73500b01dbe26aa033f7ae73f84443"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 46,
+      "releases": [
+        "v0.222.3"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Claude Opus 4.6.",
+          "tag": "v0.222.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Now Claude Opus 4.6 and Sonnet 4.5 BYOK models support variations that have context windows of 1 million tokens (and have different pricing).",
+          "tag": "v0.222.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated cosmic-text to v0.17 to fix font ligatures on Linux.",
+          "sha": "0e297666820bc5e0fa3eb34fc609e59aad5deb04"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed shell quote bypass in terminal permission system.",
+          "sha": "323680f6fe7e2f12d444ca591b793fe90a75326b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed tab navigation in edit predictions settings.",
+          "sha": "5259b24896bf1aa29729f459d5f28b300e0d59e1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Codestral API key credentials URL mismatch.",
+          "sha": "0d9bcf0ee5b6be34297b80da9ea917b8b9b9aed8"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 86,
+      "releases": [
+        "v2026.2.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Telegram — Honored session model overrides in inline model selection.",
+          "tag": "v2026.2.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Cron — Avoided duplicate deliveries when isolated runs send messages directly.",
+          "tag": "v2026.2.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Web UI — Applied button styling to the new-messages indicator.",
+          "tag": "v2026.2.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Security — Enforced sandboxed media paths for message tool attachments.",
+          "tag": "v2026.2.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Shell completion — Auto-detect and migrate slow dynamic patterns to cached files for faster terminal startup.",
+          "tag": "v2026.2.3"
+        },
+        {
+          "kind": "New",
+          "text": "Messages — Added per-channel and per-account responsePrefix overrides across channels.",
+          "tag": "v2026.2.3"
+        },
+        {
+          "kind": "New",
+          "text": "Added QR code skill.",
+          "sha": "ad13c265ba1fd22dadfe30325ed998d9a3d95e5c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Enabled scrolling on the dashboard config page.",
+          "sha": "cefd87f3557ce7bee0550050f39349ebe5c8bd10"
+        }
+      ]
+    }
+  ]
+}

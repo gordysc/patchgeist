@@ -1,0 +1,295 @@
+{
+  "date": "2026-02-12",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 29,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added image paste drag drop dialog.",
+          "sha": "3cf58f80d10bb7208b4e9cbefbf26d69ca315608"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved git action menu and modal workflow.",
+          "sha": "9accd1ffb758431dd80b8c1b79ceb5dc618abaca"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed ChatView height scroll.",
+          "sha": "36cdceb4bff336dbb53ad638806e4e1a88043b73"
+        },
+        {
+          "kind": "Improved",
+          "text": "Aligned Electron drag headers and sidebar branding spacing.",
+          "sha": "86e7bd000c2b13fb1f3fbf946d61a6ed16b6fa87"
+        },
+        {
+          "kind": "Improved",
+          "text": "Used gpt-5.3-codex-spark for git text generation.",
+          "sha": "8f6cd244e79913b4b55daf8ed14c7573726dfe62"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 66,
+      "releases": [
+        "v1.1.64",
+        "v1.1.63",
+        "v1.1.62",
+        "v1.1.61",
+        "v1.1.60"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed remote HTTP server connections in the app.",
+          "tag": "v1.1.64"
+        },
+        {
+          "kind": "Improved",
+          "text": "Look for recent model in fallback in CLI.",
+          "tag": "v1.1.64"
+        },
+        {
+          "kind": "Improved",
+          "text": "Windows selection behavior and manual Ctrl+C handling.",
+          "tag": "v1.1.64"
+        },
+        {
+          "kind": "Improved",
+          "text": "Terminal PTY isolation for app.",
+          "tag": "v1.1.64"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved Codex model list.",
+          "tag": "v1.1.63"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Project icons no longer unload unexpectedly.",
+          "tag": "v1.1.62"
+        },
+        {
+          "kind": "Improved",
+          "text": "Returned image attachments from webfetch tool.",
+          "tag": "v1.1.62"
+        },
+        {
+          "kind": "Improved",
+          "text": "Exposed tool arguments in shell hook for plugin visibility.",
+          "tag": "v1.1.62"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed model configurations without npm/api provider details.",
+          "tag": "v1.1.61"
+        },
+        {
+          "kind": "Improved",
+          "text": "Tool outputs are now more LLM-friendly.",
+          "tag": "v1.1.61"
+        },
+        {
+          "kind": "New",
+          "text": "Added diff virtualization to improve performance for large diffs.",
+          "tag": "v1.1.61"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for Claude agent SDK-style structured outputs in the OpenCode SDK.",
+          "tag": "v1.1.60"
+        },
+        {
+          "kind": "Improved",
+          "text": "Used FFI to resolve Windows raw input and Ctrl+C handling issues.",
+          "tag": "v1.1.60"
+        },
+        {
+          "kind": "New",
+          "text": "Added automatic variant generation for Venice models.",
+          "tag": "v1.1.60"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for custom API URL per model.",
+          "tag": "v1.1.60"
+        },
+        {
+          "kind": "New",
+          "text": "Added toggle to hide session header.",
+          "sha": "135f8ffb2a0b6759a5bf8e03b2869d4258d5013b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved undo history for plain-text paste.",
+          "sha": "0771e3a8bee1b099468f3c95e19bd78699f62b12"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 65,
+      "releases": [
+        "rust-v0.101.0",
+        "rust-v0.100.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Model resolution now preserves the requested model slug when selecting by prefix, so model references stay stable instead of being rewritten.",
+          "tag": "rust-v0.101.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Developer messages are now excluded from phase-1 memory input, reducing noisy or irrelevant content entering memory.",
+          "tag": "rust-v0.101.0"
+        },
+        {
+          "kind": "New",
+          "text": "Reintroduced app-server websocket transport with a split inbound/outbound architecture, plus connection-aware thread resume subscriptions.",
+          "tag": "rust-v0.100.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved websocket session stability by continuing ping handling when idle and suppressing noisy first-retry errors during quick reconnects.",
+          "tag": "rust-v0.100.0"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled Apps SDK apps in ChatGPT connector handling.",
+          "tag": "rust-v0.100.0"
+        },
+        {
+          "kind": "New",
+          "text": "Promoted sandbox capabilities on both Linux and Windows, and introduced a new ReadOnlyAccess policy shape for configurable read access.",
+          "tag": "rust-v0.100.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Better error message for model limit hit.",
+          "sha": "d7cb70ed267ee798a3988812a1a3c788fb006f65"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds a slash command to grant sandbox read access to inaccessible directories.",
+          "sha": "5c3ca73914cfef7a9317d76cf1cb00ded3cc338a"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 24,
+      "releases": [
+        "v0.52.10"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Context usage counts can now be null after compaction, and the old token tracking fields were removed.",
+          "tag": "v0.52.10"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Git package sources now require an explicit git prefix for shorthand repository addresses.",
+          "tag": "v0.52.10"
+        },
+        {
+          "kind": "New",
+          "text": "Safer package source handling with stricter git source parsing and improved local path normalization.",
+          "tag": "v0.52.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed local package path normalization for extension sources while tightening git source parsing rules.",
+          "tag": "v0.52.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Routed GitHub Copilot Claude 4.x models through Anthropic Messages API, with updated Copilot header handling for Claude model requests.",
+          "tag": "v0.52.10"
+        },
+        {
+          "kind": "New",
+          "text": "New built-in model definition gpt-5.3-codex-spark for OpenAI and OpenAI Codex providers.",
+          "tag": "v0.52.10"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now forwards message and tool execution events to extensions.",
+          "sha": "ff5148e7cc7dc330fcc61b2619de43feb21022c0"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds terminal input hook for extensions.",
+          "sha": "30fd99bd82bb72dc79be63dcd1712a6fa8beff28"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Scope @ fuzzy search to path prefixes\\n\\ncloses.",
+          "sha": "31f765ff1ba1fb797aa29f075324cfded11e406e"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 61,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added prompts and scripts for automatic crash repro and fix.",
+          "sha": "889d0db8e161094a5febec60388171f5507d2d55"
+        },
+        {
+          "kind": "New",
+          "text": "Added basic keyboard navigation.",
+          "sha": "45cd96182fedc984ecea87d096ee9119718369ab"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed edit file tool description.",
+          "sha": "7179a96f04594830badf55df87e2f30774c7837c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adds support for brace syntax in project search include/exclude patterns.",
+          "sha": "015913afea8e5ed4bd92cd800831f67054d7b6a9"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 121,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Discord channel-edit thread params.",
+          "sha": "d9f3d569a261f05879fda30900886e829f1ab1f5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Used JSON.parse instead of JSON5.parse for sessions.json (~35x faster).",
+          "sha": "5c32989f53310f52dc93c428561424eaa0f15c17"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Used os.tmpdir fallback paths for temp files.",
+          "sha": "afbce7357086de644a48b08e0289576bb19be930"
+        },
+        {
+          "kind": "New",
+          "text": "Updated models from M2.1 to M2.5.",
+          "sha": "cb0350230c34a3f15c492856b3d3885f2138b737"
+        },
+        {
+          "kind": "New",
+          "text": "Added issue labeler state + PR support.",
+          "sha": "3b6bd202dac6755577509c12efd02689ed0fcdf5"
+        }
+      ]
+    }
+  ]
+}

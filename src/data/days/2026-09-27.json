@@ -1,0 +1,134 @@
+{
+  "date": "2026-09-27",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Prevented usage summary shift for unpriced records.",
+          "sha": "d15210cd3da79f9a1a495a6309d912d76362a046"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Let Claude abort turns before closing sessions.",
+          "sha": "94f92a7a386a26c98892b24fabdd0ea9fa804ce3"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Classify terminal generation failures by provider error code.",
+          "sha": "4428a77acd7e70a209b9fda367678e3eb90348f6"
+        },
+        {
+          "kind": "New",
+          "text": "Added last turn source to diff viewer.",
+          "sha": "995f76cb6334d7fe2dd92ae0fa4037aa4da562ca"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 29,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles SGR mouse reporting for Windows terminal capture correctly.",
+          "sha": "4c8cf3964dc0ae324222b77cc907940f0aedbb8a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses the terminal palette for ordered Markdown list markers.",
+          "sha": "abc8f0c9a1ba5754f4bf71343f50283a7a72dcff"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now shows hidden output line counts in compact terminal activity.",
+          "sha": "e75b6b1e0c87b13b36ff552d6201755107553cce"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds history-aware prewarming for idle threads.",
+          "sha": "3f4668da20a56907f0a8c546c8cffa16e5e03f28"
+        },
+        {
+          "kind": "Improved",
+          "text": "Match pinned transcript headers to the original prompt style.",
+          "sha": "596f8c5c3c855b78eae3222c5ee0aad3a91f4b43"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.2.12"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Improved scrolling in the full-screen view: bursts of mouse-wheel or trackpad events are now coalesced before redrawing.",
+          "tag": "1.2.12"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Updated the Fireworks default after the removal of older models.",
+          "sha": "6f7551516b84278eb9da1c340c8e7bc66be1a6ba"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added bench metrics for multi-metric Criterion benchmarks.",
+          "sha": "e683fd7b465ecfb42b1da88ff685d204c2781076"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 457,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Unblock browser settings during notification preparation.",
+          "sha": "96a91f0e005ef02d95c3249249839ad6c4df64f8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept runs alive when another user's identity scopes change.",
+          "sha": "b90999ac8dbdb55244ec78fbfd587bf5ca9574ab"
+        },
+        {
+          "kind": "New",
+          "text": "Control the agent browser inside chat.",
+          "sha": "f651a47ed73dd83ee25c227a7ff4adbdecdc8743"
+        },
+        {
+          "kind": "New",
+          "text": "Attach files and audio in native chat.",
+          "sha": "8777448a9ffab1d0a5ad39d5abc11640cba849de"
+        },
+        {
+          "kind": "New",
+          "text": "Showed agent identities in native chat.",
+          "sha": "32dcd02906ef4b2d7fbc5479d57dfb90a2ccdea9"
+        }
+      ]
+    }
+  ]
+}

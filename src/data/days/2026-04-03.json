@@ -1,0 +1,172 @@
+{
+  "date": "2026-04-03",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added server observability tracing and metrics.",
+          "sha": "752f96e9ae72be9d56686902454eb7a3c7d8686a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Persist server OTLP tracing settings across restarts.",
+          "sha": "e9ed849b53bc5644551aacb389f6c2094807371c"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 29,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Restored git-backed review modes.",
+          "sha": "35350b1d25a56665cf065eba68929fc00617fdd2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Unmount model controls in shell mode.",
+          "sha": "2002f08f2ed564f1d0148101bfd8f261a216e20c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Handled Windows opencode spawn and shutdown.",
+          "sha": "7b8dc8065e63b3bfee9dd56dad5548f1706b5acc"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles macOS malloc diagnostics leaking into terminal interface composer correctly.",
+          "sha": "a71fc47cf8a7ade4ca7c1823d9affa02749c9ecd"
+        },
+        {
+          "kind": "New",
+          "text": "Codex allows disabling prompt instruction blocks.",
+          "sha": "8d1964686196b7231e7fc2a2f522d715476b5b0c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles MCP tool listing for hyphenated server names correctly.",
+          "sha": "a3b3e7a6cc1725b6210250ef5eaf02dfcdef3457"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Sort skill mentions by display name first.",
+          "sha": "3d8cdac7978d6414a6164399d7b0d6c9f44c8b33"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 5,
+      "releases": [
+        "v0.65.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Session fork and switch events were replaced by session start events with a reason and previous session details.",
+          "tag": "v0.65.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Session replacement methods moved from AgentSession to AgentSessionRuntime, which rebuilds runtime state when changing directories.",
+          "tag": "v0.65.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The session directory setting was removed, and unknown single dash CLI flags now return an error.",
+          "tag": "v0.65.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added error diagnostics for missing explicit CLI resource paths (-e, --skill, --prompt-template, --theme).",
+          "tag": "v0.65.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Added tool streaming support for newer Z.ai models.",
+          "tag": "v0.65.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added createAgentSessionRuntime() and AgentSessionRuntime for runtime-backed session replacement.",
+          "tag": "v0.65.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Prepared Pi 0.65.0 for release.",
+          "sha": "8c1831bd5c93a8769e7f83307d8c8480f5e398d8"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 16,
+      "releases": [
+        "v0.230.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added controls for whether the Terminal and Agent panels use flexible or fixed width, in both the settings window and the status bar button right click menu.",
+          "tag": "v0.230.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Edited buffers are no longer saved by default before running a task, but you can still configure this using the \"save\" field in tasks.json.",
+          "tag": "v0.230.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed crash with Unicode chars whose lowercase expands to multiple codepoints.",
+          "sha": "90fcf8539eacfefd604e1c95ffe242b149129f3d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed crash in WgpuAtlas when viewing a screen share.",
+          "sha": "e4ebd3aae5c243087940f48de5cf27c46a569525"
+        },
+        {
+          "kind": "New",
+          "text": "Added persistence to the Show Occupied Channels collab toggle.",
+          "sha": "134dec8f95bf884db5e27270f9beabd00ef4132d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed visible escape characters in LSP diagnostics.",
+          "sha": "843615c35e4bc0d226eae951712f85ca63147eb0"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 923,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added advisory file locking to IDB crypto persistence.",
+          "sha": "3a91a4f8d40351eb0643c51968a793dfda50d665"
+        },
+        {
+          "kind": "New",
+          "text": "Added bundled web search provider.",
+          "sha": "5ec53fff0c2a5723dd7b027f02bef695a5d31741"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Surface user-visible 'too large' marker when Matrix media exceeds size limit.",
+          "sha": "5fc9918a20d56a52b31040cefb321231072dba5c"
+        }
+      ]
+    }
+  ]
+}

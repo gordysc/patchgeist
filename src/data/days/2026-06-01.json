@@ -1,0 +1,146 @@
+{
+  "date": "2026-06-01",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Shows project sessions before path sync resolves.",
+          "sha": "2725eed9922ff4d9f3458ace12035d09875b5dc4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Honor session/cancel by aborting the running turn.",
+          "sha": "50b4ad89b3aa2b940ab29e3cd7a7deefcc2c2644"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 49,
+      "releases": [
+        "rust-v0.136.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Sessions can now be archived from the TUI with /archive or from the CLI with codex archive / codex unarchive.",
+          "tag": "rust-v0.136.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resumed TUI sessions seed prompt history from the session transcript, multiline hook output renders as separate rows, and Vim normal-mode editing behaves correctly.",
+          "tag": "rust-v0.136.0"
+        },
+        {
+          "kind": "New",
+          "text": "TUI markdown now keeps web links clickable with OSC 8 metadata, and cramped tables switch to readable key/value records without losing link targets.",
+          "tag": "rust-v0.136.0"
+        },
+        {
+          "kind": "New",
+          "text": "Windows admins get an alpha codex sandbox setup --elevated provisioning path, plus requirements support for allowed Windows sandbox implementations.",
+          "tag": "rust-v0.136.0"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled parallel standalone web search calls.",
+          "sha": "b3c415703452dc068f8e68265ee72c7887a7d1c1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex moves tool search metadata onto ToolExecutor.",
+          "sha": "8d720feb698341c9a1599253d5e903cd99c603cb"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.0.4"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The CLI can now work with conversations stored in SQLite databases.",
+          "tag": "1.0.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resolved sporadic and permanent UI hangs caused by a stateful callback streamer race condition during network drops or extremely fast agent steps.",
+          "tag": "1.0.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Decoupled project discovery from local .antigravitycli workspace directories.",
+          "tag": "1.0.4"
+        },
+        {
+          "kind": "New",
+          "text": "Added LaTeX math rendering, enabling the CLI to display beautiful mathematical formulas directly in the terminal viewport.",
+          "tag": "1.0.4"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pi adds system prompt options to extension commands.",
+          "sha": "8216cca5a772a3ab278672895efff3a0b0d02891"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now handles bedrock blank text blocks correctly.",
+          "sha": "34719d3f4f40344af0563c74d1429eaf25d38d74"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 56,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed newline outdent when tab size is greater than current indent size.",
+          "sha": "0045814a0d52d0b8b03f863267b2671c5e602d5c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed stale loading message in git history pane.",
+          "sha": "0711d9e42bcb5ab082a5de9e05c5b851581b2969"
+        },
+        {
+          "kind": "Improved",
+          "text": "Allowed repositioning macOS traffic lights at runtime.",
+          "sha": "137eeea67be12540b91e41014339c91a63febcd1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed missing background highlights in multibuffer find-all-references.",
+          "sha": "29dc988f15bdd7c93d66e6a83b93032d202fa2f2"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 402,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added notification app picker.",
+          "sha": "785849d395bdfcce27a9cc508cf40d6c683bd8e9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Kept chat draft local while typing.",
+          "sha": "61574eb50bd46e07057ffa430a2b8ba7cc699bd2"
+        }
+      ]
+    }
+  ]
+}

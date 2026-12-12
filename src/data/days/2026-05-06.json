@@ -1,0 +1,294 @@
+{
+  "date": "2026-05-06",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Made changed-files header sticky in chat timeline.",
+          "sha": "449e1aaa48061eb282bcaf3fc2d2280bc671c6c5"
+        },
+        {
+          "kind": "New",
+          "text": "Added keybindings settings editor.",
+          "sha": "0e388706470fdf8df7b5b5ae37f12bbeea777e06"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 30,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Suppress browser API Sentry errors in prod.",
+          "sha": "7c8cf6ca5be788b65598d565acb0c6511e6f60d9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved assistant message content when reasoning blocks present.",
+          "sha": "233fc5b91017b119cca046b892d6dc39c233c0d9"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 50,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles windows sandbox git safe.directory for worktrees correctly.",
+          "sha": "123e78b97b74d7288be553973361c34dac6830a6"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds marketplace source filtering and plugin share context.",
+          "sha": "11106016ff886553c5dd2dcc295e1d6e28b38211"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds plugin share access controls.",
+          "sha": "5119680f85ed01fe039ee8fba0245de24f3a5e37"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.132",
+        "v2.1.131",
+        "v2.1.129"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a \"Pasting…\" footer hint while a Ctrl+V image paste is being read from the clipboard.",
+          "tag": "v2.1.132"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed external SIGINT not running graceful shutdown — terminal modes are now restored and the --resume hint is printed instead of an abrupt exit.",
+          "tag": "v2.1.132"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved visual consistency in slash command dialogs and /login, /upgrade, /extra-usage dialog spacing.",
+          "tag": "v2.1.132"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /status showing the wrong default model for some users.",
+          "tag": "v2.1.132"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed an uncaught exception when the terminal is closed or SSH disconnects mid-session under the native build.",
+          "tag": "v2.1.132"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /usage Ctrl+S hanging when copying the stats screenshot to the clipboard on Linux/X11.",
+          "tag": "v2.1.132"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Mantle endpoint authentication failing with missing x-api-key header.",
+          "tag": "v2.1.131"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed VS Code extension failing to activate on Windows due to a hardcoded build path in the bundled SDK (createRequire polyfill bug).",
+          "tag": "v2.1.131"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /clear not resetting the terminal tab title after a conversation.",
+          "tag": "v2.1.129"
+        },
+        {
+          "kind": "Improved",
+          "text": "Ctrl+R history picker now defaults to searching all prompts across all projects, matching pre-2.1.124 behavior.",
+          "tag": "v2.1.129"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed session title chip from /rename disappearing while a permission or other dialog is active.",
+          "tag": "v2.1.129"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed agent panel below the prompt being hidden when subagents are running (regression in 2.1.122).",
+          "tag": "v2.1.129"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed external-editor handoff (Ctrl+G) blanking the conversation history above the prompt.",
+          "tag": "v2.1.129"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /branch success message not including the new branch's session id for /resume.",
+          "tag": "v2.1.129"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Strip skill wrapper XML from HTML export user messages.",
+          "sha": "88619669e2fc3efaf2697742608d0fe500ddba9d"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 44,
+      "releases": [
+        "v1.1.6",
+        "v1.1.5"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed ACP agents failing to launch on Windows with \"The system cannot find the file specified\".",
+          "tag": "v1.1.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed inotify event queue overflows on Linux.",
+          "tag": "v1.1.6"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The unused project name setting was removed.",
+          "tag": "v1.1.5"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The mouse hiding option was renamed to describe when keyboard actions hide the pointer, and existing settings migrate.",
+          "tag": "v1.1.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added vim mode navigation to git graph.",
+          "tag": "v1.1.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Agent Panel font size incrementing by 2px instead of 1px.",
+          "tag": "v1.1.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Made table-cell markdown checkboxes clickable in markdown preview, matching list-item checkbox behavior.",
+          "tag": "v1.1.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added split diff view in agent review diff.",
+          "tag": "v1.1.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added side by side diffs in the file diff view.",
+          "tag": "v1.1.5"
+        },
+        {
+          "kind": "New",
+          "text": "ACP: Improved error messages if the ACP agent fails to start.",
+          "tag": "v1.1.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed npm version spec breaking on Windows.",
+          "sha": "a4005b6d99aaa96458ec7cafd786e6e747a56b5a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed git graph file diff view opening wrong file if a previous one is already open.",
+          "sha": "11f0ca5881ee8c32728244ee5ce3abedc851010f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed crash when following into a multibuffer with recent edits.",
+          "sha": "4339b65ce61955c3c0675cd90e82010891d9bd9a"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 406,
+      "releases": [
+        "v2026.5.6",
+        "v2026.5.5"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Doctor no longer rewrites valid Codex sign-in routes to use an OpenAI API key.",
+          "tag": "v2026.5.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Feishu — Hydrate missing native topic starter thread IDs before session routing so first turns and follow-ups stay in the same topic session.",
+          "tag": "v2026.5.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Telegram/Codex — Kept message-tool-only progress drafts visible and render native Codex tool progress once per tool instead of duplicating item/tool draft lines.",
+          "tag": "v2026.5.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Providers/xAI — Clamped the bundled xAI thinking profile to off so live Gateway runs cannot send unsupported reasoning levels to native Grok Responses models.",
+          "tag": "v2026.5.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Agents/generated media — Treated attachment-style message tool actions as completed chat sends.",
+          "tag": "v2026.5.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "TUI — Skipped the generic CLI respawn wrapper for interactive launches, exit cleanly on terminal loss, and refuse to restore heartbeat sessions as the remembered chat session.",
+          "tag": "v2026.5.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Retried approval delivery up to 3 times with a short backoff so transient Matrix send failures do not strand pending approval prompts.",
+          "tag": "v2026.5.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added user input blocking lifecycle gates.",
+          "sha": "1c42c774339c32f138e68e7f4c3e998a30bbb2b2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Guarded shell profile source line with file-exists check.",
+          "sha": "5ff283cfbba84a630c8e683c6e263720645ac4c4"
+        },
+        {
+          "kind": "New",
+          "text": "Adapt voice surfaces to talk events.",
+          "sha": "ada560ece4ebacb756a07db8cabb15969ae13cf8"
+        },
+        {
+          "kind": "New",
+          "text": "Added Discord groups quiet-when-addressed and link-embed entries.",
+          "sha": "97b07eaeaf38b9906b5fe89e12c5b97f5dc0e6b0"
+        },
+        {
+          "kind": "New",
+          "text": "Added provider auth alias scope fix entry.",
+          "sha": "5a4b79d41945fdab19ad2fb58b35efa9e27b00fc"
+        }
+      ]
+    }
+  ]
+}

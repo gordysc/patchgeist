@@ -1,0 +1,159 @@
+{
+  "date": "2026-08-17",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Made review verdicts legible in the pull request detail.",
+          "sha": "c7e6d711d3f2982e54854258987509e8f69b31cd"
+        },
+        {
+          "kind": "New",
+          "text": "Let users withhold browser access from agents.",
+          "sha": "cd096b9ad5a4156ffeab85de617cbb219057007f"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 49,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Shows search result counts.",
+          "sha": "e26473f0bc7c1384bd39b0b2ddbc23487a7907e9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Run HTTP hooks for session generate.",
+          "sha": "e3ce37899d8bc7189c1755a211045686f27cc676"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 77,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex adds a command to queue messages for existing sessions.",
+          "sha": "83d015375e578e369c115b06aea631f266226a4f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented Noise auth tokens from reaching child processes.",
+          "sha": "89e297729ebc1a8c243cef73c7ab64cd842ecd5a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Raise the GPT-5.6 maximum context window.",
+          "sha": "2eee483e49f88b868f67364134a658b3298e6c14"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex avoids redundant terminal size queries during history insertion.",
+          "sha": "050aa077b58da7d7e7e6f92d60ce1a6ca3ad5528"
+        },
+        {
+          "kind": "Improved",
+          "text": "Read plugin authentication state from AuthManager.",
+          "sha": "fc6268ad383fdac095a0419c04f496f7e39e86da"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.234"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added the selection:clear keybinding action, so a key can be bound to clear an in-app text selection.",
+          "tag": "v2.1.234"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed markdown rendering becoming extremely slow for some messages containing unusual Unicode sequences.",
+          "tag": "v2.1.234"
+        },
+        {
+          "kind": "Improved",
+          "text": "Claude Code now continues your session automatically when a claude.ai usage limit resets.",
+          "tag": "v2.1.234"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed auto mode in very long sessions repeatedly re-checking and denying sandboxed commands' network access after the conversation had been compacted.",
+          "tag": "v2.1.234"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed session-scoped permission answers (including denies) being dropped when answering background subagent tool permission prompts.",
+          "tag": "v2.1.234"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed the \"Default teammate model\" setting from /config.",
+          "tag": "v2.1.234"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 69,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Stream remote session events to clients.",
+          "sha": "f13dbebb403192e28a2be9f1f4724c941087bdc3"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 28,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added ask user tool using elicitation forms.",
+          "sha": "632d805d64808179ebd45dd9dda6b2299f5691c5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed auto-indent overwriting manual indentation when replacing a line's contents.",
+          "sha": "378d6254d5b4f94c1ca92b71ae0b15e63894203b"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 296,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added session:progress board tile rendering the live progress card.",
+          "sha": "b228c83bfc790506582ebc8e546e1dc39bfdf153"
+        },
+        {
+          "kind": "New",
+          "text": "Pin gateway-backed session search in the sidebar.",
+          "sha": "657b6e8f49a7f4e309dfd6ca1c90ad20503023ae"
+        },
+        {
+          "kind": "New",
+          "text": "Carry machine class through session moves.",
+          "sha": "57e862980be151df420585f2d79a1d0d09bfef65"
+        },
+        {
+          "kind": "New",
+          "text": "Session permission modes with worktree-scoped defaults.",
+          "sha": "4b0d573437b6d763828e5f64ce7f7558ba58ae02"
+        }
+      ]
+    }
+  ]
+}

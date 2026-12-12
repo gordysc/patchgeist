@@ -1,0 +1,111 @@
+{
+  "date": "2026-04-18",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 61,
+      "releases": [
+        "v1.4.11"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Stopped share sync attempts for sessions that were never shared.",
+          "tag": "v1.4.11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed workspace routing so requests reach the correct workspace instance.",
+          "tag": "v1.4.11"
+        },
+        {
+          "kind": "New",
+          "text": "Added ZodPreprocess annotation for pre-parse transforms.",
+          "sha": "1fae784b81a01fed3dcd6209e26427410158af30"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Made openapi output deterministic by formatting in-place.",
+          "sha": "357301991624ae6c361350c1c1aca222268a6d5d"
+        },
+        {
+          "kind": "New",
+          "text": "Added catchall (StructWithRest) support to the walker.",
+          "sha": "7b98f544ff6b58f8dde9421bd1e7bf3e8c395d4f"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Updated image outputs to default to high detail.",
+          "sha": "53b15703678f7cf222d1619c8690145454e576a2"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds max context window model metadata.",
+          "sha": "5bb193aa88fef0f5ef3fbbd2c6253ba93d3f6521"
+        },
+        {
+          "kind": "New",
+          "text": "Budget skill metadata and surface trimming as a warning.",
+          "sha": "3f7222ec768f9538d5a0ef8c137ce55e56bef55b"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.114"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed a crash in the permission dialog when an agent teams teammate requested tool permission.",
+          "tag": "v2.1.114"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The edit tool now accepts edits supplied as JSON strings.",
+          "sha": "a2ec01e12fb9088e5ee60bc7e3eb5070c034f508"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added list of open workspaces to the project group menu in the sidebar.",
+          "sha": "34ae8bd8714cf89387bd2c3ef43545b508c78322"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed remote projects not appearing in the sidebar after adding them to the window.",
+          "sha": "8c5dfe5691958a23c51356ba1f22bb4da875f953"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 288,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Avoided cumulative codex usage as context.",
+          "sha": "9a94194329de9b880c1698acf06224e4e5e83fae"
+        }
+      ]
+    }
+  ]
+}

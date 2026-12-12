@@ -1,0 +1,296 @@
+{
+  "date": "2026-10-07",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 66,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Cancelling a new citation no longer leaves a stray space.",
+          "sha": "3143335fc3a568cbbb5174764961889272135cb9"
+        },
+        {
+          "kind": "New",
+          "text": "Install the t3 command from Settings.",
+          "sha": "0678e4e23d8675ef88f9ac08e1ae90cfe7d6ef2e"
+        },
+        {
+          "kind": "New",
+          "text": "Opened right panel tab menu with Mod+T.",
+          "sha": "7202ba666080cfca1351c080d7aaa2d81bfa9a66"
+        },
+        {
+          "kind": "Fixed",
+          "text": "C#, Java, PHP and 11 other languages get file icons.",
+          "sha": "abbf5d5bcd045cdb6baf16128ef54d4df3a7f3fd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Missing project folders no longer log favicon warnings.",
+          "sha": "85489611b5477050d7d777a4195c1c50ac0ce6be"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 52,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Uses filled clear icon in model and branch searches.",
+          "sha": "2e3d3a735a06dc403a9dda03ae7b205bf1c0ec3a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Shows latest thinking summary heading while streaming.",
+          "sha": "46c69bc35ccbc89f48fb2a64784d12025d7a9102"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Send Codex session headers with ChatGPT token sharing.",
+          "sha": "5183ea45c39aaabf14236d0ce8ae0b086d9c31e8"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 51,
+      "releases": [
+        "rust-v0.161.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "GPT-6.1 Sol is now the default model in the bundled and Amazon Bedrock catalogs.",
+          "tag": "rust-v0.161.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Thread resume includes the latest committed history.",
+          "tag": "rust-v0.161.0"
+        },
+        {
+          "kind": "New",
+          "text": "Amazon Bedrock supports multi-agent V2 and Ultra reasoning on compatible models.",
+          "tag": "rust-v0.161.0"
+        },
+        {
+          "kind": "New",
+          "text": "Choose your microphone, speaker, and microphone input channels for voice conversations, with preferences saved locally.",
+          "tag": "rust-v0.161.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses readable plugin mentions without suppressing same-name skills.",
+          "sha": "746103b592a381704b665d2431e8997b3a7d738e"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds policy-based file contents integrity checks.",
+          "sha": "11da6b9edcbbf1cffdb9b7686970b5b4d5af9c83"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles retained context handling for typed section content correctly.",
+          "sha": "a5130128697b10022a88e8f5eae6dca77393b4b0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves diagnostic reasons for MCP user verification failures.",
+          "sha": "b38942ce7ce73a5cee7981f1f1b6f1a3d2c5a5c0"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.293"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Claude Haiku 5.5 (claude-haiku-5-5), now the default Haiku model on the Anthropic API — 1M context, $0.10/$0.50 per Mtok ($0.50/$2.50 for prompts over 100K).",
+          "tag": "v2.1.293"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /model effort ←/→ wrapping past the highest or lowest level.",
+          "tag": "v2.1.293"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the Bash edit diff note to say the listed files changed while the command ran.",
+          "tag": "v2.1.293"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a message sent while Claude was working being lost when ← moved the session to the background.",
+          "tag": "v2.1.293"
+        },
+        {
+          "kind": "New",
+          "text": "Added isDeferred to $.tool.register for mods: false lists the tool's schema in the prompt from the start instead of behind tool search.",
+          "tag": "v2.1.293"
+        },
+        {
+          "kind": "New",
+          "text": "Added agentType to the subagentStatusLine payload, so scripts can tell custom subagent types apart.",
+          "tag": "v2.1.293"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.3.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed terminal notifications not firing when the agent stops to ask you a question.",
+          "tag": "1.3.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed subagents that stopped on an error.",
+          "tag": "1.3.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /tasks, the active task list, and the status line's task count showing only background shell commands.",
+          "tag": "1.3.1"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 23,
+      "releases": [
+        "v1.1.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Program status reporting: terminals and agent dashboards that support OSC 7501 see whether Pi is working, blocked on a dialog or login, done, or failed.",
+          "tag": "v1.1.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Radius models disabled by an organization owner still being listed.",
+          "tag": "v1.1.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed outputPad to also apply to ! command output, tool output, and summary blocks.",
+          "tag": "v1.1.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added images to codemode's models.classify() context, so classifiers that accept images.",
+          "tag": "v1.1.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added +name and -name entries to --tools.",
+          "tag": "v1.1.0"
+        },
+        {
+          "kind": "New",
+          "text": "Claude Haiku 5.5: anthropic/claude-haiku-5-5, with adaptive thinking up to xhigh/max effort.",
+          "tag": "v1.1.0"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now uses only the terminal cursor when showHardwareCursor is enabled.",
+          "sha": "1cedd32724abfcb0915f76cc61b6827e2c16dbad"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi keeps prompt-length pricing tiers from all model catalogs.",
+          "sha": "943a10e744b87d9a593f3dca7406d4671910f490"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Strip ANSI sequences split across user bash output chunks.",
+          "sha": "27c7b6ff48ccca57694a960e4af10529f77deae6"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 23,
+      "releases": [
+        "v1.23.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Linux and Windows title bar menus now open on click, while the hover setting restores the old behavior.",
+          "tag": "v1.23.2"
+        },
+        {
+          "kind": "New",
+          "text": "Improved Google AI error messages and added automatic retries when a model was overloaded.",
+          "tag": "v1.23.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed missing or outdated output in agent tool results.",
+          "tag": "v1.23.2"
+        },
+        {
+          "kind": "New",
+          "text": "Improved the Agent Panel error shown when a Zed sign-in expired.",
+          "tag": "v1.23.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added a folder-specific context menu in the Git Panel's tree view.",
+          "tag": "v1.23.2"
+        },
+        {
+          "kind": "New",
+          "text": "Improved visibility of keyboard-selected agent conversations in the Threads Sidebar.",
+          "tag": "v1.23.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed hanging during remote project search.",
+          "sha": "8323e2327761aa297bb80b2eb0c9acc20bca4eb9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Enabled search in debugger terminal panel.",
+          "sha": "cb73ee1d45db3babb14f21efe83f229fcb334d99"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed fallback fonts disappearing from the font database on Linux.",
+          "sha": "d6358b2d3cd04de4d8f8f69610cccd2e390b6a3e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed settings sidebar selection when scrolling.",
+          "sha": "46b11cc550d5bb0585fa912dfaa1218cf52e5025"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 329,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Restored operator chat deep links.",
+          "sha": "a1ca0cd615f4ce9c5b486829e1ecadad5493e8c5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Refined the mobile model picker highlight.",
+          "sha": "905a74d1bad2b82198f2fb3161b807a71a008f19"
+        }
+      ]
+    }
+  ]
+}

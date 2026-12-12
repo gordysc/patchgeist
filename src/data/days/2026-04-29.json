@@ -1,0 +1,243 @@
+{
+  "date": "2026-04-29",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Updated UI \"add project\" icon to match the command pallete icon.",
+          "sha": "7da6522fb84ba9616ebe24649a7d6fa1a0d51364"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 28,
+      "releases": [
+        "v1.14.30"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a quick toggle for paste summaries.",
+          "tag": "v1.14.30"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed missing sessions in Desktop caused by path mismatches, including recovery for existing stored data.",
+          "tag": "v1.14.30"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved DeepSeek compatibility with providers that vary model naming.",
+          "tag": "v1.14.30"
+        },
+        {
+          "kind": "New",
+          "text": "Added Mistral Medium 3.5 with reasoning support.",
+          "tag": "v1.14.30"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reconnect editor context for session directory.",
+          "sha": "293877cb7e60610b4b0c25992dbab2169c6f614e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Made deepseek string check a bit looser.",
+          "sha": "588261076adba0bc385f60fe18637da53ed03420"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updated beta asset names from electron to desktop.",
+          "sha": "65ba1f6c138636e0e731905951845da2b76c9add"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 69,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Updated Codex login success page UX.",
+          "sha": "98f67b15d36fec379b48d114039dfadcd572830b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles plugin MCP approval policy. correctly.",
+          "sha": "e20391e5674106ffbdd3640424b910753112e103"
+        },
+        {
+          "kind": "New",
+          "text": "Codex disables capabilities by model provider.",
+          "sha": "f8fe96d548a57f0fdf5ca1aa063c0e3026939bef"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds agent graph store interface.",
+          "sha": "782191547cdc2a24a12a0bb9cef39b3e1dad1f62"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.123"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed an OAuth sign-in loop when experimental beta features were disabled.",
+          "tag": "v2.1.123"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 22,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Apps can now access routed model on openai-completions.",
+          "sha": "e354c521f435d58407e4488dc97b3a1a06bd8627"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated model defs.",
+          "sha": "84b3aa5efc25e894e422d0fa9bc10cc7f076e6d1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now uses compacted context for handoff.",
+          "sha": "2fa7c2ef2f20d34fb0836c5a58c5e2650b6bc467"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds composable editor factory access.",
+          "sha": "d698647b128b71ebe7fa648e173d719dc4a8abf7"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 26,
+      "releases": [
+        "v1.0.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The preferred line length wrapping mode was removed, and bounded wrapping now always respects editor width.",
+          "tag": "v1.0.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added git panel support for select all and deselect all check boxes.",
+          "tag": "v1.0.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed true-color rendering in the terminal.",
+          "tag": "v1.0.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fuzzy Nucleo: Improved the performance of path matching.",
+          "tag": "v1.0.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added \"New Center Terminal\" button to the window context menu.",
+          "tag": "v1.0.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added action to copy installed extensions to clipboard.",
+          "tag": "v1.0.0"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled diagnostic underlining in the split editor views.",
+          "tag": "v1.0.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added preserve scroll strategy for go to definition.",
+          "sha": "6357a85e8fd30da52590364eee5213d7ff978947"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the thread completion notification not dismissing when focusing the panel.",
+          "sha": "6ef48064f1d46b4e6a452050f65a22e8ec452dfb"
+        },
+        {
+          "kind": "New",
+          "text": "Added IPv6 support in DAP extensions API.",
+          "sha": "c6c63e8a383bb404eea26a417f55d16a9cc95362"
+        },
+        {
+          "kind": "New",
+          "text": "Added a broken POC for guild auto-assignment.",
+          "sha": "53498357e817027ecd4bfc6db554832cad793107"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 718,
+      "releases": [
+        "v2026.4.27"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Agents/Anthropic — Sent implicit Anthropic beta headers only to direct public Anthropic endpoints.",
+          "tag": "v2026.4.27"
+        },
+        {
+          "kind": "Improved",
+          "text": "Plugin startup and model catalogs move toward manifest-first metadata.",
+          "tag": "v2026.4.27"
+        },
+        {
+          "kind": "New",
+          "text": "Added Computer Use setup for Codex-mode agents.",
+          "tag": "v2026.4.27"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex Computer Use setup now ships with status/install commands, marketplace discovery, and fail-closed MCP checks for Codex-mode desktop control.",
+          "tag": "v2026.4.27"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reliability fixes cover Telegram startup/sends, Slack socket/media stalls, gateway startup prewarm, session/history defaults, update sync, and Windows restart handoffs.",
+          "tag": "v2026.4.27"
+        },
+        {
+          "kind": "Improved",
+          "text": "DeepInfra joins the bundled provider set with model discovery, media generation/editing, TTS, embeddings, and provider-owned onboarding policy.",
+          "tag": "v2026.4.27"
+        },
+        {
+          "kind": "New",
+          "text": "Added LIKE fallback when FTS5 MATCH throws and log silent search errors.",
+          "sha": "2aa6abddbeb5d7aedea33ddb0cfb328ca5ec7291"
+        },
+        {
+          "kind": "New",
+          "text": "Added O(1) fast-path for empty plugin loads.",
+          "sha": "1c45592e620e41788d3fbf4a33c719510d61d6e8"
+        },
+        {
+          "kind": "New",
+          "text": "Added mobile cron session filter.",
+          "sha": "1c17fd5edf796f08b2ff20a61c7c3b00dae56ce2"
+        }
+      ]
+    }
+  ]
+}

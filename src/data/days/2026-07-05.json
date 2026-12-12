@@ -1,0 +1,80 @@
+{
+  "date": "2026-07-05",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 29,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "OpenRouter now preserves the reasoning effort setting for small models.",
+          "sha": "68f225a11d119b7ee29b6c0110cb2f6543bf18cc"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Codex reads buffering information from response events.",
+          "sha": "be33f80bc65159c094ecd06bf155afa3061ce23d"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi now uses high reasoning for issue analysis.",
+          "sha": "fda6451a2f883c4a4c8c7379af39a630646f760a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Derive short session entry ids from the uuidv7 random tail.",
+          "sha": "1dac099022e764c0d400495597f688f7224ac2ee"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed agent hyperlinks do not open files.",
+          "sha": "6e9ff7a4f31ad4baa467058765f5fee00e4c2bc7"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 300,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Apple Watch voice turns.",
+          "sha": "245092dc3ae1d9b8be78ca8bcc928900b096467e"
+        },
+        {
+          "kind": "New",
+          "text": "Export chat transcripts as Markdown via the share sheet.",
+          "sha": "8c19dbfb627cebc5edb613407246db643e9f5d68"
+        },
+        {
+          "kind": "Improved",
+          "text": "Preserved provider settings during onboarding updates.",
+          "sha": "664464c750c0d29029ee653656b0a1d2125a5649"
+        },
+        {
+          "kind": "New",
+          "text": "Structured haptic feedback for chat events.",
+          "sha": "bf156386aa5cb1bc4a840d7e0a1a7d2d67dd9af9"
+        }
+      ]
+    }
+  ]
+}

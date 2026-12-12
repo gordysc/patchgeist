@@ -1,0 +1,151 @@
+{
+  "date": "2026-04-11",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Resolved logical-to-physical key mismatch in project drag reorder.",
+          "sha": "97880e88705fb74648677a850aadc7b6aeac5253"
+        },
+        {
+          "kind": "New",
+          "text": "Added extensible command palette.",
+          "sha": "934037cb66d6c4874e1a47c374569c110e71d669"
+        },
+        {
+          "kind": "New",
+          "text": "Added provider skill discovery.",
+          "sha": "58e5f714b03ec44b42f00b52947a73d991fb8d8a"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 51,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Enabled thinking for zhipuai-coding-plan & prevent Korean IME truncation.",
+          "sha": "63035f977ff3f733a7602da6f65346203f6cee55"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 22,
+      "releases": [
+        "rust-v0.120.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Realtime V2 can now stream background agent progress while work is still running and queue follow-up responses until the active response completes.",
+          "tag": "rust-v0.120.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Windows elevated sandbox handling for split filesystem policies.",
+          "tag": "rust-v0.120.0"
+        },
+        {
+          "kind": "New",
+          "text": "Custom TUI status lines can include the renamed thread title.",
+          "tag": "rust-v0.120.0"
+        },
+        {
+          "kind": "New",
+          "text": "SessionStart hooks can distinguish sessions created by /clear from fresh startup or resume sessions.",
+          "tag": "rust-v0.120.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated issue labeler agent labels.",
+          "sha": "640d3a036fcc0547959c6cad3f5cf2cc481a1119"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports MCP Apps part 3 - Add mcp tool call support.",
+          "sha": "b7139a7e8f685e1571817f182234d60bd0b8a9d7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated cloud requirements parse failure msg.",
+          "sha": "f8bb088617af44292e76304b93041308adce3c58"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds separate secure customer profile.",
+          "sha": "dbfe855f4fd0f5dcdf079882652a8efe622b0595"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed breadcrumb syntax colors not updating when theme changes.",
+          "sha": "6af5ca3f8036b937e9d84bdf2283e89986caca67"
+        },
+        {
+          "kind": "New",
+          "text": "Added first-run prompt for default open behavior and abstract IPC transport.",
+          "sha": "45c0ced8b2ccee4229a6fb9c42a48bcdc6f83514"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 447,
+      "releases": [
+        "v2026.4.10"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Let openclaw tasks cancel cancel stuck background tasks that never reached a normal terminal state.",
+          "tag": "v2026.4.10"
+        },
+        {
+          "kind": "New",
+          "text": "Microsoft Teams — Added message actions for pin, unpin, read, react, and listing reactions.",
+          "tag": "v2026.4.10"
+        },
+        {
+          "kind": "New",
+          "text": "Agents — Added an opt-in strict-agentic embedded Pi execution contract for GPT-5-family runs so plan-only or filler turns keep acting until they hit a real blocker.",
+          "tag": "v2026.4.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Standardize request user agents and register the bot as an AI agent so Feishu deployments identify OpenClaw consistently.",
+          "tag": "v2026.4.10"
+        },
+        {
+          "kind": "New",
+          "text": "Agents/OpenAI — Added provider-owned OpenAI/Codex tool schema compatibility and surface embedded-run replay/liveness state for long-running runs.",
+          "tag": "v2026.4.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Run scheduled agent turns as non-owner senders so owner-only tools stay unavailable during cron execution.",
+          "tag": "v2026.4.10"
+        },
+        {
+          "kind": "New",
+          "text": "Added remaining seam files.",
+          "sha": "08ba5a72f7a72a5ed2a70b316cdf4e5e3263659b"
+        },
+        {
+          "kind": "New",
+          "text": "Added federated credential support (certificate + managed identity).",
+          "sha": "26f633b604fd59b8a76a15808c68cec2d58f849a"
+        }
+      ]
+    }
+  ]
+}

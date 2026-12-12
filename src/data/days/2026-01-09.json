@@ -1,0 +1,244 @@
+{
+  "date": "2026-01-09",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 41,
+      "releases": [
+        "v1.1.10",
+        "v1.1.8"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enabled API key prompt for Bedrock in auth login.",
+          "tag": "v1.1.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resolved broken forked sessions with compactions due to missing parent-child message references.",
+          "tag": "v1.1.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Deduplicate plugins by name with priority-based resolution.",
+          "tag": "v1.1.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Upgrade OpenTUI to v0.1.71, fixing capability detection and Kitty keyboard support.",
+          "tag": "v1.1.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reported config errors instead of silent termination.",
+          "tag": "v1.1.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed project sidebar folder name display issue.",
+          "tag": "v1.1.8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Upgrade OpenTUI to v0.1.70.",
+          "tag": "v1.1.8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Used full file path for fuzzy matching in autocomplete.",
+          "tag": "v1.1.8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Cached session-scoped stores and add optional context gating.",
+          "tag": "v1.1.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented model picker overflow with Zen in new sessions.",
+          "sha": "030b14ac4e037b410d993a5ef79b561b011855f6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Store terminal and review pane visibility per session.",
+          "sha": "0433d4d064e38430980797a1be179397aec0febd"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 28,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "When headless environment is detected, show device login flow instead.",
+          "sha": "24d6e0114fab2ab6af98275a760df6f3c9dbf2d9"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.3",
+        "v2.1.2"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added release channel (stable or latest) toggle to /config.",
+          "tag": "v2.1.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed sub-agents using the wrong model during conversation compaction.",
+          "tag": "v2.1.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Merged slash commands and skills, simplifying the mental model with no change in behavior.",
+          "tag": "v2.1.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed web search in sub-agents using incorrect model.",
+          "tag": "v2.1.3"
+        },
+        {
+          "kind": "New",
+          "text": "Added clickable hyperlinks for file paths in tool output in terminals that support OSC 8 (like iTerm).",
+          "tag": "v2.1.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed crash when socket files exist in watched directories (defense-in-depth for EOPNOTSUPP errors).",
+          "tag": "v2.1.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed /plugins installed tab to unify plugins and MCPs with scope-based grouping.",
+          "tag": "v2.1.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added source path metadata to images dragged onto the terminal, helping Claude understand where images originated.",
+          "tag": "v2.1.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added Shift+Tab keyboard shortcut in plan mode to quickly select \"auto-accept edits\" option.",
+          "tag": "v2.1.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for Windows Package Manager (winget) installations with automatic detection and update instructions.",
+          "tag": "v2.1.2"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 42,
+      "releases": [
+        "v0.42.1",
+        "v0.42.0",
+        "v0.41.0",
+        "v0.40.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Symlinked directories in prompts/ folders are now followed when loading prompt templates.",
+          "tag": "v0.42.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added OpenCode Zen provider support.",
+          "tag": "v0.42.0"
+        },
+        {
+          "kind": "New",
+          "text": "Anthropic OAuth support is back!",
+          "tag": "v0.41.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Anthropic OAuth support (/login).",
+          "tag": "v0.40.1"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds search parameter and auto-select to /model command.",
+          "sha": "e8eb4c254acfe6883d600fde52ffa06542057ee7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now handles google Cloud Code Assist OAuth for paid subscriptions correctly.",
+          "sha": "c39250d0df4fbcb03b1e7c4b285e1833b5141a42"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds footerDataProvider for git branch and extension statuses.",
+          "sha": "7b902612e96a8bf49cf6f34345f09a44e5ca6926"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Follow symlinked directories in prompt template loading.",
+          "sha": "cfef1069bb848a9e178ccae9a675dc7fba79325c"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 42,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Removed the contributor list endpoints.",
+          "sha": "2dfb13c4e588ee2528223e2a2483328beb319cbd"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Removed the GET endpoint for an individual contributor.",
+          "sha": "32af786a70695a24e4a2b1166e1fc3df7026e77f"
+        },
+        {
+          "kind": "New",
+          "text": "Added turn statistics to agent panel.",
+          "sha": "06bd9005abf5304b381b909f43846dfed2768cbd"
+        },
+        {
+          "kind": "New",
+          "text": "Added guidance for terminal tool about being a pty.",
+          "sha": "295f9d6ff99943a1df535eaa32fdadecd9031f97"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for using OpenAI Responses API through Zed provider.",
+          "sha": "451bf25d1c4efd4209483483d570972c6b4368f3"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 487,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed DM recipient parsing for bare numeric user IDs.",
+          "sha": "50a5b4ddcc5728bb83b482ca1d9a0bda08d09ecb"
+        },
+        {
+          "kind": "New",
+          "text": "Improved mobile responsiveness.",
+          "sha": "480aa406bb21c5c6bce1385bd48b1a48af623d24"
+        },
+        {
+          "kind": "New",
+          "text": "Added mrkdwn formatter for proper bold/italic/strikethrough rendering.",
+          "sha": "8ae0429162d7984b3328eacbebf3a5ff96693a44"
+        }
+      ]
+    }
+  ]
+}

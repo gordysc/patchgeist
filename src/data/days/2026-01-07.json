@@ -1,0 +1,224 @@
+{
+  "date": "2026-01-07",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 72,
+      "releases": [
+        "v1.1.6"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added ability to hide subagents from primary agent's system prompt.",
+          "tag": "v1.1.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed macOS application entitlements configuration.",
+          "tag": "v1.1.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Made General SubAgent visible in agent list.",
+          "tag": "v1.1.6"
+        },
+        {
+          "kind": "New",
+          "text": "Added truncation for all tools.",
+          "tag": "v1.1.6"
+        },
+        {
+          "kind": "New",
+          "text": "Added agent color to inline task tool ASCII character and highlight agent name.",
+          "tag": "v1.1.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reload theme when configuration changes.",
+          "tag": "v1.1.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored attach session lookup behavior.",
+          "sha": "dee022674190c172b82825879d52e8ad359802b7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Issue w/ normal transform options conflicting w/ small model options when gen-ing title.",
+          "sha": "2e4fe973c966af45ea67c1d9ff8fd3b6251e960f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hid line numbers in diffs on mobile.",
+          "sha": "9a3bd0ade15238215dfd43f58ae1f926b469aa96"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 26,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enabled model upgrade popup even when selected model is no longer in picker.",
+          "sha": "3389465c8d7e04c2a431a57fb7c0e5a5924c25ae"
+        },
+        {
+          "kind": "Improved",
+          "text": "Override truncation policy at model info level.",
+          "sha": "187924d7619fbbe8bc7b0c37710fe7d63dd80d19"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.1",
+        "v2.0.76"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v2.1.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed an issue with macOS code-sign warning when using Claude in Chrome integration.",
+          "tag": "v2.0.76"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 28,
+      "releases": [
+        "v0.37.8",
+        "v0.37.7"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v0.37.8"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v0.37.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now uses defaultThinkingLevel from settings when enabledModels lacks explicit suffix.",
+          "sha": "cbd3a8cb87da2e24b4998c19c6a6f9db4f3335d1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now handles compaction UX oddities when model switching correctly.",
+          "sha": "615ed0ae2e926f8bc6fa484a22a77e3bdf72f178"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi preserves externally-added settings when saving.",
+          "sha": "e0dbdc56d603ed66bcba5f9c587999d38b0dde45"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 47,
+      "releases": [
+        "v0.218.5"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Word completion is now disabled in plain text and Markdown by default.",
+          "tag": "v0.218.5"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Partial edit prediction now has separate accept next line and accept next word actions.",
+          "tag": "v0.218.5"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Markdown preview page movement actions were renamed to page scrolling actions.",
+          "tag": "v0.218.5"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Control 6 no longer aliases Control caret in Vim mode because it conflicted with pane switching.",
+          "tag": "v0.218.5"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added a button to the agent thread view that scrolls to the most recent prompt.",
+          "tag": "v0.218.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed partially-staged files not being represented accurately in the Git panel.",
+          "tag": "v0.218.5"
+        },
+        {
+          "kind": "New",
+          "text": "⭐Added a tree view for the Git panel.",
+          "tag": "v0.218.5"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added the ability to use shift-tab to cycle through profiles for the built-in Zed agent.",
+          "tag": "v0.218.5"
+        },
+        {
+          "kind": "New",
+          "text": "⭐Improved the file history view by making it keyboard navigable.",
+          "tag": "v0.218.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed project diff sorting not matching the git panel when tree view is in use.",
+          "sha": "4831e5cba92809343bbb5f3be0d5a61883cdda86"
+        },
+        {
+          "kind": "New",
+          "text": "Added clear filter button to outline and collab panels' search.",
+          "sha": "c764f7806a1bbf0fa7047eb7f05d7c74536cc3b4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed incorrect example count in failure summary.",
+          "sha": "0136e41327f21fb6d206189151f28126e7c19961"
+        },
+        {
+          "kind": "New",
+          "text": "Added variable row height mode to table UI element.",
+          "sha": "05efa59fc667f439c072bbe331d533fe8f631a09"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 242,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added weekday to user time.",
+          "sha": "e58e13708d7bf7714fc55c271c0a42b90f01716c"
+        },
+        {
+          "kind": "New",
+          "text": "Added Slack/Discord thread sessions.",
+          "sha": "d4bba937a08acfadd993999b460beb09b9490695"
+        },
+        {
+          "kind": "Improved",
+          "text": "Optimize multi-topic performance with TTL-based session caching.",
+          "sha": "5400766b3c280234e492ac0ab2ea810b75be0686"
+        }
+      ]
+    }
+  ]
+}

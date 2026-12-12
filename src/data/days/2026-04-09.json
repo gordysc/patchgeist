@@ -1,0 +1,236 @@
+{
+  "date": "2026-04-09",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Copy Link action for chat links.",
+          "sha": "d9ded65dfef01156056d99dedfe2265d0cb5ea59"
+        },
+        {
+          "kind": "Improved",
+          "text": "Scope git toast state by thread ref.",
+          "sha": "b547fee77e77b3e813ce81284aea25781fec28b3"
+        },
+        {
+          "kind": "New",
+          "text": "Added VSCode Insiders and VSCodium icons.",
+          "sha": "72b7f90c5010cc43af87125b3e845a04589b7e5b"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 33,
+      "releases": [
+        "v1.4.2",
+        "v1.4.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed subagents not being clickable until finished.",
+          "tag": "v1.4.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed the forced loading delay while the app connects.",
+          "tag": "v1.4.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added permission prompts for GitLab Duo Workflow tool calls instead of auto-running them.",
+          "tag": "v1.4.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed clangd choosing CMakeLists.txt or Makefile as the project root in C and C++ workspaces.",
+          "tag": "v1.4.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hid unsupported variants for Big Pickle models.",
+          "tag": "v1.4.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Simplified provider labels in the model and provider pickers.",
+          "tag": "v1.4.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored hidden session scrollbar default.",
+          "sha": "581a7692ffd1a8d675f6f34905db1f6935a2b8c3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved text part timing in session processor.",
+          "sha": "58a99916bb96edf5cf605dc03e1be1e4bacf9ff7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Ensured that openai oauth works for agent create cmd, use temporary hack.",
+          "sha": "7202b3a32541c4eb6b39adcc41d2333deb9cd538"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 26,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles stale thread-name resume lookups correctly.",
+          "sha": "36586eafedf31b59306fe288d44ff6b218b38598"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds codex Apps sediment file remapping.",
+          "sha": "244b15c95dc922a9a874ccae48fa1465706d0c99"
+        },
+        {
+          "kind": "Improved",
+          "text": "Expand tool search to custom MCPs.",
+          "sha": "d7f99b0fa6e3e66e1ede70e205aa506ea3122b51"
+        },
+        {
+          "kind": "Improved",
+          "text": "Defer steering until after sampling the model post-compaction.",
+          "sha": "8f705b070270965eda3347733dd0af8a94c22cf4"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.98"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Monitor tool for streaming events from background scripts.",
+          "tag": "v2.1.98"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed macOS text replacements deleting the trigger word instead of inserting the substitution.",
+          "tag": "v2.1.98"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved /resume filter hint labels and added project/worktree/branch names in the filter indicator.",
+          "tag": "v2.1.98"
+        },
+        {
+          "kind": "New",
+          "text": "Added --exclude-dynamic-system-prompt-sections flag to print mode for improved cross-user prompt caching.",
+          "tag": "v2.1.98"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a crash in fullscreen mode when hovering over MCP tool results.",
+          "tag": "v2.1.98"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /effort max being denied for unknown or future model IDs.",
+          "tag": "v2.1.98"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Included announcement image asset into binaries.",
+          "sha": "75c72d888d55a30b7489d4d4bb4fed5cc26f1a20"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updated google provider to handle gemma 4 thinking levels and route between MINIMAL and HIGH.",
+          "sha": "ee2483cd34d22ac8c48e1082a8e3ee05050e3851"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 29,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Ctrl+scroll wheel zoom for buffer font size.",
+          "sha": "4fd2baf92f47cc0cdfb6398fcd8442d52e8e915b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed duplicate window when opening from CLI on macOS.",
+          "sha": "5be9dc1781ef6d2cbfbdbcd417edd0935cbb83a8"
+        },
+        {
+          "kind": "New",
+          "text": "Added setting to control side in the settings UI.",
+          "sha": "37fd7f71a9920ebdd64e0e39ca9612ccd74ae665"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed project symbol picker UTF-8 highlight panic.",
+          "sha": "6184b2457c796efe19d4df2dc7286310db7797f3"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 174,
+      "releases": [
+        "v2026.4.9"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Agents/failover — Classify Z.ai vendor code 1311 as billing and 1113 as auth.",
+          "tag": "v2026.4.9"
+        },
+        {
+          "kind": "New",
+          "text": "Added character-vibes evaluation reports with model selection and parallel runs so live QA can compare candidate behavior faster.",
+          "tag": "v2026.4.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Control UI — Guard stale session-history reloads during fast session switches so the selected session and rendered transcript stay in sync.",
+          "tag": "v2026.4.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Gateway/sessions — Cleared auto-fallback-pinned model overrides on /reset and /new while still preserving explicit user model selections.",
+          "tag": "v2026.4.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Added heap headroom to Windows pnpm build steps during dev updates so update preflight builds stop failing on low default Node memory.",
+          "tag": "v2026.4.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Providers/Ollama — Allowed Ollama models using the native api: \"ollama\" path to optionally display thinking output when /think is set to a non-off level.",
+          "tag": "v2026.4.9"
+        },
+        {
+          "kind": "New",
+          "text": "Added multipass runner to qa suite.",
+          "sha": "def2eadb1d0e35d45a3951e6d0b06cb124a6f39e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Dropped raw gateway chat control replies.",
+          "sha": "6688779d364b48a06563ae6824eff7e60f020140"
+        }
+      ]
+    }
+  ]
+}

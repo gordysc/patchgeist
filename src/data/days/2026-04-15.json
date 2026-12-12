@@ -1,0 +1,329 @@
+{
+  "date": "2026-04-15",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added tooltip to composer file mention pill.",
+          "sha": "28cb9db20bc78fdb5a767ff9661e500076938fbe"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved markdown file link UX.",
+          "sha": "68061af0420ba6acd9c1a4c2f77eeddfff0e8bd2"
+        },
+        {
+          "kind": "New",
+          "text": "Added Launch Args setting for Claude provider.",
+          "sha": "5e1dd56d2c534d90ba3363f97b1e1e23412507c0"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 63,
+      "releases": [
+        "v1.4.6",
+        "v1.4.5",
+        "v1.4.4"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed snapshot staging for very long file lists and improved staging performance.",
+          "tag": "v1.4.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved session title input spacing while editing.",
+          "tag": "v1.4.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed prompt submission state updates to avoid failed or inconsistent sends.",
+          "tag": "v1.4.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Avoided bootstrap error popups while global sync initializes.",
+          "tag": "v1.4.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Export AI SDK telemetry spans to OTLP trace backends.",
+          "tag": "v1.4.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Started desktop shell commands from the home directory.",
+          "tag": "v1.4.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added the experimental compaction.autocontinue hook to stop auto-continuing after compaction.",
+          "tag": "v1.4.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented duplicate user messages in ACP clients.",
+          "tag": "v1.4.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Restored instance and logger context during prompt runs so prompt-time tools and logging behave correctly.",
+          "tag": "v1.4.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Snapshots now fully respect .gitignore, including previously tracked files.",
+          "tag": "v1.4.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sessions can now update project permissions mid-run.",
+          "tag": "v1.4.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Added left padding to session title input.",
+          "sha": "66de7bef8902557874d8811f657697866cafffec"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Don't overwrite the agent that was specified on the command line.",
+          "sha": "a554fad2327c68b2dc562a19e62a96415028b6d8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Chdir to homedir on macOS to fix ripgrep issues.",
+          "sha": "f44aa02e2677b2b89a1a9f517c0ff8990383deaa"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Starts tauri shell commands from home directory.",
+          "sha": "1ca98046045d6c20481e1191927691961979c5c1"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 51,
+      "releases": [
+        "rust-v0.121.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added TUI prompt history improvements, including Ctrl+R reverse search and local recall for accepted slash commands.",
+          "tag": "rust-v0.121.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Windows cwd/session matching so resume --last and thread/list work when paths use verbatim prefixes.",
+          "tag": "rust-v0.121.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added a secure devcontainer profile with bubblewrap support, plus macOS sandbox allowlists for Unix sockets.",
+          "tag": "rust-v0.121.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added codex marketplace add and app-server support for installing plugin marketplaces from GitHub, git URLs, local directories, and direct marketplace.json URLs.",
+          "tag": "rust-v0.121.0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports original-detail metadata on MCP image outputs.",
+          "sha": "9e2fc318549f7546c87b9bd63db98a7c57f54cb4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles empty tool descriptions correctly.",
+          "sha": "78ce61c78eaf1eb596b5b78031a47443a4706e44"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports alternate marketplace manifests and local string.",
+          "sha": "e70ccdeaf79c3298a5a37e94449684a81dc63b8c"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.110",
+        "v2.1.109"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added /tui command and tui setting — run /tui fullscreen to switch to flicker-free rendering in the same conversation.",
+          "tag": "v2.1.110"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed queued messages briefly appearing twice during multi-tool-call turns.",
+          "tag": "v2.1.110"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed Ctrl+O to toggle between normal and verbose transcript only.",
+          "tag": "v2.1.110"
+        },
+        {
+          "kind": "New",
+          "text": "Added autoScrollEnabled config to disable conversation auto-scroll in fullscreen mode.",
+          "tag": "v2.1.110"
+        },
+        {
+          "kind": "New",
+          "text": "Added option to show Claude's last response as commented context in the Ctrl+G external editor (enable via /config).",
+          "tag": "v2.1.110"
+        },
+        {
+          "kind": "Improved",
+          "text": "/autocompact, /context, /exit, and /reload-plugins now work from Remote Control (mobile/web) clients.",
+          "tag": "v2.1.110"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the extended-thinking indicator with a rotating progress hint.",
+          "tag": "v2.1.109"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 29,
+      "releases": [
+        "v0.67.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The plan mode example now uses eza instead of the deprecated exa command.",
+          "tag": "v0.67.3"
+        },
+        {
+          "kind": "New",
+          "text": "Interactive auto-retry status now shows a live countdown during backoff instead of a static retry delay message.",
+          "tag": "v0.67.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed edit diff previews to stay visible during edit permission dialogs and session replay without reintroducing large-result redraw flicker.",
+          "tag": "v0.67.3"
+        },
+        {
+          "kind": "New",
+          "text": "RenderShell: \"self\" for custom and built-in tool renderers so tools can own their outer shell instead of the default boxed shell.",
+          "tag": "v0.67.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi keeps issues open on contributor approval.",
+          "sha": "c2c185a5e6f14d467f43347261251f74268bfa1c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now uses static reload box without spinner.",
+          "sha": "20ff469605a0e629c72ccae9c877afde32544333"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 39,
+      "releases": [
+        "v0.232.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The notification panel was removed.",
+          "tag": "v0.232.2"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The new window command now activates an existing workspace window when possible.",
+          "tag": "v0.232.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added keybindings for scrolling in agent view.",
+          "tag": "v0.232.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed an issue in the Git graph where hovering a commit might select the wrong row after scrolling.",
+          "tag": "v0.232.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "File Finder: Improved fuzzy finding logic to be order-independent.",
+          "tag": "v0.232.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added new agent notification sound options.",
+          "tag": "v0.232.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed stale session path for renamed files.",
+          "sha": "1cd3249ca9dfbeb7f8ee9f20256b4f01f55c9293"
+        },
+        {
+          "kind": "New",
+          "text": "Added \"New Center Terminal\" to context menu.",
+          "sha": "aaafc146b551f6c35a4f1e598463989263724cec"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed session not found error.",
+          "sha": "dfe6b878bdee3df1c2128c77fd725f7d5cb767e6"
+        },
+        {
+          "kind": "New",
+          "text": "Added ability to import threads from other channels.",
+          "sha": "a8decbea137e267928f2aae12d0b31d912e34645"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adds support for remote archive thread git operations.",
+          "sha": "d60b55675b7a8a06d8a0ac35cd9e59cf2acb1d77"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 151,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added embedding provider for memory search.",
+          "sha": "88d3620a85bff82a905dbb6ccdfd16c5ac5cf447"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Default storage.mode to \"separate\" so phase blocks stop polluting daily memory files.",
+          "sha": "8c392f0019b0c2666cd3bcf739c3cd990a79383c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Skipped chat history reload during active sends to prevent mess….",
+          "sha": "7734a40a5650d0861a86a3860a049ad9c3a8f624"
+        },
+        {
+          "kind": "New",
+          "text": "Added cloud storage support to memory-lancedb.",
+          "sha": "df918c4de530f3880b1169b33f70d79167c7b8cf"
+        }
+      ]
+    }
+  ]
+}

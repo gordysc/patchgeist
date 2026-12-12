@@ -1,0 +1,307 @@
+{
+  "date": "2026-08-26",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 6,
+      "releases": [
+        "v0.0.34"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added duplicate action to the T3 Code default theme.",
+          "tag": "v0.0.34"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved built-in theme contrast.",
+          "tag": "v0.0.34"
+        },
+        {
+          "kind": "Improved",
+          "text": "Probe the Windows shell environment concurrently.",
+          "tag": "v0.0.34"
+        },
+        {
+          "kind": "New",
+          "text": "Multi-provider pull requests page with in-app reviews.",
+          "tag": "v0.0.34"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed Android tablets to rotate.",
+          "tag": "v0.0.34"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Account for Windows window controls in PR page header.",
+          "tag": "v0.0.34"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Unsettled threads return to the top of the list.",
+          "sha": "3b86ef941c218a000a2ea9920480f469b726f437"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 102,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added experimental vertical session tabs.",
+          "sha": "5d7c2ccfc0c8727aad896abca398901e1f2b1ebe"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Aligned and theme Windows caption controls.",
+          "sha": "24ac05868c6b9d9b2ed69d99ed458fd06614e633"
+        },
+        {
+          "kind": "New",
+          "text": "Adds support for git plugin packages.",
+          "sha": "4b71ae6a0d1a6b8af1b727b352d6df4a5fa88d5b"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 48,
+      "releases": [
+        "rust-v0.150.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "/copy now offers a picker for full responses, individual code blocks, and blockquotes.",
+          "tag": "rust-v0.150.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed elevated Windows sandbox setup and launch aliases under Unicode user paths.",
+          "tag": "rust-v0.150.0"
+        },
+        {
+          "kind": "New",
+          "text": "Reference other Codex tasks with @ mentions, and ask agents to read, create, or message tasks from the terminal.",
+          "tag": "rust-v0.150.0"
+        },
+        {
+          "kind": "New",
+          "text": "Unnamed terminal tasks receive descriptive titles automatically, and /rename suggests an editable title based on the conversation.",
+          "tag": "rust-v0.150.0"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled retained-image budgeting by default.",
+          "sha": "528fd7ace5ec0a1c2a387dcb9c76a09f3fa011ee"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports standalone tool outputs in turn/start.",
+          "sha": "e56e4922ebb71b868aba275aa85fbcd87b69034f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Track window and fork positions in turn metadata.",
+          "sha": "0d654e653614b0f99b8da3e4a74aa2558ee61752"
+        },
+        {
+          "kind": "Improved",
+          "text": "Require approval for input to escalated terminals.",
+          "sha": "a57b398351a803c9ec94e38042bc82f527bed2a4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Apps can now access MCP provenance to tool lifecycle extensions.",
+          "sha": "21ff2e802cd74eee8b25db6b17d9bd4891a42e38"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.247"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a tip on Bash permission prompts pointing to auto mode, with a one-keystroke \"Yes, and switch to auto mode\" option.",
+          "tag": "v2.1.247"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /terminal-setup overwriting your entire Zed keymap.json instead of merging in its keybinding.",
+          "tag": "v2.1.247"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed Sonnet 5's default auto-compact window to its full 1M context, so sessions on the 1M window now auto-compact at about 967K tokens instead of about 934K.",
+          "tag": "v2.1.247"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /rename silently confirming when the session registry could not be updated.",
+          "tag": "v2.1.247"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a background session showing \"opening…\" forever in claude agents after its terminal host process died.",
+          "tag": "v2.1.247"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed fast arrow-key + Enter sequences acting on the row above the one you navigated to in history search, /config, /mcp, /skills, background tasks, and /model.",
+          "tag": "v2.1.247"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.1.21"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added /voice dictation, which transcribes speech straight into the prompt.",
+          "tag": "1.1.21"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the session stalling mid-response when a tool result or file diff contained invalid UTF-8.",
+          "tag": "1.1.21"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the always-proceed permission mode to auto-approve MCP tool calls and page reads as well.",
+          "tag": "1.1.21"
+        },
+        {
+          "kind": "New",
+          "text": "Added a cost field to the status line data model, exposing the unrounded estimated cost of the current session so a custom status line can display running token spend.",
+          "tag": "1.1.21"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 29,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Split tool renderers and theme validation from their implementations.",
+          "sha": "eb3e9feed1bd092535ae77232e9dd351bc781e23"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can now access durable lane operations.",
+          "sha": "89356540fb7318e04e9599a1bc742f5e8f358fe2"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds mini, a three-process coding agent on the durable harness.",
+          "sha": "353c990f40183c1526595fda7cacbb4dce3dbde3"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 30,
+      "releases": [
+        "v1.17.2",
+        "v1.16.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The ask user agent tool is now disabled by default.",
+          "tag": "v1.17.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added Gemini 3.7 Flash to the Google AI models.",
+          "tag": "v1.17.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed project paths being built incorrectly when connecting from Unix machines to Windows remote servers.",
+          "tag": "v1.17.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved Markdown table column sizing based on content.",
+          "tag": "v1.17.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for low reasoning effort for DeepSeek V4 Flash and V4 Pro.",
+          "tag": "v1.17.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added Stash Tracked and Stash Staged options to the Git Panel.",
+          "tag": "v1.17.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added Shell Script language detection for .brushrc files.",
+          "tag": "v1.17.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a crash in the Git panel when collapsed sections were used in tree view.",
+          "tag": "v1.16.3"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled project search on type by default.",
+          "sha": "1475887fafd7c68ba4e2cd328ddb3120fc3d6bc2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed project search holding a reference to closed unsaved files.",
+          "sha": "7ecab315fbe795ca164d45747dbe88d95da5eeb0"
+        },
+        {
+          "kind": "New",
+          "text": "Added file permalink support to tabs and the Project Panel.",
+          "sha": "fc9258b4632544c0819953c59e2c31b9e92ea362"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved mobile keyboard focus handling.",
+          "sha": "5f1f7e634be61a21fa25411a27d210440ad6e1a8"
+        },
+        {
+          "kind": "New",
+          "text": "Added Grok 4.5 and Grok 4.6 models.",
+          "sha": "081a45f6f827ff33c1d0aaed55b7f9d18e92edd2"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 630,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added the Absolutely theme with self-hosted typography.",
+          "sha": "80ecc7c8b5ded3d05c4ecc9adce9ebbdfccab5a1"
+        },
+        {
+          "kind": "New",
+          "text": "Link chat notifications to Control UI run inspection.",
+          "sha": "8bf8e80e1d6bcf631a84c6a85cc50590970c674d"
+        },
+        {
+          "kind": "New",
+          "text": "Native Adaptive Card approve/deny for exec and plugin approvals.",
+          "sha": "ea78c2488b052eb2324f9c63f7e4faf5f91c38a2"
+        }
+      ]
+    }
+  ]
+}

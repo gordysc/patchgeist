@@ -1,0 +1,207 @@
+{
+  "date": "2026-08-11",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added back buttons for the pull requests and usage pages in the sidebar footer.",
+          "sha": "44621c345fe7ce7cfa5d8e5286290d9c8dc20ce5"
+        },
+        {
+          "kind": "New",
+          "text": "Made environment artwork theme aware.",
+          "sha": "b30a9bc4143910f12d9c990c221fb9bc20cbc293"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skipped base64 for oversized image candidates.",
+          "sha": "f9730979c1046e3e69ac89aa86882ebf8b2be9a6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept chat composer above the Android gesture bar.",
+          "sha": "e5c82d79a09e010d1a87c715f405635f8c45f1f7"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 85,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Avoided implicit model variant.",
+          "sha": "315bc6ac2e7b4f2d4f731756064ba413bb6b3621"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Uses standard web search key dialogs.",
+          "sha": "d8b3e528e853e021452a3d2a8d1dc57cbf51a134"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 48,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Codex now forwards gRPC code-mode callbacks to session delegates.",
+          "sha": "ba2fb483197a6b428b8c6d999d192bb056c64ae7"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports execution-host context when resolving cloud config.",
+          "sha": "f4936d7aba728dde8f4a2d7a4e649c3827c044db"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses reviewDecision for MCP tool approvals.",
+          "sha": "67afc7967463282af932be1984df9e16cc55ed99"
+        },
+        {
+          "kind": "New",
+          "text": "Codex allows nested Git repositories in the Windows sandbox.",
+          "sha": "7c47952f7c2c27f7d45cb7f9d4a42671814ef71e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves proxy settings for Windows sandbox debug sessions.",
+          "sha": "853d98b6b078399deda9e4d413f5225af7938963"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.228"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed /tui reverting the session to an earlier model when /model had been changed since the last response.",
+          "tag": "v2.1.228"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated terminal title busy-spinner glyphs to reduce tab-bar jitter on some terminals.",
+          "tag": "v2.1.228"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed git / Git Bash not being found on Windows when Claude Code is launched from a parent folder of the git installation.",
+          "tag": "v2.1.228"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed interactive sessions that could stop redrawing entirely, while the process kept running, after a rare internal layout error.",
+          "tag": "v2.1.228"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed cross-session messaging sometimes starting without an inbox in the first session after install or upgrade.",
+          "tag": "v2.1.228"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.1.12"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed the status line reporting model quota that was always one fetch out of date.",
+          "tag": "1.1.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved sign-in with Application Default Credentials by resolving the quota project automatically, so service-account logins work without extra configuration.",
+          "tag": "1.1.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved repository detection so a Git repository nested inside a larger multi-repository checkout resolves to the intended root, with submodules and worktrees covered.",
+          "tag": "1.1.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved headless -p runs so the agent settles a choice itself where it would otherwise ask, instead of stalling on a question nobody is there to answer.",
+          "tag": "1.1.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved file paths in tool step lines by collapsing your home directory to ~ instead of truncating the front of the path.",
+          "tag": "1.1.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed startup diagnostics being swallowed into the log file instead of reaching the terminal.",
+          "tag": "1.1.12"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 56,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Apps can now access expandPromptTemplates in sendUserMessage.",
+          "sha": "b987ead3583d2d2d796868f062b811abfa9ccb52"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added optional message support to git stash.",
+          "sha": "c6b01d8a203a6dc8c06a89e05ee4dec69de55cf0"
+        },
+        {
+          "kind": "New",
+          "text": "Added missing code action menus navigation keymaps.",
+          "sha": "7807e4b12258c210d98cd052a179411eedec610f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed missing path escaping in SFTP upload.",
+          "sha": "daec37bdc54d3985ff2a8175fd05b73d0444d569"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 443,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added native K3 video input.",
+          "sha": "087fb56f77df2bc68deed53413b11abdcf9d3070"
+        },
+        {
+          "kind": "New",
+          "text": "Android chat adopts the system-notice family.",
+          "sha": "01804a75319da4b69c9ab98ceaa30477e22b8c0b"
+        },
+        {
+          "kind": "New",
+          "text": "Identify project files in Control UI chat.",
+          "sha": "619f3c9ab10fbbfae92a0c0bd946e22566a4f166"
+        },
+        {
+          "kind": "New",
+          "text": "Sync new-session preferences and recents by identity.",
+          "sha": "cd0a1235a30c266cfaaf3211cd41e57bc5007845"
+        }
+      ]
+    }
+  ]
+}

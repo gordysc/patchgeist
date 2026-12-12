@@ -1,0 +1,114 @@
+{
+  "date": "2026-04-19",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 29,
+      "releases": [
+        "v1.14.18",
+        "v1.14.17"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Restore the native ripgrep backend so file search and file listing work reliably again.",
+          "tag": "v1.14.18"
+        },
+        {
+          "kind": "New",
+          "text": "Added a full-session option when forking from the session dialog.",
+          "tag": "v1.14.17"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed plugins reinstalling more often than needed.",
+          "tag": "v1.14.17"
+        },
+        {
+          "kind": "Improved",
+          "text": "Preserved executable permissions before Docker builds when artifacts lose their exec bits.",
+          "tag": "v1.14.17"
+        },
+        {
+          "kind": "Improved",
+          "text": "Showed the session ID in the sidebar on non-production channels.",
+          "tag": "v1.14.17"
+        },
+        {
+          "kind": "New",
+          "text": "Added terminal font settings and built-in Nerd Font.",
+          "sha": "10bd044c55600408f2bca606bb6ce37c88b459f9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Allowed users with credits but no payment method to access zen mode.",
+          "sha": "40834fdf2feda0ed3eded2a5e4076b7c77204989"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now shows context used in plan implementation prompt.",
+          "sha": "241136b0e9cd5d787d74a905af315252930c886b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles plugin cache panic when cwd is unavailable correctly.",
+          "sha": "e3f44ca3b30f85c139f717d271fa6f0e5aa64560"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi now uses browser-safe share viewer shortcuts.",
+          "sha": "9b28e185dbb36f1e60ed267c5401937ebab99cb3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pass model.baseUrl as endpoint to BedrockRuntimeClient.",
+          "sha": "5a889ef58bccb3f9ce4d75db06e0ba223cbc4822"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed integration with the tsgo language server.",
+          "sha": "554f5c6b65708e054ee34a12e0b8015cb9bed71f"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 151,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Route existing-session user profile through browser nodes.",
+          "sha": "8cb73844c8005b8db9008dcc69a33ce7b4d3482d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Invalidate orphaned sessions on agent deletion.",
+          "sha": "d41c9860d79d816034bfa79a21c7f64b99f29c05"
+        },
+        {
+          "kind": "Improved",
+          "text": "Always set method explicitly on text sends, force Private API on macOS 26.",
+          "sha": "8fbf0972e745b83bbb6b12874f8059b3c78d9f1f"
+        }
+      ]
+    }
+  ]
+}

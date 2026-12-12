@@ -1,0 +1,228 @@
+{
+  "date": "2026-08-27",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 12,
+      "releases": [
+        "v0.0.35"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Let Clerk UI receive stable auth fixes.",
+          "tag": "v0.0.35"
+        },
+        {
+          "kind": "Improved",
+          "text": "Cut about a minute from every release.",
+          "tag": "v0.0.35"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Accepted Codex 0.150 multi-agent events.",
+          "tag": "v0.0.35"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Android adaptive launcher icon.",
+          "sha": "348367dcc6e1ac8b11baf94a31c47f33d46313cd"
+        },
+        {
+          "kind": "New",
+          "text": "Split provider settings into list and editor.",
+          "sha": "e2d4d12a81516b55abbecdc64794971f781cacd8"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 119,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Improved Go comparison chart on mobile.",
+          "sha": "05ea5073be967c779d326929b2de6228dda4159d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored default Kitty keyboard reporting.",
+          "sha": "66f326ddeceadd2fbe92991b72ca1caa8ccec0cb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Uses worktree inventory for session accents.",
+          "sha": "2af02d0ad7112f337745f8140e239ae1bc9d7d63"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Route session events to location subscribers.",
+          "sha": "8d7caa178bb15b30be7951f87d702a614b6d460f"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 53,
+      "releases": [
+        "rust-v0.150.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Remote compaction now counts retained images toward its token budget by default, trimming older images as needed.",
+          "tag": "rust-v0.150.1"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled clock tools from model metadata.",
+          "sha": "f6494dc8f5969e8576a8a0945a674f2a15ac4de6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex resolves token budgets from each step's active model.",
+          "sha": "8228e9b867251f544a5e0c6c80bb5ebc9d5446a1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex shares linked tool mention parsing in the terminal interface.",
+          "sha": "4fea5234664ebc628b1a5322761cb132eaacc9e2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex honors per-repository plugin configuration in catalog requests.",
+          "sha": "c4c51c56e4f34729b5f6b3069974801a48bdd1a6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex makes ultra reasoning fallback model-aware.",
+          "sha": "7f135e1314433a53d4e348cbf7d3df6072e5971a"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.248"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added experimental.cacheTtl (\"5m\" or \"1h\") to agent frontmatter: a per-agent prompt cache TTL used when no subagent TTL setting is configured.",
+          "tag": "v2.1.248"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed being sent to the login screen when another Claude Code process held the token refresh lock while the session token had expired.",
+          "tag": "v2.1.248"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed shift+enter in the agent view dispatch input to insert a newline (matching the prompt).",
+          "tag": "v2.1.248"
+        },
+        {
+          "kind": "New",
+          "text": "Added cross-session messaging (SendMessage / ListAgents) between sessions on the same machine on Bedrock, Vertex, and Foundry, and when telemetry is disabled.",
+          "tag": "v2.1.248"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed @-mentions of other sessions not matching names typed with non-Latin characters.",
+          "tag": "v2.1.248"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed claude agents crashing on launch when the PR-status cache held a malformed entry.",
+          "tag": "v2.1.248"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.1.22"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed a running subagent's elapsed timer freezing on screen whenever the parent agent was itself waiting.",
+          "tag": "1.1.22"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved artifact handling in conversations that produce many files by coalescing bursts of filesystem events into a single rescan.",
+          "tag": "1.1.22"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the interface redrawing continuously while the tasks panel or a subagent detail panel was open with nothing running.",
+          "tag": "1.1.22"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed file deletions failing on Windows with a sharing violation while another process still held the file open.",
+          "tag": "1.1.22"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Apps can now access https-proxy-agent named export.",
+          "sha": "1defa151e0c1dac87d38a2d0ac09d67f817b30f9"
+        },
+        {
+          "kind": "New",
+          "text": "Pi shares fullscreen terminal interface with experimental client.",
+          "sha": "b6c87974591ff677920d53236762740050fa2057"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added support for Visual Line select in terminal vi mode.",
+          "sha": "c8dfe26a7e554a378241186533f1aa9bd6522284"
+        },
+        {
+          "kind": "New",
+          "text": "Added client support for LSP 3.18 markdown diagnostic messages.",
+          "sha": "12ef40c31659ddb879bdb39481b7fc9524ac8ffa"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed settings schema missing extension-provided LSP settings on remote.",
+          "sha": "1e2e422c7b33b28eab0a948e442334198f3b6d27"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 512,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Made mobile navigation a draggable drawer.",
+          "sha": "f15b825f64163ff25d2f331bb85e2f213d9b7d7b"
+        },
+        {
+          "kind": "New",
+          "text": "Give every theme family its own typeface and refine palettes.",
+          "sha": "fa1915015574e7b47c558e4370e438b86804d314"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Detected screen recording permission after granting access.",
+          "sha": "789a346fa34ed407e86b2d66c85dbfc0eb9576fd"
+        }
+      ]
+    }
+  ]
+}

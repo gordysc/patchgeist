@@ -1,0 +1,165 @@
+{
+  "date": "2026-11-28",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 62,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Users can drag a tab to open it in a separate window.",
+          "sha": "5306c72ea8ded88ac29b5c8821588e9560af2c9e"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 385,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Android undo toast no longer covers the New thread button.",
+          "sha": "69e979df91b88bd6bdd37fec39b2a3642290afd2"
+        },
+        {
+          "kind": "New",
+          "text": "Hid viewed files in pull request file views.",
+          "sha": "ddcd0486decaa1e97adedede3a73043fd7467b35"
+        },
+        {
+          "kind": "New",
+          "text": "Saved files from chat and the file panel to your machine.",
+          "sha": "685b40de126f3c1ef4d12a03cf3720b9007538ff"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 42,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enabled opencode api in dev by default.",
+          "sha": "a2c07baca41788a1cbe5c535890d8cc9bb3ad888"
+        },
+        {
+          "kind": "New",
+          "text": "Adds support for native Windows machine workers on the home.",
+          "sha": "c4d994d74d929e4e6ba660f770312eb4bb114278"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps subagent cards apart in the current timeline.",
+          "sha": "cc0677159ed1b2b5014d35a88bf51748fcc373b1"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles terminal interface Markdown line breaks before inline code correctly.",
+          "sha": "246e5bae5a370ab2ef7e379c2074ccd9f72817dc"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fit the Agent Command Center grouping header to the panel.",
+          "sha": "717dbefdb93874a1f0b877b9f39ba25a29cf6148"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.5.19"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Improved sessions that go quiet while background tasks or subagents are still running.",
+          "tag": "1.5.19"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the default auto-compaction behavior for Gemini API key sessions.",
+          "tag": "1.5.19"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved /rename so it works before you send your first message: it creates an empty conversation and names it instead of failing with \"no active conversation\".",
+          "tag": "1.5.19"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the ↓ N lines scroll indicator in full-screen mode: clicking it now jumps straight back to the bottom of the conversation.",
+          "tag": "1.5.19"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Messages from stopped or archived subagents no longer prevent moving a session.",
+          "sha": "9f3cf36569dff4151887e6d0373aa8df5fa3502e"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now supports the stateless MCP protocol.",
+          "sha": "981a5ee9615555173722050f32a5dd324e65d238"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi uses 256 colors in GNU Screen even when the terminal reports a conflicting color mode.",
+          "sha": "d87e3273f1e81f6cfff9042a4093266f03c43a5d"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic removing first array element.",
+          "sha": "1ee5d079e0c70319134f3579db345be210b808bb"
+        },
+        {
+          "kind": "Improved",
+          "text": "Syncs git blame once per buffer in blame for rows.",
+          "sha": "b0aa2a9a4104a5df9208b503dea19d1192cf55f7"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 487,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Settings pages for tools, chat display, your profile and notifications.",
+          "sha": "72e0a8208762e898a036b99f9afa8b0f5bf355d4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept saved notification agent choices on screen.",
+          "sha": "29f1b3e6d322ff39ac547a827077a75c4cc0516c"
+        },
+        {
+          "kind": "New",
+          "text": "Chat details as a session profile with media, files and automations.",
+          "sha": "b3ba96f88c9a777800a15324f99410c9d32977e5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fold background command wakes into chat activity.",
+          "sha": "d4996d49217886daaefe8da12786fa6e45a12716"
+        }
+      ]
+    }
+  ]
+}

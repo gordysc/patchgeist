@@ -1,0 +1,268 @@
+{
+  "date": "2026-04-28",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 37,
+      "releases": [
+        "v1.14.29"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Sessions now keep a relative workspace path.",
+          "tag": "v1.14.29"
+        },
+        {
+          "kind": "Improved",
+          "text": "Moonshot and Kimi tool schemas are sanitized to avoid rejected tool calls.",
+          "tag": "v1.14.29"
+        },
+        {
+          "kind": "Improved",
+          "text": "File context is clearer, can be turned off, and clears after sending.",
+          "tag": "v1.14.29"
+        },
+        {
+          "kind": "Improved",
+          "text": "Opencode agent create now writes a valid permissions.deny config.",
+          "tag": "v1.14.29"
+        },
+        {
+          "kind": "Improved",
+          "text": "Creating a session over HTTP now works with an empty request body.",
+          "tag": "v1.14.29"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Session queries now interpret true and false values consistently.",
+          "sha": "faca24d487e328ec595bc15896fe35bcfeb9c6c9"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 68,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Verify agent identity JWTs with JWKS.",
+          "sha": "f6797c3ac603ff558829c5cd5a27f95e1f4801b1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses permission profiles for sandbox state.",
+          "sha": "3b74a4d3b1afeeb1d70e4a63f62f7497aa6b9818"
+        },
+        {
+          "kind": "New",
+          "text": "Trigger memories from user turns with cooldown.",
+          "sha": "a9e5c34083d4593b51d520f4d45f751ef9eee297"
+        },
+        {
+          "kind": "Improved",
+          "text": "Loaded cloud requirements for agent identity.",
+          "sha": "25ac0e4527b2f9c60bd86bb8534dbc0627563d3c"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.122",
+        "v2.1.121"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed remote control session idle status redrawing twice per second.",
+          "tag": "v2.1.122"
+        },
+        {
+          "kind": "Improved",
+          "text": "Clarified the /mcp message shown when an MCP server is still unauthorized after the browser sign-in flow.",
+          "tag": "v2.1.122"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pasting a PR URL into the /resume search box now finds the session that created that PR (GitHub, GitHub Enterprise, GitLab, and Bitbucket).",
+          "tag": "v2.1.122"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed images sent to newer models being resized to 2576px per side instead of the correct 2000px maximum.",
+          "tag": "v2.1.122"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed assistant messages appearing blank in some sessions due to a stale view preference.",
+          "tag": "v2.1.122"
+        },
+        {
+          "kind": "New",
+          "text": "Added a type-to-filter search box to /skills so you can find a skill in long lists without scrolling.",
+          "tag": "v2.1.121"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed unbounded memory growth (multi-GB RSS) when processing many images in a session.",
+          "tag": "v2.1.121"
+        },
+        {
+          "kind": "Improved",
+          "text": "/terminal-setup now enables iTerm2's \"Applications in terminal may access clipboard\" setting so /copy works.",
+          "tag": "v2.1.121"
+        },
+        {
+          "kind": "New",
+          "text": "Added alwaysLoad option to MCP server config — when true, all tools from that server skip tool-search deferral and are always available.",
+          "tag": "v2.1.121"
+        },
+        {
+          "kind": "Improved",
+          "text": "The terminal tab session title is now generated in your configured language setting.",
+          "tag": "v2.1.121"
+        },
+        {
+          "kind": "Improved",
+          "text": "Clicking any line of a long URL that wraps across rows in fullscreen mode now opens the full URL.",
+          "tag": "v2.1.121"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 14,
+      "releases": [
+        "v0.70.6"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed exported HTML to escape embedded image data and session metadata.",
+          "tag": "v0.70.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed config selector scroll indicators to show item counts instead of line counts.",
+          "tag": "v0.70.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed file discovery to fall back to fdfind when fd is unavailable.",
+          "tag": "v0.70.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Bedrock inference profile capability checks by normalizing profile ARNs to the underlying model name.",
+          "tag": "v0.70.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now handles windows self-update correctly.",
+          "sha": "9848b3145a138d92b2461799f125f9558168ece4"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now supports fdfind as fd fallback.",
+          "sha": "3edb8b5cb716ec4fec812a7022c559af83ad3121"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Normalize Bedrock model names for profiles.",
+          "sha": "ed4bc730805501b34d248ff0ab300d72b346fcd8"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed process teardown deadlock on Windows.",
+          "sha": "067ec60e1a197fb02df7cf7be7ea1170d8faee1d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed placeholder wrapping in the message editor.",
+          "sha": "3014170d7e4dfbe8379beda4dec92d6256b41209"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed macOS mouse cursor flicker.",
+          "sha": "d010b06a77d234e345e3c116b663bbfa5e6e036b"
+        },
+        {
+          "kind": "New",
+          "text": "Added option to split datasets by project.",
+          "sha": "095b57bb268c0bb830c68500fe29c232da2a1f3c"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 660,
+      "releases": [
+        "v2026.4.26"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Plugins/startup — Reuse canonical realpath lookups throughout each plugin discovery pass.",
+          "tag": "v2026.4.26"
+        },
+        {
+          "kind": "Improved",
+          "text": "Control UI — Polish the quick settings dashboard grid so common cards align across desktop, tablet, and mobile layouts without wasting horizontal space.",
+          "tag": "v2026.4.26"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Gateway/startup — Reuse config snapshot plugin manifests for startup auto-enable before plugin bootstrap plans plugin loading.",
+          "tag": "v2026.4.26"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Gateway/startup — Ran plugin auto-enable from authored source config and skip disabled setup probes.",
+          "tag": "v2026.4.26"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Treated uncaught broken-pipe stream errors like EPIPE as non-fatal so Discord delivery or closed pipes no longer crash the Gateway after a reply is ready.",
+          "tag": "v2026.4.26"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Auto-start the bundled browser plugin when root browser config is present.",
+          "tag": "v2026.4.26"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for image files in model probes.",
+          "sha": "53d34e7cde7f28ce90625236c8f3b1643465b439"
+        },
+        {
+          "kind": "Improved",
+          "text": "Wire diagnostics through the core chat command.",
+          "sha": "6ce1058296cc611fd8bebd8de73a2d5196e18b6a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Dropped group reactions that arrive without any chat identifier.",
+          "sha": "07089f11c73cd70e72b8a65a27f8b76f47775246"
+        },
+        {
+          "kind": "New",
+          "text": "Added once option to Docker abort listener.",
+          "sha": "7dc0041ca9997c0c3323dd25d130ef6e6810a3fe"
+        },
+        {
+          "kind": "New",
+          "text": "Added local build context to docker-compose.",
+          "sha": "e2b825eba4e224ad694944be3e16581614734f14"
+        }
+      ]
+    }
+  ]
+}

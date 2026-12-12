@@ -1,0 +1,141 @@
+{
+  "date": "2026-02-23",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Zen now shows costs when you use your own API key.",
+          "sha": "284251ad6615dd37d4f2c0c9b14e0a989dbf3f1e"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 30,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now shows command running in background terminal in details under status indicator.",
+          "sha": "50953ea39ad7a2c675a411b1175ad8f93806414a"
+        },
+        {
+          "kind": "New",
+          "text": "Codex keeps dead agents in the agent picker.",
+          "sha": "829d1080f641197c3ce8351c3e9951dccc3636c6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses arc-based ToolCtx in tool runtimes.",
+          "sha": "7f75e74201363acd419470d8e96479b0c1708076"
+        },
+        {
+          "kind": "New",
+          "text": "Tweaked /clear to support clear + new chat, also fix minor bug for macOS terminal.",
+          "sha": "a606e85859e88c56ba47fe8c2884fd15358ef722"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 4,
+      "releases": [
+        "v0.54.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed .pi folder being created unnecessarily when only reading settings.",
+          "tag": "v0.54.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The write tool now highlights streamed content as it arrives.",
+          "sha": "0c61dd58733c83f9de13980f1bca6af5a2006001"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 37,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic when folding immediately after a tab.",
+          "sha": "9e87fefe3fae9dad2de38afdd4aa3e9ad102bd2b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Allowed cancelling active selection via keyboard.",
+          "sha": "1240fd1f361ff38a676de6d997aef382edcfe8db"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented panic when attempting to resolve a breakpoint anchor against the wrong buffer.",
+          "sha": "a8043dcff8f28a0443d7ec238e7f020689ebe1ff"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 198,
+      "releases": [
+        "v2026.2.22"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Slack/Upload — Resolved bare user IDs (U-prefix) to DM channel IDs via conversations.open before calling files.uploadV2.",
+          "tag": "v2026.2.22"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for the Mistral provider, including memory embeddings and voice support.",
+          "tag": "v2026.2.22"
+        },
+        {
+          "kind": "Improved",
+          "text": "iOS/Talk — Prefetch TTS segments and suppress expected speech-cancellation errors for smoother talk playback.",
+          "tag": "v2026.2.22"
+        },
+        {
+          "kind": "New",
+          "text": "CLI/Update — Added openclaw update --dry-run to preview channel/tag/target/restart actions without mutating config, installing, syncing plugins, or restarting.",
+          "tag": "v2026.2.22"
+        },
+        {
+          "kind": "New",
+          "text": "Added tag-aware settings filtering and broaden config labels/help copy so fields are easier to discover and understand in the dashboard config screen.",
+          "tag": "v2026.2.22"
+        },
+        {
+          "kind": "New",
+          "text": "Memory/FTS — Added Spanish and Portuguese stop-word filtering for query expansion in FTS-only search mode, improving conversational recall for both languages.",
+          "tag": "v2026.2.22"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Used gateway health status for memory search key check.",
+          "sha": "8d6925147599db152ba2ddff055ffc82fbf06250"
+        },
+        {
+          "kind": "New",
+          "text": "Added moonshot video provider and wiring.",
+          "sha": "7837d23103da587937e52aa00d4bc3050553affd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Detected additional context overflow error patterns to prevent leak to user.",
+          "sha": "69692d0d3a34bb3bd0e2ecf9594a239809cfe7f5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hid direct-chat metadata without sender-id sentinel.",
+          "sha": "2247b8121910e757432c57bf1d80d6e49e6d3692"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "date": "2026-01-12",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 53,
+      "releases": [
+        "v1.1.15",
+        "v1.1.14"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added password authentication and improve server security.",
+          "tag": "v1.1.15"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed autocomplete reopening after backspace deletes space in terminal UI.",
+          "tag": "v1.1.15"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved error handling for built-in plugin installation failures.",
+          "tag": "v1.1.15"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed model selection in title generation to use user's model instead of assistant's.",
+          "tag": "v1.1.15"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed wildcard permissions to match both the command with and without arguments.",
+          "tag": "v1.1.15"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for resource content type in MCP tool output.",
+          "tag": "v1.1.14"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed prompt ref initialization to prevent undefined reference errors.",
+          "tag": "v1.1.14"
+        },
+        {
+          "kind": "Improved",
+          "text": "Copy OAuth URL when device code is unavailable.",
+          "tag": "v1.1.14"
+        },
+        {
+          "kind": "New",
+          "text": "Added image preview support for image attachments in desktop.",
+          "tag": "v1.1.14"
+        },
+        {
+          "kind": "New",
+          "text": "Added mouse hover and click support to questions tool.",
+          "sha": "82b432349e4063f612f54758ba78999b75cf13fb"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Codex now builds prompts for sandboxing, approvals and network access dynamically.",
+          "sha": "87f7226cca12df04596938f58625de84e976309a"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.5"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "You can choose a custom folder for Claude Code’s temporary files.",
+          "tag": "v2.1.5"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 41,
+      "releases": [
+        "v0.44.0",
+        "v0.43.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The tool listing API now returns tool names and descriptions instead of a list of strings.",
+          "tag": "v0.44.0"
+        },
+        {
+          "kind": "New",
+          "text": "Inline hint for queued messages showing the Alt+Up restore shortcut.",
+          "tag": "v0.44.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Session selector now stays open when current folder has no sessions, allowing Tab to switch to \"all\" scope.",
+          "tag": "v0.44.0"
+        },
+        {
+          "kind": "New",
+          "text": "Page-up/down navigation in /resume session selector to jump by 5 items.",
+          "tag": "v0.44.0"
+        },
+        {
+          "kind": "New",
+          "text": "Fuzzy search in /settings menu: type to filter settings by label.",
+          "tag": "v0.44.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Extension editors now submit with Enter and use Shift Enter for a newline.",
+          "tag": "v0.43.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Branch commands and APIs were renamed to fork across the CLI, RPC, SDK, events and settings.",
+          "tag": "v0.43.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Session listing methods are now asynchronous and callers must await their results.",
+          "tag": "v0.43.0"
+        },
+        {
+          "kind": "New",
+          "text": "/scoped-models command to enable/disable models for Ctrl+P cycling.",
+          "tag": "v0.43.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Session picker respects custom keybindings when using --resume.",
+          "tag": "v0.43.0"
+        },
+        {
+          "kind": "New",
+          "text": "/resume selector now toggles between current-folder and all sessions with Tab, showing the session cwd in the All view and loading progress.",
+          "tag": "v0.43.0"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds prompt caching for Claude models on Bedrock.",
+          "sha": "d442bbcc190740d0314ccca80e99ee38d92ef3a6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now handles tool mapping correctly.",
+          "sha": "0138eee6f761791b3a45028904864faa7625f070"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved Google Cloud Code Assist error handling.",
+          "sha": "9e4ae98358e9bdd8e25791cdf39d008d06707e4c"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 27,
+      "releases": [
+        "v0.218.7"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed \"show project items\" keeping worktree trust title bar element hidden.",
+          "tag": "v0.218.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed worktree trust not applied in window reuse.",
+          "tag": "v0.218.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed worktree trust pop-up appearing on a keymap editor invication.",
+          "tag": "v0.218.7"
+        },
+        {
+          "kind": "New",
+          "text": "Added diff review button in git diff views.",
+          "sha": "3b678686754d3e1e75e1db7ce5f7f40f29a0d906"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed IME position when cursor is hidden.",
+          "sha": "5c7abadf2d1b7c6e6a3e1d42bd430436549c7332"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed double lease panic when signing out.",
+          "sha": "0eeb743904bb1f22fee4550079a378864fb62d5b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic when using RealtimeAudio priority.",
+          "sha": "816e5f5c7358bc2410ae1c7d3473ee43ce2ef92b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adds support for rust-analyzer path symbol search.",
+          "sha": "819d2f7c7822c96e8f6e4714907dfcb3527168eb"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 313,
+      "releases": [
+        "v2026.1.11-3",
+        "v2026.1.11-2",
+        "v2026.1.11-1",
+        "v2026.1.11"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "CLI — Avoided top-level await warnings in the entrypoint on fresh installs.",
+          "tag": "v2026.1.11-3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "CLI — Showed a commit hash in the banner for npm installs (package.json gitHead fallback).",
+          "tag": "v2026.1.11-3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Packaging — Included dist/plugins/ in the npm package to avoid missing module errors.",
+          "tag": "v2026.1.11-2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Installer — Ensured the CLI entrypoint is executable after npm installs.",
+          "tag": "v2026.1.11-2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Installer — Include patches/ in the npm package so postinstall patching works for npm/bun installs.",
+          "tag": "v2026.1.11-1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "macOS — Started + await local gateway before onboarding wizard begins.",
+          "tag": "v2026.1.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Plugins are now first-class — Loader + CLI management, plus the new Voice Call plugin.",
+          "tag": "v2026.1.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Modular $include support for split config files.",
+          "tag": "v2026.1.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agents/Pi — Reserve compaction headroom so pre-compaction memory writes can run before auto-compaction.",
+          "tag": "v2026.1.11"
+        },
+        {
+          "kind": "New",
+          "text": "macOS — Added wizard debug CLI and share wizard parsing helpers.",
+          "tag": "v2026.1.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agents — Automatic pre-compaction memory flush turn to store durable memories before compaction.",
+          "tag": "v2026.1.11"
+        },
+        {
+          "kind": "New",
+          "text": "Restored voice-call plugin parity.",
+          "sha": "42c17adb5e4d3ea1f9b1d2fd921b9abc183b79df"
+        },
+        {
+          "kind": "New",
+          "text": "Added ws handshake user agent.",
+          "sha": "f102d1bb9d5920f505aa13ca24729ea1cdae88bc"
+        },
+        {
+          "kind": "New",
+          "text": "Added docker bind mounds for sandboxing.",
+          "sha": "0b2b8c7c522820c03f6a3199f09a536373fc51a5"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "date": "2026-08-29",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 25,
+      "releases": [
+        "v0.0.36"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Split provider settings into list and editor.",
+          "tag": "v0.0.36"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved skills, plans, usage, and turn reliability.",
+          "tag": "v0.0.36"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Android adaptive launcher icon.",
+          "tag": "v0.0.36"
+        },
+        {
+          "kind": "New",
+          "text": "Accepted PDF, ZIP, and other file uploads up to 50MB.",
+          "tag": "v0.0.36"
+        },
+        {
+          "kind": "New",
+          "text": "Toggle a thread's pin from the keyboard.",
+          "tag": "v0.0.36"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Recovered stale Codex approval callbacks.",
+          "tag": "v0.0.36"
+        },
+        {
+          "kind": "New",
+          "text": "Let an environment publish themes as a file.",
+          "sha": "c1c2d5401de5a352cf6722959de076c3da63d233"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Keeps workspace submit buttons neutral.",
+          "sha": "095ed63ea0f6782427a03b4980d468f9cc70dc76"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Run user shells immediately in the background.",
+          "sha": "ad9117b107c6ebee0d82dab161645e8dfad43065"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 16,
+      "releases": [
+        "rust-v0.151.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Extensions can now inspect or replace MCP tool results before they reach the model.",
+          "tag": "rust-v0.151.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept tool availability and reasoning effort correct when switching models or falling back to another model.",
+          "tag": "rust-v0.151.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added a configurable grace period for discovering tools from optional MCP servers.",
+          "tag": "rust-v0.151.0"
+        },
+        {
+          "kind": "New",
+          "text": "Plugin catalogs now combine per-repository configuration and report invalid project marketplaces without hiding valid plugins.",
+          "tag": "rust-v0.151.0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports app targets in executor plugin hooks.",
+          "sha": "2181224dad147a9ed37e698b66487aba54acdb65"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles proactive multi-agent instruction grammar correctly.",
+          "sha": "b8c86376a258e55efc8e5ecfbabc21c16c07d814"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex refreshes the terminal interface model picker from the app server.",
+          "sha": "5fc7840cf6d085a7a7b3438d69a2beb934a2a5f4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves permissions when updating session metadata.",
+          "sha": "0b45b171ca7141fd7723f16adb59cd8e7c1a74c3"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Moved facet services into Chord.",
+          "sha": "34dc9d055aba8313a06521a9c34821a44486d44b"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Shows bundled Docker icon for.dockerignore files.",
+          "sha": "31a3267183b8f1cdc35fc01532ebd9ca052990dc"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stopped FakeFs deleting files it should leave alone.",
+          "sha": "82aeef2d8f4c468ba541175d820c29c1b76f1aa2"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 479,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Allowed off-catalog chat models under unrestricted policy.",
+          "sha": "a86b427ca8ee077b4653a2a18615696f5586b151"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stage the next history page so back-scroll prepends land instantly.",
+          "sha": "a339a231e8df71a48cce9c5d65f7813ed9abaae9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved newer chat after delayed archive completion.",
+          "sha": "cf873021404d4d5872b970622142387876d497ac"
+        },
+        {
+          "kind": "New",
+          "text": "Showed node worker-slot utilization as segmented pips in the placement picker and Devices settings.",
+          "sha": "2b1eee0d688a2e9163015769f7d18ed1937fa522"
+        },
+        {
+          "kind": "Improved",
+          "text": "Kept search limits on the lightweight descriptor.",
+          "sha": "dca9809590eb6e7725c4cf7e4e7e7ac1468790d7"
+        }
+      ]
+    }
+  ]
+}

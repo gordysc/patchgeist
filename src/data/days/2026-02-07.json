@@ -1,0 +1,155 @@
+{
+  "date": "2026-02-07",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added web input focus shortcut.",
+          "sha": "805207e096a174083f06e5426d31b7a0f37b15ca"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps /share available to copy existing link.",
+          "sha": "0e1f5436465b17eed0ca1a4b11e63c549f691ecd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Handled Windows paths in frontend file URL encoding.",
+          "sha": "4efbfcd08735bece0a3e479f23296871780a01b4"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Normalize line endings when reading file on Windows.",
+          "sha": "4cd0c42a28dbfdf370ed053373233b9ca2ce7802"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.37",
+        "v2.1.36"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed an issue where /fast was not immediately available after enabling /extra-usage.",
+          "tag": "v2.1.37"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fast mode is now available for Opus 4.6.",
+          "tag": "v2.1.36"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 14,
+      "releases": [
+        "v0.52.8"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Emacs-style kill ring (ctrl+k/ctrl+y/alt+y) and undo (ctrl+z) in the editor input.",
+          "tag": "v0.52.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed aborting retries when an extension customizes the editor.",
+          "tag": "v0.52.8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Replaced Claude Opus 4.5 with Opus 4.6 as default model.",
+          "tag": "v0.52.8"
+        },
+        {
+          "kind": "New",
+          "text": "OpenRouter auto model alias (openrouter:auto) for automatic model routing.",
+          "tag": "v0.52.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed cancellation of retries when an extension customizes the editor.",
+          "sha": "828c40cf68984ede829c6fa6adac9a697ca14d8a"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed restarting panicking due to double borrows on windows.",
+          "sha": "79f38fea649783e76b417bd3647fed45e0ac8d2a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a potential misalignment in the side-by-side diff.",
+          "sha": "35160555da6478945420a45d5ed6482cb9750f70"
+        },
+        {
+          "kind": "New",
+          "text": "Added a setting for the default view mode of SplittableEditor.",
+          "sha": "869919160bf6278a843b11c6b4c620ff6a1eba7d"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 47,
+      "releases": [
+        "v2026.2.6"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Security — Added skill/plugin code safety scanner.",
+          "tag": "v2026.2.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Models — Supported Anthropic Opus 4.6 and OpenAI Codex gpt-5.3-codex (forward-compat fallbacks).",
+          "tag": "v2026.2.6"
+        },
+        {
+          "kind": "New",
+          "text": "Providers — Added xAI (Grok) support.",
+          "tag": "v2026.2.6"
+        },
+        {
+          "kind": "New",
+          "text": "Web UI — Added token usage dashboard.",
+          "tag": "v2026.2.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Memory — Native Voyage AI support.",
+          "tag": "v2026.2.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed multi-agent sessions.usage discovery.",
+          "sha": "9271fcb3d49f57eef0f39a8ba453cb7da59949bf"
+        },
+        {
+          "kind": "Improved",
+          "text": "Showed Compaction divider in chat history.",
+          "sha": "82419eaad60d4618fa2e8d644a968a54468f9aa6"
+        }
+      ]
+    }
+  ]
+}

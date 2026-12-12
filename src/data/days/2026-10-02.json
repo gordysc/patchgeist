@@ -1,0 +1,334 @@
+{
+  "date": "2026-10-02",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 29,
+      "releases": [
+        "v0.0.45"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Started threads without a project.",
+          "tag": "v0.0.45"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept model ids in inline code from becoming file chips.",
+          "tag": "v0.0.45"
+        },
+        {
+          "kind": "Improved",
+          "text": "Trimmed Windows packaging setup.",
+          "tag": "v0.0.45"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Showed the agent's question on user-input timeline rows.",
+          "tag": "v0.0.45"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Opened workspace root links in the file explorer.",
+          "tag": "v0.0.45"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Recovered from crashed provider sessions.",
+          "tag": "v0.0.45"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Opening a thread no longer crashes Android release builds.",
+          "sha": "42b5885c90bcef05ba56acce00cdd2cb9d4998b7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Markdown no longer loads invisible in new dark-mode browser tabs.",
+          "sha": "7ff2eabf56d30af15a8ac86b0eb46013a9e910ee"
+        },
+        {
+          "kind": "New",
+          "text": "Updated providers on every machine with one click.",
+          "sha": "0a04cc50def48121b9ece038c7df8b7fa789074b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi and ACP Registry no longer show an Early Access badge.",
+          "sha": "a7b3ce8c0896d123a7c3f02c586ff8193841cc09"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 75,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Restored Git initialization for non-Git projects.",
+          "sha": "41516c78c8387a86e998a90043265a33a870276d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Let the model continue when a question can't be shown.",
+          "sha": "e2a700dc9012f4c8bec8c97c11067af7d5436709"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Accept partial model capabilities in native provider config.",
+          "sha": "a8761745a2a8dd9a45b4f3f2f26e99392296fbb6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rename legacy provider in top-level model.",
+          "sha": "d113a40f55a5326fdc4612f21172623e21e70275"
+        },
+        {
+          "kind": "New",
+          "text": "Adds support for disable-model-invocation in skill frontmatter.",
+          "sha": "f3a23e52b335002ba341f6c8b312c8bb7dcd112d"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 50,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles thread unloading after disconnect during MCP startup correctly.",
+          "sha": "1ab8c6ef28a8261aaddb528dd3875124acd1c91e"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds capability overrides for custom model providers.",
+          "sha": "c6049ebd9694c941386d85fb3e09acab2af289cb"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds a CLI command to uninstall the legacy Windows sandbox.",
+          "sha": "12a30d4e6dbd7e527898142b6f4f65fd8070a3b5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Persist additional tool definitions in rollout history.",
+          "sha": "602d2add6e6df7e2c301c0507434b02a7463337d"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds keyboard copy selection to the owned transcript.",
+          "sha": "c536ffcb18271cd5ad8e6a0675b3e1f49b9dc555"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.288"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Ctrl+F to find a session by name and Alt+↑/↓ to jump between groups in the agents view.",
+          "tag": "v2.1.288"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed --resume sometimes dropping files and other context that a compaction had just restored.",
+          "tag": "v2.1.288"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed claude project purge to claude purge.",
+          "tag": "v2.1.288"
+        },
+        {
+          "kind": "New",
+          "text": "Added $.ui.selection() for mods: returns the text you last selected in fullscreen mode and, when the selection lies within one transcript row, that row.",
+          "tag": "v2.1.288"
+        },
+        {
+          "kind": "New",
+          "text": "Added recovery for a prompt cleared with Ctrl+C: pressing Up on the empty prompt brings the draft back.",
+          "tag": "v2.1.288"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed resuming a conversation started on 2.1.286 or earlier dropping the model's earlier thinking.",
+          "tag": "v2.1.288"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.2.15"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added prebuilt native Android binaries of the CLI that can run directly in Termux, without requiring a proot-distro environment.",
+          "tag": "1.2.15"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved how the agent handles a permission request that is not approved.",
+          "tag": "1.2.15"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved -p \"/usage\" to show quota reset times in your local time zone when printing to a terminal.",
+          "tag": "1.2.15"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved responsiveness while typing, scrolling, and streaming agent output by sharply reducing the memory the CLI allocates on every update and redraw.",
+          "tag": "1.2.15"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the agent being blocked from reading your global rules and customization files in ~/.gemini/config.",
+          "tag": "1.2.15"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pi allows project mcp.json to override enabled and exposure of global servers.",
+          "sha": "1387af7b427c5328eba734715f61b97b0b822688"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi converts non-PNG images for Kitty in Image.",
+          "sha": "a276dabe57911253350bffb93cb7d7aff6a73261"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed npm shrinkwrap and recommend the managed installer.",
+          "sha": "581e7ba78141a4d8b61cc9d11b8b22ae7e59195e"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed movement mismatch between minimap thumb and cursor.",
+          "sha": "90731bdec056817dd6dc53c6af56f016b9ec0655"
+        },
+        {
+          "kind": "New",
+          "text": "Added completions and schema validation for agent profile tool settings.",
+          "sha": "cd8c4674188613e32c219ace84a5cd62f5d8f708"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed stack overflow in encoding detection.",
+          "sha": "199500e9be9198b6c0699ddcce1a89a7fc168c6a"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 625,
+      "releases": [
+        "v2026.8.35",
+        "v2026.8.34"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "WebChat — Kept saved replies visible when stale history responses race with live messages.",
+          "tag": "v2026.8.35"
+        },
+        {
+          "kind": "New",
+          "text": "GPT-6.1 Sol support — Added the current Sol model across OpenAI routing, discovery, reasoning, harness, and Reef guard-model boundaries.",
+          "tag": "v2026.8.35"
+        },
+        {
+          "kind": "New",
+          "text": "Model compatibility — Added GPT-6.1 Sol to the branch-native OpenAI and Reef compatibility owners.",
+          "tag": "v2026.8.35"
+        },
+        {
+          "kind": "Improved",
+          "text": "Performance and UI continuity — Bound model-catalog waits, reduce Codex fleet heap pressure, and keep saved WebChat replies visible across history refresh races.",
+          "tag": "v2026.8.35"
+        },
+        {
+          "kind": "Improved",
+          "text": "Extended-stable release preparation — Aligned OpenClaw and every publishable official plugin to 2026.8.35 while preserving the 2026.8.34 publication contract.",
+          "tag": "v2026.8.35"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Channels — Recovered Gmail transient binds, bound IMAP backlog processing, restore Matrix direct mappings, and restore Telegram progress when hooks suppress previews.",
+          "tag": "v2026.8.35"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Plugins — Recovered orphan installs without weakening ownership.",
+          "tag": "v2026.8.34"
+        },
+        {
+          "kind": "Improved",
+          "text": "Extended-stable release preparation — Aligned OpenClaw, publishable plugins, native version metadata, generated channel catalogs, and npm package inventories to 2026.8.34.",
+          "tag": "v2026.8.34"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Doctor — Repair keyed multi-agent rosters without ownership.",
+          "tag": "v2026.8.34"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented device pairing migration crash on contaminated records.",
+          "tag": "v2026.8.34"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Doctor — Preserved per-agent memory search during upgrades.",
+          "tag": "v2026.8.34"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Gateway — Refreshed model catalog after auth changes.",
+          "tag": "v2026.8.34"
+        },
+        {
+          "kind": "New",
+          "text": "Let plugins open their session side panels.",
+          "sha": "721523b1de6bbef9ab8e8def71580eeef6f1962d"
+        },
+        {
+          "kind": "Improved",
+          "text": "First Control UI connect no longer waits on Cron startup imports.",
+          "sha": "df75da27bcdf0e1fb5f9025bb41613347b212f36"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Paste clipboard images into the chat composer.",
+          "sha": "6b1cdc4785e336d2e64bd7d51f12bfb4808c9d0f"
+        },
+        {
+          "kind": "New",
+          "text": "Used MCP plugin apps across conversations and workspace files.",
+          "sha": "6046d4fcb6873535f346e3b4ac4cdc6924f0f1af"
+        },
+        {
+          "kind": "New",
+          "text": "Page, search, and scope the native sidebar roster.",
+          "sha": "feb5cbd10c05c593a65339f3426a3d75de54137e"
+        }
+      ]
+    }
+  ]
+}

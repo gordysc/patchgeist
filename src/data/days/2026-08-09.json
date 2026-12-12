@@ -1,0 +1,90 @@
+{
+  "date": "2026-08-09",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 30,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Agents can now open the images you paste into chat.",
+          "sha": "a6c9b41f902fba2a4137806c09e829935e91baac"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Usage no longer double-counts forked Codex sessions.",
+          "sha": "0d38866dcf63d133b2ed732bbb303dc533b5934f"
+        },
+        {
+          "kind": "New",
+          "text": "Added cross-platform mobile usage dashboard.",
+          "sha": "1a003e383ac6b10258b8100c2617d938c4f06c69"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Match settings search shortcut styling to command palette's.",
+          "sha": "83d769f02dc874e8d3112b5eeef2ac6e5420eaac"
+        },
+        {
+          "kind": "New",
+          "text": "Overhaul project settings into a real settings page.",
+          "sha": "288d8e3457f0466da2cbef2eab648331c969b8a7"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Updated recorded prompt cache key.",
+          "sha": "cc0061f88b7ca90c56b616ffcad1adf215694ce5"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Codex now uses the step context for command approval prefix rules.",
+          "sha": "420accf199e10bc908837ce5c7609b3bb9a38c8d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved plugin install failure analytics.",
+          "sha": "94937de51ba28d4b308dbe1b8472d6fe1dddad28"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex reports I/O subtypes for session config import failures.",
+          "sha": "50ef7395faee1d0e2d01730f9636aa06091c7be3"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed img aspect ratio overriding existing value.",
+          "sha": "59b2ebf10351b5c0b5cd4403f01ed0460eeec06d"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 338,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Continue dashboard sessions from CLI URLs.",
+          "sha": "055a2dc6ced54dbf0669e3d88fbb53593dfc66d0"
+        }
+      ]
+    }
+  ]
+}

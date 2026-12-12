@@ -1,0 +1,220 @@
+{
+  "date": "2026-08-19",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Outdated gh no longer reads as \"not authenticated\".",
+          "sha": "51341f2ac1e25032efac13ef6e9652e9c74b48a3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Refresh open file with the file tree.",
+          "sha": "4347f14b89ed66777ae16def278fd44575ab499b"
+        },
+        {
+          "kind": "New",
+          "text": "Npx t3 triage hands broken installs to your own coding agent.",
+          "sha": "324ddda3146d54cc7195a67ef5506e93674085ba"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 60,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Web requests now distinguish fetches initiated by the user.",
+          "sha": "0762d63b6a52b24f4c120be2f57caf58632a6cbb"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports FD mounts with older system Bubblewrap versions.",
+          "sha": "6cc2ba8a9567e3083531283f923127b86a6c5908"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex stops treating Git commands as inherently safe.",
+          "sha": "3b45c29062ff0e76e71c91b6753290400e7fa8da"
+        },
+        {
+          "kind": "Improved",
+          "text": "Preferred the most recent session when queueing by name.",
+          "sha": "14a8ac89af0a3c9033c1fa4d747ec5d6333e9890"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.236"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed unhandled promise rejections when a subprocess fails to start.",
+          "tag": "v2.1.236"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed the /model picker to highlight only the newest model's name.",
+          "tag": "v2.1.236"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed fullscreen mode sometimes not showing a newly sent message until the next update after the terminal was resized.",
+          "tag": "v2.1.236"
+        },
+        {
+          "kind": "Improved",
+          "text": "Remote Control now marks a session offline within seconds when the CLI exits or its terminal closes.",
+          "tag": "v2.1.236"
+        },
+        {
+          "kind": "Improved",
+          "text": "Aligned the session title chip on the prompt border with the footer's right edge.",
+          "tag": "v2.1.236"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the Fable 5 first-time usage-credits prompt auto-selecting the fallback model after 60 seconds with no answer when using Remote Control.",
+          "tag": "v2.1.236"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.1.15"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added --input-format stream-json to print mode.",
+          "tag": "1.1.15"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the /model picker cutting off models, and its own header, on terminals too short to show every model.",
+          "tag": "1.1.15"
+        },
+        {
+          "kind": "New",
+          "text": "Added a more specific hint on the spinner line, which now names the tool call the agent is currently running.",
+          "tag": "1.1.15"
+        },
+        {
+          "kind": "New",
+          "text": "Added plugin support for a top-level rules.json, so a plugin can declare the rule files it ships the same way it already declares its skills.",
+          "tag": "1.1.15"
+        },
+        {
+          "kind": "New",
+          "text": "Added a rules: key to markdown agent frontmatter, so an agent can name rule files directly instead of inheriting your whole rule tree.",
+          "tag": "1.1.15"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 53,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Separated the services that run session workers.",
+          "sha": "9aa04fdf86462b00c3ad05c77c53e09fc4444317"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 30,
+      "releases": [
+        "v1.16.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "OpenAI subscription users now get GPT 5.6 Sol by default.",
+          "tag": "v1.16.1"
+        },
+        {
+          "kind": "Breaking",
+          "text": "OpenCode Free models were removed from Zed provider access because they are available only through OpenCode surfaces.",
+          "tag": "v1.16.1"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The deprecated Claude Opus 4.1 model was removed from OpenCode Zen.",
+          "tag": "v1.16.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added Gemini 3.6 Flash to the Google AI models.",
+          "tag": "v1.16.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed directional focus navigation into the Git Panel's History tab.",
+          "tag": "v1.16.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved Git Panel organization by making grouped change sections collapsible.",
+          "tag": "v1.16.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed fullscreen behavior on non-macOS and after restart.",
+          "sha": "242fe31a399f695103dd0cfe7dcef33a59fbf596"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed localized Windows context menu title.",
+          "sha": "d5dc01f2b54e0ae11215e76a0811743b3fc86e2f"
+        },
+        {
+          "kind": "New",
+          "text": "Added in preview boolean context for keybindings.",
+          "sha": "30aea6ac4a566689a37536407054015c43647811"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed regex replace with lookahead and lookbehind.",
+          "sha": "828544342d206f5fb4a987bdd35456f35c2af386"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 233,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Sync Terminal with live theme changes.",
+          "sha": "16b09ad307d66b4767f83fd1ae0bb6d234804f69"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept mobile sidebar session menus reachable.",
+          "sha": "d8fd2937aa2710f409637790a38cc1210b1e8352"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Moved raw call transcripts from system to user prompt to protect provenance.",
+          "sha": "24a1139188b6e33be6041ad7f36486c4a5875cae"
+        }
+      ]
+    }
+  ]
+}

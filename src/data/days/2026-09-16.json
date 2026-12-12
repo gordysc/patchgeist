@@ -1,0 +1,225 @@
+{
+  "date": "2026-09-16",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 34,
+      "releases": [
+        "v0.0.42"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Attached files to question answers.",
+          "tag": "v0.0.42"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Showed the provider account badge on thread rows.",
+          "tag": "v0.0.42"
+        },
+        {
+          "kind": "Improved",
+          "text": "Avoided scanning chat history for sidebar backgrounds.",
+          "tag": "v0.0.42"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved browser editing shortcuts.",
+          "tag": "v0.0.42"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Name the usage limit and its reset instead of relaying \"out of credits\".",
+          "tag": "v0.0.42"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fit the Android splash icon to its circular mask.",
+          "tag": "v0.0.42"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Adapt provider settings to available content width.",
+          "sha": "384de0858d1f59ca2ad7c660544a5290fd9138cb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Used native toolbar search for licenses.",
+          "sha": "f8500f11271622ed82df7f6c1d7f73eddb4f43e6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Showed private repository media in pull request tabs.",
+          "sha": "32e8b2584556c0c55ce0d1d8f72b506cb771d60d"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 51,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Removed web search integration category.",
+          "sha": "796c423df50975fbc594fcacdd9d4d7872846c66"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Enabled debug tools toggle on local channel.",
+          "sha": "005522786f20874cc8d36a09858f7488e53fbfb1"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 64,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Attribute analytics events to realtime voice sessions.",
+          "sha": "8ace915aced81ed841e34fa069b2e489c324731c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Repair expired Windows sandbox account passwords during setup.",
+          "sha": "51c30ad800a16502dc18ac0019af253670cb9c64"
+        },
+        {
+          "kind": "Improved",
+          "text": "Default terminal interface animations off when a screen reader is detected.",
+          "sha": "515530d9b274f82c0da03de856c22c5ecfafb3ca"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.2.4"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a /skills reload subcommand to asynchronously reload discovered skills and slash commands without restarting the session or blocking user input.",
+          "tag": "1.2.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed hooks.json configurations being silently dropped when customization token budget truncation is active.",
+          "tag": "1.2.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved authentication error messages when OAuth tokens lack required scopes by including explicit instructions to run /logout and /login.",
+          "tag": "1.2.4"
+        },
+        {
+          "kind": "New",
+          "text": "Added an inline argument autocomplete dropdown when typing /model and a live fuzzy search bar inside the interactive /model picker to filter models by name or ID.",
+          "tag": "1.2.4"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Updated eval prompt section markers.",
+          "sha": "1247476e6df6e632e553eaa61489a77a12b1e463"
+        },
+        {
+          "kind": "New",
+          "text": "Pi refreshes generated image model catalog.",
+          "sha": "bdee230f1ea4beec1972c54716433ced691a92b5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fail closed on user bash hook errors.",
+          "sha": "509ee2bd0ba9fc3d31fb96fe8f5a6ef73b51833c"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 32,
+      "releases": [
+        "v1.20.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Agent Panel copy now uses plain text, with Markdown copy available from the context menu.",
+          "tag": "v1.20.1"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Markdown preview font preferences moved under the Markdown preview settings and migrate automatically.",
+          "tag": "v1.20.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added Gemini 3.8 Flash to the Google AI models.",
+          "tag": "v1.20.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed \"View File History\" when run from a diff view.",
+          "tag": "v1.20.1"
+        },
+        {
+          "kind": "New",
+          "text": "Improved Git Graph commit details to show the same full commit timestamp as the Date column.",
+          "tag": "v1.20.1"
+        },
+        {
+          "kind": "New",
+          "text": "Improved detection of worktree root path changes to use fewer file descriptors.",
+          "tag": "v1.20.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added a tooltip showing the file path when hovering over files and folders in the Project Panel.",
+          "tag": "v1.20.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed cursor animation across width and scroll changes.",
+          "sha": "7a01ac15c5f69e86d66af641a835fa85fdfb0d06"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed multiple snippets for same language.",
+          "sha": "0968dc60707072e7ea00f500516186121e6356fc"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed web fallback for text-default emoji.",
+          "sha": "87f65de697bda93ad0a13dc92eabe941115b61de"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 600,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Control task progress with drag and scroll gestures.",
+          "sha": "5c5a51060d28a32f8993a31fd9a7f84b0368446b"
+        },
+        {
+          "kind": "New",
+          "text": "Inspect and edit plugin credentials in settings.",
+          "sha": "04ce8678363227c819ddca56373bacc3baeb093c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reused configured model indexes during chat projection.",
+          "sha": "c9121962faf306cf6bc0c054f50870642bb9c245"
+        }
+      ]
+    }
+  ]
+}

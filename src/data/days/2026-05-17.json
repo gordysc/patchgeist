@@ -1,0 +1,111 @@
+{
+  "date": "2026-05-17",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 18,
+      "releases": [
+        "v1.15.4"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed project-scoped bus events so file watcher and update notifications reach the right instance.",
+          "tag": "v1.15.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Made Markdown H1 headings easier to distinguish.",
+          "tag": "v1.15.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed custom LSP servers not sending refresh events after they initialize.",
+          "tag": "v1.15.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Sort v2 session list by updated time.",
+          "sha": "fc19dcc70c5a993c6dde50d2c1889791a986dc7f"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Codex makes multi-agent v2 tool namespace configurable.",
+          "sha": "545ede569cff13d0aabc782ebd8cdaa6d5cb86ab"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 26,
+      "releases": [
+        "v0.75.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Pi now requires Node.js 22.19.0 or later.",
+          "tag": "v0.75.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed compaction summary calls to use custom agent stream functions, preserving proxy-backed LLM routing.",
+          "tag": "v0.75.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed system prompt and context file boundaries to use explicit XML tags instead of Markdown headings.",
+          "tag": "v0.75.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed user-scoped npm pi packages to install under ~/.pi/agent/npm/ instead of npm's global package root.",
+          "tag": "v0.75.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updated OpenAI Codex model list.",
+          "sha": "1af823be9d38efc2004cf7106b7826fd245b17f8"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Removed stale registry agent archive caches.",
+          "sha": "2bd7f35157bb07dff36c27ac9f6188c476f3cf65"
+        },
+        {
+          "kind": "New",
+          "text": "Added ACP session deletion support.",
+          "sha": "23231879cd40f27eb3574278e7e13a38e9807c5e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed parsing response if token use info is unspecified.",
+          "sha": "53c910982cafd492bedeb58b1c8185328cd5737b"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 384,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Dashboard errors now stay in the same window.",
+          "sha": "bef33563756f4de2c93d21d800cd4eb5825adb9c"
+        }
+      ]
+    }
+  ]
+}

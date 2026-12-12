@@ -1,0 +1,148 @@
+{
+  "date": "2026-02-09",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added open-in-editor feature with Cmd+O shortcut.",
+          "sha": "eef57db955614e346091769bc6d4e80e0068e9b6"
+        },
+        {
+          "kind": "New",
+          "text": "Added agent guide and Claude symlink.",
+          "sha": "3bac67030b39702c552447a9d836b7e7110a0fc4"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 53,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Made keyboard focus visible in settings.",
+          "sha": "373b2270e74bde133916318e7ba73b7857c2196d"
+        },
+        {
+          "kind": "New",
+          "text": "Added native Wayland toggle on Linux.",
+          "sha": "93a11ddedf697c9b673dd59628cee3db48ac67d0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Removed obsolete copilot model enablement instructions.",
+          "sha": "d40dffb854b74af8fc2695018d8523ef152278de"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Publish session.error event for invalid model selection.",
+          "sha": "832902c8e346b1fb988bd9864b0fe5b3b8ab9609"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 34,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed bug in file watcher that results in spurious skills update events and large log files.",
+          "sha": "9346d321d2ae6823793342c308812d96d35766aa"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses longest remote model prefix matching.",
+          "sha": "481145e95943b04e4c7a4b0a862294c35dc1b30f"
+        },
+        {
+          "kind": "New",
+          "text": "Adding image support for gif and webp.",
+          "sha": "ed977dbeda77ac4a16c681e2b2dca5c268a8b993"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Do not show closed agents in /agent.",
+          "sha": "13de7442965c2b59df46e21287585ba57d8de71d"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now uses a notify instead of grace to close ue process.",
+          "sha": "c2ca51273f8a1cd8c3467fc8424456d5785f65ff"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 40,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Removed the GET endpoint for listing extensions.",
+          "sha": "0821d6fb73224ada3ef253a77396c64e72b1e200"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed project search returning no results on single-CPU containers.",
+          "sha": "3b81feb7c339b56f6f1b5908e89a860a81f29a1a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic in zeta1 prompt parsing.",
+          "sha": "5af15f7c9fc7ccffd24c1a9618834bd7fc163261"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a panic in spacer blocks.",
+          "sha": "8582ca68a50a65b590dd28731cfd2bb1f0d2ea1d"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 80,
+      "releases": [
+        "v2026.2.9"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "iOS — Alpha node app + setup-code onboarding.",
+          "tag": "v2026.2.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Gateway — Fixed multi-agent sessions.usage discovery.",
+          "tag": "v2026.2.9"
+        },
+        {
+          "kind": "New",
+          "text": "Device pairing + phone control plugins (Telegram /pair, iOS/Android node controls).",
+          "tag": "v2026.2.9"
+        },
+        {
+          "kind": "New",
+          "text": "Web UI — Showed a Compaction divider in chat history.",
+          "tag": "v2026.2.9"
+        },
+        {
+          "kind": "New",
+          "text": "Gateway — Added agent management RPC methods for the web UI (agents.create, agents.update, agents.delete).",
+          "tag": "v2026.2.9"
+        },
+        {
+          "kind": "New",
+          "text": "Agents — Included runtime shell in agent envelopes.",
+          "tag": "v2026.2.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented false positive context overflow detection in conversation text.",
+          "sha": "c984e6d8df9694eef92171ddd7d0d97384c851fe"
+        }
+      ]
+    }
+  ]
+}

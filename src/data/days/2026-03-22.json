@@ -1,0 +1,113 @@
+{
+  "date": "2026-03-22",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 11,
+      "releases": [
+        "v1.3.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "GitLab Agent Platform: GitLab Agent Platform is now fully supported with automatic discovery of workflow models from your GitLab instance.",
+          "tag": "v1.3.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stale Credentials: Fixed stale server URL and email on re-login.",
+          "tag": "v1.3.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Project Navigation: Navigate between projects faster using keyboard shortcuts (cmd+option+arrow keys).",
+          "tag": "v1.3.0"
+        },
+        {
+          "kind": "New",
+          "text": "Git-backed Session Review: Added git-backed session review modes, enabling users to review uncommitted changes and branch diffs directly within opencode.",
+          "tag": "v1.3.0"
+        },
+        {
+          "kind": "New",
+          "text": "Interactive Update Flow: Major and minor updates now show a confirmation dialog before upgrading.",
+          "tag": "v1.3.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "File Uploads: Desktop app now supports file type filters and multiple file selection when uploading files.",
+          "tag": "v1.3.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stopped auto close of sidebar on resize.",
+          "sha": "32f9dc6383aa4ae55c78979ecbff2d9404b623da"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Improved app tools loading for terminal interface.",
+          "sha": "19702e190ebf16f789617ca5f16bfc373c238fe7"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Attach source info to resources and commands.",
+          "sha": "d501b9ca26dd80a11f19c0be87a15dce11b7ec02"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi enforces safe auto-resized image limits.",
+          "sha": "a78882d8b8d9359650482bed83d26313fad6ad34"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed highlighting \"new thread\" element after cmd-n.",
+          "sha": "42e7811d4536ea284078d5461bbd45fd0b589dd8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Set message editor language to markdown.",
+          "sha": "87cf32a6245f4a6b99805e28f0845d0e2e06b519"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 377,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Plugin installation now checks ClawHub before npm.",
+          "sha": "8d9686bd0f93c25c72fa162d396d2da672d90aff"
+        },
+        {
+          "kind": "Improved",
+          "text": "Avoided cron startup store reload churn.",
+          "sha": "1e1372027e4e55590c36ab75f11c756763d9f37d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Distinguish missing entry file from security violation.",
+          "sha": "8701a224f8442ac353e09fe8aab915f5f630bfe1"
+        }
+      ]
+    }
+  ]
+}

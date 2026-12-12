@@ -1,0 +1,81 @@
+{
+  "date": "2026-04-26",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 37,
+      "releases": [
+        "v1.14.26"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Zed editor selection support for editor context.",
+          "tag": "v1.14.26"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed config parsing to preserve permission rule order.",
+          "tag": "v1.14.26"
+        },
+        {
+          "kind": "Improved",
+          "text": "Show a /connect tip when no models are configured.",
+          "tag": "v1.14.26"
+        },
+        {
+          "kind": "New",
+          "text": "Added Go model listing endpoint.",
+          "sha": "3beadeebff13fefb6f771ce22c3ef7b2736e8245"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reject lock files with no workspace match for cwd.",
+          "sha": "dcee1c36426495716b2bacc7f31ccf54d29a3ac0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updated toast duration handling to use default value.",
+          "sha": "c68907ece239819a6fdd31f6b2463fb69fbc5b37"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Removed responses command.",
+          "sha": "87bc72408c5ef08f8d21f2cdd00c55451c3be33f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Migrate approval and sandbox consumers to profiles.",
+          "sha": "dda8199b7336133baa1612203dbf3483ebabffbb"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 631,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added placeholder transcript for silent voice notes.",
+          "sha": "008e4ca81f7316f2df9feae234eb1e35bfe6ad21"
+        },
+        {
+          "kind": "New",
+          "text": "Added file log correlation fields.",
+          "sha": "e8df081a1f1d8b7bd204072225b5262a7f724486"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Skipped unserializable file log message parts.",
+          "sha": "d9e9e61e77bc7d32d22feaa6e4c40fcf0b1bdc71"
+        }
+      ]
+    }
+  ]
+}

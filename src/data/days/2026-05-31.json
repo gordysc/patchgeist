@@ -1,0 +1,98 @@
+{
+  "date": "2026-05-31",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 22,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Removed automatic full session diffs.",
+          "sha": "2f2fcc165439aec88a0e8e09c836d89c96977c6b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Provide agent service in location layer.",
+          "sha": "aa86a20b1d7d23697d239f0b4dfd9af92503b60a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Remount session view on session switch.",
+          "sha": "abaabdcb738652e83526af08a6d805f1d5fd5afc"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Codex avoids forced directory refresh during plugin install auth checks.",
+          "sha": "cdde711fac008cd4e1115603ead713cf23b1a580"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.159"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Internal infrastructure improvements (no user-facing changes).",
+          "tag": "v2.1.159"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi now handles openAI GPT-5.5 thinking metadata correctly.",
+          "sha": "f429ddbffd24dcd3a25212d8d16c7d074b5651dd"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed create keybinding button clipping out of editor.",
+          "sha": "dedb2af992a8a9b890f544d5fd8e83086f856eed"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved performance of create highlight endpoints.",
+          "sha": "876ec5a8a074ba83cce2129ed4d76b59c05a37e9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed json! empty-string highlighting in Rust.",
+          "sha": "f4f527073d2a9afdffea6bc3a1207fe9c1f93af8"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 686,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added code-mode MCP API files.",
+          "sha": "e681569536ea89787031b8cb512af6491c460f49"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept file preview keyboard focus modal.",
+          "sha": "40f99e474a357ab376c40966b4a8bceb0ef60110"
+        }
+      ]
+    }
+  ]
+}

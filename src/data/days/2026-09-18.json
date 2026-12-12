@@ -1,0 +1,201 @@
+{
+  "date": "2026-09-18",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 65,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Isolate Material You conversion on Android.",
+          "sha": "e0649ed7d8f8b5f21d114ff2b09ef803184f1d05"
+        },
+        {
+          "kind": "New",
+          "text": "Opened diff files from a right-click context menu.",
+          "sha": "9051ed9c3923b7b5fb88d99fe9267380d69baa51"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 54,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Added local sessions in project root.",
+          "sha": "3355c93efdb5b5c69873d81eec0a93fa849d385e"
+        },
+        {
+          "kind": "New",
+          "text": "Added list to the tool domain.",
+          "sha": "0f9504d6c5ae89dd89417efbb4d4cf2a9d9be787"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 38,
+      "releases": [
+        "rust-v0.155.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "New local TUI sessions now leave reasoning summaries disabled by default, fixing request rejection by providers that do not support them.",
+          "tag": "rust-v0.155.1"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports catalog parameter schemas for Multi-Agent V2 tools.",
+          "sha": "cc7591646ef128ee80a10a92b47dc101dc9e387f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses catalog model display names throughout the terminal interface.",
+          "sha": "547c9a1aad9fecf24d49fd835f11d90349828c6d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex refreshes the model catalog before turns after auth changes.",
+          "sha": "2b842962883f2e01526b9c64e383cb2375123a5d"
+        },
+        {
+          "kind": "New",
+          "text": "Codex allows worktree sessions to use an existing local daemon.",
+          "sha": "e49739355235bb1ac27df799327227be23e87e94"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex unifies terminal interface tool output previews with a three-row limit.",
+          "sha": "4f3867123f4a09e83cc995f38f6a6cf9d7b2eb9d"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.277",
+        "v2.1.276"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a line saying a background task's update is waiting when it finishes while a panel such as /tasks is open.",
+          "tag": "v2.1.277"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a crash at launch when ~/.claude.json holds a malformed theme value.",
+          "tag": "v2.1.277"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed Fable to always appear in /model on the Anthropic API.",
+          "tag": "v2.1.277"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed claude -p and Agent SDK sessions that could hang with no result after an internal error.",
+          "tag": "v2.1.277"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed background sessions (claude --bg) exiting when a plugin's LSP server exited or closed its stdin.",
+          "tag": "v2.1.277"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a crash (\"unrecoverable interface error\") when the prompt held text containing terminal color codes.",
+          "tag": "v2.1.277"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed requests failing when Claude Code connected through a proxy or gateway.",
+          "tag": "v2.1.276"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.2.6"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed file edits with diffs larger than 1 MiB exceeding the conversation storage limit and force-clearing the session.",
+          "tag": "1.2.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed text selection in the full-screen artifact viewer capturing the line-number gutter and trailing padding.",
+          "tag": "1.2.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /rewind conversation reverts and forks sweeping backward to an older workspace snapshot when recent snapshot commits were skipped.",
+          "tag": "1.2.6"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Updated Kimi model catalog source.",
+          "sha": "e4ce7b449f4d91589c8760d6fbfa6eaaf82b05fe"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed git info exclude action for worktrees.",
+          "sha": "6b95ac3d33ea38b3f4cbfccc83e83233cc132a05"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed selection highlight flickering when clicking terminal threads.",
+          "sha": "d0ae2f05d137d9fe05e4d41aef613572cae950f5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed vertical scroll margin calculation.",
+          "sha": "8a3f841fbd745ce016dc051dad127f92994e5367"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed debug selectors with cached views.",
+          "sha": "94c997e06faabe6538e608c6d04091914f02f86b"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 614,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Selected cloud OS and size when spawning sessions.",
+          "sha": "c372034c363e0e70313bc100662a4d1287a55508"
+        },
+        {
+          "kind": "Improved",
+          "text": "Selected native command specs before projection.",
+          "sha": "bfe47877e058d7454ab2793fbe6fe7f1a12e9b87"
+        },
+        {
+          "kind": "New",
+          "text": "Sign in to connectors from Settings.",
+          "sha": "2a48569bfbb8177fd8ed232ab56fd3cb983d42a6"
+        }
+      ]
+    }
+  ]
+}

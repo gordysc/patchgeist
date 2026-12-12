@@ -1,0 +1,193 @@
+{
+  "date": "2026-04-27",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Reconnecting now ignores outdated events from the previous WebSocket connection.",
+          "sha": "dbebc387dd458dd7062380ccb862a5cdac7aba66"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 50,
+      "releases": [
+        "v1.14.28",
+        "v1.14.27"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed an issue with opencode upgrade failing for bun installs unless in a directory with package.json.",
+          "tag": "v1.14.28"
+        },
+        {
+          "kind": "New",
+          "text": "Added a configurable default shell for terminals and agent shell commands, with a Desktop setting to manage it.",
+          "tag": "v1.14.27"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reduced extra terminal noise while creating TUI workspaces.",
+          "tag": "v1.14.27"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hid provider connection checks until onboarding is complete.",
+          "tag": "v1.14.27"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Agent create generates permissions field with deny ins….",
+          "sha": "0efc6163f1d58a529db327b94bea2ceab55e729b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved Zed context on terminal focus.",
+          "sha": "45eac589f8f26fcaab8341382044684697278694"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 45,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Codex now shows action required in terminal title.",
+          "sha": "e64c765673dd1e08b67034ab795cbc2444092d31"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds /auto-review-denials retry approval flow.",
+          "sha": "8033b6a449c04d1a7a85b3754b84bea23a1881f7"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 30,
+      "releases": [
+        "v0.70.5",
+        "v0.70.4",
+        "v0.70.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed HTML export preserving ANSI-renderer trailing padding as extra blank wrapped lines.",
+          "tag": "v0.70.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed packaged pi startup failing because the session selector imported a source-only utility path.",
+          "tag": "v0.70.4"
+        },
+        {
+          "kind": "New",
+          "text": "Pi update can now update pi itself in addition to installed pi packages.",
+          "tag": "v0.70.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /login to show auth supplied by models.json provider definitions.",
+          "tag": "v0.70.3"
+        },
+        {
+          "kind": "New",
+          "text": "Azure Cognitive Services endpoint support for Azure OpenAI Responses deployments.",
+          "tag": "v0.70.3"
+        },
+        {
+          "kind": "New",
+          "text": "Added pi update support for updating pi itself in addition to installed pi packages.",
+          "tag": "v0.70.3"
+        },
+        {
+          "kind": "New",
+          "text": "Extension-controlled working row visibility via ctx.ui.setWorkingVisible().",
+          "tag": "v0.70.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now shows item count instead of line count in config scroll indicator.",
+          "sha": "13610d389330e5ed9539876a730560a7397d3407"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now handles packaged session selector import correctly.",
+          "sha": "2c08775ee718549328bae9a4bb8acf4e1bb5327d"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 33,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed ESLint not starting on Windows.",
+          "sha": "eced4eab77cf2c69d42102a2534bd7e2bafa8dfe"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed apply formatting when new file is first created.",
+          "sha": "219ea086f2b4dd058651e484b17f555c1adb4c34"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed split diff spacer calculation for non-row-aligned patch groups.",
+          "sha": "c079264372d816193445692735e951bd03e94164"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 886,
+      "releases": [
+        "v2026.4.25"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Release/update — Rejected pre-populated bundled plugin .openclaw-install-stage directories.",
+          "tag": "v2026.4.25"
+        },
+        {
+          "kind": "Improved",
+          "text": "Browser automation gets safer tab URLs, iframe-aware role snapshots, CDP readiness tuning, headless one-shot launch, and deeper browser doctor probes for slow hosts.",
+          "tag": "v2026.4.25"
+        },
+        {
+          "kind": "New",
+          "text": "Control UI — Added PWA install support and Web Push notifications for Gateway chat.",
+          "tag": "v2026.4.25"
+        },
+        {
+          "kind": "New",
+          "text": "Diagnostics/OTEL — Added GenAI usage token attributes to model-usage spans.",
+          "tag": "v2026.4.25"
+        },
+        {
+          "kind": "Improved",
+          "text": "Allowed channels.discord.voice.model to override the LLM used for voice channel responses while keeping STT and TTS on their existing media settings.",
+          "tag": "v2026.4.25"
+        },
+        {
+          "kind": "New",
+          "text": "Added openclaw browser start --headless as a one-shot local managed browser launch override without rewriting persisted browser config.",
+          "tag": "v2026.4.25"
+        },
+        {
+          "kind": "Improved",
+          "text": "Polish Control UI quick settings layout.",
+          "sha": "5e8cb77e79178df3c7ed0df7a0628b79bb5092c3"
+        }
+      ]
+    }
+  ]
+}

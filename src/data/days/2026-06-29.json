@@ -1,0 +1,200 @@
+{
+  "date": "2026-06-29",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 2,
+      "releases": [
+        "v0.0.28"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added workspace file browser and preview panel.",
+          "tag": "v0.0.28"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fix(marketing) : marketing showing wrong icons on linux.",
+          "tag": "v0.0.28"
+        },
+        {
+          "kind": "Improved",
+          "text": "Model picker UI Improvements, Virtualize Model List.",
+          "tag": "v0.0.28"
+        },
+        {
+          "kind": "Improved",
+          "text": "Mute icons in labeled controls and suppress popup focus rings.",
+          "tag": "v0.0.28"
+        },
+        {
+          "kind": "Improved",
+          "text": "Polish branch picker trigger, scroll fade, and list layout.",
+          "tag": "v0.0.28"
+        },
+        {
+          "kind": "Improved",
+          "text": "Polish web context menu fallback and sidebar icon actions.",
+          "tag": "v0.0.28"
+        },
+        {
+          "kind": "Improved",
+          "text": "Restored chat scrolling controls and added a minimap for the timeline.",
+          "sha": "fda6486233e0b2f07ecfea166e1a94533cb923c4"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 76,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Removed the option to set a system message for each prompt.",
+          "sha": "7073e8797f19e695884dd28003fcfdfcfab0d54f"
+        },
+        {
+          "kind": "New",
+          "text": "Added model defaults and compatibility data.",
+          "sha": "1fd8bf526d8135dd0fca9a3cd6de8e2c448ecf7f"
+        },
+        {
+          "kind": "New",
+          "text": "Added durable session fork event.",
+          "sha": "b2d46ecd7ede61f4b593a300f9953cadb9e109b3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Spawn shell non-interactively without sourcing rc files.",
+          "sha": "01edae4a7f2c1932d7d0efc64c20eb72cf47c84b"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 6,
+      "releases": [
+        "rust-v0.142.4"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The notes for rust-v0.142.4 list no user-facing changes.",
+          "tag": "rust-v0.142.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses model metadata for skills usage instructions.",
+          "sha": "6b5f5743b3169ef463155241da2bab6888a3cbe4"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.196"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added support for organization default models — admins set it in the org console.",
+          "tag": "v2.1.196"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed claude agents --dangerously-skip-permissions silently falling back to auto mode instead of showing the bypass disclaimer and applying bypass mode to spawned agents.",
+          "tag": "v2.1.196"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reduced per-frame rendering work in the terminal UI by skipping no-op subtree walks during streaming.",
+          "tag": "v2.1.196"
+        },
+        {
+          "kind": "New",
+          "text": "Added readable default names for sessions at start, making them easier to identify and message.",
+          "tag": "v2.1.196"
+        },
+        {
+          "kind": "New",
+          "text": "Added clickable file attachments in chat — Cmd/Ctrl-click reveals the file in Finder/Explorer.",
+          "tag": "v2.1.196"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed mid-turn crash recovery for Remote sessions — sessions interrupted by a server restart now auto-resume on the next worker.",
+          "tag": "v2.1.196"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed unstable status indicators in interactive mode.",
+          "sha": "5d499272a879398985ad9b1695866ab3d8685053"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 32,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed cursor marker leak due to edit splitting in V4 API.",
+          "sha": "29faf94a0fd86029d515c4265c8a223661811379"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed stale Git status entries for moved directories.",
+          "sha": "33473c1cd3b6555145e12e39590c6790077088a1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed regression of main window dragging on Windows.",
+          "sha": "480796c16875d106ddd0bd573c9baf4681d9f896"
+        },
+        {
+          "kind": "New",
+          "text": "Added llama.cpp as a language model provider.",
+          "sha": "4b119fc54758bbd5e1603fb2d48f2af743fe14b2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed agent terminal in headless eval sandbox.",
+          "sha": "a923597341c83df525e082bb5ecb3fa66b53c5f4"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 147,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Name openai-chatgpt-responses for the removed openai-codex-responses api id.",
+          "sha": "bbc4c56a6d6f9abda7e425d45f5da5c4ec9016ea"
+        },
+        {
+          "kind": "New",
+          "text": "Added right-click Reply in Dashboard webchat.",
+          "sha": "05cf49776766d43491b47c8300b7052c33d48151"
+        },
+        {
+          "kind": "Improved",
+          "text": "Render half-block QR output in web chat.",
+          "sha": "f5482efbd75e996c7e50767323dd0809a8d18094"
+        },
+        {
+          "kind": "Fixed",
+          "text": "/pair qr fails to show QR code in chat surfaces.",
+          "sha": "052dc59526a2dfdab64b3b16d8fe31650d902856"
+        }
+      ]
+    }
+  ]
+}

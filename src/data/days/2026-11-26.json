@@ -1,0 +1,284 @@
+{
+  "date": "2026-11-26",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Markdown tables can set column widths, highlight hovered rows, and shrink wide columns first.",
+          "sha": "41cfc073ca5845f1d689a41535d796f37a8f7eba"
+        },
+        {
+          "kind": "New",
+          "text": "Table headers can place the disclosure arrow at either end and include trailing content.",
+          "sha": "66006728af7cd3dc54a6bb31ca7690242fb8d6aa"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 304,
+      "releases": [
+        "v0.1.13"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Named pools cap how much runs at once, with queueing.",
+          "tag": "v0.1.13"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rewind legacy checkpoints after a session switch.",
+          "tag": "v0.1.13"
+        },
+        {
+          "kind": "Improved",
+          "text": "Files panel Refresh reads only the folders on screen.",
+          "tag": "v0.1.13"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pair replay agent responses to concurrent requests in order.",
+          "tag": "v0.1.13"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A 9.996 KB file reads \"10.0 KB\", not \"10.00 KB\".",
+          "tag": "v0.1.13"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rewind removes discarded prompts after returning to a session.",
+          "tag": "v0.1.13"
+        },
+        {
+          "kind": "Improved",
+          "text": "Status-filtered turn-item reads no longer walk a long thread.",
+          "sha": "3d45d1d1ea99a462c6cb84083889ed656224d892"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A long pull request search no longer shows a space before its ellipsis.",
+          "sha": "7a8f65a5ffdaf29e2aba0d2b102f5fc37ca60a3f"
+        },
+        {
+          "kind": "New",
+          "text": "Side chats, subagents and previews open in the Android inspector.",
+          "sha": "b97284227032101189ba23680e8812f1254febb4"
+        },
+        {
+          "kind": "New",
+          "text": "Copy paths from the file sidebar.",
+          "sha": "65fc371bd85280b533b701e6d3efe0988438117d"
+        },
+        {
+          "kind": "New",
+          "text": "Mobile release videos in the launch-video skill.",
+          "sha": "30ad6c2806ead3715ba3454d440d84d714c08ddf"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 67,
+      "releases": [
+        "v2.4.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Always allow for web fetches now applies only to the approved site.",
+          "tag": "v2.4.2"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Automations continue after failed runs, while timed out shell commands are stopped.",
+          "tag": "v2.4.2"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Sending a message to an archived session now unarchives it.",
+          "tag": "v2.4.2"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Plan mode rules are now included in the system prompt.",
+          "tag": "v2.4.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added a system prompt for GPT-6.2.",
+          "tag": "v2.4.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed files added by a patch losing a trailing blank line.",
+          "tag": "v2.4.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps sparse early days from breaking the new model user estimate.",
+          "sha": "314842df119544845441fe6f7a3dec0bba857624"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Ignore node modules and.git in configured plugin directory watches.",
+          "sha": "1e16a3177b4e024e733078822cf3be63d623e396"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Smooth Windows installer progress bar with live status and throughput.",
+          "sha": "662002c55792a52f3a9ad6bb8f8426c16d03cb51"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 35,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports PRIMARY selection in Wayland sessions.",
+          "sha": "1f9549e265e3ed7604710aae4d12eb82557a7a0c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles unicode highlighting in fuzzy file search correctly.",
+          "sha": "df0654213864c75c8f8ab10451bbcd01b608af58"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles terminal interface prompt editing with partially loaded history correctly.",
+          "sha": "d7ebabf7b7bbd2b4b1004ba2fdd908a7c67971d1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Opened and highlight file line ranges in the terminal interface.",
+          "sha": "c13a107f0e40e0164109b6de92926547fce6383e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Batch terminal writes when inserting terminal interface history.",
+          "sha": "a9d7206f8fc32593cd4703b13b0cdd3ada180cd2"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.5.18"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed the agent attaching truncated or corrupt images to the conversation when viewing files.",
+          "tag": "1.5.18"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed shell variables in chat text in the Remote Control browser view.",
+          "tag": "1.5.18"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed plugins not loading on Windows when your workspace is on a different drive than your Antigravity configuration directory.",
+          "tag": "1.5.18"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 488,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Repeat restriction and resource flags in the OSC 7577 resume command.",
+          "sha": "145785f0d7afe78237533dea6bc5e270d6f314df"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Keeps FIFOs in a project from stalling the scanner and git jobs.",
+          "sha": "e4fa16422543ab77b129d7f4ad825630b993ecdd"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated hosted Claude model references.",
+          "sha": "cd848a6671d5929eac22dd505a6ac90184cc906e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Replaced from the editor while buffer search is open.",
+          "sha": "a3ce8d5e88e35697b2ba1cf9cb3c6816089b8281"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 363,
+      "releases": [
+        "v2026.10.34"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "OpenAI and Codex — Preserved session affinity for Sign in with ChatGPT and let Codex subagents start from agent folders with capital letters.",
+          "tag": "v2026.10.34"
+        },
+        {
+          "kind": "Improved",
+          "text": "Tlon — Group DMs use their own approval policy, and approved clubs remain authorized across Gateway restarts.",
+          "tag": "v2026.10.34"
+        },
+        {
+          "kind": "Improved",
+          "text": "Conversation continuity — Deliver ready child results without waiting for other helpers to finish, and accept follow-up chat messages after the preceding run completes.",
+          "tag": "v2026.10.34"
+        },
+        {
+          "kind": "Improved",
+          "text": "OpenAI and ClawRouter — Selected GPT-6.2 Astra and Sol, with system-prompt caching on the OpenAI API-key and Sign in with ChatGPT Responses routes.",
+          "tag": "v2026.10.34"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stopped offering retired M2 models, including during live discovery, and use MiniMax-M3 for PDF text extraction.",
+          "tag": "v2026.10.34"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Automation and Feishu — Deliver automation failure notices back to the chat that created the job and finish long replies in the same streaming card.",
+          "tag": "v2026.10.34"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skipped building the Feishu settings form during startup checks.",
+          "sha": "c30fc81358005f69de5bd055ae2e8d5ba6902b06"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Used less memory for installed plugins with native files.",
+          "sha": "2f35a255adece4258a362e90cbd0e049799e68f3"
+        },
+        {
+          "kind": "New",
+          "text": "Let agents opt into a shared USER.md directory.",
+          "sha": "279aeec1529fd30fc62ca85dad27bc6950e0b224"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept your place in code when a chat reply finishes.",
+          "sha": "d4ba7878aff6eef314eb924067f37079194717e4"
+        }
+      ]
+    }
+  ]
+}

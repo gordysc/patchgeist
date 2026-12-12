@@ -1,0 +1,237 @@
+{
+  "date": "2026-03-31",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Extract project/workspace related functionality to Effect services.",
+          "sha": "2d03847ccd53ffcd5ba74301ce85aef2afe58ad5"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 32,
+      "releases": [
+        "v1.3.12",
+        "v1.3.11",
+        "v1.3.10"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed plugin replace slots mounting content more than once.",
+          "tag": "v1.3.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Enabled prompt caching and cache token tracking for Google Vertex Anthropic.",
+          "tag": "v1.3.12"
+        },
+        {
+          "kind": "New",
+          "text": "Added a dedicated system prompt for Kimi models.",
+          "tag": "v1.3.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved TUI terminal output passthrough so external command output renders more reliably.",
+          "tag": "v1.3.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pinned explicit plugin versions during install and block package install scripts from running.",
+          "tag": "v1.3.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Subagent tool calls stay clickable while they are pending.",
+          "tag": "v1.3.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved muted text contrast in the Catppuccin themes.",
+          "tag": "v1.3.10"
+        },
+        {
+          "kind": "New",
+          "text": "Added prompt caching and cached token counts for Anthropic models on Google Vertex AI.",
+          "sha": "26cc924ea223cb27449b432beddb8abcfc36e65b"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 21,
+      "releases": [
+        "rust-v0.118.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Windows sandbox runs can now enforce proxy-only networking with OS-level egress rules, instead of relying on environment variables alone.",
+          "tag": "rust-v0.118.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Project-local .codex files are now protected even on first creation, closing a gap where the initial write could bypass normal approval checks.",
+          "tag": "rust-v0.118.0"
+        },
+        {
+          "kind": "New",
+          "text": "App-server clients can now start ChatGPT sign-in with a device code flow.",
+          "tag": "rust-v0.118.0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex exec now supports the prompt-plus-stdin workflow.",
+          "tag": "rust-v0.118.0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports dynamic auth tokens for model providers.",
+          "sha": "20f43c1e05b2b3890a20521a8138aa53ddaf9837"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles stale /status rate limits in active terminal interface sessions correctly.",
+          "sha": "ae057e0bb9f3cde31c54fcca59a78456f7805282"
+        },
+        {
+          "kind": "Improved",
+          "text": "Route terminal interface /feedback submission through the app server.",
+          "sha": "f396454097a189fc0c8b8b395b6b9244ca2c2abc"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enabled tool streaming for newer Z.ai models.",
+          "sha": "758ede4da037d51e9e1eb9f716e9e97ba6491282"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 48,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added debug action to dump multi-workspace state.",
+          "sha": "3d29a0641e7f95b0581f60fa210ed3d23383a776"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed branch picker stealing vim keys in Git panel.",
+          "sha": "7315aada89c44e74cd08c31ecf168a1ce8322242"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed keymap editor not matching actions with underscored namespaces.",
+          "sha": "88d12750feaa05429ec64ac5fe96f885c1c1f0bf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed resizing bottom-docked terminal panel.",
+          "sha": "24613f54568f7aed543c958b07f953e7a71fa8dd"
+        },
+        {
+          "kind": "Improved",
+          "text": "Allowed having multiple git graphs open for different repositories.",
+          "sha": "7455021afcd8462d2441339d667682136ffe2c5f"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 372,
+      "releases": [
+        "v2026.3.31"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Node shell commands now go through the main execution tool with the node selected as the host.",
+          "tag": "v2026.3.31"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Older plugin SDK imports for provider setup and channel integration are deprecated.",
+          "tag": "v2026.3.31"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Plugin and skill installations now stop if scanning fails or detects a critical issue.",
+          "tag": "v2026.3.31"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Trusted proxy authentication rejects mixed token configurations, and local fallback requires the configured token.",
+          "tag": "v2026.3.31"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Node commands require separate node pairing approval even after device pairing.",
+          "tag": "v2026.3.31"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Runs initiated by nodes have more limited permissions.",
+          "tag": "v2026.3.31"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Harden async approval followup delivery in webchat-only sessions.",
+          "tag": "v2026.3.31"
+        },
+        {
+          "kind": "New",
+          "text": "Added native Codex web search support for embedded Pi runs.",
+          "tag": "v2026.3.31"
+        },
+        {
+          "kind": "New",
+          "text": "Added LINE image, video, and audio outbound sends on the LINE-specific delivery path.",
+          "tag": "v2026.3.31"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skip unused viewer-versus-file SSR preload work so diffs view-only and file-only runs do less render work while keeping mode outputs aligned.",
+          "tag": "v2026.3.31"
+        },
+        {
+          "kind": "New",
+          "text": "Added draft streaming so partial Matrix replies update the same message in place instead of sending a new message for each chunk.",
+          "tag": "v2026.3.31"
+        },
+        {
+          "kind": "Improved",
+          "text": "Suppress Codex native search summary when web search is off.",
+          "sha": "13f1190149c081174466c619ede3c02fffe24080"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Deliver approval followups directly to chat.",
+          "sha": "fc169215d7ad53e23b7a58a1cc77b0ec8c40f462"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Require doctor migration for legacy web search config.",
+          "sha": "ce58f55fe0173a163aea9d9603bd046610e94117"
+        },
+        {
+          "kind": "New",
+          "text": "Failed closed on dangerous skill installs.",
+          "sha": "0d7f1e2c84eca65df7dee890d9c30e2a841c030a"
+        }
+      ]
+    }
+  ]
+}

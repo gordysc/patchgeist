@@ -1,0 +1,185 @@
+{
+  "date": "2026-06-02",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Standardized authentication and access checks across the environment APIs.",
+          "sha": "a04c09a190ac78e23ca63971067ff0fc2417bcca"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 63,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Restored private git install fallback.",
+          "sha": "882d028ad8fde0cc268b469627c289b405d18b94"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved live parts during session hydration.",
+          "sha": "1cae8f89c519b7fc4b4677baec9d859285e9fef0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Scope diff viewer to session directory.",
+          "sha": "c466d32bdb48822b7473ac7959afbc3db1a37fc1"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 51,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles windows release PDB staging correctly.",
+          "sha": "de124c32be47b01e2204269f26bd1f00ab15bb56"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.161",
+        "v2.1.160"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed --resume picker not showing sessions from the current directory when it isn't a git worktree.",
+          "tag": "v2.1.161"
+        },
+        {
+          "kind": "Improved",
+          "text": "Claude agents rows now show done/total before the detail when work is fanned out.",
+          "tag": "v2.1.161"
+        },
+        {
+          "kind": "Improved",
+          "text": "/mcp now collapses claude.ai connectors you've never signed in to behind a \"Show unused connectors\" row.",
+          "tag": "v2.1.161"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved rendering performance for large file writes.",
+          "tag": "v2.1.161"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a potential crash when rendering Write tool results after resuming a session.",
+          "tag": "v2.1.161"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved terminal rendering performance by stabilizing the layout engine's JIT compilation profile.",
+          "tag": "v2.1.161"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed background agents that resumed work being shown under Completed in the agents list.",
+          "tag": "v2.1.160"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved performance of opening recently-inactive background agent sessions in claude agents.",
+          "tag": "v2.1.160"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed restoring a completed session from claude agents dropping chat history and re-running the original prompt.",
+          "tag": "v2.1.160"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed background sessions re-attached after overnight retire losing their conversation and re-running the original prompt.",
+          "tag": "v2.1.160"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /effort ultracode incorrectly blaming the dynamic workflows setting when the model cannot run xhigh.",
+          "tag": "v2.1.160"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Edit no longer requires a separate Read after viewing a file with grep: single-file grep/egrep/fgrep commands now satisfy the read-before-edit check.",
+          "tag": "v2.1.160"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Set auth file mode on creation.",
+          "sha": "135fb545f99106a4a249274f129b90bc0a77d347"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now handles empty self-rendered tool rows correctly.",
+          "sha": "0d38e17b6894b689bb09e1cc3c944d82726ab396"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 33,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added granular per-path write permissions for the agent terminal sandbox.",
+          "sha": "818244003b6db179ae175ae3171c8d7f2846e732"
+        },
+        {
+          "kind": "New",
+          "text": "Added total diff stats to git panel.",
+          "sha": "9d50bab893bffbafa2a3a91fb90754408db433c9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed traffic light padding on macOS SDK 26+ builds.",
+          "sha": "eb03be7ae23c691a16960f09e4eb369aad4b9571"
+        },
+        {
+          "kind": "New",
+          "text": "Added selection to terminal thread.",
+          "sha": "a565ab4457269ec0e5faa24940f939e5476ab8d3"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 193,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added workboard keyboard movement controls.",
+          "sha": "be336cc1e489a2f9d966d6489105e05fad98b3bd"
+        },
+        {
+          "kind": "New",
+          "text": "Added installed apps node command.",
+          "sha": "3d1ec371295cc61103cc653158395266ef486acc"
+        },
+        {
+          "kind": "Improved",
+          "text": "Treat soft plugin repair warnings as nonfatal.",
+          "sha": "1db2c2a3e05893b3b234b9e4022eb772fc987375"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept watch proof asset copies out of idle window.",
+          "sha": "4115f0c82f63729fe51064af86c416778d201cea"
+        }
+      ]
+    }
+  ]
+}

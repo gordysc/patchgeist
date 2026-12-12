@@ -1,0 +1,298 @@
+{
+  "date": "2026-06-12",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Avoided sending composer during IME enter.",
+          "sha": "d25090cf6d2f334668bf1cba75b6ce3d78beb237"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 28,
+      "releases": [
+        "v1.17.4"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added cwd support for local MCP servers so they can start from a workspace-relative directory.",
+          "tag": "v1.17.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Content-filtered model responses now surface as visible errors instead of failing silently.",
+          "tag": "v1.17.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "File reads now return raw content with the correct content type for API and SDK clients.",
+          "tag": "v1.17.4"
+        },
+        {
+          "kind": "New",
+          "text": "Added v2 API endpoints to create and fetch sessions, list session questions, and resolve the active location.",
+          "tag": "v1.17.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Shortened the description of the move session action.",
+          "sha": "03a2504d3d7c5b07b75b187ff6274176a1d21a26"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 53,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports plaintext agent messages.",
+          "sha": "8f2d6416ce41be54551185c640f83e22f061eccd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles image extension PathUri conversion correctly.",
+          "sha": "1829ed11228d9ffad6bf7d6db615324126065b23"
+        },
+        {
+          "kind": "Improved",
+          "text": "Revoke existing auth before starting login.",
+          "sha": "d1aaf789ade6b0f20d746e7fa7ac8a7520798456"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Recover from sqlite directory being a file.",
+          "sha": "69b0f52b2a728d71f4800793c6c069956a91a2f8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Handled standalone image generation failures as terminal items.",
+          "sha": "b6baa77eec6838a5a4af0ae16d03f13cd6315d1e"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.176",
+        "v2.1.175",
+        "v2.1.174"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added footerLinksRegexes setting for regex-matched link badges in the footer row, configurable via user or managed settings.",
+          "tag": "v2.1.176"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Linux sandbox failing to start when .claude/settings.json is a symlink with an absolute target.",
+          "tag": "v2.1.176"
+        },
+        {
+          "kind": "Improved",
+          "text": "Session titles are now generated in the language of your conversation (set the language setting to pin a specific language).",
+          "tag": "v2.1.176"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Remote Control connecting from web/mobile silently switching the session's model.",
+          "tag": "v2.1.176"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the agents view input showing no text cursor on Windows.",
+          "tag": "v2.1.176"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Remote Control sessions not disconnecting when you sign in to a different account.",
+          "tag": "v2.1.176"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Added enforceAvailableModels managed setting.",
+          "tag": "v2.1.175"
+        },
+        {
+          "kind": "New",
+          "text": "Added wheelScrollAccelerationEnabled setting to disable mouse-wheel scroll acceleration in fullscreen mode.",
+          "tag": "v2.1.174"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed git commit co-author attribution showing an incorrect model name for some models.",
+          "tag": "v2.1.174"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Workflow tool agent() subagents missing per-agent attribution headers.",
+          "tag": "v2.1.174"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a 1-2 second pause when exiting Claude Code shortly after a shell command was interrupted or killed on macOS and Linux.",
+          "tag": "v2.1.174"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.0.8"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added support for capturing slash command history.",
+          "tag": "1.0.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a CPU compatibility issue (SIGILL on non-AES-NI CPUs).",
+          "tag": "1.0.8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved /btw to be more token efficient and support streaming responses for a smoother user experience and fixed premature truncation.",
+          "tag": "1.0.8"
+        },
+        {
+          "kind": "New",
+          "text": "Added display of quota usage and execution mode in the status line.",
+          "tag": "1.0.8"
+        },
+        {
+          "kind": "New",
+          "text": "Added a per-line guard against extremely long single-line pastes in the TUI prompt editor to prevent performance lag, replacing them with an expandable placeholder.",
+          "tag": "1.0.8"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 18,
+      "releases": [
+        "v0.79.2"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Amazon Bedrock data retention validation errors now link to AWS data retention documentation.",
+          "tag": "v0.79.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed experimental first-time setup to skip forked sessions instead of rerunning the setup prompts.",
+          "tag": "v0.79.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed project trust detection to ignore global ~/.pi/agent state when running from $HOME, and made pi update use only saved or explicit project trust without prompting.",
+          "tag": "v0.79.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed inherited user-message transcript rendering so standalone + messages no longer render as -.",
+          "tag": "v0.79.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed inherited slash-separated fuzzy queries so provider/model completions remain matchable after insertion.",
+          "tag": "v0.79.2"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now supports slash-separated fuzzy filter tokens.",
+          "sha": "0caca6cf3fe28693b2152b9af31ac3cdb8168f3e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi avoids project trust prompt for update.",
+          "sha": "b4bff7f0d0eb074e56fbf2665a7bc6798567d701"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi preserves unordered user list markers.",
+          "sha": "17721d5e0153ad761fa6155eb90d62b9a5ee3283"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Allowed editing queued message by pressing up in an empty editor.",
+          "sha": "67427ffbc60af00c7264c66d39a5b71d60d0d54d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed columnar selection alignment on rows with multi-byte chars.",
+          "sha": "992f395c3d696d96946302cd0a8721a72954ba39"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed traffic light hitbox after repositioning.",
+          "sha": "138139f830e6a3a0271c8aac60ed494b752dbc46"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 47,
+      "releases": [
+        "v2026.6.6"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Required explicit user intent before opening chat sessions and drain restored chat queues after session switches.",
+          "tag": "v2026.6.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Performance — Prewarm TUI runtime plugins, deduplicate plugin auto-enable fanout, trim dense text-delta snapshots, and reuse prepared startup model metadata.",
+          "tag": "v2026.6.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Android — Avoided the dataSync foreground-service type for persistent nodes.",
+          "tag": "v2026.6.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Observability — Allowed trusted diagnostics channels to capture tool input/output content, add first-assistant-event traces, and warn on slow initial replies.",
+          "tag": "v2026.6.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Native hooks — Bound relay lifetimes so abandoned native hook connections cannot linger indefinitely.",
+          "tag": "v2026.6.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Cron — Cancelled active task runs cleanly, preserve terminal timeout/cancel state, and recover no-deliver tool warnings instead of silently losing the outcome.",
+          "tag": "v2026.6.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Render cli skill prompts from materialized paths.",
+          "sha": "8d9ce35b92c4594ac7ee835e203aad7260267b5f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Honor top-level image param as send media source.",
+          "sha": "69bf333dde5043b05a117381946ef91d01aed3cc"
+        }
+      ]
+    }
+  ]
+}

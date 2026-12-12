@@ -1,0 +1,194 @@
+{
+  "date": "2026-09-05",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 202,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Hid sidebar search shortcut on mobile.",
+          "sha": "8d3c56b487810455f7b695d1b849b4370b132d03"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prioritize open panel pull request when copying.",
+          "sha": "a0eb23993a3bacf96d618918f43ea18f2da72390"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Size the chat image slot from server-reported dimensions.",
+          "sha": "d0f855bfa91b1d961a17a02ec3e383f9671caba1"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Avoided disconnection error on terminal exit.",
+          "sha": "7ad705225e52160e9956fb727ac7c0801b3ac979"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Send session ID with Copilot requests.",
+          "sha": "aa48433fa0cabad3fa33729663361ed93b10ea47"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 38,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Removed the deprecated codex mcp-server command.",
+          "sha": "531f3836a1e38ea61eaaba3dccda6711eb6c0dca"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds explicit Windows tool selection for native voice builds.",
+          "sha": "aa4a870e0663edf9efc8a33035236c657f66f06d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Included GIO in voice SDKs and native runtimes.",
+          "sha": "47ca4619be10c20c1cec6ee9944738c5b961fa1d"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds managed worktree creation to terminal interface session commands.",
+          "sha": "f6976ab0369921a59e23416083587149807d8f93"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds bounded incoming Opus RTP handling to the voice host.",
+          "sha": "64b482500d00b331189beefd173a5e08b4060ff2"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.1.27"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added an agents list to custom agent Markdown frontmatter.",
+          "tag": "1.1.27"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed print mode (-p) exiting before the session finished shutting down.",
+          "tag": "1.1.27"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the sign-in and Google Cloud setup screens to use the CLI's standard styled key hints.",
+          "tag": "1.1.27"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /model with no argument doing nothing when run before the session had finished starting up.",
+          "tag": "1.1.27"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 12,
+      "releases": [
+        "v0.85.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "GPT-6 Astra — Available through OpenAI API keys and OpenAI Codex subscriptions.",
+          "tag": "v0.85.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed configurable save keybindings in the model and thinking selectors.",
+          "tag": "v0.85.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added five-times-faster mouse wheel scrolling while holding Alt in fullscreen mode.",
+          "tag": "v0.85.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Select Radius models after catalog discovery.",
+          "sha": "9767ba275f3e9a5ee0f5c5342249b629ab1b2282"
+        },
+        {
+          "kind": "New",
+          "text": "Pi refreshes generated image model catalog.",
+          "sha": "fbc87d25a8254cf82590e7279285e89889f1e445"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 542,
+      "releases": [
+        "v2026.9.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Kept the active plugin registry intact while discovering provider sign-in methods.",
+          "tag": "v2026.9.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Plugin branding — Package your plugin icon at assets/icon.png instead of a top-level manifest URL.",
+          "tag": "v2026.9.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Slack rich replies — Guide agents to use supported Block Kit layouts for proactive Slack replies.",
+          "tag": "v2026.9.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Change settings without restarting — Applied more agent, model, tool, channel, browser, node, access, and terminal settings through their running owners.",
+          "tag": "v2026.9.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Native text copying — Selected message text on iOS and copy code blocks directly on iOS and macOS.",
+          "tag": "v2026.9.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Configured agent hooks — Retained configured hooks when a turn selects a non-default model.",
+          "tag": "v2026.9.2"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Each agent now has its own Skill Workshop.",
+          "sha": "a4514a0aff9de7bd299f70d821398df606df1a4f"
+        },
+        {
+          "kind": "New",
+          "text": "Added native standalone realtime voice.",
+          "sha": "ca57957bde0a94dea34a700454b949a3db202576"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Showed session hover cards for local chat URLs.",
+          "sha": "07843c22c58811b245fd41219cac45d6b5926434"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Link file references with line ranges, not version numbers.",
+          "sha": "16193bbd737e5d114a6adc2482054693d86264d3"
+        }
+      ]
+    }
+  ]
+}

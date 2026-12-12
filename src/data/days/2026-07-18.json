@@ -1,0 +1,179 @@
+{
+  "date": "2026-07-18",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Avoided duplicate mention text on paste.",
+          "sha": "2318e00270203780b72efbbcffce92e907312027"
+        },
+        {
+          "kind": "New",
+          "text": "File explorer mention actions and zoom-aware context menus.",
+          "sha": "4cfec8c128084a0abde67853d10e996f5b2aac05"
+        },
+        {
+          "kind": "Improved",
+          "text": "Refresh splash screen and favicon branding.",
+          "sha": "ebe8afb1df357423a0e036b388af3e739d640205"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed failed remote environments to be removed.",
+          "sha": "0506508e9b0072a5ffdd5d403cdef3a704f76540"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 25,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Removed session import cycle.",
+          "sha": "529d55b1c387dd3add692e7e79c64603c7aad4ca"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 14,
+      "releases": [
+        "rust-v0.144.6"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Refreshed bundled instructions for GPT-5.6 Sol, Terra, and Luna, and corrected their context windows to 272,000 tokens.",
+          "tag": "rust-v0.144.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex avoids resending the model for reasoning shortcuts.",
+          "sha": "028edf8c1e0914d42556ac0731bcc5b8cfa4d2ca"
+        },
+        {
+          "kind": "Improved",
+          "text": "Gate audio history by model input modalities.",
+          "sha": "56395bddaf26eb2829387ca6a417bf9128e5b239"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.214"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added an ISO modified timestamp to memory file frontmatter.",
+          "tag": "v2.1.214"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a permission-check bypass affecting commands run in Windows PowerShell 5.1 sessions.",
+          "tag": "v2.1.214"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the claude rc workspace-trust error in the home directory to say trust there is never saved and to suggest running from a project directory.",
+          "tag": "v2.1.214"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed permission prompts on remote sessions that could proceed before the local confirmation dialog.",
+          "tag": "v2.1.214"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Bash permission checks to fail closed on file-descriptor redirect forms that bash parses differently than the permission analyzer.",
+          "tag": "v2.1.214"
+        },
+        {
+          "kind": "New",
+          "text": "Added reasoning effort to the subagentStatusLine payload, so custom agent rows can render model and effort.",
+          "tag": "v2.1.214"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.1.4"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed headless (-p / --print) runs so they now honor persisted settings.json policies.",
+          "tag": "1.1.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed eligibility error messages so the CLI shows the real reason again instead of defaulting to a generic \"unknown reason\".",
+          "tag": "1.1.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed custom agents that declare subagent: false still appearing in the available-subagents list and being invocable as subagents.",
+          "tag": "1.1.4"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Shift-click selection after cursor movement.",
+          "sha": "2118a7c53a843b791adff6c21b0a4ca0de8478b9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Shows controls after every agent message.",
+          "sha": "f032f4d433da3747f9d7bcc9e9cd52d6ca3fb3e4"
+        },
+        {
+          "kind": "New",
+          "text": "Added possibility to open specific line in a diff using the CLI.",
+          "sha": "80a1add64b77a7923855a5b8827ad693301c9fb1"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 519,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Showed native notification permission in dashboard Notifications settings.",
+          "sha": "42133d0c3c3ed95e4c791c4d2ecf461df2497f0a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept fast progress out of chat.",
+          "sha": "8b720729d25e912880b8877a0549efef874faf8f"
+        },
+        {
+          "kind": "New",
+          "text": "Quick Chat agent switcher, avatars, per-agent routing, and configurable shortcut.",
+          "sha": "90b4a12ee9dc3248a8f1bdad097dda64f2b344e4"
+        },
+        {
+          "kind": "New",
+          "text": "Export widgets as PNG — copy or download from the card menu.",
+          "sha": "ec998a0f3fc8bd5a54b92e9a826fb37e157dec61"
+        },
+        {
+          "kind": "New",
+          "text": "Switched between session transcript branches from the chat header.",
+          "sha": "5fdb0cd24e68cd27c54ec32c821e8d0165b2e7ac"
+        }
+      ]
+    }
+  ]
+}

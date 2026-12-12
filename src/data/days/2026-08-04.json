@@ -1,0 +1,238 @@
+{
+  "date": "2026-08-04",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Configurable fonts and sizes under Settings → Appearance.",
+          "sha": "8eca20005b47e197b3610f7996f3fd02355c1891"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stopped the chat timeline reading through the provider status banner.",
+          "sha": "90e3778660690e4f00bdd4e237fc541725dc1427"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 32,
+      "releases": [
+        "v1.18.13",
+        "v1.18.12"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added early right-to-left layout support across the app and session views.",
+          "tag": "v1.18.13"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Sessions without titles now fall back to generated names instead of appearing blank.",
+          "tag": "v1.18.13"
+        },
+        {
+          "kind": "Improved",
+          "text": "Localized more desktop UI copy, including native menus, update dialogs, and help content.",
+          "tag": "v1.18.13"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Moved markdown parsing off the main thread to keep the app more responsive while rendering messages.",
+          "tag": "v1.18.13"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Azure GPT-5.5+ completion requests failing when reasoning is enabled.",
+          "tag": "v1.18.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Let project search match any known recent project instead of only the first five.",
+          "tag": "v1.18.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reduced composer lag when drafts include large pasted images or attachments.",
+          "tag": "v1.18.12"
+        },
+        {
+          "kind": "New",
+          "text": "Added session HTTP middleware.",
+          "sha": "aa820db18d80dc1564a4460b174f7aa5e744735d"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 66,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex allows injecting model catalog caches.",
+          "sha": "44cb66e4edc061d39ae38de949b47f6f94416553"
+        },
+        {
+          "kind": "Improved",
+          "text": "Link Codex attribution in pull request bodies.",
+          "sha": "40d226e39821fc5e22d068cb4f12cbaa297c580e"
+        },
+        {
+          "kind": "New",
+          "text": "Codex allows disabling the built-in image viewer.",
+          "sha": "78f00743f92cf4fb875ddadcd30293c5201b48ac"
+        },
+        {
+          "kind": "Improved",
+          "text": "Prompt before trusting local project directories.",
+          "sha": "17801b42062f63cf492f3db5df039b6b90779872"
+        },
+        {
+          "kind": "Improved",
+          "text": "Track connectors detected in external agent sessions.",
+          "sha": "92689b6b7bd9d961227ebf1569a72a131aa743e2"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.222",
+        "v2.1.221"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed worktree-isolated sessions and their subagents being able to run destructive git commands against the main checkout.",
+          "tag": "v2.1.222"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved auto mode safety: messages sent to other agent sessions via SendMessage are now evaluated by the permission classifier before dispatch.",
+          "tag": "v2.1.222"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed PreToolUse auto-allow hooks bypassing tool restrictions in background agent tasks (summaries, compaction, renames).",
+          "tag": "v2.1.222"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed rare crashes when a file watcher hit a filesystem error or during file-watcher teardown.",
+          "tag": "v2.1.222"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the startup connectivity check hanging and then failing behind an HTTPS proxy.",
+          "tag": "v2.1.222"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed \"Connection closed mid-response\" errors being reported on responses that had actually completed.",
+          "tag": "v2.1.222"
+        },
+        {
+          "kind": "New",
+          "text": "Added mode: \"mask\" for sandbox credential files on Linux and WSL.",
+          "tag": "v2.1.221"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the thinking toggle having no effect for the rest of a session that started with thinking off.",
+          "tag": "v2.1.221"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed /plugin install to refresh a stale marketplace catalog and retry before reporting a plugin not found.",
+          "tag": "v2.1.221"
+        },
+        {
+          "kind": "New",
+          "text": "Added warnings to claude plugin validate when a marketplace or plugin name would be rejected by Claude Desktop's managed marketplace sync.",
+          "tag": "v2.1.221"
+        },
+        {
+          "kind": "New",
+          "text": "Added a prompt-audit subcommand to the claude-api skill for auditing prompts and tool descriptions for patterns written for older models.",
+          "tag": "v2.1.221"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed @-mentioned files being silently dropped when pressing Esc to retract a prompt and resubmitting it.",
+          "tag": "v2.1.221"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 37,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pi adds editor viewport key aliases.",
+          "sha": "b0d382e25afd7bdf0bbce4300ec8b26ec78f4ca4"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Resolved path hyperlinks using per-line cwd.",
+          "sha": "184e124bba43220e1e39f73ff63f563fc8f27c76"
+        },
+        {
+          "kind": "Improved",
+          "text": "Respected regex assertions more faithfully with search.",
+          "sha": "1ade7854f224512dcff21da2d47b5ad01b73d9b0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resolved semantic token overlaps by configured server order.",
+          "sha": "bbd198f57ba90ff35b8b01f78442c0de1c5a02fc"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 202,
+      "releases": [
+        "v2026.7.1-2",
+        "v2026.7.1-1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "npm plugin updates — Accept singleton-array metadata from newer npm clients so tracked official plugins can install and update to correction releases.",
+          "tag": "v2026.7.1-2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Managed plugin updates — Recover stale npm lock metadata so official managed plugins can update cleanly.",
+          "tag": "v2026.7.1-1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Legacy migration recovery — Kept reviewed migration residue nonfatal during startup instead of blocking otherwise healthy upgrades.",
+          "tag": "v2026.7.1-1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept whitespace-prefixed bang input in chat.",
+          "sha": "c1a2f4dde73f8010d15cdbc8b2f7600a0917da14"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Loaded configured providers for CLI search.",
+          "sha": "1aedd8f37e0bd40e2a71f50824896e24f24b21d4"
+        }
+      ]
+    }
+  ]
+}

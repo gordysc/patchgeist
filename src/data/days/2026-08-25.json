@@ -1,0 +1,196 @@
+{
+  "date": "2026-08-25",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 20,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Thread jump hints no longer stick after a dictation paste.",
+          "sha": "5d7665396083d285132d67038813862a93337ca5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Cut macOS signing calls by 81%.",
+          "sha": "63eb0429f49fad5f8722407ea971e3199e6c4514"
+        },
+        {
+          "kind": "New",
+          "text": "Reveal chat file chips in the system file manager.",
+          "sha": "082e6ea521861fff37b90fcd789b5eaa5ef5d6a6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Push no longer writes a feature branch's commits to its base branch.",
+          "sha": "994372ba43810e64027c537231da200988faa7ca"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 100,
+      "releases": [
+        "v1.18.23"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed parent session IDs being sent in request headers for session-aware providers.",
+          "tag": "v1.18.23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Anthropic models through Cloudflare AI Gateway by converting dotted model IDs like claude-haiku-4.5 to the dashed slug Anthropic expects.",
+          "tag": "v1.18.23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Cloudflare AI Gateway routing for third-party providers so non-Workers models work through the gateway's REST API.",
+          "tag": "v1.18.23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Adds support for inline session rename and title regeneration.",
+          "sha": "1f45962c8434a518a9d7e88c2fdc57e9e62136e0"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 86,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex adds turn-scoped settings updates to the app server.",
+          "sha": "9695e7151981a9a64830ea7c47282323f93dcc45"
+        },
+        {
+          "kind": "Improved",
+          "text": "Track image generation request IDs in analytics.",
+          "sha": "346c4db7c2ee64a56ca75124bfa4cbe27e312f96"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sanitize credentials from Git remote metadata.",
+          "sha": "1bc02aea5065dd5d1df540ecc9625794ad7a3172"
+        },
+        {
+          "kind": "Improved",
+          "text": "Respected config layers when removing plugin marketplaces.",
+          "sha": "a6e63f9f32525d171676ac49c4e87ab00d76f0ce"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.246",
+        "v2.1.245"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added an Auto mode tab to /permissions for viewing and editing auto mode classifier rules.",
+          "tag": "v2.1.246"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed erratic fullscreen scrolling when positioned at an earlier message.",
+          "tag": "v2.1.246"
+        },
+        {
+          "kind": "Improved",
+          "text": "/goal: Changed idle sessions to start at most three check-ins on long-running background work per goal.",
+          "tag": "v2.1.246"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed claude agents listing a backgrounded named session twice.",
+          "tag": "v2.1.246"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed fullscreen mode showing a blank transcript after resizing the terminal and jumping to the bottom until the next keypress.",
+          "tag": "v2.1.246"
+        },
+        {
+          "kind": "New",
+          "text": "Added the turn's completion time to the end-of-turn duration line, e.g. ✻ Sautéed for 23s · done 6:05 PM.",
+          "tag": "v2.1.246"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a crash on startup on Linux distributions that ship glibc 2.44.",
+          "tag": "v2.1.245"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.1.20"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed CJK draft jitter in the main prompt by normalizing boundary whitespace in streaming transcript updates.",
+          "tag": "1.1.20"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved @ file path autocompletion by indexing empty directories alongside files in ripgrep search results.",
+          "tag": "1.1.20"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 25,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Append run-time custom messages after the turn's tool results.",
+          "sha": "240eb29c41b2f5c6e7fcab80bc2b090d871ccaad"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added reload controls for failed agent connections.",
+          "sha": "96382d8e7e3a63c373a248b4f2895440026ec9f3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed parsing stream usage chunks with null prompt cache tokens.",
+          "sha": "693140abac79cdba54e2964bed057dd639889045"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed default for object field in StreamResponse.",
+          "sha": "38c5dd7c98b20826cf6f8da24d4116a58c3a6a75"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 464,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Suppress under-development features warning in chat.",
+          "sha": "6ad0f79ae45aa76bba4853ed90e6b25fa5d77e53"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Chat Markdown preview renders RTL documents left-to-right.",
+          "sha": "a74080d5d5b682b13d21feb83b22745467201865"
+        }
+      ]
+    }
+  ]
+}

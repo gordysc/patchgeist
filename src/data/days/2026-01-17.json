@@ -1,0 +1,165 @@
+{
+  "date": "2026-01-17",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 46,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Keybind component for displaying keyboard shortcuts.",
+          "sha": "1250486ddfef6f2db353af4977cd7f4654aaf72f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented text clipping on search button descenders.",
+          "sha": "759ce8fb8ef28c6c880d2867a36cc5c8fe44809b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Added left padding to command items in search modal.",
+          "sha": "ab705dacfac1132e25ddf7ff358c4879ff6e9917"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Truncate long search queries in empty state.",
+          "sha": "38847e13bb10d3cd951779836826b3b5272ec85b"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Apps can now access collaboration presets.",
+          "sha": "8f0e0300d2ebdb8e743342d73b30a7ba615e9747"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.12",
+        "v2.1.11"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed message rendering bug.",
+          "tag": "v2.1.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed excessive MCP connection requests for HTTP/SSE transports.",
+          "tag": "v2.1.11"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 22,
+      "releases": [
+        "v0.49.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pi.setLabel(entryId, label) in ExtensionAPI for setting per-entry labels from extensions.",
+          "tag": "v0.49.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed compaction UI not showing when extensions trigger compaction.",
+          "tag": "v0.49.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated the default system prompt wording to clarify the pi harness and documentation scope.",
+          "tag": "v0.49.0"
+        },
+        {
+          "kind": "New",
+          "text": "Exported VERSION from the package index and updated the custom-header example.",
+          "tag": "v0.49.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added Emacs-style kill ring editing with yank and yank-pop keybindings, plus legacy Alt+letter handling and Alt+D delete word forward support in the interactive editor.",
+          "tag": "v0.49.0"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now supports emacs-style kill ring for Editor.",
+          "sha": "9fb7434a062eb7a479a5349b5b02c423a594ce1f"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed more errors found when retrieving context for a huge example batch.",
+          "sha": "1468ee2ae54f8871aa5b3a3e17ff1adddfadea3a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Enabled memory profiling and callstack sampling.",
+          "sha": "7ce845210d3af82a57a7518e0abe8c167d60cc6a"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 290,
+      "releases": [
+        "v2026.1.16-2"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Message destinations now use the target field, and channel chats replace the old room type.",
+          "tag": "v2026.1.16-2"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Discord, Telegram and Matrix prefer configured credentials over environment variables.",
+          "tag": "v2026.1.16-2"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Webhook commands moved from clawdbot hooks to clawdbot webhooks.",
+          "tag": "v2026.1.16-2"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Local plugin installs copy files by default. Use --link to keep loading from the original path.",
+          "tag": "v2026.1.16-2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "macOS — Drain subprocess pipes before waiting to avoid deadlocks.",
+          "tag": "v2026.1.16-2"
+        },
+        {
+          "kind": "New",
+          "text": "Models — Added Vercel AI Gateway auth choice + onboarding updates.",
+          "tag": "v2026.1.16-2"
+        },
+        {
+          "kind": "New",
+          "text": "Added slack user scopes and teams graph hints.",
+          "sha": "727c07bd88ef45da4e7a166c5b929952f6e77b58"
+        },
+        {
+          "kind": "New",
+          "text": "Added agent context to ws logs.",
+          "sha": "d9c29f5ce536ec265f73ab0627f131abed7794cc"
+        }
+      ]
+    }
+  ]
+}

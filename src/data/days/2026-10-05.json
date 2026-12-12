@@ -1,0 +1,244 @@
+{
+  "date": "2026-10-05",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 74,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Agents ask the user for a secret through a private card.",
+          "sha": "9f61ba674115f3ddb67a8a1fbe0a0ac8839551bf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Releasing a tunnel that still has a connector no longer 500s.",
+          "sha": "cfa4f765ec05950a032b6c1cf9cdfff0c2391545"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 73,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Restored the session location missing prompt.",
+          "sha": "4fb800734d143b8ce04a836c445a08d09ff7a2a6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stopped instruction walk at case-variant Windows project roots.",
+          "sha": "1732ce1eeb399365c8eca32284ed096bb2c6b723"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Included neriousy in Windows issue triage.",
+          "sha": "2a8f7f59a005ba908b95bb86d5200d01d9de8bf1"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 28,
+      "releases": [
+        "rust-v0.160.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Preserved SYSTEMROOT, TEMP, and TMP when launching remote stdio MCP servers with explicitly configured remote environment variables.",
+          "tag": "rust-v0.160.1"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds browser extension request headers to config requirements.",
+          "sha": "a6c5f3a9fa8e7ccfba7d53921d2f06d06d3b9f79"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented stable release pointers from moving backward.",
+          "sha": "5cbcf810e5f4e77a34989075f99721d1028ce492"
+        },
+        {
+          "kind": "Improved",
+          "text": "Record base instructions in incremental tool history.",
+          "sha": "062439b2f855e7c41e2dfbfe370ccc966f095263"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex retries transient gRPC code-mode session admission failures.",
+          "sha": "aa6635ece5acecb7dac021b55132d37708f9a9f3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex enforces required environment skills before model inference.",
+          "sha": "42312d4ff4e258c1dfa43db9a9c59eed943c98de"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.290"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a warning when a managed settings file is a link to a file outside the managed settings folder.",
+          "tag": "v2.1.290"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a mod's turn.step result listing a tool call that a mid-response model fallback had discarded.",
+          "tag": "v2.1.290"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed plugin hooks so long text is clipped and logged instead of being refused or dropped silently.",
+          "tag": "v2.1.290"
+        },
+        {
+          "kind": "New",
+          "text": "Added agentId to the tool.check event of plugin hooks, so a hook can tell a subagent's permission check from the main session's.",
+          "tag": "v2.1.290"
+        },
+        {
+          "kind": "New",
+          "text": "Added serverToolUses to the result of a mod's turn.step hook: the tool calls the API ran itself (the advisor), each with its id, name, input, start and end.",
+          "tag": "v2.1.290"
+        },
+        {
+          "kind": "New",
+          "text": "Added ThemeKey and Color types to the plugin hooks typings, so an editor lists the theme colors a mod's drawing can name.",
+          "tag": "v2.1.290"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.2.17"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added announcement cards above the prompt for model launches, deprecations, and other service notices.",
+          "tag": "1.2.17"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed .tiff images being reported with the wrong file type and silently converted to PNG when the agent viewed them.",
+          "tag": "1.2.17"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed markdown table columns drifting out of alignment when a cell contains emoji such as ⚠️ or 👍🏽 or scripts with combining characters such as Hindi.",
+          "tag": "1.2.17"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 34,
+      "releases": [
+        "v1.0.4",
+        "v1.0.3"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codemode persists images: tools.read() on an image file now gives back an image block that image() can show.",
+          "tag": "v1.0.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed --tools removing MCP tools.",
+          "tag": "v1.0.4"
+        },
+        {
+          "kind": "New",
+          "text": "Added --no-mcp to disable the built-in MCP support for one run.",
+          "tag": "v1.0.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed MCP session shutdown returning while a server was still connecting, leaving its transport open until the server answered or timed out.",
+          "tag": "v1.0.4"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The Azure provider is now named azure, so update provider keys in auth, model and settings files or sign in again.",
+          "tag": "v1.0.3"
+        },
+        {
+          "kind": "New",
+          "text": "Azure Foundry Chat Completions.",
+          "tag": "v1.0.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Home/End now always move the editor cursor to the line start/end.",
+          "tag": "v1.0.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codemode image() now also saves each image to a temp file and names the path in the result, so later turns can copy or move generated images.",
+          "tag": "v1.0.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi keeps hidden tools out of prompt rules and skills hint.",
+          "sha": "c30840c2eb894c43dc2cd0122b05eb9ef30fc185"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Windows watcher identity from file indexes.",
+          "sha": "97a600395ecda9113e38326e4bb6d439cfa928b3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi resolves codemode read calls on images to image blocks.",
+          "sha": "021eae60a7f99a51612b5054818ee5ebfb75dc48"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 39,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed shift-enter in search bar for JetBrains keymap.",
+          "sha": "7c4f6ddad1dc8e39f5ef807399bce900184a2add"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved Linux binary size.",
+          "sha": "d6b7f24b7b864a32893766445927bce5cff83552"
+        },
+        {
+          "kind": "Improved",
+          "text": "Allowed dragging terminal tabs into Agent Panel.",
+          "sha": "cd5bdc41c47769d23b970454e848190635d29ace"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 426,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Prepare chat metadata reads off the main thread with live visibility checks.",
+          "sha": "e1cb2b3c22acca2785435d554313ddce33a1b85c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Evaluate chat composer sections in their own bodies.",
+          "sha": "04fdb5425a2fdadcd92fc5ce173b1638c51fd9c6"
+        }
+      ]
+    }
+  ]
+}

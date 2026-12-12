@@ -1,0 +1,128 @@
+{
+  "date": "2026-09-06",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 98,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added project settings to legacy sidebar project menu.",
+          "sha": "fc7ad2edaeedabebcbe1ad6d2f1a4780f0516310"
+        },
+        {
+          "kind": "New",
+          "text": "Showed when an existing thread has a message waiting in the outbox.",
+          "sha": "d6aa179ad2afe0424e1410cbafbb119bbd5f7809"
+        },
+        {
+          "kind": "Improved",
+          "text": "Modify model and budget settings in ui-consistency.md.",
+          "sha": "3cd2cbbc115ac7d72fb52cc737fa64c547d6723e"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 46,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Keeps slow git reads from filling the request queue.",
+          "sha": "63a1074c6c0ab155862257d40f54a11c41d2708b"
+        },
+        {
+          "kind": "New",
+          "text": "Added third-party web search consent.",
+          "sha": "33ef66746b04246addf49e8b7548bfa3f0365c42"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Disabled default GPT and Claude search filtering.",
+          "sha": "cf1923c2387c82755fb62f19c82cbc6083b78aef"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex adds capability-gated MCP user-verification handling.",
+          "sha": "3cd6004dc43c96c38946d9697a7cf72af1562563"
+        },
+        {
+          "kind": "Improved",
+          "text": "Defer managed worktree transitions to fresh terminal interface loop iterations.",
+          "sha": "52e12e0cb506e7bb2c9e406fc84d922e274a0e40"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds a managed worktree browser to the terminal interface.",
+          "sha": "b053ef9e5a183480d58bd61fed083ee700d88bea"
+        },
+        {
+          "kind": "Improved",
+          "text": "Included linked worktrees in terminal interface session discovery.",
+          "sha": "d30f9cc72a25d4f3d59f50a7766b6b032e3c7329"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.263"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Version 2.1.263 includes bug fixes and reliability improvements.",
+          "tag": "v2.1.263"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Go highlighting now distinguishes control flow keywords.",
+          "sha": "1c3aa005ac5d5dce5378006d6a8c8b7549122907"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 789,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Avoided unused text extraction for image results.",
+          "sha": "56316e4623a6cc9e5e27ebd464117743a5b1748f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Avoided duplicate pull request refreshes after chat replays.",
+          "sha": "d7217198496ef64b4c2f0e24fefce7ecd814b6c1"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed queued resets after restart recovery tombstones a chat.",
+          "sha": "0d857862c3c4f6fe92bda64dcd0d38eb627d05c1"
+        },
+        {
+          "kind": "New",
+          "text": "Report slow agent database open phases.",
+          "sha": "4eed2942a99d94d11dd5c4c1ccc71d1a25e4d496"
+        },
+        {
+          "kind": "New",
+          "text": "Showed live Gateway cards in the Gateways menu.",
+          "sha": "e5f86ed368392d21e49d06dbf069fa384e3d929d"
+        }
+      ]
+    }
+  ]
+}

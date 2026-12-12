@@ -1,0 +1,194 @@
+{
+  "date": "2026-02-10",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Restored the Electron desktop app and updated its WebSocket connection.",
+          "sha": "8ebd2479cf976a6ef79843b97d477777efb7cb6a"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 56,
+      "releases": [
+        "v1.1.56",
+        "v1.1.55",
+        "v1.1.54"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Opened apps with executables on Windows.",
+          "tag": "v1.1.56"
+        },
+        {
+          "kind": "Improved",
+          "text": "Don't close sidebar on session change.",
+          "tag": "v1.1.56"
+        },
+        {
+          "kind": "Improved",
+          "text": "Show helpful message when free usage limit is exceeded.",
+          "tag": "v1.1.55"
+        },
+        {
+          "kind": "Improved",
+          "text": "Memory leak fixed in platform fetch for events.",
+          "tag": "v1.1.55"
+        },
+        {
+          "kind": "New",
+          "text": "Added web input focus shortcut.",
+          "tag": "v1.1.54"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed terminal replay in application.",
+          "tag": "v1.1.54"
+        },
+        {
+          "kind": "Improved",
+          "text": "No changes in review pane.",
+          "tag": "v1.1.54"
+        },
+        {
+          "kind": "Improved",
+          "text": "Publish session.error event for invalid model selection.",
+          "tag": "v1.1.54"
+        },
+        {
+          "kind": "Improved",
+          "text": "Create file if it doesn't exist when writing via ACP.",
+          "tag": "v1.1.54"
+        },
+        {
+          "kind": "New",
+          "text": "Added specific system prompt for Trinity model.",
+          "tag": "v1.1.54"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Added terminal replay support.",
+          "sha": "3929f0b5bd5535fc601b8ce9092929af1adb6629"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Uses absolute paths for sidebar session navigation.",
+          "sha": "0732ab3393f8870ac582db1e07e3e21843c22659"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 60,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Updated parallel tool call exec approval to approve on request id.",
+          "sha": "c4b771a16fdfae90ada1a901809eece1f7ef1b13"
+        },
+        {
+          "kind": "Improved",
+          "text": "# Split command parsing/safety out of codex-core into new codex-command.",
+          "sha": "d8f9bb65e21589c84ba1d56f83a610676fcc78a3"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled SOCKS defaults for common local network proxy use cases.",
+          "sha": "1d47927aa06a4d4a0d15826dd04ceeee0f7c665a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Strip unsupported images from prompt history to guard against model switch.",
+          "sha": "5e01450963697c81d084f9836ec395a8d1c9f73b"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.39",
+        "v2.1.38"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed process hanging after session close.",
+          "tag": "v2.1.39"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved terminal rendering performance.",
+          "tag": "v2.1.39"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed character loss at terminal screen boundary.",
+          "tag": "v2.1.39"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed VS Code terminal scroll-to-top regression introduced in 2.1.37.",
+          "tag": "v2.1.38"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved heredoc delimiter parsing to prevent command smuggling.",
+          "tag": "v2.1.38"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed duplicate sessions when resuming in VS Code extension.",
+          "tag": "v2.1.38"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 37,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Spawn Task and Agent terminal hangs on macOS.",
+          "sha": "53a0075e03acde59578833ad06d24341e0587e31"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed searching in the split diff.",
+          "sha": "c8054cacbd45065bbd648e12033689f18dd3d18b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved performance when detecting JSX auto close.",
+          "sha": "de7f2f0186e48c90dc1b18b202d0ac290cb36594"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 75,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Updated Together default model to together/moonshotai/Kimi-K2.5.",
+          "sha": "be6de9bb75bcbff3def12ce35c0cba464b37afb7"
+        },
+        {
+          "kind": "New",
+          "text": "Added zai/glm-4.6v image understanding support.",
+          "sha": "33ee8bbf1d448bfccc48ca31aa79d89fd3c59f64"
+        },
+        {
+          "kind": "New",
+          "text": "Added thread session isolation.",
+          "sha": "49c60e9065d98a6848e62c717315eb91eeaa6038"
+        }
+      ]
+    }
+  ]
+}

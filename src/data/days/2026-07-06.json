@@ -1,0 +1,177 @@
+{
+  "date": "2026-07-06",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed mobile legend anchor under automatic iOS insets.",
+          "sha": "32e7844837b35ca0a0ff038997a45ea75cb7103f"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 74,
+      "releases": [
+        "v1.17.14"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a code mode MCP adapter for running confined orchestration scripts against connected MCP tools.",
+          "tag": "v1.17.14"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed session lists to match equivalent instance directories reliably.",
+          "tag": "v1.17.14"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hid the execute tool unless code mode is enabled.",
+          "tag": "v1.17.14"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the integrated terminal experience.",
+          "tag": "v1.17.14"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved model search in picker dialogs.",
+          "tag": "v1.17.14"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved low reasoning effort for OpenRouter small-model variants instead of disabling it.",
+          "tag": "v1.17.14"
+        },
+        {
+          "kind": "New",
+          "text": "Improved session fork handling.",
+          "sha": "96717c1a8c25ae69a9e276a4b897defbe51e8bba"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Attribut network requests to the exact exec on linux.",
+          "sha": "1013295c2d326f3a4d54525a63b68fd1ee355cac"
+        },
+        {
+          "kind": "Improved",
+          "text": "Read retry model from buffering events.",
+          "sha": "7094fa467ea3ae596dae32519c3b90ab5390c9cc"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex makes plugin guidance react to environment readiness.",
+          "sha": "9c5be7e1d500faeca63b467a73bccf83d420e495"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles cancelled review leaving MCP startup busy correctly.",
+          "sha": "bce481fdcb1c9ea454c677ed123ab1b07a9644ff"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.202"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a \"Dynamic workflow size\" setting in /config for controlling how large Claude generally makes dynamic workflows (small/medium/large agent counts).",
+          "tag": "v2.1.202"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /rename on background sessions being reverted when the job restarts.",
+          "tag": "v2.1.202"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved /workflows agent list layout: wider titles, a dedicated time column, shorter model names, and no per-row tool-call counts.",
+          "tag": "v2.1.202"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a crash in the inline Ctrl+R history search when accepting or cancelling while the search was still scanning the history file.",
+          "tag": "v2.1.202"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /remote-control sessions showing the wrong permission mode in the mobile and web apps.",
+          "tag": "v2.1.202"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi now uses \"(no tool output)\" placeholder for empty tool results without images.",
+          "sha": "279f53b098bc64789a1ad310a63d3473a48eba7b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Normalize null message content at ingestion boundaries.",
+          "sha": "8c0ccd14b34b6e5c403363518e331094b69ebf6c"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed crash when dismissing the finder.",
+          "sha": "050e6f3407e0a003ca45a572b8d4132cef5b6dfd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed text finder crash from unbounded memory use.",
+          "sha": "e58a02d97409c2ecdbeaee7a936131ccc8f9dc16"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed completion labels not being rendered completely.",
+          "sha": "98fe76caadfd71d09eb29de885d0e7b439956e38"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 506,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added configurable chat send shortcut.",
+          "sha": "e66b470ea53102f0fa1f8d0786047d51cc919749"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sessions page fits on one screen with per-session overrides in a row drawer.",
+          "sha": "6f0f98545c58200cb6576da301f60d06c0c9b8cd"
+        },
+        {
+          "kind": "New",
+          "text": "Session search, archived browsing, and sheet management actions.",
+          "sha": "91d4e8ed8e668f155f59f24c21e11ef77532a703"
+        }
+      ]
+    }
+  ]
+}

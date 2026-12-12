@@ -1,0 +1,224 @@
+{
+  "date": "2026-04-22",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Claude sign-in checks now wait up to 10 seconds for a response.",
+          "sha": "b8305afa29309e52045987caab91db9b7e481ac0"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Migrate MessageV2 internal Cursor to Effect Schema.",
+          "sha": "1593c3ed16369001f24252d0091092da8db26bf3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Migrate MessageV2 message DTOs (User/Assistant/Part/Info/WithParts) to Effect Schema.",
+          "sha": "e89543811ca02067732b9ae6637bc1c1572dc7c1"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 50,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports remote plugin list/read.",
+          "sha": "a978e411f628529e0f7c4095a5b5389622fca9b4"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds guardian network approval trigger context.",
+          "sha": "2d73bac45f9b7a5a3304c17a2e67b9a6fc6ff10c"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds AWS SigV4 auth for OpenAI-compatible model providers.",
+          "sha": "1cd3ad1f49859e13fe4d2fa009bf0d11c097d20e"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.117"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed idle re-render loop when background tasks are present, reducing memory growth on Linux.",
+          "tag": "v2.1.117"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agent frontmatter mcpServers are now loaded for main-thread agent sessions via --agent.",
+          "tag": "v2.1.117"
+        },
+        {
+          "kind": "Improved",
+          "text": "The /resume command now offers to summarize stale, large sessions before re-reading them, matching the existing --resume behavior.",
+          "tag": "v2.1.117"
+        },
+        {
+          "kind": "Improved",
+          "text": "Faster startup when both local and claude.ai MCP servers are configured (concurrent connect now default).",
+          "tag": "v2.1.117"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Opus 4.7 sessions showing inflated /context percentages and autocompacting too early.",
+          "tag": "v2.1.117"
+        },
+        {
+          "kind": "Improved",
+          "text": "Windows: cached where.exe executable lookups per process for faster subprocess launches.",
+          "tag": "v2.1.117"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 24,
+      "releases": [
+        "v0.69.0",
+        "v0.68.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Pi and its packages now use TypeBox 1, so new integrations should import typebox instead of the old package.",
+          "tag": "v0.69.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Session bound extension objects are invalidated after replacing a session, so post-switch work must use the new session context.",
+          "tag": "v0.69.0"
+        },
+        {
+          "kind": "New",
+          "text": "OSC 9;4 terminal progress indicators during agent streaming and compaction for supporting terminals.",
+          "tag": "v0.69.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed models.json built-in provider overrides to accept headers without requiring baseUrl, so request-header-only overrides now load and apply correctly.",
+          "tag": "v0.69.0"
+        },
+        {
+          "kind": "New",
+          "text": "TypeBox 1.x migration for extensions and SDK integrations.",
+          "tag": "v0.69.0"
+        },
+        {
+          "kind": "New",
+          "text": "Terminating tool results via terminate: true.",
+          "tag": "v0.69.0"
+        },
+        {
+          "kind": "New",
+          "text": "Configurable inline tool image width via terminal.imageWidthCells in /settings.",
+          "tag": "v0.68.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed @ autocomplete fuzzy search to follow symlinked directories and include symlinked paths in results.",
+          "tag": "v0.68.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added built-in Fireworks provider support.",
+          "tag": "v0.68.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed proxied agent streams to preserve the proxy-safe serializable subset of stream options.",
+          "tag": "v0.68.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Persist custom working message across loader recreation.",
+          "sha": "cc76e73c05bdbbb6efb285353a91980606313472"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 55,
+      "releases": [
+        "v0.233.5"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The Fix with Assistant diagnostic action was removed, while inline assistance remains available.",
+          "tag": "v0.233.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for anchor links for headings in Markdown Preview.",
+          "tag": "v0.233.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed file duplication rename to select the entire filename stem instead of just the \" copy\" suffix.",
+          "tag": "v0.233.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for changing editor font size via scroll wheel (hold ctrl on Linux/Windows, cmd on macOS).",
+          "tag": "v0.233.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added Claude Opus 4.7 as an available language model (for BYOK).",
+          "tag": "v0.233.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed heredoc commands failing in agent shell.",
+          "sha": "2c49900c6a01d00fc46b7b0a37a6742ad9bd27d3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed ctrl-delete keybind in the terminal.",
+          "sha": "71f5dbdf26f5152ea32fca4675678593f7e183e6"
+        },
+        {
+          "kind": "New",
+          "text": "Adds support for code lens in the editor.",
+          "sha": "76883bb98367da048d636931ea2280ef96025c86"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 451,
+      "releases": [
+        "v2026.4.21"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Preserved thread aliases in runtime outbound sends so generic runtime sends stay in the intended Slack thread when the caller supplies threadTs.",
+          "tag": "v2026.4.21"
+        },
+        {
+          "kind": "New",
+          "text": "Added known model context windows to discovery.",
+          "sha": "2a15a3bb53f911c5ea77a8708a600fcfcc65b7dc"
+        }
+      ]
+    }
+  ]
+}

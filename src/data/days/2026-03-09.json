@@ -1,0 +1,263 @@
+{
+  "date": "2026-03-09",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 66,
+      "releases": [
+        "v0.0.9",
+        "v0.0.8",
+        "v0.0.7"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added PR vouch workflow with trust-status labels.",
+          "tag": "v0.0.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed native scrollbar being intercepted by sidebar rail on windows and linux.",
+          "tag": "v0.0.9"
+        },
+        {
+          "kind": "New",
+          "text": "Added an encyclopedia of common terms.",
+          "tag": "v0.0.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed external link opening in desktop.",
+          "tag": "v0.0.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Redesigned the Plan mode interface.",
+          "tag": "v0.0.8"
+        },
+        {
+          "kind": "New",
+          "text": "Added platform detection for download button.",
+          "tag": "v0.0.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Settings in sidebar, better add project flow.",
+          "tag": "v0.0.7"
+        },
+        {
+          "kind": "New",
+          "text": "Added delete option for project actions.",
+          "tag": "v0.0.7"
+        },
+        {
+          "kind": "New",
+          "text": "Added pull request template with contribution notice and review checklist.",
+          "tag": "v0.0.7"
+        },
+        {
+          "kind": "New",
+          "text": "Added drag-and-drop project reordering in the sidebar.",
+          "sha": "bb49ebf6e54a078f9937f85de338ac5c8fc4a236"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented stale click suppression after project drag cancel.",
+          "sha": "b5dde6b9d865930bc2b981816dde3f614e892813"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed project name badge truncation in chat header.",
+          "sha": "2f5e62602948ba624fa470ea8c9f6e9dc1cb0557"
+        },
+        {
+          "kind": "Improved",
+          "text": "Throttle domain event processing with 100ms batch window.",
+          "sha": "296eb82c312b3c36237b51870b9a87249f5c6d83"
+        },
+        {
+          "kind": "Improved",
+          "text": "No longer need experimental for tsconfig aliases.",
+          "sha": "f9c3aff294e7493751f36504f65089fd2d5586fd"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 39,
+      "releases": [
+        "v1.2.24",
+        "v1.2.23"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added initial support for workspaces into the TUI.",
+          "tag": "v1.2.24"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed scroll jitter and loop issues in app.",
+          "tag": "v1.2.24"
+        },
+        {
+          "kind": "Improved",
+          "text": "Session title turn spinner now displays correctly.",
+          "tag": "v1.2.24"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed sidebar workspace container sizing to prevent content overflow.",
+          "tag": "v1.2.23"
+        },
+        {
+          "kind": "Improved",
+          "text": "Disabled fallback to free nano for small model requests.",
+          "tag": "v1.2.23"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed oc-1 theme from app.",
+          "tag": "v1.2.23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Wait for model store before auto-submitting --prompt.",
+          "sha": "b312928e9f9149aaacf1cbb9af96399c1672c334"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Handled error when creating a session.",
+          "sha": "f20ee2fad2b7e67568e08c51ab476aee3a31d089"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Sanitize workspace store filenames on Windows.",
+          "sha": "f27ef595f65aa719be3f8d08665d683e95083ed3"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 35,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now uses dedicated types for responsesapi web search tool config.",
+          "sha": "d309c102efdb2840605ddac1d911ecb3a9945459"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Also load curated plugins for terminal interface.",
+          "sha": "c1f3ef16ec57ccf64c32411b3a2927bc57d80465"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Improved GitHub Copilot OAuth polling.",
+          "sha": "fd0c7c3bdb5cdced790f2900f2fd878e2cbd6e3b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi stops wide input slice overflow.",
+          "sha": "15e0957b045d9e0d49253b2285cb585cf3a75c55"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Normalize tab characters in Input paste to spaces.",
+          "sha": "78bf0262e50b1503384e280d7b4d9afb70aaae5f"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 36,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Prevented panic in lsp symbols at cursor with diff hunks handling.",
+          "sha": "3f2ddcbca327a726823063370eee3584f39fbd5d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed inline assistant keymap in agent panel.",
+          "sha": "7cd0c5d72d46bb447518e9f2d04e82530bea9744"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed underflow panic in block map sync when blocks overlap.",
+          "sha": "8d5689a7faa7c4d52bcbb46e8133081d0c950f69"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 114,
+      "releases": [
+        "v2026.3.8"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Preferred bundled channel plugins over duplicate npm-installed copies during onboarding and release-channel sync.",
+          "tag": "v2026.3.8"
+        },
+        {
+          "kind": "New",
+          "text": "CLI/backup — Added openclaw backup create and openclaw backup verify for local state archives.",
+          "tag": "v2026.3.8"
+        },
+        {
+          "kind": "Improved",
+          "text": "TUI — Infer the active agent from the current workspace when launched inside a configured agent workspace, while preserving explicit agent: session targets.",
+          "tag": "v2026.3.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Browser/extension relay — Waited briefly for a previously attached Chrome tab to reappear after transient relay drops before failing with tab not found.",
+          "tag": "v2026.3.8"
+        },
+        {
+          "kind": "Improved",
+          "text": "CLI/backup — Improved archive naming for date sorting, add config-only backup mode, and harden backup planning, publication, and verification edge cases.",
+          "tag": "v2026.3.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Telegram/media downloads — Time out only stalled body reads so polling recovers from hung file downloads without aborting slow downloads that are still streaming data.",
+          "tag": "v2026.3.8"
+        },
+        {
+          "kind": "New",
+          "text": "Added chat infrastructure modules (slice 1 of dashboard-v2).",
+          "sha": "5a659b0b61dbfa1645fdfa28bf9bffee03a8c9bc"
+        },
+        {
+          "kind": "New",
+          "text": "Added HTTP 499 to transient error codes for model fallback.",
+          "sha": "c9a6c542ef7ae9350fd79e20a7e6642b5ce4d604"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated ui/src/ui/chat/export.ts.",
+          "sha": "d648dd7643dc1232cc1a9071391fad0587097ca8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Address review feedback on chat infra slice.",
+          "sha": "8a6cd808a138ea73e53b7498bc3fd5dcfd565a7a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed cron text announce delivery for Telegram targets.",
+          "sha": "a40c29b11a0246271d49a33e142e742c7f0e23da"
+        }
+      ]
+    }
+  ]
+}

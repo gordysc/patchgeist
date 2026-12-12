@@ -1,0 +1,126 @@
+{
+  "date": "2026-08-15",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 97,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Accept file drops across the chat workspace.",
+          "sha": "a6ac27e7fd965f26ee0c61946e056f0fd889818c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skipped user hooks during Claude capability probes.",
+          "sha": "db02c6b9c9d5714ae3d519328cdd68c746f4cbad"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Right-click paste works in the terminal.",
+          "sha": "270489b887420db3319898ab4046516e4c457711"
+        },
+        {
+          "kind": "New",
+          "text": "Older chat timestamps show the date, not just the time.",
+          "sha": "48ddb3d469d245363dba723f774ba449e4d950c5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Aligned pull request action menu rows.",
+          "sha": "8c628f14993cb159d467e7a0f8c52578dde77005"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 60,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Shows new session header immediately.",
+          "sha": "61d7f942b58e3dfb2b9a24e17c4a9eaec93ee967"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Ignore stray releases on new session controls.",
+          "sha": "ab7a0bf65c40e30609f1fb11ceac5a7d63063571"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 20,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Codex keeps active-turn model settings stable across updates.",
+          "sha": "00f6a8a60e5c5e93d185c7fe67fd596b7e62240f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex refreshes hook runtimes after plugin changes.",
+          "sha": "e5470f1bce099442d73e491ce63d189d355b061e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Exclude shortcut-modified input from terminal interface paste bursts.",
+          "sha": "233739e76ab6f63877df8abea720da14afb1825d"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 25,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Centralized the commands that control execution lanes in the new runtime.",
+          "sha": "1f76f7c150ee9c243b57e0a6fcc80d77702233af"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Prevented branch name overflow in git details pane.",
+          "sha": "56b1e79a5565164cd118ca6007243ea4c047f000"
+        },
+        {
+          "kind": "Improved",
+          "text": "Made search much faster.",
+          "sha": "1e3d8b5a66af44c83632562802ccac7d15519208"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 258,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Made file-link label disambiguation near-linear.",
+          "sha": "5374c110fb99b23113b47c82deac1e9bac5ec4d0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Used native placement for the lobster dismiss menu.",
+          "sha": "80ee4b97e56a23ca527d9d31c719068ecae1662c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Report lazy voice bridge connect failure as a terminal error.",
+          "sha": "8f59226bc93afe0e203cfb260a68370847e98996"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Deliver Codex input choices in Telegram and web chat.",
+          "sha": "0134c781cd1f51c6acb68da643ecf4ab92632950"
+        }
+      ]
+    }
+  ]
+}

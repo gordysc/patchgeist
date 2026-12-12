@@ -1,0 +1,182 @@
+{
+  "date": "2026-07-07",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added T3 Connect onboarding for mobile and web.",
+          "sha": "fa6073e2e13b6a41cfd6c3834c300408e9d1d6d8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Used rounded depth logo for production splash screen.",
+          "sha": "7778a1cea72884e3bf7ced589b73c5f17fc4c17d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Expo widget asset wiring order.",
+          "sha": "bdf5aed665a91f2e1755e6a8ef72cd29627fa937"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 50,
+      "releases": [
+        "v1.17.15"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Handled unavailable config directories more gracefully when reading config files.",
+          "tag": "v1.17.15"
+        },
+        {
+          "kind": "Improved",
+          "text": "Restored model details tooltips in the model picker.",
+          "tag": "v1.17.15"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Made terminal shortcuts take priority when the terminal is focused.",
+          "tag": "v1.17.15"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Better classify Z.ai context-window overflow errors so oversized requests surface the right failure mode.",
+          "tag": "v1.17.15"
+        },
+        {
+          "kind": "New",
+          "text": "Added session request hook.",
+          "sha": "4f976bcf1a40ea4c205b29f0e74addf4eb6d77c9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updated v2 session usage metrics.",
+          "sha": "910e37f6d81ab29f104635f71372f2dbd057a04c"
+        },
+        {
+          "kind": "New",
+          "text": "Adds support for admit-only synthetic messages.",
+          "sha": "3e57b43a4a59e2f91d13f5fc08a6db5d4e3fb164"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 39,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex retries rejected previous-model compaction with selected model.",
+          "sha": "172ab264bd61b8a2dc706fa5d5443b8130c74de7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses canonical indexed web access field.",
+          "sha": "07d631875e38ade29e290e3036daf2342984b65d"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.203"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a warning when your login is about to expire.",
+          "tag": "v2.1.203"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Bash failing with \"argument list too long\" in repos with many git worktrees.",
+          "tag": "v2.1.203"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed a redundant navigation hint from the claude agents footer.",
+          "tag": "v2.1.203"
+        },
+        {
+          "kind": "New",
+          "text": "Added a grey ⏸ badge to the footer when in manual permission mode, making the active mode always visible.",
+          "tag": "v2.1.203"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed opening or switching background agent sessions on macOS stalling for 15–20 seconds due to a false low-memory detection (regression in 2.1.196).",
+          "tag": "v2.1.203"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed background sessions becoming permanently unresponsive to attach, replies, and stop when the daemon's session token went stale.",
+          "tag": "v2.1.203"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fail tool calls from length-truncated assistant messages.",
+          "sha": "351efc828b6fc5250fa50d6b32b20b0f0cb22cb4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Decrement paste counter on paste marker delete and terminal clear.",
+          "sha": "8a2ce5a54024be2eb2b879288212141741afa65e"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 34,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed installer temp dirs leaking on macOS.",
+          "sha": "2eeca73e665a814c5b1430a3bfd8aacff0477fb3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed missing icons on non-terminal tabs during drag.",
+          "sha": "811fe501a77ffb82c1c1b3d9934ec4e416f853e0"
+        },
+        {
+          "kind": "New",
+          "text": "Added input region support for Wayland windows.",
+          "sha": "a29c0d41f4787d7cd268d4f8ad1a706af86042c7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed disabled Windows window controls.",
+          "sha": "7194f987a74317881768b4d3a5ce1cc93a3228bd"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 323,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added virtual scrolling to file preview modal code viewer.",
+          "sha": "c20abcbf01b7c2a38b97a217d4bd6d970bbd357d"
+        },
+        {
+          "kind": "New",
+          "text": "Drag sessions into split view with animated drop preview.",
+          "sha": "6a5726b808852dbdbd0465b05802899b5418034a"
+        }
+      ]
+    }
+  ]
+}

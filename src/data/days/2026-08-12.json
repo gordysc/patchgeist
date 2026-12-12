@@ -1,0 +1,230 @@
+{
+  "date": "2026-08-12",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed mobile command popover glass rendering.",
+          "sha": "18918d1c4d0933b565d1336a75cc5069547ff5e6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented changed files header overlap.",
+          "sha": "e321667b100a18d5306f845c655dce6f20525776"
+        },
+        {
+          "kind": "New",
+          "text": "Reset sidebar width on double click.",
+          "sha": "b73232bdd31e83914a8a943960c7dc4b6390b39b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed source control scan on relay environments.",
+          "sha": "da6253b3dd3a2fbf5040c236775b1c48fd757856"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 121,
+      "releases": [
+        "v1.18.17"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Made session compaction keep complete recent turns and produce clearer summaries for smaller models.",
+          "tag": "v1.18.17"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Added MERGE Gateway reasoning variants so those model options work correctly.",
+          "tag": "v1.18.17"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Capped automatic session retries and added jitter to reduce repeated retry storms.",
+          "tag": "v1.18.17"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Routed all Muse family models to the correct Meta system prompt.",
+          "tag": "v1.18.17"
+        },
+        {
+          "kind": "New",
+          "text": "Added plus button to session tab bar.",
+          "sha": "99166f7c1741377533761df3cee2d5126d148f84"
+        },
+        {
+          "kind": "New",
+          "text": "Added session tab context menu.",
+          "sha": "10ebf70a075d14c4bcae414e403a236917411db5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Generate session titles before model execution.",
+          "sha": "930b0751b191ae0d8676e18b1cdd0d2729995aef"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 44,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex adds bounded plugin measurement analytics.",
+          "sha": "d6eefb26a6d3f610372a4ea4b8a59a2e382c731f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex resolves skill package aliases in skills.read.",
+          "sha": "130c7c93a992a48a5965c320ab16ffb568aca1f0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Read model ETags from WebSocket metadata events.",
+          "sha": "8bb8d602345c5d362a75a5c7c4b15ba05e55965a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex avoids allocations when sanitizing terminal interface user text.",
+          "sha": "91d6f48992ad8db636b3ca52a3a36c2fb6d75537"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex enforces non-interactive approval policy for Codex delegates.",
+          "sha": "95aada11c4150e4ba28d6279c50f0995c1d93e5a"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.229"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added server-supplied Claude Code hook support for self-hosted runner sessions, matching managed-environment behavior.",
+          "tag": "v2.1.229"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed long responses partly disappearing while streaming and being printed twice in the terminal.",
+          "tag": "v2.1.229"
+        },
+        {
+          "kind": "Improved",
+          "text": "Documented claude remote-control --continue for resuming the most recent Remote Control session.",
+          "tag": "v2.1.229"
+        },
+        {
+          "kind": "New",
+          "text": "Added plugin marketplace command sources: a local command prints the plugin directory.",
+          "tag": "v2.1.229"
+        },
+        {
+          "kind": "New",
+          "text": "Added SSE keepalive pings to gateway streaming responses during long thinking pauses.",
+          "tag": "v2.1.229"
+        },
+        {
+          "kind": "Improved",
+          "text": "ListAgents now marks disconnected Remote Control sessions as offline and labels your cloud sessions as cloud.",
+          "tag": "v2.1.229"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 40,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added checks before applying changes to sessions.",
+          "sha": "0815e458901d2696d9c6ab07ecfe76fbe5671191"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 17,
+      "releases": [
+        "v1.15.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Copilot Chat now has separate authentication from edit predictions, so existing users must sign in again.",
+          "tag": "v1.15.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for dragging files from the Project Panel to external macOS apps.",
+          "tag": "v1.15.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Markdown previews scrolling vertically during horizontal scroll gestures.",
+          "tag": "v1.15.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agent: Fixed the first line of terminal output sometimes being hidden in the Agent Panel.",
+          "tag": "v1.15.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for self-hosted Sweep Next Edit models in OpenAI-compatible edit predictions.",
+          "tag": "v1.15.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed misaligned Agent sidebar headers on Linux.",
+          "tag": "v1.15.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed images not rendering over remote.",
+          "sha": "897ba9adf21fd947c891d0ebc07b928b316d05d0"
+        },
+        {
+          "kind": "New",
+          "text": "Added binary data support to Svg element.",
+          "sha": "ff9f114cd39692450ef7646db1198f54417531b8"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 320,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Made Control UI feel native on mobile.",
+          "sha": "bfe1f33ea0ec3ccc5bb8738eb1dfc2b6f8dc0524"
+        },
+        {
+          "kind": "New",
+          "text": "Added one-paste node onboarding.",
+          "sha": "ade3456dd48f638cd5c8c50ecc0a3da3fe76d2ec"
+        },
+        {
+          "kind": "New",
+          "text": "Auto-request notification permission on first chat send.",
+          "sha": "87ecc4085d4323c168986a469336b2c42a434463"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Archived chat composer returns after session navigation.",
+          "sha": "c631b1a45edb4a56ab06d27623ba3b60e2086958"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "date": "2026-10-03",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 62,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "DOM changes no longer restyle the whole page.",
+          "sha": "39efcd855833a1486ff7662e2efcedeeee6be0cc"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Symlinked settings files stay linked when saved.",
+          "sha": "00eb8f6183ba4b36a429db08767031ad8ca9d81d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Workspace card docks beside chat when the window is narrow.",
+          "sha": "429c625a8515f9c2e4af28c488fbf32ce7789645"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Restored Linux x64 musl PTY lock entry.",
+          "sha": "63b7de9434447dd34f799e506848b82f5241d60b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps transcript rows stable when history is prepended.",
+          "sha": "40679546d4db07ba9dfb17160051c9a3109c438f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Run the curl installer with Git Bash on Windows.",
+          "sha": "e8c75c2de0239d5ab04119739a37bb0e063214c5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps the first PTY output after spawn.",
+          "sha": "334f7a3510dc6a77b75b17c21a06030a3ba3d3db"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 28,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Decode Windows Terminal's mapped Shift+Enter sequence.",
+          "sha": "447eac3b81183b32c1a09f5fba9617abfacbebe3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex keeps code Mode tool discovery guidance stable across catalog changes.",
+          "sha": "58ca099b03029bcffd1c56b33d31bf4913c61cc1"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.289"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added agent.spawn for teammates, one agent id across plugin hook events, and idle and waiting states in $.agent.list().",
+          "tag": "v2.1.289"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Read deny rules not applying to files @-mentioned, changed, or selected in the IDE through a symlink.",
+          "tag": "v2.1.289"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved how quickly large files open in a plugin code pane by laying the highlighted view out once at its final width.",
+          "tag": "v2.1.289"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed installed mods not loading in the first session after an upgrade.",
+          "tag": "v2.1.289"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a deny or ask rule on a nested part of a compound shell command not holding over a user-installed mod's approval on managed machines.",
+          "tag": "v2.1.289"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed supervised and background sessions ending when a plugin's on-screen handler threw asynchronously.",
+          "tag": "v2.1.289"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.2.16"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed the agent stalling when a background command it was waiting on crashed or was killed by the system.",
+          "tag": "1.2.16"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed how the agent generates images: it now hands image requests to a built-in image-generator subagent.",
+          "tag": "1.2.16"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the / menu listing built-in skills that the current agent does not enable.",
+          "tag": "1.2.16"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed headless -p runs sometimes exiting before the agent could respond to a background command that finished after its first turn.",
+          "tag": "1.2.16"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 8,
+      "releases": [
+        "v1.0.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Project overrides for MCP servers — .pi/mcp.json and /mcp can enable, disable, or change the exposure of a user-level server for one project.",
+          "tag": "v1.0.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a trailing comma in --models adding an extra model to the model cycle.",
+          "tag": "v1.0.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pi update on global npm installations now recommends migrating to the managed installation from the pi.dev installer.",
+          "tag": "v1.0.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added a copy key (app.message.copy, default ctrl+x) to OAuth sign-in screens in /login, /mcp, and /mcp login.",
+          "tag": "v1.0.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added Cloudflare's Clef and Clef Flash classifier models to cloudflare-workers-ai, usable from codemode scripts and extensions.",
+          "tag": "v1.0.1"
+        },
+        {
+          "kind": "New",
+          "text": "Nix flake — nix run github:earendil-works/pi/stable runs the latest release, and nix profile add github:earendil-works/pi/stable installs it.",
+          "tag": "v1.0.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now saves provider session identities.",
+          "sha": "70eceaade630d348aa42ca3e4ff3b785dad80754"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added command to create tags at HEAD.",
+          "sha": "5eed2397a863423c50bebee8f001dad33c3e15f2"
+        },
+        {
+          "kind": "New",
+          "text": "Added Show Source to preview tab menu.",
+          "sha": "80ee0a356330e0e42c1ec38b72161d6214ef82bf"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved custom bedrock model support.",
+          "sha": "7ea5428f0c1dcca54722d90c9af1f3df584bfd3e"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 571,
+      "releases": [
+        "v2026.9.8"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Windows sessions — Restored cron setup and session admission across case-insensitive environment proxies.",
+          "tag": "v2026.9.8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reliable agent turns — Prevented stuck Anthropic background-command turns so later messages continue normally.",
+          "tag": "v2026.9.8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Gateway availability — Prevented duplicate container Gateways, restore managed-proxy TLS health probes, and avoid Windows compile-cache startup hangs.",
+          "tag": "v2026.9.8"
+        },
+        {
+          "kind": "Improved",
+          "text": "No intentional capability changes.",
+          "tag": "v2026.9.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Agent replies — Finish Anthropic turns after background Bash completion so later messages are not silently skipped.",
+          "tag": "v2026.9.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Sandbox and Telegram — Restored skill refreshes on read-only installs and recheck queued preview writer authority before Telegram edits.",
+          "tag": "v2026.9.8"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed an App's tool calls while its view stays open.",
+          "sha": "695fdbfc5e9cc374d725d0201d0b4f6edcbeee05"
+        },
+        {
+          "kind": "Improved",
+          "text": "Uplift notification quiet hours settings design.",
+          "sha": "5164f03f8432a443e7b9fbfd44037d685f79a55e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Unblock store screenshots after Settings redesign.",
+          "sha": "67ab6f3104fd5d5016c6fc8f6e1ff3edcb5e078f"
+        },
+        {
+          "kind": "New",
+          "text": "Selected, batch-edit, and drag sessions in the native sidebar.",
+          "sha": "be8190f2f8c4f63eb2a3831a32dfd3e127573fe7"
+        },
+        {
+          "kind": "New",
+          "text": "Showed a web-style identity footer in the native sidebar.",
+          "sha": "9b16ed050a699cf51e4d85e600ffaeb265ee1a0d"
+        }
+      ]
+    }
+  ]
+}

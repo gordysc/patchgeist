@@ -1,0 +1,200 @@
+{
+  "date": "2026-01-25",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 45,
+      "releases": [
+        "v1.1.36",
+        "v1.1.35"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enabled thinking for Google Vertex Anthropic models.",
+          "tag": "v1.1.36"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented crash when theme search returns no results.",
+          "tag": "v1.1.36"
+        },
+        {
+          "kind": "Improved",
+          "text": "Scroll to comment on click in app.",
+          "tag": "v1.1.36"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed GPT-5.1-Codex model in Codex auth plugin.",
+          "tag": "v1.1.35"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed models snapshot loading to prevent caching issues.",
+          "tag": "v1.1.35"
+        },
+        {
+          "kind": "Improved",
+          "text": "Synced changes from upstream.",
+          "tag": "v1.1.35"
+        },
+        {
+          "kind": "New",
+          "text": "Added model information as part of task metadata.",
+          "tag": "v1.1.35"
+        },
+        {
+          "kind": "Improved",
+          "text": "Tell the model what model it is in the environment section of the prompt.",
+          "tag": "v1.1.35"
+        },
+        {
+          "kind": "Improved",
+          "text": "Retried web fetch with simple user agent on 403 errors.",
+          "tag": "v1.1.35"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Mobile horizontal scrolling due to session stat btn.",
+          "sha": "a900c8924539955f0f965c1305540ab4765b1305"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Added & fix the download button.",
+          "sha": "e491f5cc16ae536fa2ab87ec38d9201ae25012b3"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Codex now uses collaboration mode masks without mutating base settings.",
+          "sha": "58450ba2a1d7c0d2d5405ae5f1f99fcf09e1cfe4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Ask for cwd choice when resuming session from different cwd.",
+          "sha": "18acec09dfc45964cd567ccb011b785202273caf"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 80,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pi makes session selector keybindings configurable.",
+          "sha": "225fcb3830f896a2d8be820969b008bc8662b420"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi restores the correct editor after /reload.",
+          "sha": "27b27d94412b33e527c3c6777fd60a2c36f7afc3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rename session from /resume session list.",
+          "sha": "b5873507c1906b99aff3cb8a71c7e1fea53417ba"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds pi config terminal interface to manage resources.",
+          "sha": "150128fd2cdd789a6c118bf918604928be0868ae"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds /model instruction to no models warning.",
+          "sha": "0423c2c2d53ba933162e9e0c3cc271e58454bf4c"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 7,
+      "releases": [
+        "v0.220.6"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Anthropic models not appearing in the Copilot Chat model picker.",
+          "tag": "v0.220.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed terminal freeze when child process is killed by signal.",
+          "sha": "b584192a4ccc2f8fde8533f181669200c229ef4f"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 144,
+      "releases": [
+        "v2026.1.24"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Web UI — Showed Stop button during active runs, swap back to New session when idle.",
+          "tag": "v2026.1.24"
+        },
+        {
+          "kind": "Improved",
+          "text": "Telegram — DM topics as separate sessions + outbound link preview toggle.",
+          "tag": "v2026.1.24"
+        },
+        {
+          "kind": "Improved",
+          "text": "Channels — LINE plugin (Messaging API) with rich replies + quick replies.",
+          "tag": "v2026.1.24"
+        },
+        {
+          "kind": "Improved",
+          "text": "Exec approvals — Approve in-chat via /approve across all channels (including plugins).",
+          "tag": "v2026.1.24"
+        },
+        {
+          "kind": "Improved",
+          "text": "Edge fallback (keyless) + /tts auto modes.",
+          "tag": "v2026.1.24"
+        },
+        {
+          "kind": "New",
+          "text": "Added auto mode enum (off/always/inbound/tagged) with per-session /tts override.",
+          "tag": "v2026.1.24"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Enabled scrolling in settings page on Windows.",
+          "sha": "67db63ba05c81638001d9cc06594b3601f746e63"
+        },
+        {
+          "kind": "New",
+          "text": "You can stop a chat response with a button.",
+          "sha": "6a7a1d708525b8f734ee6925d3fc68d988d19c87"
+        },
+        {
+          "kind": "New",
+          "text": "Added text overflow ellipsis to config section titles.",
+          "sha": "003fff067aa80590ce532fb6ec719ff37e2ae02f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Gate auto audio on inbound voice notes.",
+          "sha": "d4f60bf16ad6e4732fe5fb6fcd53c7378b013057"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fall back to text when voice messages forbidden.",
+          "sha": "9bd5def32c730c0b7724ab30ac87d04d368fe7b3"
+        }
+      ]
+    }
+  ]
+}

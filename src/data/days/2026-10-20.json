@@ -1,0 +1,240 @@
+{
+  "date": "2026-10-20",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 439,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Android no longer freezes when you go back from a running thread.",
+          "sha": "5a86fe433f895149f7330f3daea63afec3a5e93c"
+        },
+        {
+          "kind": "New",
+          "text": "Added a project to another machine from Run on.env files included.",
+          "sha": "effb4337e58b1db215e8293f48bc110e6b2176a4"
+        },
+        {
+          "kind": "New",
+          "text": "A host that drops because it froze now says why.",
+          "sha": "d7bc3a2f49f0f8dd9d5441f2ee4f0377367bcd91"
+        },
+        {
+          "kind": "Improved",
+          "text": "Long composer code blocks no longer re-highlight on every keystroke.",
+          "sha": "09792213363d173480546cb012a9738ce9ef2b70"
+        },
+        {
+          "kind": "New",
+          "text": "Set up EAS Simulator hosts in Settings.",
+          "sha": "d18352e378c530dc41f3dfa2ffc3f2b263e38914"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 130,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added free model picker under new designs.",
+          "sha": "19b12707cf8dda9b419566eab8d05f6ce03a41e3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Aligned macOS traffic lights with the vertical tabs header.",
+          "sha": "15be9f1939eed0bea7d3d05ea55eb78a315112a5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Tighten the session view's typographic rhythm.",
+          "sha": "18a256b9cbe2747ab5e4f46af9a20d38fb57521f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Uses base color for typed search text in list dialogs.",
+          "sha": "2b3fc3145118107d1f27372eb273c15973bab4a4"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 50,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles terminal interface permission selection and session state handling correctly.",
+          "sha": "7389eebf45df47895b386334bc1c5b9809eb9605"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled app routing for remote curated Agent Plugins.",
+          "sha": "c465563aa9626d99420062135b187d299f904f81"
+        },
+        {
+          "kind": "Improved",
+          "text": "Recheck account login ownership for enterprise MCP.",
+          "sha": "2623f206bd40e0a9a9b16a49b4da415585c0e45f"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds lifecycle hooks for inter-agent messages.",
+          "sha": "66d0de9983e82b266e89ee29523324c9d08a5472"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.305"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added sandbox.allowNestedUserNamespaces so sandboxed commands on Linux can create user namespaces (Chromium, rootless podman).",
+          "tag": "v2.1.305"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Claude naming the wrong model for a subagent's work after the subagent switched to a fallback model.",
+          "tag": "v2.1.305"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved a mod's Image to draw its picture in iTerm2 3.5 and later with fullscreen rendering, where it showed only its alt text.",
+          "tag": "v2.1.305"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Remote Control leaving empty \"(session)\" entries in /resume after switching conversations with /resume.",
+          "tag": "v2.1.305"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed cloud sessions and teammates not telling Claude when a compaction had to leave the oldest messages out of its summary to fit.",
+          "tag": "v2.1.305"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Workflow resume re-running already-completed pipeline() and parallel() agents instead of serving them from the run's journal.",
+          "tag": "v2.1.305"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.4.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed the CLI offering options that need the terminal sandbox on systems where it can't run.",
+          "tag": "1.4.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved timer labels in /tasks and the active task list to show durations in days, hours, minutes, and seconds.",
+          "tag": "1.4.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed subagents and custom agents in Auto mode asking you to approve every command that would leave the terminal sandbox.",
+          "tag": "1.4.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a PostToolUse hook that fails to run.",
+          "tag": "1.4.3"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi keeps clipboard helpers out of pi's process group so Ctrl+Z does not stop them.",
+          "sha": "f8ab362cca0f782b033d29df87bc9d9c76754002"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Accept mcp.json files with a UTF-8 BOM.",
+          "sha": "bdd9f0399d785189eb1920255e0a5a393bb389e3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Apps can now access @earendil-works/pi-ai/models in the extension loader.",
+          "sha": "22dc6c26f3c530e11b8cc40443ecdce2b3c84116"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 15,
+      "releases": [
+        "v1.24.4"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed OpenCode models failing to load with a missing field npm error.",
+          "tag": "v1.24.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved model and configuration option search.",
+          "sha": "065d7ae59791fbdafbb08c7650da091f6d1f9fd4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed OpenCode model discovery when npm is omitted.",
+          "sha": "294169aeedbbe6aaa50fa3d00b5e865ed2aa9aa0"
+        },
+        {
+          "kind": "New",
+          "text": "Added display corner radii and an on back gesture.",
+          "sha": "c4a82ab1ab958aa43b0c0b15c0bad4fb77a7ca7f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Render Git-quoted and relative patch paths.",
+          "sha": "3c11d49cbf1ff0b1357c6a1f3df1dbb87b238d5e"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 697,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Restored the package when held files block an in-place update.",
+          "sha": "d1b9f9033ce488cd82411ee204431ed113a599cd"
+        },
+        {
+          "kind": "New",
+          "text": "Created Claws in the agent main chat.",
+          "sha": "c9a7947148bbf0c65c663d7a755809f0d276c7db"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reduced repeated text work during chat streaming.",
+          "sha": "7424defc36b4ea6f9cd072d6d0554cd081a4fdba"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Refresh notification settings after Web Push updates.",
+          "sha": "f6ed66162970275d8f1e74ea8e2c47ec9884cf77"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Opened and share chat file attachments.",
+          "sha": "2007b0accbcd443647ae6e9d29e7f2b3ef868d3d"
+        }
+      ]
+    }
+  ]
+}

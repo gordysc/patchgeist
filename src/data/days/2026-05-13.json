@@ -1,0 +1,200 @@
+{
+  "date": "2026-05-13",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Skipped healthy env reconnects after browser resume.",
+          "sha": "90eea047a967ea2edae543e966627ec0a394ef81"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 141,
+      "releases": [
+        "v1.14.49"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added the v2 model and provider listing API.",
+          "tag": "v1.14.49"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored model suggestions for unloaded providers and missing models.",
+          "tag": "v1.14.49"
+        },
+        {
+          "kind": "Improved",
+          "text": "Create a global opencode.jsonc automatically when no config exists.",
+          "tag": "v1.14.49"
+        },
+        {
+          "kind": "New",
+          "text": "Added pinned recent sessions, quick slots, and recent-session cycling.",
+          "tag": "v1.14.49"
+        },
+        {
+          "kind": "New",
+          "text": "Added DigitalOcean OAuth and Inference Router support.",
+          "tag": "v1.14.49"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented duplicate submits from creating empty phantom sessions.",
+          "tag": "v1.14.49"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Drop redundant InstanceRef/WorkspaceRef in session prompt handler.",
+          "sha": "456495289ecc0094151c79adece60adb90c4894e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Uses typed message reads in tools.",
+          "sha": "b0dc8e4638fef6c96665d68d2268a14443e7f05b"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 83,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Removed the /collab command again.",
+          "sha": "efdcbba053f4971132d944b918d3d81c8b786201"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can now access multi-agent v2 as model-only tools.",
+          "sha": "fc26af377fc64cc42ff0709a9fcebefb4f5b6b80"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.141"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added terminalSequence field to hook JSON output so hooks can emit desktop notifications, window titles, and bells without a controlling terminal.",
+          "tag": "v2.1.141"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /model in one session silently changing the autocompact threshold in other concurrent sessions.",
+          "tag": "v2.1.141"
+        },
+        {
+          "kind": "Improved",
+          "text": "Restored the \"view diff in your IDE\" option on file-edit permission prompts when an IDE is connected.",
+          "tag": "v2.1.141"
+        },
+        {
+          "kind": "Improved",
+          "text": "/feedback can now include recent sessions (last 24 hours or 7 days) for issues spanning more than the current session.",
+          "tag": "v2.1.141"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed pressing Enter while a permission/dialog prompt is open also submitting text in the input box.",
+          "tag": "v2.1.141"
+        },
+        {
+          "kind": "Improved",
+          "text": "Background agents launched via /bg or ←← now preserve the current permission mode instead of reverting to default.",
+          "tag": "v2.1.141"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Updated bun version to minimum required version for Windows ARM.",
+          "sha": "c786efda9dfa76225e2a1bd17f62d504f5fccf88"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds windows arm64 binary support.",
+          "sha": "a5cbd8e1aa4b4b31c892d558c0fa3dbf05548e50"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 26,
+      "releases": [
+        "v1.2.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The deprecated Vercel provider was removed, and the Ruby language server is now disabled by default.",
+          "tag": "v1.2.3"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Improved reliability when the LLM edits a file.",
+          "tag": "v1.2.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed \"Diagnostics\" in Editor Controls re-enabling itself after being manually disabled.",
+          "tag": "v1.2.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Terminal: Improved 256 color ANSI rendering.",
+          "tag": "v1.2.3"
+        },
+        {
+          "kind": "New",
+          "text": "Added an affordance to jump to the project file from the commit view.",
+          "tag": "v1.2.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Agent Panel terminal New Thread panic.",
+          "sha": "7ef2aff7c8774ce30e525cbb955e73008c0fbbee"
+        },
+        {
+          "kind": "New",
+          "text": "Added settings UI panel with debug tools during development.",
+          "sha": "ef341146d206fd9ec08c4bbf990acead37f36ed5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed macOS find query seeding.",
+          "sha": "3a8d012d1a846272c2ba019176352bbd1befa6cf"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 557,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Preserved user home for app-server launches.",
+          "sha": "74860e93fd6e1369b726abce7799510a9d8c8b74"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Order live chat items by timestamp.",
+          "sha": "b7d3b74f1c16ff22cfa0f7f1ed4ce12f8521c053"
+        }
+      ]
+    }
+  ]
+}

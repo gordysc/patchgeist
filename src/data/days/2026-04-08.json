@@ -1,0 +1,273 @@
+{
+  "date": "2026-04-08",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 12,
+      "releases": [
+        "v1.4.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added OTLP observability export support.",
+          "tag": "v1.4.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed failed web fetches leaving stale timeouts behind.",
+          "tag": "v1.4.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved opencode login transport error messages.",
+          "tag": "v1.4.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added a keybinding option for \"Switch model variant\".",
+          "tag": "v1.4.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Kept model variants scoped to the selected model.",
+          "tag": "v1.4.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The web app skips setting a URL password when it shares an origin with the server.",
+          "sha": "51535d8ef3df797761fe39cde1e3340d4dd77eb7"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 46,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Codex now uses model metadata for Fast Mode status.",
+          "sha": "80ebc80be5dbe61b300279c0123918275fc145a5"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds project-local codex bug triage skill.",
+          "sha": "3fe0e022be909a27126dd722769a5f697bb14d59"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex refreshes network proxy settings when sandbox mode changes.",
+          "sha": "3c1adbabcd0921f848f8c6122e6229689173d063"
+        },
+        {
+          "kind": "New",
+          "text": "Single app-server bootstrap in terminal interface.",
+          "sha": "2bbab7d8f9d12a4c399bcd616fb047da81c87eb5"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.97",
+        "v2.1.96"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added syntax highlighting for Cedar policy files (.cedar, .cedarpolicy).",
+          "tag": "v2.1.97"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed file-edit diffs disappearing on --resume when the edited file was larger than 10KB.",
+          "tag": "v2.1.97"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved session transcript size by skipping empty hook entries and capping stored pre-edit file copies.",
+          "tag": "v2.1.97"
+        },
+        {
+          "kind": "New",
+          "text": "Added ● N running indicator in /agents next to agent types with live subagent instances.",
+          "tag": "v2.1.97"
+        },
+        {
+          "kind": "New",
+          "text": "Added refreshInterval status line setting to re-run the status line command every N seconds.",
+          "tag": "v2.1.97"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed messages typed while Claude is working not being persisted to the transcript.",
+          "tag": "v2.1.97"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Bedrock requests failing with a missing authorization header when using bearer tokens or skipping built-in authentication.",
+          "tag": "v2.1.96"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 11,
+      "releases": [
+        "v0.66.1",
+        "v0.66.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Changed the Earendil announcement from an automatic startup notice to the hidden /dementedelves slash command.",
+          "tag": "v0.66.1"
+        },
+        {
+          "kind": "New",
+          "text": "Earendil startup announcement with bundled inline image rendering and a linked blog post for April 8 and 9, 2026.",
+          "tag": "v0.66.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed auto-retry to treat stream failures like request ended without sending any chunks as transient errors.",
+          "tag": "v0.66.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed bare readline import to use node:readline prefix for Deno compatibility.",
+          "tag": "v0.66.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added a startup announcement about Earendil.",
+          "sha": "6d2d03dcc9a39e60c37b85876122247df6d67b4c"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 51,
+      "releases": [
+        "v0.231.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The legacy Text Threads feature was removed.",
+          "tag": "v0.231.1"
+        },
+        {
+          "kind": "New",
+          "text": "Changed to prefer the currently used agent per-project when creating a new thread.",
+          "tag": "v0.231.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed an issue where Gemini models would not work when using specific MCP servers.",
+          "tag": "v0.231.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "GPUI: Fixed a bug where the scrollbar would disappear when using a bottom aligned list.",
+          "tag": "v0.231.1"
+        },
+        {
+          "kind": "New",
+          "text": "Marked .json.dist as a json file.",
+          "tag": "v0.231.1"
+        },
+        {
+          "kind": "New",
+          "text": "Marked .jshintrc as a jsonc file.",
+          "tag": "v0.231.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panel prompt footer layout in full screen.",
+          "sha": "a5aea734744922416c7a1f21bc2301c7d39b7898"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented content from overlapping with buttons in message editor.",
+          "sha": "c372f246a0790da012dddbe3935ee2758a3a9c3b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Gracefully handle when linked worktree.git path is outside worktree root.",
+          "sha": "fb949ae831730b8562495d227d4ce972d17356d4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed repeated prompts in opencode acp.",
+          "sha": "08e43aed1f6383609910af44d17d149487bbcb5f"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 371,
+      "releases": [
+        "v2026.4.8",
+        "v2026.4.7"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Bundled plugins — Aligned packaged plugin compatibility metadata with the release version so bundled channels and providers load on OpenClaw 2026.4.8.",
+          "tag": "v2026.4.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Slack — Honored ambient HTTP(S) proxy settings for Socket Mode WebSocket connections.",
+          "tag": "v2026.4.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Network/fetch guard — Skip target DNS pinning when trusted env-proxy mode is active so proxy-only sandboxes can let the trusted proxy resolve outbound hosts.",
+          "tag": "v2026.4.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Slack/actions — Pass the already resolved read token into downloadFile so SecretRef-backed bot tokens no longer fail after a raw config re-read.",
+          "tag": "v2026.4.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Nodes/exec approvals — Kept Windows cmd.exe /c wrapper runs approval-gated even when env carriers.",
+          "tag": "v2026.4.7"
+        },
+        {
+          "kind": "New",
+          "text": "Added pluggable compaction provider registry so plugins can replace the built-in summarization pipeline.",
+          "tag": "v2026.4.7"
+        },
+        {
+          "kind": "New",
+          "text": "Gateway/sessions — Added persisted compaction checkpoints plus Sessions UI branch/restore actions so operators can inspect and recover pre-compaction session state.",
+          "tag": "v2026.4.7"
+        },
+        {
+          "kind": "New",
+          "text": "Providers/Google — Added Gemma 4 model support and keep Google fallback resolution on the requested provider path so native Google Gemma routes work again.",
+          "tag": "v2026.4.7"
+        },
+        {
+          "kind": "New",
+          "text": "Plugins/webhooks — Added a bundled webhook ingress plugin so external automation can create and drive bound TaskFlows through per-route shared-secret endpoints.",
+          "tag": "v2026.4.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Providers/Anthropic — Restored Claude CLI as the preferred local Anthropic path in onboarding, model-auth guidance, doctor flows, and Docker Claude CLI live lanes again.",
+          "tag": "v2026.4.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Blocked browser navigation is now reported even when the block arrives late.",
+          "sha": "f2c0482d3cd89a776bb7912adf4ad1c4163e1543"
+        }
+      ]
+    }
+  ]
+}

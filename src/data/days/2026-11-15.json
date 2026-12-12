@@ -1,0 +1,162 @@
+{
+  "date": "2026-11-15",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 25,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Text editors can provide an accessible description to screen readers.",
+          "sha": "270222a2f34c2eaf372dbf077e7c1f426430e430"
+        },
+        {
+          "kind": "Improved",
+          "text": "Large tab strips build only the tabs near the visible area, keeping keyboard actions responsive.",
+          "sha": "80022c59736b9ef48c2b6954ba29bafbc78ae428"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 355,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Theme CSS can hold 50,000 characters.",
+          "sha": "e82050b8b97c44ea8509712f699efcc79e526f38"
+        },
+        {
+          "kind": "Improved",
+          "text": "Opening a pull request no longer reads it twice.",
+          "sha": "3883ed544c3ae044ad5c002fbd1e4308b0f3ec2d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Usage chart and share-bar figures reach screen readers.",
+          "sha": "16854a766c3733f4d1abc25316dda04e4d699314"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Background text generation no longer inherits Grok always-approve.",
+          "sha": "d6795eac3c662caf713ac6e024b7dd5eb642d8ab"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Diagonal thread-row swipes open on Android instead of scrolling the list.",
+          "sha": "f5dd9c1ce7f4359542cad2059eab98b9b6aeee2f"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Keeps Claude Agent models from falling back to 200k context.",
+          "sha": "6c5ef96af4928524e1daa24d4a2c0d9c279cdefb"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enabled automatic titles for Cloud conversations.",
+          "sha": "b016cd18472588606c04af565528c4cd6746a41f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles status detail truncation for wide Unicode characters correctly.",
+          "sha": "03cb329415f3abd4216181443405ef32d5da8143"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex restores the terminal's original alternate-scroll mode.",
+          "sha": "a394ff9cf66e9c17258077e8f8295178ca0c2025"
+        },
+        {
+          "kind": "Improved",
+          "text": "Clarify window ID discovery in history tool guidance.",
+          "sha": "ee344ca9458351a6ea102795fa73110ad3ede5dc"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 35,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pick a new session's folder from recent folders.",
+          "sha": "463e17f8dc08a76a1e24e55db37f88de81b4b118"
+        },
+        {
+          "kind": "New",
+          "text": "Admission with a typed value, route admission, host-data delete by plugin (slice 14, second part).",
+          "sha": "8270d9af6e75d20ecb517d2b8a9ad793fabd7284"
+        },
+        {
+          "kind": "New",
+          "text": "Footer model and thinking links open the command menu pages.",
+          "sha": "c1f6797ca704abf09bc0461a188baf09f348ce7e"
+        },
+        {
+          "kind": "New",
+          "text": "Ordered file pills in the composer, files marked in place for the model.",
+          "sha": "c3cc91632d0a1950fb122605b190233f2aa0006e"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed wrong cfg guard for fast path for macOS only.",
+          "sha": "24d37721115bd410b8f73998f8da5c4598b64a03"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed antialiased outline compositing on Windows.",
+          "sha": "e2f00a41ac6789f0ae52b229567ad5715266e400"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 330,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Catalog shows image files in a Template as garbled text.",
+          "sha": "47c5db59fd62eced568fc91c63ca47f9bb7af9f4"
+        },
+        {
+          "kind": "New",
+          "text": "Attribute session actor authority payload bytes.",
+          "sha": "f541dccb79653f9e1a442c1047b672796f13816d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Preserved oversized heap profiles as files.",
+          "sha": "d9a5437510f00b6da867a2aab983f481d103b021"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prediction settings incorrectly promise no model fallback.",
+          "sha": "be997e199fa15640d4c7c0f2f8a1a9e19451941c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Used chat wording across app interfaces.",
+          "sha": "b03fd2fed06290144fd405b5c1aaf1fd1da161dc"
+        }
+      ]
+    }
+  ]
+}

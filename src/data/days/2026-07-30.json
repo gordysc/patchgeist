@@ -1,0 +1,154 @@
+{
+  "date": "2026-07-30",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 46,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added project file picker (⌘P) and project content search (⇧⌘F).",
+          "sha": "abc409c2d4a072c2de46c9015f5cffff00dcc46b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Checked for mobile app updates on launch.",
+          "sha": "6154b46cb86b038f1b54c32690a794ac639520ca"
+        },
+        {
+          "kind": "New",
+          "text": "Pasting a huge screenshot now compresses it instead of erroring.",
+          "sha": "cbe8052020aa0c02c63fbe090e7f1f25603622d1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Settle button now works on hover, not just right-click.",
+          "sha": "2d9066e089c241c3befd7a4632efe493fabd70d9"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 52,
+      "releases": [
+        "v1.18.10"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Hid the model variant selector until model data finishes loading.",
+          "tag": "v1.18.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Discover available Modal models automatically.",
+          "tag": "v1.18.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Always show the new session button.",
+          "tag": "v1.18.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented adding the same attachment more than once.",
+          "tag": "v1.18.10"
+        },
+        {
+          "kind": "New",
+          "text": "Added ui.tabs API for session tab control.",
+          "sha": "78c139b8b5700904793b75f5bcb02e431e76126b"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 43,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Apps can now access connector candidates in external agent detection.",
+          "sha": "e6cfd40c3f444aadd6017c9eeab01db70f48961a"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports enterprise automation account plans.",
+          "sha": "3016671bb077c43448b8fa88f3edfa9772e17058"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves executor paths in read command actions.",
+          "sha": "a01a2d91461a57809e944de7758477b92617ab01"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses permission profiles throughout sandbox execution.",
+          "sha": "0dcad0c97217df0ef9511ff1efec9e82720a0fa9"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 30,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Aligned grapheme widths with terminal cells.",
+          "sha": "dfe47d3fbd8bf27841becaf8ec042dc0e73804a6"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Restored file drags when re-entering the source window on macOS.",
+          "sha": "a8491e63b54bf1881e10fe78bb3e7b1f8a5a2cac"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed path:line navigation when target file is already open.",
+          "sha": "9dc8880b2b96ae729539f9f6b971d0255a2f3b15"
+        },
+        {
+          "kind": "Improved",
+          "text": "Wait for session restore before handling CLI open requests.",
+          "sha": "08994c411cb1121a6779e194dfefba11d81d7f22"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed incomplete bracket matches during error recovery.",
+          "sha": "200fb85c902b823ccc8bec3ae87fda3059424e27"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 286,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added adaptive app navigation sidebar.",
+          "sha": "47f8c1d6b0faea7eb8dd62776052e9de3e7b19f0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Renamed model- and user-facing scheduler strings to automations.",
+          "sha": "6f9da38401de104cc81f6057ce5dce711f218b9d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept reply text in session transcript when media is attached.",
+          "sha": "3ffd3864ea23a899a637da691b0e5214d178d768"
+        },
+        {
+          "kind": "New",
+          "text": "Added OpenClaw automations alias and reword cron display prose.",
+          "sha": "b82a59a7987bdb71ebb13960171cc4f177e62082"
+        }
+      ]
+    }
+  ]
+}

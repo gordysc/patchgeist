@@ -1,0 +1,286 @@
+{
+  "date": "2026-07-14",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Prepare Android beta branding and review diff UI.",
+          "sha": "3513fa04fbf12c1d4fa2b8d07cfc7f0905714d31"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 74,
+      "releases": [
+        "v1.18.1",
+        "v1.18.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed spacing between model provider sections in Settings.",
+          "tag": "v1.18.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added a setting to switch between the new and old Desktop layouts during the transition period.",
+          "tag": "v1.18.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed file views using the wrong background in the v2 layout.",
+          "tag": "v1.18.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Completed the Desktop v2 migration, including upgrade handling for the new layout and first-launch onboarding.",
+          "tag": "v1.18.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a project picker positioning crash.",
+          "tag": "v1.18.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented terminal mount from stealing focus.",
+          "sha": "a1ed99278a68d0d54b7fb40985fceece8b51c0a2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Added session correlation header.",
+          "sha": "aa8fc4234da087fbbbc29d26f06e35f795298ec3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hid drawer close button on Windows.",
+          "sha": "571e7b852f82415faf65466e1536357a048bdf5a"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 42,
+      "releases": [
+        "rust-v0.144.4"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The notes for rust-v0.144.4 list no user-facing changes.",
+          "tag": "rust-v0.144.4"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports model catalog templates for Guardian policy prompts.",
+          "sha": "68c6e5df2be11b87ed7ca448a692e21fc7a18e04"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles terminal interface status visibility around streamed output correctly.",
+          "sha": "fca8c00f11bdbfaabed6bae2cb3765fcbd106fe8"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports amazon Bedrock login in the app server.",
+          "sha": "518085387ba8f53c83adb1b0ec7a27dfefbe8352"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reuse MCP tool catalogs across sessions.",
+          "sha": "42c5d3c80d4295d26706b929f6fe968963e81c04"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves plugin install failure subtypes during imports.",
+          "sha": "3fae30dd852c64bd0d8a5523cdd4d7147da99103"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.210",
+        "v2.1.209",
+        "v2.1.208"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a live elapsed-time counter to the collapsed tool summary line so long-running tool calls visibly tick instead of looking stuck.",
+          "tag": "v2.1.210"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed paste markers leaking into external editors opened from Claude Code.",
+          "tag": "v2.1.210"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hardened the Agent tool against indirect prompt injection via content a subagent read.",
+          "tag": "v2.1.210"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed plugin-provided MCP servers being torn down when MCP servers are re-synced mid-session.",
+          "tag": "v2.1.210"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed claude agents --effort ultracode not reaching dispatched sessions.",
+          "tag": "v2.1.210"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a rendered text fragment leaking into crash telemetry when a UI component returned content outside a styled text element.",
+          "tag": "v2.1.210"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /model and other dialogs being blocked in claude agents background sessions (reverts an overly broad guard).",
+          "tag": "v2.1.209"
+        },
+        {
+          "kind": "New",
+          "text": "Added screen reader mode: opt-in plain-text rendering for screen reader users.",
+          "tag": "v2.1.208"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed fast mode staying off after switching back to a model that supports it — it now restores automatically when enabled in settings.",
+          "tag": "v2.1.208"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reduced memory usage when resuming sessions with background agents or forks spawned from large conversations.",
+          "tag": "v2.1.208"
+        },
+        {
+          "kind": "New",
+          "text": "Added mouse-click support for multi-select menus and \"Other\" input rows in fullscreen mode.",
+          "tag": "v2.1.208"
+        },
+        {
+          "kind": "New",
+          "text": "Added vimInsertModeRemaps setting: map two-key insert-mode sequences like jj to Escape in vim mode.",
+          "tag": "v2.1.208"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the Edit tool failing on files modified after reading when the target text still matches uniquely.",
+          "tag": "v2.1.208"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 10,
+      "releases": [
+        "v0.80.7"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The sendSessionIdHeader model option was removed and replaced by session affinity formats.",
+          "tag": "v0.80.7"
+        },
+        {
+          "kind": "New",
+          "text": "Ctrl+X copies the last assistant message in the transcript or the selected message in /tree.",
+          "tag": "v0.80.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Ctrl+V to paste clipboard text when the pasteboard does not contain an image.",
+          "tag": "v0.80.7"
+        },
+        {
+          "kind": "New",
+          "text": "Extensions can add tools during execution while supported Anthropic and OpenAI Responses models preserve prompt-cache prefixes.",
+          "tag": "v0.80.7"
+        },
+        {
+          "kind": "New",
+          "text": "Native xhigh and max thinking levels are available across generated provider catalogs.",
+          "tag": "v0.80.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed current date from system prompt.",
+          "sha": "f4e9ca7466b5576090d1093c27fe38d73909f3d2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Clamp session-id to 64 chars for openai-codex.",
+          "sha": "dcfe36c79702ec240b146c45f167ab75ecddd205"
+        },
+        {
+          "kind": "Improved",
+          "text": "Don't send session-id header to opencode openai-responses models.",
+          "sha": "1f9e846c84f7d53356e7904e53f67b479d6f9c86"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 32,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a component for the terminal's tool call header.",
+          "sha": "0f58431f51c52dd2742594d9f41233f270cd5aae"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the staged & unstaged grouping in the git panel.",
+          "sha": "48a0cbcfd89cf2ee1fc3eda00484cf3128424f12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed crash when opening a popover from inside another popover.",
+          "sha": "5e982c6bdc315a6d2bb68b3edefae00ceedd35f4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed globally excluded language servers starting.",
+          "sha": "ba0eea3f49108ec6533dc95fe03da04cb3ec79c9"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 526,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added timeouts to file consent upload requests.",
+          "sha": "0c8220ebf9aa8e788c9ada4fe04e7391739b6e7a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Compaction works with memory path search enabled.",
+          "sha": "064495683012f639231192d52df362efb088fd37"
+        },
+        {
+          "kind": "New",
+          "text": "Added foreground Voice Wake.",
+          "sha": "4023eb92d2f78cbf7cf569f751ad266bf0589e2d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Dropped page subtitles from settings and hub headers.",
+          "sha": "c29ad5f02d5660f8c14151427b085084a6b53f31"
+        },
+        {
+          "kind": "New",
+          "text": "Opened Codex/Claude catalog sessions in a terminal on their owning host.",
+          "sha": "d8d2f83cc1969968d95d105e7430a98b56dd4bbd"
+        }
+      ]
+    }
+  ]
+}

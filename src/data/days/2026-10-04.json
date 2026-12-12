@@ -1,0 +1,139 @@
+{
+  "date": "2026-10-04",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 67,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Links to issues no longer strand the pull request viewer.",
+          "sha": "7bc161f8692dfb969489f40bf3eb5bd27bc01f10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Claude threads no longer get stuck after background commands.",
+          "sha": "efecd3cf8bcec3d1891b5f5a27dc2f6d797c6448"
+        },
+        {
+          "kind": "New",
+          "text": "Full-screen simulator viewer with on-demand controls.",
+          "sha": "d60a71ef6e371d8b345ecb1f7575117d675187c7"
+        },
+        {
+          "kind": "New",
+          "text": "Step a new thread to the next machine from the keyboard.",
+          "sha": "c5a0c78b7c0f913610b118234117747065050a5a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Repair unclosed local file links in assistant responses.",
+          "sha": "0ce43a4eea2f21fe404639c248fb86328c410c5d"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 41,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Keeps side panel tabs when a session moves.",
+          "sha": "077444b94b9728a6fc42732efd6ff68357a734b0"
+        },
+        {
+          "kind": "New",
+          "text": "Added select dialog search and actions.",
+          "sha": "8380c864bf36d6860f8047ae94077c7d70e3af41"
+        },
+        {
+          "kind": "New",
+          "text": "Added typed composition and lifetime primitives.",
+          "sha": "0048c97c2790981f4a640fd60263140520eeb76c"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Codex now uses server model defaults for connected terminal interface fresh starts.",
+          "sha": "c2f7fe89d87ce853900d0b5cb1f5dc4863e44d73"
+        },
+        {
+          "kind": "Improved",
+          "text": "Remember Command Center grouping across launches.",
+          "sha": "acf9818faef932ad0b26049c6f7f8b1acd94149b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex retries windows daemon release publication on transient file locks.",
+          "sha": "d0759639f20af955a5c6447f4683e99bf42ab6cf"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 20,
+      "releases": [
+        "v1.0.2"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Sampling by thinking level.",
+          "tag": "v1.0.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added samplingParamsByThinkingLevel to models.json for per-thinking-level sampling parameter overrides on OpenAI-compatible APIs.",
+          "tag": "v1.0.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Do not report dead terminal stdin errors as crashes.",
+          "sha": "4c6b724ea6aff15e7855c7cb1091463e06278323"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed JSON completion order for settings keys.",
+          "sha": "279fe070bb389b79652e52065b2f001edcc0b11b"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 380,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added the X (Twitter) mentions channel plugin.",
+          "sha": "9666c02c538f77353dbebc9621606c773d29f170"
+        },
+        {
+          "kind": "Improved",
+          "text": "Shared body search indexes across runs.",
+          "sha": "efe9d401bf2af58889315b32e4feed0a9dafbca9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reconcile completed chat runs without navigation.",
+          "sha": "a44817cd89af14c5db7ab026f4a660c64a402034"
+        },
+        {
+          "kind": "Improved",
+          "text": "Undefined scroll restoration without re-rendering the pane.",
+          "sha": "c81826ac97b71710ac6731d1e7d1647827ae2ed9"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "date": "2026-03-11",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 6,
+      "releases": [
+        "v0.0.10"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added drag-and-drop project reordering to the sidebar.",
+          "tag": "v0.0.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed plan composer layout by preventing flex overflow in chat/sidebar.",
+          "tag": "v0.0.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Showed “Awaiting Input” sidebar status and extract thread status logic.",
+          "tag": "v0.0.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Opened desktop folder picker immediately when adding projects in Electron.",
+          "tag": "v0.0.10"
+        },
+        {
+          "kind": "New",
+          "text": "Added shift-click multi-select for sidebar threads.",
+          "tag": "v0.0.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed project name badge truncation in chat header.",
+          "tag": "v0.0.10"
+        },
+        {
+          "kind": "New",
+          "text": "Persist diff panel state across thread navigation.",
+          "sha": "7ddcb239c5ce4031653afbc404a860ccf5606549"
+        },
+        {
+          "kind": "Improved",
+          "text": "Used live thread activities for sidebar status pills.",
+          "sha": "ff6a66dcabfcfcf28c8c8feb126a7b90842d6368"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 46,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Restored to message and fork session.",
+          "sha": "fbd9b7cf4fb27433a066a10a197c7edb420336d1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Skipped editor reconcile during IME composition.",
+          "sha": "cf7ca9b2f7f13fabd87e2ff41264d12ddd4f85ff"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 54,
+      "releases": [
+        "rust-v0.114.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added an experimental code mode for more isolated coding workflows.",
+          "tag": "rust-v0.114.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a Linux tmux crash caused by concurrent user-shell lookups.",
+          "tag": "rust-v0.114.0"
+        },
+        {
+          "kind": "New",
+          "text": "Improved the $ mention picker by clearly labeling Skills, Apps, and Plugins, and by surfacing plugins first.",
+          "tag": "rust-v0.114.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added a config switch to disable bundled system skills entirely.",
+          "tag": "rust-v0.114.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles linux tmux segfault in user shell lookup correctly.",
+          "sha": "026cfde023e3fae85d12e414b78b9059437e303e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex keeps agent-switch word-motion keys out of draft editing.",
+          "sha": "f548309797c3bb23a12ae7d3af0767f5cd501cca"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex lets models opt into original image detail.",
+          "sha": "8791f0ab9a63e186315eaade28496926fbcbe2f0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Clarify locked role settings in spawn prompt.",
+          "sha": "c32c445f1cb7542f5bd69f6ffed5ab3159e188c9"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.73"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added modelOverrides setting to map model picker entries to custom provider model IDs.",
+          "tag": "v2.1.73"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a deadlock that could freeze Claude Code when many skill files changed at once.",
+          "tag": "v2.1.73"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved clipboard image pasting performance on macOS.",
+          "tag": "v2.1.73"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Bash tool output being lost when running multiple Claude Code sessions in the same project directory.",
+          "tag": "v2.1.73"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /resume showing the current session in the picker.",
+          "tag": "v2.1.73"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed background bash processes spawned by subagents not being cleaned up when the agent exits.",
+          "tag": "v2.1.73"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Applications can supply their own preconfigured Anthropic client.",
+          "sha": "0acb65fe1c21ea4ca5bf7f783155bb663609b5b7"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 29,
+      "releases": [
+        "v0.227.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The unused file finder Git status setting and stack trace multibuffer view were removed.",
+          "tag": "v0.227.1"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added Vercel AI Gateway as a new LLM provider in Zed.",
+          "tag": "v0.227.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a crash when opening the settings UI.",
+          "tag": "v0.227.1"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added support for GPT-5.3-Codex as a bring-your-own-key model in the OpenAI provider.",
+          "tag": "v0.227.1"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added persistence for draft prompts across Zed restarts.",
+          "tag": "v0.227.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added trusted workspace support for Zed's git integration.",
+          "tag": "v0.227.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added thread git stats to sidebar.",
+          "sha": "a8def21f53c18720d9c846434db9caae486890da"
+        },
+        {
+          "kind": "New",
+          "text": "Added timestamp to thread item in the sidebar.",
+          "sha": "3dff4c57877c8a1b6bc2f6e2444b3b58ab9e637d"
+        },
+        {
+          "kind": "New",
+          "text": "Added student plan examples to component preview.",
+          "sha": "6034961499c180c56c41e9647f8f5950b2a808ef"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 80,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added chat model selector and persist thinking.",
+          "sha": "061b8258bc35510354195c81e140288ef2853b66"
+        },
+        {
+          "kind": "New",
+          "text": "Added multimodal image and audio indexing.",
+          "sha": "d79ca5296054058930bd97dd43540fd52ede15a3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented false billing error replacing valid response text.",
+          "sha": "2a18cbb1101f77d64be3a57e520e9bdea33e48f0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Repair bundled plugin dirs after npm install.",
+          "sha": "e11be576fbbbbdeae405de2890dee2e1572e5c55"
+        }
+      ]
+    }
+  ]
+}

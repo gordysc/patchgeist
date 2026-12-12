@@ -1,0 +1,190 @@
+{
+  "date": "2026-11-14",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 64,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The web accessibility view now exposes the app palette, control roles and states, and window keyboard input.",
+          "sha": "7a1e2f30852df4150b70667a766b54f9fd366801"
+        },
+        {
+          "kind": "Improved",
+          "text": "Covered windows update their screen-reader tree and focus without waiting to redraw.",
+          "sha": "2e23d0fabf2eeb9489e926970ee60d32e86097d9"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 442,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added-project folder search matches substrings and fuzzy subsequences.",
+          "sha": "752bdaeb708a617323f32722c0692cd75f3d567f"
+        },
+        {
+          "kind": "New",
+          "text": "Agents can restyle T3 Code with theme colors and CSS.",
+          "sha": "42057b82d097156f56f9b487887226b99f018bcb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Info notifications no longer render as warnings.",
+          "sha": "33372a25a2d265d4fc95d9b3dffacd8819c0d80a"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Keeps the redirect paste field named after its label only.",
+          "sha": "6205e99cb3213528085d2f1675dfc483ce5f7032"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Identify invalid filename globs in search tools.",
+          "sha": "b659188ac8238bc1ef4f39cc41437aea0e250637"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps text cuts from splitting characters.",
+          "sha": "38bd73789a43bf043599d6196af96583228035d7"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 38,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex allows ctrl+C to quit during Cloud session switches.",
+          "sha": "6ddb87e700537bf95e4b920422b6a449df2f991d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex resolves pasted Windows paths with wslpath in WSL.",
+          "sha": "2d5bfb7931a44d1ecc2b85b18b0abce35f3a45b1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex unifies model request hook lifecycles across sampling and compaction.",
+          "sha": "81b995a6c9a4c978f399775cfa5ce50702368749"
+        },
+        {
+          "kind": "Improved",
+          "text": "Harden Git remote collection and limit remote URL metadata.",
+          "sha": "048431dcbecc510f1879c9421a97220016ecac44"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.5.9"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed the terminal UI accepting malformed or implausible window-size reports.",
+          "tag": "1.5.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved Auto mode's review of commands that would leave the terminal sandbox.",
+          "tag": "1.5.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved /browser subagent session recordings.",
+          "tag": "1.5.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved /resume: the conversation picker no longer fetches the full history of every open conversation.",
+          "tag": "1.5.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed scheduled automations on Windows receiving only the first line of a multi-line prompt.",
+          "tag": "1.5.9"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 36,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The Familiar as a sidebar row above New session.",
+          "sha": "c1d4b0ac3e35dc4eb1c5d00d90bf54003cf517c0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Chat view carries image references instead of bytes.",
+          "sha": "df1a6d8c83d5458003103b7a5dc6cb9b3d966fa2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fit images to the model's limits before they enter the transcript.",
+          "sha": "76c79d8bbe66993f2006b3c070544ca7c61150de"
+        },
+        {
+          "kind": "Fixed",
+          "text": "No unhandled rejection when the browser skips a theme fade.",
+          "sha": "17d6ca759a070c377147f6d76b72dab9a3ba42a3"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed R extension recommendations for unsupported file types.",
+          "sha": "15d136bf8e72ae43b284183ec46940c009460f5c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed unused import warning with bench-support.",
+          "sha": "f0fa51bb510fc91f6da7ec55f3e0f317f1f975ec"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stream thread saves into zstd instead of buffering the JSON.",
+          "sha": "06999050d632c0c6ee224fb3955a7bcda9afc462"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 384,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a model picker to Cmd+K Compose and regroup its settings.",
+          "sha": "8c18a7bed28fca916031528963a95afc8259e676"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Cmd+K image attachments do not open previews.",
+          "sha": "b37978a42bdf6363e42c7f5cdee922bb1ffe7753"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept the host Codex context window in ACP Codex sessions.",
+          "sha": "d7ea7bfdae683f9061abd36f9e13ae778a8ce5f6"
+        }
+      ]
+    }
+  ]
+}

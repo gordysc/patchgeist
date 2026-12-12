@@ -1,0 +1,301 @@
+{
+  "date": "2026-05-28",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Extract collection performance refactors from mobile stack.",
+          "sha": "31268945f88a712fad9309d5ea9290cb8496af83"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 63,
+      "releases": [
+        "v1.15.12"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a workspace management dialog.",
+          "tag": "v1.15.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Enabled adaptive reasoning controls for Anthropic Opus 4.7+ models.",
+          "tag": "v1.15.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "ACP integrations can now send prompts, slash commands, and usage updates through acp-next.",
+          "tag": "v1.15.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Sped up warm acp-next model and config switches.",
+          "tag": "v1.15.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved first-session acp-next startup time.",
+          "tag": "v1.15.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Uses persisted session directory for existing-session routes.",
+          "sha": "69910f361ce4e5d1650c79d733d33e6d8f3a7b74"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Better stat table periods, provider/model norm.",
+          "sha": "9ac0f3e9ac7da2abbd218a632312a793139970b4"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 52,
+      "releases": [
+        "rust-v0.135.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex doctor now reports richer environment, Git, terminal, app-server, and thread inventory diagnostics for support cases.",
+          "tag": "rust-v0.135.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "TUI output is more stable on macOS and Zellij, avoiding stderr/composer corruption and raw-output overlap.",
+          "tag": "rust-v0.135.0"
+        },
+        {
+          "kind": "New",
+          "text": "/status shows remote connection details and server version when the TUI is connected over a remote transport.",
+          "tag": "rust-v0.135.0"
+        },
+        {
+          "kind": "New",
+          "text": "Packaged Codex builds can discover and use the bundled patched zsh helper across supported macOS and Linux targets.",
+          "tag": "rust-v0.135.0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds user input client ids.",
+          "sha": "e92c952b2e3d04a77d1efae02299a11454b7d409"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Cancel Windows sandbox on network denial.",
+          "sha": "3cf737e4e377b0eaa3bda88a0aac8589cf3ae45a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Surface filesystem permission profiles in prompt context.",
+          "sha": "e7dda8070e4eb2ba9de215545ff0db3b0ee4c519"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds feature-gated standalone image generation extension.",
+          "sha": "ecb41fcb64f22445b051d3943fc970d2ce51d0cd"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.154",
+        "v2.1.153"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Introducing dynamic workflows: ask Claude to create a workflow and it orchestrates work across tens to hundreds of agents in the background.",
+          "tag": "v2.1.154"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed background-session classifier losing the user's goal when a scheduled /command fires.",
+          "tag": "v2.1.154"
+        },
+        {
+          "kind": "Improved",
+          "text": "Opus 4.8 is here!",
+          "tag": "v2.1.154"
+        },
+        {
+          "kind": "Improved",
+          "text": "The lean system prompt is now the default for all models except Haiku, Sonnet, and Opus 4.7 and earlier.",
+          "tag": "v2.1.154"
+        },
+        {
+          "kind": "Improved",
+          "text": "←← to open the agents view now works on Bedrock, Vertex, Foundry, and with telemetry disabled.",
+          "tag": "v2.1.154"
+        },
+        {
+          "kind": "Improved",
+          "text": "Claude agents: /logout now signs you out instead of being sent to a background session.",
+          "tag": "v2.1.154"
+        },
+        {
+          "kind": "New",
+          "text": "Added skipLfs option to github/git plugin marketplace sources to skip Git LFS downloads during clone and update.",
+          "tag": "v2.1.153"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /btw keyboard shortcuts becoming unresponsive in background sessions while a task is running.",
+          "tag": "v2.1.153"
+        },
+        {
+          "kind": "Improved",
+          "text": "Status line commands now receive COLUMNS and LINES environment variables so scripts can size output to the terminal width.",
+          "tag": "v2.1.153"
+        },
+        {
+          "kind": "Improved",
+          "text": "Claude Code now shows a one-time notice when your npm global install can't auto-update.",
+          "tag": "v2.1.153"
+        },
+        {
+          "kind": "Improved",
+          "text": "Claude doctor now shows the result of your last update attempt.",
+          "tag": "v2.1.153"
+        },
+        {
+          "kind": "Improved",
+          "text": "Combined the separate \"needs authentication\" startup notifications for MCP servers and connectors into a single message.",
+          "tag": "v2.1.153"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 36,
+      "releases": [
+        "v0.77.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Adds Anthropic Claude Opus 4.8 metadata and updates Opus adaptive-thinking coverage.",
+          "tag": "v0.77.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed session disposal to abort in-flight agent, compaction, branch summary, retry, and bash work.",
+          "tag": "v0.77.0"
+        },
+        {
+          "kind": "New",
+          "text": "/login can use device-code auth for ChatGPT Plus/Pro Codex subscriptions.",
+          "tag": "v0.77.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added OpenAI Codex subscription device-code login as a selectable headless alternative while keeping browser login as the default.",
+          "tag": "v0.77.0"
+        },
+        {
+          "kind": "New",
+          "text": "--exclude-tools / -xt disables specific built-in, extension, or custom tools while leaving the rest available.",
+          "tag": "v0.77.0"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds codex device code login.",
+          "sha": "9d5fb70b7e022bb6f7c63cddf5e647d44d05de69"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can now access streamingBehavior on InputEvent.",
+          "sha": "bcea4b2e27e00ab821680c606e24537cde5b05ba"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 29,
+      "releases": [
+        "v1.4.4",
+        "v1.4.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Copilot requests failing with an invalid request body when using GPT models.",
+          "tag": "v1.4.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed GitHub Copilot Chat showing an empty model dropdown for users on newer Copilot SDK builds.",
+          "tag": "v1.4.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed agent edits triggering edit predictions due to diagnostic refresh.",
+          "sha": "b8c853a63d7a391475a1787532249576c0894f7f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a cursor position in helix select mode.",
+          "sha": "60374460f263aaf56b8c1ced54f7731c0324b1f5"
+        },
+        {
+          "kind": "New",
+          "text": "Added skill share linking.",
+          "sha": "12aacf3ceae3184d13917436a5ba7b06bea1bcae"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic with invalid focus IDs.",
+          "sha": "777e16dd1f38f573c264eb15c783743ec37d7e1e"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 473,
+      "releases": [
+        "v2026.5.27"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Salvage QMD search JSON after nonzero exits and keep workspace memory routing through the Codex tool path where possible.",
+          "tag": "v2026.5.27"
+        },
+        {
+          "kind": "New",
+          "text": "ClawHub — Added plugin display metadata so catalog/package listings use cleaner names.",
+          "tag": "v2026.5.27"
+        },
+        {
+          "kind": "Improved",
+          "text": "Plugin SDK — Marked memory-specific embedding provider registration as deprecated compatibility and surface non-bundled usage in plugin compatibility diagnostics.",
+          "tag": "v2026.5.27"
+        },
+        {
+          "kind": "Improved",
+          "text": "Channel SDK — Moved channel message compatibility into core, remove old channel turn runtime aliases, and preserve runtime catalog markdown metadata for plugins.",
+          "tag": "v2026.5.27"
+        },
+        {
+          "kind": "Fixed",
+          "text": "CLI/help/config — Rejected loose or malformed numeric options for gateway timeouts, model limits, directory limits, message options, webhooks, and partial values.",
+          "tag": "v2026.5.27"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Added checks for the photo limit on connected devices.",
+          "sha": "3cb4f33d3c8d148676249f33e6502165f813fe08"
+        }
+      ]
+    }
+  ]
+}

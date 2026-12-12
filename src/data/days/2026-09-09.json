@@ -1,0 +1,291 @@
+{
+  "date": "2026-09-09",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Prevented text leaking through Android glass.",
+          "sha": "383cc40f4d5d9f61d47b3caa28fac839a8b9c433"
+        },
+        {
+          "kind": "New",
+          "text": "Added provider model bulk toggle.",
+          "sha": "e16b8b059c9f5ff6dfed1addecffb831c6aee043"
+        },
+        {
+          "kind": "New",
+          "text": "Found threads by linked pull request.",
+          "sha": "f0401c629038100edafc496aca79fdc53d1d4db8"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed expanding duplicate tool call commands.",
+          "sha": "50f918c57a2df85bd97612b958386aaca035dcab"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 68,
+      "releases": [
+        "v1.18.30"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added the Astra system prompt for GPT-6 models.",
+          "tag": "v1.18.30"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved Bedrock DeepSeek model IDs, including ARN-based IDs, so they resolve correctly.",
+          "tag": "v1.18.30"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Added reasoning effort variants for supported GitLab GPT and Claude models.",
+          "tag": "v1.18.30"
+        },
+        {
+          "kind": "New",
+          "text": "Added session title hook and request options bag.",
+          "sha": "9ae6b21f6a470fd366cd72d307b6a1a4e2e79d5f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reduced cold and warm session load work.",
+          "sha": "0f67a15f3bbe664831922381b2f6cbcdf50066c2"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 91,
+      "releases": [
+        "rust-v0.154.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "GPT-6-Astra is now available in the model picker and Amazon Bedrock catalogs.",
+          "tag": "rust-v0.154.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Existing sessions pick up newly installed plugin tools and refresh skills and hooks after external plugin upgrades or rollbacks.",
+          "tag": "rust-v0.154.0"
+        },
+        {
+          "kind": "New",
+          "text": "Windows sessions can now share a background Codex server, with daemon lifecycle commands and managed updates.",
+          "tag": "rust-v0.154.0"
+        },
+        {
+          "kind": "New",
+          "text": "Experimental worktree support lets you create isolated checkouts for new or forked sessions using --worktree or /worktree, then browse and resume them.",
+          "tag": "rust-v0.154.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Removed the /sandbox-add-read-dir command on Windows.",
+          "sha": "a3ba42b0108db0bbff97e97f97b3fae8ea3e973e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented command hooks from hanging on blocked stdin.",
+          "sha": "885113aa1d68ccbc567b83698feac3cd42163088"
+        },
+        {
+          "kind": "Improved",
+          "text": "Apps can now access voice conversations in experimental features.",
+          "sha": "e722303e38ad8e4ffb69c098e86108b895a99a68"
+        },
+        {
+          "kind": "Improved",
+          "text": "Returned to the agent command center after archiving on shared servers.",
+          "sha": "d390f0a09cac7834d54b723c1f3ffcdf9641f31e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Clear pending terminal interface questions when accepting a new prompt.",
+          "sha": "2808a9c348ee90a6fc94aee1570dd3fdf2c0b021"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.267"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added maxEffortLevel setting (top-level or per model under modelSettings): caps the effort level on every provider.",
+          "tag": "v2.1.267"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed shift+enter and option+backspace not working after reconnecting to a tmux or ssh session inside an agent view.",
+          "tag": "v2.1.267"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved --resume first-render time for sessions with many Bash tool calls.",
+          "tag": "v2.1.267"
+        },
+        {
+          "kind": "New",
+          "text": "Added --system-prompt-snapshot off to render the system prompt fresh on every request instead of reusing the conversation's recorded prompt (for iterating on prompt text).",
+          "tag": "v2.1.267"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /context and other local command output rendering blank on mobile clients.",
+          "tag": "v2.1.267"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed claude agents @ directory menu not listing repositories created after the session started.",
+          "tag": "v2.1.267"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.1.28"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed MCP servers defined by plugins resolving relative or unset working directories against the wrong location.",
+          "tag": "1.1.28"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved headless (-p) turnaround by cutting up to 200 ms of idle latency per turn and skipping the model call that generated a conversation title no one would see.",
+          "tag": "1.1.28"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved tool approval prompts to say exactly what you are approving.",
+          "tag": "1.1.28"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed the default permission for fetching URLs from always allowed to asking first.",
+          "tag": "1.1.28"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed sign-in failing with a project access error after switching from a business account with a selected project to a personal account.",
+          "tag": "1.1.28"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Limited how long agents wait between retries.",
+          "sha": "c37b0e03b5d727c44a5d6b47d6ecf7e7b3d32e7a"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 18,
+      "releases": [
+        "v1.19.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Project search now runs as you type by default.",
+          "tag": "v1.19.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for rendering LSP 3.18 Markdown diagnostic messages from language servers.",
+          "tag": "v1.19.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed searching for full SHA-256 commit hashes in the Git Graph.",
+          "tag": "v1.19.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added automatic language detection for untitled buffers.",
+          "tag": "v1.19.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for renaming Terminal Threads from the Threads Sidebar.",
+          "tag": "v1.19.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added multi-select to the Git Panel.",
+          "tag": "v1.19.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored macOS windows to their original Space after restart.",
+          "sha": "33c6212b055fa8a97b17c8653311c9ccab7fb3b6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed tab switcher random jumps.",
+          "sha": "f83313d0e0031f7205fc8f77679fc742fe341a23"
+        },
+        {
+          "kind": "New",
+          "text": "Adds support for commands in inlay hints.",
+          "sha": "002161d5ba8dda2e6f6551be9439ebb893eb35c3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented idle sleep during AI response streaming.",
+          "sha": "450775244fade36db70af2447be24e74edb43368"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 503,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Restored completed tool activity in chat.",
+          "sha": "4ad3a43562fd578299e6be2ee06348a41d152e21"
+        },
+        {
+          "kind": "Improved",
+          "text": "Avoided repeated system-message trimming.",
+          "sha": "8f6cdd32d63b7b68c283a38ebf1222dd8d7711a8"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed independent voice consults from locked requesters.",
+          "sha": "e43585c8843ab3f6c140e09003653dd5a83eb0ac"
+        },
+        {
+          "kind": "New",
+          "text": "Opened plugin tabs at short slug URLs such as /reports.",
+          "sha": "4733a1ed784225874df7941257b00d994be56f56"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Deliver contained file aliases to cloud workers.",
+          "sha": "a791a2ce8c9849558d35617c00e26186fc969c12"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "date": "2026-09-04",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 166,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Made chat text selectable on Android.",
+          "sha": "09d13de4381925fa2a6dea74eff8185fa301e905"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Simplified changed files into a persistent folder tree.",
+          "sha": "dd7bc147f799f290eb58578a7f81643ecf9ad52e"
+        },
+        {
+          "kind": "New",
+          "text": "Unpin threads from the sidebar multi-select menu.",
+          "sha": "c7bf3115f2223ede5cb2316613dc7369155dbeb1"
+        },
+        {
+          "kind": "New",
+          "text": "Link pull request authors to profiles.",
+          "sha": "a76b898b3aa4fd4081104b06a3b2c942bd4fecb7"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 76,
+      "releases": [
+        "v1.18.29",
+        "v1.18.28"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Allowed Codex OAuth model filtering to recognize integer GPT versions like gpt-6.",
+          "tag": "v1.18.29"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixes issue of gpt-6-astra not showing up for openai subscription users.",
+          "tag": "v1.18.29"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Increase the open-in app icon size for better visibility.",
+          "tag": "v1.18.28"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sent the session ID as GitHub Copilot's interaction header to improve request tracking across a session.",
+          "tag": "v1.18.28"
+        },
+        {
+          "kind": "New",
+          "text": "Added plugin-owned session panels.",
+          "sha": "6d791dfe675fde64eb1d052fcbaec0ac85651810"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Match optimistic session heading to tab label.",
+          "sha": "2375e81bd6f5934bbf9ac2b4ce82ceddd87ec60e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Clarify how to call search in Code Mode guidance.",
+          "sha": "541937d12449e64d078c67e9013f1c288004b83f"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 57,
+      "releases": [
+        "rust-v0.153.4",
+        "rust-v0.153.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Updated Astra’s guidance to use asynchronous questions only when the tool is available in the session.",
+          "tag": "rust-v0.153.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Astra’s visibility in the bundled model picker and made it the bundled default when no model is explicitly configured.",
+          "tag": "rust-v0.153.4"
+        },
+        {
+          "kind": "New",
+          "text": "Added GPT-6-Astra to the Amazon Bedrock model picker for Mantle and Runtime global/US routes.",
+          "tag": "rust-v0.153.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Corrected GPT-6-Astra’s guidance for asynchronous clarification questions to use the supported tool and recognize that it accepts text only.",
+          "tag": "rust-v0.153.3"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled staging login issuer overrides in packaged builds.",
+          "sha": "86b1b359cf89b65c136eda8c84e5ee544a6c2cf2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Retain user instructions in Guardian context.",
+          "sha": "9c4253ffc1b954337bf2f494aadc55e9cd132a48"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves executor paths in Guardian approval reviews.",
+          "sha": "773f0b081de689b0d54f2809e7b17bfdb4c9f341"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex makes GPT-6-Astra user input guidance conditional.",
+          "sha": "83b62a02fab5c0fc797cbc9896c332148f1fd9d0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Refine user input guidance for GPT-6.",
+          "sha": "de7874067fe8cb8f4846dd4d8b848965ce79070f"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.261"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added --append-subagent-system-prompt-file to read the subagent system prompt from a file, for prompts too large to pass on the command line.",
+          "tag": "v2.1.261"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed resuming a session losing hook output and other context around parallel tool calls.",
+          "tag": "v2.1.261"
+        },
+        {
+          "kind": "New",
+          "text": "Added an \"Organization policy\" line to /status and claude doctor that says why your organization's policy could not be loaded.",
+          "tag": "v2.1.261"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Remote Control uploading a session pulled with /teleport into the connected session.",
+          "tag": "v2.1.261"
+        },
+        {
+          "kind": "New",
+          "text": "Added /skill-doctor to show which loaded skills go unused and what they cost in context, so you can prune them.",
+          "tag": "v2.1.261"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Desktop and web showing a session as busy while it only watches an artifact for updates.",
+          "tag": "v2.1.261"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.1.26"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added half-page scrolling with Ctrl+D and Ctrl+U to the artifact viewer.",
+          "tag": "1.1.26"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed SQLite database WAL checkpointing on CLI exit so trailing session metadata updates are flushed to disk before shutdown.",
+          "tag": "1.1.26"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved terminal ASCII diagram rendering for Mermaid flowcharts in the artifact viewer and conversation.",
+          "tag": "1.1.26"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved /logout execution time by short-circuiting token removal directly to file storage when keyring storage is bypassed or unreachable.",
+          "tag": "1.1.26"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 18,
+      "releases": [
+        "v0.85.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Fullscreen transcript controls — Jump to the latest message from a scrolled transcript and use the embedded working indicator.",
+          "tag": "v0.85.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed managed fd and ripgrep downloads on Linux musl systems.",
+          "tag": "v0.85.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Moved the streaming working indicator into the default editor border and matched its default spinner and label to the thinking-level border color.",
+          "tag": "v0.85.0"
+        },
+        {
+          "kind": "New",
+          "text": "Restorable in-memory sessions — Resume externally stored session entries through the SDK.",
+          "tag": "v0.85.0"
+        },
+        {
+          "kind": "New",
+          "text": "Persistent Claude thinking effort — Supported Anthropic transports preserve per-turn effort and recover safely from signed-thinking mismatches.",
+          "tag": "v0.85.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added SessionManager.inMemory() support for restoring externally managed session entries.",
+          "tag": "v0.85.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi makes fullscreen transcript search scale linearly.",
+          "sha": "2d41163332c1a6d11c45911a92100fd2a55e4d1a"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 26,
+      "releases": [
+        "v1.18.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed AltGr / diacritic input being swallowed by the integrated terminal on Windows.",
+          "tag": "v1.18.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed dev container environment variables being logged in full.",
+          "tag": "v1.18.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed OpenCode Go requests that could fail when Zed omitted the session header.",
+          "tag": "v1.18.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added disable ai check for \"Agent Panel\" MenuItem.",
+          "sha": "c8c07aea5cf82007e524d4fcb31572eb7eeabcd5"
+        },
+        {
+          "kind": "New",
+          "text": "Added optional cursor movement animation.",
+          "sha": "2988a592412194ff8c9be35734bf117f52dab9c4"
+        },
+        {
+          "kind": "New",
+          "text": "Added configurable window title formatting.",
+          "sha": "ba6b83f89d5d7a6f02cd07dea3501d935f77fee0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed projects leaking via agents panel.",
+          "sha": "5313741ffaa73955ccf5b7cb2c8e15e61d9f92d3"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 536,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added This Mac settings backed by the native device bridge.",
+          "sha": "2fc8eb0e7b1a97ebac5508dba6574498a9670670"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reused exact matches when ranking tool search results.",
+          "sha": "a3e18fac7722d036e8433268b129257b63de036d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Project prompt reports without intermediate text copies.",
+          "sha": "191e3da816c6a088eb707b092776a7b3fc43391b"
+        }
+      ]
+    }
+  ]
+}

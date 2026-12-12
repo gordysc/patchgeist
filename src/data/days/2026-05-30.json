@@ -1,0 +1,150 @@
+{
+  "date": "2026-05-30",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Work began on a mobile version of T3 Code.",
+          "sha": "b3e8c0334b25238e2b55868a87bd6270e234b7de"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 21,
+      "releases": [
+        "v1.15.13"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Gateway Anthropic Opus 4.7+ adaptive reasoning now keeps summarized thinking instead of returning empty thinking blocks.",
+          "tag": "v1.15.13"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sessions can now store custom metadata through the API and SDK.",
+          "tag": "v1.15.13"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Wrapped inline tool rows now stay aligned, and failed inline tools can expand their error details in place.",
+          "tag": "v1.15.13"
+        },
+        {
+          "kind": "New",
+          "text": "Added session metadata support.",
+          "sha": "ddc30cd1516febc3a7d9d038ce65a51ab454c6e7"
+        },
+        {
+          "kind": "New",
+          "text": "Added default agent plugin.",
+          "sha": "f6062bd5b67cab6112a2aab63ad3ec0685aaed7e"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Renamed the assignment tool for the second version of multi-agent mode.",
+          "sha": "8acaec73b6a227ae9375064e910ecf86f2620ec0"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.158"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Auto mode is now available on Bedrock, Vertex, and Foundry for Opus 4.7 and Opus 4.8.",
+          "tag": "v2.1.158"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi keeps focused overlays interactive after UI.",
+          "sha": "5d9b28ee437fd300cf688bca27fb848b78022f62"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now handles openRouter reasoning instruction role correctly.",
+          "sha": "b55fe1bbd42630e8bb7518023c05d15a2ea936a1"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Adds support for prompt for paths in TestPlatform.",
+          "sha": "09165c15dc5d1fea93604231eaf30ca4c25f1cd6"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 621,
+      "releases": [
+        "v2026.5.28"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "File transfer — Handled late tar stdin pipe errors after archive validation or unpacking has already settled.",
+          "tag": "v2026.5.28"
+        },
+        {
+          "kind": "New",
+          "text": "Workboard — Added agent coordination tools for tracking and handing off active agent work.",
+          "tag": "v2026.5.28"
+        },
+        {
+          "kind": "Improved",
+          "text": "Showed active subagent details in status output.",
+          "tag": "v2026.5.28"
+        },
+        {
+          "kind": "New",
+          "text": "ClawHub — Added plugin display names plus skill verification and trust surfaces.",
+          "tag": "v2026.5.28"
+        },
+        {
+          "kind": "Improved",
+          "text": "Used ClawPDF for PDF extraction, support encrypted PDF extraction, and surface MCP structured content in agent tool results.",
+          "tag": "v2026.5.28"
+        },
+        {
+          "kind": "New",
+          "text": "Added the GitHub Copilot agent runtime and the Codex Supervisor plugin package.",
+          "tag": "v2026.5.28"
+        },
+        {
+          "kind": "New",
+          "text": "Added sessions tail progress view.",
+          "sha": "c80ec433258016ee50583e97bd019245c36e0bea"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Showed chat errors as visible messages.",
+          "sha": "bbd2854c45f364082b3b8ffa9943eea17f6b2b9a"
+        }
+      ]
+    }
+  ]
+}

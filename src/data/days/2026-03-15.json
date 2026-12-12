@@ -1,0 +1,95 @@
+{
+  "date": "2026-03-15",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Tightened Node.js version requirements for compatibility with built-in SQLite.",
+          "sha": "6d76865e742e24f93ae2dd3a33fadb90e9ee4e09"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Updated pricing for Claude models.",
+          "sha": "9c006699275a1d2affd9ddb711afc0384e303379"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "App tool calls now include metadata.",
+          "sha": "49edf311ac3ae84659b0ec5eacd5e471c881eee8"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 12,
+      "releases": [
+        "v0.58.3",
+        "v0.58.2"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v0.58.3"
+        },
+        {
+          "kind": "New",
+          "text": "Improved settings, theme, thinking, and show-images selector layouts by using configurable select-list primary column sizing.",
+          "tag": "v0.58.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed stale scrollback remaining after session switches by clearing the screen before wiping scrollback.",
+          "tag": "v0.58.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed fuzzy edit matching to normalize Unicode compatibility variants before comparison.",
+          "tag": "v0.58.2"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds model selector filter, onModelSelect callback, onClose callback, fuzzy search, fix streaming duplicates.",
+          "sha": "83378aad7e74a0e2bb8f37c007a9685fb4609d8a"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Updated how the file system reads symbolic links.",
+          "sha": "cbc39669b414c2601f86ece9faffe164a33b5ad7"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 110,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added toggle to hide tool calls and thinking blocks.",
+          "sha": "f4aff83c510699ed1a4cdb3e3be6eb95cf52ebbc"
+        }
+      ]
+    }
+  ]
+}

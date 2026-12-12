@@ -1,0 +1,182 @@
+{
+  "date": "2026-03-10",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 35,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added shift-click multi-select for sidebar threads.",
+          "sha": "afb6e89bfdd9164c142162597bb865540b1909d2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sync desktop native theme with web theme setting.",
+          "sha": "1e9bac7f6e783fe0498ddeb8392c5f4b50aad19d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Display application version in sidebar and settings.",
+          "sha": "9e891d2e97d65a6e211e3da8ee95807b9a091563"
+        },
+        {
+          "kind": "New",
+          "text": "Added downloads page and shared marketing layout.",
+          "sha": "b8d07eb852e5ea30717f4079595eb68515e930cf"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 29,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Made worktrees read the project id from local workspace.",
+          "sha": "4c4aed5a875e44aec2856c117fa05e861fa62bb5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Added thinking variants support for SAP AI provider.",
+          "sha": "4dce485854df0719800c51a1182270ee21c075f9"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 22,
+      "releases": [
+        "rust-v0.113.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Web search settings now support full tool configuration, not just on/off.",
+          "tag": "rust-v0.113.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Windows execution edge cases.",
+          "tag": "rust-v0.113.0"
+        },
+        {
+          "kind": "New",
+          "text": "Image generation now saves output files into the current working directory.",
+          "tag": "rust-v0.113.0"
+        },
+        {
+          "kind": "New",
+          "text": "Expanded plugin workflows with curated marketplace discovery, richer plugin/list metadata, install-time auth checks, and a plugin/uninstall endpoint.",
+          "tag": "rust-v0.113.0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports disabling bundled system skills.",
+          "sha": "0c33af77461615f32d4c6b94060f5a39e0f5194f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex moves exec command truncation into ExecCommandToolOutput.",
+          "sha": "a9ae43621b6d583d8d0ff9beeee53484a7a1f38b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex makes dollar-mention always clarify item category (skill, app, plugin).",
+          "sha": "a5af11211a3f000c48b67bf1083e3ee0578c1431"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.72"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added claude plugins as an alias for claude plugin.",
+          "tag": "v2.1.72"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed agent task progress stuck on \"Initializing…\".",
+          "tag": "v2.1.72"
+        },
+        {
+          "kind": "Improved",
+          "text": "Restored the model parameter on the Agent tool for per-invocation model overrides.",
+          "tag": "v2.1.72"
+        },
+        {
+          "kind": "New",
+          "text": "Added w key in /copy to write the focused selection directly to a file, bypassing the clipboard (useful over SSH).",
+          "tag": "v2.1.72"
+        },
+        {
+          "kind": "New",
+          "text": "Added ExitWorktree tool to leave an EnterWorktree session.",
+          "tag": "v2.1.72"
+        },
+        {
+          "kind": "New",
+          "text": "Added optional description argument to /plan that enters plan mode and immediately starts.",
+          "tag": "v2.1.72"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi now records token usage from OpenAI-compatible providers that report it for each choice.",
+          "sha": "4535415300f1599cd83807e1d1dd7f2615aabf70"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed button to copy the command from terminal calls not appearing.",
+          "sha": "01e8df43d218fa1f55ba6ba6b28d824f54bd8892"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled diff stats in the git panel by default.",
+          "sha": "074ca4cadf7390b77eb3ca6979632a6582d25e2b"
+        },
+        {
+          "kind": "New",
+          "text": "Added SSH support for removing and renaming git worktrees.",
+          "sha": "d18e4a75bc8892090912bc536c081e3e84df1d2a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed open project buttons hidden when there are no recent projects.",
+          "sha": "3d36d1f2af7427c8b785470cae3599d49adabdd2"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 95,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed DM media upload for unprefixed user IDs.",
+          "sha": "6d0547dc2eab12f01e2775c382958c4232cb28f2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Strip leaked model control tokens from user-facing text.",
+          "sha": "309162f9a26a4516233f2f68e7a51365965ffea6"
+        }
+      ]
+    }
+  ]
+}

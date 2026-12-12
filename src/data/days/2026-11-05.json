@@ -1,0 +1,246 @@
+{
+  "date": "2026-11-05",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Dragging through folded text now skips the hidden lines.",
+          "sha": "396a9af15ed63a9aede6b60871668f7f4c0665db"
+        },
+        {
+          "kind": "Improved",
+          "text": "Windows stay hidden until their first frame is ready, preventing a white flash.",
+          "sha": "471d0dbca7b2f78e4d30834672fd3f88cc6d42ef"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 93,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Screen readers no longer read out a secret typed into the request card.",
+          "sha": "c0cb75e815a00672f5f01fd07a53fb5efe41e433"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pull requests paint from data already held, on web, desktop and mobile.",
+          "sha": "0ea3c0243fb5b3c07bb8c2bad01c1d3d0f5fde35"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept message navigation visible on touch when there is room.",
+          "sha": "c1f91b5be101820daa7006336f1d143528f5028f"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 192,
+      "releases": [
+        "process-daemon-v0.5.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The OpenCode terminal package 0.5.0 is available on npm with protocol version 8.",
+          "tag": "process-daemon-v0.5.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Made file view scroll, Git init and Open in app explicit state machines.",
+          "sha": "118d967743389b00f92858a01485630b9695d904"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Select the session route view from one resolution machine.",
+          "sha": "008619ae06cd00dc21f60e4bdb29c04a60b07b6b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Model migration poll, picked files, plugin host follow and zoom as state machines.",
+          "sha": "0d18f558b034cc9c7e23c521762b80e096866da9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fence session navigation, share session exports, and claim Home delete and import.",
+          "sha": "121d822c07a11f5404700f4035cb64c8315102de"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Drive the web search consent dock through one state machine.",
+          "sha": "12c371e08dd31e9a4bb997ae51e0da180d131317"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 52,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles terminal interface assistant messages interrupted by tool execution correctly.",
+          "sha": "054128c9d9324bf48cd1d280bad9a0f4488595e1"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds typed Cloud user-message submission receipts.",
+          "sha": "e934edd68c73da93486320c77af672a015b4514a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex restricts guardian native multi-agent history to the OpenAI provider.",
+          "sha": "9abfbcea0d5b6e37b14cb32d5c42338872fdd10a"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds a sidebar chooser and floating workspace shortcut panels.",
+          "sha": "194f2662b8b63390416c44ebb7e6a3a35a845e3a"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds host reporting for terminal agent turn outcomes.",
+          "sha": "f69c660a83b5279653085390b9be9aad7e6fd2d1"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.5.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed stdio MCP servers on Windows leaving their child processes running after the server stops.",
+          "tag": "1.5.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed the tabs in /config during --remote-agent sessions from Local and Remote to TUI and Remote Agent.",
+          "tag": "1.5.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed agy acp to offer every model available to your account to every ACP client, where previously only a fixed list of editors were offered models other than Gemini.",
+          "tag": "1.5.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved how quickly the agent moves on after a terminal command exits while a background process it started still holds the command's output open.",
+          "tag": "1.5.1"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 37,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Touch selection, Copy and Paste in the web terminal.",
+          "sha": "1137075c78b9b00c4b7dedd80911be02b93bea6b"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds a + button to sidebar folders to start a new session there.",
+          "sha": "5a31a6d5f418ae6591d219bbaf2f45fe37ff4ee2"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds pi auth login and logout.",
+          "sha": "9b9cb30ae16e5802ba556b282b38fc41117ee5e1"
+        },
+        {
+          "kind": "New",
+          "text": "The terminal tool needs a turn the owner started.",
+          "sha": "2b78884e3ad92716b77f03b55815dce803770470"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed cmd-o in macOS JetBrains keymap opening file dialog instead of project symbols.",
+          "sha": "4ba7d82f6872cb5ee8adc122529e49ba28057c3a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed key equivalents for 'backspace' and 'delete' on macOS.",
+          "sha": "d01f1258376ec2fb498d8386e734b0dabdbb9fe5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Shows changes since a base branch in the git panel.",
+          "sha": "ddc9eda92552757d5800758c8d410403ef557a07"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 484,
+      "releases": [
+        "v2026.11.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Conversations survive more interruptions — Oversized turns retain useful history, and stopping the first Claude CLI turn no longer starts the next message from scratch.",
+          "tag": "v2026.11.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "More reliable channel replies — Telegram, Discord, and webhook conversations keep reaching the agent after request handlers or earlier turns finish.",
+          "tag": "v2026.11.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Safer Mac settings — Failed config saves no longer overwrite secrets, and turning off Tailscale exposure keeps Gateway authentication intact.",
+          "tag": "v2026.11.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Subagents keep their follow-ups through model and session changes, while parent sessions receive child approvals even with a custom session store.",
+          "tag": "v2026.11.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Android End Talk with a compatible Gateway stops listening without canceling accepted agent work, so its answer can still arrive in chat.",
+          "tag": "v2026.11.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prompt caching — Session tool definitions stay stable across turns.",
+          "tag": "v2026.11.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Showed read and write settings enabled on first install.",
+          "sha": "439d6eb82e28a2ef898c96e3688082b540ccc952"
+        },
+        {
+          "kind": "New",
+          "text": "Keyword search finds current records through superseded wording.",
+          "sha": "4d153a7bce0694922ae3f544ebdcb19ecef565bf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept reported context cap below configured window.",
+          "sha": "589214aaffb8d36c62903e37322f3085f1f47551"
+        },
+        {
+          "kind": "New",
+          "text": "Sent pending steers now without stopping the run.",
+          "sha": "a956ef1714527423cd63af107189e963db53dd7e"
+        }
+      ]
+    }
+  ]
+}

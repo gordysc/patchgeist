@@ -1,0 +1,109 @@
+{
+  "date": "2026-08-02",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "On Linux, T3 Code registers itself as the default handler for its links at startup.",
+          "sha": "69dfb7f09a473d270a8b127cb1c39836fa1c6bc4"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed gemini reasoning tokens not counted.",
+          "sha": "1882c33827cf0ce5c948b69ab5a87ed8f6790cf8"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports portable Agent Plugins throughout installation.",
+          "sha": "2b5bdcf67547860f2e5c5a605009a70026796b2b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Apps can now access onboarding hints in login completion notifications.",
+          "sha": "5157493c23713ac12034cf250ffb0a8ce0670277"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Optimize alternate-screen image and layout redraws.",
+          "sha": "73414d08b94d7db46d3fa66582c8fe3b02dabf72"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 4,
+      "releases": [
+        "v1.13.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed a panic when selections are added by tab-expanded column.",
+          "tag": "v1.13.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved CLI documentation by adding the missing --existing option.",
+          "tag": "v1.13.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Gruvbox parameter colors.",
+          "tag": "v1.13.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Shows the agent panel's full screen button as toggled.",
+          "sha": "66ed3027b8ca7fed0feeee91d1ce6346ccd4ac39"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed incorrect arguments passed to SCP & SFTP.",
+          "sha": "ce6f3af5f7ae2bbdb002c8ce5cc38e96179de811"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 545,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Redesign extension popup with settings panel.",
+          "sha": "fb7cb832cc422b06c93c50e0cd8fa906fc7de414"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Label Gateway connection settings for accessibility.",
+          "sha": "9bb7a3c8fd7a60284e2623f70e9f088ec74b3b36"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Cancel unread auth-failure bodies in web search.",
+          "sha": "397e09e1af63afb5adde507017a6a4c66c801b5e"
+        }
+      ]
+    }
+  ]
+}

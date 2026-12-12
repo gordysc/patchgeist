@@ -1,0 +1,177 @@
+{
+  "date": "2026-08-06",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 20,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Aligned composer inline chips with prompt text.",
+          "sha": "aa16c180e5850ab94c022d3e41e18350c2117deb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Cleared woke state on explicit thread actions.",
+          "sha": "4f5834ba72c5905a318c00456dd21271b2fa9d6f"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 44,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enabled cwd-scoped session tabs by default.",
+          "sha": "d35ca49c31710ed212286740f543222cacdb8d6f"
+        },
+        {
+          "kind": "New",
+          "text": "Added session import and export.",
+          "sha": "0cc507b8a93542a68ce632b17e933eb8e2e3c9db"
+        },
+        {
+          "kind": "New",
+          "text": "Added debug config command.",
+          "sha": "939da6a5e70167dfdbf8593fdd68ce4c46474723"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports plugin roots in the host skill loader.",
+          "sha": "bfb6a6ea226b4f2d710e09736bb08fd5d366db31"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles first-turn model switching and rollback correctly.",
+          "sha": "a17da5e6e4a5a9b45396f0693b0a4d5b9df06318"
+        },
+        {
+          "kind": "New",
+          "text": "Codex allows agent roles on full-history forks.",
+          "sha": "82b17bc724aa789c482d29c02a399faf3e2eafcf"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds a unified image budget.",
+          "sha": "0a0ebb85355113610dd3f7a3d8b36f68c33465fc"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.223"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed resuming a session after a mid-session /cd coming back empty.",
+          "tag": "v2.1.223"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed auto-compact to keep sessions on unrecognized model IDs within the assumed context window instead of letting them grow past it.",
+          "tag": "v2.1.223"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a rare hang when parsing unusual git push output.",
+          "tag": "v2.1.223"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a Bash permission bypass where a crafted command could hide parts of itself from permission checks.",
+          "tag": "v2.1.223"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed workflow scripts being able to use dynamic import() to run code outside the workflow sandbox.",
+          "tag": "v2.1.223"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 50,
+      "releases": [
+        "v0.84.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Model request transforms now apply headers to every authenticated provider request.",
+          "tag": "v0.84.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "RPC message updates now send deltas only, so clients must assemble them between message start and end.",
+          "tag": "v0.84.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Model registry refresh and API key methods now return richer results and require callers to handle cancellation and errors.",
+          "tag": "v0.84.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The session harness now uses durable lane based repositories, and the legacy JSONL and in memory repository APIs were removed.",
+          "tag": "v0.84.0"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can now access tool prompt contributions.",
+          "sha": "9ab91fb93e6bb755051de8d000a347a903dd32ec"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi preserves terminal interface wrapper routing.",
+          "sha": "666d8972ff0b6da5067e05973249760964194769"
+        },
+        {
+          "kind": "Improved",
+          "text": "Harness-v2 jsonl session atomic writes for forks & torn-tail truncation.",
+          "sha": "a838c069e6318edee8317eff759b74c3934745f0"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Improved working directory path resolution in the terminal tool.",
+          "sha": "b5796233bd92695da23b7965cd991552a9dbc0c6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed focus navigation across Changes and History.",
+          "sha": "d61e80b85debf0c56ecdcadf635ffa2660ddfd37"
+        },
+        {
+          "kind": "New",
+          "text": "Added horizontal scrollbars to wide tables.",
+          "sha": "51db7df7501e672fdfc9fa4875f43215329fc0d9"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 110,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Google Chat now redacts credentials echoed in API errors.",
+          "sha": "d64f5b6a096088f1739ecd0e8c2f7182a0e90ce7"
+        }
+      ]
+    }
+  ]
+}

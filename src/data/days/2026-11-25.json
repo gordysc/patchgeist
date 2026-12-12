@@ -1,0 +1,436 @@
+{
+  "date": "2026-11-25",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 286,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Apps can show a custom context menu when users right-click an image.",
+          "sha": "f9882cf1c1664081cef8e5a5d6fa678fed800b97"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can show an in-window menu when the system pop-up menu is unavailable.",
+          "sha": "08f11cd7804e78d231abf34dd5e2bbb5f77563ae"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 258,
+      "releases": [
+        "v0.1.12"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Subagents, side chats and linked threads open the same way.",
+          "tag": "v0.1.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fold accents in thread link picker search.",
+          "tag": "v0.1.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Matched transcript markers as bytes without a per-line latin1 string.",
+          "tag": "v0.1.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept chat open when branch actions finish after dismissal.",
+          "tag": "v0.1.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept reopened pairing link dialogs open on completion.",
+          "tag": "v0.1.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "File find scrolls to matches below wrapped lines.",
+          "tag": "v0.1.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Panel resize handle no longer covers the chat scrollbar on touch devices.",
+          "sha": "aacdaba15c98743bd7b4ed1c7c1522aa49db0326"
+        },
+        {
+          "kind": "New",
+          "text": "A run can declare its subject and be found by it.",
+          "sha": "8987ba39d496ade970f27f7fcf04ffe6d09121f1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Panel thread switches lay out the chat once before paint.",
+          "sha": "150a3c96996d64dcef3f6f680b607498c887b18f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Files panel Refresh reads only the folders on screen.",
+          "sha": "9de5a941eaa42914da08984220daaccb2d971ad2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pressing Escape while editing an issue title keeps the right panel sheet open.",
+          "sha": "44b787b5a020328381c34bf51d2773531d9c4e66"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 91,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed errors in the opencode skill and API reference.",
+          "sha": "1aee987a6010accd92764f8e3df2f491a165b216"
+        },
+        {
+          "kind": "New",
+          "text": "Added push notifications for the mobile apps.",
+          "sha": "4c2977b82ece65dfebc4c25058f76e4f8a241c61"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Moved subagents with their parent session.",
+          "sha": "05a8196c1e582dffb6938b5b98d7fee4f665ff69"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Checks connected providers in the session location.",
+          "sha": "1765c26657f88201dfb2ae4e9bc63976778f5c36"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 78,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles clipboard notices in the transcript overlay correctly.",
+          "sha": "76696132f04983e6283fdc97d8e7b11a4ca59f9b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now shows background command launches and late results in the terminal interface.",
+          "sha": "ad07f04e470afd3ed700d591c58f8ab7ae57b94f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Surface session lookup errors in the terminal interface.",
+          "sha": "2f83e4843fddcf15fb451224d973773a387254e9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves sidebar clicks when the terminal gains focus.",
+          "sha": "b420c7ca54e1caa01ebbba608b95495aaa304f69"
+        },
+        {
+          "kind": "Improved",
+          "text": "Suppress Kitty graphics replies on every pet image chunk.",
+          "sha": "db360f8b002039b3b54108a1432b724b0bff9c20"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.332"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added \"Always deliver\" to the prompt for held messages from other sessions.",
+          "tag": "v2.1.332"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the terminal freezing, and ignoring Ctrl+C, while a local MCP server floods its standard output.",
+          "tag": "v2.1.332"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved claude plugin marketplace add on Windows to wait and try again in some cases when another program.",
+          "tag": "v2.1.332"
+        },
+        {
+          "kind": "New",
+          "text": "Added skills from MCP servers (beta).",
+          "tag": "v2.1.332"
+        },
+        {
+          "kind": "New",
+          "text": "Added a footer line that stays while a flagged message has your session on a different model, until you pick one with /model.",
+          "tag": "v2.1.332"
+        },
+        {
+          "kind": "New",
+          "text": "Added a warning in VS Code and Desktop's Code tab when part of a session couldn't be saved, saying how to save it with /compact.",
+          "tag": "v2.1.332"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.5.17"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed mouse-wheel scrolling over an open bottom panel or /, @, or argument dropdown.",
+          "tag": "1.5.17"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the Orchestrator row in /model so that picking the same model and thinking Effort for both Planner and Executor runs single-agent directly on that model.",
+          "tag": "1.5.17"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed turns on Gemini Enterprise accounts with an empty prepaid wallet retrying repeatedly and reporting You have exhausted your quota on this model.",
+          "tag": "1.5.17"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the model picker in the message box of the Remote Control browser view being locked while a turn is running.",
+          "tag": "1.5.17"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved /usage to format quota refresh countdowns of 24 hours or longer in days, hours, and minutes (such as in 3d 3h 59m instead of in 75h 59m).",
+          "tag": "1.5.17"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 67,
+      "releases": [
+        "v1.6.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Notice settings are now configured individually, and the old cache notice setting is migrated to all four notice preferences.",
+          "tag": "v1.6.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added decision models on the Radius provider, callable from codemode models.classify().",
+          "tag": "v1.6.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /tree navigation adding the branch's prompts to Up-arrow history again on every navigation.",
+          "tag": "v1.6.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed first-time setup to show the colored pi logo and only ask about analytics.",
+          "tag": "v1.6.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added responseId to codemode models.classify() results.",
+          "tag": "v1.6.1"
+        },
+        {
+          "kind": "New",
+          "text": "One setting per transcript notice: cache misses, cache warming, compaction costs, and reasoning drops each have their own setting under Notices in /settings.",
+          "tag": "v1.6.1"
+        },
+        {
+          "kind": "New",
+          "text": "Pi can now resume sessions from the terminal using OSC 7577.",
+          "sha": "cf419553da817fefd2f86f170ff3e93eff0bfd28"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now shuts down cleanly when you press Ctrl+Break on Windows.",
+          "sha": "d3f8d7545b9fb039c26be7e3edb05297c83548a6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Plugins can still be reloaded after their folder is renamed.",
+          "sha": "5a2bbf09b82aa6069878d5b05c45149cd4f6d08a"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now loads Ant Ling models from models.dev.",
+          "sha": "9627ebab8e34bac905627500ac62c368d50c40b9"
+        },
+        {
+          "kind": "New",
+          "text": "Transcript notices are now shown by default.",
+          "sha": "cba14324c32135f91876a1d78f59f09b8d4b96b4"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 16,
+      "releases": [
+        "v1.30.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The file finder no longer pre-fills its query from selected text by default.",
+          "tag": "v1.30.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for GPT-6.1 Terra to the OpenAI provider.",
+          "tag": "v1.30.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed crashes on Windows when the display containing Zed's window changed.",
+          "tag": "v1.30.2"
+        },
+        {
+          "kind": "New",
+          "text": "Improved memory usage when saving long agent threads.",
+          "tag": "v1.30.2"
+        },
+        {
+          "kind": "New",
+          "text": "Updated the Git version bundled with Zed on macOS to 2.56.1.",
+          "tag": "v1.30.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for the Extra High thinking effort level for Gemini 4 Hydrogen (gemini-4-hydrogen).",
+          "tag": "v1.30.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added a model picker to the Git Panel's commit editor for choosing the model used for commit message generation.",
+          "tag": "v1.30.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated crash-handler to fix child processes hanging on macOS.",
+          "sha": "6ba65ce3be7fc08eec910088ea1472174aa4a002"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed case-sensitive path comparison on Windows.",
+          "sha": "dc1a4bfd0582ff16f8d45ea405185dec5ef3a751"
+        },
+        {
+          "kind": "Improved",
+          "text": "Search full lines in Vim visual line selections.",
+          "sha": "65bbc884e995e9ad9fb0e768ead53e1bec638ed4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reworked the provider around run-time model discovery.",
+          "sha": "ced6b5e2cd906fc432b98965572e2bac674647ab"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 447,
+      "releases": [
+        "v2026.11.10",
+        "v2026.11.9"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "macOS setup — Restored setup detection when running under bundled Bun.",
+          "tag": "v2026.11.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Browser handoff — Take over the agent’s browser from the Control UI Browser panel without stopping the agent.",
+          "tag": "v2026.11.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Durable work on macOS — Kept durable background commands running even when the Gateway restarts.",
+          "tag": "v2026.11.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Safer updates — Schedule automatic updates, rehearse upgrades with the incoming release, and recover interrupted package or source updates without starting over.",
+          "tag": "v2026.11.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Tool discovery — Opt in to a usage-ranked index for finding agent tools, including MCP tools.",
+          "tag": "v2026.11.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Chat controls — Steer a running conversation without stopping it, edit queued messages, and keep composer drafts across app restarts.",
+          "tag": "v2026.11.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Model configuration — Kept configured model rows.",
+          "tag": "v2026.11.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "doctor-root-default-model — 2026-11-29 — Agents.defaults.model.",
+          "tag": "v2026.11.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "doctor-canvas-host-root — 2026-11-29 — Plugins.entries.canvas.config.host.",
+          "tag": "v2026.11.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Complete ACP replies — ACP clients receive the whole reply when a prompt waits behind other work.",
+          "tag": "v2026.11.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Cheaper session forks — OpenAI session forks reuse the parent's prompt cache, and Anthropic forks stop writing cache checkpoints on their own one-off suffix.",
+          "tag": "v2026.11.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Browser screenshots — Kept screenshots working for background tabs in headed Chrome instead of timing out and blocking later captures.",
+          "tag": "v2026.11.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Made platform tool activity readable in chat.",
+          "sha": "4405bb6dad202e5c25d7a7acb8b285082e9eec9b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept long file extensions from crowding the Chat Files list.",
+          "sha": "76d935811895ecb7f7f8eec4dc9248f0b67ac81c"
+        },
+        {
+          "kind": "New",
+          "text": "Aligned per-agent model settings with global Models.",
+          "sha": "f5dbb2a16804d8080904dc93399b9a8bcc49b8a3"
+        },
+        {
+          "kind": "New",
+          "text": "Used the signed-in person's saved session pins.",
+          "sha": "6a864bcc96274e2e55be25f8df59dcbf19559c96"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Claude CLI models known only to the hosted catalog list a 128k context window.",
+          "sha": "ed4583908a358183c5d027000f7a4fb89ecac9ce"
+        }
+      ]
+    }
+  ]
+}

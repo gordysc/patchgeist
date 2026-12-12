@@ -1,0 +1,259 @@
+{
+  "date": "2026-03-06",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 111,
+      "releases": [
+        "v0.0.0-alpha.22",
+        "v0.0.0-alpha.21",
+        "v0.0.0-alpha.20"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Shift+Tab shortcut to toggle composer plan mode.",
+          "tag": "v0.0.0-alpha.22"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restrict spark to non-plus users & fast mode gpt5.4.",
+          "tag": "v0.0.0-alpha.22"
+        },
+        {
+          "kind": "Improved",
+          "text": "Inline pending approvals into composer header and actions.",
+          "tag": "v0.0.0-alpha.22"
+        },
+        {
+          "kind": "New",
+          "text": "Orchestration core and Codex plumbing.",
+          "tag": "v0.0.0-alpha.21"
+        },
+        {
+          "kind": "Improved",
+          "text": "Used project cwd when opening draft threads without a worktree path.",
+          "tag": "v0.0.0-alpha.21"
+        },
+        {
+          "kind": "New",
+          "text": "Added anonymous PostHog telemetry for provider lifecycle events.",
+          "tag": "v0.0.0-alpha.21"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed collapsed toast stack height and text wrapping overflow.",
+          "tag": "v0.0.0-alpha.20"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rendered changed files as expandable tree with aggregated diff stats.",
+          "tag": "v0.0.0-alpha.20"
+        },
+        {
+          "kind": "Improved",
+          "text": "Limited composer arrow-key mention jumps to adjacent mention boundaries.",
+          "tag": "v0.0.0-alpha.20"
+        },
+        {
+          "kind": "New",
+          "text": "Added plan interaction mode and user-input request handling.",
+          "sha": "12edc3455cf675d2e8000f508b38b79bc7743a88"
+        },
+        {
+          "kind": "Improved",
+          "text": "Soften chat composer focus border color.",
+          "sha": "9fa9cb4b31766eed28b9a6319ee7f88a52798f71"
+        },
+        {
+          "kind": "Improved",
+          "text": "Preferred base HTML icon for.html files.",
+          "sha": "0f208447ed78ba3bc7a3d7cee17f516bd18a67f2"
+        },
+        {
+          "kind": "New",
+          "text": "Added default collaboration mode preset for Codex turn starts.",
+          "sha": "551aebc6046f23eabcf0ea6dddab73619b83b2da"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 40,
+      "releases": [
+        "v1.2.20",
+        "v1.2.19"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Restored Bun stdin reads for prompt input.",
+          "tag": "v1.2.20"
+        },
+        {
+          "kind": "Improved",
+          "text": "Replaced Bun.which with npm which in OpenCode.",
+          "tag": "v1.2.20"
+        },
+        {
+          "kind": "New",
+          "text": "Added GPT-5.4 to Codex allowed models list.",
+          "tag": "v1.2.19"
+        },
+        {
+          "kind": "New",
+          "text": "Added project git init api.",
+          "sha": "d6e0f47361d2a5c38c012618895cbdc7a1af8960"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 47,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Accept two macOS automation input shapes for approval payload compatibility.",
+          "sha": "f9ce403b5a9c95f65855a36e960adaae23ab07cf"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds initial support for the new permission profile config language in config.toml.",
+          "sha": "f82678b2a466b3e6e30b8f1eb5ca2dbae528daa7"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.70"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed extra VS Code windows opening at startup on Windows when running from the VS Code integrated terminal.",
+          "tag": "v2.1.70"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved error message when microphone captures silence to distinguish from \"no speech detected\".",
+          "tag": "v2.1.70"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed plugins showing as inaccurately installed in /plugin.",
+          "tag": "v2.1.70"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed voice mode failing on Windows native binary with \"native audio module could not be loaded\".",
+          "tag": "v2.1.70"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed teleport marker not rendering in VS Code teleported sessions.",
+          "tag": "v2.1.70"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /security-review command failing with unknown option merge-base on older git versions.",
+          "tag": "v2.1.70"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 19,
+      "releases": [
+        "v0.56.3"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Claude-sonnet-4-6 model available via the google-antigravity provider.",
+          "tag": "v0.56.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed model switches through non-reasoning models to preserve the saved default thinking level instead of persisting a capability-forced off clamp.",
+          "tag": "v0.56.3"
+        },
+        {
+          "kind": "New",
+          "text": "Added claude-sonnet-4-6 model for the google-antigravity provider.",
+          "tag": "v0.56.3"
+        },
+        {
+          "kind": "New",
+          "text": "Added tmux setup documentation for modified enter key support.",
+          "tag": "v0.56.3"
+        },
+        {
+          "kind": "New",
+          "text": "Custom editors can now define their own onEscape/onCtrlD handlers without being overwritten by app defaults, enabling vim-mode extensions.",
+          "tag": "v0.56.3"
+        },
+        {
+          "kind": "New",
+          "text": "Pi preserves custom editor onEscape/onCtrlD handlers.",
+          "sha": "15b36cbee102c5638b6b2e7d18b9c352c2e59e8c"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 42,
+      "releases": [
+        "v0.226.5"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added GPT-5.4 and GPT-5.4-pro as available models when using your own OpenAI API key.",
+          "tag": "v0.226.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a crash when opening the settings UI.",
+          "tag": "v0.226.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed drag-and-drop in vertical terminal panels.",
+          "sha": "49ef20585df19bf0dbcbcbc8f5b3c40163dcfc43"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved keyboard navigation.",
+          "sha": "1418af673bf0c2e8e8ce9d0c9c70b9cb08e1e305"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed slow checkbox check/uncheck UI updates.",
+          "sha": "0e83147823f99c78306f85e643b9accbcbf726f0"
+        },
+        {
+          "kind": "New",
+          "text": "Added more verbosity for panic inside summaries for anchors with payloads.",
+          "sha": "2d0bd7cd04ab7d03428b9cf03a476cefe5f7e08e"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 144,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added web search to onboarding flow.",
+          "sha": "3d7bc5958dbd7f5c739b815e977b892e6fb40584"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Accept canonical session-key aliases in chat event routing.",
+          "sha": "726ef48c2ac8db3c7484e2a9219b0e072fd5a55a"
+        }
+      ]
+    }
+  ]
+}

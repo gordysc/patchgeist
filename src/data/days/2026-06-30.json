@@ -1,0 +1,216 @@
+{
+  "date": "2026-06-30",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Right panel tabs can now be closed with a middle click.",
+          "sha": "0615fd7df1ec04303dd13e86d9276aac3057096a"
+        },
+        {
+          "kind": "New",
+          "text": "Added Claude Sonnet 5 as the default Claude model.",
+          "sha": "9d66b104feb761cff07c305d570610112bb5c8dc"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 69,
+      "releases": [
+        "v1.17.12"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added workspace controls when starting a new session.",
+          "tag": "v1.17.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Enabled adaptive thinking for Claude Sonnet 5.",
+          "tag": "v1.17.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Showed stored token and cost totals in the session context.",
+          "tag": "v1.17.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pick better default small models across providers.",
+          "tag": "v1.17.12"
+        },
+        {
+          "kind": "New",
+          "text": "Added paged durable session history.",
+          "tag": "v1.17.12"
+        },
+        {
+          "kind": "New",
+          "text": "Added session permission request create and fetch endpoints.",
+          "tag": "v1.17.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Gate v2 edit tools by model.",
+          "sha": "524ee8fc03bbdb54799747af9254b85cb10252d3"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Clarified the wording of the safety notice.",
+          "sha": "020828170fb2224f0d7a7a243a1f7d21cc3df5ee"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.197"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Introducing Claude Sonnet 5: now the default model in Claude Code, with a native 1M-token context window and promotional pricing of $2/$10 per Mtok through August 31.",
+          "tag": "v2.1.197"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.0.14"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Allowed image pasting from the clipboard in local tmux sessions.",
+          "tag": "1.0.14"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed plugin import logic to copy the entire plugin directory.",
+          "tag": "1.0.14"
+        },
+        {
+          "kind": "Improved",
+          "text": "Enabled \"always proceeds\" mode for subagents to auto approve artifacts.",
+          "tag": "1.0.14"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 12,
+      "releases": [
+        "v0.80.3"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added inherited Anthropic Claude Sonnet 5 model support.",
+          "tag": "v0.80.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed resource notifications to stay before messages when resuming sessions.",
+          "tag": "v0.80.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed the default OpenAI model to gpt-5.5.",
+          "tag": "v0.80.3"
+        },
+        {
+          "kind": "New",
+          "text": "OutputPad controls horizontal padding for user messages, assistant messages, and thinking blocks.",
+          "tag": "v0.80.3"
+        },
+        {
+          "kind": "New",
+          "text": "Added session-name change events for extensions.",
+          "tag": "v0.80.3"
+        },
+        {
+          "kind": "New",
+          "text": "ExternalEditor lets Ctrl+G use a configured editor before $VISUAL/$EDITOR fallbacks.",
+          "tag": "v0.80.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updated generated model catalogue.",
+          "sha": "5c1a2977bc5f22e497e4db4e67164bdc834d85d8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi preserves run prompt during tool refresh.",
+          "sha": "fd6659dd5d32d67feaa7ce2ba5eeb87c5705149c"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Improved overall compilation stats after the telescope picker feature.",
+          "sha": "04efe79649b4bc0f47431455e9200c1c0c6349bc"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 69,
+      "releases": [
+        "v2026.6.11"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixes newer Google Chat direct messages sometimes being treated like group conversations.",
+          "tag": "v2026.6.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Discord and Telegram replies and mirrored chat history stay tied to the intended conversation more consistently.",
+          "tag": "v2026.6.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Telegram chats recover after one stuck message times out.",
+          "tag": "v2026.6.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Vercel AI Gateway users can now run models chosen from the live catalog.",
+          "tag": "v2026.6.11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Users no longer see a fast-mode reset notice while model fallback attempts are still running.",
+          "tag": "v2026.6.11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Completed channel replies no longer gain late progress notices.",
+          "tag": "v2026.6.11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preferred current thread session for inherited outbound replies.",
+          "sha": "5e572dcf781a03376ddb587828a1d711c420e1f8"
+        }
+      ]
+    }
+  ]
+}

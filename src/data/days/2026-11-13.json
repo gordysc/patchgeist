@@ -1,0 +1,340 @@
+{
+  "date": "2026-11-13",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 104,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Touch users can see every tab’s close button without hovering.",
+          "sha": "117128bff9201956bb1d04d105e4229ee61e0046"
+        },
+        {
+          "kind": "Improved",
+          "text": "Keyboard focus now moves only when its current control leaves the accessibility tree.",
+          "sha": "49f6d17c37e5ba28dbdbbeaecb263ebecc1be215"
+        },
+        {
+          "kind": "New",
+          "text": "Buttons can use a separate color while pressed.",
+          "sha": "4a072bb06d1b410989f444caf0c9095b8596a565"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 285,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added to another machine can find ignored files past the first 200.",
+          "sha": "f62fa296f065b6399fb68edf1863e6f4c831641b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Shell reads of a worktree or family no longer parse every thread payload.",
+          "sha": "2d8a843e6be9ca170f3bce98cc92ad76617b00c4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Gitea branch PR lookups no longer read the whole pull request list.",
+          "sha": "0a6b3ebe226a5438eba325c9fb17ca204db5b2ab"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Closing Settings no longer leaves it as a back/forward stop.",
+          "sha": "ab9e6a2792c5e65d3ef75d29327e0c4f7288adc4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Middle-clicking empty chat space on Linux no longer pastes into the composer.",
+          "sha": "3c1be119b9c55e0c9d7406cf1601573bf8200c0f"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 63,
+      "releases": [
+        "v2.3.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added support for freeform tool input on compatible models.",
+          "tag": "v2.3.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Tail reads no longer load the entire file into memory.",
+          "tag": "v2.3.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Local Windows shell commands now run through the process daemon.",
+          "tag": "v2.3.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added LM Studio decision-model support.",
+          "tag": "v2.3.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agents are now told when their session is a fork.",
+          "tag": "v2.3.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Subagents now always run in the background, return their session ID immediately, and report results to their parent whenever they become idle.",
+          "tag": "v2.3.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps message meta lines visible in the New timeline.",
+          "sha": "5b131f5995a9f7fad458c59a7a5e39686237beb8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pass stored message metadata to session request hooks.",
+          "sha": "2f886a2a5e0f22b813fe0c177105559b508abad5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hid zero session cost for OpenCode Go.",
+          "sha": "46aefe3da30553099a8b8434d65aff1029a03235"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Give local model discovery 15 seconds instead of 1.",
+          "sha": "fbdb81d72644c2ca8f51cf5e3ddbcf3ff8a7dabf"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 81,
+      "releases": [
+        "rust-v0.169.0",
+        "rust-v0.168.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The opt-in terminal workspace supports multiple side-chat tabs.",
+          "tag": "rust-v0.169.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The terminal no longer stays busy waiting for MCP servers that a shared app server did not report.",
+          "tag": "rust-v0.169.0"
+        },
+        {
+          "kind": "New",
+          "text": "Searched older tasks from the agent command center by name, prompt preview, or working directory.",
+          "tag": "rust-v0.169.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added or edit custom model providers from the terminal.",
+          "tag": "rust-v0.169.0"
+        },
+        {
+          "kind": "New",
+          "text": "Browse model providers under Sessions → Model providers and choose the default for new chats.",
+          "tag": "rust-v0.168.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Local TUI history and resume pickers filter newly created threads by the signed-in ChatGPT account.",
+          "tag": "rust-v0.168.0"
+        },
+        {
+          "kind": "New",
+          "text": "Attached recordings when using an audio-capable model.",
+          "tag": "rust-v0.168.0"
+        },
+        {
+          "kind": "New",
+          "text": "Fullscreen Codex displays image previews and pets in tmux on Ghostty and Kitty with allow-passthrough all.",
+          "tag": "rust-v0.168.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles bazel tool resolution for bubblewrap and voice builds correctly.",
+          "sha": "c123aa2c10e3a11e17d67617f98c19169da13149"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds default model provider selection to the app server.",
+          "sha": "c5ef97aa892c7ec9b651ec5da9f471571cad4e15"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds opt-in file-backed tool audio.",
+          "sha": "5158e9780e7c7983efb899baf4a427b313587b22"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds optional release IDs to cloud plugin source locations.",
+          "sha": "f941a5fb927b429e2575cf32da8b27472255683a"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.325"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a note for Claude when a sandboxed git checkout, git stash or autostash pull cannot update protected files such as those in .claude.",
+          "tag": "v2.1.325"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a security issue in how zstd-compressed responses are decoded.",
+          "tag": "v2.1.325"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed read-only git commands to ask first in a repository that isn't the project's or one you trusted.",
+          "tag": "v2.1.325"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed subagents on a different model sizing file reads and MCP results with the main session's model.",
+          "tag": "v2.1.325"
+        },
+        {
+          "kind": "New",
+          "text": "Added a line under the error shown when your organization's policy blocks a request, saying how to continue: run /rewind and change the message, or run /clear.",
+          "tag": "v2.1.325"
+        },
+        {
+          "kind": "New",
+          "text": "Added a spinner tip in VS Code and similar integrated terminals about re-running a notebook cell, shown once Claude has read or edited a Jupyter notebook.",
+          "tag": "v2.1.325"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.5.8"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added context window usage updates to agy acp sessions, so editors such as JetBrains AI Chat can show how much of the model's context window the conversation is using.",
+          "tag": "1.5.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved the first message of a conversation in --remote-agent sessions.",
+          "tag": "1.5.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed hook commands on Windows that contain double quotes.",
+          "tag": "1.5.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a single empty or corrupted queued message file.",
+          "tag": "1.5.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a security issue in the terminal sandbox's network proxy where a command could get around path-based network rules.",
+          "tag": "1.5.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed always-allow command rules on Windows so they can no longer be bypassed when the shell is cmd, cmd.exe, powershell.exe, pwsh.exe, or a full path to one of them.",
+          "tag": "1.5.8"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 40,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi keeps read's non-vision image warning out of what the model gets.",
+          "sha": "4be4cb4f5e9c64bf730ee2036ebac2ce9f97a6cf"
+        },
+        {
+          "kind": "New",
+          "text": "Prompt anywhere button and touch picking.",
+          "sha": "d9aa1982d1dc80f8323e03a69539d61bb2fe30a0"
+        },
+        {
+          "kind": "New",
+          "text": "Prompt anywhere, a scope prompt overlay.",
+          "sha": "a805077235934fb19d4f1784d152d366ce1cd476"
+        },
+        {
+          "kind": "New",
+          "text": "The app kit's sign-ins (was Sessions).",
+          "sha": "ff7414d5130e898bf4a931ae04281a9a8b59381f"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed safe-area insets under a strict style CSP.",
+          "sha": "5a40bc8bd78da92ea3b1ed143dd1208a0e4a3567"
+        },
+        {
+          "kind": "New",
+          "text": "Added an icon-only variant to the toggle button component.",
+          "sha": "69239eb54067293f1b646a7dd7f83fc4f62af728"
+        },
+        {
+          "kind": "New",
+          "text": "Added corgi to the Nix dev shell.",
+          "sha": "83df5df635ed97ca6425d16659ad0307865ed93b"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 298,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Let users take over the agent's browser from the Browser panel.",
+          "sha": "3f3769a9355c26a9ade552070784c63586376fdd"
+        },
+        {
+          "kind": "Improved",
+          "text": "Shared policy decisions across session lineage.",
+          "sha": "5d3d341eda2187d8d2710bf11432e7e2065d55e9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Refresh voice wake after microphone permission changes.",
+          "sha": "a48a3175600e3cad5554128a4cf0012c4e65d9ad"
+        },
+        {
+          "kind": "New",
+          "text": "Role definitions no longer turn on named-role enforcement without a default.",
+          "sha": "9fc96c43e5d20f5723e82b584523d21d436dac65"
+        },
+        {
+          "kind": "New",
+          "text": "Switched command palette between Search and Compose.",
+          "sha": "9b11465147cb3e6567940da1ea9f6ff0616d4d7c"
+        }
+      ]
+    }
+  ]
+}

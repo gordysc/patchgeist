@@ -1,0 +1,204 @@
+{
+  "date": "2026-08-08",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Sidebar v2 is now the default sidebar.",
+          "sha": "0de9540739369301d5056870deeee3f258a03b14"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Zoom shortcuts no longer die when the preview browser has focus.",
+          "sha": "06404107261cae24394d6abe39984fb445c5aff5"
+        },
+        {
+          "kind": "New",
+          "text": "One sheet for model and thread settings.",
+          "sha": "30164cb1ba8ea05fdd6be69215dba2cc2f0e2aa8"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 25,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Shows external worktree session labels.",
+          "sha": "79a493e7f58989c474634fd8a7fe66946d9f4951"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports asynchronous command hooks.",
+          "sha": "6f647caa9bd62b16824cf5efc8e4575090feddf4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses step environments for Guardian approval reviews.",
+          "sha": "dd43a9967ff19ce2b96282d2fd5cbdd2022a9b11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex keeps external agent detection from blocking config requests.",
+          "sha": "f65ea998c7536fffd89e4e4d4c90ab135eb8b0f9"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.226",
+        "v2.1.225"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Version 2.1.226 includes bug fixes and reliability improvements.",
+          "tag": "v2.1.226"
+        },
+        {
+          "kind": "New",
+          "text": "Added a workspace trust prompt to claude agents for untrusted directories, matching the behavior of claude.",
+          "tag": "v2.1.225"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed cross-session messages staying parked without a notice or expiry in headless sessions and during startup.",
+          "tag": "v2.1.225"
+        },
+        {
+          "kind": "Improved",
+          "text": "SendMessage: a Remote Control recipient you already confirmed is never swapped for a same-named session on this machine when its own list couldn't be checked.",
+          "tag": "v2.1.225"
+        },
+        {
+          "kind": "New",
+          "text": "Added gateway spend-limit support to Claude Code's usage warning.",
+          "tag": "v2.1.225"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed conversation history breaking on Remote Control session resume after very large conversations were compacted.",
+          "tag": "v2.1.225"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pi now supports clearing session names.",
+          "sha": "7bdb16c28d794a5ff8e7485479c8e37eccd9a8d8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi stops recompositing full-width rows in the alt-screen painter.",
+          "sha": "18dee5f0a89f41466e876cbbbfe77635cd250882"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added starts open setting to terminal panel.",
+          "sha": "08827f9208b4848d62f3faf86ffa15155966d63c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Avoided UTF-16 false positive with embedded ASCII.",
+          "sha": "d2779c344350bcac5efabf840bbd31ba5b866ab4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Suggest windows-batch extension for Batch files.",
+          "sha": "e9b5778e420fc69702630e1c12a93bb55c11486f"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 211,
+      "releases": [
+        "v2026.6.34",
+        "v2026.6.33"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "OpenCode Go — Used the documented hy3 model identifier instead of the failing hy3-preview alias.",
+          "tag": "v2026.6.34"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stronger channel recovery — Pending channel work resumes after recovery, acknowledgements are idempotent, and sustained Discord gateway bursts stay bounded.",
+          "tag": "v2026.6.34"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex native subagents — Retained the parent app-server subscription and recognize multi-agent V2 child activity until a yielded child completion reaches its requester.",
+          "tag": "v2026.6.34"
+        },
+        {
+          "kind": "Improved",
+          "text": "Safer operator diagnostics — Command and status surfaces keep owner-only actions protected and prevent credentials from appearing in account URLs or summaries.",
+          "tag": "v2026.6.34"
+        },
+        {
+          "kind": "Improved",
+          "text": "Extended-stable hardening — This maintenance release carries targeted security and reliability repairs without adding new release-line features.",
+          "tag": "v2026.6.34"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Dependency security — Updates production dependency resolutions for patched brace-expansion, PostCSS, fast-uri, ip-address, and Undici versions.",
+          "tag": "v2026.6.34"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Safer credential recovery — Service restarts preserve SecretRef-backed Telegram credentials, and OAuth repair no longer overwrites an already-valid destination profile.",
+          "tag": "v2026.6.33"
+        },
+        {
+          "kind": "Improved",
+          "text": "More reliable long-running agents — Run release, liveness checks, and watchdog semantics now distinguish genuine stalls from active long model calls and wedged backends.",
+          "tag": "v2026.6.33"
+        },
+        {
+          "kind": "New",
+          "text": "Scheduled update campaigns with countdown, dev-channel auto-update, and Updates settings page.",
+          "sha": "e3de98a451b480d1e52cd96c62ba850ab2042660"
+        },
+        {
+          "kind": "Improved",
+          "text": "Consolidate dashboard chat visibility into one Chat/Split/Dashboard toggle.",
+          "sha": "2d5ff4768cd2df5008881ebd5dad765b5baee580"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reveal question prompts without scroll overlap.",
+          "sha": "99afb31626b3597152c66077c3af6ab74ba7fe74"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept voice turns working after malformed terminal output.",
+          "sha": "f7d31bdc56699f9faf056a2dc254b0fec6b9ce3e"
+        }
+      ]
+    }
+  ]
+}

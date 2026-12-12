@@ -1,0 +1,319 @@
+{
+  "date": "2026-10-30",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 193,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Rune’s Mermaid renderer now supports mind maps, timelines, journeys, git graphs, and quadrant charts.",
+          "sha": "c5632ec9ac376f98f525ed36dca137b8e7e297cf"
+        },
+        {
+          "kind": "New",
+          "text": "Content rows can expand and fold with an animation.",
+          "sha": "769d74ba05d2e774d6fc06cb1f8ae9048b75bee0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The web target is now marked experimental instead of unavailable.",
+          "sha": "d94a420eea4f906628bc93f9d9ec0b250bbe444b"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 274,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The git actions panel no longer re-renders on every streamed update.",
+          "sha": "aaee7743f813984cdf2d266e99f22cea4f28ca6e"
+        },
+        {
+          "kind": "New",
+          "text": "Homepage quotes now come from well-known devs.",
+          "sha": "96c21aaca1d78e1bfc7bae3c68b635ba22ef13f3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Chat Markdown parses about twice as fast with the same output.",
+          "sha": "5b357b3b894e8255ebd3049c8ef826b93c20c9e4"
+        },
+        {
+          "kind": "New",
+          "text": "Files sent without text show as file cards.",
+          "sha": "1da41f949950bda57f45dc73effb7543037c844f"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 121,
+      "releases": [
+        "v2.2.5",
+        "v2.2.4",
+        "v2.2.3"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added keyboard shortcuts to choose a worktree and its base branch, shown in tooltips, and a shortcut to toggle shell mode.",
+          "tag": "v2.2.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Compaction now caps its prompt at the model's context window when the input limit is larger.",
+          "tag": "v2.2.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Compaction.buffer accepts a percentage of the model's context window, such as \"20%\", in addition to a token count.",
+          "tag": "v2.2.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "LiteLLM context window errors now trigger compaction instead of stopping the session.",
+          "tag": "v2.2.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reasoning is no longer turned into plain text when you switch models or resume an interrupted response.",
+          "tag": "v2.2.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added guided Claude Agent installation, sign-in, connection checking, and recovery from Needs sign-in.",
+          "tag": "v2.2.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Extended the vertical session-tab activity pulse across the full tab width.",
+          "tag": "v2.2.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Simplified the session location popover and made long paths easier to read.",
+          "tag": "v2.2.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved prompt cursor styles applied by plugins when themes or unrelated prompt state change.",
+          "tag": "v2.2.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept terminal tab clicks and rename fields attached to the intended tab.",
+          "tag": "v2.2.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Listed matching commands before sessions in command-palette search.",
+          "tag": "v2.2.4"
+        },
+        {
+          "kind": "New",
+          "text": "Added the built-in Claude Agent provider.",
+          "tag": "v2.2.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Removed a session’s persistent terminals when the session is deleted.",
+          "tag": "v2.2.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Faster Long Sessions in Desktop: Streaming replies and long conversations now do much less rendering work.",
+          "tag": "v2.2.3"
+        },
+        {
+          "kind": "New",
+          "text": "Added separate project and worktree actions to the new-session control.",
+          "tag": "v2.2.3"
+        },
+        {
+          "kind": "New",
+          "text": "Added separate managed-policy actions for connecting to integrations and using integrations, MCP servers, skills, and plugins.",
+          "tag": "v2.2.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Used Claude Code in OpenCode: Install Claude Code, run claude auth login, then select Claude Agent in /connect to use your Claude Code login and models.",
+          "tag": "v2.2.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps the mobile drawer open while a session loads.",
+          "sha": "50ea8d5003244ca7055786efdc6aea8bc9128048"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Ship the Icon Composer app icon on macOS.",
+          "sha": "1bf82105f095fc0c29ed68ac6bd8ef255bac62e2"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 56,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enabled cross-backend session switching in the terminal interface.",
+          "sha": "1da2aefe001b333340fe8b012b18b072c49cc743"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports app settings in plugin configuration.",
+          "sha": "b9858217d89c29e5624592970b1231306993859a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex resolves network approval prompts when their requests end.",
+          "sha": "4969675f0120bbd1052998b2669094496bdc97e0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex makes viewed image paths clickable in the terminal interface.",
+          "sha": "a795f961be68383738e56ac396742b3e8451696a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves apps usage instructions in model catalog messages.",
+          "sha": "22fbf8de8ec18144c770dc94bf1efbebc08688b3"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.314"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added permissions.blockWritesOutsideWorkingDirectories: Write, Edit and NotebookEdit refuse paths outside the working directories in every permission mode.",
+          "tag": "v2.1.314"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed an administrator's TLS trust settings in managed settings not being applied in Claude Desktop sessions.",
+          "tag": "v2.1.314"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved /context speed in sessions with ten thousand or more MCP tools.",
+          "tag": "v2.1.314"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed claude -p exiting with code 0 and no output when startup failed.",
+          "tag": "v2.1.314"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed pasting an image over SSH to a Linux machine doing nothing silently.",
+          "tag": "v2.1.314"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Bedrock sessions with many images failing every turn and /compact with \"400 Input is too long.\" instead of removing older images and compacting.",
+          "tag": "v2.1.314"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.4.12",
+        "1.4.11"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Plugins can make API keys optional for services that also work without sign-in.",
+          "tag": "1.4.12"
+        },
+        {
+          "kind": "New",
+          "text": "Added a billing model choice after you sign in with Google Cloud.",
+          "tag": "1.4.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the /plugin Discover tab for long shelves: each shelf now shows its first 6 plugins followed by a ⋯ N more.",
+          "tag": "1.4.11"
+        },
+        {
+          "kind": "New",
+          "text": "Added terminationBehavior to PreInvocation hooks: returning \"terminate\" stops the turn before the model is called.",
+          "tag": "1.4.11"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 28,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Rank tool search like the coding agent.",
+          "sha": "c7372af4201aaa0c049f63c198e765cb4a2e3013"
+        },
+        {
+          "kind": "New",
+          "text": "V2 slice 7c, plugins component and per-plugin load and reload.",
+          "sha": "a14cdf90f0a76532f3e20bc3c01872837cef24ba"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Start WSL interop helpers from / and report external editor failures.",
+          "sha": "6454d07ec3d28324029dd85c067c5c70fe52233a"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed vertically misaligned author cells in Git graph.",
+          "sha": "bfd1dd484b716e6b37cd49e3509b3354ad8e52e3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed project search focus/action context.",
+          "sha": "70b1b91b73ee12930b4e3375d68657e9591b1921"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 552,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Avoided duplicate work in diff and file reads.",
+          "sha": "9c4b91bdd5c3c2646d2a150d73ac5b988b18e05b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Avoided rewriting unchanged sandbox ignore files.",
+          "sha": "95fa337a11e90a2f6882b6489664992a66ae28b6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Cut full chat-history downloads from 13 to 1 across refreshes.",
+          "sha": "2065ceecbe467c3146928c9d56222a3e96cc825c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Prepare generation authority off-thread for file writes.",
+          "sha": "b1a2aa2c3f32088b1426a210167ce82b05c591c4"
+        }
+      ]
+    }
+  ]
+}

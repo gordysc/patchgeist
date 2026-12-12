@@ -1,0 +1,248 @@
+{
+  "date": "2026-09-10",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 31,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Kept Android markdown icons aligned with text.",
+          "sha": "444fd8badd265ddde33babf2a21bf3f527334e98"
+        },
+        {
+          "kind": "New",
+          "text": "Used a compact right-panel surface menu.",
+          "sha": "dfa345b3697a9117364cc6730a1598d6c27096f2"
+        },
+        {
+          "kind": "New",
+          "text": "Target concurrent agent sessions across hosts.",
+          "sha": "7734c6d71b6dd5df9c9b4856cff8e419b8837fe8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fit provider update text inside sidebar notices.",
+          "sha": "21d744039bf76c072c875886ee497e391a0dd430"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 36,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added session compaction and generate hooks.",
+          "sha": "3edbc8822520e51dca9954b73e2712ecf2884443"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Run compaction hooks before appending the summary prompt.",
+          "sha": "1417976257a793df07a1b6b0e4d946f58845c5e4"
+        },
+        {
+          "kind": "New",
+          "text": "Added substr, well-formed, and Date string methods.",
+          "sha": "1452aadc8741fc873ca57b528ecdae61fe4c9aee"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 61,
+      "releases": [
+        "python-v0.154.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added ExternalMessage to synchronous and asynchronous run() and turn() calls.",
+          "tag": "python-v0.154.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Some previously unknown notifications now have typed payloads.",
+          "tag": "python-v0.154.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Manually constructed or late-joining turn handles receive events from their attachment point.",
+          "tag": "python-v0.154.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex keeps voice sessions alive through mute and audio backlog.",
+          "sha": "28f43b0417ab19632f7e53d17806b98151d6b9a0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds /voice settings to choose a voice for future conversations.",
+          "sha": "9c9451131fefe6c76e6dd97e8098300298442e64"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex refreshes global instructions at model-request boundaries.",
+          "sha": "935ac7710da6d33cf700b3fd953a878f9e1c4535"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex restricts login setup redirects to known platform origins.",
+          "sha": "1b83e5cdf99889e72fbf3f92d9848fdf31de652e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves turn triggers across delegated agent work.",
+          "sha": "e004dc6a4b36f58086083cfa1cce47bf3c518bed"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.268"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added browser-tab icons for published artifacts, chosen by Claude to match each page.",
+          "tag": "v2.1.268"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Claude sometimes replying \"your message came through empty\" after an MCP tool call.",
+          "tag": "v2.1.268"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved Claude in Chrome: long page reads now stay inline instead of being saved to a file and read back.",
+          "tag": "v2.1.268"
+        },
+        {
+          "kind": "New",
+          "text": "Added the gatewayInternalNetworks managed setting.",
+          "tag": "v2.1.268"
+        },
+        {
+          "kind": "New",
+          "text": "Added configDirectory to the output of claude auth status --json.",
+          "tag": "v2.1.268"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed plugin and marketplace errors showing a token or password from a git source URL.",
+          "tag": "v2.1.268"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.2.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Improved half-page scrolling across all scrollable views.",
+          "tag": "1.2.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed unnecessary filesystem customization discovery walks running on every user message even when no slash command is invoked.",
+          "tag": "1.2.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed older conversations failing to load with an unknown step type error when resumed.",
+          "tag": "1.2.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed every log line in cli.log and background daemon subcommand output being prefixed with a spurious ERROR: logging before google.Init message.",
+          "tag": "1.2.0"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enabled Fireworks Messages deferred tool loading.",
+          "sha": "d92eb8d4b13a2033e1ab2b32ee8e4354980210f1"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now supports per-model compaction token budgets.",
+          "sha": "46bde88a1cd752966aa2a357d292e83aff98b132"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Send OpenRouter session affinity headers by default.",
+          "sha": "bbb61e34aaf231639fdaaad1adbd757947034eac"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed inline assistant fallback model selection.",
+          "sha": "9e636045f74d3d431abe9873d2b8d2962e614c98"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed dragged folders remaining highlighted even after the drag has ended.",
+          "sha": "1a84d5d92bd7d6c1cabb116062650af545783fe9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed built-in prompt not capturing focus when removing remote servers.",
+          "sha": "a57ba9b17c433ea1ebfdec8f649f4fa5a402d03b"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 626,
+      "releases": [
+        "v2026.6.35"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Release packaging — Refreshed the generated Plugin SDK API baseline so the published package preflight verifies the release surface.",
+          "tag": "v2026.6.35"
+        },
+        {
+          "kind": "New",
+          "text": "Added plugin setup, status, refresh, and catalog search.",
+          "sha": "a37eb17fdfd688e0ed7e7be31950381cf15fb9bd"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed unreachable application search.",
+          "sha": "db5371a3b60c34f18b5711e63d2f9c97c43fdded"
+        },
+        {
+          "kind": "New",
+          "text": "Compact the Mentions footer and surface Inbox settings.",
+          "sha": "a1f920995f2b1c5642602d79c90c9bd9817f944d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Limit chat integration descriptions to two lines.",
+          "sha": "5501fa9657bfcea6de967b9d3ac461b5ab69e7c4"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed window discovery on the first action.",
+          "sha": "8cdc80a2071863c6c4ee53e9704cf58e78ab63a1"
+        }
+      ]
+    }
+  ]
+}

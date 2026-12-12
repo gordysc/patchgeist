@@ -1,0 +1,221 @@
+{
+  "date": "2026-09-08",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 65,
+      "releases": [
+        "v0.0.40"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Open the thread screen as soon as a new task is submitted.",
+          "tag": "v0.0.40"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept pending messages in the chat timeline.",
+          "tag": "v0.0.40"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hid changed-files navigator and restore refresh in raw diff fallback.",
+          "tag": "v0.0.40"
+        },
+        {
+          "kind": "New",
+          "text": "Group onboarding project import by repository.",
+          "tag": "v0.0.40"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Showed connection status in the floating pill instead of a second one.",
+          "tag": "v0.0.40"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Scroll short source files from blank space.",
+          "tag": "v0.0.40"
+        },
+        {
+          "kind": "New",
+          "text": "Added cross-platform window capture.",
+          "sha": "299404a754f52c02c69634528d8856b3c93b378c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Opened pull request markdown links in the panel.",
+          "sha": "d081ab7abc16a21570d3d96948acb6c1f8d847a4"
+        },
+        {
+          "kind": "New",
+          "text": "Accept file drops into sidebar threads.",
+          "sha": "b5d89038ae72142038dfa8cf69d49b7a607fe98e"
+        },
+        {
+          "kind": "New",
+          "text": "Showed project favicon in new-thread project picker.",
+          "sha": "12391bd0d38eef6655b7a9f8945d0cb5febadc2b"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 54,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Name hosted provider opencode web search.",
+          "sha": "1ead17547b27c167d0838a40b5ea8b9a3ca96c38"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Map Bedrock OpenAI reasoning effort for inference-profile model IDs.",
+          "sha": "83288921f634792ecd4ddbf0a5b9cdb5c43204ae"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 59,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles transcript viewer restoration and half-page scrolling correctly.",
+          "sha": "095da4b7e8b70b01afb5c6131ef926dcb8c0d85d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Scope model catalog caches to the current provider and auth identity.",
+          "sha": "f046cf35df0978a628d78a7d4bb6b1d3362a27dd"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds cancellation for native user-verification RPCs.",
+          "sha": "82d4a989124d6786b1145f871a7ca610cdc220a4"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.266",
+        "v2.1.265"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed proxy setups unexpectedly requiring Cloud gateway sign-in after the previous update.",
+          "tag": "v2.1.266"
+        },
+        {
+          "kind": "New",
+          "text": "Added user.email and user.groups to the telemetry Claude Desktop and Cowork send through a Claude apps gateway, matching terminal sessions.",
+          "tag": "v2.1.265"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a plugin path containing a backslash bypassing the symlink containment check on macOS and Linux.",
+          "tag": "v2.1.265"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the time to resume long sessions that read many files.",
+          "tag": "v2.1.265"
+        },
+        {
+          "kind": "New",
+          "text": "Added a 1 GB cap on tool results saved to disk.",
+          "tag": "v2.1.265"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for pointing --plugin-dir at a folder of plugins: each child folder with a manifest loads, and children added or removed while running are picked up.",
+          "tag": "v2.1.265"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed plugin directories whose names begin with two dots being wrongly refused as outside the plugin root.",
+          "tag": "v2.1.265"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi runs input handlers for queued messages.",
+          "sha": "faa9863cb8b54689f1d0c2df9dbab1ee1fa9de19"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed connecting to devcontainers, ssh, or wsl, with a locally built Zed.",
+          "sha": "3384317a9931a21bb5ad8706f0f9d82cb02a71ec"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stopped sharing private files through project search.",
+          "sha": "10676bad1dc13cfebd4f9c63ac536fa1c232cabe"
+        },
+        {
+          "kind": "Improved",
+          "text": "Unify copy actions for agent panel and markdown.",
+          "sha": "6f72bdb7b241a16bd3d9c1b01ae7edea149440b9"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 647,
+      "releases": [
+        "v2026.9.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "OpenClaw requires Node 24.16.0 or later on the 24.x line, or Node 26.1.0 or later.",
+          "tag": "v2026.9.3"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Plugin authors need to update imports for execution policies, approvals and channel media helpers.",
+          "tag": "v2026.9.3"
+        },
+        {
+          "kind": "Breaking",
+          "text": "File search and directory callbacks now return results in the content field of their details.",
+          "tag": "v2026.9.3"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Each agent now owns its own writable Workshop skills collection.",
+          "tag": "v2026.9.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Update admission and rehearsal — Rehearse core and plugin changes in isolated candidate copies.",
+          "tag": "v2026.9.3"
+        },
+        {
+          "kind": "New",
+          "text": "Added selected text to the main chat composer.",
+          "sha": "513544465da34f7a73e091ed0fccdfcf1ffb57b8"
+        },
+        {
+          "kind": "New",
+          "text": "Replaced chat timeline with compact left rail.",
+          "sha": "1f4517ae9b79d1596fdfe36207f4f004cef405f8"
+        }
+      ]
+    }
+  ]
+}

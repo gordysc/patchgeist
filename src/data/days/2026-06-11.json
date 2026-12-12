@@ -1,0 +1,139 @@
+{
+  "date": "2026-06-11",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Reduced repeated checks for Git status.",
+          "sha": "0baf1986e8261c62035cbebc326d0da4ffd2defb"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 31,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added v2 session API endpoints.",
+          "sha": "8bf0675997675b1d2af05b07614fc33e47517dd7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Shows terminal tool failure labels.",
+          "sha": "a150424c16c5cdf58669ec4f70db3e1b7b6e8c9b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reuse source git objects to avoid re-hashing huge repos.",
+          "sha": "51891d56e748779a95b19d056328fecdd1e1397e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented gemini incompatibility with some tools.",
+          "sha": "2e71292f2f7af6110a97ee3e4fa348fd9a54ebe3"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 59,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Preferred managed Bedrock auth in model provider.",
+          "sha": "b7a5d81f840673a2198c762a1cfa4c73bbc82c54"
+        },
+        {
+          "kind": "Improved",
+          "text": "Route image extension reads through turn environments v2.",
+          "sha": "19ce6394af86b5e721f648cb9b68e52c2cb1f1ea"
+        },
+        {
+          "kind": "Improved",
+          "text": "Loaded user instructions through an injected provider.",
+          "sha": "236b50125d7b3ef0a4a2d9e629ae67fa2bf431af"
+        },
+        {
+          "kind": "Improved",
+          "text": "Print terminal interface session info on fatal exits.",
+          "sha": "9d88e299a795a00c0e57498302d02fa28f37de0f"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.173"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Claude Code now removes the redundant million-token context suffix from Fable 5 model names.",
+          "tag": "v2.1.173"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Forked sessions skip first-time setup.",
+          "sha": "1da903983ad72c60995507e813a00bb2bd6faf09"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed two random bugs in macOS process spawning.",
+          "sha": "60ed56b372dba2befe0361ff8b433a29c44562f0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed shadow and gradient artifacts on transparent windows.",
+          "sha": "715cd42d36674891e92daf1932d7c655392e45c9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed ACP permission dialog keyboard shortcuts not working.",
+          "sha": "d130d03f5d740ea82d551f8d172a8a1e6326a5e5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed file descriptor leak when process spawning failed on macOS.",
+          "sha": "e1bfcf85db56f75a2f6d67143aad2da22c3d2240"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 149,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Report keyless web search providers as ready.",
+          "sha": "9be1699074bf782c06ba95a44286077e792347d1"
+        },
+        {
+          "kind": "New",
+          "text": "Deliver inter-tool commentary as standalone verbose progress messages.",
+          "sha": "a397fcabd9e624be776aa31d69d5735712e2f3bc"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved user model override across daily/idle rollover.",
+          "sha": "8e81bf774e30e09572407259201a953fca8cfc29"
+        }
+      ]
+    }
+  ]
+}

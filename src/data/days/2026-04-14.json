@@ -1,0 +1,226 @@
+{
+  "date": "2026-04-14",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Emit plan events for TodoWrite during input streaming.",
+          "sha": "0d280262f6c9dcaf529376b2007dc7447f86fa3c"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 42,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Keeps GitHub Copilot compaction requests valid.",
+          "sha": "f9d99f044df4d506aac897a1c27d1a0b1f894ae9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stopped emitting user message chunk during session/prompt turn.",
+          "sha": "a8f9f6b7059bc9edf8184f8ebddf32dd1c6030e8"
+        },
+        {
+          "kind": "New",
+          "text": "Added experimental.compaction.autocontinue hook to disable auto continuing after compaction.",
+          "sha": "34e2429c492495d059cbc63b86d02a58a1b3ca65"
+        },
+        {
+          "kind": "New",
+          "text": "Added --sanitize flag to opencode export to strip PII or confidential info.",
+          "sha": "3695057bee6a2d6810e4b569632d6e49b7522d6f"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 34,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex adds session source to client metadata.",
+          "sha": "61fe23159ed275e444e9b7614bb59a3ac4639f2a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adjust default tool search result caps.",
+          "sha": "78835d7e6321448697823989ce309b12da78f763"
+        },
+        {
+          "kind": "Improved",
+          "text": "Redirect debug client output to a file.",
+          "sha": "d013576f8bd8f03144881a3756332e3e1079283c"
+        },
+        {
+          "kind": "New",
+          "text": "Always enable original image detail on supported models.",
+          "sha": "f030ab62ebee01cae5a4d18a7a167a81e3f836c4"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.108",
+        "v2.1.107"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added recap feature to provide context when returning to a session, configurable in /config and manually invocable with /recap.",
+          "tag": "v2.1.108"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed paste not working in the /login code prompt (regression in 2.1.105).",
+          "tag": "v2.1.108"
+        },
+        {
+          "kind": "Improved",
+          "text": "/undo is now an alias for /rewind.",
+          "tag": "v2.1.108"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved /resume picker to default to sessions from the current directory.",
+          "tag": "v2.1.108"
+        },
+        {
+          "kind": "Improved",
+          "text": "The model can now discover and invoke built-in slash commands like /init, /review, and /security-review via the Skill tool.",
+          "tag": "v2.1.108"
+        },
+        {
+          "kind": "New",
+          "text": "Added \"verbose\" indicator when viewing the detailed transcript (Ctrl+O).",
+          "tag": "v2.1.108"
+        },
+        {
+          "kind": "Improved",
+          "text": "Showed thinking hints sooner during long operations.",
+          "tag": "v2.1.107"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 20,
+      "releases": [
+        "v0.67.2"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added support for passing inline extension factories to main() for embedded integrations and custom entrypoints.",
+          "tag": "v0.67.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed streaming-only partialJson scratch buffers leaking into persisted OpenAI Responses tool calls.",
+          "tag": "v0.67.2"
+        },
+        {
+          "kind": "New",
+          "text": "Support for multiple --append-system-prompt flags, each value is appended to the system prompt separated by double newlines.",
+          "tag": "v0.67.2"
+        },
+        {
+          "kind": "New",
+          "text": "Interactive keybinding support for Kitty super-modified shortcuts such as super+k, super+enter, and ctrl+super+k.",
+          "tag": "v0.67.2"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now supports multiple --append-system-prompt flags.",
+          "sha": "ac37d4d439391f296257293ed90ba53072057ce8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now uses npm view for update checks on non-default registries.",
+          "sha": "2d3ed0cfa7a7cdc3ccaa459e68c2145295f791b5"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 35,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Only allow editing when agent supports truncation.",
+          "sha": "0a0da3f31e84660aa455da4b43023e65410bb9bd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed selection occurrence highlights during regex buffer search.",
+          "sha": "1ac669d108fbcf9b14bbfa45ed0a2d16e830930e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed casing of GitHub in structs and traits.",
+          "sha": "5611cc282d8a2b2bfef1700f33b010d63813a229"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a race that caused incorrect hunk staging information.",
+          "sha": "652f1fa3b08e0ef906f017ba9e474fb357d9f8e0"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 245,
+      "releases": [
+        "v2026.4.14"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Honored configured agent media limits when saving generated media and persisting outbound reply media.",
+          "tag": "v2026.4.14"
+        },
+        {
+          "kind": "New",
+          "text": "OpenAI Codex/models — Added forward-compat support for gpt-5.4-pro.",
+          "tag": "v2026.4.14"
+        },
+        {
+          "kind": "Improved",
+          "text": "Surfaced human topic names in agent context, prompt metadata, and plugin hook metadata by learning names from Telegram forum service messages.",
+          "tag": "v2026.4.14"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Media/transcription — Remap .aac filenames to .m4a for OpenAI-compatible audio uploads so AAC voice notes stop failing MIME-sensitive transcription endpoints.",
+          "tag": "v2026.4.14"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Auto-reply/send policy — Kept sendPolicy: \"deny\" from blocking inbound message processing.",
+          "tag": "v2026.4.14"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Agents/context engines — Run opt-in turn maintenance as idle-aware background work so the next foreground turn no longer waits on proactive maintenance.",
+          "tag": "v2026.4.14"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed workspace-rooted absolute media paths in auto-reply.",
+          "sha": "d21f07a39e9a1e6848d8e976e5fc0c23c6bd3d27"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Cap compaction reserve floor to context window for small models.",
+          "sha": "4bc46ccfedc44e91b213889abdc342068e92ef6b"
+        }
+      ]
+    }
+  ]
+}

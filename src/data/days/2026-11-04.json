@@ -1,0 +1,294 @@
+{
+  "date": "2026-11-04",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 47,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Hidden macOS overlays can release their graphics resources until they are shown again.",
+          "sha": "0e3bfdf62093c271812b22da7f0d9aee9158d383"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 45,
+      "releases": [
+        "v0.1.7"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Unlink every PR in given states with one call.",
+          "tag": "v0.1.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept the model picker in place when its label changes.",
+          "tag": "v0.1.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Avoided unused history reads during thread waits.",
+          "tag": "v0.1.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Model picker stays put with long names and agent options.",
+          "tag": "v0.1.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Background command details open above their button.",
+          "tag": "v0.1.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Connects no longer wait on editor and SSH target discovery.",
+          "tag": "v0.1.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Smoother Settings and composer transitions on wide Android.",
+          "sha": "7ccd02cc810ab1ecee5ba505c960971d90e33a7c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Loaded selected diff metadata before file patches.",
+          "sha": "8b44f42b14c8e273156474a924ccf29680dd7857"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Expire missing file metadata per thread.",
+          "sha": "567a105705bc7c8e963387f69c484178e0d8ae55"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Production deploys no longer hang while computing the plan.",
+          "sha": "87f3d93deae017e8a3b0fbf03878e47f089442bc"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 96,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Shows failed terminal lists with retry and reject stale answers.",
+          "sha": "0c441474bdfdcbf2dae376cdf7fdf80e10fb5737"
+        },
+        {
+          "kind": "New",
+          "text": "Added project-organized side tabs with session previews.",
+          "sha": "2bb49886d70f3da46a5f4e5193a974c56f5b7a53"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Drive the session queue with an explicit state machine.",
+          "sha": "095098fd6a6dffec5681a6f13d6a2c89d6b96b43"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reset the session route when switching tabs after a session error.",
+          "sha": "3d051d6fb720f2ec22df41c550277137ad3ce79a"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 54,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The multi-agent feature flag is deprecated.",
+          "sha": "c9296fa1a92688a430fedccc33a30a05696ffbd0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses server model defaults for fresh terminal interface sessions on every connection.",
+          "sha": "4b94e6cf260edfecac0c21844e12736a06c3e601"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex keeps threads on their saved model provider when defaults change.",
+          "sha": "e115d5f90d56d32785b9b01d4c376d7abf94ea7d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves project agent opt-ins across enabled legacy feature flags.",
+          "sha": "b260ee5e8333faefd74d8be78d722cd6a4d4b33d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Carry per-input extension data to user message completion callbacks.",
+          "sha": "031829da6aee2c419364243a7e163e102aa33338"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.318"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a record of your answer when Claude Code asks to turn on the mods it writes in a session.",
+          "tag": "v2.1.318"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed macOS sessions with many running Bash commands stalling while memory grew.",
+          "tag": "v2.1.318"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved how fast remote sessions reconnect after a pause or sleep.",
+          "tag": "v2.1.318"
+        },
+        {
+          "kind": "New",
+          "text": "Added an effort option to a mod's $.model.fork, so a quick side job can run at low whatever effort the session uses.",
+          "tag": "v2.1.318"
+        },
+        {
+          "kind": "New",
+          "text": "Added a one-line stderr warning to claude -p text output, starting 10 days before a stored claude.ai sign-in ends.",
+          "tag": "v2.1.318"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed permission prompts being answered by keys typed just after sending a message, or before a slow prompt appeared.",
+          "tag": "v2.1.318"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.5.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Added --remote-agent to agy --help.",
+          "tag": "1.5.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed /btw side questions to be able to call tools.",
+          "tag": "1.5.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the error for a stdio MCP server whose command isn't installed.",
+          "tag": "1.5.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved Auto mode's review of commands that would leave the terminal sandbox so it times out and asks less often on safe commands.",
+          "tag": "1.5.0"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 88,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Highlight.dart.nix, and.groovy files in read/write views.",
+          "sha": "c13f6acfbe0824b090851274bffa5aeb00c346d3"
+        },
+        {
+          "kind": "New",
+          "text": "Terminal tool for the agent, tmux-style argv, code mode only.",
+          "sha": "47005dbe36277e57cd5c958c8d41f6817b17d46a"
+        },
+        {
+          "kind": "New",
+          "text": "Default Anthropic model is Claude Opus 5.5.",
+          "sha": "b425754a239b7b3c6de01b93ca1ba719b7a4645e"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 13,
+      "releases": [
+        "v1.27.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Zed now requires macOS Monterey or later, and no longer supports Catalina or Big Sur.",
+          "tag": "v1.27.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Agent checkpoints and the Restore Checkpoint button were removed to avoid slowdowns in large repositories.",
+          "tag": "v1.27.0"
+        },
+        {
+          "kind": "New",
+          "text": "Improved Agent Panel memory usage by loading tool-call diffs and parsing thread message Markdown only when first viewed, instead of when loading a thread.",
+          "tag": "v1.27.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed \"Zed quit unexpectedly\" appearing when quitting with cmd-q on macOS.",
+          "tag": "v1.27.0"
+        },
+        {
+          "kind": "New",
+          "text": "Improved CPU usage and disk reads while the agent was working, especially with a long thread history.",
+          "tag": "v1.27.0"
+        },
+        {
+          "kind": "New",
+          "text": "Improved Git Graph rendering performance.",
+          "tag": "v1.27.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Windows SSH commands when the default shell is Nushell.",
+          "sha": "784374c6794ace885137bc4806427a5f47cc3f06"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed compaction being billed as un-cached input tokens.",
+          "sha": "ead5672e169f4d4ec0a6a88ebac18e00a37bf81b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed opening path:line in a running Zed on Windows.",
+          "sha": "e21ff1b368b074586e4dae0d9bbf15d5dd8a1476"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 454,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Auto-load older sidebar sessions on scroll.",
+          "sha": "87e94821a87b65b3ccebc8be9f94990de2b8b960"
+        },
+        {
+          "kind": "Improved",
+          "text": "Clarify file preview and draft recovery copy.",
+          "sha": "fad5c755ff423ba794f2e6471dcd7d394e06b434"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Showed Quick Chat connection status before model errors.",
+          "sha": "844d0222bd65e979eea562a3973ee8f83e90e26e"
+        }
+      ]
+    }
+  ]
+}

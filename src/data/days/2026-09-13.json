@@ -1,0 +1,100 @@
+{
+  "date": "2026-09-13",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 36,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Users can now choose the default diff file state.",
+          "sha": "36caf200c2b24c12838570966f5c85786a1fc1f8"
+        },
+        {
+          "kind": "New",
+          "text": "Showed startup crashes in Settings → Diagnostics.",
+          "sha": "0a91b9a116117dd5df619fb7c1248cba9cf6f43c"
+        },
+        {
+          "kind": "New",
+          "text": "Exposed each chat message as a heading for screen readers.",
+          "sha": "6cdbf76fa4b0509913046abe6105037ded9e52bb"
+        },
+        {
+          "kind": "New",
+          "text": "Badge background thread notifications on desktop and web.",
+          "sha": "6e5e986f15b3cbec3588646ddf216f00b4301785"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The client now replaces servers that lack a status endpoint.",
+          "sha": "82f713421f7455a1346d8757b10a31d1897d9a29"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Codex now uses captured step settings for request metadata and tool hooks.",
+          "sha": "16537b20a5ec0ea9aa079f4ad4b0e30e8a9efacf"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds worktree session creation to the agents overview.",
+          "sha": "6f39a47bb3b04de4c804187bfbf55edc56939aab"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves terminal scrollback when growing the terminal interface viewport.",
+          "sha": "44b9011611e1f4213ef34bd51b33476475803a94"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Updated Pico to follow the second version of its interface contract.",
+          "sha": "51f3090790c152530dbf591fab40fc84c8f196d0"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 708,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Give every plugin a compact chat activity icon.",
+          "sha": "dab1f08376caee09461ce6c86a2d97a3cf209b80"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Compact chat branch and pull request rows.",
+          "sha": "9975d6a88ff210319d797e70ec32a147aaee21f2"
+        },
+        {
+          "kind": "New",
+          "text": "Clarify agent activity in native chat.",
+          "sha": "43f081aa440edc7a2bd5b79526399f88ddad3849"
+        },
+        {
+          "kind": "New",
+          "text": "Unify Tauri title bar and window controls.",
+          "sha": "74d9b1d0991ead8acd02b57f774b5a57fa196f77"
+        }
+      ]
+    }
+  ]
+}

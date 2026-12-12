@@ -1,0 +1,270 @@
+{
+  "date": "2026-08-20",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Polish theme library buttons, search, and import dialog.",
+          "sha": "f0fb83aff1be5d093225cda511df1216cef748d2"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 66,
+      "releases": [
+        "v1.18.19"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added native OpenAI and Anthropic passthroughs for Cloudflare AI Gateway models.",
+          "tag": "v1.18.19"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Ignore malformed model pricing instead of breaking usage cost calculation.",
+          "tag": "v1.18.19"
+        },
+        {
+          "kind": "Improved",
+          "text": "Matched Codex rate limits more closely to ChatGPT subscription limits.",
+          "tag": "v1.18.19"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fell back when OpenAI websocket requests exceed message size limits.",
+          "tag": "v1.18.19"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Standardized model identifiers used for routing.",
+          "sha": "5ccb1e88e15e69adbdaf6efde5bbd47bd6684a46"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 99,
+      "releases": [
+        "rust-v0.149.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added /cd, /pwd, and /cwd commands for managing the working directory in TUI sessions.",
+          "tag": "rust-v0.149.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Inline TUI history now remains available in Windows Terminal scrollback.",
+          "tag": "rust-v0.149.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added an interactive codex agents dashboard for searching, starting, opening, renaming, and stopping tasks, with configurable shortcuts.",
+          "tag": "rust-v0.149.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added codex queue for sending messages to existing local or remote sessions.",
+          "tag": "rust-v0.149.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses multi-agent V1 for Amazon Bedrock models.",
+          "sha": "f3cd2994287f16b1861dbaf648b9c4d33d30d655"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds hostname to the configurable terminal interface status line.",
+          "sha": "d9fd91edab298c2423c0c82526513e4e000284cf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex resolves model-provided shells by type.",
+          "sha": "186b449bc218ced20399bc950e23ca16cc3f9be3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reject settings updates for parent-owned subagents.",
+          "sha": "010738a25c9f3dd77d11760bba9277124e1a45e8"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.238",
+        "v2.1.237"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a keybindingFlavor setting: set it to \"readline\" to make Ctrl+W in the prompt delete back to the previous whitespace, as in Bash.",
+          "tag": "v2.1.238"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed custom, project, and plugin output styles drifting back to the default voice mid-session.",
+          "tag": "v2.1.238"
+        },
+        {
+          "kind": "Improved",
+          "text": "A catalog entry's headersHelper runs only when you install or update that plugin, after its command is shown.",
+          "tag": "v2.1.238"
+        },
+        {
+          "kind": "Improved",
+          "text": "Plugin marketplaces: headersHelper on a url marketplace or a catalog entry runs a command that mints HTTP headers for catalog and same-origin archive fetches.",
+          "tag": "v2.1.238"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed per-task Stop from the Remote Control tasks panel doing nothing on CLI-hosted sessions.",
+          "tag": "v2.1.238"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed remote sessions exiting when a client delivered a user message without a valid role.",
+          "tag": "v2.1.238"
+        },
+        {
+          "kind": "New",
+          "text": "Added a built-in \"Concise\" output style: Claude leads with results and skips preamble and narration, while doing the work just as thoroughly.",
+          "tag": "v2.1.237"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed prompt caching for sessions using an LLM gateway or custom base URL.",
+          "tag": "v2.1.237"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.1.17",
+        "1.1.16"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed attaching Ogg audio and video files such as .ogg, .opus and .ogv.",
+          "tag": "1.1.17"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the agent execution harness by consolidating onto a single execution path.",
+          "tag": "1.1.17"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /teamwork-preview and some other slash commands disappearing for some users.",
+          "tag": "1.1.17"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the prompt editor's cursor becoming misaligned when text wrapped.",
+          "tag": "1.1.16"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed @ file path completion showing files that were in your .antigravityignore.",
+          "tag": "1.1.16"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a failed /btw side question always reporting model returned an empty response.",
+          "tag": "1.1.16"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed links printing as raw escape sequences on terminals that do not implement OSC 8 hyperlinks.",
+          "tag": "1.1.16"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a subagent whose definition leaves model at inherit failing to start when the parent agent has no model of its own.",
+          "tag": "1.1.16"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 25,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Removed the Pi prefix from client and server APIs.",
+          "sha": "2c897da81513b1747035ae16984eb55dfe6dd5e6"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now shows default, make default searchable for model and thinking.",
+          "sha": "1d3503fb9b422f3b5262f369c1b718230ca76df8"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now supports remote events and client terminal interface.",
+          "sha": "8df02a436ce6102363101ee30a39a97adeebd0b3"
+        },
+        {
+          "kind": "New",
+          "text": "Upgrade legacy v3 sessions on first write.",
+          "sha": "2f642c5d736ea1a6c159cd74ac895efaca70abfa"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Clear button to the search field.",
+          "sha": "f5e87e5343d3ecdf9cc15472ea06856556e0d77f"
+        },
+        {
+          "kind": "New",
+          "text": "Added Baseten language model provider.",
+          "sha": "1e9f1ef4d1fd7bce5140c268a78e3ccc67ba1ebc"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed language server path displayed in LSP status tooltip.",
+          "sha": "b0e37a6c18a6321061ba842e26ee7156729f0870"
+        },
+        {
+          "kind": "New",
+          "text": "Added configurable inline completion debounce timeout.",
+          "sha": "cb1352a29d6c99226d942328c14fae9d3c5e0ded"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 249,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Made mobile image previews zoomable.",
+          "sha": "8c6c7a30cfb6e27fdf4ae7ec5b92d3ce015b501a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Queue distinct repeated submissions instead of dropping user actions.",
+          "sha": "adc608401ead6f43007ee7b9f16ced0f62d518c8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Recover chat when session subscriptions stop responding.",
+          "sha": "7f9a46ea820550717b0436e57397b6e550de829c"
+        }
+      ]
+    }
+  ]
+}

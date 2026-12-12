@@ -1,0 +1,182 @@
+{
+  "date": "2026-01-06",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 49,
+      "releases": [
+        "v1.1.4"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added support for URL-based instructions.",
+          "tag": "v1.1.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed title generation for subtask-only messages to extract actual user prompts instead of generic tool execution descriptions.",
+          "tag": "v1.1.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Ensured 'name' isn't being sent in request body for custom agent.",
+          "tag": "v1.1.4"
+        },
+        {
+          "kind": "New",
+          "text": "Added timeout to prevent hanging operations.",
+          "tag": "v1.1.4"
+        },
+        {
+          "kind": "New",
+          "text": "Added frecency-based file autocomplete to CLI.",
+          "tag": "v1.1.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Restored skill filtering by agent permissions.",
+          "tag": "v1.1.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "@pierre/diffs will crash when a diff has undefined text.",
+          "sha": "4ecb305820b21c753b77b3d05e6baa2aa19d0bb9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Copy and paste in terminal was broken.",
+          "sha": "5181e4e90acf285207629597990635184715262e"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Updated model examples to gpt-5.2.",
+          "sha": "06e21c7a6505216c27cdc346b2146e993b4d8b2b"
+        },
+        {
+          "kind": "New",
+          "text": "Drop agent bus and store the agent status in codex directly.",
+          "sha": "188f79afeedf95f100aeaaf0b665255edaac74d9"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 48,
+      "releases": [
+        "v0.37.6",
+        "v0.37.5"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "HTML export now shows bridge prompts in model change messages for Codex sessions.",
+          "tag": "v0.37.6"
+        },
+        {
+          "kind": "New",
+          "text": "Extension UI dialogs (ctx.ui.select(), ctx.ui.confirm(), ctx.ui.input()) now accept an optional AbortSignal to programmatically dismiss dialogs.",
+          "tag": "v0.37.6"
+        },
+        {
+          "kind": "New",
+          "text": "New example preset.ts demonstrating preset configurations with model/thinking/tools switching.",
+          "tag": "v0.37.5"
+        },
+        {
+          "kind": "New",
+          "text": "ExtensionAPI: setModel(), getThinkingLevel(), setThinkingLevel() methods for extensions to change model and thinking level at runtime.",
+          "tag": "v0.37.5"
+        },
+        {
+          "kind": "New",
+          "text": "New example truncated-tool.ts demonstrating proper output truncation with custom rendering for extensions.",
+          "tag": "v0.37.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi keeps editor text on queued steering.",
+          "sha": "3964984f5977077f95750c3ee07593449200b57c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pi now shows the bridge prompt as a standalone thing.",
+          "sha": "17d863c08285a51c47ec9e91fe4d11ae4d6a9e10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now handles status bar git branch detection in worktrees and submodules correctly.",
+          "sha": "6cb313569516be2f30ca82b3514c2ddd29aa179b"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds sessionId for provider session-based caching.",
+          "sha": "edb0da9611b723350df0a87e1af98887bdbb2d44"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 46,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed crash when typing CJK in debug mode.",
+          "sha": "44b6995ac6e169ea7b5a239c300829f344d32f5c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented app naps during audio playback on macOS.",
+          "sha": "4f59ec05e25268a1e239f542923724fb68b8797d"
+        },
+        {
+          "kind": "New",
+          "text": "Added agent thread sharing.",
+          "sha": "3da926981cddb4993fd88202c83831f317254304"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed scrollbar breaking when UI font size changes.",
+          "sha": "bbb3d515fba86d9bdf65adc863028d0ba6450745"
+        },
+        {
+          "kind": "New",
+          "text": "Added detail to completion resolvable properties.",
+          "sha": "8829f1d1d0d08a186f82c1ba98e55f50bca20563"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 247,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The configuration format for models and authentication profiles has changed.",
+          "sha": "b04c838c15e55ed9a184237e1173da7fea31bb86"
+        },
+        {
+          "kind": "New",
+          "text": "Added profile param to tabs routes and browser-tool.",
+          "sha": "9b6e2478f553005f6d8d6389e5600d6244355f2b"
+        },
+        {
+          "kind": "New",
+          "text": "Added himalaya email CLI skill.",
+          "sha": "e6d6c822c57a80c365f49561741bd419ba121117"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Handled voice messages with empty content.",
+          "sha": "ff200e39938eb76cd112955bcf9e1017addbf168"
+        }
+      ]
+    }
+  ]
+}

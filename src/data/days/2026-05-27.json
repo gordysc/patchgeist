@@ -1,0 +1,245 @@
+{
+  "date": "2026-05-27",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 36,
+      "releases": [
+        "v1.15.11"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added headerTimeout config for provider requests, with a 10s default for default OpenAI setups.",
+          "tag": "v1.15.11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resumed sessions no longer continue orphaned interrupted tools.",
+          "tag": "v1.15.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Experimental background agents now push updates without polling.",
+          "tag": "v1.15.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Remote-backed projects now resolve a stable project identity.",
+          "tag": "v1.15.11"
+        },
+        {
+          "kind": "New",
+          "text": "Added a dispose hook for plugins.",
+          "tag": "v1.15.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now set only modalities.input or modalities.output in config.",
+          "tag": "v1.15.11"
+        },
+        {
+          "kind": "New",
+          "text": "Added workspace management dialog.",
+          "sha": "28a06e52fcfaea87a749e4e4c9a74d90b3195fb0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Handled non-git project paths when opening editor.",
+          "sha": "aa9956d46d136789aff9de39cbbe754e62015340"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 32,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Rich text in the terminal now supports clickable web links.",
+          "sha": "7a26497836be29ec77fb8007347b33cad952b497"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.152"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added /reload-skills command to re-scan skill directories without restarting the session.",
+          "tag": "v2.1.152"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed focus mode showing a spurious \"N messages hidden\" count on turns with no hidden activity.",
+          "tag": "v2.1.152"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skills and slash commands can now set disallowed-tools in frontmatter to remove tools from the model while the skill is active.",
+          "tag": "v2.1.152"
+        },
+        {
+          "kind": "Improved",
+          "text": "The /usage breakdown now includes large session files.",
+          "tag": "v2.1.152"
+        },
+        {
+          "kind": "Improved",
+          "text": "/code-review --fix now applies review findings to your working tree after the review, surfacing reuse, simplification, and efficiency suggestions.",
+          "tag": "v2.1.152"
+        },
+        {
+          "kind": "Improved",
+          "text": "SessionStart hooks can now set the session title via hookSpecificOutput.sessionTitle on startup and resume.",
+          "tag": "v2.1.152"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 16,
+      "releases": [
+        "v0.76.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added --session-id to let CLI callers use an exact project-local session ID, creating it if missing.",
+          "tag": "v0.76.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed user message transcript rendering to preserve user-authored ordered-list markers.",
+          "tag": "v0.76.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed context token estimates to count user image attachments consistently with tool result images.",
+          "tag": "v0.76.0"
+        },
+        {
+          "kind": "New",
+          "text": "Apple Terminal Shift+Enter, Windows/JetBrains capability detection, and Unicode-aware word navigation improve interactive editing.",
+          "tag": "v0.76.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed openai-codex/gpt-5.3-codex-spark model metadata to use its 128k context window.",
+          "tag": "v0.76.0"
+        },
+        {
+          "kind": "New",
+          "text": "RPC clients can pass excludeFromContext to bash for commands whose output should not be sent with the next prompt.",
+          "tag": "v0.76.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Aligned input word segmentation with editor.",
+          "sha": "701801dec2a8f9912de2d822e81232ef95a071e1"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds excludeFromContext flag to bash command.",
+          "sha": "61babc24cf6d4a5b3e57630c6fe09796304efbf4"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 46,
+      "releases": [
+        "v1.4.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The rules library was replaced with skills, including the agent chat autocomplete.",
+          "tag": "v1.4.2"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added support for skills.",
+          "tag": "v1.4.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed certain ACP registry agents not cleaning up old versions.",
+          "tag": "v1.4.2"
+        },
+        {
+          "kind": "New",
+          "text": "Improved the display of user avatars in Git-related surfaces.",
+          "tag": "v1.4.2"
+        },
+        {
+          "kind": "New",
+          "text": "Improved the first mouse-driven text copy action on Wayland.",
+          "tag": "v1.4.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added sandbox crate with macOS Seatbelt integration.",
+          "sha": "5ec1ce7cd09ea8120f2530c4ca9ad4058c3f436b"
+        },
+        {
+          "kind": "New",
+          "text": "Added zed-cherry-pick agent skill.",
+          "sha": "1226e28dd3b0401f5379e959db7271fcfb7e76a7"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed path tools to operate on global agent skills.",
+          "sha": "d2cbf930f72d0268b0e486ead1056141959926bf"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 539,
+      "releases": [
+        "v2026.5.26"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Control UI — Kept host-local Markdown file paths inert while preserving app-relative links.",
+          "tag": "v2026.5.26"
+        },
+        {
+          "kind": "Improved",
+          "text": "Faster Gateway and replies — Startup avoids repeated plugin, channel, session, usage-cost, warning, scheduled-service, and filesystem scans.",
+          "tag": "v2026.5.26"
+        },
+        {
+          "kind": "Improved",
+          "text": "Better voice and Talk — Realtime Talk runs can be inspected, steered, cancelled, or followed up from Web UI and Discord voice.",
+          "tag": "v2026.5.26"
+        },
+        {
+          "kind": "New",
+          "text": "Added the Android pair-new-gateway action and improve mobile Talk mode surfaces.",
+          "tag": "v2026.5.26"
+        },
+        {
+          "kind": "Improved",
+          "text": "Voice — Reuse shared realtime output activity tracking in Google Meet command and node audio bridges.",
+          "tag": "v2026.5.26"
+        },
+        {
+          "kind": "Improved",
+          "text": "TUI/status — Queue prompts submitted while an agent is busy and show explicit fast-mode state plus richer systemd Gateway hygiene in status output.",
+          "tag": "v2026.5.26"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Clamp compaction steer retry wait to remaining delivery window.",
+          "sha": "ea2e9ce8bdab75068177b0ee7022cce509ebbd78"
+        }
+      ]
+    }
+  ]
+}

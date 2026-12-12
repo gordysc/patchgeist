@@ -1,0 +1,159 @@
+{
+  "date": "2026-08-03",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Match loading screen to dark theme.",
+          "sha": "a261a6440ae7c1a063ff23591f43960c7d2b06e5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Niri/Hyprland - Linux secret storage backend.",
+          "sha": "6f04a5cffb8fcad95f709af69eb2da2605c4d472"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 22,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Search every known project in the open project dialog.",
+          "sha": "3016830e253492ef41b6cc00dbed623e5989279b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed composer lag via buffered blob draft storage.",
+          "sha": "6ff0adef22c98cf78ff36f8590a818e015cac3b1"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 35,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex adds agent Plugins MCP config parsing.",
+          "sha": "bd12b3a9ecc88af606434335eaf905ea4a22dc44"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex honors per-environment login shell policy.",
+          "sha": "b258c028fea904acf609863a5fa7116c2e0457e0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Preferred SQLite names for local session archive commands.",
+          "sha": "9c8f9ce8975bebcd552ebd0da772961b763ff150"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex avoids reinjecting permissions after command approvals.",
+          "sha": "1bbfb5cfada8e56280adcd397b23d0c301423894"
+        },
+        {
+          "kind": "Improved",
+          "text": "Gate plugin usage instructions by model capability.",
+          "sha": "e4e0c7070e53cf9535fd0083d8fb840b6cd410cf"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.1.10"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Business sign-in for Gemini Enterprise accounts.",
+          "tag": "1.1.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a bare --effort resolving against the default model instead of the model you actually have selected.",
+          "tag": "1.1.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the terminal sandbox by granting read-only rather than writable access to a Git repository's .git directory.",
+          "tag": "1.1.10"
+        },
+        {
+          "kind": "New",
+          "text": "Added sign-in with Application Default Credentials so you can use Agent Platform.",
+          "tag": "1.1.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the model picker's \"No models available\" state rendering without its header and footer.",
+          "tag": "1.1.10"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 33,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Apps can now access shouldStopAfterTurn on Agent.",
+          "sha": "0f5286d8ab86942d12c85a9df2893c98c1157405"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi makes model refresh cancellation caller-owned.",
+          "sha": "fed6009cc9ccfb15088bc55244120918b5fe23f2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi avoids terminal query leak on fullscreen exit.",
+          "sha": "3d264e85b4f870a93c5b763b95dd988a4f225da4"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed NTFS warning breaking terminal tool when WSL not available.",
+          "sha": "849ec5898a321eefbeb1d1beda130cc50ef43f10"
+        },
+        {
+          "kind": "New",
+          "text": "Added configurable git gutter width setting.",
+          "sha": "35cb7558a9d9a6f2eaf31ce2e4dce4a0575820ef"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed branch diff with older servers.",
+          "sha": "41c0f28bf9ab5c5b7318810449ac810a74f2fdd3"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 571,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enabled rich setup controls in custodian chat.",
+          "sha": "68be0e3378368e024e111c5c5241141a896bb679"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed-android-sidebar-search-results.",
+          "sha": "4c136a7dea45af362b4913e80d82996c4d2fd90d"
+        }
+      ]
+    }
+  ]
+}

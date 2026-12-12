@@ -1,0 +1,169 @@
+{
+  "date": "2026-01-02",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 55,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added assistant metadata to session export.",
+          "sha": "05eee679a33a5e6c07534037d725705f2b5807b0"
+        },
+        {
+          "kind": "New",
+          "text": "Added tui.session.select API endpoint for TUI navigation.",
+          "sha": "a3f38e0533e1a89fd20e66bf8bf3cefed6652ec8"
+        },
+        {
+          "kind": "New",
+          "text": "Added /compact session command.",
+          "sha": "c51fa7cb24f184514be7964546083bf2378ca36b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Windows fallback for \"less\" cmd in session list.",
+          "sha": "154c52c4d94f18ebeaf96b53d4eab60e09c85127"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Properly decode session id for permission context.",
+          "sha": "fbd9677932d2cf0fd7ff541f8548d443817db1d2"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Codex now uses a SandboxUsers group for ACLs instead of granting to each sandbox user separately.",
+          "sha": "79ce79a62e3e0c997499a2afebca33447f4a6318"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed model family from tui.",
+          "sha": "2de731490e86c11980c1c90b8a9f3fe332a118fd"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 45,
+      "releases": [
+        "v0.31.1",
+        "v0.31.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Model selector no longer allows negative index when pressing arrow keys before models finish loading.",
+          "tag": "v0.31.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Type guard functions (isBashToolResult, etc.) now exported at runtime, not just in type declarations.",
+          "tag": "v0.31.1"
+        },
+        {
+          "kind": "New",
+          "text": "New ctx.ui.theme getter for styling text with theme colors.",
+          "tag": "v0.31.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Session entries are no longer passed in events.",
+          "tag": "v0.31.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "HookCommandContext is now a new interface extending HookContext with session control methods.",
+          "tag": "v0.31.0"
+        },
+        {
+          "kind": "New",
+          "text": "New context event: modify messages non-destructively before each LLM call.",
+          "tag": "v0.31.0"
+        },
+        {
+          "kind": "New",
+          "text": "New ctx.ui.editor(title, prefill?) for multi-line text editing with Ctrl+G external editor support.",
+          "tag": "v0.31.0"
+        },
+        {
+          "kind": "New",
+          "text": "New ctx.ui.custom(component) for full TUI component rendering with keyboard focus.",
+          "tag": "v0.31.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now handles arrow key in model selector prior to model loading correctly.",
+          "sha": "209d95870e2bcd368b09ad76443c0000d232f855"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now handles edit tool failing on files with UTF-8 BOM correctly.",
+          "sha": "d9adf659ca5f867cc0e769b125b3b1d4f4336232"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi exports theme and ThemeColor for hooks to use proper types.",
+          "sha": "8c227052d38bcbb748745e233dd6978738c77b67"
+        },
+        {
+          "kind": "Improved",
+          "text": "Wrap settings descriptions instead of truncating.",
+          "sha": "e1b0b37ba49eefb891bf6226cb7b8f707bb9659e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented full re-renders during write tool streaming.",
+          "sha": "d51770a63dd86e04def39a23b80bd00e9b4a360c"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added back individual language server controls to status bar menu.",
+          "sha": "5120e63b90080a96a98bd39f95ee118381a9112d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed rshtml injection inside Leptos view! macros.",
+          "sha": "e1a09e290c48fc02d07aaf2150856d77996414df"
+        },
+        {
+          "kind": "New",
+          "text": "Added missing option for show whitespaces setting.",
+          "sha": "665ee3e6a751761c31764a5170413262ca2cdfc4"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 143,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added weather skill (wttr.in + Open-Meteo fallback).",
+          "sha": "2d164508696e426d3bde602b226f792cdf74300c"
+        },
+        {
+          "kind": "New",
+          "text": "Added top padding before first chat message.",
+          "sha": "d2e2077adae4ad30cd6e67c3242f28ef6db62521"
+        },
+        {
+          "kind": "New",
+          "text": "Added session previews in menu.",
+          "sha": "3ed01adabc68665f74c0750340e7813f424876d1"
+        }
+      ]
+    }
+  ]
+}

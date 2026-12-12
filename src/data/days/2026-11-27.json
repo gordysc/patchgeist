@@ -1,0 +1,225 @@
+{
+  "date": "2026-11-27",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 116,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Apps can open files through native pickers on desktop and web.",
+          "sha": "b61ef58b84d323e5a8c7985718ff4859114b469f"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can respond when displays change and create or close overlay windows.",
+          "sha": "b4d06b49159baf63d54e05f20013f1f2436c78f1"
+        },
+        {
+          "kind": "New",
+          "text": "Web apps can display images hosted on other sites.",
+          "sha": "d95e83aaba3a8a9696de3d0e57b33ba85e4be9b7"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 332,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Files can now be downloaded from the Files panel and chat links.",
+          "sha": "15c42f7a67273fccff1f664fd022bba6bb3bc4a2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Ran-filtered turn-item reads no longer walk a long thread.",
+          "sha": "aee6cf558dce75e8b2fb234b976635e5bcb38345"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A usage share just short of the whole no longer reads 100%.",
+          "sha": "81e16ac3eb52dff445a56d0a7cecc76a6e02043c"
+        },
+        {
+          "kind": "New",
+          "text": "Configurable text and monospace fonts, SF by default on iOS.",
+          "sha": "c959fac84c387613068e5b97c25501e1e0badbd9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pull request sweeps share one thread read.",
+          "sha": "531af2d0272e7d32b2be7486d822a7c786459d37"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 66,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Shows the keys a model sent when a tool call misses a required key.",
+          "sha": "2c97d2de9bce88ceb0d6f931802727674c474972"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps the selected session in the collapsed Working section.",
+          "sha": "30db303dc52d9093cd5dffd48050f58fde450b25"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Opened the row below after archiving the open inbox session.",
+          "sha": "2535f4a2b095b4b6af071167b5a3eec6223a9c22"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Report MCP web search tool errors instead of empty results.",
+          "sha": "31a291bd03a554f1dd9c74009b5d4c0b7a8ae281"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles fd search summaries in the terminal UI correctly.",
+          "sha": "ad0ab3d832ffe22e70321e7d219275aa25070b7f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex reports pending startup dialogs through terminal program status.",
+          "sha": "372947d9369a6c608dde98742a9130a3198a66fe"
+        },
+        {
+          "kind": "Improved",
+          "text": "Respected sandbox read restrictions in remote plugin approvals.",
+          "sha": "045a11fe2c701df09dd31d55e8c3f05e79cc4a77"
+        },
+        {
+          "kind": "Improved",
+          "text": "Interrupt running commands promptly when approval is canceled.",
+          "sha": "005a57e890a997faa0096b2729cddc3c8e4af537"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 217,
+      "releases": [
+        "v1.7.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Pi no longer reports installation telemetry for new installs or updates.",
+          "tag": "v1.7.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added Radius image generation to codemode.",
+          "tag": "v1.7.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed running ! commands showing the wrong cancel shortcut.",
+          "tag": "v1.7.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed the ant-ling default model from the retired Ring-2.6-1T to Ling-3.1-flash.",
+          "tag": "v1.7.0"
+        },
+        {
+          "kind": "New",
+          "text": "Terminal session resume: Compatible terminals can reopen the current pi session after a restart with its original profile, tool restrictions, and instructions.",
+          "tag": "v1.7.0"
+        },
+        {
+          "kind": "New",
+          "text": "GitHub Copilot prompt caching: Changing the thinking level preserves the prompt cache on supported Claude 5.x and GPT-6 models.",
+          "tag": "v1.7.0"
+        },
+        {
+          "kind": "New",
+          "text": "Pi’s model catalog now includes image models available through Radius.",
+          "sha": "5c0917b7a9c3a2ecc0fb3e8c75f98cb4f72bef35"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now reports tokens generated by image models.",
+          "sha": "a512c3fe22c760b8e3d1b271952f3291b40a2423"
+        },
+        {
+          "kind": "New",
+          "text": "The Radius provider now supports image generation models.",
+          "sha": "f7470d06689c4646cb3861378f5f588ec5490122"
+        },
+        {
+          "kind": "New",
+          "text": "New sessions now start in the configured default location.",
+          "sha": "547d94d7c103a13761340a425d875e3c5e375013"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi keeps $ in exported HTML.",
+          "sha": "41da1a524a16a808e820e925768befd39c1a8e46"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed switching git worktrees inside a dev container.",
+          "sha": "ae31872139cb5badeb879ded17ec0ac3eaf36354"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed X11 file drop position with display scaling.",
+          "sha": "46375fbf64574f01dc08fd2d2998aa7bbb7f0377"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed subagent card staying failed after a successful retry.",
+          "sha": "b47d9288336ac4a37d6365ca753ada32dde2b618"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 565,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A reply's actions move into its long-press menu, with one reactions pill.",
+          "sha": "c9761f6adc490afce1e6010580e068c13929f72b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept package updates going when backup or indexing tools touch file attributes.",
+          "sha": "6fe8c51914d88331068a102b3976a8c5d097318d"
+        },
+        {
+          "kind": "New",
+          "text": "Browse and search Knowledge records from Memory Wiki.",
+          "sha": "aa2bed94c3875d737c35e346c5350108a519b2c2"
+        },
+        {
+          "kind": "New",
+          "text": "Declare every Chat Completions compat default.",
+          "sha": "8a0130b13e95e3bd862f49ee2e410e2c7cdd7004"
+        },
+        {
+          "kind": "Improved",
+          "text": "Opened the session Browser panel faster.",
+          "sha": "e769c8ba051b21832d54ae7249c816f496a897d9"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "date": "2026-10-01",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 31,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Agent clicks in the browser no longer pop Save dialogs.",
+          "sha": "5cc99e1c23980d7995a13c47f969b47cb68ed1be"
+        },
+        {
+          "kind": "New",
+          "text": "Suppress only the on-screen thread's alert on Android.",
+          "sha": "bed69f6ea41dab13ec37afbaaa2c911a19865f7a"
+        },
+        {
+          "kind": "New",
+          "text": "Stack agent alerts by thread on both platforms.",
+          "sha": "438af295fefdd04cc38629f902d7faa07cf39712"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 60,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added canonical redirects and agent-readable data formats.",
+          "sha": "a79ecfe109294909a239c98fb89f02979d5aa10b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Send available commands after the session response.",
+          "sha": "08c15ec1cd380fffca398784d62780f976285033"
+        },
+        {
+          "kind": "New",
+          "text": "Adds support for parent session creation.",
+          "sha": "19f203837e1f2c3c100ab54a77190f2bb6eba36a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Place Bedrock tool images by model family.",
+          "sha": "4f37be6265bc06b49b1a91b5c7bade36c41177d8"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 85,
+      "releases": [
+        "rust-v0.160.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Browse older tasks in the agent command center with a keyboard-accessible “Show more” action.",
+          "tag": "rust-v0.160.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Unsent queued messages now resume after reconnection once uncertain submissions are resolved, avoiding duplicate sends.",
+          "tag": "rust-v0.160.0"
+        },
+        {
+          "kind": "New",
+          "text": "Selected transcript text and paste with middle-click in fullscreen mode on supported local Linux X11 terminals.",
+          "tag": "rust-v0.160.0"
+        },
+        {
+          "kind": "New",
+          "text": "Started sessions outside a project with workspace defaults when policy permits, and restore saved permissions when resuming.",
+          "tag": "rust-v0.160.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented stale file search results from being labeled with a new query.",
+          "sha": "dd90f160ed9bf91320c417335ddff848b6a23dd0"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled dynamic tool inheritance for fresh V2 subagents.",
+          "sha": "e4e33a56b073b5d9a550aaf513798480f88e4a38"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves queued agent mail across session eviction.",
+          "sha": "960e878df4bf87b9d7fa0849f14561d7cdcca942"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves user restrictions in Guardian handoff context.",
+          "sha": "2685e3a4cec1cf6ec8df5231bf2311ff7ae9551f"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.287"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Claude Mods: plugins may now modify deeper behavior.",
+          "tag": "v2.1.287"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Remote Control not receiving messages for minutes at a time when a reconnect request got no response.",
+          "tag": "v2.1.287"
+        },
+        {
+          "kind": "Improved",
+          "text": "Windows: Added a startup warning when denying the Bash tool also turns off the PowerShell tool, so Claude has no shell tool.",
+          "tag": "v2.1.287"
+        },
+        {
+          "kind": "New",
+          "text": "Added You should know, a built-in mod where a side agent watches your back and flags things you or Claude might miss.",
+          "tag": "v2.1.287"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed switching between Opus 5.5 and Sonnet 5.5 (/model, opusplan) rewriting earlier MCP tool announcements.",
+          "tag": "v2.1.287"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed fast mode staying off in remote sessions owned by an agent with no user account, even when the organization allows it.",
+          "tag": "v2.1.287"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 32,
+      "releases": [
+        "v1.0.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Leaner codemode — About 40% fewer prompt tokens, and errors that tell the model how to recover.",
+          "tag": "v1.0.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the startup header logo rendering with gaps in Apple Terminal.",
+          "tag": "v1.0.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "OAuth browser pages now show the color Pi logo.",
+          "tag": "v1.0.0"
+        },
+        {
+          "kind": "New",
+          "text": "Fullscreen by default — The TUI now runs fullscreen.",
+          "tag": "v1.0.0"
+        },
+        {
+          "kind": "New",
+          "text": "Anthropic copy code login — Sign in when the browser runs on another machine.",
+          "tag": "v1.0.0"
+        },
+        {
+          "kind": "New",
+          "text": "Image generation in codemode — Scripts call models.generateImages() with the session's credentials.",
+          "tag": "v1.0.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now shows text wordmark instead of logo in Apple Terminal.",
+          "sha": "ca9c925117b8d172d42e516a4175be4db0e51d79"
+        },
+        {
+          "kind": "New",
+          "text": "Shrink codemode prompt and guide scripts back from errors.",
+          "sha": "6f1072cc081f06b86a673bd142f03720d17afe15"
+        },
+        {
+          "kind": "New",
+          "text": "Offer Radius sign-in and MCP setup in /login.",
+          "sha": "ed8b3bcc194c8263ec8bec3f337053ae73866da1"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed selection loss while an agent thread is loading.",
+          "sha": "f8c2cc844057540ca1eac7de4f19f50d7597dead"
+        },
+        {
+          "kind": "New",
+          "text": "Added ability to customize context menu spacing.",
+          "sha": "7bbd162ddfe16e7985c8954929c4574ce07ce21f"
+        },
+        {
+          "kind": "New",
+          "text": "Added settings update notifications.",
+          "sha": "17d3378bb9724867ab875dd865e7d22147d684fa"
+        },
+        {
+          "kind": "Improved",
+          "text": "Enabled splitting MultiDiffView (directory zed --diff).",
+          "sha": "57bfce2945c96103421bbdc4cc98fc2de5efe2fa"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 699,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Resolved warm chat routes before Gateway connect.",
+          "sha": "27ee259fb8c658552257856e8823e62543bdd84c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Render retained chat panes only while they are presented.",
+          "sha": "96dbb3a20f3cfd2d82390a19d9c69c5b9276d175"
+        },
+        {
+          "kind": "New",
+          "text": "Exposed installed skill search across harnesses.",
+          "sha": "b5b1029990fdaae21c99fce2400dcfc9a5ddd2e1"
+        }
+      ]
+    }
+  ]
+}

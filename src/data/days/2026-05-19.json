@@ -1,0 +1,192 @@
+{
+  "date": "2026-05-19",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 48,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Removed orphan symlink breaking GitHub Action staging.",
+          "sha": "34cae2f3cbc7521421d75eaa919f3e665959fd54"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resolved agent/command names from relative paths.",
+          "sha": "e94d46af8646a68494366e41c6237b706df98ad0"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 42,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Terminal interface starting in wrong CWD.",
+          "sha": "27c4c67b15935ba76234f64aa9b0c8252a6207c1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Split plugin install discovery into list and request tools.",
+          "sha": "8335b56c3351c0053ee7598d4954f9bfb42f13ac"
+        },
+        {
+          "kind": "Improved",
+          "text": "Harden CLI rate limit window labels.",
+          "sha": "d269aa2af922224229169f89c0319c13694a1f67"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex makes contextual user fragments dyn-renderable.",
+          "sha": "ccbf0137db7ca14ab8c2126518aa430aa30888e6"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.145",
+        "v2.1.144"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added claude agents --json to list live Claude sessions as JSON for scripting (tmux-resurrect, status bars, session pickers).",
+          "tag": "v2.1.145"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed voice push-to-talk not working in the agent view's reply pane.",
+          "tag": "v2.1.145"
+        },
+        {
+          "kind": "Improved",
+          "text": "/plugin Discover and Browse screens now show a plugin's commands, agents, skills, hooks, and MCP/LSP servers before installation.",
+          "tag": "v2.1.145"
+        },
+        {
+          "kind": "Improved",
+          "text": "Claude agents terminal tab title now shows the awaiting-input count so an alt-tabbed window tells you when an agent needs attention.",
+          "tag": "v2.1.145"
+        },
+        {
+          "kind": "Improved",
+          "text": "Slash command and @-mention suggestion list now supports mouse hover and click in fullscreen mode.",
+          "tag": "v2.1.145"
+        },
+        {
+          "kind": "New",
+          "text": "Added /resume support for background sessions — sessions started via claude --bg or agent view now appear alongside interactive ones, marked with bg.",
+          "tag": "v2.1.144"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed garbled terminal output after a missed window-resize event — now self-heals on the next frame instead of requiring Ctrl+L.",
+          "tag": "v2.1.144"
+        },
+        {
+          "kind": "Improved",
+          "text": "/model now changes the model for the current session only.",
+          "tag": "v2.1.144"
+        },
+        {
+          "kind": "New",
+          "text": "Added elapsed duration to background subagent completion notifications.",
+          "tag": "v2.1.144"
+        },
+        {
+          "kind": "Improved",
+          "text": "The /plugin browse and discover panes now show when a plugin was last updated.",
+          "tag": "v2.1.144"
+        },
+        {
+          "kind": "Improved",
+          "text": "Renamed \"extra usage\" to \"usage credits\" across CLI copy.",
+          "tag": "v2.1.144"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi marks retrying agent end events.",
+          "sha": "c685b2736982eb5c21969870813d075bf36a4ebd"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 31,
+      "releases": [
+        "v1.2.7"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Git: Fix git blame processes not getting dropped properly.",
+          "tag": "v1.2.7"
+        },
+        {
+          "kind": "New",
+          "text": "Added some more logging to diagnose lost FS events and stale git state.",
+          "sha": "57a64fc824db20a6b002761d5be8d2b90d40d279"
+        },
+        {
+          "kind": "Improved",
+          "text": "Restored last active agent panel entry.",
+          "sha": "589dc95c87e8a39c4a7d1f146df393bd2ef6d639"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed crash in manipulate text on multibuffers.",
+          "sha": "a949cabb327ddab4427ad753b172c6653845711f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a panic when splitting streamed-in edits inside of a multibyte character.",
+          "sha": "14befe215158182be6b505b26bccf25538831213"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adds support for image output from MCP tools.",
+          "sha": "da43bdb648202474bc7402590f0d6042a62c6ba2"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 94,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added plugin list enable disable commands.",
+          "sha": "9b97e1ef2fd2315b1ea50fbb970c274bc078390b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Thread explicit discovery to avoid redundant filesystem walks.",
+          "sha": "28beea9e881ce3be7497f60c221e3fe51ba34d99"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Register chat intent for refreshing auth.",
+          "sha": "3bc728eaa993655698d7b731aad72e03139efcd4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved first line of channels logs at window boundary.",
+          "sha": "b7ba7c3f2a1e0c8bfead084596911aa7a0ef9852"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Removed photo library access from play build.",
+          "sha": "ac077018331088b97c27f5924ff1f264053da8d8"
+        }
+      ]
+    }
+  ]
+}

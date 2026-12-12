@@ -1,0 +1,172 @@
+{
+  "date": "2026-09-14",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 53,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Updated model and input type in ui-consistency.md.",
+          "sha": "e3792a53f7d7f9ebba37abfca99073f3f1ead2a7"
+        },
+        {
+          "kind": "New",
+          "text": "Added a T3 Connect page to the Clerk profile.",
+          "sha": "0f21fcbb6dbabb6d2185a73edf6b865fd64c6019"
+        },
+        {
+          "kind": "New",
+          "text": "Showed each worktree setup step and let users cancel it.",
+          "sha": "73b206f4bf99e7e98ae144a9d9edbf7cb2700fc1"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 57,
+      "releases": [
+        "v1.18.31"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Restored ACP session model, effort, mode, and reasoning chunk boundaries when loading, resuming, or forking sessions.",
+          "tag": "v1.18.31"
+        },
+        {
+          "kind": "Improved",
+          "text": "Request summarized adaptive thinking for GitHub Copilot models.",
+          "tag": "v1.18.31"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored Windows Git fast path.",
+          "sha": "476432de1edda0a9591a008ad8595a647bfb04d5"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 58,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Apps can now access selected workspace routing in app-server account reads.",
+          "sha": "a4354e2d27fd9a1822ba72617fe2f30d0ef6954b"
+        },
+        {
+          "kind": "New",
+          "text": "Codex allows configuring the Guardian prompt template.",
+          "sha": "520e13a4bccfad50edf652d8243b4f1e9e67d6ff"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles fuzzy match scoring within Unicode lowercase expansions correctly.",
+          "sha": "5fb3b7e401cc7fa5b95549ee5b2ecfbcb755ba91"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex shares MCP tool specs until search results are selected.",
+          "sha": "ea3c4848d8481aa741475a7e29304115c1adb8aa"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.271"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added omitClaudeMd to agent frontmatter and --agents JSON.",
+          "tag": "v2.1.271"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the tool and command lists not updating when the organization policy finishes loading after startup or changes mid-session.",
+          "tag": "v2.1.271"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved startup time slightly by skipping a redundant validation of built-in model data on every launch.",
+          "tag": "v2.1.271"
+        },
+        {
+          "kind": "New",
+          "text": "Added a spinner tip pointing Bedrock, Vertex AI, Foundry and LLM gateway users to the Claude desktop app.",
+          "tag": "v2.1.271"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /resume and /continue showing only 1-2 sessions in fullscreen mode on short terminals.",
+          "tag": "v2.1.271"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed artifacts attached with /artifacts disappearing from the session after --resume.",
+          "tag": "v2.1.271"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a hardened kernel for Pico 3.",
+          "sha": "46b66c59af8f1422a5961e135224524e7615c4ec"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added agent license if available from the registry.",
+          "sha": "7cda6f0523f008aa4b3b4be700a6660923f9283c"
+        },
+        {
+          "kind": "New",
+          "text": "Added per-request model output limits.",
+          "sha": "59d996d8dbae9b234ced00124b77ead9d3a8ef31"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 567,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Collapse completed chat work above replies.",
+          "sha": "322e27210a4802fbc2f01010db367153754f1b21"
+        },
+        {
+          "kind": "Improved",
+          "text": "Kept pure helpers out of file writer imports.",
+          "sha": "2f04a9e2069ee62797bdb9b86ae3c2c4e62578ba"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept the selected session title after search.",
+          "sha": "e5b167cae546eb54d864c93493b84836bc28a380"
+        },
+        {
+          "kind": "New",
+          "text": "Offload data-only keyed plugin state operations.",
+          "sha": "2ff1f93a6da92559ff40c770d507eea2566b9655"
+        },
+        {
+          "kind": "New",
+          "text": "Redesign Gateway manager around web login.",
+          "sha": "39342e7149ed88ab6a2b322f00996209e8904f13"
+        }
+      ]
+    }
+  ]
+}

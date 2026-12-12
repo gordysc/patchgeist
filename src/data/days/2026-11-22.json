@@ -1,0 +1,167 @@
+{
+  "date": "2026-11-22",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The macOS Window menu now includes Zoom and Bring All to Front.",
+          "sha": "bab9c8d9f4867565ef1737963ec8a9bc13eca10d"
+        },
+        {
+          "kind": "New",
+          "text": "Image previews receive keyboard input before their zoom controls.",
+          "sha": "623b87df4e278df0172c0f338513ddeecf2204e3"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 141,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Invalidate pending theme imports when a replacement is too large.",
+          "sha": "bc13afaa3c42be200956b6181d21642883d77903"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Closing the last open pull request clears it from the list.",
+          "sha": "77d299cc1cf6f21cd9c027650eab4210a8b277b7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Showed ampersands in native context menu labels.",
+          "sha": "ba947e37e1f721fa0b89edc6347a3d8e61e09362"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Large files load in full without freezing the file preview.",
+          "sha": "fb4558d77d0437a056bdd1604a48b47b3f5db069"
+        },
+        {
+          "kind": "New",
+          "text": "Sidebar folder button picks or adds a project.",
+          "sha": "dbb5bdb58242b46ade291879f8b54c45d5dfadea"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 33,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Tell the agent when watch updates stop waking it.",
+          "sha": "8a836dd92458339a851b88850e3999c5495a53cd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Isolate local Windows AppUserModelID from installed channels.",
+          "sha": "a946e848e6e45a1cd6b9e329fb2fedfb4eb519aa"
+        },
+        {
+          "kind": "Fixed",
+          "text": "List drafts in the inbox sidebar.",
+          "sha": "030e8d75d34b6167981f9c71964c4a4dbfeea2bc"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles account refresh for new cloud sessions correctly.",
+          "sha": "a0995c2b2b68248960c69cb812b5f4898dac7e4c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles linked worktree hook loading when the root.codex is a file correctly.",
+          "sha": "e1ecb5c8fce02d780e50b4cc8856f1f49ca0d26a"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds creation-time sorting to Command Center search.",
+          "sha": "4ae20b9f28f72d46fcea7431381b88fb4c70514a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Automatically resume disconnected cloud conversations in the terminal interface.",
+          "sha": "44848822b1a58fa40cdcd89ec3161c757735cfd0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex honors tmux mouse changes while the terminal interface is in alternate screen.",
+          "sha": "988e85bd5590863186dde8bd147b3c322f6fbd42"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Session pages can now show user-provided content, labels, and authors.",
+          "sha": "92964c21c2dd4470637c26a9ab48c452fdea80d6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now replays completed Responses tool calls.",
+          "sha": "69a6993486acee850d14a4a1547daa4a167228ad"
+        },
+        {
+          "kind": "New",
+          "text": "The notes plugin adds per-user notebooks with an editor, reader, and tools for agents to read and write notes.",
+          "sha": "845088ddc3cca99b0f4e1370387cb65276888804"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Adds support for relative search using./ and../ prefix.",
+          "sha": "29de395fead92b43c9d18a4fe6fbad67ede2bd55"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed focus, key equivalent and mouse issues with native views.",
+          "sha": "d31d1074a07b7bbaa43a52fef7847a00dd491baf"
+        },
+        {
+          "kind": "Improved",
+          "text": "Composite native views into the scene on macOS.",
+          "sha": "f4fe0be1f8c7974db07e01c5cd05bee0cf4eb8d9"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 191,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Made provider sign-in easy to find in plugin settings.",
+          "sha": "c00e1854a506b700cc92828ddeaae84c7202a1ce"
+        },
+        {
+          "kind": "New",
+          "text": "Control individual plugin tools from Settings.",
+          "sha": "30ce000cdf48462d585143be92a06e7187c1e741"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Match the dashboard icon to mobile chat controls.",
+          "sha": "8c87695196c26beb7be3eed3b25b7709335004dd"
+        }
+      ]
+    }
+  ]
+}

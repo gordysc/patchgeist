@@ -1,0 +1,273 @@
+{
+  "date": "2026-10-22",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 69,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Apps can launch as accessories and control window focus explicitly.",
+          "sha": "bd0690e721810c9f1f6b4e6b472c32e9dd64d71d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Opening a combobox search field now moves keyboard focus into it.",
+          "sha": "03dd9c6fb721530ab6e64579fd478cd1fdb78184"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 68,
+      "releases": [
+        "v0.1.2"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Rendered Mermaid diagrams with pele.",
+          "tag": "v0.1.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Showed terminal arrow keys before secondary controls.",
+          "tag": "v0.1.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skipped the macOS xcrun git shim.",
+          "tag": "v0.1.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Used current checkout for non-git projects.",
+          "tag": "v0.1.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept home brand visible during secondary retries.",
+          "tag": "v0.1.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Added project and checkout removal.",
+          "tag": "v0.1.2"
+        },
+        {
+          "kind": "New",
+          "text": "Messages from other agents fold into one-line rows.",
+          "sha": "f054d1b8018721bd997d99cbb918a7b17bf098a4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Visit marks during a reply no longer re-render ChatView.",
+          "sha": "ee33c4c65dfde09564c2c9f9da4ffdf53828cb15"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Provider updates no longer pop toasts on launch.",
+          "sha": "b9aaff46e0e2dd495cdd6513b49bced5587bf6f3"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 112,
+      "releases": [
+        "v1.19.4"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Upgraded the bundled Bun runtime to 1.4.4.",
+          "tag": "v1.19.4"
+        },
+        {
+          "kind": "New",
+          "text": "Added debug heap-dump command.",
+          "sha": "6102079a0eb21247a23e05222c97aa64468b01b8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Read agent files with V2 fields as V2.",
+          "sha": "5bae6d48aeba7db7fddb7d9a4456f6b74a298549"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 56,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Upgrade Python SDK model generation to datamodel-code-generator 0.64.0.",
+          "sha": "0eb98b46176fd41fc285e5e2f82218bf0ccd70f5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex avoids redundant settings checkpoints when resuming threads.",
+          "sha": "40db507eeca2ff778c040c325449eb72e90c0590"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reuse current model context across paginated resume config loading.",
+          "sha": "ffda54f5b8d5595eb0963594de32e206f98cc77f"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.309",
+        "v2.1.308"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed sandboxed Bash commands on macOS and Linux running the shell's startup files outside the sandbox before each command.",
+          "tag": "v2.1.309"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the speed of many git commands Claude Code runs for itself on Windows.",
+          "tag": "v2.1.309"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the Bash permission check trusting a variable set by a command whose redirect can fail to open.",
+          "tag": "v2.1.309"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed sandboxed commands and auto-accepted edits being able to modify the MCP config file passed with --mcp-config.",
+          "tag": "v2.1.309"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed worktree-isolated sessions accepting some locale-prefixed commands the isolation guard should refuse.",
+          "tag": "v2.1.309"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a disabled MCP server being reconnected by a later permission prompt in print and SDK sessions.",
+          "tag": "v2.1.309"
+        },
+        {
+          "kind": "Improved",
+          "text": "Version 2.1.308 includes bug fixes and reliability improvements.",
+          "tag": "v2.1.308"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.4.5"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed plugins failing to load when plugin.json gives skills as a single path string.",
+          "tag": "1.4.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved / search in the /diff file view to count matches inside folded unchanged lines.",
+          "tag": "1.4.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the agent silently retrying, potentially without end, when a model response was blocked by content safety filters.",
+          "tag": "1.4.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed marketplace plugin installs and automatic updates failing with a checksum mismatch or network error when a download was briefly stale or interrupted.",
+          "tag": "1.4.5"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Confirm device-code browser and clipboard actions.",
+          "sha": "7151099d026d23bee813b856da49cde2b2089110"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rank contiguous fuzzy matches and search session fields separately.",
+          "sha": "8c03fef4d3b7ecf7a9e8cc5b1312ff60ec2be149"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi stops macOS shell groups before killing them.",
+          "sha": "27cc6bfc0c2ca0bfdd983d3db4c992a2bfae9cc6"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed window positioning example on non-primary displays.",
+          "sha": "0a39cdb4f3ec57bcd930202924b713c0a9253b13"
+        },
+        {
+          "kind": "Improved",
+          "text": "Uses recent commits to improve message generation.",
+          "sha": "0eb085876e71f9ef4c861d136e88aa50dd54f55e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed word diff ranges for collapsed hunks.",
+          "sha": "32558ab9d53140e9ef8ae324610e42204e162fee"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 743,
+      "releases": [
+        "v2026.10.6"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Doctor and managed plugins — Repair empty retired-plugin metadata, clear resolved migration warnings, and converge app-managed plugins onto the installed core version.",
+          "tag": "v2026.10.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "This patch release contains focused reliability fixes only.",
+          "tag": "v2026.10.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Patched Node runtime required — OpenClaw now requires Node 24.22.1+ on the 24 line or 26.12.1+ on the 26 line.",
+          "tag": "v2026.10.6"
+        },
+        {
+          "kind": "New",
+          "text": "Dropped files into new sessions from the command palette.",
+          "sha": "39ad38a34252efaa0d98301d579347d3054b2a4b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Trim session setup copy from chat boot.",
+          "sha": "c4fd27d76ca31ffbc3626a0ebdd6fd5f0d8da76c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Accept unchanged hard-linked plugin files on Android/Termux.",
+          "sha": "f244099124e1e70b78a3150d049618b3098343b5"
+        }
+      ]
+    }
+  ]
+}

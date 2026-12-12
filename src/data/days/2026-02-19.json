@@ -1,0 +1,258 @@
+{
+  "date": "2026-02-19",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 57,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added per-turn diff viewer with file targeting.",
+          "sha": "582615971ef76e55f994e2fc0ccd9171277551c2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed Vite configuration file for web application.",
+          "sha": "564474f92711bbd496376b8abe4ee7500c2a8d5f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Drive diff panel state from route search params.",
+          "sha": "cc3e1db22a0a450396bf34650eebb7b8c56129de"
+        },
+        {
+          "kind": "Improved",
+          "text": "Virtualize chat timeline rendering for large threads.",
+          "sha": "5cf140b0ee2d7320d101b082217a90afb7f230ce"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 70,
+      "releases": [
+        "v1.2.8",
+        "v1.2.7"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added support for adaptive thinking for Claude Sonnet 4.6.",
+          "tag": "v1.2.8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Black screen on launch with sidecar server fixed.",
+          "tag": "v1.2.8"
+        },
+        {
+          "kind": "New",
+          "text": "Added custom tool and MCP call responses that are visible and collapsible.",
+          "tag": "v1.2.8"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for medium reasoning with Gemini 3.1.",
+          "tag": "v1.2.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed terminal rendering and interaction issues in the application.",
+          "tag": "v1.2.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Normalized file status paths relative to instance directory.",
+          "tag": "v1.2.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed use of Bun.file.",
+          "tag": "v1.2.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Text files misclassified as binary.",
+          "tag": "v1.2.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Terminal rework in the app.",
+          "tag": "v1.2.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Navigate to last session on project nav.",
+          "sha": "6b8902e8b91a7561d57f80249feada949c4d0665"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Normalize file.status paths relative to instance dir.",
+          "sha": "190d2957eb34246ac942b1e082ea79fd151ea973"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 33,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Adjust MCP tool approval handling for custom servers.",
+          "sha": "f6fd4cb3f57a8fcc709541686322db689b9172ae"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds reject approval policy with granular prompt rejection controls.",
+          "sha": "425fff7ad6fd3a1a459d5ccf893647b3473ffd71"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds configurable agent spawn depth.",
+          "sha": "d87cf7794c0cbff93310021ab3a159ae87b0eca7"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.49"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Ctrl+C and ESC being silently ignored when background agents are running and the main thread is idle.",
+          "tag": "v2.1.49"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sonnet 4.5 with 1M context is being removed from the Max plan in favor of our frontier Sonnet 4.6 model.",
+          "tag": "v2.1.49"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed plugin enable and plugin disable to auto-detect the correct scope when --scope is not specified, instead of always defaulting to user scope.",
+          "tag": "v2.1.49"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed unbounded WASM memory growth during long sessions by periodically resetting the tree-sitter parser.",
+          "tag": "v2.1.49"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed unbounded memory growth during long-running sessions caused by Yoga WASM linear memory never shrinking.",
+          "tag": "v2.1.49"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 7,
+      "releases": [
+        "v0.54.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added default skill auto-discovery for .agents/skills locations.",
+          "tag": "v0.54.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pi now discovers skills in .agents directories by default.",
+          "sha": "39cbf47e42433ce301dabcec398cac6fe5f0fa22"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 43,
+      "releases": [
+        "v0.224.7",
+        "v0.224.6"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added support for Gemini 3.1 Pro.",
+          "tag": "v0.224.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed dev highlights view panicking when interacting with editor-like not-editors.",
+          "tag": "v0.224.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a regression where the toolchain path selector would immediately dismiss upon selecting a path.",
+          "tag": "v0.224.6"
+        },
+        {
+          "kind": "New",
+          "text": "Added gemini-3.1-pro-preview model.",
+          "sha": "17abde72b02467a6e4c120acc003fe821f021e6f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed bracket colorization discoloring pure deletion diff hunks.",
+          "sha": "037add06e4dcd15c4666d9f0ac8dad5ba425491a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic involving growing and shrinking selections while buffer size changes.",
+          "sha": "1e847c1eb49bbd0ae7289f1dd0c2b590fa2ad853"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 309,
+      "releases": [
+        "v2026.2.19"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Accept the canonical main session-key alias in Chat UI flows so main-session routing stays consistent.",
+          "tag": "v2026.2.19"
+        },
+        {
+          "kind": "New",
+          "text": "iOS/Watch — Added an Apple Watch companion MVP with watch inbox UI, watch notification relay handling, and gateway command surfaces for watch status/send flows.",
+          "tag": "v2026.2.19"
+        },
+        {
+          "kind": "New",
+          "text": "iOS/APNs — Added push registration and notification-signing configuration for node delivery.",
+          "tag": "v2026.2.19"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skills — Harden coding-agent skill guidance by removing shell-command examples that interpolate untrusted issue text directly into command strings.",
+          "tag": "v2026.2.19"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Gateway — Clarify launchctl GUI domain bootstrap failure on macOS.",
+          "tag": "v2026.2.19"
+        },
+        {
+          "kind": "Fixed",
+          "text": "iOS/Onboarding — Prevented pairing-status flicker during auto-resume by keeping resumed state transitions stable.",
+          "tag": "v2026.2.19"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed import ordering in two files.",
+          "sha": "a14dcafbaa3b3de5bad0988106a0bfd9c7016c40"
+        },
+        {
+          "kind": "Improved",
+          "text": "Used dedicated session key for chat sheet.",
+          "sha": "a1d5dce7abf4ed628f61b4794834b7c880b2ee76"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "date": "2026-11-20",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 56,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Text input pills can show a secondary context menu action.",
+          "sha": "ace154adbb6c5f859f05ef86da38f5f973fb2040"
+        },
+        {
+          "kind": "New",
+          "text": "Monochrome animated SVG icons now update only the parts that change.",
+          "sha": "eff95e80c328943deeeef0355485c06c3d71ecf0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Opening local video files is restricted on macOS and Windows.",
+          "sha": "7a707454fbfb8d3fd200723c65778fb7b98fd31e"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 146,
+      "releases": [
+        "v0.1.11"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Drag file pills into Finder on macOS.",
+          "tag": "v0.1.11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "One shared upload per attachment, and new threads keep their project.",
+          "tag": "v0.1.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Browser tunnels and port forwarding.",
+          "tag": "v0.1.11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Inline code paths with spaces become file chips.",
+          "tag": "v0.1.11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "File tree icons and ignored rows follow the theme's muted text.",
+          "tag": "v0.1.11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Deleted files appear in the pull request Code tab.",
+          "tag": "v0.1.11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Disabled T3 Connect server menu no longer opens during deregistration.",
+          "sha": "a1acd7aa12b3ee501b11fc0b359cd93f77639dca"
+        },
+        {
+          "kind": "Improved",
+          "text": "Ran Cursor SDK agents and text generation out of process.",
+          "sha": "29af131f06d4c03959ec08c4abb14d798864bbad"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Ignore superseded microphone refreshes in voice setup.",
+          "sha": "22936ae66966252861a94c64d081c75f80feb2bd"
+        },
+        {
+          "kind": "New",
+          "text": "Reference a side chat from its main thread with Add to chat and @.",
+          "sha": "bb1a66a3a45f258da139a2a68f074b9fbc0f4b24"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 96,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Shows the new session's target worktree in the header while it starts.",
+          "sha": "6b661050cb0edb8d05131cdc7a820f9b69ae7464"
+        },
+        {
+          "kind": "New",
+          "text": "Added Claude Agent usage control.",
+          "sha": "3f51686f20e551459590ec9e11907912067fc3f3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Put built-ins in Code Mode for every model under full codemode.",
+          "sha": "4390284d4db936bce35ddb1edd510bc405cf7e0c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Skipped home memory maintenance on first run and archive its session.",
+          "sha": "55c6827566ed4b45dd22e2fdb5660374e87faf11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Raise the Claude Agent startup wait to 60 seconds.",
+          "sha": "6baeebfec0dbdafe2e9364407c379e4542781df5"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 49,
+      "releases": [
+        "rust-v0.171.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added GPT-6.2 Sol and Astra to model catalogs, with Sol as the default catalog selection.",
+          "tag": "rust-v0.171.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved drafts, queued follow-ups, and interrupted input with their original threads when switching or resuming sessions.",
+          "tag": "rust-v0.171.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added configurable undo and redo shortcuts to the non-Vim prompt composer.",
+          "tag": "rust-v0.171.0"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled the TUI workspace by default, with searchable document previews, image previews, and subagent transcripts alongside the main conversation.",
+          "tag": "rust-v0.171.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles standalone release pruning on macOS with GNU coreutils correctly.",
+          "sha": "2c1b4c7c357fd03979bcc27cc6e256a71f6cf2f3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex keeps agent concurrency guidance when native tools are disabled.",
+          "sha": "663358f98d20a35a9661fb9fa070fe2ecd6a5b42"
+        },
+        {
+          "kind": "New",
+          "text": "Loaded managed cloud config for plugin add and list.",
+          "sha": "df6064096ac6ccc1a2b13410bd7efbe30ad21bdd"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex keeps cloud threads current in the Agents overview.",
+          "sha": "beac2ef8fc1ccba3e6014c8d1009737fc1dfd378"
+        },
+        {
+          "kind": "Improved",
+          "text": "Tag all multi-agent role instructions consistently.",
+          "sha": "2b5111917c1497ed945da543221f67ebe6e95280"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.330"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added easel, a built-in mod that draws charts when asked and under MCP metrics results, on Pro, Max and, where available, Team and Enterprise on macOS and Linux.",
+          "tag": "v2.1.330"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed plugins going missing from the installed list when several claude plugin commands ran at the same time.",
+          "tag": "v2.1.330"
+        },
+        {
+          "kind": "Improved",
+          "text": "Self-hosted runner: Added a notice when Anthropic-managed git refuses a plugin's own repository, naming the plugin and what to do.",
+          "tag": "v2.1.330"
+        },
+        {
+          "kind": "New",
+          "text": "Added a notice in cloud and self-hosted runner sessions when a plugin marketplace can't be fetched because its repository isn't one of the session's.",
+          "tag": "v2.1.330"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed WebFetch freezing the session for minutes on some pages, and returning an empty result for some others.",
+          "tag": "v2.1.330"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Code Mode not restoring a file that a script had read after Esc and /compact.",
+          "tag": "v2.1.330"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 65,
+      "releases": [
+        "v1.6.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Extension render output is now read-only, so extensions that modify returned arrays must copy them first.",
+          "tag": "v1.6.0"
+        },
+        {
+          "kind": "New",
+          "text": "GPT-6.2 Astra and GPT-6.2 Sol: both models are available on the openai, azure, and openai-codex providers, and GPT-6.2 Sol is now the default model for all three.",
+          "tag": "v1.6.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed read storing a note that the current model does not support images.",
+          "tag": "v1.6.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added qwen4-max-preview to the Qwen Token Plan Individual providers.",
+          "tag": "v1.6.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added a transcript notice when OpenAI drops reasoning items from a request.",
+          "tag": "v1.6.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "MCP results reach scripts as pi's whole CallToolResult, model content as pi's.",
+          "sha": "1acc72acd1ab3481066fe97790ccd3cb2059ea83"
+        },
+        {
+          "kind": "New",
+          "text": "Gemini 3+ detection for prefixed Google model IDs, add compat.supportsStrictMode.",
+          "sha": "fe8a6f5dc741e9214a20f70f359c68c72b494d1e"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 12,
+      "releases": [
+        "v1.29.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Text Finder showing results from the previous query when a search found no matches.",
+          "tag": "v1.29.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed prompt caching for reusable OpenAI system instructions on GPT-6.2 and later.",
+          "tag": "v1.29.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed dead code and redundant checks in workspace, search, terminal, and vim.",
+          "sha": "87da03ad3f7272f5258f3d1b7d638a3fc98ea555"
+        },
+        {
+          "kind": "Improved",
+          "text": "Shows external agent authentication status in the Agent Panel.",
+          "sha": "a65e743ad90acb184f86ec87b67bb82076105417"
+        },
+        {
+          "kind": "New",
+          "text": "Added team id query parameter and basic logging.",
+          "sha": "46d97170084bfc5516e5e2a9058ff8d390343c4b"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 353,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Composer tasks can send their result and resume in a returning chat.",
+          "sha": "18c6b79f44789439fabea7d98fcb822fb3eebcaa"
+        },
+        {
+          "kind": "New",
+          "text": "Opened skills as pages instead of dialogs.",
+          "sha": "1ee9f29e6668e32ecfade57a540d10326ad3b8de"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept chat rows aligned before the first scroll.",
+          "sha": "3ac8d23a2cb6d92f8b76b1d60351a58ed0e9b78f"
+        },
+        {
+          "kind": "New",
+          "text": "Let administrators assign profile roles from chat.",
+          "sha": "217bb899f09f044a04424bc6ce23b737e48942bc"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept mobile attachment pickers at the plus button.",
+          "sha": "bbce2b3fead43eab0b5ae8a2bc5f7693fee981d7"
+        }
+      ]
+    }
+  ]
+}

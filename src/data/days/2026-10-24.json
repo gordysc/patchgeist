@@ -1,0 +1,223 @@
+{
+  "date": "2026-10-24",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 233,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Rune now includes an example and guide for resizing windows.",
+          "sha": "8449616c79459fcb76fd7c695640deaa52f31060"
+        },
+        {
+          "kind": "Improved",
+          "text": "Held keys are released when a window or overlay hides or loses focus.",
+          "sha": "d91f5bae837c21bfce23431ddf4f6be7625bb784"
+        },
+        {
+          "kind": "Improved",
+          "text": "Windows read their screen position as soon as their frame or placement changes.",
+          "sha": "055391d8991979eb0b4e4d8bdcb3502709a64a5c"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 62,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Usage and Settings to workspace navigation.",
+          "sha": "91455de0f2220a63b3778042dda0e3e797cbbef1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Long agent turns no longer load whole when a thread opens.",
+          "sha": "553203c57b780cef9fb30ad835d759befe0dcb7c"
+        },
+        {
+          "kind": "New",
+          "text": "Cmd+K finds the right thread first, with indexed message search.",
+          "sha": "bb7783e295506ad423f527ed28a019836e331e8c"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 53,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Skipped no-op Azure model transform updates.",
+          "sha": "228d232e5f0a2c9adcefcdb02379c73dd147e4d4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Scroll natively with one shared scrollbar style.",
+          "sha": "011a3435d4c9a41717449ae7fa9a31c67eb01c8f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stopped an empty live status row from opening a gap above waiting input.",
+          "sha": "1c183cf9b08d293b8f452e0e1b611a428e4cb3e6"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.4.7"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added lastUserInput to the JSON that hook commands receive on stdin, so a hook can inspect the latest message you sent.",
+          "tag": "1.4.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed conversations compacting over and over when a single message, tool output, or attached document was too large to fit in the context.",
+          "tag": "1.4.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved MCP tools that are loaded on demand to return results of up to 10 KB directly to the agent.",
+          "tag": "1.4.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved Auto mode to ask for approval less often on routine commands.",
+          "tag": "1.4.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the /help shortcuts tab by leaving out basic navigation keys such as the arrow keys.",
+          "tag": "1.4.7"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Reduced the cost of copying containers when tracking and applying changes in Chord.",
+          "sha": "d0aa218cb16c333c008f6aa3dcd670ac8b68383c"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed ACP v2 subagent config being hidden instead of read-only.",
+          "sha": "af4948a164b957959738f71a6ff82fe325b18ba6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Treat replayed ACP v2 subagent state as history.",
+          "sha": "02a04e06e239b7bb56740bc66b68572f22b67f2c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Preserved path separators when parsing file positions.",
+          "sha": "347f171a3fd00a3b672382d78348b37bd969d17c"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 699,
+      "releases": [
+        "v2026.10.7",
+        "v2026.9.34"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "macOS onboarding — Allowed fresh profiles to start the Gateway and complete automatic setup.",
+          "tag": "v2026.10.7"
+        },
+        {
+          "kind": "New",
+          "text": "Google models — Added Gemini 4 Argon support.",
+          "tag": "v2026.10.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Control UI queue state — Clear slash-steer chips after the queued command is consumed.",
+          "tag": "v2026.10.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Update guidance — Avoided irrelevant database-repair advice when a package manager is missing, and remove superseded warnings after a successful update.",
+          "tag": "v2026.10.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Gateway logging — Prevented a deleted or stale temporary log directory from wedging the Gateway at full CPU during date rollover.",
+          "tag": "v2026.10.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Memory Wiki note preservation — Retained human-authored notes when OKF concepts are imported again.",
+          "tag": "v2026.9.34"
+        },
+        {
+          "kind": "Improved",
+          "text": "Memory Wiki data safety — OKF concept re-imports now preserve human-authored notes.",
+          "tag": "v2026.9.34"
+        },
+        {
+          "kind": "Improved",
+          "text": "More reliable managed upgrades — App-owned updates now converge official plugins alongside core and retain repair diagnostics.",
+          "tag": "v2026.9.34"
+        },
+        {
+          "kind": "Improved",
+          "text": "Managed update convergence — Official plugins are reconciled to the app-managed core version during upgrades, with diagnostics retained for repair paths.",
+          "tag": "v2026.9.34"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Backup, Linux, and macOS repairs — Carry backup and platform service repairs needed by this release line.",
+          "tag": "v2026.9.34"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Model lifecycle and auth selection — Kept startup alive through model-refresh replacement and honor the configured primary account pin during catalog readiness.",
+          "tag": "v2026.9.34"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Prompt hooks now share a read-only copy of the transcript.",
+          "sha": "18105dbed6b762c9a64573836fd52989992bb248"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed redundant first-screen boot work.",
+          "sha": "3f1e3f5fbbdab8a1263b361aea729ef00d720e57"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for mobile Control UI cold-load measurements.",
+          "sha": "3062bd49b394f6f00fae3ef5e804ba162fb95c61"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Duplicate replies after agent runs that send files via the message tool.",
+          "sha": "0bba2a4f976b5e6014d4f35d7000b980b9683fc1"
+        },
+        {
+          "kind": "New",
+          "text": "Added invite note and copyable invitation text.",
+          "sha": "f10a13ad985013ad0f4b8aeebefb529cec39c6b8"
+        }
+      ]
+    }
+  ]
+}

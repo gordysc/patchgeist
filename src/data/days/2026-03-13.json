@@ -1,0 +1,238 @@
+{
+  "date": "2026-03-13",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 11,
+      "releases": [
+        "v0.0.11"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added selective file staging to commit dialog.",
+          "tag": "v0.0.11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed response duration for agent to no longer always be 1ms.",
+          "tag": "v0.0.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Used live thread activities for sidebar status pills.",
+          "tag": "v0.0.11"
+        },
+        {
+          "kind": "New",
+          "text": "Added fuzzy workspace entry search.",
+          "tag": "v0.0.11"
+        },
+        {
+          "kind": "New",
+          "text": "Split out components from ChatView.tsx.",
+          "tag": "v0.0.11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed logo aligment regression on macOS.",
+          "tag": "v0.0.11"
+        },
+        {
+          "kind": "New",
+          "text": "Added compact Codex tool-call icons and details to the chat timeline.",
+          "sha": "64dc07a8e5a6d7e34de4e85a07126a9c04e462d3"
+        },
+        {
+          "kind": "New",
+          "text": "Added default thread env mode setting.",
+          "sha": "d0ae0adc9923e51f7027ee16afedb14b3ae7779c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Showed dialog after \"Check for Updates\" menu action.",
+          "sha": "dfd62cfb868935787560b88b0c399f0ce9081a9f"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 49,
+      "releases": [
+        "v1.2.26"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added support for text attachments in app.",
+          "tag": "v1.2.26"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Avoided clipping new session during sidebar animation.",
+          "tag": "v1.2.26"
+        },
+        {
+          "kind": "Improved",
+          "text": "Paginate session history for improved server performance.",
+          "tag": "v1.2.26"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sessions lost after git init in existing project.",
+          "tag": "v1.2.26"
+        },
+        {
+          "kind": "Improved",
+          "text": "Serialize configuration for Bun installations.",
+          "tag": "v1.2.26"
+        },
+        {
+          "kind": "Improved",
+          "text": "Scaffold effect-to-zod bridge for schema conversion.",
+          "tag": "v1.2.26"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored sidebar dash and sync session spinner colors.",
+          "sha": "536abea2e2ed3bee160cf16a12b23558ed6e3fa3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fork should copy prompt into new session.",
+          "sha": "c4ccb50c37933ee4a0d7a6e37c3a3be9c8322b59"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 41,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports skill-scoped managed network domain overrides in skill config.",
+          "sha": "0c60eea4a5e125f888140f83e8c87519cc038f62"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles realtime transcription session.update tools payload correctly.",
+          "sha": "e9050e3e649a0d659208f8fc3ed9082f6b9ec4c1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Override local apps settings with requirements.toml settings.",
+          "sha": "914f7c73175b038b4d396219754fe21ba6678af2"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.75"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v2.1.75"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi keeps only ISO date in system prompt.",
+          "sha": "4b9e6006fad553dcca5aa69b23a039088064589f"
+        },
+        {
+          "kind": "New",
+          "text": "Treat paste markers as atomic segments in editor.",
+          "sha": "bd2c3ab67ee08b8febd573cfe2ebc7bcfa5ea0be"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now handles EXIF orientation for JPEG and WebP images correctly.",
+          "sha": "738319e465f5a03f8ffba5924c9f10dd490b517b"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 49,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed session close capability check.",
+          "sha": "0674324fe51afb6440dcf1b26bedd8feca18433b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed LSP restart breaking semantic token highlighting.",
+          "sha": "95a9340952e74a64b447a363d65387fc5fb3c636"
+        },
+        {
+          "kind": "Improved",
+          "text": "Mask API key input in Add LLM provider modal.",
+          "sha": "2b39fba540c0309fc3d4f604dd60fb39c2a3a987"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 613,
+      "releases": [
+        "v2026.3.12"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Reuse the active assistant message component for the same streaming run so openclaw tui no longer renders duplicate assistant replies.",
+          "tag": "v2026.3.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Support channelData.slack.blocks in the shared reply delivery path so agents can send Block Kit messages through standard Slack outbound delivery.",
+          "tag": "v2026.3.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved pinned mutation-helper payload stdin so sandboxed write no longer reports success while creating empty files.",
+          "tag": "v2026.3.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "BlueBubbles/self-chat echo dedupe — Dropped reflected duplicate webhook copies only when a matching fromMe event was just seen for the same chat, body, and timestamp.",
+          "tag": "v2026.3.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "macOS/Reminders — Added the missing NSRemindersUsageDescription to the bundled app so apple-reminders can trigger the system permission prompt from OpenClaw.app.",
+          "tag": "v2026.3.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Agents/compaction — Skipped the post-compaction cache-ttl marker write when a compaction completed in the same attempt.",
+          "tag": "v2026.3.12"
+        },
+        {
+          "kind": "New",
+          "text": "Added speaker label and status pill to Voice tab.",
+          "sha": "720b9d2c45609a166e0533627497a5ab0e7ccc71"
+        },
+        {
+          "kind": "New",
+          "text": "Consolidate Settings into grouped card sections.",
+          "sha": "c04544891d280ae9de13a6be569e65a2c9ddb622"
+        },
+        {
+          "kind": "New",
+          "text": "Added apt-get upgrade to all Dockerfiles.",
+          "sha": "63802c1112886be6b1043524cb536b1ab7999921"
+        }
+      ]
+    }
+  ]
+}

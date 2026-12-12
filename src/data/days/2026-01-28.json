@@ -1,0 +1,253 @@
+{
+  "date": "2026-01-28",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 44,
+      "releases": [
+        "v1.1.40",
+        "v1.1.39",
+        "v1.1.38",
+        "v1.1.37"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added global configuration support to app.",
+          "tag": "v1.1.40"
+        },
+        {
+          "kind": "Improved",
+          "text": "Global configuration updates in app package.",
+          "tag": "v1.1.40"
+        },
+        {
+          "kind": "New",
+          "text": "Added SubtaskPart with metadata reference.",
+          "tag": "v1.1.40"
+        },
+        {
+          "kind": "New",
+          "text": "Added streaming prop to markdown element.",
+          "tag": "v1.1.40"
+        },
+        {
+          "kind": "Improved",
+          "text": "Ensured Copilot plugin properly sets headers for new messages API.",
+          "tag": "v1.1.39"
+        },
+        {
+          "kind": "New",
+          "text": "Added experimental OpenTUI markdown component to app.",
+          "tag": "v1.1.38"
+        },
+        {
+          "kind": "Improved",
+          "text": "Restored brand integrity of CLI wordmark.",
+          "tag": "v1.1.38"
+        },
+        {
+          "kind": "Improved",
+          "text": "Ensured unsubscribe from PartUpdated is always called in TaskTool.",
+          "tag": "v1.1.38"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The broken app command option was removed.",
+          "tag": "v1.1.37"
+        },
+        {
+          "kind": "New",
+          "text": "Added recommended topP and temperature settings for Kimi K2.5 model.",
+          "tag": "v1.1.37"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed reactive file tree to properly update when files change.",
+          "tag": "v1.1.37"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adjusted retry check to be more defensive.",
+          "tag": "v1.1.37"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for headless authentication for ChatGPT/Codex.",
+          "tag": "v1.1.37"
+        },
+        {
+          "kind": "New",
+          "text": "Added worktree to plugin tool context.",
+          "tag": "v1.1.37"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Enabled ctrl+n and ctrl+p for popover navigation.",
+          "sha": "57ad1814e3f4c37b6f588b79a9b0fc32f7aeb365"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enabled per-turn updates to web search mode.",
+          "sha": "a90ab789c2ea1d4177141d8aef454655accf57b3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex restores image attachments/text elements when recalling input history (Up/Down).",
+          "sha": "add648df825563bca7611a005365858270c0041f"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.22",
+        "v2.1.21"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed structured outputs for non-interactive (-p) mode.",
+          "tag": "v2.1.22"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for full-width (zenkaku) number input from Japanese IME in option selection prompts.",
+          "tag": "v2.1.21"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed shell completion cache files being truncated on exit.",
+          "tag": "v2.1.21"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved read/search progress indicators to show \"Reading…\" while in progress and \"Read\" when complete.",
+          "tag": "v2.1.21"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed file search not working in VS Code extension on Windows.",
+          "tag": "v2.1.21"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 20,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Scan only bottom terminal height lines in extractCursorPosition.",
+          "sha": "fb693fbc903b48569eadf35e5327f62faac5c2cc"
+        },
+        {
+          "kind": "New",
+          "text": "Auto-apply single suggestion in force file autocomplete.",
+          "sha": "1224b3113507ea334c878b0e3c010e7c43e7873c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Empty array in package filter now disables all resources.",
+          "sha": "d21cbde87ff2cdf7c27591feeec0e031adc04111"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 46,
+      "releases": [
+        "v0.221.4"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Agent: Added the ability to install new Agents via the ACP Registry.",
+          "tag": "v0.221.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed agent model selector cutting off models at the end of the list.",
+          "tag": "v0.221.4"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added the ability to edit queued messages.",
+          "tag": "v0.221.4"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added a menu item in the agent panel right-click menu for copying a given agent's response.",
+          "tag": "v0.221.4"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added reasoning content support for the OpenAI provider.",
+          "tag": "v0.221.4"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Made it easier to interrupt the agent while having messages in the queue.",
+          "tag": "v0.221.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved Zed agent thread history to update across all open windows.",
+          "sha": "081bb237f432a02bcfb24a2b6a5ba2d81fdcee82"
+        },
+        {
+          "kind": "New",
+          "text": "Added agent server extension deprecation banner.",
+          "sha": "0e1802a59609e9b99dbc4bf37d7283846cb4cf94"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed issues with Windows SSH support.",
+          "sha": "17d34db366708871b6b5ddc25940f7489dc5b2d2"
+        },
+        {
+          "kind": "New",
+          "text": "Added first-line C++ language detection for extensionless libcpp headers.",
+          "sha": "92495328d1cb029572cf99fc4ea3b69db97c1bb5"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 53,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added missing MIME type mappings for audio/video files.",
+          "sha": "57efd8e0838c7016d1c8e3036c764345e646b380"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resolved Discord usernames to user IDs for outbound messages.",
+          "sha": "7958ead91a724c18fda084776173504492ad813b"
+        },
+        {
+          "kind": "New",
+          "text": "Made session-memory message count configurable.",
+          "sha": "39b7f9d5817e58263330d39cbf65cb182efe1259"
+        },
+        {
+          "kind": "New",
+          "text": "Added per-account-channel-peer session scope.",
+          "sha": "d499b148423e896114ccd718d7d56687ca56fc8e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Trim whitespace from config input fields on change.",
+          "sha": "1c98b9dec8da59cb44c4c1c28269a9d6ec92f4b3"
+        }
+      ]
+    }
+  ]
+}

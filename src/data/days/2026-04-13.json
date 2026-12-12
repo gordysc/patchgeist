@@ -1,0 +1,227 @@
+{
+  "date": "2026-04-13",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Kiro editor support to open picker.",
+          "sha": "5f7becf38688ddbd305f352b6cd9bd57d82c164c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed new-thread draft reuse for worktree defaults.",
+          "sha": "5f7ec73a22b28e2775987b03a744f75e5e151152"
+        },
+        {
+          "kind": "New",
+          "text": "Added pointer cursor to the permissions mode select trigger.",
+          "sha": "047a0a697c9ae5563a19b54f78b9909dc9b33cf4"
+        },
+        {
+          "kind": "New",
+          "text": "Showed full thread title in a tooltip when hovering sidebar thread names.",
+          "sha": "cadd7086462c2db3c92185d4a5488f9ad132cc34"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 45,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added interactive burst to the TUI logo.",
+          "sha": "43b37346b639bcaf6cd74e725bd912c16ce45bb0"
+        },
+        {
+          "kind": "New",
+          "text": "Added alibaba pkg and cache support.",
+          "sha": "7230cd26838a133e93699497d2d27eb59ccf8460"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Wait until ready before showing the main window.",
+          "sha": "cb1a50055c9112bf18bec20f64026a3357c0d35b"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 29,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Suppress duplicate compaction and terminal wait events.",
+          "sha": "7c797c6544ae97d3ebfac52d31a00d72f5dba5a3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Emit plan-mode prompt notifications for questionnaires.",
+          "sha": "ce5ad7b295afbaa763b595eef5501ce4c3eb84ab"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.105",
+        "v2.1.104"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added background monitor support for plugins via a top-level monitors manifest key that auto-arms at session start or on skill invoke.",
+          "tag": "v2.1.105"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed garbled bash output when commands print clickable file links.",
+          "tag": "v2.1.105"
+        },
+        {
+          "kind": "Improved",
+          "text": "/proactive is now an alias for /loop.",
+          "tag": "v2.1.105"
+        },
+        {
+          "kind": "New",
+          "text": "Added path parameter to the EnterWorktree tool to switch into an existing worktree of the current repository.",
+          "tag": "v2.1.105"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed images attached to queued messages (sent while Claude is working) being dropped.",
+          "tag": "v2.1.105"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed leading whitespace being trimmed from assistant messages, breaking ASCII art and indented diagrams.",
+          "tag": "v2.1.105"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v2.1.104"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 16,
+      "releases": [
+        "v0.67.1",
+        "v0.67.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Model settings now support OpenRouter routing preferences, including provider selection and fallbacks.",
+          "tag": "v0.67.1"
+        },
+        {
+          "kind": "New",
+          "text": "Interactive sessions now send an anonymous version count after installation or updates. You can disable this in settings.",
+          "tag": "v0.67.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Flush queued messages after tree navigation.",
+          "sha": "3166dae728992f96814adca9625e25dcaeadc545"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now supports service tier in codex responses.",
+          "sha": "f829f8088581a01390914b96491b752e92a70be3"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 36,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed the opening of the agent panel when clicking Try Now in new onboarding notification.",
+          "sha": "092fedc42cb13e94f68a0977d4c906db34ac64c7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed crash when fallback workspace is in the removal set.",
+          "sha": "1150c9d6640933f41a4e57eb67c5ec503ba8f4bb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a bug where worktree creation would apply to nested git repos.",
+          "sha": "8e0005c0cd84aa6bd2b272ccea00da6460fc1da2"
+        },
+        {
+          "kind": "New",
+          "text": "Added missing language changed notification for branch diffs.",
+          "sha": "9264f7f88354c9da107aa78f4d9521041dc6b304"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 223,
+      "releases": [
+        "v2026.4.12"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Security/busybox — Removed busybox/toybox from interpreter-like safe bins.",
+          "tag": "v2026.4.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Default QMD recall to search and surface better search-path telemetry so memory-backed recall works more predictably out of the box.",
+          "tag": "v2026.4.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Cron/isolated sessions — Persisted the right transcript path for each isolated run.",
+          "tag": "v2026.4.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Memory/QMD — Allowed channel sessions in the shipped default QMD scope, while still denying groups.",
+          "tag": "v2026.4.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Security/Approval — Prevented empty approver list from granting explicit approval authorization.",
+          "tag": "v2026.4.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Security/Shell — Broaden shell-wrapper detection and block env-argv assignment injection.",
+          "tag": "v2026.4.12"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed plugin commands on Slack when channel supports native commands.",
+          "sha": "68e0e456f32d7be04c32fdfb205e5aeb7886db4a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Made bot menu retries explicit.",
+          "sha": "9c7cb6b67def4daa06fd43f0e7af3daaf3e1758e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Defer legacy web search registry reads.",
+          "sha": "66f57a6e1b35e5b1a17832edf9944eae18967700"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stopped strict mode from hijacking chat turns.",
+          "sha": "8efbe8c1ed584966d23e2df5cd04d13b1ac14be9"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "date": "2026-06-24",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Updated the list component that handles scrolling through chat.",
+          "sha": "22f021ed697f4021462fcbc65fad31e4c5c77ce0"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 70,
+      "releases": [
+        "v1.17.10"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added MCP server instructions to session context.",
+          "tag": "v1.17.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved file source paths in ACP resource text.",
+          "tag": "v1.17.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Kept draft prompt state per tab.",
+          "tag": "v1.17.10"
+        },
+        {
+          "kind": "New",
+          "text": "Added Opencode-managed provider integration support.",
+          "tag": "v1.17.10"
+        },
+        {
+          "kind": "New",
+          "text": "Added MCP resource template listing.",
+          "tag": "v1.17.10"
+        },
+        {
+          "kind": "New",
+          "text": "Added MCP resource read tools.",
+          "tag": "v1.17.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Made session navigation stable and fast.",
+          "sha": "a4551a94b40bcafef7d5028ca88efd56fd0007d5"
+        },
+        {
+          "kind": "New",
+          "text": "Added API request command.",
+          "sha": "784eea3911dbb51d307ed7c1c82b4c583ad66504"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 46,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Track plugin install requests by ID.",
+          "sha": "24423f57124ceba1e1ae50d808caaf991c99b479"
+        },
+        {
+          "kind": "Improved",
+          "text": "Inject agent graph store into ThreadManager.",
+          "sha": "ece1dfece07650458f84f3d2b35ffbde29ae48b7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Persist agent messages as response items.",
+          "sha": "b4f0f3eff1303ea445a218afb039e0079df0afce"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.191",
+        "v2.1.190"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added /rewind support for resuming a conversation from before /clear was run.",
+          "tag": "v2.1.191"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed scroll position jumping to the bottom while reading earlier output during a streaming response.",
+          "tag": "v2.1.191"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved vim mode prompt-history search (NORMAL /) to hint how to reach slash commands.",
+          "tag": "v2.1.191"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /login URL opening truncated in Windows Terminal when it wraps across lines.",
+          "tag": "v2.1.191"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed background agents resurrecting after being stopped — stopping an agent from the tasks panel is now permanent.",
+          "tag": "v2.1.191"
+        },
+        {
+          "kind": "Improved",
+          "text": "Version 2.1.190 includes bug fixes and reliability improvements.",
+          "tag": "v2.1.190"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.0.12",
+        "1.0.11"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added dynamic OSC8 terminal hyperlink support to render clickable links in supporting terminals, with automatic fallback stripping for backward compatibility.",
+          "tag": "1.0.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed an enterprise network connectivity issue by restoring AES-NI compile-time optimizations.",
+          "tag": "1.0.12"
+        },
+        {
+          "kind": "New",
+          "text": "Added a confirmation prompt when pressing Esc in comment mode with unsaved modifications to prevent users from accidentally discarding their work in review views.",
+          "tag": "1.0.12"
+        },
+        {
+          "kind": "New",
+          "text": "Introduced reverse diff cycling navigation mapped to shift+n in unified diff review mode to allow users to easily cycle backwards through diff blocks.",
+          "tag": "1.0.12"
+        },
+        {
+          "kind": "New",
+          "text": "Added ctrl+c as an exit and interrupt key: the first press cancels active agent operations (like streaming responses), and a double-press triggers the exit flow.",
+          "tag": "1.0.11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed ctrl+d behavior to act as a forward-delete when the input prompt contains text, only triggering the exit flow when the prompt is empty.",
+          "tag": "1.0.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved keybinding error presentation by replacing the persistent error footer with transient error alerts, freeing up valuable terminal space.",
+          "tag": "1.0.11"
+        },
+        {
+          "kind": "New",
+          "text": "Added an expanded AltScreen view for tool confirmations (accessible via ctrl+g).",
+          "tag": "1.0.11"
+        },
+        {
+          "kind": "New",
+          "text": "Added strict key name validation to the keybindings system to reject invalid key names (like typos) and suggest canonical alternatives.",
+          "tag": "1.0.11"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi now shows resources before messages when resuming session.",
+          "sha": "c5440162b87b210b498857985765ba42279603a8"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 25,
+      "releases": [
+        "v1.8.2"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Sidebar: Enabled creating a new worktree from the sidebar's \"new thread\" icon button.",
+          "tag": "v1.8.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a file descriptor leak on macOS.",
+          "tag": "v1.8.2"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Improved scroll smoothness while a response is streaming.",
+          "tag": "v1.8.2"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Improved edit tool performance with a more succinct success response.",
+          "tag": "v1.8.2"
+        },
+        {
+          "kind": "New",
+          "text": "Improved performance of git HEAD state resolution.",
+          "tag": "v1.8.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added git action to open file diff and other improvements.",
+          "sha": "0346cc77ee22b2a458224dc029c24a647607f7b2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed favorite model button not showing for unselected models.",
+          "sha": "aa7dc30ec38e1b052986de299aae184fe3fd74dc"
+        },
+        {
+          "kind": "New",
+          "text": "Added non breaking glue characters as non-wrapping characters.",
+          "sha": "8036a3c74b7431b469b00f52ef5f2a546c8e7f60"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed end slot on hover API.",
+          "sha": "d655580d9b9beb34949e1902c1d6ebeba740e972"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 182,
+      "releases": [
+        "v2026.6.10"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Adds /fast auto so short conversational calls can start quickly, while longer or fallback work returns to normal mode with the effective state still visible.",
+          "tag": "v2026.6.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevents Telegram, Slack, and Discord /think menus for live Ollama models from hiding supported levels, so users can choose valid reasoning settings without guessing.",
+          "tag": "v2026.6.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Keeps automatic fast-mode timing consistent when a turn switches to a fallback model.",
+          "tag": "v2026.6.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Shows the effective fast-mode value in connected-agent sessions instead of the configured value, so status reflects what the session is actually using.",
+          "tag": "v2026.6.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored chat media state env via helper.",
+          "sha": "3875f678a03e8ca7327a30b888e69de12393741f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Require owner gate for MCP chat command.",
+          "sha": "ad5a26cf699afd7a387a187aee77bbc7d04793df"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Bounded untrusted search JSON response reads.",
+          "sha": "605aede38c10787e74303aec1eef696af6c1927d"
+        }
+      ]
+    }
+  ]
+}

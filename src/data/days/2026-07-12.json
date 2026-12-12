@@ -1,0 +1,80 @@
+{
+  "date": "2026-07-12",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed truncated chat error alert layout.",
+          "sha": "ef943a26abe4dd95fabd32d81ccc4e66f62de2e1"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "OpenCode shows when a background subagent finishes.",
+          "sha": "5414697bd14e43fe2aa86d93ad1c1f4cc87eb204"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Improved how the composer identifies what to complete.",
+          "sha": "c888e8e75a9f0e90ce7d5517f8b9540832cbbf76"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed window move controls are disabled.",
+          "sha": "23bb2fc135a69492847c3aa68444a7d14cc282f6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed ignored file search in nested Git directories.",
+          "sha": "55242071f11bee10e8af4e25b8a0f2bb8ce2b11e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed “Open file in project\" option in the right-click menu not working.",
+          "sha": "08359123ac72a8e5b2dde63d81e5a453c47703ce"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved JS/TS/TSX parameter highlighting for destructuring.",
+          "sha": "5d8459eed6fc9c37a8351f0fbf49dd825ad3830e"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 724,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Native session scroll-back with offset paging and import-aware history.",
+          "sha": "238c7973adea75e3a4aac5b06a0d28e510a16e0d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Highlight chat pane during file drag.",
+          "sha": "cfe88cfd40bbdadf00fe14a2e594e2096cea3c04"
+        }
+      ]
+    }
+  ]
+}

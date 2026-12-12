@@ -1,0 +1,230 @@
+{
+  "date": "2026-08-31",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 33,
+      "releases": [
+        "v0.0.37"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Attached PDFs, ZIPs, and other files to a turn.",
+          "tag": "v0.0.37"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stabilize iOS header item transitions.",
+          "tag": "v0.0.37"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed Messages Glass Lab experiment.",
+          "tag": "v0.0.37"
+        },
+        {
+          "kind": "New",
+          "text": "Let an environment publish themes as a file.",
+          "tag": "v0.0.37"
+        },
+        {
+          "kind": "Improved",
+          "text": "Required human review for pull requests changing product defaults.",
+          "tag": "v0.0.37"
+        },
+        {
+          "kind": "New",
+          "text": "Updated tool summaries and chat transitions.",
+          "tag": "v0.0.37"
+        },
+        {
+          "kind": "New",
+          "text": "Added expand/collapse all control to the files surface.",
+          "sha": "17f00f60248374aafa2efb9b54ff08ce52e60a0a"
+        },
+        {
+          "kind": "New",
+          "text": "Added mobile composer attachment menu with video support.",
+          "sha": "e3dcc1615c9167048ecfe536f87ad1d353fa8a49"
+        },
+        {
+          "kind": "New",
+          "text": "Added native image and PDF previews.",
+          "sha": "f8e4accf27415eb9f7f4106087d2a1b0186d66b9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Made WSL settings searchable.",
+          "sha": "c50b0b4ef8d61ffe3de1cfa6249f906709f7da1f"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed long thread IDs in HTTP routes.",
+          "sha": "41adccc83e819c286dcdf32cd8b5f55af8bb0b49"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 67,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Keeps composer select all scoped to the editor.",
+          "sha": "50e77f66fd2210da57e17b54aa794227b95ed3ad"
+        },
+        {
+          "kind": "New",
+          "text": "Added mobile session panels and detail drawers.",
+          "sha": "711a0a2da20a2ab0287d536b97453adc4184aae4"
+        },
+        {
+          "kind": "New",
+          "text": "Added session-aware instance selection.",
+          "sha": "3e9b009642ba396fd0cef405a591942497b66b32"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 44,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles windows native voice dependency builds correctly.",
+          "sha": "65237aeca0bf607fb2d940a1fc22cd5d4c43de07"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds installed voice host lifecycle support.",
+          "sha": "13bc770eaf0ad8548776bde59c3d6e5316406279"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses executor path context for permission preapproval.",
+          "sha": "c4350b4ca2a5af7dced6784e8c36f2f2cdab2dd6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Source Guardian REPL policy from model metadata.",
+          "sha": "865bbf9a69467e2321daa2252c775b0336e9d454"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex restores agent navigation after terminal interface reconnects.",
+          "sha": "746798b2f752888935a137fe0328dd4cf2b7a735"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.252"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed \"always allow\" not saving in a project that has no .claude/settings.local.json yet.",
+          "tag": "v2.1.252"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Bash commands failing with \"task output swap refused (tasks dir moved or linked)\" on some Macs.",
+          "tag": "v2.1.252"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Remote Control sessions hosted by Claude Desktop or VS Code stalling for minutes after a tool finished when the connection to claude.ai was degraded.",
+          "tag": "v2.1.252"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Aligned SQLite ownership with session workers.",
+          "sha": "ef11444b6e0c434bb72ff59a9b2944de0b5c5018"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added title renaming for Terminal Threads.",
+          "sha": "9785475caadf7a3f408e225cbdfad7109123b71b"
+        },
+        {
+          "kind": "New",
+          "text": "Added shortcut to open tabular data preview.",
+          "sha": "7aa903ef25e437136cdaf62d32f42522d53e90f3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented panic when parsing a malformed shell variable.",
+          "sha": "ce48461eaadd16c65c31f835511ab96bd3b6e746"
+        },
+        {
+          "kind": "New",
+          "text": "Added yield point to prevent background task hangs.",
+          "sha": "770aac345c76d9fcf82c01ba0dea08e5739b27b1"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 535,
+      "releases": [
+        "v2026.8.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Find past conversations — Searched visible conversation text by exact words or phrases and reopen the surrounding messages from a matching result.",
+          "tag": "v2026.8.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Follow work as it happens — Kept a durable session progress card through reloads and follow subagent activity and accumulating edits across web and native chat.",
+          "tag": "v2026.8.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Interactive results and dashboards — Used widgets in chat, pin them to session dashboards, grant specific actions or network origins, and export rendered views as images.",
+          "tag": "v2026.8.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "OpenProse migration (breaking) — Removed the bundled OpenProse plugin and /prose command.",
+          "tag": "v2026.8.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added openclaw triage for sanitized agent-debugging handoffs.",
+          "tag": "v2026.8.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Development previews — Exposed agent-run development servers through authenticated Portals.",
+          "tag": "v2026.8.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stale cloud workers no longer strand session results.",
+          "sha": "1363c4744796e7e18ace354efb70ebbdd00bef2c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Scope voice consult admission to each turn.",
+          "sha": "f6f8607be6640f8ee0cc5bb34545af9a1cb983a5"
+        }
+      ]
+    }
+  ]
+}

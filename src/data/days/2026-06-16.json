@@ -1,0 +1,211 @@
+{
+  "date": "2026-06-16",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added right-panel bulk close and tab context menu actions.",
+          "sha": "e56bb200fa977d016c751af1a65946f0273614e8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Double-click a sidebar thread row to rename.",
+          "sha": "60b546cf0111f0a041e9fbac025f4c904961ad75"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Disabled auto-open of task sidebar by default.",
+          "sha": "4b7382733454ce582d4b27fdc0c14f3ffb519bc3"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Made session timelines much faster AND without flicker or scroll jumps.",
+          "sha": "3b811bd0195e0f5a849920a42d5719b4feb67f95"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 47,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Clarify model-generated and legacy app path types.",
+          "sha": "322b83de5e7cdbc543f5563c1456b0e5a1496c1e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Route MCP file uploads through environment filesystem.",
+          "sha": "7baf7e467e9bd8a34772c14a1fd5edbe9039bea1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Surface terminal subagent errors to parent agents.",
+          "sha": "1b24ba912ac4c56ef936364deb1c3e294b0ef9fa"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.179"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed mouse-wheel scrolling in WSL2 under Windows Terminal and VS Code (regression in 2.1.172).",
+          "tag": "v2.1.179"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved plugin loading performance in remote sessions.",
+          "tag": "v2.1.179"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the welcome screen stacking multiple promotional banners — at most one promo now shows per session.",
+          "tag": "v2.1.179"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed remote session background tasks appearing stuck as \"still running\" between turns.",
+          "tag": "v2.1.179"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 20,
+      "releases": [
+        "v0.79.6",
+        "v0.79.5"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed HTTP dispatcher configuration to preserve a caller's deliberate fetch override instead of reinstalling the undici global fetch over it.",
+          "tag": "v0.79.6"
+        },
+        {
+          "kind": "New",
+          "text": "Added Vercel AI Gateway request attribution headers (http-referer and x-title) for Vercel AI Gateway models.",
+          "tag": "v0.79.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed device-code login to stop opening the browser automatically.",
+          "tag": "v0.79.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated the vendored Markdown parser used by HTML session exports to marked 18.0.5.",
+          "tag": "v0.79.5"
+        },
+        {
+          "kind": "New",
+          "text": "Vercel AI Gateway requests now include Pi attribution headers by default.",
+          "tag": "v0.79.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added an xp footer marker when experimental features are enabled.",
+          "tag": "v0.79.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Do not open browser for device code login.",
+          "sha": "8f0e9251b9265e73cb85e97b8a190db40c96e57c"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 28,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed.git directory being removed from watcher when excluded via file scan exclusions.",
+          "sha": "2252cad9b90459dc4532f3057198910507e45bfb"
+        },
+        {
+          "kind": "New",
+          "text": "Added View File action to Git Panel.",
+          "sha": "c3c38c5c09d887817229b133d904e6eb3f7e7011"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed copy shortcut in macOS notebook cells.",
+          "sha": "ea673ff23313f8fb752be8554965d77f2ccdf16a"
+        },
+        {
+          "kind": "New",
+          "text": "Added terminal thread init command.",
+          "sha": "fd5d42dd55fcc185c27920e88aab21c077be5738"
+        },
+        {
+          "kind": "New",
+          "text": "Adds support for provider-side compaction in the language model clients.",
+          "sha": "33a54ce42366f78b8bc06f7837cc74a01baadcf8"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 328,
+      "releases": [
+        "v2026.6.8"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Plugins and updates — Repair missing required platform packages during managed plugin installs and updates.",
+          "tag": "v2026.6.8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Channel plugins — Ship Telegram rich-message delivery and WhatsApp ACP binding support.",
+          "tag": "v2026.6.8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agent commands — Support /btw in CLI-backed sessions and keep CLI usage-error exits classified as usage failures instead of successful runs.",
+          "tag": "v2026.6.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updates — Avoided a false downgrade prompt when the latest tag cannot resolve.",
+          "tag": "v2026.6.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Discord — Give generated auto-thread titles a 60-second timeout and 4,096-token reasoning-model output budget, clamped to the selected model output cap.",
+          "tag": "v2026.6.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Used the selected OpenClaw OAuth/API-key auth profile in an isolated Gemini CLI runtime home.",
+          "tag": "v2026.6.8"
+        },
+        {
+          "kind": "New",
+          "text": "Added Codex hosted web search.",
+          "sha": "1e0062b44a515ed0ef8a5088ff96ba21f3badcc5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Kept command text in progress drafts.",
+          "sha": "257d540297e6d6a94822c2da2fba43819d5bb683"
+        }
+      ]
+    }
+  ]
+}

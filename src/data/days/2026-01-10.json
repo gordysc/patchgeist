@@ -1,0 +1,182 @@
+{
+  "date": "2026-01-10",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 35,
+      "releases": [
+        "v1.1.12",
+        "v1.1.11"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added ChatGPT-Account-Id header for organization subscriptions.",
+          "tag": "v1.1.12"
+        },
+        {
+          "kind": "New",
+          "text": "Added Codex authentication support.",
+          "tag": "v1.1.11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed instance disposal to prevent memory leaks and dangling references.",
+          "tag": "v1.1.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Ensured GPT-5.2-codex has variants.",
+          "tag": "v1.1.11"
+        },
+        {
+          "kind": "New",
+          "text": "Added Copy to Messages.",
+          "sha": "50ed4c6b5de8aa0e5d0739f933f7afd2ecaa95f4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Allowed text editing shortcuts in search dialogs on macOS.",
+          "sha": "b6b009775582d2cebe475b82fe0130f140f6572a"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Label attached images so agent can understand in-message labels.",
+          "sha": "6709ad8975f0839eab5ddce7899e6b12acd7a209"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds model provider info to /status if non-default.",
+          "sha": "8e49a2c0d108d8105838c95d862649604e6d4523"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 18,
+      "releases": [
+        "v0.42.4",
+        "v0.42.3",
+        "v0.42.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Bash output expanded hint now says \"(ctrl+o to collapse)\".",
+          "tag": "v0.42.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed UTF-8 text corruption in remote bash execution (SSH, containers) by using streaming TextDecoder.",
+          "tag": "v0.42.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "OpenAI Codex: updated to use bundled system prompt from upstream.",
+          "tag": "v0.42.3"
+        },
+        {
+          "kind": "New",
+          "text": "Alt+Up hotkey to restore queued steering/follow-up messages back into the editor without aborting the current run.",
+          "tag": "v0.42.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed LM Studio compatibility for OpenAI Responses tool strict mapping in the ai provider.",
+          "tag": "v0.42.2"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds support for /model autocomplete.",
+          "sha": "5cf0490383bf6340b5894e451147a32ca917c0f8"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added right-click menu action to copy path in the breadcrumb button.",
+          "sha": "17dbe8d6d48345325ea2ce713b393acbe5b78650"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed fold persistence corruption from external file changes.",
+          "sha": "e04d044271dd4471f4a71ec4cc25077b02a1e0fa"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 302,
+      "releases": [
+        "v2026.1.9"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The message command now uses subcommands and requires a provider when several are configured.",
+          "tag": "v2026.1.9"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The restart command and Gateway restart tool are disabled by default.",
+          "tag": "v2026.1.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Sandbox/Browser — Auto-start CDP endpoint.",
+          "tag": "v2026.1.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Message subcommands, gateway discover/status/SSH, /config + /debug, sandbox CLI.",
+          "tag": "v2026.1.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Models/Auth expansion — OpenCode Zen + MiniMax API onboarding.",
+          "tag": "v2026.1.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Microsoft Teams provider — Polling, attachments, outbound CLI send, per-channel policy.",
+          "tag": "v2026.1.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Models/Auth — Setup-token + token auth profiles.",
+          "tag": "v2026.1.9"
+        },
+        {
+          "kind": "New",
+          "text": "Added searchable model picker with provider/model hints.",
+          "sha": "04951b0629a419b71e194b257ae7cb57dbdb3c56"
+        },
+        {
+          "kind": "New",
+          "text": "Added /config chat config updates.",
+          "sha": "8b579c91a5556e167b948c6a7b00cd5ee878c890"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Moved attach-only toggle to General settings.",
+          "sha": "ee5acd6d4b4ad3f56f4754e8a6db5c5e83119867"
+        },
+        {
+          "kind": "New",
+          "text": "Added whatsapp sender ids to group context.",
+          "sha": "d9290137bc1fbbe119426b30677f55124f115bb3"
+        }
+      ]
+    }
+  ]
+}

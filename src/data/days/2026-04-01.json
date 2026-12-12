@@ -1,0 +1,254 @@
+{
+  "date": "2026-04-01",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 28,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Normalize sidebar thread state for faster updates.",
+          "sha": "ae6f9715c6472670c0fae3b9cd0f44484f8e31d4"
+        },
+        {
+          "kind": "New",
+          "text": "Added Trae IDE support for opening current working directory.",
+          "sha": "0ac59d569d6df6568e5750f056a53ad32fd678b1"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 40,
+      "releases": [
+        "v1.3.13"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Updated the OpenTUI library used by the terminal interface.",
+          "tag": "v1.3.13"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Added keyboard support to question dock.",
+          "sha": "47a676111a3532aebed01110494742e536b7e5b4"
+        },
+        {
+          "kind": "New",
+          "text": "Added new provider plugin hook for resolving models and sync models from github models endpoint (falls back to models.dev).",
+          "sha": "1fcfb69bf772f085289dd22f6898ac5d926226e9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Normalize filepath in FileTime to prevent Windows path mismatch.",
+          "sha": "880c0a7477f716998db3f25afeab42bc937272e3"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Tasks can't be assigned to root agent.",
+          "sha": "0c776c433b02ae4e07efc2db9eac0e55455630a3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex makes fuzzy file search case insensitive.",
+          "sha": "e8d5c6b44642e6749ef1a05bd6aa7a75e9276241"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.90",
+        "v2.1.89"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added /powerup — interactive lessons teaching Claude Code features with animated demos.",
+          "tag": "v2.1.90"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed UI crash when malformed tool input reached the permission dialog.",
+          "tag": "v2.1.90"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved /resume all-projects view to load project sessions in parallel, improving load times for users with many projects.",
+          "tag": "v2.1.90"
+        },
+        {
+          "kind": "New",
+          "text": "Added .husky to protected directories (acceptEdits mode).",
+          "tag": "v2.1.90"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed click-to-expand hover text being nearly invisible on light terminal themes.",
+          "tag": "v2.1.90"
+        },
+        {
+          "kind": "New",
+          "text": "Added \"defer\" permission decision to PreToolUse hooks — headless sessions can pause at a tool call and resume with -p --resume to have the hook re-evaluate.",
+          "tag": "v2.1.89"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a crash when removing a message from very large session files (over 50MB).",
+          "tag": "v2.1.89"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved collapsed tool summary to show \"Listed N directories\" for ls/tree/du instead of \"Read N files\".",
+          "tag": "v2.1.89"
+        },
+        {
+          "kind": "New",
+          "text": "Added named subagents to @ mention typeahead suggestions.",
+          "tag": "v2.1.89"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Edit/Write tools doubling CRLF on Windows and stripping Markdown hard line breaks (two trailing spaces).",
+          "tag": "v2.1.89"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed --resume crash when transcript contains a tool result from an older CLI version or interrupted write.",
+          "tag": "v2.1.89"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Widening the terminal no longer causes overlays to inflate the scrollback history.",
+          "sha": "af12464217555fa36d372e6ff1c6203720bf6e93"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 44,
+      "releases": [
+        "v0.230.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The experimental rodio audio backend and the retired Sweep edit prediction provider were removed.",
+          "tag": "v0.230.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Edited buffers are now saved before tasks run, and focus loss always saves except when opening the command palette in Vim or Helix.",
+          "tag": "v0.230.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for multi-line search and replace input in Buffer Search and Project Search.",
+          "tag": "v0.230.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed copy for some Wayland users.",
+          "tag": "v0.230.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved Linux auto-update failure issue caused by missing rsync by surfacing actionable install guidance in the update UI.",
+          "tag": "v0.230.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed markdown table rendering in the agent panel.",
+          "sha": "20b140664d3b003ef4b23c03384f40c7c57aea06"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented blame popover from appearing when cursor is on different pane.",
+          "sha": "4a0c02b69c5ea80318cb94857e8062e1a4e184cb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed empty search case.",
+          "sha": "6837c8aa6bc314cd02e44f71e9377f3eada7120f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the end hover method API in the ListItem component.",
+          "sha": "22c123868af5109309c36cff293e525633039d90"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 251,
+      "releases": [
+        "v2026.4.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Showed only Ollama models after provider selection in the CLI picker.",
+          "tag": "v2026.4.1"
+        },
+        {
+          "kind": "New",
+          "text": "macOS/Voice Wake — Added the Voice Wake option to trigger Talk Mode.",
+          "tag": "v2026.4.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added agents.defaults.params for global default provider parameters.",
+          "tag": "v2026.4.1"
+        },
+        {
+          "kind": "New",
+          "text": "Amazon Bedrock/Guardrails — Added Bedrock Guardrails support to the bundled provider.",
+          "tag": "v2026.4.1"
+        },
+        {
+          "kind": "New",
+          "text": "ZAI/models — Added glm-5.1 and glm-5v-turbo to the bundled Z.AI provider catalog.",
+          "tag": "v2026.4.1"
+        },
+        {
+          "kind": "New",
+          "text": "WhatsApp/reactions — Added reactionLevel guidance for agent reactions.",
+          "tag": "v2026.4.1"
+        },
+        {
+          "kind": "New",
+          "text": "Made chat history max chars configurable.",
+          "sha": "1654c3a851371a84574daea495de3a0339ceb909"
+        },
+        {
+          "kind": "New",
+          "text": "Added chat-native task board.",
+          "sha": "facdeb3432741ce970749f2168cfd456aa6ccae1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Restored ordered progress delivery with explicit streaming modes.",
+          "sha": "560ea25294686456ca5c28fd53736bdb61b23b91"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Sanitize error messages sent to users.",
+          "sha": "e881e96bd0b017d22666129b58095b84c3a298ee"
+        }
+      ]
+    }
+  ]
+}

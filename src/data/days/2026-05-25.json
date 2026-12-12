@@ -1,0 +1,78 @@
+{
+  "date": "2026-05-25",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 45,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added session state service.",
+          "sha": "9dd24d7d03e68da0ec281a13636ef0d61320794c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Model optional session payloads as no content.",
+          "sha": "a99ebd1d65750ecf48375ca75e00d35172fda53c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Model optional worktree payload as no content.",
+          "sha": "b46cec2a7d2186c83e046cbfbf166b9b4b51ee98"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Prevented macOS stderr from corrupting composer.",
+          "sha": "599416d733378dff0557abb2c642ffb6af0670fd"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex Responses now respects the configured retry limit.",
+          "sha": "fc8a1559017f1e581cfa971aa3cef11a507a4975"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 14,
+      "releases": [
+        "v1.3.7"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed a bug on macOS where Git operations could be blocked depending on the timing of spawning child processes.",
+          "tag": "v1.3.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed git hang caused by accidental inheritance of stdin FD.",
+          "sha": "2e2086046168d0c57142cfb5f1ff458c43cb8b14"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 311,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Kept local file markdown links inert.",
+          "sha": "fc2d2d595cccd6046d73f42f3d35800695f7eb85"
+        }
+      ]
+    }
+  ]
+}

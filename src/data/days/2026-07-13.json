@@ -1,0 +1,232 @@
+{
+  "date": "2026-07-13",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 79,
+      "releases": [
+        "v1.17.20",
+        "v1.17.19"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Removed an obsolete Codex workaround that could interfere with OpenAI Luna Responses Lite requests.",
+          "tag": "v1.17.20"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated Azure AI support for GPT-5.6.",
+          "tag": "v1.17.20"
+        },
+        {
+          "kind": "New",
+          "text": "Added middle-click to open sessions in a new tab.",
+          "tag": "v1.17.19"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Added support for OpenAI pro reasoning mode.",
+          "tag": "v1.17.19"
+        },
+        {
+          "kind": "Improved",
+          "text": "Redesigned attachment cards and file comment chips in the new interface.",
+          "tag": "v1.17.19"
+        },
+        {
+          "kind": "New",
+          "text": "Added per-prompt model selection in the composer.",
+          "tag": "v1.17.19"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Disabled response storage by default for xAI Responses.",
+          "tag": "v1.17.19"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Focused the prompt input when starting a new session.",
+          "tag": "v1.17.19"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The model picker now opens at the top of the list.",
+          "sha": "50a1add183660dccc2149dc00dab796b380a80c1"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 34,
+      "releases": [
+        "rust-v0.144.3",
+        "rust-v0.144.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The notes for rust-v0.144.3 list no user-facing changes.",
+          "tag": "rust-v0.144.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored the previous Guardian auto-review policy, request format, and tool behavior after rolling back a prompting regression.",
+          "tag": "rust-v0.144.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Apps can now access structured standalone web search results.",
+          "sha": "2ca20d522451adf0340403fc15cd54d4926f14b0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex allows responses after image generation.",
+          "sha": "6e113acf5feecd8784c7f703cae9651b06d3c4b9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Derive collaboration settings from turn context.",
+          "sha": "4657ab06c6f12bcbdda243d90ffe36514292548e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Loaded model context from a bounded rollout suffix.",
+          "sha": "592467fb962878e598b47f575ca19414d865561b"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.1.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed a data race and copy-on-write violation when updating subagent states by cloning their stats before in-place mutation.",
+          "tag": "1.1.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed mcp manager failing to resolve tool schema paths in standalone mode and leaking MCP server subprocesses after shutdown.",
+          "tag": "1.1.2"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pi now supports openRouter session affinity.",
+          "sha": "298665cfb9b92def9011a6762a3e7dfbcb6cee13"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now handles branch summary when using ambient auth correctly.",
+          "sha": "7303cbac5d777fdb72f486c90c44f91f2e48807d"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 24,
+      "releases": [
+        "v1.10.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed an issue with npm v12 that could cause language server startup failures.",
+          "tag": "v1.10.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed CloseProject not switching to neighbor in multi-project workspace.",
+          "sha": "5471ee3f8bcab9586d48a695546cebea81933a2f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed CLI split diff lhs not getting a language registered.",
+          "sha": "4884a7b46ec6e650a3dce76f54d586c475d12ac7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Only prevent default for keyboard events the app handled.",
+          "sha": "5d447d4223f8455db4811ed332c4ad744bb13e40"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for pasting images in Markdown.",
+          "sha": "715557fe51ce8baff5bef1259a1d2fe133d2b4f9"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 652,
+      "releases": [
+        "v2026.7.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Sessions and memory — Transcript, compaction, checkpoint, cache, rotation, search, and persistence fixes reduce lost state, stale views, and cross-session confusion.",
+          "tag": "v2026.7.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Apple Messages — Replies, typing, media, routing, setup guidance, and chat continuity improve across supported bridge setups.",
+          "tag": "v2026.7.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Plugins and packaging — Bundled and external plugins gain improved installation, discovery, updates, compatibility, diagnostics, and distribution behavior.",
+          "tag": "v2026.7.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Telegram — Live progress, photos and documents, topics, commands, retries, account routing, setup, and delivery all received substantial work.",
+          "tag": "v2026.7.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Slack — Threads, cards, progress, identity, reactions, and duplicate prevention improve, while longer conversations avoid more unnecessary waits.",
+          "tag": "v2026.7.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Gateway crashes stop restarting forever — Repeatedly failing Gateways now leave a stable repair path instead of restarting indefinitely.",
+          "tag": "v2026.7.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored Text(title) wrapper contract for settings accessibility labels.",
+          "sha": "2186cdf36ef98cb2780fbaa8095ff67bdbbb3c21"
+        },
+        {
+          "kind": "New",
+          "text": "Added native mobile Automations parity.",
+          "sha": "334e7f3f21a3860c5f380c7eb9a4557d0c0afadb"
+        },
+        {
+          "kind": "New",
+          "text": "Added realtime voice provider.",
+          "sha": "6c5084f1adb39088c19788b8fbe200b9c3c382d9"
+        },
+        {
+          "kind": "New",
+          "text": "Showed session branch row for local changed files.",
+          "sha": "00b38ebc2074ac311ddc94e729179145399620ee"
+        },
+        {
+          "kind": "New",
+          "text": "Configured model providers from the Control UI settings page.",
+          "sha": "9166b233185cc69ab3b48cf23692dc5a5f5cdb65"
+        }
+      ]
+    }
+  ]
+}

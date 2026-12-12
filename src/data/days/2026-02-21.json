@@ -1,0 +1,130 @@
+{
+  "date": "2026-02-21",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Added a separate desktop icon for the beta version.",
+          "sha": "206d81e02c5953f6652fdadfc69f5826943da08c"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 34,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles compaction context reinjection and model baselines correctly.",
+          "sha": "bb0ac5be70fcef5f418abf77955e96e39add2f30"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds experimental realtime websocket backend prompt override.",
+          "sha": "b237f7cbb124563faf6485b70db13886653869b3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves constrained approval/sandbox policies in TurnContext.",
+          "sha": "66d5d34e6e14ff4b15c4bcd06bffd922abad809c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Queued-message edit shortcut unreachable in some terminals.",
+          "sha": "a5d0757ed15b4b53c216510c5bcfa4ecf3ca196e"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports proxy-only egress via TCP-UDS-TCP bridge.",
+          "sha": "b3202cbd581721774b73d2d9c90c56cc43974425"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 18,
+      "releases": [
+        "v0.224.11"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed a panic that could occur when using the branch diff in split view mode.",
+          "tag": "v0.224.11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed certain title bar elements not being interactive on Windows.",
+          "sha": "d1cd9fb37a6807b38ad89a95feb79433238738dd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed bracket highlight flickering when editing.",
+          "sha": "c22eaa7a26287cf31ade47dc49b534bef195c1c9"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 445,
+      "releases": [
+        "v2026.2.21"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Restore model picker back navigation when a provider is missing and document the Discord picker flow.",
+          "tag": "v2026.2.21"
+        },
+        {
+          "kind": "New",
+          "text": "Models/Google — Added Gemini 3.1 support (google/gemini-3.1-pro-preview).",
+          "tag": "v2026.2.21"
+        },
+        {
+          "kind": "Improved",
+          "text": "Allowed per-channel model overrides via channels.modelByChannel and note them in /status.",
+          "tag": "v2026.2.21"
+        },
+        {
+          "kind": "Improved",
+          "text": "Discord — Included channel topics in trusted inbound metadata on new sessions.",
+          "tag": "v2026.2.21"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bridge mirrored watch prompt notification actions into iOS quick-reply handling.",
+          "tag": "v2026.2.21"
+        },
+        {
+          "kind": "New",
+          "text": "Discord/Voice — Added voice channel join/leave/status via /vc, plus auto-join configuration for realtime voice conversations.",
+          "tag": "v2026.2.21"
+        },
+        {
+          "kind": "New",
+          "text": "Added Synology Chat native channel.",
+          "sha": "03586e3d0057b5975090d50dadcc5bc95b51f977"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bounded chat-log growth to prevent render overflows.",
+          "sha": "1cc2263578e90bffe5ca189aca97b2f0b370075c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Included filenames in image resize logs.",
+          "sha": "2706cbd6d7323a55f5bead846579469f84a929b1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Block startup-file env injection across host execution paths.",
+          "sha": "2cdbadee1f8fcaa93302d7debbfc529e19868ea4"
+        }
+      ]
+    }
+  ]
+}

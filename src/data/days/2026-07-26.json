@@ -1,0 +1,129 @@
+{
+  "date": "2026-07-26",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Development servers keep state separate for each Git worktree.",
+          "sha": "a17cbc3b4022b824cda9b199e4c53a8c9a608923"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Shows shell working directory in prompt.",
+          "sha": "2ddc91a0e8d3550bb3ab134c724391b44ee54943"
+        },
+        {
+          "kind": "New",
+          "text": "Added pluggable web search.",
+          "sha": "efb629a33ac495d6ca9b71ae45be283e10cde9ba"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Track model and personality in world state.",
+          "sha": "18f50c9e628af083a52d9240de09fc2db24d79ce"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skipped inactive terminal interface threads without pending user interaction.",
+          "sha": "0896bf6fc05ead454888b90044e1a08f99b6d778"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.1.7"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed disabled plugins still running their hooks and contributing other customizations.",
+          "tag": "1.1.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved permission prompts for compound shell commands so the full command is shown when any part of it needs approval.",
+          "tag": "1.1.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed clipboard corruption of CJK and other non-ASCII text when copying on Windows.",
+          "tag": "1.1.7"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Removed an outdated OpenClaw reference from the README.",
+          "sha": "cee5ff7520d8828bed9955ef00419e995d1f91e0"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed crash loop from closedir panic during worktree scan.",
+          "sha": "30730a305ae235f3be44643d5895e142048ef701"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed crash when dumping debug buffers in a collab session.",
+          "sha": "e191dd00c7e36cfcbbdccad2babca096067777c0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed dropped frames when scrolling an unfocused window.",
+          "sha": "a50a292fd179f5a4391ee1442b00741a9925cc0f"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 155,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added empty sidebar drop targets.",
+          "sha": "5aef17205aa9e7a093cda4bff1b07af06d915204"
+        },
+        {
+          "kind": "New",
+          "text": "Gateway menu-bar surfaces and Gateways main menu.",
+          "sha": "f0b7542a2209b77d31cc4361d30443c5291c4d57"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stopped sessions.list materializing the store per row.",
+          "sha": "0f94ca2a68b555ac954bb9f54ee51013268f8e3f"
+        },
+        {
+          "kind": "New",
+          "text": "Drag custom sidebar groups between built-in session zones.",
+          "sha": "f90cef67c8103436b3a928fc5c83a924a41d7008"
+        }
+      ]
+    }
+  ]
+}

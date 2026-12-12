@@ -1,0 +1,122 @@
+{
+  "date": "2026-06-21",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 30,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Credential errors now include details about the affected session.",
+          "sha": "82a9bcc7f4e1c96bfb9cdc5acdd5be67151c707c"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 34,
+      "releases": [
+        "v1.17.9"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added high and max thinking variants for GLM-5.2 across supported providers.",
+          "tag": "v1.17.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Honored configured agent step limits by forcing a final text response instead of failing mid-run.",
+          "tag": "v1.17.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Devstral model detection when provider IDs use different casing.",
+          "tag": "v1.17.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored model page rendering.",
+          "sha": "418a9e4e66c794d7ce2ef49db974274f211d81ab"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Updated plan mode prompt.",
+          "sha": "6bfc58a688a73c287da51797d99c3345caecbae8"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi now handles plan-mode example correctly.",
+          "sha": "542683b29ab2865976dddb006b4d70cffe315e25"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Git actions in split button.",
+          "sha": "e25e52be87fe6329b38fc38abd0bcd87f0d379c8"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 322,
+      "releases": [
+        "v2026.6.9"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "CLI, TUI, and apps — Accept global flags after subcommands, keep terminal output and activity indicators visible, preserve CJK IME composition, and refresh stale UI state.",
+          "tag": "v2026.6.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "More capable web and native clients — The Control UI adds a session workspace rail and extension health, iOS adds Watch controls, and Android shows chat context.",
+          "tag": "v2026.6.9"
+        },
+        {
+          "kind": "New",
+          "text": "Dashboard and mobile — Added a session workspace rail, plugin health in status, compact cron lists, and iOS Watch controls.",
+          "tag": "v2026.6.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "QA and release engineering — QA scenarios now use YAML, with broader profile evidence and release coverage for the plugin and channel matrix.",
+          "tag": "v2026.6.9"
+        },
+        {
+          "kind": "New",
+          "text": "Providers and auth — Added Codex Hosted Search, improve Gemini CLI OAuth behind proxies, and keep external provider onboarding on current choices and package metadata.",
+          "tag": "v2026.6.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Channels and replies — Fixed Telegram rich delivery, table rendering, action-error handling, and ingress recovery.",
+          "tag": "v2026.6.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Route mobile exec approvals to reviewer device.",
+          "sha": "5d1e649aeadff3fe03aae8b87af3f21a5eec1719"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "date": "2026-06-19",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added archived threads and mobile file viewer.",
+          "sha": "30034ecedc467ea2e00075f8cd2abd11ef8dd990"
+        },
+        {
+          "kind": "Improved",
+          "text": "Avoided repeated theme DOM sync during startup.",
+          "sha": "20f37f367a146fb4118bd0f0182336f4ab8c6ac8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Unify mobile typography tokens across the app.",
+          "sha": "e29ad7604b1597e3a741868c85ffd76bca84fa7f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed support for remotes that use fnm.",
+          "sha": "804d44cfb153d264e4abc9adb9c958dd6720cfa5"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Removed steering wrapper that can bust cache.",
+          "sha": "f092bafe88673db9cf3112daa2de7c768ef34aef"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex adds indexed web search mode.",
+          "sha": "3a2712ea141a5acb243689f803f26e48ff751771"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves skill descriptions outside model context.",
+          "sha": "64bdeed9f7adbe60c725153b3fb74ed044a36221"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses cached and live web access terminology.",
+          "sha": "c83618ab2098525d343df2160d98b2449dca6d5d"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.183"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added attribution.sessionUrl setting to omit the claude.ai session link from commits and PRs in web and Remote Control sessions.",
+          "tag": "v2.1.183"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed turns silently completing with no visible output when the model returned only a thinking block.",
+          "tag": "v2.1.183"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed the startup \"setup issues\" line under the logo — run /doctor to see configuration issues or use --debug.",
+          "tag": "v2.1.183"
+        },
+        {
+          "kind": "New",
+          "text": "Added /config --help to list all available shorthand keys for /config key=value.",
+          "tag": "v2.1.183"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed scheduled task and webhook trigger deliveries being treated as keyboard input.",
+          "tag": "v2.1.183"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.0.10"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added alert message type for system errors/warnings, separating them from standard command output.",
+          "tag": "1.0.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed environment flag parsing to prevent ignored disablement flags.",
+          "tag": "1.0.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved compatibility with a broader set of ARM64 devices.",
+          "tag": "1.0.10"
+        },
+        {
+          "kind": "New",
+          "text": "Added the CLI log file path to the /help menu for easy troubleshooting.",
+          "tag": "1.0.10"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 12,
+      "releases": [
+        "v0.79.8"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Mistral sessions now use provider-side prompt caching with session affinity and cached-token usage/cost accounting.",
+          "tag": "v0.79.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed compaction to refuse sessions with no eligible messages instead of producing empty summaries.",
+          "tag": "v0.79.8"
+        },
+        {
+          "kind": "New",
+          "text": "Openrouter/fusion is available as a built-in OpenRouter model alias.",
+          "tag": "v0.79.8"
+        },
+        {
+          "kind": "New",
+          "text": "Added estimated post-compaction token counts to compact results and compaction events.",
+          "tag": "v0.79.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi runs legacy WSL bash commands via stdin.",
+          "sha": "1287b69fe026a9c3f9cec8a220ad9405851f7dc3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prioritize provider matches in model selector.",
+          "sha": "373cd6ae52b6a8954ee530b887bd39a2dc820931"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added some design improvements to thread search.",
+          "sha": "195760c6173e6a133192e497cff02c052890f8b1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed binary name resolution against custom PATH on macOS.",
+          "sha": "d1f500edf15b5e6726710ab89199880e75ad45eb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed picker preview for matches far down in files.",
+          "sha": "3df8983debfa74eeece743385330a64b2c8ad5d4"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 358,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added /name to rename the current session from chat.",
+          "sha": "b48238aa88b00afe35924b0e516fd8fac8ed2704"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed iOS identity migration.",
+          "sha": "99e69e16b7b8822d332443c5a6b32eb394edca14"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "date": "2026-07-27",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 33,
+      "releases": [
+        "v0.0.29"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Claude Sonnet 5 as the default Claude model.",
+          "tag": "v0.0.29"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed mobile legend anchor under automatic iOS insets.",
+          "tag": "v0.0.29"
+        },
+        {
+          "kind": "Improved",
+          "text": "Restored the ultrathink frame border effect.",
+          "tag": "v0.0.29"
+        },
+        {
+          "kind": "New",
+          "text": "Added middle-click close for right panel tabs.",
+          "tag": "v0.0.29"
+        },
+        {
+          "kind": "New",
+          "text": "Added adaptive split-view layout for iPad/mobile workspace.",
+          "tag": "v0.0.29"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented Add Project sheet from collapsing on relayout.",
+          "tag": "v0.0.29"
+        },
+        {
+          "kind": "New",
+          "text": "Added OTA update checks to mobile settings.",
+          "sha": "a148e08197fc38b24e59c10c7cd5ba06dd182dab"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 49,
+      "releases": [
+        "v1.18.7",
+        "v1.18.6"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Removed the extra titlebar inset in fullscreen on macOS.",
+          "tag": "v1.18.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Added scrolling to the project selector dropdown when the list is long.",
+          "tag": "v1.18.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed branch-specific repository caches so refreshing one reference no longer moves another branch checkout.",
+          "tag": "v1.18.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved compatibility with the newer client API across directory, project, session, and terminal flows.",
+          "tag": "v1.18.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed legacy MCP state refreshing when opening a V1 workspace.",
+          "tag": "v1.18.6"
+        },
+        {
+          "kind": "New",
+          "text": "Improved read model output.",
+          "sha": "6da2f3c38fe7836c56cb4ea29b31ec22a6123737"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 26,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enabled network policy callbacks for remote exec.",
+          "sha": "462ed19a05917b1ec88a015b2cf6342cfe8f7c85"
+        },
+        {
+          "kind": "Improved",
+          "text": "Prepare MCP and plugin recommendations concurrently.",
+          "sha": "bbeee9a40686975a1bfb5e8a4b6d98dccbb43dab"
+        },
+        {
+          "kind": "Improved",
+          "text": "Apps can now access the network proxy spec constructor.",
+          "sha": "bbb92457b04fe7e7c27d450f9221014f8abf09ca"
+        },
+        {
+          "kind": "Improved",
+          "text": "Place host skills before permission instructions.",
+          "sha": "8495963ac6d15a3ac891517d979f5509d55605c0"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "You can now search index factory.",
+          "sha": "b92e5e8614d90d5c2aa403dbca5c232fbf6e91e2"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds manual redirect URL fallback to OpenRouter OAuth login.",
+          "sha": "61da9e2f374000593e6d4fc4a7a9c376c602cdcf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Default sqlite search backend to fts5.",
+          "sha": "c2bd0eda7fd36719a21f659485fdb0fafd32dd69"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 17,
+      "releases": [
+        "v1.12.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Claude Opus 5 support for Anthropic and Amazon Bedrock BYOK providers.",
+          "tag": "v1.12.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed an issue where hover documentation could have too many line breaks.",
+          "tag": "v1.12.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved error messaging for edit file tool.",
+          "sha": "068691a80ff20a8062a4306cc2178ba362484d93"
+        },
+        {
+          "kind": "New",
+          "text": "Added agent panel font family settings.",
+          "sha": "1ca8f8396b08b0121a991c710e02c81ebe3016de"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic when an inlay hint response outlives its buffer version.",
+          "sha": "7b030b500810b04cf5fb4aa5973be99a502d9f36"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed zoomed panels closing when focus moves within the panel.",
+          "sha": "94c6647995181ea5e5f4888b4dda2f6d078e78b5"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 413,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a Memory settings page.",
+          "sha": "c91a37aeed6528d62060e5dcc51d480c25866e3e"
+        },
+        {
+          "kind": "New",
+          "text": "Offer normally-absent core files instead of flagging them missing.",
+          "sha": "14d8c2439fe6b30866b54082746505a48b2b9c1f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hid the terminal dock while Settings is open.",
+          "sha": "1c0ccdddcd9dee6260c7311f6028a91cae21e768"
+        },
+        {
+          "kind": "New",
+          "text": "Mirror local coding sessions to a remote Beam receiver.",
+          "sha": "7e8afba7032503b83e68b54d100b14a7f33617ab"
+        }
+      ]
+    }
+  ]
+}

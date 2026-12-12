@@ -1,0 +1,200 @@
+{
+  "date": "2026-01-31",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 41,
+      "releases": [
+        "v1.1.48"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Copilot-specific provider to properly handle reasoning tokens.",
+          "tag": "v1.1.48"
+        },
+        {
+          "kind": "Improved",
+          "text": "Ensured models configuration is not empty before loading.",
+          "tag": "v1.1.48"
+        },
+        {
+          "kind": "Improved",
+          "text": "Made skills invokable as slash commands in the TUI.",
+          "tag": "v1.1.48"
+        },
+        {
+          "kind": "Improved",
+          "text": "Don't follow symbolic links by default in grep and ripgrep operations.",
+          "tag": "v1.1.48"
+        },
+        {
+          "kind": "Improved",
+          "text": "Ensured Mistral ordering fixes also apply to Devstral.",
+          "tag": "v1.1.48"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Added UTF-8 encoding defaults for Windows PTY.",
+          "sha": "f73f88fb56381f0ea6746964bbd4a6496f7ec229"
+        },
+        {
+          "kind": "New",
+          "text": "Added skill slash commands.",
+          "sha": "786ae0a584688214c99d613f18b6dc1b4ccefb9e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Session header 'share' button to hug content.",
+          "sha": "ac254fb44271e9589c766eac6c3a78e24e2da3f8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored native runners for darwin hash computation.",
+          "sha": "121d6a72c0bc62c8a0699db87fb4f11b1bb73a53"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 12,
+      "releases": [
+        "rust-v0.93.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added an optional SOCKS5 proxy listener with policy enforcement and config gating.",
+          "tag": "rust-v0.93.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "MCP tool image outputs render reliably even when image blocks aren’t first or are partially malformed.",
+          "tag": "rust-v0.93.0"
+        },
+        {
+          "kind": "New",
+          "text": "Plan mode now streams proposed plans into a dedicated TUI view, plus a feature-gated /plan shortcut for quick mode switching.",
+          "tag": "rust-v0.93.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added /apps to browse connectors in TUI and $ insertion for app prompts.",
+          "tag": "rust-v0.93.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated the prompt for Plan mode.",
+          "sha": "2d6757430a05c4c619384b6f1d2f9c8847d4416e"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.29"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Resuming sessions with saved hook context no longer slows startup.",
+          "tag": "v2.1.29"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 15,
+      "releases": [
+        "v0.50.7"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Multi-file extensions in packages now work correctly.",
+          "tag": "v0.50.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi converts clipboard BMP images to PNG on paste.",
+          "sha": "38ed9e86f88ad7d10983e755634e6b8277dd72ea"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed force-added files always showing as ignored.",
+          "sha": "2867ec4bc25e2478eba61999ff331af3b54d78d5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed stage/unstage failure with a large number of files.",
+          "sha": "839b4f1e60acd6f67e9b50f6bad5bc3284835872"
+        },
+        {
+          "kind": "New",
+          "text": "Added Azure as a git provider.",
+          "sha": "d6eda52b322215b3947d9a9d9c01a4472fdef4dc"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed desynced scrolling between LHS and RHS of side-by-side diff.",
+          "sha": "8d18b7b927d13c9fa8bcb2f96d239674538d1464"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 107,
+      "releases": [
+        "v2026.1.30"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "macOS — Avoided stderr pipe backpressure in gateway discovery.",
+          "tag": "v2026.1.30"
+        },
+        {
+          "kind": "New",
+          "text": "CLI — Added per-agent models status (--agent filter).",
+          "tag": "v2026.1.30"
+        },
+        {
+          "kind": "New",
+          "text": "Agents — Added Kimi K2.5 to the synthetic model catalog.",
+          "tag": "v2026.1.30"
+        },
+        {
+          "kind": "Improved",
+          "text": "Web UI — Refreshed sessions after chat commands and improve session display names.",
+          "tag": "v2026.1.30"
+        },
+        {
+          "kind": "New",
+          "text": "Added MiniMax OAuth plugin + onboarding option.",
+          "tag": "v2026.1.30"
+        },
+        {
+          "kind": "New",
+          "text": "CLI — Added completion command (Zsh/Bash/PowerShell/Fish) and auto-setup during postinstall/onboarding.",
+          "tag": "v2026.1.30"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updated CONTRIBUTING.md + adjust watch-node.mjs again to be faster with tsc.",
+          "sha": "dae00fe18450b6b2eb5dd6981d6b4ea80dce0091"
+        },
+        {
+          "kind": "New",
+          "text": "Injected timestamps into agent handler messages.",
+          "sha": "582a4e261a6820a0b6373987f6769c77a564ba1b"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,422 @@
+{
+  "date": "2026-10-29",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 108,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Apps can set a custom icon in the macOS Dock.",
+          "sha": "b898faeafc60d031ce9864d46aac5aee586f017f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Tiling window managers can open a window as floating while still allowing users to resize it.",
+          "sha": "100b7d93a442b7758f426dd0f63e2dd9cd72aff4"
+        },
+        {
+          "kind": "Improved",
+          "text": "The web target supports embedded canvases, text selection, accessibility, and custom fonts.",
+          "sha": "61f46dce3405bbc358c363ef97ed39ab5495e664"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 141,
+      "releases": [
+        "v0.1.5",
+        "v0.1.4"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Hero shows four agents running at once.",
+          "tag": "v0.1.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Guest links no longer expose file diffs.",
+          "tag": "v0.1.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "New threads avoid providers that just hit usage limits.",
+          "tag": "v0.1.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Undo notices no longer cover threads.",
+          "tag": "v0.1.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Antigravity file reads no longer show unrelated errors.",
+          "tag": "v0.1.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Claude edits open as diffs, not raw JSON.",
+          "tag": "v0.1.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added a \"Use last project\" preference for new threads.",
+          "tag": "v0.1.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Isolated file tree state by workspace.",
+          "tag": "v0.1.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Project favicons mount their image in one commit.",
+          "tag": "v0.1.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Finished subagents stay reachable from the Agents pill.",
+          "tag": "v0.1.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Lists end at the search field, and HTML previews start below the header.",
+          "tag": "v0.1.4"
+        },
+        {
+          "kind": "New",
+          "text": "Split wide Android Settings into two panes.",
+          "tag": "v0.1.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Installing the t3 command no longer reports its own launcher as another t3.",
+          "sha": "b6fbd181cae49d38927360913851121cc35ec4ff"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sidebar shell loads 3x faster and startup thread counts 80x faster.",
+          "sha": "8bf4822f5eb5b24f3129960ce771daacc5c01a44"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Read text and mixed-case pull request templates.",
+          "sha": "f8646e00c1528ef2aaa161a5c246119a6e5f7780"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 90,
+      "releases": [
+        "v2.2.2",
+        "v2.2.1",
+        "process-daemon-v0.4.0",
+        "process-daemon-v0.3.3"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added optional source metadata to prompt file attachments.",
+          "tag": "v2.2.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved media when sessions are forked or imported.",
+          "tag": "v2.2.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Recorded the start time of each session’s latest execution.",
+          "tag": "v2.2.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Associated image-generation notices with the correct background job.",
+          "tag": "v2.2.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rejected persistent terminal requests whose working directory no longer exists.",
+          "tag": "v2.2.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved Go usage-limit messages with the reset time and account page link.",
+          "tag": "v2.2.2"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The fal, Black Forest Labs, Replicate and Stability providers and their entry points were removed.",
+          "tag": "v2.2.1"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Legacy Bedrock Mantle and Google Vertex provider entry points were replaced by nested import paths.",
+          "tag": "v2.2.1"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Provider configuration types are now named Config, and model settings are optional when all fields are optional.",
+          "tag": "v2.2.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added opt-in scheduled prompts through /schedule, agent tools, and experimental.schedules.",
+          "tag": "v2.2.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept Git snapshots working in repositories that use a split index.",
+          "tag": "v2.2.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved snapshot performance by coalescing captures and avoiding repeated ignore-file work.",
+          "tag": "v2.2.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added custom composer-pill popovers for GUI plugins.",
+          "tag": "v2.2.1"
+        },
+        {
+          "kind": "New",
+          "text": "The OpenCode terminal package 0.4.0 is available on npm with protocol version 7.",
+          "tag": "process-daemon-v0.4.0"
+        },
+        {
+          "kind": "New",
+          "text": "The OpenCode terminal package 0.3.3 is available on npm with protocol version 7.",
+          "tag": "process-daemon-v0.3.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Removed a session's terminals when it is deleted.",
+          "sha": "06bf854d0cbf609a1692b4a894fa04966d960c4a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Match the empty dialog search cursor to the highlighted row.",
+          "sha": "149767cafe836251914d1cb248960ce97721c268"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Name a pending steer's model only when it changes.",
+          "sha": "1eea2d4d606b3688d243033446d6ab83113431c8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Store forked and imported session media as blobs.",
+          "sha": "510aa79d075c32e75f85b7774ff7390370c22b18"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 45,
+      "releases": [
+        "rust-v0.166.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added keyboard-driven transcript selection with word, line, and page motions, integrated search, and configurable shortcuts.",
+          "tag": "rust-v0.166.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved local image attachments when restoring killed composer text.",
+          "tag": "rust-v0.166.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added GPT-6.1 Terra to the bundled, Vertex AI, and Amazon Bedrock model catalogs.",
+          "tag": "rust-v0.166.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added codex queue --resume to resume unloaded threads after queueing a message.",
+          "tag": "rust-v0.166.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses turn-scoped permissions for standalone web search.",
+          "sha": "94d89c74d680df96b98c2554e0e9c5152db98ef3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex keeps remote plugin bundle URLs out of diagnostics.",
+          "sha": "f5fbe7accd7baff73d18f45c1a451be25ae791f3"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports managed network requirements under permissions.network.",
+          "sha": "dfcb5b59942a0c1139162a74b6d3a80fa4ca66e5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Included tool names and annotation hints in MCP approval metadata.",
+          "sha": "4bc746c94fce95ec7ca5f1a91a786156d240c8a2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Returned standalone web search failures to the model.",
+          "sha": "184c9c555ec7b30bacde5a5bdfa92ff156315aa3"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.4.10"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed subagents losing the task their parent agent gave them, and the parent's ID, after their context was compacted.",
+          "tag": "1.4.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the after-compaction size shown in the compaction marker and in /context to also count what the summary carries into the next prompt.",
+          "tag": "1.4.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed conversations with many or large images.",
+          "tag": "1.4.10"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 39,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Detected Orca terminals as Kitty-image capable.",
+          "sha": "f09d01b85e0384647fcab6779d35ab9dabe04be3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi refreshes temporary git sources pinned to a branch ref.",
+          "sha": "bec60c54bae8004282fcb6dc648d24e15ef68a1c"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 22,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed project skill mentions, share links, and deletion in remote workspaces.",
+          "sha": "e8e579d6eacddcbec896335d517dd7a749e9f53d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Git can now fetch updates automatically.",
+          "sha": "5a534d7b5d2ebbbfe05701bf92590392cf0a0448"
+        },
+        {
+          "kind": "New",
+          "text": "Added sendable foreground execution for web HTTP clients.",
+          "sha": "2c2f737ab2f3db793b7a313bc8e5307f1708d2e8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed animations running at 30 fps on M5 Macs.",
+          "sha": "0373366f43e38375f344c733d0dbc9f856333366"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 403,
+      "releases": [
+        "v2026.10.9",
+        "v2026.9.36"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Allowed agents to recover after a full disk once space becomes available, without requiring a restart.",
+          "tag": "v2026.10.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Avoided uninstalling a Gateway service during a passive macOS stop when no service is installed.",
+          "tag": "v2026.10.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Recovered intact agent databases and stale full-text indexes after SQLite tokenizer changes, including update snapshots.",
+          "tag": "v2026.10.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Started new ACP sessions in the requested working directory instead of the default workspace.",
+          "tag": "v2026.10.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Migrate large transcript archives without exceeding Node.js string limits.",
+          "tag": "v2026.10.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resolved local media in Codex steering messages from the session's own workspace instead of the agent's default workspace.",
+          "tag": "v2026.10.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "xAI — Allowed off for older models without configurable reasoning effort instead of rejecting it as an invalid thinking level.",
+          "tag": "v2026.9.36"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reply delivery — Kept comparison prose after astral characters in the outbound sanitizer.",
+          "tag": "v2026.9.36"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Replies keep their text — Comparison prose after emoji and other astral characters is no longer stripped from outbound replies.",
+          "tag": "v2026.9.36"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node uploads — Recheck cancellation after opening a staged upload snapshot so a cancelled upload no longer surfaces an AbortError.",
+          "tag": "v2026.9.36"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored shell keyboard checks with both skip links.",
+          "sha": "07f1a4e4b6e0ff4ceb68f917ae3bdf459648bde2"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed guest tool previews for accessible sessions.",
+          "sha": "284c109dfe22da3c5eff5d0ef7d1b14f9fe0302a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reference submitted JSON in plugin-state receipts.",
+          "sha": "465aba1de5240a67180bfbe2bf8ab748e6e1b777"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept file-backed stdin on fd 0 when service-child anchors retire.",
+          "sha": "18404569a3dc8dff3fb7c8709c1eea680c05865e"
+        },
+        {
+          "kind": "New",
+          "text": "Apply configured default tools before approval.",
+          "sha": "7c3ae94606c4fcee50a9f70ec83bcfa53b649fa7"
+        }
+      ]
+    }
+  ]
+}

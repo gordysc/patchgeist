@@ -1,0 +1,248 @@
+{
+  "date": "2026-11-12",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 157,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Right-to-left macOS apps now place the window traffic lights on the right.",
+          "sha": "d76c8a9f6cbc6e59ab49b1c08d6f58ff48c74c50"
+        },
+        {
+          "kind": "Improved",
+          "text": "Web accessibility supports tables, rich text copying, spelling suggestions, and contrast themes.",
+          "sha": "dbd9335bd59b479d5f894c36d49648a725c6213d"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 458,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Merged-PR threads no longer re-read git state every minute.",
+          "sha": "a0844eaec603e60a19de540963807ce53a7a6963"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Back from a PR opened in a chat returns to the chat on Android.",
+          "sha": "532bf2ee19aab2d419b920a7ffa69bb6e42035c3"
+        },
+        {
+          "kind": "New",
+          "text": "Screen reader window title leads with the thread's status and name.",
+          "sha": "1d218d1525bd051f61d0b2400508c8eff96fc811"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 52,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Keeps the Mini draft caret when closing the command palette.",
+          "sha": "32a00c976db4548d7baa5d015f5e9bbec72518dd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps links whose label contains inline code.",
+          "sha": "6cca5988638c25cc880cd1b11e448033a746cab1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Drop stale thinking when Claude Agent prompts or tools change.",
+          "sha": "892176957717ec08251be8e0c06562a08222205d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Opened session list at the top instead of the current session.",
+          "sha": "f5ca39a97d5118c2d8af676fdfed93951ba3375c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Copy the paste inside the prompt selection.",
+          "sha": "28f74f8591350881ff06ef3758fa29f04eacea0a"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 47,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles code-mode session admission retries for proxy HTTP 503 responses correctly.",
+          "sha": "672e99fed8da8e5efc3268c52cddc4fc97ffd078"
+        },
+        {
+          "kind": "Improved",
+          "text": "Clear inline image previews before history insertion can scroll them.",
+          "sha": "ea1b6ad1cf2c39dacf10bf1f2667d9c6f7e7eb3f"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds graceful agent-tree suspension and recovery.",
+          "sha": "fae87361f44705ac524b7ce950ee531920779533"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports renaming cloud threads.",
+          "sha": "c432cf0253ed90a2f208cc96918091ba1867edd8"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.323"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added to claude plugin validate the $ nouns a mod's engine.create hook adds, withholds or replaces.",
+          "tag": "v2.1.323"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a resumed session joining your next message to an old interrupted message that was not resumed.",
+          "tag": "v2.1.323"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed /logout in a background session.",
+          "tag": "v2.1.323"
+        },
+        {
+          "kind": "New",
+          "text": "Added type checking of a plugin's TypeScript hooks module to claude plugin validate.",
+          "tag": "v2.1.323"
+        },
+        {
+          "kind": "New",
+          "text": "Added Code Mode, an experimental opt-in in which Claude writes JavaScript to call its tools.",
+          "tag": "v2.1.323"
+        },
+        {
+          "kind": "New",
+          "text": "Added a warning when a plugin's language server can't start, naming the server and what to check.",
+          "tag": "v2.1.323"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.5.7"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed the agent not noticing that a command it moved to the background was waiting for input.",
+          "tag": "1.5.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed the default Agent Mode from Default to Auto: sessions with no saved mode.",
+          "tag": "1.5.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed multi-second UI freezes.",
+          "tag": "1.5.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed agent replies stalling for 20 seconds or more while a group of tool calls with long output was still animating its token counts.",
+          "tag": "1.5.7"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 54,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Extensions must now declare their Code Mode namespaces.",
+          "sha": "5e24c6b1f9b5e3049ec07b2101a105b11d1d1b4f"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now shows a session's branches as a tree in the sidebar.",
+          "sha": "b729499585bd7dacf6e9bc52994c6f157e35f9c9"
+        },
+        {
+          "kind": "New",
+          "text": "The owner's page holds the settings window's small objects from its start.",
+          "sha": "b8e1eec80dc54aa87225f854ee152906cf2d2b40"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Anchor find path patterns at the search path.",
+          "sha": "282b01c80ba95dc653d81a295bf3a53cc3d371cb"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds conversation commands to the command menu.",
+          "sha": "eaa719f4c2bff51c5994f9c28c5395cddb4d0632"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 20,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed double borrow crash from display change handler.",
+          "sha": "78f5d7446c55f6c1aa9b66e8111f6b3f4625ebb0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored the last session when Zed is started by opening a path.",
+          "sha": "f99c53f4f645efa12194da2e8e5a37bda9fa4e77"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed sidebar and no titlebar aligment.",
+          "sha": "3c846c3d491095d75a76ca00a99fe348439736f6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed opening ssh:// links with a drive letter on Windows remotes.",
+          "sha": "73ad8e3ed01740371df9c1ea579e3f74c4e098d5"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 335,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added optional inline command trail.",
+          "sha": "d90d52cce941c3ff89b576325ef8e8277aaf6f98"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved the first line in newline-only JSONL files.",
+          "sha": "f6490f38fccdc55fa1840a96e9b090684ae13c8c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Voice requests stall before the backing agent starts.",
+          "sha": "46c5638ff2d73386d6a3ffc01314cd117b0f55c0"
+        },
+        {
+          "kind": "New",
+          "text": "Edit queued messages and get rejected sends back in the composer.",
+          "sha": "21479e2b10bdacfe9113b844d55afe81892fea18"
+        }
+      ]
+    }
+  ]
+}

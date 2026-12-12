@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-01",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 130,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Windows file pickers can add selected files to the recent items list.",
+          "sha": "bf6dd2573a838f21a64fc761bd0cd872050c0a62"
+        },
+        {
+          "kind": "New",
+          "text": "Development reloads now preserve app state.",
+          "sha": "2f975a3946a738d598a538ef7aca3d2dfc4daeb5"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 323,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "MCP servers can use an OAuth client you registered.",
+          "sha": "2fa9cfc810454e089378ed4c38622b12afa93091"
+        },
+        {
+          "kind": "Improved",
+          "text": "Index the archived-inclusive pull request thread sweep.",
+          "sha": "e4b3586f728e27625d29a6f82b8799e03a1796f7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Chat terminal toggle shortcut ignores presses while a menu or dialog is open.",
+          "sha": "c9cfe9e2c458577f9d3dcb5d619ca4013086d168"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SVG images open full screen on Android instead of spinning forever.",
+          "sha": "d9a78c22cfc87b0822a88eca22edab86dc7e0a25"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 71,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Label generated video blobs with their session and file name.",
+          "sha": "0531bd49eb7d4ab017ad7f456303becfcc42740a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Track inbox session cutoff per server.",
+          "sha": "5225062b7cfc52db7aea0c5bb48a225ebf41316b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stopped remembering every @-mention session search result.",
+          "sha": "544ff79bf1f8ce5ab4d35986f2eade0c6cc59796"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 77,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports --search with the shared background server.",
+          "sha": "75c48af16f344d266955a7f7fa5ac12e463950cf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles codex keyboard input when launching from a piped installer correctly.",
+          "sha": "30fdd9bd68b2961ef87377177cf11fad53e3a6f1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now shows modifier layers and action labels in the terminal interface shortcut guide.",
+          "sha": "98e240bbf77d4ad6528094d17c37837f699676ba"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles granular approval defaults at projectless terminal interface startup correctly.",
+          "sha": "1e832a92c2982086ed5c4bcaad00883f308c5322"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex counts remote model catalog ETag hint outcomes.",
+          "sha": "1640c74f1f68f012244c6accb9db485ad006c27e"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.334"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a search box to /model when the list has more than 25 models, matching names and model IDs.",
+          "tag": "v2.1.334"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed plugins enabled through --settings or user settings not loading on the second start of a new machine.",
+          "tag": "v2.1.334"
+        },
+        {
+          "kind": "Improved",
+          "text": "Windows: Added /desktop and claude --desktop on Arm computers.",
+          "tag": "v2.1.334"
+        },
+        {
+          "kind": "New",
+          "text": "Added an Auto-compact window row to /config to see and change the size that /autocompact sets.",
+          "tag": "v2.1.334"
+        },
+        {
+          "kind": "New",
+          "text": "Added placement: \"full\" and Client autoFocus so a mod's pane can fill the terminal in fullscreen mode until you press Esc, with its Client taking keys from the start.",
+          "tag": "v2.1.334"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a session failing on every request after Claude called a tool with an input that is not an object.",
+          "tag": "v2.1.334"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.5.21"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed user prompts sent to the agent stripping zero-width non-joiner (U+200C) and zero-width joiner (U+200D) characters.",
+          "tag": "1.5.21"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Remote Control peer-to-peer WebRTC connections failing on Android hosts due to restricted network-interface lookups.",
+          "tag": "1.5.21"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed voice dictation in the Remote Control browser view cutting off your last words when you press Send or Stop right after speaking.",
+          "tag": "1.5.21"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed switching accounts in place (or hitting a forced sign-out) leaving the previous user's saved credential scope and cached account metadata on disk.",
+          "tag": "1.5.21"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed corporate proxy 407 responses and HTML captive-portal pages clearing saved OAuth tokens and signing you out.",
+          "tag": "1.5.21"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Gemini Enterprise automatic license self-assignment failing when the backend adds new fields to the license response by ignoring unknown fields.",
+          "tag": "1.5.21"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 352,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The account menu no longer shows an empty placeholder.",
+          "sha": "fb75ed2d694c7781681e0ed361295d4037224254"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pi now shows unloaded llama.cpp models in /model when autoload is enabled.",
+          "sha": "b1f64e1284573870c024037c21149245307e1715"
+        },
+        {
+          "kind": "New",
+          "text": "Lists can now be limited to one screen and stay mounted while navigating.",
+          "sha": "8b048142ba551fde5530c645882a573522a529fd"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Restored right-biased cursor movement for on-type formatting.",
+          "sha": "c016feb790c1f1b4fa8a366d2ed5167b9e0876af"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed inlay hints duplicating on language server restart.",
+          "sha": "1b88c16c8d6f57fb086ea5a19e833fea31e3df63"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed key path shadowing for deeply nested short keys.",
+          "sha": "65ca41bc48871a96a76f59b4611c85852b6547f0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Google AI response deserialization when role is missing.",
+          "sha": "68f99572b04e14fa453793a1c3343a61f6ac0567"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed empty icon shown in place of chevron in directory entry.",
+          "sha": "6e4a512d3cca4af03edc71567625de66e04e8a01"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 398,
+      "releases": [
+        "v2026.11.13"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Delivery history — Recorded confirmed outbound messages once in the recipient chat.",
+          "tag": "v2026.11.13"
+        },
+        {
+          "kind": "Improved",
+          "text": "Model access in worktrees — Managed worktrees and other workspaces retain model access for the same verified account, so eligible follow-up turns can run there.",
+          "tag": "v2026.11.13"
+        },
+        {
+          "kind": "Improved",
+          "text": "Windows update and shutdown — Git updates keep the Windows command on the current release, and a forced Gateway shutdown stays stopped without losing the stop receipt.",
+          "tag": "v2026.11.13"
+        },
+        {
+          "kind": "Improved",
+          "text": "Google image generation — Selected Nano Banana 2.1 explicitly for up to 14 reference images and panoramic aspect ratios.",
+          "tag": "v2026.11.13"
+        },
+        {
+          "kind": "Improved",
+          "text": "Z.AI Coding Plan — GLM-5.4 is selectable with its own thinking settings.",
+          "tag": "v2026.11.13"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Discord voice — Applied reloaded audio limits to new speakers.",
+          "tag": "v2026.11.13"
+        },
+        {
+          "kind": "New",
+          "text": "Richer chat app and push notifications with brief summaries at Detailed.",
+          "sha": "45de3e4e68c6506e2c1c7494b7e5bbf64a6839ec"
+        },
+        {
+          "kind": "Improved",
+          "text": "Omit provisioned file ledgers from registry receipts.",
+          "sha": "58dc1faccf332e5bc1b755d54d9a758b94e08e72"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept the plugin detail open after uninstall.",
+          "sha": "24f174d8c622840fe00de6bb922fffb743e76e76"
+        },
+        {
+          "kind": "New",
+          "text": "Let members link their own chat accounts with a code from their profile.",
+          "sha": "50656e4d8dd55d23b9909c81c30586a8ae4a3175"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Quote the current text selection in chat.",
+          "sha": "042f57ab42d11171aa3ffdd987754403c8c10d54"
+        }
+      ]
+    }
+  ]
+}

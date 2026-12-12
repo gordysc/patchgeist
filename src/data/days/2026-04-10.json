@@ -1,0 +1,252 @@
+{
+  "date": "2026-04-10",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 24,
+      "releases": [
+        "v0.0.17",
+        "v0.0.16"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Persisted changed-files expansion state per thread.",
+          "tag": "v0.0.17"
+        },
+        {
+          "kind": "Improved",
+          "text": "Harden secret store and resolve catalog overrides.",
+          "tag": "v0.0.17"
+        },
+        {
+          "kind": "New",
+          "text": "Added copy-to-clipboard action for proposed plan card.",
+          "tag": "v0.0.16"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed for broken Codex model selection for 'Text Generation Model'.",
+          "tag": "v0.0.16"
+        },
+        {
+          "kind": "Improved",
+          "text": "Annotate Git core Effect.fn helpers.",
+          "tag": "v0.0.16"
+        },
+        {
+          "kind": "Improved",
+          "text": "Showed hidden thread status in sidebar.",
+          "tag": "v0.0.16"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Showed empty project thread state in sidebar.",
+          "tag": "v0.0.16"
+        },
+        {
+          "kind": "Improved",
+          "text": "Made provider model lists dynamic based on auth context.",
+          "tag": "v0.0.16"
+        },
+        {
+          "kind": "New",
+          "text": "Added \"Copy Image\" to right-click context menu.",
+          "sha": "12c3af7821b487878fad67a10b6e7ea980efb214"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Harmonize typography in chat messages and code blocks.",
+          "sha": "7c0849fe2e449c25ff43a1d5993f6f75b2be3a59"
+        },
+        {
+          "kind": "Improved",
+          "text": "Aligned chat composer and toolbar widths.",
+          "sha": "ea9e61b26671572ccefd49d3ba14b270d2fe1fbe"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 42,
+      "releases": [
+        "v1.4.3"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added fast mode variants for supported Claude and GPT models.",
+          "tag": "v1.4.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed agent create for OpenAI accounts authenticated with OAuth.",
+          "tag": "v1.4.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Restored the hidden session scrollbar as the default.",
+          "tag": "v1.4.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps recent turns during session compaction.",
+          "sha": "6f5a3d30fddbe09e555fb1c27b6a63551a73de36"
+        },
+        {
+          "kind": "New",
+          "text": "Added AppRuntime for unified service composition.",
+          "sha": "cf27a733971ebde73d3c986dfc8ace0336b0234b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Enabled prod channel to use shared production database.",
+          "sha": "04074d3f4a62e039e11ff73e73b1a2be6f651439"
+        },
+        {
+          "kind": "Improved",
+          "text": "Handled workspace state in project context, add workspace status, improve ui.",
+          "sha": "180ded6a27c49c0f95c8af5ff17ccacaa54eceab"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 27,
+      "releases": [
+        "rust-v0.119.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The TUI can copy the latest agent response with Ctrl+O.",
+          "tag": "rust-v0.119.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Composer and chat behavior are smoother.",
+          "tag": "rust-v0.119.0"
+        },
+        {
+          "kind": "New",
+          "text": "/resume can now jump directly to a session by ID or name from the TUI.",
+          "tag": "rust-v0.119.0"
+        },
+        {
+          "kind": "New",
+          "text": "MCP Apps and custom MCP servers gained richer support.",
+          "tag": "rust-v0.119.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stream Realtime V2 background agent progress.",
+          "sha": "1de0085418340b3e7f7136cfb5e56b4bebafc584"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.101",
+        "v2.1.100"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added /team-onboarding command to generate a teammate ramp-up guide from your local Claude Code usage.",
+          "tag": "v2.1.101"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /btw writing a copy of the entire conversation to disk on every use.",
+          "tag": "v2.1.101"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved brief mode to retry once when Claude responds with plain text instead of a structured message.",
+          "tag": "v2.1.101"
+        },
+        {
+          "kind": "Improved",
+          "text": "/ultraplan and other remote-session features now auto-create a default cloud environment instead of requiring web setup first.",
+          "tag": "v2.1.101"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved tool-not-available errors to explain why and how to proceed when the model calls a tool that exists but isn't available in the current context.",
+          "tag": "v2.1.101"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved rate-limit retry messages to show which limit was hit and when it resets instead of an opaque seconds countdown.",
+          "tag": "v2.1.101"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v2.1.100"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 34,
+      "releases": [
+        "v0.231.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed a bug where the web search tool might cause Zed cloud Claude models to not work.",
+          "tag": "v0.231.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed spurious file creation when staging.",
+          "sha": "e6196e2216bf72e4235955e889464330c380530d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed background window freezes on wayland.",
+          "sha": "10122be9cb4d0ba35e79aa62f1f978eb56b892c5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adds support for remote connection args in thread metadata database.",
+          "sha": "377e78b8bf90a64ad868e73684d9a3b50cb1e16c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed auto update status not being shown in the title bar.",
+          "sha": "1fcf9749a6ed384ae346ddf2049ae76e0cc430a9"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 585,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Prevented fallback persistence from clobbering user /models picks.",
+          "sha": "3b139862142d71a1fd56e28fdc0a017ad6a44827"
+        },
+        {
+          "kind": "New",
+          "text": "Added narrow inbound roots sdk surface.",
+          "sha": "c077af987f1e2be07307e3f1b777fb89f95bee3b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Route Discord auto TTS as voice notes.",
+          "sha": "b3d7fd166ad51995aee36adb1e5461f68dbd70f1"
+        },
+        {
+          "kind": "New",
+          "text": "Auto-inject parent message context for thread replies.",
+          "sha": "01ea7e49212a244afd35a1dfd2ef8569731dad4f"
+        }
+      ]
+    }
+  ]
+}

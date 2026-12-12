@@ -1,0 +1,205 @@
+{
+  "date": "2026-11-21",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Apps can show a focus ring on an overlay while keyboard focus stays on another control.",
+          "sha": "6e200e637f4feed611741a77c8f894b9b7d61b4c"
+        },
+        {
+          "kind": "New",
+          "text": "Markdown code fences can render sandboxed display math.",
+          "sha": "16418bbc346a33e092930da971f92cf62915cc9b"
+        },
+        {
+          "kind": "New",
+          "text": "Native code blocks can wrap long lines.",
+          "sha": "af4d9cda4022139a6d43f608bb8fd435760929f6"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 218,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Git menu status refresh keeps the branch list when no ref moved.",
+          "sha": "e337cee9526133c82d9ae97a97c7433fef650779"
+        },
+        {
+          "kind": "New",
+          "text": "T3 policy settings lists what a policy can manage.",
+          "sha": "efbd13983fe3280721469815415a3a1d53de3e62"
+        },
+        {
+          "kind": "New",
+          "text": "Added local mobile:audit CLI with before/after hit-box reports.",
+          "sha": "fd108784cbb0d67359165b8606d0a3760e2af4d5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Wrote \"Pull requests\" in sentence case on Android and in the keyboard guide.",
+          "sha": "fd6c36725fe0d2542cb163a7d9e65d469dca93b2"
+        },
+        {
+          "kind": "New",
+          "text": "Duplicate browser tabs from the context menu.",
+          "sha": "e8b28328dacd098dda7c468e667c90bcb872012a"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 54,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Shows the folder a search or listing ran in, not its parent.",
+          "sha": "066336864ff4638b12d9ea64bb085e128d8875e0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps an open session's side tabs when old sessions are forgotten.",
+          "sha": "0811b42484cc5d7441c57affcba9382cf53a6535"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled session full-text search in dev builds.",
+          "sha": "09bfa6041dfe4d3cc194588facd91633d93eaaf2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps the pane's tabs unless the person or the agent closes them.",
+          "sha": "34411562e49b1742c618946bd08b7b269b850793"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resync server event streams after Windows resumes from sleep.",
+          "sha": "32ae0197715f822fb1247504f81e3eefc7d3c8fb"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 31,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports the Orca integrated terminal.",
+          "sha": "586bd4b891fab95ad3abf9ff57e38746c63d7499"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles clipboard text fallback and guard pending pastes in the terminal interface correctly.",
+          "sha": "140815f19c05a24a70ebc273016bd54ff71ced7c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex keeps cloud reply stream recovery retryable after transient failures.",
+          "sha": "d4014cb19d23614be39c0cf57d981e042ba0763a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Complete named settings for terminal interface slash commands.",
+          "sha": "59edd0d512a9fc1660f2ecf6562c803051b90faa"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex makes command Center easier to navigate in the terminal interface workspace.",
+          "sha": "a0436d69ffd9a6d943d9b56175ba2968c5e698af"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.5.14"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed pressing Esc right after submitting a message.",
+          "tag": "1.5.14"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed Auto mode (the default Agent Mode) to allow reading files outside the workspace without asking for approval.",
+          "tag": "1.5.14"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed wide Markdown tables in agent responses cutting off column headers with … and squeezing text columns until words broke mid-word on narrow terminals.",
+          "tag": "1.5.14"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed command hooks in hooks.json on Linux and macOS leaving child processes running in the background after a hook times out or is canceled.",
+          "tag": "1.5.14"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved expanded tool groups in medium verbosity: expanding a group with Ctrl+O or by clicking now keeps the summary header's colors.",
+          "tag": "1.5.14"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The subagent model picker now lists each provider and suggests close matches for unknown models.",
+          "sha": "780bf31fcaeb252fa9b68df3964c735eae75bde3"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Resolved min and max anchors without walking the rope.",
+          "sha": "2f808b3c2de049ecfdbad0fdb26763cebfcaa3b4"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 350,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Moved Code Mode, Tool Search and Templates out of Labs.",
+          "sha": "a81218e17a0bed096972ea4b47de9eba62fb72fd"
+        },
+        {
+          "kind": "Improved",
+          "text": "Opened a new session from the mobile web rail.",
+          "sha": "0058b08e8f1a35e3053afbcad2bff82cecf46135"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept Infrastructure settings still when scrolling tabs on phones.",
+          "sha": "3004cfcf9ba299c78239446bb7c46fff6fb0b237"
+        },
+        {
+          "kind": "New",
+          "text": "Opened shared sessions in their source Control UI.",
+          "sha": "95418cdd78d0689fee291d6d0e6b74990937258c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept keyboard focus when the Automations sidebar refreshes.",
+          "sha": "d9bbb1d595b8a1187cfa8953828b6e85fb2d652c"
+        }
+      ]
+    }
+  ]
+}

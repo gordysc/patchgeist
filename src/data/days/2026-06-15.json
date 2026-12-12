@@ -1,0 +1,205 @@
+{
+  "date": "2026-06-15",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added workspace file browser and preview panel.",
+          "sha": "de8bdc10fa3d92c49bc7a4365926f030d71682fd"
+        },
+        {
+          "kind": "Improved",
+          "text": "Unify compact subheaders and diff file navigation.",
+          "sha": "c2d44a312c072c29056f7f87938026f366879d75"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Model pages now use weekly rankings.",
+          "sha": "1338d7b47ae8855b81a3b88f87f59a567c7a3021"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 50,
+      "releases": [
+        "rust-v0.140.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added /usage views for daily, weekly, and cumulative account token activity.",
+          "tag": "rust-v0.140.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed remote plugin uninstall requests and correctly surfaced apps requiring authentication during installation.",
+          "tag": "rust-v0.140.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added /import for selectively importing setup, project configuration, and recent chats from Claude Code.",
+          "tag": "rust-v0.140.0"
+        },
+        {
+          "kind": "New",
+          "text": "Typing @ now opens the unified mentions menu for files, plugins, and skills by default.",
+          "tag": "rust-v0.140.0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds created-by-me remote plugin marketplace.",
+          "sha": "709f19e1114583fc891fbba7c705af90f51d9d71"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses pathUri in filesystem permission paths for exec-server.",
+          "sha": "46f17930b64b3f237a6d87207b5b2138881d5a74"
+        },
+        {
+          "kind": "Improved",
+          "text": "Analytics Capture to File in Debug Builds.",
+          "sha": "e512e884ed7f4cab9a36ed158013a273b990f078"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds external agent import result accounting.",
+          "sha": "fc1fb682a7b94b8146ee1ce6b96f278669374988"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.178"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed statusline links with custom URI schemes not opening when clicked in claude agents.",
+          "tag": "v2.1.178"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skills in nested .claude/skills directories now load when working on files there.",
+          "tag": "v2.1.178"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nested .claude/ directories: the agent, workflow, and output-style closest to the working directory now wins when names collide.",
+          "tag": "v2.1.178"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the skill listing truncation warning to show how many skill descriptions are affected.",
+          "tag": "v2.1.178"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed model requests continuing to fail with auth errors after credentials were refreshed outside the session, due to a stale cached request configuration.",
+          "tag": "v2.1.178"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed background sessions created with /bg or ←← after a turn finished showing \"Working\" forever in the agents list.",
+          "tag": "v2.1.178"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 15,
+      "releases": [
+        "v0.79.4"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pi detects the terminal background on first run and defaults to the dark or light theme.",
+          "tag": "v0.79.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /tree help rendering to show compact wrapped controls instead of truncating them on narrow terminals.",
+          "tag": "v0.79.4"
+        },
+        {
+          "kind": "New",
+          "text": "Added first-run interactive theme detection from the terminal background.",
+          "tag": "v0.79.4"
+        },
+        {
+          "kind": "New",
+          "text": "GitHub release assets now include SHA256SUMS files for verifying standalone binary downloads.",
+          "tag": "v0.79.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi keeps empty session selector open.",
+          "sha": "7cfd1af395a1454c960c3a5178d9c0c58bbaafa6"
+        },
+        {
+          "kind": "New",
+          "text": "Pi marks experimental sessions in footer.",
+          "sha": "bee8e9c80529a0424fcffb64c3a3052895f2aac6"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 40,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed shell hang on shell syntax errors with terminal tool usage.",
+          "sha": "c578f4d12b94be3bf41912aa7fb707ddf5e30382"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed blocks not appearing or lingering when anchored past a soft wrap.",
+          "sha": "6d0e7ff18ce65241bf382c8418399712cfb6b564"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed ghost project when selecting remote project group.",
+          "sha": "338530f2e9b36ea05cc27db96e8f2270bd32cd12"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 169,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Configured iOS app store release upload.",
+          "sha": "9092578d8ddc9c2ce8cc5f2963ca4903393d8ab9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pass managed inbound PDFs through chat.send.",
+          "sha": "158d3db85a470f78bbc5cbc52ea6d7504d88eb2f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Avoided inserting spaces into long CJK text.",
+          "sha": "c082a3b7405ab05596d2b291cdf82c603e2a569f"
+        },
+        {
+          "kind": "New",
+          "text": "Sent rich messages as rich html.",
+          "sha": "da92615816b66e56bc46f92f16da144d5510ec48"
+        }
+      ]
+    }
+  ]
+}

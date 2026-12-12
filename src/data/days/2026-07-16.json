@@ -1,0 +1,275 @@
+{
+  "date": "2026-07-16",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added native mobile share target support.",
+          "sha": "fdca15471d92e95e4ec5501f45dbf3ce81f8d991"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented duplicate project workspace roots.",
+          "sha": "d114e2772d059c04460a7e0c25e19ac0c2468f14"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resolved localhost preview URLs for remote environments.",
+          "sha": "bde0a4c0dd2d420a5fd71f39448d5db1bab078da"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 56,
+      "releases": [
+        "v1.18.3"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added an Up Arrow shortcut to close the subagent picker when the first item is selected.",
+          "tag": "v1.18.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed home page scrolling so sticky headers and the session list behave correctly.",
+          "tag": "v1.18.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Home page command palette search can now find and open sessions.",
+          "tag": "v1.18.3"
+        },
+        {
+          "kind": "New",
+          "text": "Added message navigation shortcuts.",
+          "sha": "4f60bde50272da49822ac4fbac65a50cac74c4b3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Removed debug theme toggle.",
+          "sha": "91b4634363238a9b36fca24ce35cc2e7245f6749"
+        },
+        {
+          "kind": "New",
+          "text": "Added transient session generation.",
+          "sha": "e4a16830f1520d16fae6248999787b2201b02099"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 32,
+      "releases": [
+        "rust-v0.144.5"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex recognizes more forms of forced file deletion and explains why it denied a command.",
+          "tag": "rust-v0.144.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex keeps active-turn environments stable across settings updates.",
+          "sha": "c4ce0493dc94923493ca5b1e7e8695c289febad0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex allows more time for image generation in code mode.",
+          "sha": "c7f21a852cc35c66b7936963cab2c80d6041a09c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Extract terminal interface approval request payloads into structs.",
+          "sha": "d3fc1950a920f98e7fa9f11056667cdf911c38df"
+        },
+        {
+          "kind": "Improved",
+          "text": "Require data URLs for code-mode image output.",
+          "sha": "5331d20f6ef9b80ee4153132a70d4989780d916d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex restores agent roles when reloading v2 sub-agents.",
+          "sha": "b7983c2a07182c3c74fbe67283b5893b762dd508"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.1.3"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added an indicator at each context-compaction boundary so you can see where earlier compaction happened.",
+          "tag": "1.1.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed outside-of-workspace file writes being incorrectly auto-approved in always-proceed mode.",
+          "tag": "1.1.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed the padding spaces around inline code for tighter rendering.",
+          "tag": "1.1.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed headless (-p) runs hanging or silently auto-approving tools that require a permission confirmation.",
+          "tag": "1.1.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed conversations breaking after certain tool calls.",
+          "tag": "1.1.3"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 27,
+      "releases": [
+        "v0.80.10",
+        "v0.80.9",
+        "v0.80.8"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Kimi Coding thinking compatibility — Kimi Coding models now use adaptive thinking correctly.",
+          "tag": "v0.80.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed inherited catalog generation restoring xAI models removed in 0.80.9.",
+          "tag": "v0.80.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed inherited Kimi K3 pricing metadata for Moonshot AI and Moonshot AI China.",
+          "tag": "v0.80.10"
+        },
+        {
+          "kind": "New",
+          "text": "Kimi K3 and deferred tool loading — Use Kimi K3 across built-in providers.",
+          "tag": "v0.80.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed inherited Kimi K3 output limits for Vercel AI Gateway and OpenRouter models.",
+          "tag": "v0.80.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed Grok 3, Grok 3 Fast, Grok 4.20 variants, and Grok Code Fast 1 from the built-in xAI model catalog.",
+          "tag": "v0.80.9"
+        },
+        {
+          "kind": "Breaking",
+          "text": "SDK authentication and model access now use the asynchronous ModelRuntime API instead of AuthStorage and ModelRegistry projections.",
+          "tag": "v0.80.8"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Model registry refresh is asynchronous, so extensions must await it before reading models.",
+          "tag": "v0.80.8"
+        },
+        {
+          "kind": "New",
+          "text": "Unified model runtime and provider authentication — ModelRuntime centralizes model configuration, provider-owned /login, and dynamic provider catalogs.",
+          "tag": "v0.80.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed inherited terminal output to normalize tab characters consistently.",
+          "tag": "v0.80.8"
+        },
+        {
+          "kind": "New",
+          "text": "Prefilled OAuth device link, SuperGrok login label, trimmed model list.",
+          "sha": "a01baaaea7a9e83b36da1f3e672768ab27bae7e9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Explain clone failure for unsaved sessions.",
+          "sha": "b97ed202100c3c5e93da72be6e045f6b4f382c0e"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds model catalog refresh flag.",
+          "sha": "97f9978fa66685f78d2da19ae22e20c46d125f74"
+        },
+        {
+          "kind": "New",
+          "text": "Publish generated model catalogs to R2.",
+          "sha": "2be9efa19cd64aed40ca63f92c0c0f9a6bac7c9d"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed clicks on window prompts dismissing popovers behind them.",
+          "sha": "058f01fa93503491a735bfded53e77bfaa276148"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented overwriting window bounds when window is not active.",
+          "sha": "40102ee7c2c4c119791af7fff202595d2bc4c3ce"
+        },
+        {
+          "kind": "New",
+          "text": "Added GPT 5.6 Luna for ChatGPT subscription.",
+          "sha": "86751c2aad177d729fd1f8853ed52b55eb508291"
+        },
+        {
+          "kind": "New",
+          "text": "Added include ignored parameter to Toggle action.",
+          "sha": "93b846b2a65715977841dd1fffcb3dce40588c66"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 583,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Showed the live plan checklist inside the chat thread.",
+          "sha": "02adefa39a9e19ef9ca8ec858907db9099e2ec03"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Large histories no longer load entire transcripts.",
+          "sha": "7d71d7cf6b3c8bcbc0f05fb80d187808686a1f1d"
+        },
+        {
+          "kind": "New",
+          "text": "Inspect background tasks across web and mobile.",
+          "sha": "a9f82837a1ef00d4a8191e590d124dc836bfeee9"
+        },
+        {
+          "kind": "New",
+          "text": "Web delights — empty-state mascots, first-reply confetti, composer drag-catch.",
+          "sha": "4733a59f263f2287cd8cd29e49bdd37ee52cfca6"
+        },
+        {
+          "kind": "New",
+          "text": "Menu-bar critter celebrates gateway recovery and finished work.",
+          "sha": "65bdd1bf08210c35e7ebf059355a9101a4b07bbd"
+        }
+      ]
+    }
+  ]
+}

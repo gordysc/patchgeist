@@ -1,0 +1,230 @@
+{
+  "date": "2026-09-11",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 44,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Message sync on desktop and mobile is faster.",
+          "sha": "e145c5f22a10d7433420b447537ed3f29a66d7d9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept Android file icons on the line with wrapped filenames.",
+          "sha": "cd64ad384e40988f57e4caa5a3f74f25ca5ef450"
+        },
+        {
+          "kind": "New",
+          "text": "Opened Usage on the Limits tab by default.",
+          "sha": "05d404210058d714cfef902517fc20ad66b82339"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hold-to-quit no longer strands the quit.",
+          "sha": "095d57552c4579ce33a6560a76b7c643b92f00f9"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 38,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Restored session options and reasoning boundaries.",
+          "sha": "95daf90670b7c039c436c85537da5fbfe2205b41"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved file search results while loading.",
+          "sha": "0ce13830300eff32e22a0f1657d72360b2f50d11"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 45,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Removed the deprecated thread rollback API.",
+          "sha": "3052bbcf8c9d48e130599308c583784db43e57aa"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled terminal interface voice conversations by default.",
+          "sha": "3f59eb965a8bed447065dfcc1b5047f987a647bc"
+        },
+        {
+          "kind": "Improved",
+          "text": "Apps can now access available access programs in model discovery.",
+          "sha": "e3a52b87b28760413eafa340e2ab23d653f0bbe7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves voice meter history through quiet samples.",
+          "sha": "16491f7f708d0869fc2356f12172f0b5e3922d19"
+        },
+        {
+          "kind": "Improved",
+          "text": "Accept voice response audio before captions on quiet turns.",
+          "sha": "1b5e27c7f0e94e395aed438a0b361d0dca07230e"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.269"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added claude plugin eval: run a plugin's eval suite against Claude Code and get scored, reproducible results (JSON + HTML report).",
+          "tag": "v2.1.269"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed rows at the top or bottom of the transcript going blank in fullscreen after resizing the terminal.",
+          "tag": "v2.1.269"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the /diff panel to open fully rendered in one step instead of showing a loading state first.",
+          "tag": "v2.1.269"
+        },
+        {
+          "kind": "New",
+          "text": "Added a diff of the files a Bash command changed to the Bash tool result when the Bash tool handles file edits (setting bashEditDiffEnabled).",
+          "tag": "v2.1.269"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed synced plugin MCP servers not connecting when a remote session resumes.",
+          "tag": "v2.1.269"
+        },
+        {
+          "kind": "New",
+          "text": "Added a spinner tip suggesting /focus for a view with just your prompt, a one-line work summary, and the response.",
+          "tag": "v2.1.269"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.2.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added support for excludeDefaultComponents: true in custom agent Markdown frontmatter.",
+          "tag": "1.2.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed --continue starting a brand-new conversation when launched from a subdirectory, after a crash, or while another session is open in the same workspace.",
+          "tag": "1.2.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved per-turn responsiveness and reduced memory usage when opening large conversations.",
+          "tag": "1.2.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the status line reporting the terminal sandbox as disabled when the session was launched with the --sandbox command-line flag.",
+          "tag": "1.2.1"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added the initial compile-time infrastructure for Pico.",
+          "sha": "f467cf7068ade93f8820e36dce02675860edb4ee"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Enabled terminal thread renaming from the Agent Panel.",
+          "sha": "251854020a9dbea1a388bf392c9bd04fd136a557"
+        },
+        {
+          "kind": "New",
+          "text": "Added a filesystem watching debug window.",
+          "sha": "dfec59fb1c8e405a27c75dae8ce914d629c54dac"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Linux mailto URI handling.",
+          "sha": "7ff8e1c25875d12b4f4543415bc2a11ae67d0e9f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed diagnostics batches stopping at paths without a worktree.",
+          "sha": "1c3d902fbf1cbd513f5d989d96a8c18694e4c287"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 479,
+      "releases": [
+        "v2026.9.4"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enabled native memory search with Homebrew SQLite on macOS Bun.",
+          "tag": "v2026.9.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Corrected Android pairing and browser access guidance.",
+          "tag": "v2026.9.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Respected search-provider choice in missing-plugin repair.",
+          "tag": "v2026.9.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Delay and fade conversation loading placeholders.",
+          "tag": "v2026.9.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Clarify localized iOS session counts.",
+          "tag": "v2026.9.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Refreshed backup model aliases after plugin reloads.",
+          "tag": "v2026.9.4"
+        },
+        {
+          "kind": "New",
+          "text": "Opened native CLI sessions in a main-area terminal route.",
+          "sha": "a04db132522d71c1f062680e795fee03d76e680c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reused file reads across memory search matches.",
+          "sha": "4d59623b97ae1dd1788c368dcc75d3bffaa4de25"
+        }
+      ]
+    }
+  ]
+}

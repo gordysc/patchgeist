@@ -1,0 +1,119 @@
+{
+  "date": "2026-06-27",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Stabilized preview browser surfaces, automation, and recording.",
+          "sha": "44fb34ad5383badfb02c9f7daa1d8486277eeb01"
+        },
+        {
+          "kind": "Improved",
+          "text": "Parallel WSL + Windows backends with mode picker.",
+          "sha": "a9b1190a11276927caf573d92c33c5346fc4c076"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 47,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Removed redundant top spacer in session history.",
+          "sha": "4741e3ee6b7f6fa096e3a8e1b80c341784d315d0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reconcile session pages with concurrent events.",
+          "sha": "3d072112ceff73d7f767dec9f05bc3c1e77bc3b1"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed repeated attempts to refresh the remote control server token.",
+          "sha": "d047c33a1b13024dd3815c1ad0597491cacb038a"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.0.13"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed a redundant CLI exit message by removing the \"Resume in the same project\" hint line, leaving only the standard resume command to simplify exit output.",
+          "tag": "1.0.13"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved command permission usability by relaxing redirection checks.",
+          "tag": "1.0.13"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a bug where browser-related prompt sections were missing from the agent's prompt registry, ensuring browser-based tasks execute reliably.",
+          "tag": "1.0.13"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi preserves backslash escapes in user messages.",
+          "sha": "f2e9d75388fe17325ebe31372e5287b4acdb67a3"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Improved context menu experience in the markdown preview.",
+          "sha": "a8ffae4c0047e58a6e6820ce13cb8ac3f097ec8b"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 62,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added always plugin approval mode.",
+          "sha": "c5d34c8376f8aa32744786cae0473c60e39ef444"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept CLI session preview text on code-point boundaries.",
+          "sha": "b5c662f4f54c1afe646519eb307e9c67ee83f6b4"
+        },
+        {
+          "kind": "New",
+          "text": "Added hosted external catalog feed loader.",
+          "sha": "c29e1fe764f3928051e2db443c439e946aae7680"
+        },
+        {
+          "kind": "New",
+          "text": "Route OAuth login through device-code flow.",
+          "sha": "84bcd500c974ec0eeaa23a678b946638108f8208"
+        }
+      ]
+    }
+  ]
+}

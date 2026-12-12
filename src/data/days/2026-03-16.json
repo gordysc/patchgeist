@@ -1,0 +1,170 @@
+{
+  "date": "2026-03-16",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed bug report issue template for screenshots.",
+          "sha": "e6d9a271fcd9c6cbb7c7faeb908a17e902a97c95"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 27,
+      "releases": [
+        "v1.2.27"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed VCS watcher if statement logic.",
+          "tag": "v1.2.27"
+        },
+        {
+          "kind": "Improved",
+          "text": "Ensured that compaction message is tracked as agent initiated.",
+          "tag": "v1.2.27"
+        },
+        {
+          "kind": "Improved",
+          "text": "Delete legacy permission module.",
+          "tag": "v1.2.27"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed lost sessions across worktrees and orphan branches.",
+          "tag": "v1.2.27"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored /editor support on Windows.",
+          "sha": "e9a17e4480c8295ae3f72d4ea68c55ae07bfdc41"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Agent switch should not reset thinking level.",
+          "sha": "15b27e0d182b0b5db0eae45d2cc9ac1c670dd381"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved prompt tool enables with empty agent permissions.",
+          "sha": "c2ca1494e5f2b21655982d694b6bafd4526f147e"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 17,
+      "releases": [
+        "rust-v0.115.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Smart Approvals can now route review requests through a guardian subagent in core, app-server, and TUI.",
+          "tag": "rust-v0.115.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Spawned subagents now inherit sandbox and network rules more reliably.",
+          "tag": "rust-v0.115.0"
+        },
+        {
+          "kind": "New",
+          "text": "App integrations now use the Responses API tool-search flow, can suggest missing tools, and fall back cleanly when the active model does not support search-based lookup.",
+          "tag": "rust-v0.115.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex exec --profile once again preserves profile-scoped settings when starting or resuming a thread.",
+          "tag": "rust-v0.115.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses request permission profile in app server.",
+          "sha": "7a6e30b55b0aa75d8462058f794f571afa071bac"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved search tool fallback.",
+          "sha": "d4af6053e212a982e53372a3dff5a627c60af1db"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 4,
+      "releases": [
+        "v0.58.4"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed steering messages to wait until the current assistant message's tool-call batch fully finishes instead of skipping pending tool calls.",
+          "tag": "v0.58.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Steering messages now wait until the current tool finishes.",
+          "sha": "208a2cc123b52098233400649ed64157cb10d6e6"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 46,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed not re-rendering issue when editing by agent.",
+          "sha": "0e2ce490656687ac1dce16fd581898517cf0534f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed helix select next match panic when search wraps around.",
+          "sha": "357ee0fa3f51f0558f7c7c7e2e22d4518fff5177"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Claude Agent model resetting to default.",
+          "sha": "70a5669842378e9259eabf24c6b5d89c0b950769"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic in refresh inline values when spanning cross excerpts.",
+          "sha": "74eb252d7ec38a5a4a5e56a3141b1f5516986595"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 420,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Enabled auto-scroll during assistant response streaming.",
+          "sha": "04985dab2315eaaae720ecc58f853a67d0e3f057"
+        },
+        {
+          "kind": "New",
+          "text": "Added synology chat setup wizard.",
+          "sha": "371366e9eb6b0a8528d5c5a1362d950575a99a94"
+        },
+        {
+          "kind": "New",
+          "text": "Added plugin-backed search providers.",
+          "sha": "e8156c8281fa6f0481ddee093222dba9dea81397"
+        },
+        {
+          "kind": "New",
+          "text": "Added entry for Control UI logger import fix.",
+          "sha": "412811ec19c553a7c249f75d94a13a65b61ea2e6"
+        }
+      ]
+    }
+  ]
+}

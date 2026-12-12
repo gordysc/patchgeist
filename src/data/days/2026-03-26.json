@@ -1,0 +1,226 @@
+{
+  "date": "2026-03-26",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Claude context window selection support.",
+          "sha": "add5f34619b65c3283317d8c77e1feef6fc63267"
+        },
+        {
+          "kind": "Improved",
+          "text": "Made server settings authoritative for runtime behavior.",
+          "sha": "9403429a7af114a1b96a79c96ecda218f9e0c0b2"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 38,
+      "releases": [
+        "v1.3.3"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added createDirectory option to directory picker in Electron app.",
+          "tag": "v1.3.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed image paste support on Windows Terminal 1.25+ with kitty keyboard enabled.",
+          "tag": "v1.3.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bypass local SSE event streaming in worker for improved performance.",
+          "tag": "v1.3.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed agent normalization in desktop app.",
+          "tag": "v1.3.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Initial implementation of event-sourced syncing system for session data.",
+          "tag": "v1.3.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Removed fork session button.",
+          "sha": "311ba4179a3c112a7e0cbbeae152a971284a3632"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 42,
+      "releases": [
+        "rust-v0.117.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The /title terminal-title picker now works in both the classic TUI and the app-server TUI.",
+          "tag": "rust-v0.117.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Early exits now restore terminal state reliably, avoiding broken shell state after quitting.",
+          "tag": "rust-v0.117.0"
+        },
+        {
+          "kind": "New",
+          "text": "Prompt history recall now works in the app-server TUI, including across sessions.",
+          "tag": "rust-v0.117.0"
+        },
+        {
+          "kind": "New",
+          "text": "App-server clients can now send ! shell commands, watch filesystem changes, and connect to remote websocket servers with bearer-token auth.",
+          "tag": "rust-v0.117.0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds terminal title support to tui app server.",
+          "sha": "2c54d4b1608d6305362dd2c776ee6ac83a37852a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Max depth agent still has v2 tools.",
+          "sha": "352f37db03315dc215fbf23cb36b442554afb8c5"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.85",
+        "v2.1.84"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added timestamp markers in transcripts when scheduled tasks (/loop, CronCreate) fire.",
+          "tag": "v2.1.85"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Plugins blocked by organization policy (managed-settings.json) can no longer be installed or enabled, and are hidden from marketplace views.",
+          "tag": "v2.1.85"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved @-mention file autocomplete performance on large repositories.",
+          "tag": "v2.1.85"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed memory leak in remote sessions when a streaming response is interrupted.",
+          "tag": "v2.1.85"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reduced UI stutter when compaction triggers on large sessions.",
+          "tag": "v2.1.85"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed raw key sequences appearing in the prompt when running over SSH or in the VS Code integrated terminal.",
+          "tag": "v2.1.85"
+        },
+        {
+          "kind": "New",
+          "text": "Added PowerShell tool for Windows as an opt-in preview.",
+          "tag": "v2.1.84"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a hang when generating attachment snippets for large edited files.",
+          "tag": "v2.1.84"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved interactive startup by ~30ms by running setup() in parallel with slash command and agent loading.",
+          "tag": "v2.1.84"
+        },
+        {
+          "kind": "New",
+          "text": "Added allowedChannelPlugins managed setting for team/enterprise admins to define a channel plugin allowlist.",
+          "tag": "v2.1.84"
+        },
+        {
+          "kind": "New",
+          "text": "Added TaskCreated hook that fires when a task is created via TaskCreate.",
+          "tag": "v2.1.84"
+        },
+        {
+          "kind": "New",
+          "text": "Added idle-return prompt that nudges users returning after 75+ minutes to /clear.",
+          "tag": "v2.1.84"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi keeps @ autocomplete responsive in large trees.",
+          "sha": "0406b41a46ef33242f087627b4d4118c50a3e67a"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed \"lost session\" visual bug in Collab Panel.",
+          "sha": "15d8660748b508b3525d3403e5d172f1a557bfa5"
+        },
+        {
+          "kind": "New",
+          "text": "Added agent connection restart controls.",
+          "sha": "efb73d7796693d34bc955fa42b22de15b06528b4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed fade out styling for completion labels without highlights.",
+          "sha": "ef46b31373276aa938f98d1552d33c07798a3f7b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed favorite channels not surviving startup.",
+          "sha": "1625f98fb063faac06fdbdbb14a1b9d904e3a7db"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 209,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Prevented double TTS playback when system voice times out.",
+          "sha": "138a92373b6b7768010e07a3ec80f1ca462660ab"
+        },
+        {
+          "kind": "New",
+          "text": "Added slack upload-file action.",
+          "sha": "432d5f863cfd5c3a1cf53b261971379e7bc41c9a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved CLI session ID in text output mode.",
+          "sha": "4ad7d51c01dc88da1bc82853a05b3c71ce508957"
+        }
+      ]
+    }
+  ]
+}

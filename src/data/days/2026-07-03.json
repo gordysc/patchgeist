@@ -1,0 +1,150 @@
+{
+  "date": "2026-07-03",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added adaptive split-view layout for iPad/mobile workspace.",
+          "sha": "32d17d3db55187b48389c005a319135b0badfea2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Surface pending tasks in mobile home and draft flow.",
+          "sha": "4ac094fef689b71f475e41a9a2fce167804a5e4e"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 94,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Keeps v2 review pane mounted across session tab switches.",
+          "sha": "04d236ceeda39d600d9634d1b58e0ad183dd0b89"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps session running until execution settles.",
+          "sha": "8d790a9ed556623ac08319adb998eab3e95c30ec"
+        },
+        {
+          "kind": "New",
+          "text": "Added model momentum section.",
+          "sha": "7d84cb05efc68c6005c9c68a36d093d6a1961857"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Apps can now access remote plugin versions.",
+          "sha": "d206a5d68f1240b51f13a8364c20a4de307737d0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds configurable multi-agent mode hint text.",
+          "sha": "da4c8ca57d40b074bdc1b5b1218851100150c56b"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.201",
+        "v2.1.200"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Claude Sonnet 5 sessions no longer use the mid-conversation system role for harness reminders.",
+          "tag": "v2.1.201"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed background sessions silently stopping mid-turn after sleep/wake or when reopening a stalled session.",
+          "tag": "v2.1.200"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed the \"default\" permission mode to \"Manual\" across the CLI, --help, VS Code, and JetBrains.",
+          "tag": "v2.1.200"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed background sessions re-running a turn cancelled with Esc after a stall respawn.",
+          "tag": "v2.1.200"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed background agents never starting again after a crash left a stale daemon.lock whose PID the OS reused.",
+          "tag": "v2.1.200"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Changed AskUserQuestion dialogs to no longer auto-continue by default.",
+          "tag": "v2.1.200"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Removed attribution for the Vercel AI Gateway.",
+          "sha": "83cbfc6521761a2a071f1bf335c4ed709580ab57"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 30,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed IME candidate window not following cursor in TUI apps.",
+          "sha": "c56646ffdfffc27d0aab8b3940ef93c4153375be"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed excluded language servers starting nonetheless.",
+          "sha": "f961889ad4d23ca0cf157a3f963bdb1159f27cce"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 397,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added chat command controls.",
+          "sha": "c680312ef6f3e572169e6713ba55473e97de99d6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Apply branded font to chat jump control.",
+          "sha": "3885ee19a0c972cf433df4ec59a690ac9f0b599e"
+        },
+        {
+          "kind": "New",
+          "text": "Session-first sidebar, compact context ring, and warm light theme for the Control UI.",
+          "sha": "bb724436150eac5fe07ed5b50f114746197f9587"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Long mobile media recordings time out.",
+          "sha": "d354e9eb2b4847bb2fbfd7939ac43989941460d6"
+        }
+      ]
+    }
+  ]
+}

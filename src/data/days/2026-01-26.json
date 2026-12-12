@@ -1,0 +1,149 @@
+{
+  "date": "2026-01-26",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 118,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added agent description.",
+          "sha": "b1fbfa7e94d26aeeabdcc5b7963985b9b7c5d933"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 30,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex adds isOther to question returned by request user input tool.",
+          "sha": "3ba702c5b6eb53523d3ff644789e900fffa3533c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Handled utf-8 in windows sandbox logs.",
+          "sha": "313ee3003b5bd527f10df66e849073c9b843a9f9"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 38,
+      "releases": [
+        "v0.50.1",
+        "v0.50.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Git extension updates now handle force-pushed remotes gracefully instead of failing.",
+          "tag": "v0.50.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed git extension removal to prune empty directories.",
+          "tag": "v0.50.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed model catalog generation to exclude deprecated OpenCode Zen models.",
+          "tag": "v0.50.1"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Model header values matching environment variable names now resolve from the environment.",
+          "tag": "v0.50.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "External packages moved from the extensions setting to a dedicated packages list, and resource settings now use arrays.",
+          "tag": "v0.50.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "SDK discovery helpers were removed, while storage and model registries now default to the standard agent directory.",
+          "tag": "v0.50.0"
+        },
+        {
+          "kind": "New",
+          "text": "Pi packages for bundling and installing extensions, skills, prompts, and themes.",
+          "tag": "v0.50.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /reload restoring the correct editor after reload.",
+          "tag": "v0.50.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prune empty git dirs on remove.",
+          "sha": "ee7d03cf5274e3df1428f64aa2cd8f1470c7f5c0"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds redraws helper extension for terminal interface development.",
+          "sha": "1c7c5e10e0a9fcab641f2da0988097acd0e418e1"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 39,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed extraction of Windows remote server.",
+          "sha": "18bc26866e62910d2dbd8cb87789a098d7d08aa0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed double quoting of commands on Windows cmd.exe.",
+          "sha": "7af276a984a4dd2167dea58451972f044792919d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed incorrect spacers for added or deleted files at the end of the multibuffer.",
+          "sha": "9e2c415abb11144b1bd4054b1bc071e3bc69e7f7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed incorrect diff transforms being computed for side-by-side diff LHS.",
+          "sha": "9d7b6596dccf208fb0ed0a250ddb7c933fad4958"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed missing spacers in side-by-side diff when editing inside an addition hunk.",
+          "sha": "c8139fb4e94d100c1b032b269283baed41bc3774"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 136,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Removed the unsupported option to turn off Gateway authentication.",
+          "sha": "b9098f340112e14f9fc52e55c283ae2ec0d4d093"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reset chat state on webchat reconnect after gateway restart.",
+          "sha": "86fa9340ae428096171694257dcced1618c7cdd2"
+        },
+        {
+          "kind": "New",
+          "text": "Sync plugin commands to Telegram menu and export gateway types.",
+          "sha": "0e3340d1fc90d5b99853d9dda6f6807843fbc6c3"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed environment variables in voice call config validation.",
+          "sha": "e162676e51a90662cfc6dc035e0939c5e8198ca8"
+        }
+      ]
+    }
+  ]
+}

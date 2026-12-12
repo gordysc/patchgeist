@@ -1,0 +1,91 @@
+{
+  "date": "2026-03-28",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added noopener to external chat markdown links.",
+          "sha": "73b2f255a9c81f1efaa4133bee581d071abe6841"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented sidebar project dragging when using macOS control+click to open context menu.",
+          "sha": "64d21bd6d29fbf795262fd6f031db81e3ddbad02"
+        },
+        {
+          "kind": "New",
+          "text": "Added eol=lf to.gitattributes for Windows users.",
+          "sha": "80a176fe1fdd55ee32732297096d5199330c05e0"
+        },
+        {
+          "kind": "New",
+          "text": "Added project path action to sidebar menu.",
+          "sha": "ce463a5360ab4a2426d9744d830266d3ef7f4410"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 25,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added model variant selection dialog.",
+          "sha": "41b0d03f6afabc30696e9ccbbdbb7c3df34fd404"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 29,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles skills picker scrolling in tui app server correctly.",
+          "sha": "46b653e73c7900cc7fb2e06effc5cf305541aa76"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed remaining custom prompt support.",
+          "sha": "48144a7fa41e2343c7622f01e82eb6065e29b7b7"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Apps can now access abort signal to extensions.",
+          "sha": "7d4faa080dd07676806db0f653ef3e08a0c0081f"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Implement pinch event support for X11 and Windows.",
+          "sha": "6694a3bd14bba5d52c375cc4c3ce9681445cbc22"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 561,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Added support for identifying chats with synthetic origins.",
+          "sha": "b12f3ce6e51c074e168e095488b5f0afaa89692a"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "date": "2026-10-25",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 93,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Web apps can use browser text services and touch scrolling.",
+          "sha": "27d5ef74f049a88ab0f61b16f215157f3add2317"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 149,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Delegated children no longer see pull request watch tools.",
+          "sha": "e641761e2aabd7488cc9049087d2ef6e8e24ddfc"
+        },
+        {
+          "kind": "New",
+          "text": "Shared a thread with a guest who watches live and sends messages you approve.",
+          "sha": "fb76594d7b9f38d27d8d093733a791d0005c921c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Faster pull request timeline, code tab, summary and search.",
+          "sha": "5d9a5c980347418daa84c9ef5bd8082533162a16"
+        },
+        {
+          "kind": "New",
+          "text": "Play audio inline and open any file the agent shares in the viewer.",
+          "sha": "34e9c56b9b548ccf5f145bbe1d049eecbb55f329"
+        },
+        {
+          "kind": "New",
+          "text": "Closed the keyboard from the Duo's side bar.",
+          "sha": "f694a19a9927d35e4c814a8743e3c1507a89c69b"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 99,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Keeps search sessions in a stable order when it opens.",
+          "sha": "161ad24f3580cffddc58e79dd02804fdcadedb1d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps Search projects to the project list.",
+          "sha": "507fc19e82557ab606ce3fbcfb31a8983a8aca42"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Don't boot a Location for global session routes.",
+          "sha": "450e7b92412c780a7b5a75226bb8d49aaca24e22"
+        },
+        {
+          "kind": "New",
+          "text": "Added a copy button to shell output.",
+          "sha": "5be4b1642bf8d84f69b3c53e24147b85637bba1c"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pass real path as npm prefix when agent dir is a symlink.",
+          "sha": "5f960a0e2b9decdbe9183f28be947798756abecd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Record the requested thinking level on assistant messages.",
+          "sha": "d5b3de22d0e24a3e9c38a9410d3329b099717283"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Keeps ACP v2 subagent traffic sent before a session/new response.",
+          "sha": "035e6ac2f35815287d3439d0e99cc714d2e5de11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Keeps inline review on the root thread when subagents appear.",
+          "sha": "78f5a535a3b4f7f3a095bf258aa210d673d93279"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed pwsh-related issues with local and remote env variables detection.",
+          "sha": "18f9d7e7318383a6f8ff8a8838a2746f8c6b376a"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 742,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Allowed granted Luna utility chat routes.",
+          "sha": "cb3bb04f96ac17c03c3bef1ae43e92b14d966ae9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Prune dead CSS and defer settings shortcut styles.",
+          "sha": "ffea090901760fd50c088c0255f8819ae8c0e764"
+        },
+        {
+          "kind": "Improved",
+          "text": "Trust a live Gateway owner of the shared-state file.",
+          "sha": "26fc0d78d64e0c4ee9ab3a0519702c12c34a95ca"
+        }
+      ]
+    }
+  ]
+}

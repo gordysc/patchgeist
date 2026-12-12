@@ -1,0 +1,96 @@
+{
+  "date": "2026-05-03",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added \"hide whitespace changes\" option for diffs.",
+          "sha": "f7748a0d656f918080828130aceda039457897e0"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 76,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Added basic auth challenge for browser login.",
+          "sha": "101566131d15dbe73e9d246d3d35da767f28cd80"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The issue labeler can now categorize issues by area.",
+          "sha": "39555036a32e568a4a9ff2814ff497b2076d965b"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Split harness compaction and session modules.",
+          "sha": "83599e789da8cd28253401b295110944a3f63f13"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now handles mismatch between models.dev and OpenCode Go (Qwen3.5/3.6, MiniMax M2.7) correctly.",
+          "sha": "05abdd8fdeeffa127c73c07a7417ed1b52639fc3"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Removed new thread location setting.",
+          "sha": "ff8fa053ff0d0c02aec95def5b796dbe5cd541e1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adds support for absolute file mentions with row fragments.",
+          "sha": "6dd03c9fb8e9f9d97c88a65a54b799c8eeea8a00"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed invalid preferred line length option value from soft wrap.",
+          "sha": "57d9512ce04018770aaff3498b5eb7078806843d"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 479,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Avoided session list reloads for chat turns.",
+          "sha": "a0e526c163e88836cd92b585ca5668ad791fa78f"
+        },
+        {
+          "kind": "New",
+          "text": "Added current-session steer command.",
+          "sha": "3e80805d11de4eec7f015edf5c87d02a55003c5a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Shard container registry into per-entry files to remove cross-session lock contention.",
+          "sha": "975891153f9814d26625a275cc9e82e6f42c72d3"
+        }
+      ]
+    }
+  ]
+}

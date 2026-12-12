@@ -1,0 +1,357 @@
+{
+  "date": "2026-11-10",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 174,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The shortcut recorder keeps the key pressed during recording.",
+          "sha": "34e6c562ba29d5282ccf1ec29f7e312e409071e0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Language tags now match the system’s formatting preferences.",
+          "sha": "d3bf664a58231bf68d90803664d5cc5f5d421b8a"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 125,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Hosted agent approval no longer fails with \"Your session cannot approve\".",
+          "sha": "eb381a7d4f4475d60fbb1f59efe9f204de59bba8"
+        },
+        {
+          "kind": "New",
+          "text": "Pick a voice environment once, then its method.",
+          "sha": "17a6a01d84e3adf9f29df2639d6b6079a434e1b2"
+        },
+        {
+          "kind": "Improved",
+          "text": "User-only message reads use the user-message index for ordinals.",
+          "sha": "5f2bb934d8f2529535d659724507723be7b8fb02"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Screen readers hear the add-project submit shortcut.",
+          "sha": "7389423507aff8f931fdd41fd0b752589d2d810e"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 77,
+      "releases": [
+        "v2.2.7"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Mark as read and Mark as unread to the menus for tabs, Home rows, project rows and inbox cards, and Rename to inbox cards.",
+          "tag": "v2.2.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Generated session titles no longer include the model's commentary.",
+          "tag": "v2.2.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Read accepts a negative offset to read from the end of a file, such as -50 for the last 50 lines.",
+          "tag": "v2.2.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The model picker no longer has a Usage action.",
+          "tag": "v2.2.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "GitHub Copilot picks up a new API endpoint after a plan change on its next model refresh.",
+          "tag": "v2.2.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Session.generate returns tokens and cost along with text.",
+          "tag": "v2.2.7"
+        },
+        {
+          "kind": "New",
+          "text": "Added GitHub Copilot Auto and a model resolve hook.",
+          "sha": "37729b1df10cd0e3d0163a8ee6deba589503342c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps background compaction from stopping a running Claude Agent session.",
+          "sha": "51ce52546c603f5455489592dfc7845c70712057"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps catalog capabilities when a v1 model override sets only some.",
+          "sha": "782650b0365bdd41e4d3767084e158e529012c99"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stopped interrupting Claude Agent tool calls when instructions or tools change.",
+          "sha": "993a2808879853210a5e8e80eabfc55c4299f30e"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 68,
+      "releases": [
+        "rust-v0.167.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "rust-v0.167.1"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports environment updates in app-server settings APIs.",
+          "sha": "c9bbed2dae6aa1d3a0057001dec64d08e7882a9f"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled model and reasoning effort selection for Cloud conversations.",
+          "sha": "82e6bacb9c6950d3b56cb153847fa80bdd698053"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fit composer footer hints to available terminal space.",
+          "sha": "87b7bdbf2efb9cb6fb15d821ef535061012c0138"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex avoids redundant reads and screen clears when switching side chats.",
+          "sha": "ad3d3521eddcee24cd6ce0d335d597544578c5e1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves agent message deliveries in rollout traces.",
+          "sha": "d4b19eca27895e704f9929a70ad80abdd9588728"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.322"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added fast mode on Vertex in the global, us and eu regions, falling back to standard speed if Vertex refuses it.",
+          "tag": "v2.1.322"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.5.5",
+        "1.5.4"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed links to files in agent responses showing only the file name.",
+          "tag": "1.5.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed agy plugin import copying certain plugin's hooks/hooks.json unchanged.",
+          "tag": "1.5.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed agy plugin import turning Claude Code plugin commands into skills that did not load or were all named SKILL.",
+          "tag": "1.5.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /teamwork writing run state into .agents/teamwork/ in your working directory, where two runs in the same workspace could overwrite each other.",
+          "tag": "1.5.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added Auto mode to agy acp sessions, so editors can switch a session to auto wherever the CLI itself offers Auto mode.",
+          "tag": "1.5.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed agy acp turns hanging when a tool call needed a second permission approval.",
+          "tag": "1.5.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a thought that follows a tool's result line.",
+          "tag": "1.5.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the Sign-in update needed warning.",
+          "tag": "1.5.4"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 58,
+      "releases": [
+        "v1.5.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Anthropic OAuth requests reporting an outdated Claude Code version.",
+          "tag": "v1.5.2"
+        },
+        {
+          "kind": "New",
+          "text": "Remember the right-hand panels per session.",
+          "sha": "ea0321fc7b68a2a6c84218c288a86adebf5929e8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Tutorial waits for the base code to be watched before adding a plugin.",
+          "sha": "f2bd84a519a57cf2f4e0fd99958fed9556d071f8"
+        },
+        {
+          "kind": "New",
+          "text": "Indent whichever bar is under the macOS app's window buttons.",
+          "sha": "b9376128498e5acf1be84bd97cc6c198bbc41aa8"
+        },
+        {
+          "kind": "New",
+          "text": "Project glyphs in the sidebar and /glyph.svg.",
+          "sha": "ea153dd281e74374b993e889b3b318607e11dcb5"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added protected file names.",
+          "sha": "3def8bad0b62dbda02d5b67b00df96fe8d3957bd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed document color inlays multiplying when switching render modes.",
+          "sha": "58e29b637c8670770817245e05e08bd9bd19b408"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed duplicated extension snippets after reload.",
+          "sha": "f8cfc7ed9e57503def9479138894f3139f5400cc"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 342,
+      "releases": [
+        "v2026.11.3",
+        "v2026.9.37"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Terminal sessions — Forwarded /reset soft to the Gateway instead of hard-resetting the session.",
+          "tag": "v2026.11.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Private task results — Kept private subagent completions out of streamed chat replies.",
+          "tag": "v2026.11.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sandboxed image access — Kept required-sandbox image previews inside allowed folders, even in Full Access mode, while preserving explicit administrator image allowances.",
+          "tag": "v2026.11.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Faster, responsive Gateway — Reduced startup module-file loading overhead and avoid stalls when abort-command detection encounters long punctuation runs.",
+          "tag": "v2026.11.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Credential isolation — Kept reused and cached plugin results scoped to their connection credentials, and keep other plugins' transport hooks on the provider's origin.",
+          "tag": "v2026.11.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Search and memory credentials — Kept Firecrawl search and scrape keys with their scoped endpoints and embedding credentials with their destination.",
+          "tag": "v2026.11.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Responsive replies and pages — Long zero-width Telegram table cells and malformed plugin SVG transforms no longer stall the Gateway or browser page.",
+          "tag": "v2026.9.37"
+        },
+        {
+          "kind": "Improved",
+          "text": "Linked accounts survive resets — Sessions keep their person-linked model account through /new, /reset, and idle or daily rollover.",
+          "tag": "v2026.9.37"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Discovery output — Escape terminal control characters in untrusted Gateway discovery fields.",
+          "tag": "v2026.9.37"
+        },
+        {
+          "kind": "Improved",
+          "text": "Windows state access works across path aliases — Equivalent Windows paths preserve the same state ownership instead of falsely reporting offline maintenance.",
+          "tag": "v2026.9.37"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Session accounts — Retained linked model-account selections and their provenance through explicit resets and automatic rollover.",
+          "tag": "v2026.9.37"
+        },
+        {
+          "kind": "Fixed",
+          "text": "State and write outcomes — Recognize committed SQLite writes whose worker result cannot be serialized.",
+          "tag": "v2026.9.37"
+        },
+        {
+          "kind": "New",
+          "text": "Added directly into an editable pending chat.",
+          "sha": "db428c525d65a41ba545d25b631caa647a7fc55b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pause chat redraws while the sidebar covers it.",
+          "sha": "437b1571fd557c68bd3481b4fb6be205e98bd21b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Edit sidebar session names inline on double-click.",
+          "sha": "a575c7c60a799095be8b373243f9c74181a82b38"
+        },
+        {
+          "kind": "New",
+          "text": "Lean agent tool results and hash-prefix write fences.",
+          "sha": "9b7dcdc7a66dc1bbcb0767b8109e798eb826954e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Showed empty repository search feedback after loading.",
+          "sha": "c581fe06177aa8f2e6db5af0d9a1ef0755bfaeed"
+        }
+      ]
+    }
+  ]
+}

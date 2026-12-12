@@ -1,0 +1,158 @@
+{
+  "date": "2026-02-28",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 33,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added copy button to chat markdown code blocks.",
+          "sha": "e8896fe02d713d59c73b5212011507ef30dd9737"
+        },
+        {
+          "kind": "New",
+          "text": "Added gallery navigation to expanded chat image previews.",
+          "sha": "2b154db9385e505080578903b9aaffac92514f7a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Aligned diff panel surfaces with app theme colors.",
+          "sha": "fcbb494af745e43642e7bcc97872419c35599de4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed code highlight cache behavior for streaming markdown.",
+          "sha": "e89b05326911562c8183d223df311ed0bebd3c25"
+        },
+        {
+          "kind": "Improved",
+          "text": "Used shared Shiki highlighting for chat markdown code blocks.",
+          "sha": "2980a853e567d97b9e27a9409ecd98a60c4ae42a"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Shows skill name in skill tool call.",
+          "sha": "2a2082233d9e8bda4674ce596f04b61b3b32522d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated OpenCode Go subscription and usage details.",
+          "sha": "0b8c1f1f7d0a4047f3d62d3b8971f48157f9c366"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Codex keeps large-paste placeholders intact during file completion.",
+          "sha": "61c42396abe1c5c406cc28f37a89e8e9214b9193"
+        },
+        {
+          "kind": "New",
+          "text": "Approval for sub-agent in the terminal interface.",
+          "sha": "2b38b4e03bcb33fb5e04bb0771714dfd9b759d6d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles CLI feedback link correctly.",
+          "sha": "e6032eb0b74c8330752d063ac7f9646c9547f3bb"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds debug clear-memories command to hard-wipe memories state.",
+          "sha": "033ef9cb9db1cd89a947ce44e2af425e60f8cf84"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.63"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added /simplify and /batch bundled slash commands.",
+          "tag": "v2.1.63"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed local slash command output like /cost appearing as user-sent messages instead of system messages in the UI.",
+          "tag": "v2.1.63"
+        },
+        {
+          "kind": "Improved",
+          "text": "Project configs & auto memory now shared across git worktrees of the same repository.",
+          "tag": "v2.1.63"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved /model command to show the currently active model in the slash command menu.",
+          "tag": "v2.1.63"
+        },
+        {
+          "kind": "New",
+          "text": "Added manual URL paste fallback during MCP OAuth authentication.",
+          "tag": "v2.1.63"
+        },
+        {
+          "kind": "New",
+          "text": "Added \"Always copy full response\" option to the /copy picker.",
+          "tag": "v2.1.63"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed horizontal autoscroll for code blocks in Agent Panel.",
+          "sha": "92c99c6bfd9791381c0a11a9dba69d6bc2fe3d75"
+        },
+        {
+          "kind": "New",
+          "text": "Added PR 50413 to.git-blame-ignore-revs.",
+          "sha": "30844b906383b07e01ec81baae118e2be52c5bf5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a bunch of inlay hint bugs.",
+          "sha": "5a40e687e57ace3fe29c1d0917b072de73603552"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 142,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added chat info/member tool.",
+          "sha": "5209c4892331a8955acb35a9b2b27edec10c55e5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Land android onboarding and voice reliability updates.",
+          "sha": "9b39490d6aad68865a24965fa7cba12a1517b50a"
+        },
+        {
+          "kind": "New",
+          "text": "Added regression bug issue template and routing.",
+          "sha": "7ae683194f4645c1440a8bb9b6e67eb40689e3b7"
+        }
+      ]
+    }
+  ]
+}

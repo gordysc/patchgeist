@@ -1,0 +1,75 @@
+{
+  "date": "2026-07-04",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added repo-root favicon.svg so t3 code shows its own icon.",
+          "sha": "6009720844f053e048e18ca1abe4f429559ab9fc"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 29,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Aligned mini with current session contracts.",
+          "sha": "57fb3e5cc585a4d26297db61635703a610abf99f"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Refreshed the catalog of available models.",
+          "sha": "ee24a9ec54a9602d55dc7ac767c270cec806c291"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Claude Sonnet 5 and Fable 5 routing outside US regions.",
+          "sha": "e3b73c6b30cdc09e820823fe44542b89850d4be1"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 294,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Terminal detach/reattach with output replay, terminal.list/text.",
+          "sha": "5938c7809ad274d574aac28a2e4079cbf2e82f92"
+        },
+        {
+          "kind": "Improved",
+          "text": "Flatten chat tool-call rows into scannable list.",
+          "sha": "7608d38597c03a6b3f0975489f52b52cbea4e1c9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept the terminal open preference across disconnects.",
+          "sha": "ad6d55159aad38497b8e276331d528b6552608d6"
+        },
+        {
+          "kind": "New",
+          "text": "Pair mobile devices from the Control UI.",
+          "sha": "129e0a8cf07cb158a09282c02612f96700fc4456"
+        }
+      ]
+    }
+  ]
+}

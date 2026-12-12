@@ -1,0 +1,164 @@
+{
+  "date": "2026-07-17",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 31,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Spamming cmd +, no longer stack opening settings.",
+          "sha": "143b9c9280015f0ff9fa70cd9e4edb18e975c94d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented initial right-click from selecting a context menu item.",
+          "sha": "e057e2e98583c53946c64e401441777664840987"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Inset Windows desktop scrollbars from resize edge.",
+          "sha": "7b8d12618b3d857874a1cc709d11c5df087b6390"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 55,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Derive session surface colors from hues.",
+          "sha": "f76e18201adfd8bc44e53b900b26ed88bbe9f1bf"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 39,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles quoted hook commands on Windows correctly.",
+          "sha": "3ac476bed22a7b7322a710a6ca79a0dbe917d604"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds audio variants to user input protocols.",
+          "sha": "97dbd01a3ddeb47e9162e68066b6e32690d99c5a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves sub-agent liveness in the agent picker.",
+          "sha": "d4982d0a33f3bad8a13146568a1680432c20207a"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds occurrence search for paginated threads.",
+          "sha": "c1862b8db4e782683aa0f80e65f257e120633142"
+        },
+        {
+          "kind": "Improved",
+          "text": "Batch persistent history reads during reverse search.",
+          "sha": "7ed19a97580e65a55feed9074f21decb2d720e9b"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.212"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added claude auto-mode reset to restore the default auto-mode configuration, with a confirmation prompt (pass --yes to skip).",
+          "tag": "v2.1.212"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed shell mode (!) not executing commands containing file paths while the path autocomplete popup was open.",
+          "tag": "v2.1.212"
+        },
+        {
+          "kind": "Improved",
+          "text": "/fork now copies your conversation into a new background session (its own row in claude agents) while you keep working.",
+          "tag": "v2.1.212"
+        },
+        {
+          "kind": "Improved",
+          "text": "MCP tool calls running longer than 2 minutes now move to the background automatically so the session stays usable.",
+          "tag": "v2.1.212"
+        },
+        {
+          "kind": "Improved",
+          "text": "Typing /resume in the agent view now opens a picker of past sessions — including sessions deleted from the list — and resumes your pick as a background session.",
+          "tag": "v2.1.212"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the workflow agent grid staying empty for Remote Control clients that join a session mid-run.",
+          "tag": "v2.1.212"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pi now supports all-argument prompt defaults.",
+          "sha": "64f83c85d9f36c831e96b29477750f92cd5a2230"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds hugging Face llama search.",
+          "sha": "3da591ab74ab9ab407e72ed882600b2c851fae21"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed agent hanging indefinitely when pulling workspace diagnostics.",
+          "sha": "c7148c8190d7740d51f6e380f993ba589aaf0751"
+        },
+        {
+          "kind": "New",
+          "text": "Added preview pane to buffer symbols.",
+          "sha": "1d2a4b3f7f194184dccadfa7a091d16a06482752"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed unbounded memory growth when composing text with Fcitx5 under KWin/Wayland.",
+          "sha": "5079b33d657593ffd8a2d2978534988a8b40867e"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 455,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Doctor probes no longer start every server at once.",
+          "sha": "c6d4559811a9ea1b7e94eac078c8eda18e662c1d"
+        },
+        {
+          "kind": "New",
+          "text": "Quick Chat — global-shortcut floating composer for the main session.",
+          "sha": "1859cdb23138f6ef4896c4812f7cb3efc8e830ac"
+        },
+        {
+          "kind": "New",
+          "text": "Unify sidebar scrolling, move new-thread to brand row, keep Mac titlebar search.",
+          "sha": "9d3389008d1a312cf41b290b81411a024d22922f"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "date": "2026-08-28",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 31,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added back button to project settings.",
+          "sha": "9257bd860a44ce2a324c917ca66a1a81e73607bd"
+        },
+        {
+          "kind": "New",
+          "text": "Toggle thread pin from the keyboard.",
+          "sha": "4c51b4c9b6a85d96a22e0df41d5cfd2d8fc9901d"
+        },
+        {
+          "kind": "New",
+          "text": "Accept PDF, ZIP, and other file uploads up to 50MB.",
+          "sha": "8f49132214a40c85cf46bf5e3d8ea11c04a9610a"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 186,
+      "releases": [
+        "v1.18.25",
+        "v1.18.24"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Azure authentication so Azure CLI sign-in works without requiring Bun.",
+          "tag": "v1.18.25"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Bedrock reasoning responses no longer get cached into unreplayable empty messages.",
+          "tag": "v1.18.24"
+        },
+        {
+          "kind": "Improved",
+          "text": "V1 now reads supported V2 config fields so newer config files keep working in more mixed setups.",
+          "tag": "v1.18.24"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Archived sessions disappear from the Home list immediately.",
+          "tag": "v1.18.24"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stopped flashing when jumping to session start.",
+          "sha": "1ce3c7e580077d1dadc37a46c7421c5837f70616"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Enabled word diffs in unified view.",
+          "sha": "bb390f435c472a41ce7899edf80a3aafbf71cc11"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 44,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Respond to terminal queries from TTY subprocesses.",
+          "sha": "0ae94fdd49b05ee7faa4d984d06a68492cb32b54"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves context baselines across nested agent forks.",
+          "sha": "f9cdc90c2c4d38cd557deb933e592f0032a5ea6e"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports per-tool MCP output limits.",
+          "sha": "f742dabc6f9c575ca43428a84b66fb42a7f3e4b2"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds app-server notification media filtering.",
+          "sha": "03147407e3a078c559f92f9fbad39d13541c3049"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex refreshes runtimes for remote plugin state changes.",
+          "sha": "bb998aeb8e8aca2f707f83ce07f52adbb3cf2eb5"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.251",
+        "v2.1.250"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added PreModelSwitch and PostModelSwitch hook events (block, confirm, or annotate a model switch).",
+          "tag": "v2.1.251"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed plugin commands declared in a marketplace entry being able to point outside the plugin directory.",
+          "tag": "v2.1.251"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved CPU usage during turns in interactive sessions by cutting redundant UI re-renders.",
+          "tag": "v2.1.251"
+        },
+        {
+          "kind": "New",
+          "text": "Added live streaming of a foreground subagent's tool calls and results to Remote Control clients (background subagents, the default, still show status only).",
+          "tag": "v2.1.251"
+        },
+        {
+          "kind": "New",
+          "text": "Added attach, logs, stop, respawn, and rm to claude --help.",
+          "tag": "v2.1.251"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed file tools (Read, Write, Edit) following a symlink swapped inside the working directory after the permission check.",
+          "tag": "v2.1.251"
+        },
+        {
+          "kind": "Improved",
+          "text": "Version 2.1.250 includes bug fixes and reliability improvements.",
+          "tag": "v2.1.250"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 15,
+      "releases": [
+        "v0.84.4"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Terminal capability overrides — Override detected terminal hyperlink, image, and truecolor support.",
+          "tag": "v0.84.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Windows shell aborts crashing Pi when taskkill.exe is unavailable on PATH.",
+          "tag": "v0.84.4"
+        },
+        {
+          "kind": "New",
+          "text": "Extension UI prompt events — Integrations can distinguish active agent work from time spent waiting for ctx.ui prompts.",
+          "tag": "v0.84.4"
+        },
+        {
+          "kind": "New",
+          "text": "Added inherited experimental vision-capable deepseek-v4-flash-vision-exp model support.",
+          "tag": "v0.84.4"
+        },
+        {
+          "kind": "New",
+          "text": "Fullscreen selection copy controls — Disable automatic selection copying in fullscreen mode and use Ctrl+X to copy the active selection.",
+          "tag": "v0.84.4"
+        },
+        {
+          "kind": "New",
+          "text": "Added environment variables and advanced settings for overriding auto-detected terminal hyperlink, image, and truecolor capabilities.",
+          "tag": "v0.84.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi refreshes generated image model catalog.",
+          "sha": "5ce4afbd95ec10104c0e73866a745f602b592392"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 20,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Windows keybinding display in Which Key.",
+          "sha": "c90f1fedc9ecaff4ace6750adb276089da2a9eeb"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved Windows shell discovery.",
+          "sha": "4c6c4750d3f87f0b93c937c9bda7b50639c0d07d"
+        },
+        {
+          "kind": "New",
+          "text": "Added reveal buffer if already open.",
+          "sha": "351899e53107db60ba27dce7b94fa55d47b769c4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed remote URL parsing for partial clones.",
+          "sha": "4b3ef3e45a64f30525324ef8d0d60c1adca2cd7a"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 546,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Bring native chat layout and controls closer to web.",
+          "sha": "95f9d86444eae745c0dfbf5240cd339a3bb497b5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Clarify picker selection and keyboard focus.",
+          "sha": "a010ffeaf64c0b3eaf9329b6ec63aa629318a6ba"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Used full width for settings on mobile.",
+          "sha": "cc27ac41b8b7b04e699416f72008dd296c62e0a7"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed trusted workspace aliases in guarded file tools.",
+          "sha": "d2f13bc2702b2c9468b0e870fa40eac459440532"
+        },
+        {
+          "kind": "New",
+          "text": "Opened new-session plus controls in browser tabs.",
+          "sha": "4b49d9e670be1f24fcdeebe80c1eca3d3288b6b4"
+        }
+      ]
+    }
+  ]
+}

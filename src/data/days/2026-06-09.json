@@ -1,0 +1,313 @@
+{
+  "date": "2026-06-09",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 8,
+      "releases": [
+        "v0.0.27",
+        "v0.0.26"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Rebrand T3 Cloud as T3 Connect.",
+          "tag": "v0.0.27"
+        },
+        {
+          "kind": "New",
+          "text": "Added Claude Fable 5 model.",
+          "tag": "v0.0.26"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented settings layout shifts with scrollbar gutters.",
+          "tag": "v0.0.26"
+        },
+        {
+          "kind": "Improved",
+          "text": "Avoided shell for Windows environment probe.",
+          "tag": "v0.0.26"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Added support for spaces in file mentions.",
+          "tag": "v0.0.26"
+        },
+        {
+          "kind": "New",
+          "text": "Added managed relay tunnels and APN service.",
+          "tag": "v0.0.26"
+        },
+        {
+          "kind": "Improved",
+          "text": "Avoided shell for Node executable spawns.",
+          "tag": "v0.0.26"
+        },
+        {
+          "kind": "New",
+          "text": "Added Grok CLI provider via ACP.",
+          "sha": "38ea6d483ebf0a8c76f7105824f79489871057e5"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 41,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added X-Session-Id header for proxy cache routing affinity.",
+          "sha": "80c0b06980d9b6bd2d32a48708bfee278b50f158"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 35,
+      "releases": [
+        "rust-v0.139.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Code mode can now call standalone web search directly.",
+          "tag": "rust-v0.139.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "MCP startup warnings from subagents now stay in the thread that owns them.",
+          "tag": "rust-v0.139.0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex doctor now includes editor and pager environment details in the local report while redacting raw values in JSON output.",
+          "tag": "rust-v0.139.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Image edits now use the exact referenced image file paths instead of guessing from conversation history, so attached-image edits land on the intended input.",
+          "tag": "rust-v0.139.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now uses plugin service route for remote uninstall.",
+          "sha": "7a7cee1be4e82733f393c95180242d11b50064d5"
+        },
+        {
+          "kind": "New",
+          "text": "Terminal interface Plugin Sharing 1 - add remote plugin identity.",
+          "sha": "fb8f1ea0d55bb0a6202961518440b40db37b3802"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex stops mirroring Codex user input into realtime.",
+          "sha": "cc8325f181401c481f4da8ca16c073867e78d46e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves fsmonitor for worktree Git reads.",
+          "sha": "dffc4bf75dc9eeb0727f668c95bb7bd72315581d"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.170"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Introducing Claude Fable 5: a Mythos-class model that we’ve made safe for general use.",
+          "tag": "v2.1.170"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.0.7"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a configurable timeout for launching MCP servers.",
+          "tag": "1.0.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a bug where the CLI could get stuck in a pending state (showing a transient spinner) after sending a message due to stale status updates.",
+          "tag": "1.0.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Revamped the artifact viewer gutter numbering and line mapping to accurately align terminal viewport lines with actual 1-based source file line numbers.",
+          "tag": "1.0.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Increased the maximum tool calls limit to 512 for Gemini models.",
+          "tag": "1.0.7"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for installing plugins directly from GitHub subpaths (with branch resolution).",
+          "tag": "1.0.7"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 39,
+      "releases": [
+        "v0.79.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Claude Fable 5 is now available on the Anthropic and Amazon Bedrock providers, with adaptive thinking and xhigh effort support.",
+          "tag": "v0.79.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed inherited prompt history navigation to restore the current draft when returning from history browsing.",
+          "tag": "v0.79.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added ctx.isProjectTrusted() for extensions to observe the effective project trust decision.",
+          "tag": "v0.79.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added a global defaultProjectTrust setting to choose whether unresolved project trust asks, always trusts, or never trusts by default.",
+          "tag": "v0.79.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added areExperimentalFeaturesEnabled feature guard to allow users to opt in to early features.",
+          "tag": "v0.79.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /new from ephemeral sessions to keep the new session ephemeral instead of persisting it by default.",
+          "tag": "v0.79.1"
+        },
+        {
+          "kind": "New",
+          "text": "Improved project approval settings.",
+          "sha": "5cb4f597f790400e541ea5299b50e1f2607b88c5"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds prompt template argument defaults.",
+          "sha": "d81ac2092092022903142ffde43bf520ce784fba"
+        },
+        {
+          "kind": "Improved",
+          "text": "/new should not persist if original session was ephemeral.",
+          "sha": "ae7a885da2514667ce760337edbf8a10ca1daa30"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can now access project trust to extensions.",
+          "sha": "db3f9953eecff52a7d70cc8e16cfaa46b80e165d"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 31,
+      "releases": [
+        "v1.5.5"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Claude Fable 5 to Anthropic BYOK.",
+          "tag": "v1.5.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a bug where clicking the button to trust a git repository would do nothing.",
+          "tag": "v1.5.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed title bar clicks being delayed on macOS 27.",
+          "sha": "c8554b46e78985931b0709a3d024462924e39c8d"
+        },
+        {
+          "kind": "New",
+          "text": "Added built-in /compact slash command to the native agent.",
+          "sha": "e5052961af01e6810f961d6b217376edbe02b106"
+        },
+        {
+          "kind": "New",
+          "text": "Added auto compact agent settings.",
+          "sha": "9baefe701e3c342a74e0aaad562e9503a790adee"
+        },
+        {
+          "kind": "New",
+          "text": "Added refinements to compaction UI design.",
+          "sha": "0e9e8d0e68bbb5095668671b5f1c2a90834cfbd2"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 158,
+      "releases": [
+        "v2026.6.5"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Memory — Kept doctor REM harness previews aligned with live REM by dropping short-term recall snippets whose source files disappeared before rendering preview output.",
+          "tag": "v2026.6.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Safer channel output — QQBot strips model reasoning and thinking scaffolding before native delivery, so users see the final answer rather than raw internal markup.",
+          "tag": "v2026.6.5"
+        },
+        {
+          "kind": "New",
+          "text": "Matrix/channels — Added voice-message preflight and thread-aware read/reply behavior.",
+          "tag": "v2026.6.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added the Parallel bundled web-search plugin, registration contracts, onboarding integration, and guarded api.parallel.ai/v1/search support.",
+          "tag": "v2026.6.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Anthropic extended thinking recovers after restarts: prompt-cache expiry and early-signature failures wait for a real message start.",
+          "tag": "v2026.6.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added native approval card actions and click handling so Google Chat approvals use platform-native cards instead of generic message flow.",
+          "tag": "v2026.6.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Drain restored chat queue after session switch.",
+          "sha": "54415d322f439141e0f53ee00676af7527b05651"
+        },
+        {
+          "kind": "New",
+          "text": "Added /bot-group-allways command to toggle mention requirement.",
+          "sha": "d12b7b055189ab84ba359986c824527871c76402"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Enforce native web search tool policy.",
+          "sha": "f0d8048aa3b4bd90c83560c0e1e85a0cc3babc00"
+        }
+      ]
+    }
+  ]
+}

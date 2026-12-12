@@ -1,0 +1,297 @@
+{
+  "date": "2026-11-11",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 161,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Web apps can load their own fonts after the first frame without overriding a bundled Inter font.",
+          "sha": "6cc15e97c071aa24025a003e7109ce1c488cd9fc"
+        },
+        {
+          "kind": "Improved",
+          "text": "Windows show the first frame before the graphics device is ready, then switch to GPU rendering.",
+          "sha": "223a965f53cd6230dd8e1995f08e4e1c724df594"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 366,
+      "releases": [
+        "v0.1.9"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Sent messages while attachments upload.",
+          "tag": "v0.1.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Android PDF preview double-tap zoom and easier link taps.",
+          "tag": "v0.1.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "T3 Connect agent sign-in.",
+          "tag": "v0.1.9"
+        },
+        {
+          "kind": "New",
+          "text": "Approve agent sign-ins with T3 Connect instead of a code.",
+          "tag": "v0.1.9"
+        },
+        {
+          "kind": "New",
+          "text": "Approve agent sign-ins on app.t3.codes with T3 Connect.",
+          "tag": "v0.1.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The composer and search bars move with their iOS columns.",
+          "tag": "v0.1.9"
+        },
+        {
+          "kind": "New",
+          "text": "Screen readers can hear the agent's messages and steps during a turn.",
+          "sha": "40c3682543fdcb9f8b7d4106ed2ab970c25b7dc5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Avoided quadratic file link labels.",
+          "sha": "3d12c90ea826f55ef4d975d1b8bed9d640287d10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Middle-click paste follows gtk-enable-primary-paste on Linux.",
+          "sha": "c8ddb2203eb9bce109ae7b8f68da9b2644d02ec4"
+        },
+        {
+          "kind": "New",
+          "text": "Voice models reuse copies already on disk.",
+          "sha": "79bca436b24a6eabb05d3d1a95348ae40d31e713"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Swipe action labels stay whole at larger Android text sizes.",
+          "sha": "81e9368c4a7a3c4aa9a05d3460736775d89da511"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 68,
+      "releases": [
+        "process-daemon-v0.5.2"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The OpenCode terminal package 0.5.2 is available on npm with protocol version 8.",
+          "tag": "process-daemon-v0.5.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Shows only the branch in the new session row.",
+          "sha": "134136db152c1b5073efb8f2f005438ef336c6d7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Shows the agent switcher by default.",
+          "sha": "2d2d3169b58dba6e1c9117f8ee3c1a7e52ecacac"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Only re-highlight blocks whose session link changed.",
+          "sha": "39457ccfb377ac39e9965f60a54e9cf4a17cbd90"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Send saved keys during local model discovery.",
+          "sha": "f753100ad59bac0932060df6f8b2f132e9338d6e"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 36,
+      "releases": [
+        "rust-v0.167.2"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now sends tool updates incrementally by default on Google Cloud Vertex AI.",
+          "tag": "rust-v0.167.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles thread search snippets for whitespace-containing queries correctly.",
+          "sha": "367c67560251322c2836e5e0b719cea5e2bb74cb"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled incremental tool declarations by default for GCP.",
+          "sha": "b117b2d6fe4434a368412d4fd526c8bc333404dc"
+        },
+        {
+          "kind": "Improved",
+          "text": "Deduplicate file search results from overlapping roots.",
+          "sha": "ec51be0772c9d6fcc3613a73864f465155b6d439"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves model-facing ID allocations in saved history.",
+          "sha": "340a18ed7cd0aea3bc218838d9ac1f0f30efb1ac"
+        },
+        {
+          "kind": "Improved",
+          "text": "Derive history and notes tool schemas from typed requests.",
+          "sha": "32234ddac478f362ef12f3bf3c26d1861ea54b4a"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.5.6"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added the swarm's queen bee to the /swarm board header and a 🐝 beside each live member in the Roster.",
+          "tag": "1.5.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed undo and redo in the prompt, including u in Vim mode, moving the cursor to the end of the input.",
+          "tag": "1.5.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed custom Gemini models served through an enterprise model gateway or an admin model list.",
+          "tag": "1.5.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed agy plugin install ignoring the skill folders that a Claude Code plugin lists in the \"skills\" field of its manifest.",
+          "tag": "1.5.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed agy plugin install and agy plugin import leaving a half-copied plugin that still loaded as enabled when an install failed partway.",
+          "tag": "1.5.6"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 59,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The agent writes and applies plugins; origin removed.",
+          "sha": "2938a02e21c6bf2641eea5a3e788336cf4fdea2a"
+        },
+        {
+          "kind": "New",
+          "text": "Focus the composer of a session opened from the sidebar, list pages or Cmd+K.",
+          "sha": "195413192f9c2755e3fd53c7c3f2bf79f6558b40"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi keeps restored MCP tools when an extension hides only its own tool.",
+          "sha": "3345c2925c59ce7883e308efbfa82925eadc7750"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pi now uses llama serve in the NVIDIA RTX guide.",
+          "sha": "74dcca7d4140403eaa81c3e7124e73b63a0cb106"
+        },
+        {
+          "kind": "New",
+          "text": "Artifact and sent-file cards and the artifact list are links that open in a new tab.",
+          "sha": "933dd3aa8158064b46859b9acf01e7ddcc05957b"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 17,
+      "releases": [
+        "v1.28.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Improved compatibility with the latest Agent Client Protocol.",
+          "tag": "v1.28.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed auto-compaction only running once during a long agent turn.",
+          "tag": "v1.28.1"
+        },
+        {
+          "kind": "New",
+          "text": "Improved window startup time on Linux with NVIDIA GPUs.",
+          "tag": "v1.28.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for dragging files from the Git Panel to the terminal and editor panes.",
+          "tag": "v1.28.1"
+        },
+        {
+          "kind": "New",
+          "text": "Improved responsiveness when navigating code, loading completion details, and comparing files.",
+          "tag": "v1.28.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added a resizable \"Refs\" column to the Git Graph that can be toggled on or off from the column header's context menu.",
+          "tag": "v1.28.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added debug state command.",
+          "sha": "3d42ca7c0959010bf1ef2c3307769cd32cd7945f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed both-deleted conflicts being parsed as both-added.",
+          "sha": "ec6a4a4b5ebf1cdf1c837cd63fec14b812297f8b"
+        },
+        {
+          "kind": "New",
+          "text": "Added setting to show/hide title bar.",
+          "sha": "ba06cc519102da1b1e15d2ae744ce31a6052f292"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reject unknown fields in grep tool input.",
+          "sha": "20f87a421daafc618242acb267e88928da2ef72b"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 299,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Preserved delegated OCE user profiles and permissions.",
+          "sha": "489774034984cd3ef78706125f20f4b25723288b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reject missing chat export timestamps before sorting.",
+          "sha": "9cb2b235e8b77aaed9411073a3956353f885a45e"
+        }
+      ]
+    }
+  ]
+}

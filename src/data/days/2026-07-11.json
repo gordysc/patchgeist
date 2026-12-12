@@ -1,0 +1,133 @@
+{
+  "date": "2026-07-11",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 29,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added plugin route api.",
+          "sha": "ec07ee56f43535dcebae366da3d19d40d847bafc"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Included child session id in background subagent start text.",
+          "sha": "04f9b15178df8f899b0371edc32dbbff5463bbc2"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Improved file blob upload diagnostics.",
+          "sha": "08ba14b03d0b3ce3cfdf8c88c0469b9b1924953d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex stops falling back to older model availability announcements.",
+          "sha": "203d530cc611c642cb0aa687585d6c3575caa925"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.207"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed the terminal freezing and keystrokes lagging while streaming responses containing very long lists, tables, paragraphs, or code blocks.",
+          "tag": "v2.1.207"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed Bedrock, Vertex, and Claude Platform on AWS to default to Claude Opus 4.8.",
+          "tag": "v2.1.207"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed background sessions auto-named by accepting a plan not showing that name on their agent-view row.",
+          "tag": "v2.1.207"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed background sessions that entered a git worktree resuming blank after a cold reopen from the agent list.",
+          "tag": "v2.1.207"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Deep research runs labeling every Fetch-phase agent \"unknown\" — chips now show the source hostname.",
+          "tag": "v2.1.207"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed spurious prompt-injection warnings triggered by benign system-generated conversation updates.",
+          "tag": "v2.1.207"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Cloudflare connections can use the environment’s account ID when only a key is supplied.",
+          "sha": "bdd5c53bcdf57186125968b8e082e84c6a34742b"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added mobile/touch API surface.",
+          "sha": "9c3273201ce6fe6b97a5aa38a7a2cab8098b7a6e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed terminal jitter on resize.",
+          "sha": "df377660607fd0ba824940b2350dac6b7e4912be"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 590,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Chat background-tasks rail detects running work eagerly and shows live tool activity.",
+          "sha": "f929fd98657ceec94882be0901521b8c89d703ab"
+        },
+        {
+          "kind": "Improved",
+          "text": "Drag sidebar group headers to reorder custom groups.",
+          "sha": "62d10f7b84fcb206f3c3f2b1f3e115f31a79bc24"
+        },
+        {
+          "kind": "New",
+          "text": "Redesign /btw side chat into a floating multi-turn panel.",
+          "sha": "724e90c3c82086f39498954410fbca8f07899971"
+        },
+        {
+          "kind": "New",
+          "text": "Cron automation-ideas gallery and Create & run now in quick-create.",
+          "sha": "6852016b51a64f4280ecb07272a30045a9586bf8"
+        },
+        {
+          "kind": "New",
+          "text": "Full-page New session screen with gateway folder browser.",
+          "sha": "ae2c6117d3d35d5c99a7cf1b36deb1a31eb2c8ef"
+        }
+      ]
+    }
+  ]
+}

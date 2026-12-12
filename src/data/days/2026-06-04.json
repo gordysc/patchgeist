@@ -1,0 +1,263 @@
+{
+  "date": "2026-06-04",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 24,
+      "releases": [
+        "v0.0.25"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Claude Opus 4.8 support.",
+          "tag": "v0.0.25"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Maintained reasoning selections for multiple providers.",
+          "tag": "v0.0.25"
+        },
+        {
+          "kind": "Improved",
+          "text": "Extract collection performance refactors from mobile stack.",
+          "tag": "v0.0.25"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Included standard Linux AppImage icons for Niri/Noctalia.",
+          "tag": "v0.0.25"
+        },
+        {
+          "kind": "Improved",
+          "text": "Migrate TypeScript checks to Effect TSGo.",
+          "tag": "v0.0.25"
+        },
+        {
+          "kind": "Improved",
+          "text": "Migrate workspace to Vite+ and pnpm.",
+          "tag": "v0.0.25"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented settings layout shifts with scrollbar gutters.",
+          "sha": "b0fa60a121bd55f88c2432b1e29ec694c3d76863"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 38,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added embedded v2 session runtime and tool foundation.",
+          "sha": "76ee87ead84ab5c5583074a19ea0894c5e8e361a"
+        },
+        {
+          "kind": "New",
+          "text": "Improved experimental session switcher.",
+          "sha": "6d4f3b4ab26094f0a6f8b1678f2aada3e5a36c41"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Attribute task child agent on creation.",
+          "sha": "730ea6d2e3eedc5f3a5b4151cdaabd2d744fd828"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Session review reactivity and VCS query cache.",
+          "sha": "c35267776a5945ec935c4a13e979eac2188e5b36"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 31,
+      "releases": [
+        "rust-v0.137.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "TUI controls now support F13-F24 keybindings, paste in searchable menus, and a compact reasoning-only status/title item.",
+          "tag": "rust-v0.137.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Slash-command filtering and footer shortcut hints now reset or render according to the current UI state.",
+          "tag": "rust-v0.137.0"
+        },
+        {
+          "kind": "New",
+          "text": "Enterprise/admin flows now show monthly credit limits and can apply cloud-managed config bundles.",
+          "tag": "rust-v0.137.0"
+        },
+        {
+          "kind": "New",
+          "text": "Plugin workflows gained machine-readable codex plugin list --json output and cached remote catalog suggestions.",
+          "tag": "rust-v0.137.0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports model-defined reasoning efforts.",
+          "sha": "8ac304c2997529d3b6fe4be4ba032e0f2dac16af"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Apps can now access remote MCP servers in plugin read.",
+          "sha": "769c231aa1d69e2482fda2a51444d7f7a2158e3a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Apps can now access unavailable app templates in plugin detail.",
+          "sha": "b9ff4509029b40a0c10964aa751a1a006ab46359"
+        },
+        {
+          "kind": "Improved",
+          "text": "Apps can now access configured marketplace source in plugin list JSON.",
+          "sha": "cdc1d592df7f066c141025cc8ae80bb3202580b6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bound external agent session detection work.",
+          "sha": "cbf62f64cbfdca160e7303536ec6ea464d371281"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.163"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added /plugin list command to list installed plugins, with --enabled/--disabled filters.",
+          "tag": "v2.1.163"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed terminal misalignment and a multi-second hang when exiting the agent view by pressing Esc.",
+          "tag": "v2.1.163"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skills: added \\$ escape syntax to include a literal $ before a digit in command bodies.",
+          "tag": "v2.1.163"
+        },
+        {
+          "kind": "New",
+          "text": "Added requiredMinimumVersion and requiredMaximumVersion managed settings.",
+          "tag": "v2.1.163"
+        },
+        {
+          "kind": "New",
+          "text": "Added a \"c to copy\" shortcut to /btw that copies the raw markdown answer to the clipboard, preserving formatting when pasted elsewhere.",
+          "tag": "v2.1.163"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a stray \"(no content)\" line left in the transcript after closing panel dialogs like /mcp and /plugins.",
+          "tag": "v2.1.163"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 12,
+      "releases": [
+        "v0.78.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Ant Ling and NVIDIA NIM provider setup, plus MiniMax-M3 support for the direct MiniMax providers.",
+          "tag": "v0.78.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored inherited NVIDIA Qwen 3.5 122B NIM model support.",
+          "tag": "v0.78.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added NVIDIA NIM provider selection, setup documentation, and direct NIM request attribution headers.",
+          "tag": "v0.78.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added containerization documentation and a Gondolin extension example for routing built-in tools into a local micro-VM.",
+          "tag": "v0.78.1"
+        },
+        {
+          "kind": "New",
+          "text": "Extensions can use ctx.mode and ctx.getSystemPromptOptions() to adapt behavior across TUI, RPC, JSON, and print modes and inspect base system prompt inputs.",
+          "tag": "v0.78.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated generated image model list.",
+          "sha": "1d33a8eb7ab9cf3a15c03c0280bea4d2e99785e4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now handles tool expand hint punctuation styling correctly.",
+          "sha": "c45787411e3447a59350a3f97403fd6b9f21c100"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now handles openRouter routing compat for custom providers correctly.",
+          "sha": "b9bfa7ed46ef19f48991473eae202be768623702"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 32,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic when restoring an agent terminal in a remote project.",
+          "sha": "44fb295593d5e1c10b61a64bc0be2fc43e49f5b1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed cursor styles not applying to panel-backed windows.",
+          "sha": "96165ec62647cb5db0a5cf1c57214f2970c6eda4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic on newline below with a cursor on deleted diff hunk.",
+          "sha": "bb33fea1739f58866fd2b572058186a3514d8600"
+        },
+        {
+          "kind": "New",
+          "text": "Added note about extension API changes to the contributing guidelines.",
+          "sha": "50d001fe0a38a1c326711541cca5204b7f19557f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hid Always Allow option for agent skills edits.",
+          "sha": "c29c9ba4dee8c69cafbc777ac90bd503dff84260"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 854,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed iOS canvas presentation.",
+          "sha": "cb4f6af5041ef3d148a4045d85d3459fe58bcc01"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Namespace chat dedupe by system context.",
+          "sha": "3da05d01a7c702cd635da1680a38e8bb7034e6fb"
+        }
+      ]
+    }
+  ]
+}

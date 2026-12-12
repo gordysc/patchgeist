@@ -1,0 +1,110 @@
+{
+  "date": "2026-03-01",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed diff panel padding and top spacing for virtualized files.",
+          "sha": "e3a2dfb9d0ca049890c10a9f27124be2eb1a5985"
+        },
+        {
+          "kind": "Improved",
+          "text": "Avoided popup-open false errors on mobile browsers.",
+          "sha": "7a39ce34fa78d9395cc8dee177ad490d5b91daa0"
+        },
+        {
+          "kind": "New",
+          "text": "Added clickable PR status tooltip in sidebar threads.",
+          "sha": "483702df77c6231f4f0755b23a316c12630bb36a"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added workspace id to session table.",
+          "sha": "3ee1653f40360fc0a221251f7241425cc7c58d28"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Shows human-readable message for HTML error responses.",
+          "sha": "6b7e6bde4d88b97ca99525f1bc40c33e48ba97b4"
+        },
+        {
+          "kind": "New",
+          "text": "Improved task tool display with subagent keybind hints and spinner animations.",
+          "sha": "90270c615d47c3c6b47c3ef0f551e9e57664f2c4"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Account updates now include the plan type.",
+          "sha": "c9cef6ba9eb4bb5d547523da6d2f0e7e8a927e4f"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Windows implementation.",
+          "sha": "6a4dfd46ba57bbb4bdabd45751790ac40af8e792"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed popover spacing for split diff buttons.",
+          "sha": "32bd95107ef87bb9d3a35e2b6441e768d802f1d5"
+        },
+        {
+          "kind": "New",
+          "text": "Added settled data fetching from snowflake.",
+          "sha": "ceb9d83dd73038246192be4bcdfffbecba457206"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 174,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added download-file action for on-demand file attachment access.",
+          "sha": "2c5b898eea9f8c7af5db3e9062185af5a0745d1b"
+        },
+        {
+          "kind": "New",
+          "text": "Added hide-cron toggle to chat session selector.",
+          "sha": "266d3200624f1bcc4b64ecfbdde55bb425cb1591"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Extract attachment text for bot messages with empty text.",
+          "sha": "43ddb4135490503e3732da566f9fd5eacae68d75"
+        },
+        {
+          "kind": "New",
+          "text": "Added websocket warm-up with configurable toggle.",
+          "sha": "d1615eb35f41c3bf57c0f55239cfa526877beab3"
+        },
+        {
+          "kind": "New",
+          "text": "Made openai responses websocket-first with fallback.",
+          "sha": "7ced38b5ef2a41b0b2357d34be2de1234d78ecc8"
+        }
+      ]
+    }
+  ]
+}

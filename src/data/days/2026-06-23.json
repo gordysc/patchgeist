@@ -1,0 +1,214 @@
+{
+  "date": "2026-06-23",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Made Cursor CLI setup errors easier to understand.",
+          "sha": "3083d712eefb8009f7366ba53040eb2d477bfa33"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 57,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added server-keyed session routes.",
+          "sha": "0c4f508c507dc34e335f9ce8ff2f12f5fe50c5df"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Made move session command bindable.",
+          "sha": "3cdd431794f540a87864361f5f8656b38d050834"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved mobile home layout.",
+          "sha": "597f47b4864acf83bf4d50314a4847b65878318c"
+        },
+        {
+          "kind": "New",
+          "text": "Added mobile bottom navigation.",
+          "sha": "b0063709e6107be835569c103024cec3d8ce6dcf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Uses correct server sdk for titlebar session lookup.",
+          "sha": "2ba18b84a5853ff42a51848b81af2fe65f025e32"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 67,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Scope context remaining to body window.",
+          "sha": "77e7ce13741048772f77c761eed84a81f4403823"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rename rollout budget error to session budget error.",
+          "sha": "1ec3def0b5473fe99ee70e13f841cfb2d91a09f2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex makes selected plugin roots URI-native.",
+          "sha": "2e69966cd8fbb3f0265152af778dd5512c66d151"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.187"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added sandbox.credentials setting to block sandboxed commands from reading credential files and secret environment variables.",
+          "tag": "v2.1.187"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed --resume failing with \"No conversation found\" when the original -p run produced no model turns.",
+          "tag": "v2.1.187"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved /plugin to surface plugins you haven't used recently so you can clean them up.",
+          "tag": "v2.1.187"
+        },
+        {
+          "kind": "New",
+          "text": "Added mouse click support to select menus (permission prompts, /model, /config, etc.) in fullscreen mode.",
+          "tag": "v2.1.187"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Cmd+click not opening URLs in fullscreen mode in Ghostty on macOS.",
+          "tag": "v2.1.187"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed remote MCP tool calls that hang with no response for 5 minutes.",
+          "tag": "v2.1.187"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 39,
+      "releases": [
+        "v0.80.2",
+        "v0.80.1",
+        "v0.80.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Restored inherited runtime detectCompat fallback in openai-completions for models without explicit compat metadata.",
+          "tag": "v0.80.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Renamed the inherited agent-core public harness shell execution options type from ExecutionEnvExecOptions to ShellExecOptions.",
+          "tag": "v0.80.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored inherited temporary legacy per-API stream aliases such as streamSimpleOpenAICompletions on the pi-ai compat entrypoint.",
+          "tag": "v0.80.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed inherited Fireworks Anthropic-compatible requests to apply session-affinity and unsupported tool-field defaults for custom Fireworks models.",
+          "tag": "v0.80.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed inherited Together MiniMax M2.7 metadata to avoid unsupported Together reasoning toggles.",
+          "tag": "v0.80.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added Ctrl+J as a default newline keybinding alongside Shift+Enter.",
+          "tag": "v0.80.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed session names to normalize newline characters before storing or displaying labels.",
+          "tag": "v0.80.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Renamed the displayed zai provider label to ZAI Coding Plan (Global) for clarity.",
+          "tag": "v0.80.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the session selector to order threaded session trees by the latest activity anywhere in each subtree.",
+          "tag": "v0.80.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed extension-related crash and startup-failure reporting to suggest restarting with pi -ne.",
+          "tag": "v0.80.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now requires a final event from the OpenAI Responses API.",
+          "sha": "cd95c2749f491ecbf59ccd80975ae1206f704805"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed terminal init commands race condition with PTY startup.",
+          "sha": "a2fee92e30ebd71ed7ac4da8b7b354e252813193"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed opening the profile configuration modal from picker.",
+          "sha": "0d3badc8575aa46685b4423af2bb5fa009bda1a2"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed sandboxed Git writes from worktrees.",
+          "sha": "eea5f57dc5a4638fc54eaa6e29b73662d64c0d94"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 270,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added settings detail panels.",
+          "sha": "ea56b135c830a57c1d56fb53ebbabb800603b59a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Dropped redundant per-access session-key case scan.",
+          "sha": "a86ca4f4ba97573584972511e69f7c8e47e6f988"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reject polluted Tool Search proof lanes.",
+          "sha": "02556f9caf068ecfe8cb18c494a0875c29ee93f2"
+        }
+      ]
+    }
+  ]
+}

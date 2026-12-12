@@ -1,0 +1,142 @@
+{
+  "date": "2026-07-25",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A lightning bolt now identifies fast mode.",
+          "sha": "5719e8ac4020dda0e375ef61d044b61f55a0df8a"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Search now includes nested namespaces.",
+          "sha": "1e35d33ecba56d218620d887518ad1d0a0d1a6f1"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Skipped plugin MCP filtering when no allowlists are configured.",
+          "sha": "4c43465133428898aa84f0bfc02c306ed65fb66a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Harden network approval cancellation and concurrency.",
+          "sha": "63fe5a6b71d45dfff24a6a1e5da0699e054f145d"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.220"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Version 2.1.220 includes bug fixes and reliability improvements.",
+          "tag": "v2.1.220"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 18,
+      "releases": [
+        "v0.82.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Faster, more resilient model catalogs.",
+          "tag": "v0.82.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed unavailable scoped models being hidden from /models.",
+          "tag": "v0.82.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed pi.dev model catalog refreshes to revalidate with If-None-Match, so unchanged provider catalogs answer with an empty 304 instead of a full download.",
+          "tag": "v0.82.1"
+        },
+        {
+          "kind": "New",
+          "text": "Exposed the outputPad setting to custom message renderers.",
+          "tag": "v0.82.1"
+        },
+        {
+          "kind": "New",
+          "text": "Revalidate remote model catalogs with ETag.",
+          "sha": "b1c444d956b70e5c437d3d2782b01d157fa05ba3"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can now access output padding to custom renderers.",
+          "sha": "518855dd502220d0c6480fb8863e2e7f8799893f"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed selection mentions from \"Add to Agent Thread\" not opening files.",
+          "sha": "401a0c7e3dee885c20e61858a0eefe760e4ec7b3"
+        },
+        {
+          "kind": "New",
+          "text": "Added sextant glyph support to terminal rendering.",
+          "sha": "c2a610f7eb0aae50e2a0dd88972e7b6c9824bd7d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed multiworkspace location out of sync bugs.",
+          "sha": "dbdea5834972e9eeaa2d6cf5948485b9ae122a67"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 304,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Multi-select archiving no longer stalls a second per row.",
+          "sha": "fde3cdf27b3a5f92f6a8f80c74dabfba56375a16"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored canonical native session ordering and search.",
+          "sha": "9defe24ec2fdcedb3be2e88825328c89c24d9999"
+        },
+        {
+          "kind": "New",
+          "text": "Extract action — answer page questions via a bounded sub-model call.",
+          "sha": "4cdd9b8d8563cecabb123279c71adf45e8c39330"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Aligned pin-editor menu checkmarks into a leading check column.",
+          "sha": "a9f1ed885bbfea3f63d2682bedbb1d6ce2a82af4"
+        }
+      ]
+    }
+  ]
+}

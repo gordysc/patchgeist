@@ -1,0 +1,291 @@
+{
+  "date": "2026-04-16",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Prevented user-input activities from leaking into pending approvals projection.",
+          "sha": "d22c6f52800673d954840bd447109aeb707c6e8e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Dropped stale text generation options when resetting text-gen model selection.",
+          "sha": "7a08fcf2e832da5969aeb373c46d5249b4e820b7"
+        },
+        {
+          "kind": "New",
+          "text": "Added Claude Opus 4.7 to built-in models.",
+          "sha": "3e07f5a6a412be551e1d74fe4600a31e5ef557c4"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 153,
+      "releases": [
+        "v1.4.7"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Github Copilot overbilling issue.",
+          "tag": "v1.4.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Workspaces now receive your auth context, so provider sign-in carries across workspace sessions.",
+          "tag": "v1.4.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Session restore can now replay a session into another workspace in batches.",
+          "tag": "v1.4.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "TUI plugins now load against the correct project when multiple directories are open.",
+          "tag": "v1.4.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pasting files or large text no longer inserts content twice.",
+          "tag": "v1.4.7"
+        },
+        {
+          "kind": "New",
+          "text": "Added fence to make all methods strongly consistent when syncing.",
+          "sha": "074ef032eef2cb6a9a9b8dde5626ad5c0080d808"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resolved circular sibling imports causing runtime ReferenceError.",
+          "sha": "0e2038239699b430595980be2939c08c5e4cde93"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed detection of local installation channel.",
+          "sha": "26af77cd1e0b34de2bc171a665c2cc7819c15110"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for claude opus 4.7 xhigh adaptive reasoning effort.",
+          "sha": "378c05f202b0fda6561451a93639712a11400972"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 52,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Updated realtime V2 VAD silence delay and 1.5 prompt.",
+          "sha": "6a1ddfc366d90efc571292acad1c3c67b5504e42"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds server-level approval defaults for custom MCP servers.",
+          "sha": "71174574adb09a90ebd83e2acfe284a39aaca2cf"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.112",
+        "v2.1.111"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed \"claude-opus-4-7 is temporarily unavailable\" for auto mode.",
+          "tag": "v2.1.112"
+        },
+        {
+          "kind": "New",
+          "text": "Added xhigh effort level for Opus 4.7, sitting between high and max.",
+          "tag": "v2.1.111"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Auto mode no longer requires --enable-auto-mode.",
+          "tag": "v2.1.111"
+        },
+        {
+          "kind": "Improved",
+          "text": "Claude Opus 4.7 xhigh is now available!",
+          "tag": "v2.1.111"
+        },
+        {
+          "kind": "New",
+          "text": "Added \"Auto (match terminal)\" theme option that matches your terminal's dark/light mode — select it from /theme.",
+          "tag": "v2.1.111"
+        },
+        {
+          "kind": "Improved",
+          "text": "Auto mode is now available for Max subscribers when using Opus 4.7.",
+          "tag": "v2.1.111"
+        },
+        {
+          "kind": "New",
+          "text": "Added /ultrareview for running comprehensive code review in the cloud using parallel multi-agent analysis and critique.",
+          "tag": "v2.1.111"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 56,
+      "releases": [
+        "v0.67.6",
+        "v0.67.5",
+        "v0.67.4"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added OSC 8 hyperlink rendering for markdown links when the terminal advertises support.",
+          "tag": "v0.67.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed --verbose startup output to begin with expanded startup help and loaded resource listings after the compact startup header change.",
+          "tag": "v0.67.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Tightened hyperlink capability detection to default hyperlinks: false for unknown terminals and force it off under tmux/screen (including nested sessions).",
+          "tag": "v0.67.6"
+        },
+        {
+          "kind": "New",
+          "text": "Markdown links in assistant output now render as OSC 8 hyperlinks on terminals that advertise support.",
+          "tag": "v0.67.6"
+        },
+        {
+          "kind": "New",
+          "text": "Added argument-hint frontmatter field for prompt templates, displayed before the description in the autocomplete dropdown.",
+          "tag": "v0.67.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Zellij Shift+Enter regressions by reverting the Zellij-specific Kitty keyboard query bypass and restoring the previous keyboard negotiation behavior.",
+          "tag": "v0.67.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added claude-opus-4-7 model for Anthropic.",
+          "tag": "v0.67.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed kimi-coding default model selection to use kimi-for-coding instead of kimi-k2-thinking.",
+          "tag": "v0.67.4"
+        },
+        {
+          "kind": "New",
+          "text": "Exported loadProjectContextFiles() as a standalone utility so extensions can discover project context files without instantiating a full DefaultResourceLoader.",
+          "tag": "v0.67.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed ctrl+z on native Windows to avoid crashing interactive mode, disable the default suspend binding there, and show a status message when suspend is invoked manually.",
+          "tag": "v0.67.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed shutdown handling to kill tracked detached bash tool child processes on exit signals.",
+          "tag": "v0.67.4"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now supports argument-hint frontmatter in prompt templates.",
+          "sha": "aa25726ebf2c104f80537a0327a5ba11de1665b3"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now uses OSC 8 hyperlinks in Markdown when terminal supports them.",
+          "sha": "e8743e870b9456f13e5873c8b308c2999b9059ee"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 60,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed session equality check for reloading retained threads.",
+          "sha": "3bb0b494d827e7322afd3c01d32b2cc448d44863"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed forward word movement over inline folds in agent panel.",
+          "sha": "49d3570a99b1a5fc5c563ca671abbb2a4fd9caa7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed find or create repository to support remote.",
+          "sha": "302e591e3d946ef84df1e3a6f41af1a0216288bc"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 126,
+      "releases": [
+        "v2026.4.15"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Agents/tool-loop — Enabled the unknown-tool stream guard by default.",
+          "tag": "v2026.4.15"
+        },
+        {
+          "kind": "New",
+          "text": "Added Gemini text-to-speech support to the bundled google plugin.",
+          "tag": "v2026.4.15"
+        },
+        {
+          "kind": "Improved",
+          "text": "Defaulted Anthropic selections, opus aliases, Claude CLI defaults, and bundled image understanding to Claude Opus 4.7.",
+          "tag": "v2026.4.15"
+        },
+        {
+          "kind": "New",
+          "text": "Added experimental agents.defaults.experimental.localModelLean: true to drop heavyweight default tools like browser, cron, and message.",
+          "tag": "v2026.4.15"
+        },
+        {
+          "kind": "New",
+          "text": "Added cloud storage support to memory-lancedb so durable memory indexes can run on remote object storage instead of local disk only.",
+          "tag": "v2026.4.15"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Gateway/startup — Fixed spurious SIGUSR1 restart loop on Linux/systemd when plugin auto-enable is the only startup config write.",
+          "tag": "v2026.4.15"
+        },
+        {
+          "kind": "Improved",
+          "text": "Strip inbound metadata envelopes from user messages in session corpus.",
+          "sha": "82e349a48ad9b672c18d0eec5057d51c8ceafbd8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept inbound chat ids out of system prefix.",
+          "sha": "eb1080369165408eb4cf5b4eedbed2ffc07994fa"
+        },
+        {
+          "kind": "Improved",
+          "text": "Dedupe skills prefix-match + drop dead fallback on log.",
+          "sha": "d7f489f85ed65c8af3c929bd1b6613a6e965f561"
+        }
+      ]
+    }
+  ]
+}

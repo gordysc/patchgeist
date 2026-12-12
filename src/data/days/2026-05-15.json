@@ -1,0 +1,250 @@
+{
+  "date": "2026-05-15",
+  "entries": [
+    {
+      "project": "t3code",
+      "releases": [
+        "v0.0.24"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Used longer and shared auth probe timeout for provider status check.",
+          "tag": "v0.0.24"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed outline styling from git success toast action.",
+          "tag": "v0.0.24"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stabilize project grouping settings selector.",
+          "tag": "v0.0.24"
+        },
+        {
+          "kind": "Improved",
+          "text": "Used Effect child process for editor launches.",
+          "tag": "v0.0.24"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 62,
+      "releases": [
+        "v1.15.0",
+        "v1.14.51"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added an Effect-based core event system for more complete event delivery across sessions and integrations.",
+          "tag": "v1.15.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Ignored project instruction lookup errors so sessions keep loading when project instruction discovery fails.",
+          "tag": "v1.15.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Auto-hide the menu bar on Linux and Windows.",
+          "tag": "v1.15.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added experimental background subagents so tasks can keep running while you continue working.",
+          "tag": "v1.14.51"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed sessions getting stuck with interrupted assistant messages after cancellation.",
+          "tag": "v1.14.51"
+        },
+        {
+          "kind": "New",
+          "text": "Added the required billing origin header for NVIDIA endpoints.",
+          "tag": "v1.14.51"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed repeated auto-compaction in sessions after compaction reordered messages.",
+          "tag": "v1.14.51"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored automatic image resizing for oversized image attachments.",
+          "tag": "v1.14.51"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Only run session.updated archive logic if archive state changes.",
+          "sha": "f179dcbf02fc48c7521c0e4da44ca752da2c7b30"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resolved symlinked.git path before subscribing.",
+          "sha": "1ac3f09468354f7363e2567738c2e9eb7dcf8dd9"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled pinned session switching.",
+          "sha": "f33b4455a189bf0f60c8bae329ddf12892895a73"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 36,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Codex now uses permission profile for review sandbox.",
+          "sha": "68ccfdc9056f7305b96a9c33a953bc9177c47a08"
+        },
+        {
+          "kind": "New",
+          "text": "Updated remote control APIs for better UX.",
+          "sha": "6a331a66eb1d526f9b647b07fadf0c2e2833a3d2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pass active permission profiles through app commands.",
+          "sha": "bbb5c2811dc6a38a6da6c6992bc57034da516d2c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves image detail in app-server inputs.",
+          "sha": "8543e39885956b5d38b416acd1868b5f643cc0ed"
+        },
+        {
+          "kind": "Improved",
+          "text": "Ignore configured hooks in git helpers.",
+          "sha": "9facdccb374660effd99e26f6edbe1ca42bc656f"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.143"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added projected context cost (per-turn and per-invocation token estimates) to the /plugin marketplace browse pane.",
+          "tag": "v2.1.143"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed right-click paste in claude agents on Windows Terminal and WSL.",
+          "tag": "v2.1.143"
+        },
+        {
+          "kind": "Improved",
+          "text": "Shift+Tab in attached agent sessions now includes auto mode in the cycle.",
+          "tag": "v2.1.143"
+        },
+        {
+          "kind": "Improved",
+          "text": "Background sessions now preserve the model and effort level you set after waking from idle.",
+          "tag": "v2.1.143"
+        },
+        {
+          "kind": "New",
+          "text": "Added worktree.bgIsolation: \"none\" setting to let background sessions edit the working copy directly without EnterWorktree, for repos where worktrees are impractical.",
+          "tag": "v2.1.143"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed deleting a session from agent view not removing its transcript file.",
+          "tag": "v2.1.143"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "OpenAI completions now report an error when the response lacks a finish reason.",
+          "sha": "98ffad0437c8b4bcbd56244be129899b4cc4e283"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 34,
+      "releases": [
+        "v1.2.6",
+        "v1.2.5",
+        "v1.2.4"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added support for specifying effort level when using OpenAI models via ChatGPT subscription.",
+          "tag": "v1.2.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Always pass null when body is non-existent in Vue language server request.",
+          "tag": "v1.2.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed pressing \"New Thread\" (or Cmd-N) doing nothing when the Agent Panel's Settings view was open.",
+          "tag": "v1.2.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for gpt-5.4-nano/mini models for the OpenAI provider.",
+          "tag": "v1.2.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed an issue where file system events or language server events that resulted in Zed unwatching many paths would cause high CPU usage.",
+          "tag": "v1.2.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed deprecated OpenAI models.",
+          "tag": "v1.2.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed slash characters being intercepted as commands.",
+          "sha": "23584b825cccb032108798cdca9f9d4e09420507"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed activity indicator menu opening when actions are running.",
+          "sha": "2a74fb78d6a88459cbf1edc4501098f16c59c722"
+        },
+        {
+          "kind": "Improved",
+          "text": "Allowed toggling profile selector during generation.",
+          "sha": "02a3503a8eed4b81725c255b4797f8ac5357033a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed stacked borrows violation in scheduler.",
+          "sha": "3865e72e3e52352d03357978dafcf2b6b18ddb7f"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 342,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Scope user MCP servers by agent.",
+          "sha": "472523360d88522006da27634ba3f85022bb7f29"
+        }
+      ]
+    }
+  ]
+}

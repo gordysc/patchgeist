@@ -1,0 +1,294 @@
+{
+  "date": "2026-07-29",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 16,
+      "releases": [
+        "v0.0.31",
+        "v0.0.30"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Connect sign-in settings label.",
+          "tag": "v0.0.31"
+        },
+        {
+          "kind": "Improved",
+          "text": "Simplified files panel header.",
+          "tag": "v0.0.31"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated model version from claude-opus-4-8 to claude-opus-5.",
+          "tag": "v0.0.31"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed editable file focus and live syntax highlighting.",
+          "tag": "v0.0.31"
+        },
+        {
+          "kind": "Improved",
+          "text": "Preserved the thread shell while detail loads.",
+          "tag": "v0.0.31"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reduce idle work and disk churn with native resource diagnostics.",
+          "tag": "v0.0.31"
+        },
+        {
+          "kind": "New",
+          "text": "Defaulted sidebar v2 on for nightly and dev builds.",
+          "tag": "v0.0.30"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Threads load snapped to bottom on iOS.",
+          "tag": "v0.0.30"
+        },
+        {
+          "kind": "Improved",
+          "text": "Link inline code file paths in chat markdown.",
+          "tag": "v0.0.30"
+        },
+        {
+          "kind": "New",
+          "text": "Added OTA update checks to mobile settings.",
+          "tag": "v0.0.30"
+        },
+        {
+          "kind": "New",
+          "text": "Added maria's sidebar header artwork toggle.",
+          "tag": "v0.0.30"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented diff panel scroll jumping.",
+          "tag": "v0.0.30"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed focus and live syntax highlighting in editable files.",
+          "sha": "fc28abf24b034502402cba1fedf5fa38658ee2e8"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 64,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Removed invalid model toasts.",
+          "sha": "5438dfb751c3c5c1d7ff66ef9c1c33e149056275"
+        },
+        {
+          "kind": "New",
+          "text": "Added session tab playground.",
+          "sha": "5504245f7b3a7dbdf6528721d0dbd8e7397f0961"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Adds support for cd before session creation.",
+          "sha": "4f871906bc7084716c950b59f71f69a8125d3848"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 45,
+      "releases": [
+        "rust-v0.146.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Name new sessions with /new or /clear, pin important threads, and switch between side conversations without closing them.",
+          "tag": "rust-v0.146.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved terminal responsiveness and rendering.",
+          "tag": "rust-v0.146.0"
+        },
+        {
+          "kind": "New",
+          "text": "Fork threads with paginated history, including temporary forks that do not appear in thread listings.",
+          "tag": "rust-v0.146.0"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled standalone web search for compatible custom model providers.",
+          "tag": "rust-v0.146.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses step environments for MCP file uploads.",
+          "sha": "250de82bfb51a210325e88bfe1f7c30b0fa514f0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex resolves MCP file uploads with environment-native paths.",
+          "sha": "7579a2b41353470efaef93c08b4a21068a366b7f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Loaded cloud-managed servers in MCP CLI commands.",
+          "sha": "78a61de904699beffcb033fe2b59a10c11f31caa"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves hyperlink cell widths during terminal diffing.",
+          "sha": "cef3910ea4d09617e50a94e40bf25a6cb2e4e765"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex marks the primary environment in model context.",
+          "sha": "0a6616f4cf30d94e3198b90e980f141d10e19f80"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 36,
+      "releases": [
+        "v0.83.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Bundled TypeBox moved to version 1, removing deprecated APIs used by some extensions.",
+          "tag": "v0.83.0"
+        },
+        {
+          "kind": "New",
+          "text": "Credential export for external clients.",
+          "tag": "v0.83.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed context files loading twice when a linked Git worktree is nested under its main repository.",
+          "tag": "v0.83.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added the inherited \"pending\" stop reason for partial streaming messages.",
+          "tag": "v0.83.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added inherited per-request fetch injection for supported text and image provider transports.",
+          "tag": "v0.83.0"
+        },
+        {
+          "kind": "New",
+          "text": "Exposed the session's resolved model scope as ctx.scopedModels to extensions.",
+          "tag": "v0.83.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed llama.cpp streamed responses reporting zero token usage and leaving session context accounting empty.",
+          "tag": "v0.83.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added a way to compare Pi evaluation results.",
+          "sha": "32f3a972827a659559146888ced7934efc92e47d"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 23,
+      "releases": [
+        "v1.13.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Deprecated Mistral models were removed.",
+          "tag": "v1.13.1"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The macOS Command Alt F shortcut now opens Text Finder.",
+          "tag": "v1.13.1"
+        },
+        {
+          "kind": "New",
+          "text": "Improved performance in agent threads with many file changes.",
+          "tag": "v1.13.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed bottom dock clipping when resizing windows.",
+          "tag": "v1.13.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved solo diffs to show the full file by default while retaining Git change indicators in the scrollbar.",
+          "tag": "v1.13.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved branch picker filtering, grouping, branch creation suggestions, and remote-provider icons.",
+          "tag": "v1.13.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added a delete-cell action to the notebook editor.",
+          "sha": "b535bec7bf42bff5692f90022dc6c1049fdc1e91"
+        },
+        {
+          "kind": "New",
+          "text": "Added macOS file drag-out from project panel.",
+          "sha": "f52fd9ac44b298c089491d9920daa22964c32cc8"
+        },
+        {
+          "kind": "New",
+          "text": "Added an abstraction for scheduling foreground work for idle periods, and implement it for the web.",
+          "sha": "82aef44308540b576e4e51fb379efa71614e5c91"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed scrollbar animation timing on web.",
+          "sha": "97961c2a5f1ecb74f0cfdc6dbf87f5229138fe5c"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 652,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added composer capability menu.",
+          "sha": "f27899181ed06088281b1d129ace05dc443f0799"
+        },
+        {
+          "kind": "New",
+          "text": "Media renditions, Now Playing, video upload.",
+          "sha": "0021e51f22fca10c60e36eeba6757f14de9f70c9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stream large CLI session JSONL scans.",
+          "sha": "d4436e9a1709b5598556c0882cd88519e9988ea0"
+        },
+        {
+          "kind": "New",
+          "text": "Hand off gateway-owned settings panes to the dashboard.",
+          "sha": "777cfed85aa4ae152758d7cd63415523cb5f2888"
+        },
+        {
+          "kind": "New",
+          "text": "Accept Buzz rich and diff messages.",
+          "sha": "9716ae37bd17a77f68321bf28a54f1193f2fa346"
+        }
+      ]
+    }
+  ]
+}

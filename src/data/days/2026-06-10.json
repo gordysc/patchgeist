@@ -1,0 +1,278 @@
+{
+  "date": "2026-06-10",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Extract changed files card with compact aligned diff stats.",
+          "sha": "0b40ea62e12ea061bbc8e954cf8dee288e9faf56"
+        },
+        {
+          "kind": "Improved",
+          "text": "Polish web context menu fallback and sidebar icon actions.",
+          "sha": "3efabdcd3a7a6f0ed56443197a65a3a474cddb6c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Polish branch picker trigger, scroll fade, and list layout.",
+          "sha": "c5f7cd40ba00c015373fdb95818916642917e000"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 47,
+      "releases": [
+        "v1.17.3",
+        "v1.17.2",
+        "v1.17.1",
+        "v1.17.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed a desktop crash introduced in version 1.17.2.",
+          "tag": "v1.17.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restore Linux launcher and icon identity so pinned apps keep opening correctly.",
+          "tag": "v1.17.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Let subagents use their own configured permissions again.",
+          "tag": "v1.17.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Recovered from expired remote config auth by prompting you to log in again instead of failing to load config.",
+          "tag": "v1.17.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Deprecated reference config entries continue to load under the newer references config key.",
+          "tag": "v1.17.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "The new desktop session flow now has a dedicated /new-session route with draft tabs that keep your prompt and project selection together until you start the session.",
+          "tag": "v1.17.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Anthropic fallback responses are handled correctly again.",
+          "tag": "v1.17.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added X-Session-Id headers for proxy setups that need sticky routing.",
+          "tag": "v1.17.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Faster file search across large projects with the new fff-backed search tools.",
+          "tag": "v1.17.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added Cohere North model support.",
+          "tag": "v1.17.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Auth logout now supports search when choosing an account.",
+          "tag": "v1.17.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added reasoning as an interleaved field option for vLLM providers.",
+          "tag": "v1.17.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored macOS auto-updates.",
+          "sha": "e0449c0b9647c60810ccfa72a6367051a37ac359"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preferred shorter paths for tied search scores.",
+          "sha": "4597c687fa8c3928530cdb609f40d549b5874f7e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Disabled fff by default on windows.",
+          "sha": "e4300e9b7433e068c3d57ac41fcb39bc5de3d32e"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 39,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles compressed rollout search path matching correctly.",
+          "sha": "d3abd8774ed2caa13db253ee232791e5a2d2d8c5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Store compact window id in rollout.",
+          "sha": "30ddb3325e380d8e32d39324bd9acf931e5217bb"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds external agent import picker UX.",
+          "sha": "e3528434cdfb9b822057095c7edbf4c99363f709"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds app-server background terminal process APIs.",
+          "sha": "a1a8807e9d67fad4b95f2730a9669eca5a9d27d0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds per-session realtime model and version overrides.",
+          "sha": "4a3eac214494a5cefebe53308dc48ebabf03201c"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.172"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a search bar when browsing a marketplace's plugins in /plugin.",
+          "tag": "v2.1.172"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed sessions using 1M context without usage credits getting permanently stuck — the session now automatically compacts back under the standard context limit.",
+          "tag": "v2.1.172"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sub-agents can now spawn their own sub-agents (up to 5 levels deep).",
+          "tag": "v2.1.172"
+        },
+        {
+          "kind": "Improved",
+          "text": "Disabled mouse tracking on Windows consoles that don't fully support it.",
+          "tag": "v2.1.172"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the /model picker on Bedrock offering models the provider doesn't serve.",
+          "tag": "v2.1.172"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a repeating \"an image in the conversation could not be processed and was removed\" error when the conversation contained multiple images.",
+          "tag": "v2.1.172"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 26,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "ImagesModels collections mirroring the chat-side design.",
+          "sha": "827fe1e2c48bcb6534807ce0eba5241fd5438fcb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Wrap CJK text at character boundaries in editor.",
+          "sha": "eb01f59dc9ce7bb773d872c7d01ec8d11a77d1b8"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 27,
+      "releases": [
+        "v1.6.3"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Agent: Added a way to share skills via links.",
+          "tag": "v1.6.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed dropped frames caused by agents or users creating new terminals.",
+          "tag": "v1.6.3"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added support for symlinked global skill directories.",
+          "tag": "v1.6.3"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added a manual way to trigger the Rules to Skills migration.",
+          "tag": "v1.6.3"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Improved project skills support in remote workspaces.",
+          "tag": "v1.6.3"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added Claude Opus 4.8 BYOK support.",
+          "tag": "v1.6.3"
+        },
+        {
+          "kind": "New",
+          "text": "Added supports disabling thinking to Cloud model listings.",
+          "sha": "20a3f7705f18a9913571d4fcdee687b76abdb213"
+        },
+        {
+          "kind": "New",
+          "text": "Added button to remove open worktrees from the window in the worktree picker.",
+          "sha": "11115a967f40131a2ff6655ab8f0916722648346"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed not being able to scroll sidebar when the mouse is hovering a header.",
+          "sha": "9053e7dd1cd9da8a3a170cbfe8680bd0f137f5ad"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed race where compaction would be marked as cancelled.",
+          "sha": "5c90b0664fe112bc7c788eeabda2c4240b722f94"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 150,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added readable ISO time fields to cron runs JSON output.",
+          "sha": "84241461fdf1a1151c41a07ffd9b9581577584e4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sanitize compaction messages once for token estimation.",
+          "sha": "003b3ca6b2c6fdd256483e2c8efbf9d7264b55c9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Derive channel from direct-chat session keys in send-policy.",
+          "sha": "a4a4c766170a125adedf94f51453dc747685a4d2"
+        }
+      ]
+    }
+  ]
+}

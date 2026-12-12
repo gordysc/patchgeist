@@ -1,0 +1,192 @@
+{
+  "date": "2026-04-02",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added copy-to-clipboard action for proposed plan card.",
+          "sha": "60f7ae86bbeaa95ebdfeb0fd83edc564119258df"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed scroll to bottom button flickering near bottom of the chat.",
+          "sha": "085340588ac87d14e8cad7c5a8bd620e0c8826da"
+        },
+        {
+          "kind": "Improved",
+          "text": "Clicking logo now navigates to threads.",
+          "sha": "ae3ea3980dcf12691691dfc88836a9f1eb95132b"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 52,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Prevented agent loop from stopping after tool calls with OpenAI-compatible providers.",
+          "sha": "733a3bd031203b9081decae7136d7c9f3ecffdca"
+        },
+        {
+          "kind": "New",
+          "text": "Added macOS managed preferences support for enterprise MDM deployments.",
+          "sha": "7e32f80d82c63f0ea25c0588a333690792737680"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Shows model display name in message footer and transcript.",
+          "sha": "c526caae7b5c1db4c9ed33785b1aa4d05eb97c9f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Compaction agent responds in same language as conversation.",
+          "sha": "5daf2fa7f028f21ba79fd36ec2eb8b0603032673"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 44,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles terminal interface app-server permission profile conversions correctly.",
+          "sha": "cb9ef06eccb5ccf514cc07eb77f93ef21f74b89a"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds shell fallback paths for pwsh/powershell that work on GitHub Actions Windows runners.",
+          "sha": "93380a6fac0e97e5f653d3bf591c503d8bfd05d6"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.91"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added disableSkillShellExecution setting to disable inline shell execution in skills, custom slash commands, and plugin commands.",
+          "tag": "v2.1.91"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed plan mode in remote sessions losing track of the plan file after a container restart.",
+          "tag": "v2.1.91"
+        },
+        {
+          "kind": "Improved",
+          "text": "Plugins can now ship executables under bin/ and invoke them as bare commands from the Bash tool.",
+          "tag": "v2.1.91"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed transcript chain breaks on --resume that could lose conversation history when async transcript writes fail silently.",
+          "tag": "v2.1.91"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Updated OSS weekend gating and messaging.",
+          "sha": "71f3e50a1671ff5d923d6da482fd6f132f420691"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 33,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed failed to load env variables on Windows when users have custom terminal shell args.",
+          "sha": "4eb7ae8108004e286181ecd64a86f92b9877a27b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed crash while moving through selections.",
+          "sha": "65e75508d31432e1be632ba64362c4877a05caa7"
+        },
+        {
+          "kind": "New",
+          "text": "Added PageUp/PageDown scrolling in agent view.",
+          "sha": "cb99ab4ac7ba4c8e60c437491ff2891e039fde26"
+        },
+        {
+          "kind": "Improved",
+          "text": "Implement remote support for git checkpoint operations.",
+          "sha": "fbdeb934519e955fd33653ff00a9ad29752fed5f"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 277,
+      "releases": [
+        "v2026.4.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Settings for xAI search and Firecrawl web fetching moved from core tools to their respective plugins.",
+          "tag": "v2026.4.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Exec approvals/doctor — Reported host policy sources from the real approvals file path and ignore malformed host override values when attributing effective policy conflicts.",
+          "tag": "v2026.4.2"
+        },
+        {
+          "kind": "New",
+          "text": "WhatsApp/reactions — Added reactionLevel guidance for agent reactions.",
+          "tag": "v2026.4.2"
+        },
+        {
+          "kind": "New",
+          "text": "Diffs — Added plugin-owned viewerBaseUrl so viewer links can use a stable proxy/public origin without passing baseUrl on every tool call.",
+          "tag": "v2026.4.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Slack/thread context — Filtered thread starter and history by the effective conversation allowlist without dropping valid open-room, DM, or group DM context.",
+          "tag": "v2026.4.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "WhatsApp/presence — Send unavailable presence on connect in self-chat mode so personal-phone users stop losing all push notifications while the gateway is running.",
+          "tag": "v2026.4.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Agents/output sanitization — Strip namespaced antml:thinking blocks from user-visible text so Anthropic-style internal monologue tags do not leak into replies.",
+          "tag": "v2026.4.2"
+        },
+        {
+          "kind": "New",
+          "text": "Route Android assistant launches into chat.",
+          "sha": "fcf708665ca6d7b991ae83a5d1a7faf44b57f436"
+        },
+        {
+          "kind": "Improved",
+          "text": "Apply accent color to Settings page header and content headings.",
+          "sha": "48279dca847a75b4051918ad5723d78d320eb2fd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented duplicate text when stream exceeds 4000 char limit.",
+          "sha": "57949397fa181dc56fbfdb86fa1fa292bb25faea"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "date": "2026-02-18",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 35,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Windows percent escaping in script env injection.",
+          "sha": "4d886b99f5f786ee407d8d38d77c0e9d1c7548da"
+        },
+        {
+          "kind": "New",
+          "text": "Added composer path tagging with workspace entry search.",
+          "sha": "e8556bcff95f4bdd74d4a7334626056f1e26a856"
+        },
+        {
+          "kind": "Improved",
+          "text": "Label setup scripts in project action menu.",
+          "sha": "dfeb673b6de6a16fefd8b34b6d56d1e71394d900"
+        },
+        {
+          "kind": "New",
+          "text": "Added project script actions with run shortcuts and persistence.",
+          "sha": "3537d477027565cd0d2c1661ff2e41d8f20ea166"
+        },
+        {
+          "kind": "Improved",
+          "text": "Used Command highlighting state for composer menu navigation.",
+          "sha": "f719aea0479a3de107d50e7e6559e88df239109b"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 111,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Session list --max-count not honored, shows too few sessions.",
+          "sha": "d27dbfe062b18f832acf958357e175ed18ab98d9"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 29,
+      "releases": [
+        "rust-v0.104.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "App-server v2 now emits notifications when threads are archived or unarchived, enabling clients to react without polling.",
+          "tag": "rust-v0.104.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reduced false-positive safety-check downgrade behavior by relying on the response header model (and websocket top-level events) rather than the response body model slug.",
+          "tag": "rust-v0.104.0"
+        },
+        {
+          "kind": "New",
+          "text": "Protocol/core now carry distinct approval IDs for command approvals to support multiple approvals within a single shell command execution flow.",
+          "tag": "rust-v0.104.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Individual command approvals now have distinct identifiers.",
+          "sha": "db4d2599b589d24e30eb491d63d1a834c5807258"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.47"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added chat:newline keybinding action for configurable multi-line input.",
+          "tag": "v2.1.47"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Windows terminal rendering bugs caused by os.EOL (\\r\\n) in display code — line counts now show correct values instead of always showing 1 on Windows.",
+          "tag": "v2.1.47"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved memory usage by trimming agent task message history after tasks complete.",
+          "tag": "v2.1.47"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed an issue where bash tool output was silently discarded on Windows when using MSYS2 or Cygwin shells.",
+          "tag": "v2.1.47"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a bug where bold and colored text in markdown output could shift to the wrong characters on Windows due to \\r\\n line endings.",
+          "tag": "v2.1.47"
+        },
+        {
+          "kind": "Improved",
+          "text": "Used ctrl+f to kill all background agents instead of double-pressing ESC.",
+          "tag": "v2.1.47"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Extensions can unregister providers, and newly registered providers become available as soon as the core is bound.",
+          "sha": "975de88eb17c2390b57d72144cd81c4b641e08f8"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 48,
+      "releases": [
+        "v0.224.5",
+        "v0.224.4"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed some UI in split diff mode.",
+          "tag": "v0.224.5"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Claude Code is now called Claude Agent, and the tool permission default replaced the old always allow setting.",
+          "tag": "v0.224.4"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Introduced per-tool permission settings.",
+          "tag": "v0.224.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Doom WAD files being erroneously treated as text.",
+          "tag": "v0.224.4"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added Claude Opus 4.6 and 4.6 Thinking with Cross region inference for US, EU, and Global endpoints.",
+          "tag": "v0.224.4"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for .devcontainer.json in project root.",
+          "tag": "v0.224.4"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added a Latest indicator to highlight the latest models available through the Zed provider.",
+          "tag": "v0.224.4"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled type on search by default for the project search.",
+          "sha": "1d66bbe06f6e02008560064302c44a57ed4cff41"
+        },
+        {
+          "kind": "New",
+          "text": "Added \"Review Branch\" with agent feature.",
+          "sha": "423a8c4b294b066ce668a0a58802f863fe21c7b4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved toggle button placement when fullscreen on macOS.",
+          "sha": "592219c2d96e138f09196062a4efde23b3832544"
+        },
+        {
+          "kind": "New",
+          "text": "Added agent worktree directory setting + worktree info persistence.",
+          "sha": "5b0a3de01c38969d634d10e2f8798f5b6c8d1770"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved apply fetched hints for many excerpt multibuffers.",
+          "sha": "073de5c24bebfc4723957a9a25c7b2900713f615"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 332,
+      "releases": [
+        "v2026.2.17"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Telegram — Enabled DM voice-note transcription with CLI fallback handling.",
+          "tag": "v2026.2.17"
+        },
+        {
+          "kind": "New",
+          "text": "Added /subagents spawn for deterministic subagent activation from chat commands.",
+          "tag": "v2026.2.17"
+        },
+        {
+          "kind": "New",
+          "text": "Agents/Anthropic — Added opt-in 1M context beta header support for Opus/Sonnet via model params.context1m: true (maps to anthropic-beta: context-1m-2025-08-07).",
+          "tag": "v2026.2.17"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agents/Subagents — Prefix spawned subagent task messages with context to preserve source information in downstream handling.",
+          "tag": "v2026.2.17"
+        },
+        {
+          "kind": "New",
+          "text": "iOS/Talk — Added a Background Listening toggle that keeps Talk Mode active while the app is backgrounded (off by default for battery safety).",
+          "tag": "v2026.2.17"
+        },
+        {
+          "kind": "Improved",
+          "text": "UI/Sessions — Avoided duplicating typed session prefixes in display names.",
+          "tag": "v2026.2.17"
+        },
+        {
+          "kind": "New",
+          "text": "Added APNs registration and notification signing config.",
+          "sha": "c2d12b7e318d70e14bd8380d745bb26d4a15b39c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Made image resize logs single-line with size.",
+          "sha": "414b996b0cbf46e6c5b1a01a26126a2328f410a1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Accept canonical main session key alias.",
+          "sha": "fe3f0759b5c4b3ccb7118c253607ff3c5f173116"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Corrected onboarding import for chat lookup helper.",
+          "sha": "95aa5480a0ef4a6ad43266f93eceba745f15ced8"
+        }
+      ]
+    }
+  ]
+}

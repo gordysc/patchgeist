@@ -1,0 +1,238 @@
+{
+  "date": "2026-05-05",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 3,
+      "releases": [
+        "v0.0.22"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added task sidebar auto-open setting.",
+          "tag": "v0.0.22"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updated UI \"add project\" icon to match the command pallete icon.",
+          "tag": "v0.0.22"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed terminal dimension validation.",
+          "tag": "v0.0.22"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Used configured node for smoke manifest merge.",
+          "tag": "v0.0.22"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented iOS Safari auto-zoom on input focus.",
+          "tag": "v0.0.22"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Allowed closing diff panel in non-git projects.",
+          "tag": "v0.0.22"
+        },
+        {
+          "kind": "New",
+          "text": "Added collapsible file diffs + @pierre/diffs version update.",
+          "sha": "f4c9418d40358f61e4e9236992c0620d06c4bea3"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 41,
+      "releases": [
+        "v1.14.39",
+        "v1.14.38",
+        "v1.14.37",
+        "v1.14.35"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Returned null instead of failing when the desktop app cannot read a stored value.",
+          "tag": "v1.14.39"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Embedded UI requests now work with arbitrary connect-src origins under the default CSP.",
+          "tag": "v1.14.38"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Desktop now trusts system CA certificates for HTTPS connections.",
+          "tag": "v1.14.38"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Canceling a task now also cancels child subtask sessions.",
+          "tag": "v1.14.37"
+        },
+        {
+          "kind": "Improved",
+          "text": "Warp a session into another workspace or back to the local project.",
+          "tag": "v1.14.37"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stabilized the Windows titlebar when changing zoom levels.",
+          "tag": "v1.14.37"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved diff patch boundaries so session diffs keep rendering correctly when file contents include diff --git text.",
+          "tag": "v1.14.35"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updated agent create target path from \"/agent\" to \"/agents\".",
+          "sha": "8a797ed9a1f7cbeea2c69e5ce7ab7894430e1c64"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored web terminal CSP allowances.",
+          "sha": "e117397d0ff6c6e529c5cb6b160de0df8bda25c7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Better state handling of editor context.",
+          "sha": "8e182c77829c2590bb64d6ee9e8b4adb05f74817"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 44,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Isolate Linux sandbox synthetic mount registry per user for shared codex use case.",
+          "sha": "9cbef243b52fb604834a83306a68729ce1bccd7c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Inject state DB, agent graph store.",
+          "sha": "7e310bc7f3c94af86c1d06d6e387054b3685ebaf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "External editor expansion for same-size large pastes.",
+          "sha": "a3a09dfc9b90b0a37e175b3c8e6f14336adeec8c"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pi now supports interactive login selection.",
+          "sha": "b5755fd27d115910249e8e29d48685569bfc8498"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Skipped X11-only native addon for /copy on Linux.",
+          "sha": "060c10b8ffa14aa71ac632b75b90219cb3b77411"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex needs a non-empty system prompt.",
+          "sha": "15aa313501ec7167241077adb28e5b1aab2c5505"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 39,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Allowed model to provide stringified timezone in now tool.",
+          "sha": "02af528c5a1009d063e5faaf827c645a321d4197"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed git worktree popup popup no worktree when opened in a project.",
+          "sha": "358d88d02f0176217281e80744807b89e2ad674c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic in text layout details pre layout.",
+          "sha": "20620a8c08cb160b5a83c54f771aa022043d8d49"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic due to stale outline hover selection.",
+          "sha": "34583252657ec89071d4eae681dc402235865e22"
+        },
+        {
+          "kind": "New",
+          "text": "Adds support for path pasting in terminal.",
+          "sha": "4b3c0cda73faa23556bafc5c4a05614e29b19c83"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 205,
+      "releases": [
+        "v2026.5.4"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Label Linux managed gateway services as systemd user.",
+          "tag": "v2026.5.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Plugins/performance — Let unscoped model catalog and manifest-contract readers reuse the current workspace-compatible plugin metadata snapshot.",
+          "tag": "v2026.5.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Control UI/cron — Made the New Job sidebar collapsible so the jobs list can reclaim space while keeping the form one click away.",
+          "tag": "v2026.5.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Control UI/chat — Collapse consecutive duplicate text messages into one bubble with a count so no-op heartbeat acknowledgements stay compact without hiding nearby context.",
+          "tag": "v2026.5.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agents/subagents — Preserved every grouped child result when direct completion fallback has to bypass the requester-agent announce turn.",
+          "tag": "v2026.5.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Voice Call/realtime — Bound the paced Twilio audio queue and close overloaded realtime streams before provider audio can pile up behind the websocket backpressure guard.",
+          "tag": "v2026.5.4"
+        },
+        {
+          "kind": "New",
+          "text": "Improved realtime Meet voice agent.",
+          "sha": "79dd65e208894f2bc8bef8fc627aa43e2bd04488"
+        },
+        {
+          "kind": "Improved",
+          "text": "Surface Codex usage-limit reset details in chat replies.",
+          "sha": "b2c3202a15e7a877f15740b554f348ba0ed547aa"
+        },
+        {
+          "kind": "New",
+          "text": "Added Out-of-the-Box Support for Debugging in VSCode-Based IDEs.",
+          "sha": "9abf01faf01b1118b0456104d0814c601201b7ce"
+        }
+      ]
+    }
+  ]
+}

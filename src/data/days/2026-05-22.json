@@ -1,0 +1,163 @@
+{
+  "date": "2026-05-22",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Reasoning preferences now persist separately for different providers.",
+          "sha": "4f0f24f055fe5f5346f7e73372e8cdc167e052f9"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 49,
+      "releases": [
+        "v1.15.9"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Show clearer errors when a default model is invalid or unavailable.",
+          "tag": "v1.15.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Redesigned the diff viewer with a file tree and refreshed layout.",
+          "tag": "v1.15.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Surfaced missing PTY session errors instead of failing generically.",
+          "tag": "v1.15.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Returned to the previous screen when closing the diff viewer.",
+          "tag": "v1.15.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Refine diff viewer keyboard shortcuts.",
+          "tag": "v1.15.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept the spinner color aligned with the active agent.",
+          "tag": "v1.15.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Debounce vcs refresh in session page.",
+          "sha": "76d9c2cd76103f61006ee221e6a823843bc3bfb2"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 33,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports local refs and defs in tool input schemas.",
+          "sha": "0cec50814895fe257be9b325eca8243648455f8f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex restores windows VT before terminal interface renders.",
+          "sha": "acd851e89f31a74c2140f167dcb922dc08becc44"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled Node env proxy for managed network proxy.",
+          "sha": "b14f11d3d2ca048bdae1872ef66087a2ce3f6b0c"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.149",
+        "v2.1.148"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed the managed-settings approval dialog leaving the terminal frozen after accepting at startup.",
+          "tag": "v2.1.149"
+        },
+        {
+          "kind": "Improved",
+          "text": "/usage now shows a per-category breakdown of what's driving your limits usage — skills, subagents, plugins, and per-MCP-server cost.",
+          "tag": "v2.1.149"
+        },
+        {
+          "kind": "Improved",
+          "text": "/diff detail view can now be scrolled with the keyboard (arrows, j/k, PgUp/PgDn, Space, Home/End).",
+          "tag": "v2.1.149"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the sandbox write allowlist in git worktrees covering the entire main repository root instead of only the shared .git directory (with hooks/ and config denied).",
+          "tag": "v2.1.149"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Ctrl+O transcript view freezing at the moment it was opened instead of tailing new messages.",
+          "tag": "v2.1.149"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /insights crashing when cached session-meta files are missing optional fields.",
+          "tag": "v2.1.149"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the Bash tool returning exit code 127 on every command for some users (a regression introduced in 2.1.147).",
+          "tag": "v2.1.148"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi now uses the right basedir for patterns.",
+          "sha": "baf4028fb97254d359bde48fd1c0a8c27e639a7c"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed skill frontmatter loading multi-codepoint UTF-8 graphemes at chunk boundary.",
+          "sha": "d3e27abc87957ba83dc0efa4961527c8c706b5c9"
+        },
+        {
+          "kind": "New",
+          "text": "Added the ability to suppress Running seed output.",
+          "sha": "de529b56779c178237984bd64cd1b98169b538d4"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 332,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added chat picker search and pagination.",
+          "sha": "5d01be10707f5f73342f75ff2e85e564ef5bf92c"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "date": "2026-04-20",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Redesign model picker with favorites and search.",
+          "sha": "66c326b8c424ca1e3702232a4fe5a06f6ba2a525"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 28,
+      "releases": [
+        "v1.14.19"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a separate terminal font setting and bundled JetBrainsMono Nerd Font Mono.",
+          "tag": "v1.14.19"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented compiled binaries from failing on startup because of a circular session schema dependency.",
+          "tag": "v1.14.19"
+        },
+        {
+          "kind": "Improved",
+          "text": "Preserved concurrent edits to the same file instead of letting parallel edits overwrite each other.",
+          "tag": "v1.14.19"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed managed installs on Windows and added bundled ripgrep support for Windows ARM64.",
+          "tag": "v1.14.19"
+        },
+        {
+          "kind": "New",
+          "text": "Added debug workspace server.",
+          "sha": "debcff2b6b10bd191d68a427f19bcd3d0d6eaf59"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fall back to icon.url in sidebar avatar.",
+          "sha": "16caaa222955ae10406d054f2fa84cd78985c09f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Added env parameter to WorkspaceAdaptor.create type.",
+          "sha": "3406f18746f0655281f4304b2bb938273ef0d742"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 60,
+      "releases": [
+        "rust-v0.122.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Standalone installs are more self-contained, and codex app now opens or installs Desktop correctly on Windows and Intel Macs.",
+          "tag": "rust-v0.122.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Remote-control startup now tolerates missing ChatGPT auth, and MCP startup cancellation works again through app-server sessions.",
+          "tag": "rust-v0.122.0"
+        },
+        {
+          "kind": "New",
+          "text": "The TUI can open /side conversations for quick side questions, and queued input now supports slash commands and ! shell prompts while work is running.",
+          "tag": "rust-v0.122.0"
+        },
+        {
+          "kind": "New",
+          "text": "Plugin workflows now include tabbed browsing, inline enable/disable toggles, marketplace removal, and remote, cross-repo, or local marketplace sources.",
+          "tag": "rust-v0.122.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "FS watcher when file does not exist yet.",
+          "sha": "7d8bd69283791eefa0ef8d99c1ca523428dce7ef"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds mem 2 agent header.",
+          "sha": "e404c4e9102b67f4136cd0d5018dd484b43eaaf7"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds session config loader interface.",
+          "sha": "7b994100b3fd43eec35cb2bc2300296738a2ee25"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.116"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Devanagari and other Indic scripts rendering with broken column alignment in the terminal UI.",
+          "tag": "v2.1.116"
+        },
+        {
+          "kind": "Improved",
+          "text": "/resume on large sessions is significantly faster (up to 67% on 40MB+ sessions) and handles sessions with many dead-fork entries more efficiently.",
+          "tag": "v2.1.116"
+        },
+        {
+          "kind": "Improved",
+          "text": "/config search now matches option values.",
+          "tag": "v2.1.116"
+        },
+        {
+          "kind": "Improved",
+          "text": "Faster MCP startup when multiple stdio servers are configured.",
+          "tag": "v2.1.116"
+        },
+        {
+          "kind": "Improved",
+          "text": "Smoother fullscreen scrolling in VS Code, Cursor, and Windsurf terminals — /terminal-setup now configures the editor's scroll sensitivity.",
+          "tag": "v2.1.116"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /update and /tui not working after entering a worktree mid-session.",
+          "tag": "v2.1.116"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 36,
+      "releases": [
+        "v0.68.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "SDK and CLI tool selection now uses tool name allowlists, and the no-tools option disables every tool by default.",
+          "tag": "v0.68.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Prebuilt working-directory-bound tool exports were removed in favor of explicit tool factories.",
+          "tag": "v0.68.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Resource loading helpers now require an explicit project directory instead of falling back to the process directory.",
+          "tag": "v0.68.0"
+        },
+        {
+          "kind": "New",
+          "text": "Configurable keybindings for scoped model selector actions and session-tree filter actions.",
+          "tag": "v0.68.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /compact to reuse the session thinking level for compaction summaries instead of forcing high.",
+          "tag": "v0.68.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed pi update to batch npm package updates per scope and run git package updates with bounded parallelism.",
+          "tag": "v0.68.0"
+        },
+        {
+          "kind": "New",
+          "text": "Configurable streaming working indicator for extensions via ctx.ui.setWorkingIndicator().",
+          "tag": "v0.68.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added /clone to duplicate the current active branch into a new session, while keeping /fork focused on forking from a previous user message.",
+          "tag": "v0.68.0"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can now access buildSystemPromptOptions on before-agent-start event.",
+          "sha": "1891b9ac013e4b62742385aec355bebbc01efa44"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds fork position and duplicate session option.",
+          "sha": "23569e304b6b946f023159f2059c0ab8c4f6f88f"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 50,
+      "releases": [
+        "v0.232.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Copilot Chat sending an invalid reasoning effort for some models.",
+          "tag": "v0.232.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed.git modified events not being correctly filtered out.",
+          "sha": "0ba60d8a4460206708dce42db9539e2900251cf7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed crash on rescan of an unregistered linked worktree commondir.",
+          "sha": "c289ec71a291ad5643c2890c577207147aa84a62"
+        },
+        {
+          "kind": "Improved",
+          "text": "Enabled diagnostics underlines in split editors.",
+          "sha": "634e91bdace3946ed6959491b0ed46e35d877f76"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a panic when updating the split diff.",
+          "sha": "b8bec905def6c90b67579b508de40a51252630ae"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed auto indent adding trailing whitespace on repeated enter.",
+          "sha": "e5086f306e730d01f6a5fffab16476e6057f56de"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 571,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Reapply compaction settings after resource loader reload.",
+          "sha": "35cb59e3b5b601bc003597652a09f85d9598f97a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Require read scope for chat websocket broadcasts.",
+          "sha": "6d3ce088da933f7aef88b5cf57a8351ecd1b1fbb"
+        }
+      ]
+    }
+  ]
+}

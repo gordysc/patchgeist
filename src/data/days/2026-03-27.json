@@ -1,0 +1,203 @@
+{
+  "date": "2026-03-27",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added VS Code Insiders and VSCodium to Open In editor picker.",
+          "sha": "648f0676bde993ae64e57d2e2ccd2e797803de32"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved chat header badge and title flex distribution.",
+          "sha": "02989fe600c2aff728b09c5600f75a3a073b3468"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 30,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Resize layout viewport when mobile keyboard appears.",
+          "sha": "bdd7829c689830668ae9a6026f3187196774797c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Match dev dock icon inset on macOS.",
+          "sha": "d36b38e4a6f5b778644669ba281fb5a35cf2f028"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Made streamed markdown feel more continuous.",
+          "sha": "a93374c48f724ebbc99886ac5d607a3990090b75"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 36,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Spawn v2 as inter agent communication.",
+          "sha": "426f28ca99a809134bbc9d4879789582f80093c1"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.86"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added .jj and .sl to VCS directory exclusion lists so Grep and file autocomplete don't descend into Jujutsu or Sapling metadata.",
+          "tag": "v2.1.86"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed potential out-of-memory crash when using /feedback on very long sessions with large transcript files.",
+          "tag": "v2.1.86"
+        },
+        {
+          "kind": "Improved",
+          "text": "Memory filenames in the \"Saved N memories\" notice now highlight on hover and open on click.",
+          "tag": "v2.1.86"
+        },
+        {
+          "kind": "New",
+          "text": "Added X-Claude-Code-Session-Id header to API requests so proxies can aggregate requests by session without parsing the body.",
+          "tag": "v2.1.86"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed official marketplace plugin scripts failing with \"Permission denied\" on macOS/Linux since v2.1.83.",
+          "tag": "v2.1.86"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Write/Edit/Read failing on files outside the project root when conditional skills or rules are configured.",
+          "tag": "v2.1.86"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 18,
+      "releases": [
+        "v0.63.1",
+        "v0.63.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added gemini-3.1-pro-preview-customtools model availability for the google-vertex provider.",
+          "tag": "v0.63.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed interactive compaction completion to append a synthetic compaction summary after rebuilding the chat so the latest compaction remains visible at the bottom.",
+          "tag": "v0.63.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed auto-compaction overflow recovery for Ollama models when the backend returns explicit prompt too long.",
+          "tag": "v0.63.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed edit tool error rendering to avoid repeating the same exact-match failure in both the preview and result blocks.",
+          "tag": "v0.63.1"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Model authentication lookup now returns headers with the API key, and callers must resolve credentials for each request.",
+          "tag": "v0.63.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Deprecated direct MiniMax model IDs were removed in favor of the supported current IDs.",
+          "tag": "v0.63.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added sessionDir setting support in global and project settings.json so session storage can be configured without passing --session-dir on every invocation.",
+          "tag": "v0.63.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed pi update for git packages to fetch only the tracked target branch with --no-tags.",
+          "tag": "v0.63.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added a startup onboarding hint in the interactive header telling users pi can explain its own features and documentation.",
+          "tag": "v0.63.0"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now supports multi-edit in edit tool.",
+          "sha": "20a57e7599964cff853e8ce00dd3117e8096d71c"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 33,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed bracketed paste in terminal on middle click.",
+          "sha": "6d09eded79111d00c96ea094bca0eb74945b7826"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed terminal not closing after non-zero shell exit.",
+          "sha": "80b86cef24f485bdb5b6a0db78ba3ce57667a35b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed message editor not expanding after sending a message.",
+          "sha": "bd5aa7753ecf4728e2f9501b49e1574663f5fe84"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored language query watcher in dev builds.",
+          "sha": "79347e8ca539252e6295442d7b46926512085be1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed out-of-bounds indexing when diff bases contain CRLF.",
+          "sha": "a6aad85cab544b2be56d03b988c58947f69373b4"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 433,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Restored external talk voice updates.",
+          "sha": "eacd5ac3eff8079d2675c1c36343bab9b49bcc9a"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed inherited AWS config file paths.",
+          "sha": "4430805719bac21272af4a3d25a39eab69e1470e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved CLI continuity across chat reset.",
+          "sha": "1a9abb13bd3309de6c6b5b46bdf4ff01d6b8f39e"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "date": "2026-11-24",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 239,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Embedded color profiles are converted to sRGB when images are decoded.",
+          "sha": "86a5a574841b4a895ccec6a8f4eb2f9b66e9aa9b"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 298,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a bench script so.bench.ts files actually run.",
+          "sha": "d0689976cdf3ce80e687823a9984cc6cb20c6d56"
+        },
+        {
+          "kind": "Fixed",
+          "text": "IME keys no longer cancel or send a pull request review reply.",
+          "sha": "3dd4f1428044fc6ae80945b2869af6008a2ad417"
+        },
+        {
+          "kind": "Improved",
+          "text": "The workflow runs list no longer loads every run's webhook payload.",
+          "sha": "61b147b310eedbcf4c9f15537ef4e979d822c68b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Android pushes send a per-device hash instead of the account's user id to Google.",
+          "sha": "2a11e765618336422d6bf0280c3423b6ff332cc6"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 63,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Keeps focus in the worktree search while hovering rows.",
+          "sha": "24cf6eb258437acf046876dea9f9ab527926474b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Honor abort signals in Promise plugin API calls.",
+          "sha": "57f83d690d97297678ed181136d02139ff342c66"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stopped hiding a working turn from screen readers.",
+          "sha": "58473c4511b0eae637c966543db5f2b6bbd47ca9"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 91,
+      "releases": [
+        "rust-v0.172.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Follow thread links from search results and transcripts to open saved conversations and nested agents in the terminal.",
+          "tag": "rust-v0.172.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Interrupting a parent turn preserves queued replies from child agents for the next turn.",
+          "tag": "rust-v0.172.0"
+        },
+        {
+          "kind": "New",
+          "text": "Jump between task groups in the agent command center with Shift+Up and Shift+Down.",
+          "tag": "rust-v0.172.0"
+        },
+        {
+          "kind": "New",
+          "text": "Press Tab to complete arguments for supported slash commands.",
+          "tag": "rust-v0.172.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles home and End navigation in the agent center correctly.",
+          "sha": "39c6485cb75b4b55d8cefb3c7d468253f89a3376"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now search inline link labels in user messages.",
+          "sha": "9202c7916b434d5312ac580148b7d2460e57fe7e"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports structured dynamic tool results in Code Mode.",
+          "sha": "ff146c344d1f103e47da9722cbe5c456fce73e96"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds composer borders when the terminal background is unknown.",
+          "sha": "c6b00eacb985a0da05093044e8f6c04599943808"
+        },
+        {
+          "kind": "Improved",
+          "text": "Preferred terminal clipboard writes in VS Code dev containers.",
+          "sha": "39f38dcfab4ef87f2c142bbda6add3b6f0d3b5f6"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.5.16"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed running agy over SSH on macOS always bypassing your existing macOS Keychain sign-in and asking you to sign in again.",
+          "tag": "1.5.16"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed agy acp stalling for 60 seconds when a subagent or workflow agent requested tool approval or asked a question in default or accept-edits mode.",
+          "tag": "1.5.16"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /swarm board wakeup notifications being attributed to whichever swarm member last opened the swarm instead of \"system\".",
+          "tag": "1.5.16"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "First-time setup now uses a colored logo and the system theme by default.",
+          "sha": "f8149d1abde50b31c8cb5aed09e89319b927f247"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now reads classifier response IDs and reported costs from OpenRouter.",
+          "sha": "bff71c70967eeefb72729c8590c786bffcd73937"
+        },
+        {
+          "kind": "New",
+          "text": "Pi no longer lists Claude thinking support for Anthropic models that do not offer it.",
+          "sha": "433c1fd94c6aa3cf3fa408aad0d765f6763bd362"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 28,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added thread-only picks for the model, profile and thinking effort.",
+          "sha": "168964ea32451900149b5c15ccb2d515e4ecb936"
+        },
+        {
+          "kind": "Improved",
+          "text": "Speed up locating old text in large files.",
+          "sha": "2664a0aa1eae5dabf8f8273c03f88d53061ca7dc"
+        },
+        {
+          "kind": "Improved",
+          "text": "Let embedders name the Windows sandbox launcher.",
+          "sha": "335d29c6d93bccf0814e52dd1445e13c5b204e57"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 357,
+      "releases": [
+        "v2026.11.8"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "History fidelity — Kept synthetic lifecycle rows out of Claude CLI replies, preserve repaired tool-error states, and include questions in legacy HTML exports.",
+          "tag": "v2026.11.8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Conversation continuity — Kept Claude CLI history and warm follow-ups usable across resets, message-tool replies, fallback, and ACP process restarts.",
+          "tag": "v2026.11.8"
+        },
+        {
+          "kind": "Improved",
+          "text": "doctor-root-default-model — 2026-11-29 — Agents.defaults.model.",
+          "tag": "v2026.11.8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Safer, lighter upgrades — Avoided repeated database copies, reclaim old runtimes and snapshots, and preserve complete SQLite recovery captures even when backups are slow.",
+          "tag": "v2026.11.8"
+        },
+        {
+          "kind": "Improved",
+          "text": "doctor-canvas-host-root — 2026-11-29 — Plugins.entries.canvas.config.host.",
+          "tag": "v2026.11.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Automation expiry — Expire automation sessions without hydrating unrelated entries.",
+          "tag": "v2026.11.8"
+        },
+        {
+          "kind": "New",
+          "text": "Opened catalog share links with the current reader’s permissions.",
+          "sha": "8656b1e18257d7fcb48009a7954064b89c995180"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fold image inspections into chat activity.",
+          "sha": "23d3df4ec386d7b1f373ca4aab6606049a1bf83c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept named links intact in long Mattermost file captions.",
+          "sha": "73f67ebc1427e1825c395a57be4be87de9da981f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept your message when the model changes in a chat that uses a context engine.",
+          "sha": "b01a7fd97685a4de004a663448f925652d482185"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Control UI freezes in Safari and the Mac app when you hover across the sidebar rail.",
+          "sha": "0aa27dda06d9f0b5f04ca2433d6697522a6c718a"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "date": "2026-11-16",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Screen readers can navigate text fields of any length.",
+          "sha": "0796df5fa269b85d4fc04786bbd37f7349eb6606"
+        },
+        {
+          "kind": "Improved",
+          "text": "Focused scroll areas respond to arrow keys and Space.",
+          "sha": "9f34e1d2503b594cd8be40edc33e2880162b1c31"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 116,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Dictation keeps recording into its thread when you switch away.",
+          "sha": "c24255826be5aabb0f32ee18f6ac7dec0b3f1347"
+        },
+        {
+          "kind": "Fixed",
+          "text": "One Working row after worktree setup, and follow-ups no longer drop a short thread.",
+          "sha": "e8e7fb7e9a6770706d54986fcf3ca9a2d0fe3a3e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Deleted files appear in the pull request Code tab.",
+          "sha": "70a7cfe5a20f6ea82f5a5b89fe08da13c468d80f"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 38,
+      "releases": [
+        "process-daemon-v0.6.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The OpenCode terminal package 0.6.0 is available on npm with protocol version 9.",
+          "tag": "process-daemon-v0.6.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Drop reasoning details when the model declares another field.",
+          "sha": "07965844a5f507f7b1010dbf9cab68daf2550fb2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Match session titles case-insensitively beyond ASCII.",
+          "sha": "93abead7444084d7fbe52955ba140bc1674ce0bb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps drafts storage out of the CLI database.",
+          "sha": "4c3e17b9d860e9e4fcccd8b45210126177f0aaf1"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 60,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles unicode grapheme highlighting in history search correctly.",
+          "sha": "e649c6d74c92c638658af8f08290a1ea81d6872f"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds search, selection, and link navigation to document previews.",
+          "sha": "7c3f5e2cc2904c7a41742f337a65d606e1da8fe9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pass a per-call voice session ID through terminal interface realtime startup.",
+          "sha": "837f8b50be09c62467021c5f37091bb82588ddc6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Acknowledge agent messages and clarify how to wake idle recipients.",
+          "sha": "c0d47262f33fdb866e2012baad52cf6584e37c03"
+        },
+        {
+          "kind": "Improved",
+          "text": "Opened source file links at line and column targets in the terminal interface.",
+          "sha": "3a51865c8cca4409dbdc77a22839a52a6bb1f8f9"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.326"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added support for turning on Code Mode while agent teams are enabled.",
+          "tag": "v2.1.326"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed cp of a file being refused when only its source was covered by an Edit deny rule.",
+          "tag": "v2.1.326"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved Bash sandbox protections on macOS, Linux and WSL.",
+          "tag": "v2.1.326"
+        },
+        {
+          "kind": "New",
+          "text": "Added a message explaining why MCP servers stop loading when an administrator adds managed-mcp.json during a session.",
+          "tag": "v2.1.326"
+        },
+        {
+          "kind": "New",
+          "text": "Added a note in /plugin and claude plugin list when a malformed plugin.json field such as author or homepage is ignored.",
+          "tag": "v2.1.326"
+        },
+        {
+          "kind": "New",
+          "text": "Added Ctrl+O to show hidden startup notices.",
+          "tag": "v2.1.326"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 40,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi now shows every project in the sidebar, sessions or not.",
+          "sha": "c17ff512f7c5a6d5738d0803e3b44b34aa7c11da"
+        },
+        {
+          "kind": "New",
+          "text": "Create a project from the sidebar's Projects options.",
+          "sha": "0826f9f39f42bb252e4b6ea51015b63f00f63deb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Capture git and npm output while the interactive terminal interface runs.",
+          "sha": "b513b64d8ac88b66d3501bf5a872b6a7afb3be67"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi makes fullscreen scroll frames O(viewport).",
+          "sha": "b7bb7ca905b818bcd6734cb013bb00e5a3d89be9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi reports model fallback after /resume and in every mode.",
+          "sha": "c8c456c85c6e0256be620ab73dc59d3522dbfeaa"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added keyboard navigation to the thread switcher.",
+          "sha": "917559da35dd4d626205da705b071c800c9c2553"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Match log source to CommitViewOptions reveal file.",
+          "sha": "482e76524bd33d8cbdfc352f1fef3eefbf2fad92"
+        },
+        {
+          "kind": "New",
+          "text": "Adds support for Corgi builds on FHS Linux.",
+          "sha": "5709f329dc0d85b0e369d2973acb5efce6b8dea8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed substitute without the g flag replacing the wrong matches.",
+          "sha": "7b5cc722a13192533a01c88800c75b22f5b1d5e6"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 281,
+      "releases": [
+        "v2026.11.4"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Telegram inline controls — Routed agent-created button taps back as typed callback data.",
+          "tag": "v2026.11.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Database port recovery — Rerun destination owner admission to certify a resumed database copy as successful.",
+          "tag": "v2026.11.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Conversation memory — Bound large transcript trimming, sync-index work, paged session exports, and Doctor repairs.",
+          "tag": "v2026.11.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Filesystem containment — Advance fs-safe containment protections to reject redirected-parent writes before producing content.",
+          "tag": "v2026.11.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Retained plugin work — Kept retained plugin capture custody and prepared lease invocation authority after the parent ends, preserving sibling permissions.",
+          "tag": "v2026.11.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Busy plugin reloads — Deferred busy config reloads ahead of admission fencing, keep the original plugin drain failure on retry, and isolate service startup from its caller.",
+          "tag": "v2026.11.4"
+        },
+        {
+          "kind": "New",
+          "text": "Owners can approve a member's new browser.",
+          "sha": "1ce9df608b43bb0c1b83b70411fd00429a03aa52"
+        },
+        {
+          "kind": "New",
+          "text": "Wrote background exec output to a file named in the exit wake.",
+          "sha": "202514ee61a09f929f587f43820eb125cc51aed8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Catch blank chat transcripts in the simulator behavior harness.",
+          "sha": "4232bd419e7c44af271d9edc650844e799213462"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept pasted text when the clipboard changes mid-paste.",
+          "sha": "682ff420cc91d7396219715859692e038bd7a0ae"
+        },
+        {
+          "kind": "New",
+          "text": "Opened Control UI chat and create the agent without a plan.",
+          "sha": "821b5cfe01943526d9606399178a49c95e190286"
+        }
+      ]
+    }
+  ]
+}

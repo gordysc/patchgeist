@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-18",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 301,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pull request menu can copy or share the link.",
+          "sha": "2131698181bd48a1d227553b9aa9e9c9fc9dd5fa"
+        },
+        {
+          "kind": "Improved",
+          "text": "Composer draft no longer re-renders the thread screen when typing.",
+          "sha": "d30899cb503dc453d35167826193939d84548baa"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Watching a pull request again no longer repeats news the thread already got.",
+          "sha": "24c71ebdd7f54318f9d058dba09d680030ce74d1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Found in a long thread no longer re-parses every message on each keystroke.",
+          "sha": "f3bb914efbe02c0ce0c78313a3b70e6eccc968f2"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Removed sidebar slide animation.",
+          "sha": "2ab19403fcf3edb18ba7efd6a8c49d801d009239"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps link favicon with its label when wrapping.",
+          "sha": "0489de252a7619cc26a7fb2eeae1e0cdf509702d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Focus the composer when switching session tabs.",
+          "sha": "07b53425c75f403b59efb4b044e4a8f24277d914"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex adds observation-only model request lifecycle hooks.",
+          "sha": "70b3bb6d8814ab3f2045238b4ae14c43da99783b"
+        },
+        {
+          "kind": "New",
+          "text": "Codex allows agent messages to wake idle root sessions behind a feature flag.",
+          "sha": "8c076942cb70fba8e5c4732c23f1faabc4aed484"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.303"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Version 2.1.303 includes bug fixes and reliability improvements.",
+          "tag": "v2.1.303"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.4.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed conversation history not showing in Remote Control in daemon mode.",
+          "tag": "1.4.2"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Durable reports now include structured reasons for each outcome.",
+          "sha": "91b33cab3b5cae4d3f612664db53e155639db662"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 416,
+      "releases": [
+        "v2026.10.5"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Local models — Showed embedding-only setup when llama.cpp chat exceeds RAM.",
+          "tag": "v2026.10.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Voice calls gain per-call briefs, call reports, live steering, callbacks, and voicemail detection.",
+          "tag": "v2026.10.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sessions — Allowed directed sends to a session without granting transcript access.",
+          "tag": "v2026.10.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added configurable terminal fonts with built-in Nerd Font icons.",
+          "tag": "v2026.10.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added Gemini 4 Argon and Gemini 3.8 Flash, and make Gemini 4 Argon the default Google model.",
+          "tag": "v2026.10.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored archived backing sessions before voice connects.",
+          "sha": "4a9b42a5dbc5ce7fe49d8c000caf2bfe8a88191f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept plugin settings views through reconnects.",
+          "sha": "b69943d2738034a92935adb3e107ba6848d9e565"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Failed requester wake no longer strands an expired completion for 7 days.",
+          "sha": "9312615878629151e5fe73bac494666c588bad8b"
+        }
+      ]
+    }
+  ]
+}

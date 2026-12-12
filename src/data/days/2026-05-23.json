@@ -1,0 +1,129 @@
+{
+  "date": "2026-05-23",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 14,
+      "releases": [
+        "v1.15.10"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Restored the legacy production desktop flows for opening projects and starting sessions.",
+          "tag": "v1.15.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Avoided white flash when restoring window.",
+          "sha": "0cf9a5d20b817596b04ad6c6b3290f9ca8b317ab"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex adds x64 macOS codex-zsh artifact.",
+          "sha": "0febb1100f0d54ca4708ca488d8cea8e0b68efe6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Plugin bundle archive handling for upload and install.",
+          "sha": "7d47056ea42636271ac020b86347fbbef49490aa"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.150"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Internal infrastructure improvements (no user-facing changes).",
+          "tag": "v2.1.150"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 18,
+      "releases": [
+        "v0.75.5"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Collapsed read tool cards now show only the read line by default, while Ctrl+O still expands the full file content.",
+          "tag": "v0.75.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed pi update to reconcile git-pinned packages to their configured ref.",
+          "tag": "v0.75.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Replaced the inherited optional koffi dependency for Windows VT input with a tiny vendored native helper.",
+          "tag": "v0.75.5"
+        },
+        {
+          "kind": "New",
+          "text": "Pi update and git package installs now reconcile pinned git refs and keep package settings intact.",
+          "tag": "v0.75.5"
+        },
+        {
+          "kind": "New",
+          "text": "Built-in file tools now use async filesystem operations during streaming, and image resizes run off the main TUI thread in a worker.",
+          "tag": "v0.75.5"
+        },
+        {
+          "kind": "New",
+          "text": "Custom provider model configs can opt into adaptive-thinking Claude behavior with compat.forceAdaptiveThinking.",
+          "tag": "v0.75.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated release instructions and image models.",
+          "sha": "89ba72c35dcbcdc0144f4e57a0b76568c50c2cbb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Ship clipboard sidecar in bun binaries.",
+          "sha": "3f89350cef4642ddba6fb87371b48a74e02541db"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Updated the OpenCode model list.",
+          "sha": "b0911ccc9e8bb2b9eab4cc53ec2c98b0471e2759"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 208,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added API key paste auth.",
+          "sha": "f2365053d330b100c024bdbe9159ea824b1d6243"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept forced voice consult diagnostics private.",
+          "sha": "f603fa58fec7f4b0cd4d50255d34d759a8e39861"
+        }
+      ]
+    }
+  ]
+}

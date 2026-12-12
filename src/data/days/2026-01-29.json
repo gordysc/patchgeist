@@ -1,0 +1,230 @@
+{
+  "date": "2026-01-29",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 52,
+      "releases": [
+        "v1.1.42",
+        "v1.1.41"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added sequential numbering for forked session titles.",
+          "tag": "v1.1.42"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed frontmatter adding newlines causing invalid model IDs.",
+          "tag": "v1.1.42"
+        },
+        {
+          "kind": "Improved",
+          "text": "Ensured that Kimi doesn't have fake variants available.",
+          "tag": "v1.1.42"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed media-src data: URL for small audio files in Content Security Policy.",
+          "tag": "v1.1.41"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed type errors in app package.",
+          "tag": "v1.1.41"
+        },
+        {
+          "kind": "Improved",
+          "text": "Ensured variants for Copilot models work with maxTokens being set.",
+          "tag": "v1.1.41"
+        },
+        {
+          "kind": "New",
+          "text": "Added AbortSignal support to Ripgrep.files() and GlobTool.",
+          "tag": "v1.1.41"
+        },
+        {
+          "kind": "New",
+          "text": "Added ctx.abort to grep tool.",
+          "tag": "v1.1.41"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Made settings more responsive for mobile and small web/desktop.",
+          "sha": "a7d7f5bb07eb197ce91cd7267d7b0103daf5613e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "File tabs - auto scroll on open & scroll via mouse wheel.",
+          "sha": "0c8de47f7d8ec04400c45d491c45807b6ddacb4a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Shows all provider models when no providers connected.",
+          "sha": "2125dc11c7620d5b78aa2f5a5579732736e82d49"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 35,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports connectors part 2 - slash command and tui.",
+          "sha": "b9cd089d1fc76b690691437d9de5fa941d407b48"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now shows model-capacity guidance on 429.",
+          "sha": "b79bf69af6a68d162a95af883564d9e480948e62"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports external auth mode.",
+          "sha": "81a17bb2c1041ad1d89527911318386ce036afa9"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.25",
+        "v2.1.23"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Disabling experimental betas now prevents beta header validation errors on Bedrock and Vertex gateways.",
+          "tag": "v2.1.25"
+        },
+        {
+          "kind": "New",
+          "text": "Added customizable spinner verbs setting (spinnerVerbs).",
+          "tag": "v2.1.23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed pending async hooks not being cancelled when headless streaming sessions ended.",
+          "tag": "v2.1.23"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved terminal rendering performance with optimized screen data layout.",
+          "tag": "v2.1.23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed mTLS and proxy connectivity for users behind corporate proxies or using client certificates.",
+          "tag": "v2.1.23"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 28,
+      "releases": [
+        "v0.50.3",
+        "v0.50.2"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Kimi For Coding provider: Access Moonshot AI's Anthropic-compatible coding API.",
+          "tag": "v0.50.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resources now appear before messages when resuming a session.",
+          "tag": "v0.50.3"
+        },
+        {
+          "kind": "New",
+          "text": "Hugging Face provider: Access Hugging Face models via OpenAI-compatible Inference Router.",
+          "tag": "v0.50.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed provider name hidden in footer when terminal is narrow.",
+          "tag": "v0.50.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Autocomplete improvements: better handling of partial matches and edge cases.",
+          "tag": "v0.50.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added /files command to list all file operations (read, write, edit) in the current session.",
+          "tag": "v0.50.2"
+        },
+        {
+          "kind": "New",
+          "text": "Shell-style keybindings: alt+b/alt+f for word navigation, ctrl+d for delete character forward.",
+          "tag": "v0.50.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updated Antigravity User-Agent to 1.15.8.",
+          "sha": "52532c7c008102d2555d2ecc49a120dd7741c879"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Handled macOS filenames with curly quotes and NFD Unicode.",
+          "sha": "4edb506df87cc7fbdb4674c83a199363d874df8f"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 23,
+      "releases": [
+        "v0.221.5"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed issues with signing into Copilot via the Settings UI.",
+          "tag": "v0.221.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added adjustments to terminal selection as context.",
+          "sha": "263e0004cefedc7cbdde24d24b971a5e03e41a60"
+        },
+        {
+          "kind": "New",
+          "text": "Added ability to add terminal output to agent context.",
+          "sha": "52182e43cdee1b60d07f877aba86805b25176e5f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a couple of bugs with buffer headers in the side-by-side diff UI.",
+          "sha": "8bdfbfe5918316f5b8434240f9e55ad136e5531b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed missing hunk controls on side-by-side diff RHS.",
+          "sha": "ad24b3f0a0a71ce0cb324a235c1f050205a2fa6b"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 40,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added explicit paths config for memory search.",
+          "sha": "0fd9d3abd1de52cbef1fc80eab4af13c79bacb30"
+        },
+        {
+          "kind": "New",
+          "text": "Added security hardening for media text attachments.",
+          "sha": "b7177242758b5b6d53cdf37b7805ebe93b25f2a8"
+        }
+      ]
+    }
+  ]
+}

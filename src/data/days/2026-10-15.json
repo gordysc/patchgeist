@@ -1,0 +1,367 @@
+{
+  "date": "2026-10-15",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 83,
+      "releases": [
+        "v0.1.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Showed cost by token type, speed, and model detail.",
+          "tag": "v0.1.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Opening a thread no longer crashes Android release builds.",
+          "tag": "v0.1.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Switched provider or model mid-thread, with caveats.",
+          "tag": "v0.1.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pi, Muse Code and OpenCode 2 support.",
+          "tag": "v0.1.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "ACP Registry: add any registry agent (Devin, Cline, Kimi, Droid, and more).",
+          "tag": "v0.1.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The T3 Code MCP: agents can create, launch, message, wait on, read, search, and interrupt threads.",
+          "tag": "v0.1.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Android nested list markers no longer overlap their text.",
+          "sha": "26fffe5aee22ea9bdd39c5b4c400f643c560b4a0"
+        },
+        {
+          "kind": "New",
+          "text": "Map native hosts to the app theme.",
+          "sha": "df83cfa233a7d00a7525b364ea7ce0d641aa7ddd"
+        },
+        {
+          "kind": "Improved",
+          "text": "Checked Android SDK locations before PATH.",
+          "sha": "a175e06cdc8cd08e892c04f38615200638cf3a78"
+        },
+        {
+          "kind": "New",
+          "text": "Opened html render images in the image viewer.",
+          "sha": "17e1087d36aa2ed7b6ca6b1a3775a2fe2a9f15c6"
+        },
+        {
+          "kind": "New",
+          "text": "Setting to open pull request links on GitHub.",
+          "sha": "cd34df59a1ba7eb48318549d628b5ec7c9b759c5"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 59,
+      "releases": [
+        "v1.19.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Session sharing has been discontinued.",
+          "tag": "v1.19.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps the review pane steady when the side terminal toggles.",
+          "sha": "867a77a38fa2d5d748e7e5e172fc6be6addabc87"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Shows webfetch URL while the fetch runs.",
+          "sha": "37df62f4a1b6d89187a1169187a6cef10557c0ca"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Seed configured limits before model transforms.",
+          "sha": "7a4a03212e29301b08286f9f0ae2cc6a5315e621"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Opened PowerShell in the project directory on Windows.",
+          "sha": "81200db2a3a86fc72a60dff996557f59865a6f24"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Initialize MCP session for TinyFish web search.",
+          "sha": "86755e1ceafc97f5346403c78fe8fab9a2ded08f"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 44,
+      "releases": [
+        "rust-v0.163.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Opened /config to search preferences across categories, change supported settings immediately, and see which changes require a restart.",
+          "tag": "rust-v0.163.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Windows, Ctrl+V and Shift+Insert paste text as well as images.",
+          "tag": "rust-v0.163.0"
+        },
+        {
+          "kind": "New",
+          "text": "Send a follow-up while Codex is responding to steer it immediately.",
+          "tag": "rust-v0.163.0"
+        },
+        {
+          "kind": "New",
+          "text": "Configured a leader key in /keymap.",
+          "tag": "rust-v0.163.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented duplicate assistant messages around interleaved commands.",
+          "sha": "c313eb75fd932f9a3b05461a2a227d7a7f7f06f0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds remote plugin metadata to plugin configuration.",
+          "sha": "aff92080f2b8d5f63a63b4ada7b92054287f237c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Record local image inputs on completed image-generation items.",
+          "sha": "592964c0cb4d8f1b0c32d2a81f2bc602e7ae88cc"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds quick dial presets for terminal title and status line layouts.",
+          "sha": "f847a4bd3c6ca3d8474a6e0dace1ed39f7ec0067"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds session-only arguments to /title and /statusline.",
+          "sha": "141bf7680d7721ba8271b91473323fb6b58ebdd0"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.301"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added rows to a mod's Input: a text field of several lines in the terminal, where Enter submits and Shift+Enter or a backslash before Enter starts a new line.",
+          "tag": "v2.1.301"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed skills no longer being listed to the model after using /rewind.",
+          "tag": "v2.1.301"
+        },
+        {
+          "kind": "New",
+          "text": "Added the % motion to vim mode: jump to the matching bracket, alone or with d/c/y.",
+          "tag": "v2.1.301"
+        },
+        {
+          "kind": "New",
+          "text": "Added OpenTelemetry tracing guidance to the claude-api skill, including setting up trace destinations with the ant CLI.",
+          "tag": "v2.1.301"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the Read tool reading binary files such as .xlsm, .parquet, .epub and .heic as text.",
+          "tag": "v2.1.301"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a Markdown table with only a header row drawing nothing when too wide for the terminal.",
+          "tag": "v2.1.301"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.3.6"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed questions asked by subagents and workflow agents being lost.",
+          "tag": "1.3.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed agent shell commands hanging on an invisible editor when a version control command wants one.",
+          "tag": "1.3.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed / search in the file and artifact viewer highlighting the wrong characters, or crashing, on lines with letters whose lowercase form has a different length such as İ.",
+          "tag": "1.3.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed long lines and file paths containing CJK or other multi-byte text turning into � characters in /codesearch results.",
+          "tag": "1.3.6"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 19,
+      "releases": [
+        "v1.3.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Choose where /share uploads: sessionShareDestination selects auto, gist, or radius.",
+          "tag": "v1.3.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed resumed sessions dropping tools activated during the session.",
+          "tag": "v1.3.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed model switching to drop thinking blocks from earlier assistant messages produced by a different model, instead of sending them as plain text.",
+          "tag": "v1.3.0"
+        },
+        {
+          "kind": "New",
+          "text": "Resumed sessions keep their active tools: --tools +name/-name applies on top of them.",
+          "tag": "v1.3.0"
+        },
+        {
+          "kind": "New",
+          "text": "Cache-preserving thinking level changes on OpenAI GPT-6: changing the thinking level mid-session with an API key keeps the prompt cache.",
+          "tag": "v1.3.0"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now uses chat Completions for the kimi-coding provider.",
+          "sha": "a3f265b1c6a49bc0904c76518d2d436ba44c95e9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi keeps the Nix model catalog pin buildable.",
+          "sha": "d05a73fb31ea1c55c861115306df8f358a120de1"
+        },
+        {
+          "kind": "New",
+          "text": "Check the model catalog against the latest release before publishing.",
+          "sha": "4954d760504c11df9b2cbdc040346107b6a8153d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi keeps images of error tool results for Anthropic and Bedrock Claude.",
+          "sha": "5ab7fe74c400097b386662205cd93900695b8a71"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added inactive v2 prompt receipt requests.",
+          "sha": "23772fa6effd658d56257086dac05c5d00aebe7b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed window controls position with no open projects.",
+          "sha": "5a5fbe79917971a4d52a96b6ddb04da198a5012e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed JSON completion order for enum values.",
+          "sha": "780ac03c02ab79ea616b4e327434df768a8b61d6"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 807,
+      "releases": [
+        "v2026.9.33"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Context engine — Sessions holding an old blocked turn no longer repeat the blocked-turn warning and re-read it on every run.",
+          "tag": "v2026.9.33"
+        },
+        {
+          "kind": "Improved",
+          "text": "LM Studio — Refreshing saved inventory now discovers newly loaded models.",
+          "tag": "v2026.9.33"
+        },
+        {
+          "kind": "Improved",
+          "text": "Work survives Gateway restarts — Interrupted automation turns, steered sessions, cloud worker claims, and partial worker replies now resume or persist after a restart.",
+          "tag": "v2026.9.33"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agent and update stability — Carry a broad batch of compatible October fixes for agent turns, sessions, channels, and update recovery.",
+          "tag": "v2026.9.33"
+        },
+        {
+          "kind": "Improved",
+          "text": "New model support — Run Meta Muse Wonder, use MiniMax M3.1 thinking effort levels, and stay signed in to MiniMax portal OAuth past token expiry.",
+          "tag": "v2026.9.33"
+        },
+        {
+          "kind": "New",
+          "text": "Meta — Added the Muse Wonder model to the catalog and onboarding with max thinking support, keeping Spark as the default.",
+          "tag": "v2026.9.33"
+        },
+        {
+          "kind": "New",
+          "text": "Showed plugin steering notes in chat.",
+          "sha": "aaed6bfc00cef3bea49ced310ff7fba8cf0114fd"
+        },
+        {
+          "kind": "Improved",
+          "text": "Acquire existing user profiles on connect without writer admissions.",
+          "sha": "39ca16f1f9e504924ec4302f2827160e3c155e32"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved short sidebar names on touch screens.",
+          "sha": "e95851fa65d3a91db17b4825cf832b12a4ef07a1"
+        },
+        {
+          "kind": "New",
+          "text": "Showed Claw contents and open new agent chat after Add.",
+          "sha": "f469f6da5636676054bdaf2e008792f06331a599"
+        },
+        {
+          "kind": "New",
+          "text": "Compress oversized videos without blocking chat.",
+          "sha": "653cabd98b88043c5be8209eb8075289c20a5859"
+        }
+      ]
+    }
+  ]
+}

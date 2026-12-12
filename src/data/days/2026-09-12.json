@@ -1,0 +1,172 @@
+{
+  "date": "2026-09-12",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 32,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Avoided workspace scans when loading pull requests.",
+          "sha": "b1e223e2b0d87124883b1410ab52dd6a1338e40d"
+        },
+        {
+          "kind": "New",
+          "text": "Fold the project scope into the search row.",
+          "sha": "d1d15c67f4a5fb82fd8d5e01e5e3b288296789c3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Tighten sidebar search and footer spacing.",
+          "sha": "b0c6c3b2fd6079bd56ea8a101f1a3be244864bde"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept user input outside collapsed work.",
+          "sha": "3486451525ecaf3a8379aa6d08c885c7cc5335e3"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 35,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added TinyFish web search.",
+          "sha": "3f579f53f49461abf45f8899bb6fc9ba4aa3d2c9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps divider notices out of used groups.",
+          "sha": "41e5d1b6b69b768a1d79c1c012a2bc5de1dc9bf3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved keyboard focus during browser navigation.",
+          "sha": "60fb97d59e8fc55cdb6fa3f5dac0d0739ca5fb0e"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Codex keeps voice captions visible across speaker updates and history handoff.",
+          "sha": "944d6fd1ba4baab69dbedd205282dc72ec20abb5"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds a feature flag for asynchronous user messages.",
+          "sha": "b979d4f1f04538ba5a5fcc434d499c007bfe1b8c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented multiline report notes from submitting early.",
+          "sha": "70eb36203dbb8c75d006b39cdfae74bd04e18a65"
+        },
+        {
+          "kind": "Improved",
+          "text": "Opened tasks managed elsewhere as read-only history in the command center.",
+          "sha": "7efb0262d6cb62abd059835453d118255da25620"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.270"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed read-only git commands in Bash unexpectedly asking for permission after a session had been running for a while (regression in 2.1.269).",
+          "tag": "v2.1.270"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.2.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed conversations launched without a workspace folder inheriting workspace paths and customizations from other open sessions.",
+          "tag": "1.2.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved /resume startup responsiveness when opening a large conversation history with a cold or stale summary cache.",
+          "tag": "1.2.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed deleted conversations being recreated as empty, schema-less SQLite database files when background queries reconnected after deletion.",
+          "tag": "1.2.2"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added the storage layer for Pico memory.",
+          "sha": "df484f277558bbabbf81bbb2150da1d4221f948d"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Apps can check window visibility and respond when it changes.",
+          "sha": "3db02c2c77659ad29810594e6249287ea1e791f7"
+        },
+        {
+          "kind": "New",
+          "text": "Added unpaced frame-driven renderer sessions.",
+          "sha": "1a89a92e7e26c1ac810666cc1bd752db8c62d93e"
+        },
+        {
+          "kind": "New",
+          "text": "Added Canvas font fallback for web text.",
+          "sha": "7960b2a7c9568e90fbe0727332149e5b2a5fd57a"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 689,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Showed page favicons on Mac tabs in the chat side panel.",
+          "sha": "d0cdaabc85c1e7c356ba0fb33eda29a1e4e7c02b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept touch details cursor policy compliant.",
+          "sha": "18ed3f173515c8efdcf3b9910cf14d2d953bc2e4"
+        },
+        {
+          "kind": "New",
+          "text": "Showed native Gateway shortcuts in the sidebar menu.",
+          "sha": "aa3780e557dcf4c7119902e103b6af2087d1cae4"
+        },
+        {
+          "kind": "New",
+          "text": "Shared selected sessions read-only with a paired team Gateway.",
+          "sha": "5278a8f2ed9ef49819d483e298d61f3d2656451b"
+        }
+      ]
+    }
+  ]
+}

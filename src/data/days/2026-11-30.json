@@ -1,0 +1,205 @@
+{
+  "date": "2026-11-30",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 109,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Quit handlers can tell a user closing the app from the operating system ending the session.",
+          "sha": "9f1f5b6bae12a9f770acc1040dea14aa39825c27"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can opt to activate a control when the user presses Return.",
+          "sha": "8173b97c98ea9f77b75ba35feecde264df44fe12"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 337,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Android taps and tab switches no longer stall with several environments.",
+          "sha": "50a1a6366be16361e41e1d1979cbfde99e15d960"
+        },
+        {
+          "kind": "Improved",
+          "text": "Accepting a delegated completion no longer parses the whole thread.",
+          "sha": "8f3d067d13d71294fcd3daed89010602d7441b9c"
+        },
+        {
+          "kind": "New",
+          "text": "Agents can open a PR for a branch in another worktree.",
+          "sha": "d7a0bf6323fc910bd30eac892fefc01573239350"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pull request list search finds titles with combining marks.",
+          "sha": "2a82bd3ec8f21694847bbbcaad4e2c44a0bc18b3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keyboard-opened Cut/Copy/Paste menu focuses its first item.",
+          "sha": "3ab57d0b99a116a82714c34b3d2d998743f2aee3"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 70,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Peek the selected archived session under collapsed Archived.",
+          "sha": "e19c80c5053951a84c59457fbf60726a4bd83335"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 56,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enabled mouse-wheel scrolling in the Agent command center.",
+          "sha": "8fe26467051adad56c329bb400ab628b489dacb1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles blank gaps and backgrounds in terminal interface flex rows correctly.",
+          "sha": "81425480f1e0a28939d3598da4e682ea1a37277b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex keeps terminal interface launch model overrides independent.",
+          "sha": "4e6aae20fa304789c20c721ff073c38a88133cab"
+        },
+        {
+          "kind": "Improved",
+          "text": "Connect plugin MCP servers over launcher-provided Unix sockets.",
+          "sha": "b0b5cfcab87f5ad0c8a44072a1268ae76de9b996"
+        },
+        {
+          "kind": "Improved",
+          "text": "Prompt before replacing an existing transcript export.",
+          "sha": "3496c2f99ca91eb90c8d83cb79bbfa824253d6c9"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.333"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added the ability for Claude to stop one running agent of a workflow while the others continue.",
+          "tag": "v2.1.333"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed claude -p on macOS and Linux losing the end of a successful run's piped output when the reader lagged.",
+          "tag": "v2.1.333"
+        },
+        {
+          "kind": "Improved",
+          "text": "Self-hosted runner: Added a one-time notice to a subagent resumed by a new Claude Code process, on any runner, that earlier unpushed file changes may be gone.",
+          "tag": "v2.1.333"
+        },
+        {
+          "kind": "New",
+          "text": "Added a notice when a held message from another session expires unanswered.",
+          "tag": "v2.1.333"
+        },
+        {
+          "kind": "New",
+          "text": "Added terminal and sandbox options to $.process for mods.",
+          "tag": "v2.1.333"
+        },
+        {
+          "kind": "New",
+          "text": "Added a Runs list to claude plugin validate for the commands and servers that a plugin's or marketplace's own files name.",
+          "tag": "v2.1.333"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 394,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "An explicit window state, shown as a debug line on the cover.",
+          "sha": "b64d800943c021650d7fe37ed1576aa80f60abd2"
+        },
+        {
+          "kind": "New",
+          "text": "The web app now reports ready after its first frame appears.",
+          "sha": "ca0f34a3ae97b2f4dc4b19149b32388ad074b680"
+        },
+        {
+          "kind": "New",
+          "text": "The web app now shares its UI components and adds 19 icons.",
+          "sha": "8e589d6012d0578199ac183fd169023c661fc59e"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 32,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Prevented terminal text rendering jitter when resizing the panel.",
+          "sha": "88e9dce0e4901a96f46b889925437b98f5acd11a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed half-scrolled sticky-scroll headers in transparent themes.",
+          "sha": "f62708284d890e7fed38ebb06e0a022e15d85158"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed linux resize cursor hitboxes.",
+          "sha": "008f850512daa8334231736c5230f27dbde3048b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic on OOM during surface configuration.",
+          "sha": "7bd9ab53a1de034e8d086a332b7cd7feda17bfd6"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 771,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Separate dictation and Talk buttons in the chat composer.",
+          "sha": "b21c28dc471534cba6c36e98535388f4cdbf2643"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reused matching choices during keyboard navigation.",
+          "sha": "0db5c75899526289b8349c7e5b0dc0523c779600"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Clarify the chat pull request menu.",
+          "sha": "4e4e9299e07b6424e07005a0e29e55d395ab4976"
+        },
+        {
+          "kind": "New",
+          "text": "Showed build details at the bottom of Settings.",
+          "sha": "85c13390626e882bb55d5533a2dad0dfe1fe9c93"
+        }
+      ]
+    }
+  ]
+}

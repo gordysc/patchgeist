@@ -1,0 +1,202 @@
+{
+  "date": "2026-10-09",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 72,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added parent thread breadcrumb navigation.",
+          "sha": "5722496b79079ac317a984f3baca8c88f41af070"
+        },
+        {
+          "kind": "New",
+          "text": "Assign a thread details panel shortcut.",
+          "sha": "b1508672a63c4799fed6d9091001de00175d9316"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Cloudflare and other VPN addresses no longer show as Tailscale.",
+          "sha": "ec80933ac8cd02fec5c97b342462ccc9567cdb1e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A logged-out Claude CLI no longer reports as authenticated.",
+          "sha": "563645cf6e104ad930f4c9b209678a77eef07e65"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 32,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Shows full tool error text when expanded.",
+          "sha": "3f8c0285721dace1318dabb55c5de440819810c5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Surface session execution errors in desktop and TUI timelines.",
+          "sha": "40cc0f377bb30c35ad56bebfc57de83097e70995"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Retain unavailable saved session model selection.",
+          "sha": "893d0f2726bf38f68a48d5a88a6e13f4a50a38b3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hid the closed side region over the side terminal.",
+          "sha": "f5309982d01ac72c63fc1b563bebb1e6febfd4b5"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 41,
+      "releases": [
+        "rust-v0.162.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed a TUI crash when asynchronous questions contain multiple lines, preserving line breaks and complete hyperlink destinations.",
+          "tag": "rust-v0.162.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed startup failures caused by differences between a running background server's feature settings and CLI defaults.",
+          "tag": "rust-v0.162.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles marketplace path matching for Windows junctions correctly.",
+          "sha": "2f761ae8210082c21cdd471131fa2118680a6059"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex reports terminal program status with OSC 7501.",
+          "sha": "4bad6d78e9b50f9fa8bd941f1db012ed491ad2da"
+        },
+        {
+          "kind": "Improved",
+          "text": "Explain session creation failures during server shutdown.",
+          "sha": "07757f448f2d3cf475d0f328732c1c277bce8aa1"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds an opt-in feature for subagent model context defaults.",
+          "sha": "8a0437ff34c920af41dd83af71bc8474c452fb10"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.296"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a note in /plugin on a plugin whose hooks are left out because another enabled plugin has the same name.",
+          "tag": "v2.1.296"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed --teleport opening an empty conversation when the session's history could not be read.",
+          "tag": "v2.1.296"
+        },
+        {
+          "kind": "Improved",
+          "text": "Windows: Fixed stdio MCP servers being force-killed at shutdown.",
+          "tag": "v2.1.296"
+        },
+        {
+          "kind": "New",
+          "text": "Added autoCompactWindow to subagent frontmatter and --agents definitions, so a subagent can auto-compact earlier than the main conversation's window.",
+          "tag": "v2.1.296"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed token counts for Haiku 5.5 and other models that take only adaptive thinking.",
+          "tag": "v2.1.296"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed hook output being altered when it contained text resembling a plugin hint tag.",
+          "tag": "v2.1.296"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Read returns images, optional Photon image processor.",
+          "sha": "42a3497d03ad17e308a2299fa824727894f2c0ec"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Loaded symlinked AGENTS.md in nested git worktrees.",
+          "sha": "f1b2e77f5b13b2a199b1052cb79c235451afe7d7"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 25,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed blurred window backgrounds on macOS 27.",
+          "sha": "90d8514059561f0e44af0a32e84e1c329cef3232"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed crashes on tab-indented code blocks.",
+          "sha": "2c99f547ccf6843adca27fc2b17576991d70925e"
+        },
+        {
+          "kind": "New",
+          "text": "Added GPT-6 Astra and Claude Fable 5.1.",
+          "sha": "089abd691765e6ffdfc09a34a29b6c7bbca18067"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed edit predictions for organizations without a subscription.",
+          "sha": "129c68ff4bc136b3fac2557388321374b4e5c858"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 348,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Context window shows 200k for plugin-discovered models.",
+          "sha": "d6a7b4232e5d171395ac2dbef18453937d47fd2e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Kept enriched user prompt history stable.",
+          "sha": "6461c186e5180cbdfdbbfea1d5b9e85e1d6fe3fb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Chat file picker greys out STL and other unlisted files on Android.",
+          "sha": "22a86446cd5149f7da7b11fb6d7ca1390e9eb294"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept pending questions when settings commands arrive.",
+          "sha": "427f926e7c2d763e362f59678c6486b6f2f4aec4"
+        }
+      ]
+    }
+  ]
+}

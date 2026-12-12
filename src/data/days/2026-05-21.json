@@ -1,0 +1,274 @@
+{
+  "date": "2026-05-21",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 92,
+      "releases": [
+        "v1.15.7"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Grok OAuth sign-in, including device-code login.",
+          "tag": "v1.15.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "New sessions now default to the local project.",
+          "tag": "v1.15.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Refined the new desktop UI and moved app update actions into the titlebar.",
+          "tag": "v1.15.7"
+        },
+        {
+          "kind": "New",
+          "text": "Added a new desktop home view, session entry flow, and titlebar.",
+          "tag": "v1.15.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "V2 session APIs now return SessionNotFoundError for missing sessions.",
+          "tag": "v1.15.7"
+        },
+        {
+          "kind": "New",
+          "text": "Added a home screen, session entry point and title bar to the new desktop interface.",
+          "sha": "b207e32249263a9bf9fba5b6d42ac308d618d766"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 35,
+      "releases": [
+        "rust-v0.133.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Goals are now enabled by default, backed by dedicated storage, and track progress across active turns.",
+          "tag": "rust-v0.133.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Removed stale background terminal poll events after a process exits.",
+          "tag": "rust-v0.133.0"
+        },
+        {
+          "kind": "New",
+          "text": "Plugin discovery is easier to inspect, with marketplace-aware list output, installed versions, visible marketplace roots, and remote collection support.",
+          "tag": "rust-v0.133.0"
+        },
+        {
+          "kind": "New",
+          "text": "Extensions can observe more lifecycle events.",
+          "tag": "rust-v0.133.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles auto-review permission profile override correctly.",
+          "sha": "5a6e90599434137b677b7224d995932183844646"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports managed permission profiles in requirements.toml.",
+          "sha": "713a5b1b00d762b2a2a5ec3d6fd44c252205896f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skipped goal replace prompt for completed goals.",
+          "sha": "4acb456bfebcd6c391230cd70a4f66ec23f0a1b2"
+        },
+        {
+          "kind": "New",
+          "text": "Codex allows plugin skills to share plugin-level icon assets.",
+          "sha": "247e22a9f6c46b6c77283e295d7dc621415c273f"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.147",
+        "v2.1.146"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Prompt history no longer records consecutive duplicate entries — recalling a prompt with arrow-up and submitting it again won't add another copy.",
+          "tag": "v2.1.147"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved diff rendering performance for large file edits.",
+          "tag": "v2.1.147"
+        },
+        {
+          "kind": "Improved",
+          "text": "Renamed /simplify to /code-review.",
+          "tag": "v2.1.147"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a rare hang when waiting for scroll to settle on Windows.",
+          "tag": "v2.1.147"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed & in ! command output displaying as &amp;.",
+          "tag": "v2.1.147"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed full-screen strobing in attached background sessions on Windows Terminal while Claude is streaming.",
+          "tag": "v2.1.147"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed flickering in Windows Terminal while streaming replies in an attached background session.",
+          "tag": "v2.1.146"
+        },
+        {
+          "kind": "Improved",
+          "text": "Renamed /simplify to /code-review with an optional effort level.",
+          "tag": "v2.1.146"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed on Windows, removing a background-job worktree no longer follows NTFS junctions into the main repo.",
+          "tag": "v2.1.146"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /background refusing sessions whose only typed input was a skill or custom slash command.",
+          "tag": "v2.1.146"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed GNOME Terminal right-click and middle-click paste not inserting text.",
+          "tag": "v2.1.146"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 10,
+      "releases": [
+        "v0.74.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Changed self-update package-manager commands to pass --ignore-scripts.",
+          "tag": "v0.74.2"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can now access edit tool unified patch.",
+          "sha": "60a55a23991a1033243cb6f6d6e29670b9964c11"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 30,
+      "releases": [
+        "v1.3.6"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added support for Gemini 3.5 Flash in the Google AI model provider.",
+          "tag": "v1.3.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed npm-backed tool installs to better respect npm release-age filters.",
+          "tag": "v1.3.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed crash when opening built-in skill mention in remote projects.",
+          "sha": "0307c7fb355c32e00b0ce913e277ea6b0fddd7c5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed bookkeeping error in tracking of language server IDs when dropping single-file worktree.",
+          "sha": "78b5c0e774d671d6537e46cbe7438b0574a1010e"
+        },
+        {
+          "kind": "New",
+          "text": "Added skills menu item in message editor's context menu.",
+          "sha": "7afcc8792718d49ccb2b58005810b322f54488e1"
+        },
+        {
+          "kind": "New",
+          "text": "Added keybindable action for terminal threads.",
+          "sha": "e024200c67e051822c455cf4bf27694a067fe55d"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 142,
+      "releases": [
+        "v2026.5.20"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Mac app — Updated the About settings copyright year to 2026.",
+          "tag": "v2026.5.20"
+        },
+        {
+          "kind": "New",
+          "text": "Providers/xAI — Added device-code OAuth login so remote and headless setups can authorize xAI without a localhost browser callback.",
+          "tag": "v2026.5.20"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved disabled presentation buttons when adapting and rendering Discord message controls.",
+          "tag": "v2026.5.20"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Doctor — Warned when sandbox tool policy hides configured MCP server tools before provider requests.",
+          "tag": "v2026.5.20"
+        },
+        {
+          "kind": "Improved",
+          "text": "Providers/OpenRouter — Honored provider-level params.provider routing policy for OpenRouter requests, with model and agent params overriding the defaults.",
+          "tag": "v2026.5.20"
+        },
+        {
+          "kind": "Fixed",
+          "text": "WebChat — Cleared stale typing indicators when session change events mark the active chat run complete.",
+          "tag": "v2026.5.20"
+        },
+        {
+          "kind": "New",
+          "text": "Added session entry workflow helpers.",
+          "sha": "cabb55380f84fe745ef23d2f980c8a4a2748da21"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Undefined on transient File changed during read race condition.",
+          "sha": "7f943b5d8f838389167a79af172a78d88d9b207d"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for git and local skill installs.",
+          "sha": "c0312748c4f75047d3cf11a997b4d365f5d2c0d0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Thread install records through plugin load options.",
+          "sha": "dca9cecaeed9577375988e4ccb3d94023d1c7e57"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "date": "2026-06-05",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added managed relay tunnels and APN service.",
+          "sha": "5ae77c0d63ece1a3e3fa5a70bc7717aa7c342756"
+        },
+        {
+          "kind": "Improved",
+          "text": "Dont fail if env-file is unspecified.",
+          "sha": "295b9db113058d33306f9f599d8077710a293f43"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 84,
+      "releases": [
+        "v1.16.2",
+        "v1.16.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Snowflake Cortex provider support.",
+          "tag": "v1.16.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Bedrock sessions hanging before a model response starts.",
+          "tag": "v1.16.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Terminal themes now refresh after live terminal reloads without stale colors or broken highlighting.",
+          "tag": "v1.16.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Edit operations now refuse loose matches that could overwrite the wrong code or replace an existing file by mistake.",
+          "tag": "v1.16.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Permission replies now route through the correct session directory.",
+          "tag": "v1.16.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added managed workspace cloning that keeps dirty and untracked files.",
+          "tag": "v1.16.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored full ACP session replay when loading saved sessions.",
+          "tag": "v1.16.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the experimental session switcher.",
+          "tag": "v1.16.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added moving sessions between workspaces and directories.",
+          "tag": "v1.16.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added proper OpenAI model support through AWS Bedrock.",
+          "tag": "v1.16.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added skill discovery and file-based agent loading.",
+          "tag": "v1.16.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Permission replies now go to the directory associated with the session.",
+          "sha": "3cf1cef7fed55a314b01635a9a2388ef9f257e5e"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 43,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex restores cancelled prompt cursor at end.",
+          "sha": "679a944dbcdd5de1e745172268eb9e050d0d6034"
+        },
+        {
+          "kind": "Improved",
+          "text": "Block active goals after terminal turn errors.",
+          "sha": "c62d79259d0ccd83ad515d3444840e0e0e18059a"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds JSON output for plugin subcommands.",
+          "sha": "bb7d19bc245b9661fbf2391a2d02d9d9139c4fee"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex speeds up terminal interface startup by reusing plugin discovery.",
+          "sha": "055c7a7c53d46517e95f24147980b4523da279db"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.165"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Version 2.1.165 includes bug fixes and reliability improvements.",
+          "tag": "v2.1.165"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pi now shows cache hit rate in footer.",
+          "sha": "db594d3a597ae30e6c1f752b260d3f3faacdb9c5"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 45,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Removed the experimental microphone gain normalization option.",
+          "sha": "b762980b3e618d69490c03e6565b463e24f49897"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed spurious git diff for symlinked files.",
+          "sha": "0ee1a808bcd61931356470dd039bf0457e27dc0e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed agent permission row flicker when scrolled away from a tall plan.",
+          "sha": "1cecd7d66a5f962301d8a06da1b16b5f371f9307"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed macOS system font fallback cascade append.",
+          "sha": "486cf9ef3c08d7fe5d796915c08962ca8a14f8e5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Enabled ACP session usage and deletion features.",
+          "sha": "56b71271c4d95f3c76afa37c33bfa73f1367a947"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 208,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The lower margin of the settings view now adapts to the layout.",
+          "sha": "17ab517047ead979971779d176d74ebabdd5f218"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "date": "2026-10-06",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 105,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Tell users when an idle tunnel was removed.",
+          "sha": "6b456a9618c35f2fa525f6dfc9ef9b0ff01471b8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Diff panel no longer re-renders every file header each time a patch arrives.",
+          "sha": "f21d6da51c9aa78ea12e7f13a378f55f1e63cb38"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Opened pull request row actions on right-click.",
+          "sha": "d8d037eae1b77a77f372fd1afd2662a31ebe37c8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Showed attempted paths in file preview errors.",
+          "sha": "876f8656e310f365eab98678e68bcc45615fec7f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A context record that cannot be encoded no longer fails the send.",
+          "sha": "13aabf3d7d0ec13e902234e86d3df27149c0e4a9"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 53,
+      "releases": [
+        "v1.18.35"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added canonical redirects and JSON and Markdown data formats for agent-readable stats.",
+          "tag": "v1.18.35"
+        },
+        {
+          "kind": "Fixed",
+          "text": "xAI tool results now include supported images, while unsupported image formats are skipped.",
+          "tag": "v1.18.35"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Exposed effort-update and thinking-binding overrides on model compatibility.",
+          "sha": "59e59534434ed84be63ad2af966f2b8717ed3470"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Tighten cwd, cancel, delete, and terminal auth handling.",
+          "sha": "f17b15eaa52ab97db1fead6b4f27d38cdced7403"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 77,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles windows 10 drive-letter opens for no-follow filesystem operations correctly.",
+          "sha": "9545947c6da3f8ecc9a94eefd3d81e8799f185ec"
+        },
+        {
+          "kind": "Improved",
+          "text": "Apps can now access detailed agent tree shutdown failure reports.",
+          "sha": "24edd7b89026865149d58d0a090694a2146b6d3c"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds bounded diagnostics for agent spawn failures.",
+          "sha": "c0c230e6730b3b3c9101b8aff4b9aea4027cea5b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves live terminal interface settings when configuration reloads fail.",
+          "sha": "eb2d3c6416e0db91b462f1853445145fceb43d89"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves tool declaration mode across resumed context windows.",
+          "sha": "e79c498b5e44352eb1543d5631bdaec0a57bae58"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.292",
+        "v2.1.291"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added workflow agents to the agent.spawn mod hook, with their run and index, so a mod can refuse them.",
+          "tag": "v2.1.292"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed sandboxed commands being able to read the staged file copies of /ultrareview uploads under ~/.claude/seed-admin.",
+          "tag": "v2.1.292"
+        },
+        {
+          "kind": "Improved",
+          "text": "Security: Fixed PreToolUse hook approvals and auto mode bypassing the permission prompt for file reads from network (UNC) paths.",
+          "tag": "v2.1.292"
+        },
+        {
+          "kind": "New",
+          "text": "Added prompt.autocomplete, an event a mod hooks to add its own rows to the prompt box's autocomplete list.",
+          "tag": "v2.1.292"
+        },
+        {
+          "kind": "New",
+          "text": "Added prompt caching to $.model.complete for mods: prompt and system take blocks of text, and cache: true on a block caches the request up to it.",
+          "tag": "v2.1.292"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Grep and Glob reporting no matches when the file or folder they were given could not be read.",
+          "tag": "v2.1.292"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a regression in 2.1.290 where cloud sessions could drop answers to permission prompts.",
+          "tag": "v2.1.291"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a regression in 2.1.288 where the last messages of a session could be lost when quitting.",
+          "tag": "v2.1.291"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.3.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Changed the default Verbosity setting from high to medium.",
+          "tag": "1.3.0"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 31,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pi now uses llama.cpp classifier models natively.",
+          "sha": "f6127a1bf907dec9b77be60e6a46db4b9668f081"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi reports settings failures when checking kept context retention.",
+          "sha": "ae92585d3b3e5f1e4b123d14a34314d826d8d9f5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Lead the model context with the initial system message.",
+          "sha": "92216fa15c18473d75987f2a6af4d108e6ebec73"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Improved error messages when missing parameters.",
+          "sha": "6ec43d631972c29422e1915bd6fd597bffa5a88d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed worktree creation on Windows remote from Unix host.",
+          "sha": "fdc1005e71c2501d587471fde4762e487e0f7902"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed LSP workspace folders for single-file worktrees.",
+          "sha": "0418cb5b60e89278e95af1a7b73382343e122ba8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed agent file link navigation.",
+          "sha": "72d073d6423b0bf7e04aa87567a308d19617b7f2"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 286,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Opened the Subagents panel from the chat's subagent count and names.",
+          "sha": "bf43db32f88a48d623b54e64870c9271ea7b4945"
+        },
+        {
+          "kind": "Improved",
+          "text": "Acknowledge chat sends before skill preparation.",
+          "sha": "e532b82827670ccf49105e8399a9e121772c3f60"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hid web search when no provider is configured.",
+          "sha": "eea001248e7fad3698293b36fa9f761904de59c1"
+        },
+        {
+          "kind": "New",
+          "text": "Added seven character variants to the Lobsterdex.",
+          "sha": "334261673e8e5e68fe876304c4cc0f029770d525"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Re-throw non-ENOENT/ENOTDIR errors in root memory file lookup.",
+          "sha": "5aafce8b0c63732813f885c9ab8e26480fd778c1"
+        }
+      ]
+    }
+  ]
+}

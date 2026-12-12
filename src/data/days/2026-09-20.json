@@ -1,0 +1,144 @@
+{
+  "date": "2026-09-20",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Honor whitespace settings in pull request diffs.",
+          "sha": "4a560b4e4ebb37efb7f57805ba79e37f5500bdca"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The Run on / Workspace menu closes after a pick.",
+          "sha": "7ade2d2c6b37df6f1bc879bfcbf64658b7af2554"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept narrow chat headers readable and aligned.",
+          "sha": "c14f6015bfe479d313355cb234af1a5c16dbb15f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Aligned menu item icons in pull request detail panel.",
+          "sha": "7445aa733ada33e45289e5aa5055f79142556513"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 39,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Polish browser panel states and navigation.",
+          "sha": "1f73b4806b47d9277029c592d004b9180d2fd0ef"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 40,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports stadium nodes in Mermaid terminal diagrams.",
+          "sha": "2426ed7684c87f9a627c60b54271cfed77c979df"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds /tui to choose the terminal UI mode for the next launch.",
+          "sha": "2f34d236f533f5248263628e44d474616e545494"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex honors the effective terminal color level in activity charts.",
+          "sha": "d99213289f9abe6daeefa50cde67634d9ea6eeed"
+        },
+        {
+          "kind": "Improved",
+          "text": "Streamline agent command-center shortcuts and layout.",
+          "sha": "93b44c3a73ad9dfae709751c231a8b512d9eabf3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves voice playback across pauses and packet bursts.",
+          "sha": "282d655defa03bbad7925785e9e059a7d5c871bb"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 15,
+      "releases": [
+        "v0.86.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed inherited Cerebras models advertising unsupported strict tool schemas.",
+          "tag": "v0.86.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Enabled Node's persistent compile cache before loading the bundled CLI runtime, reducing repeat launch time.",
+          "tag": "v0.86.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /bug descriptions dropping line breaks from pasted diagnostics.",
+          "tag": "v0.86.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed inherited z.ai Prompt too long errors not being recognized as context overflow.",
+          "tag": "v0.86.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi restores OSC 52 clipboard fallback for headless sessions.",
+          "sha": "6dff740fab3f080858726ad727e2f4cbb93a8b1d"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Import VS Code files.exclude into file scan exclusions.",
+          "sha": "8d085f19283dd62f432b72101e6cf9c20878a1b5"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 558,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enabled structured Tool Search by default.",
+          "sha": "729c6b1cc3d0f4aecfceb9af36a815acbdc8f799"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled desktop sharing by default with Mac and Tauri settings.",
+          "sha": "7d4725621e9027a8e941f7d7fc81c2ff4f1ad8ac"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Showed run errors after missed chat notifications.",
+          "sha": "963aa2395617486a4d772f566e5799f372a52fbf"
+        },
+        {
+          "kind": "New",
+          "text": "Simplified chat input and unify attachment selection.",
+          "sha": "4a39ca6539cc5cb7555ec5652be106faf93fd1e7"
+        }
+      ]
+    }
+  ]
+}

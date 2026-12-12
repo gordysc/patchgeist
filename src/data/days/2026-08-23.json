@@ -1,0 +1,124 @@
+{
+  "date": "2026-08-23",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Redesign skills in $ menu and in / menu.",
+          "sha": "9da0fab08e0ee444affdfb4916e294c579158bb6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Give sidebar project menu rows the same side padding as other menus.",
+          "sha": "fdd1572b69537c95e31b45fdfafe88bbe964807a"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 84,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Restored summaries of compacted conversations.",
+          "sha": "0a5349c51cbead94a2b2c6e63f4dfa1a239bb478"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 26,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Codex preserves content kinds during image preparation.",
+          "sha": "479c8c8924eaafdeb56e86154cd19ff0805839e4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves content annotations when rolling back model switches.",
+          "sha": "bd0d4a23e3d276d6c4addcf12da40042b9c0b4df"
+        },
+        {
+          "kind": "Improved",
+          "text": "Annotate user input and contextual fragments with content kinds.",
+          "sha": "4582c0a498158063760309c48214a0416a81488a"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.241"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Version 2.1.241 includes bug fixes and reliability improvements.",
+          "tag": "v2.1.241"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi now uses windows-friendly keybinding defaults.",
+          "sha": "27b7a626de0e36845feb0c21d6da77352dd4834a"
+        },
+        {
+          "kind": "New",
+          "text": "Included context in Radius session shares.",
+          "sha": "460191cfcf27d60ff81fc0178812f4ff09e8df06"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Apps can now access finish reason compatibility override.",
+          "sha": "a470b121bf683b4c2b9fc0b3a7c807de7e0cfe9c"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Improved the Linux uninstall instructions.",
+          "sha": "bcf033f8a0bfe24f188c52f7b5852c99239c1ceb"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 230,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Avoided Safari file-link paint artifacts.",
+          "sha": "9e6421b09c397d0879cdc7329e66c2c1fc53b9ae"
+        },
+        {
+          "kind": "New",
+          "text": "Link chat and presence identities to their activity feed.",
+          "sha": "2113967a0680db5beb3b60b7e1b9f6102a9f5a51"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stopped a pending approval countdown from re-rendering the whole chat every second.",
+          "sha": "008412212f4334bf9fe83d36d3f93364991e2302"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented stale Now Playing after ownership changes.",
+          "sha": "bb6e4b1dee8687495d593b062c437d28f3dfb95a"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "date": "2026-02-24",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 34,
+      "releases": [
+        "v1.2.11"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added workspace-serve command (experimental).",
+          "tag": "v1.2.11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed plugin resolution with createRequire fallback on Windows.",
+          "tag": "v1.2.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Normalized backslash paths in config rel() and file ignore on Windows.",
+          "tag": "v1.2.11"
+        },
+        {
+          "kind": "New",
+          "text": "Added 50ms tolerance for NTFS mtime precision in Windows FileTime assertions.",
+          "tag": "v1.2.11"
+        },
+        {
+          "kind": "New",
+          "text": "Added experimental endpoint to list all sessions.",
+          "tag": "v1.2.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "ACP both live and load share synthetic pending status preceding actual data.",
+          "tag": "v1.2.11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved native path separators in file path helpers.",
+          "sha": "082f0cc12734ccc961797ab9a63dd88a2ce3eed5"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 34,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles @mention token parsing in chat composer correctly.",
+          "sha": "74cebceed7e4a826d355ff66daea7b635a83aba7"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.52",
+        "v2.1.51"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "VS Code: Fixed extension crash on Windows (\"command 'claude-vscode.editor.openLast' not found\").",
+          "tag": "v2.1.52"
+        },
+        {
+          "kind": "New",
+          "text": "Added claude remote-control subcommand for external builds, enabling local environment serving for all users.",
+          "tag": "v2.1.51"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a security issue where HTTP hooks could interpolate arbitrary environment variables from header values.",
+          "tag": "v2.1.51"
+        },
+        {
+          "kind": "Improved",
+          "text": "Tool results larger than 50K characters are now persisted to disk (previously 100K).",
+          "tag": "v2.1.51"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for custom npm registries and specific version pinning when installing plugins from npm sources.",
+          "tag": "v2.1.51"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 3,
+      "releases": [
+        "v0.55.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Project resources now take precedence over user wide resources with the same name.",
+          "tag": "v0.55.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Extension name conflicts no longer unload later extensions, and the first registered command or tool wins.",
+          "tag": "v0.55.0"
+        },
+        {
+          "kind": "New",
+          "text": "Project resources take priority over global resources.",
+          "sha": "f0379384fe41bc937df66a41fbd7e86898798b83"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 45,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed clipboard selection range for multi-line copy-and-trim.",
+          "sha": "c5aea777ea6f8b94a73c1a9da75ab291420151ce"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic on duplicate status entries in git status parsing.",
+          "sha": "ca0fffb927b9bd94b884b7180f3d8779c3583a98"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated linux.md to add Ubuntu community packages.",
+          "sha": "ca7d48a75f5e79b6d767b600a3c4d86aecbfbb08"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed diff view buttons not working when project diff or branch diff is empty.",
+          "sha": "512f1f60f2920dd7450866b42dfdb2e25fc2d9af"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 340,
+      "releases": [
+        "v2026.2.23"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The browser now defaults to trusted-network mode, which permits private network access.",
+          "tag": "v2026.2.23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Agents/Reasoning — When model-default thinking is active, keep auto-reasoning disabled unless explicitly enabled.",
+          "tag": "v2026.2.23"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agents/Bootstrap — Cached bootstrap file snapshots per session key and clear them on session reset/delete.",
+          "tag": "v2026.2.23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Agents/Reasoning — Avoided classifying provider reasoning-required errors as context overflows so these failures no longer trigger compaction-style overflow recovery.",
+          "tag": "v2026.2.23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Auto-reply/Inbound metadata — Moved dynamic inbound flags (reply/forward/thread/history) from system metadata to user-context conversation info.",
+          "tag": "v2026.2.23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Security/Config — Redact sensitive-looking dynamic catchall keys in config.get snapshots and preserve round-trip restore behavior for those redacted sentinels.",
+          "tag": "v2026.2.23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Security/Skills — Harden skill-creator packaging by skipping symlink entries and rejecting files whose resolved paths escape the selected skill root.",
+          "tag": "v2026.2.23"
+        },
+        {
+          "kind": "Breaking",
+          "text": "You must specify allowed Control UI origins for connections outside the local machine.",
+          "sha": "223d7dc23d73bdddd7d221d7ddbecafe5d03bfcb"
+        },
+        {
+          "kind": "New",
+          "text": "Added coming-soon voice and screen tabs.",
+          "sha": "bb27884474d939c162dbb2f31623908b6525f470"
+        },
+        {
+          "kind": "New",
+          "text": "Added connect tab screen with setup and manual modes.",
+          "sha": "c015382a77e707ab577e79fcddf5c7d1d053466d"
+        },
+        {
+          "kind": "New",
+          "text": "Warn on likely multi-user trust-model mismatch.",
+          "sha": "4d124e4a9b755d012eb81c9a44746eaaedacc9c1"
+        }
+      ]
+    }
+  ]
+}

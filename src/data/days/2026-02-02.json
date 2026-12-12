@@ -1,0 +1,179 @@
+{
+  "date": "2026-02-02",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 95,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added User-Agent header for GitLab AI Gateway requests.",
+          "sha": "cf8b033be1cbe9f20bc0921d9920a66c0d95c704"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Respected terminal transparency in system theme.",
+          "sha": "965f32ad634d208bbb34c5a9bb12e501a009378b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Session title generation with OpenAI models.",
+          "sha": "bd9d7b3221ae144ff098c5fbb688edc75e755d3b"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 24,
+      "releases": [
+        "rust-v0.94.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Plan mode is now enabled by default with updated interaction guidance in the plan prompt.",
+          "tag": "rust-v0.94.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Unarchiving a thread updates its timestamp so sidebar ordering refreshes.",
+          "tag": "rust-v0.94.0"
+        },
+        {
+          "kind": "New",
+          "text": "Skills can be loaded from .agents/skills, with clearer relative-path instructions and nested-folder markers supported.",
+          "tag": "rust-v0.94.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Emit a separate metric when the user cancels UAT during elevated setup.",
+          "sha": "a5066bef7899a99279ed9172a8d31692d4146c0c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nicer highlighting of slash commands, /plan accepts prompt args and pasted images.",
+          "sha": "3392c5af243821c85c3b816cbb0623a795a91385"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 19,
+      "releases": [
+        "v0.51.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Extension API switchSession: Extensions can now programmatically switch sessions via ctx.switchSession(sessionPath).",
+          "tag": "v0.51.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed scoped models not finding valid credentials after logout.",
+          "tag": "v0.51.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed emoji cursor positioning in editor input.",
+          "tag": "v0.51.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pause stdin before restoring raw mode to prevent SSH session close.",
+          "sha": "f431f626090371fbf2d1d323593bbb5e446da5a4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Filter out commands conflict with builtins.",
+          "sha": "29e2997f41030843fe2b0b5e0054515810b79a87"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 35,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added support for opening the terminal in the current file directory.",
+          "sha": "6d772579e10af0d99d52c193116113e8f1bf96d0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented terminal cursor stretching by always using cell width.",
+          "sha": "af0e45e04649f743fd477278c8c5f3a4350756fe"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed issues with predicted cursor positions.",
+          "sha": "162f3efdd9be31cc41fb830a24ea9ed0ecbac475"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic when inserting context prefix with multi-byte characters.",
+          "sha": "9ee0f08944f4191111b9b304375bdbf103ffb6e1"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 121,
+      "releases": [
+        "v2026.2.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Auto-reply — Avoided referencing workspace files in /new greeting prompt.",
+          "tag": "v2026.2.1"
+        },
+        {
+          "kind": "New",
+          "text": "Agents — Added system prompt safety guardrails.",
+          "tag": "v2026.2.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Telegram — Used shared pairing store.",
+          "tag": "v2026.2.1"
+        },
+        {
+          "kind": "New",
+          "text": "Agents — Added OpenRouter app attribution headers.",
+          "tag": "v2026.2.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Gateway — Inject timestamps into agent and chat.send messages.",
+          "tag": "v2026.2.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Web UI — Refine chat layout + extend session active duration.",
+          "tag": "v2026.2.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added PTT chat + nodes CLI.",
+          "sha": "b7aac92ac4511683c4bf44f4119496227286f909"
+        },
+        {
+          "kind": "New",
+          "text": "Added core state and logic for scroll control.",
+          "sha": "2af977f947c9f3c9964e0d0fe1b8f371392cfbf1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Skipped audio files from text extraction to prevent binary processing.",
+          "sha": "f49297e2c116281b9ffc292297e83a1d4781ea33"
+        },
+        {
+          "kind": "New",
+          "text": "Added gateway subcommand and cloud-compatible flags.",
+          "sha": "1a05ee941e7df648cd8349237cde824341a1bbdb"
+        }
+      ]
+    }
+  ]
+}

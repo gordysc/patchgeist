@@ -1,0 +1,290 @@
+{
+  "date": "2026-02-25",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 32,
+      "releases": [
+        "v1.2.14",
+        "v1.2.13",
+        "v1.2.12"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added message delete endpoint.",
+          "tag": "v1.2.14"
+        },
+        {
+          "kind": "Improved",
+          "text": "Consume stdout concurrently with process exit in auth login.",
+          "tag": "v1.2.14"
+        },
+        {
+          "kind": "Improved",
+          "text": "The notes for v1.2.13 list no user-facing changes.",
+          "tag": "v1.2.13"
+        },
+        {
+          "kind": "New",
+          "text": "Added Go SDK code generation script.",
+          "tag": "v1.2.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Import custom tools via file URL.",
+          "tag": "v1.2.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Enhance Windows app resolution and UI loading states.",
+          "tag": "v1.2.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Await git ID cache write in project module.",
+          "tag": "v1.2.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Corrected Copilot provider description in i18n files.",
+          "sha": "286992269623bcb410f0de89e128ff14361d5e97"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 52,
+      "releases": [
+        "rust-v0.105.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "You can now dictate prompts by holding the spacebar to record and transcribe voice input directly in the TUI.",
+          "tag": "rust-v0.105.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Linux sandboxed commands now get a minimal /dev, fixing failures in tools that need entropy or other standard device nodes.",
+          "tag": "rust-v0.105.0"
+        },
+        {
+          "kind": "New",
+          "text": "The TUI now syntax-highlights fenced code blocks and diffs, adds a /theme picker with live preview, and uses better theme-aware diff colors for light and dark terminals.",
+          "tag": "rust-v0.105.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Long links in the TUI stay clickable when wrapped, which also fixes related clipping and layout issues in several views.",
+          "tag": "rust-v0.105.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Removed the steering feature flag.",
+          "sha": "e76b1a28535e1e1fa9a4776e6f1bd90ba3dcc470"
+        },
+        {
+          "kind": "New",
+          "text": "Updated Docker image digest to reflect.",
+          "sha": "6cb2f02ef8b73aaaa8f01e6aad04f333ce6e2a9a"
+        },
+        {
+          "kind": "New",
+          "text": "Scope execve session approvals by approved skill metadata.",
+          "sha": "a6a5976c5acae2ef55bf59828934fc098370aebe"
+        },
+        {
+          "kind": "New",
+          "text": "Zsh-fork forces scripts/**/* for skills to trigger a prompt.",
+          "sha": "59398125f67d570dcac522fc61024b9e278173fa"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds network approval persistence plumbing.",
+          "sha": "c086b36b58837ca0b8aa5721d84de8b215ab3de1"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.58",
+        "v2.1.56",
+        "v2.1.55",
+        "v2.1.53"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Expanded Remote Control to more users.",
+          "tag": "v2.1.58"
+        },
+        {
+          "kind": "Improved",
+          "text": "VS Code: Fixed another cause of \"command 'claude-vscode.editor.openLast' not found\" crashes.",
+          "tag": "v2.1.56"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed BashTool failing on Windows with EINVAL error.",
+          "tag": "v2.1.55"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a UI flicker where user input would briefly disappear after submission before the message rendered.",
+          "tag": "v2.1.53"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a panic (\"switch on corrupted value\") on Windows.",
+          "tag": "v2.1.53"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a crash that could occur when spawning many processes on Windows.",
+          "tag": "v2.1.53"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed bulk agent kill (ctrl+f) to send a single aggregate notification instead of one per agent, and to properly clear the command queue.",
+          "tag": "v2.1.53"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi now uses getAgentDir for user agents path.",
+          "sha": "7390f830de72a60fc226dd455ce091e967e52d28"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Handled typebox alias path separators on windows.",
+          "sha": "49394349979dba2e72f7a08e7eaf14393b59a7f2"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled adaptive thinking for sonnet 4.6 and clamp xhigh effort.",
+          "sha": "e9d0074fa64604b7eb63801168e0e7d143c99dc1"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 54,
+      "releases": [
+        "v0.225.9"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Deprecated OpenAI models were removed, and the agent thinking tool was replaced by model native thinking APIs.",
+          "tag": "v0.225.9"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Agent diffs no longer replace the Git diff by default, and can be reviewed in the action log or by restoring the old setting.",
+          "tag": "v0.225.9"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added support for controlling thinking effort levels with supported models using the Zed provider.",
+          "tag": "v0.225.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a possible crash when updating excerpts in multibuffers.",
+          "tag": "v0.225.9"
+        },
+        {
+          "kind": "New",
+          "text": "ACP: Exposed session history for the following external agents: Auggie, Claude Agent, Codex, Factory Droid, Junie, Kimi CLI, Mistral Vibe, and OpenCode.",
+          "tag": "v0.225.9"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added agent panel restoration.",
+          "tag": "v0.225.9"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Agent server connections no longer accept a root directory parameter.",
+          "sha": "afadd4bca4234d4da8538822064ec7ce8fa9835d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic in message editor paste.",
+          "sha": "0caaecc8c5a3a5d72517f558910aae7d9baffb20"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed RefCell borrow panic when callbacks register new callbacks.",
+          "sha": "533cdb899b90f0d0e7a59059ac7af9c0a70b8d13"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 166,
+      "releases": [
+        "v2026.2.24"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Heartbeat messages no longer go to direct chats by default.",
+          "tag": "v2026.2.24"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Sandbox containers can no longer join another container’s network namespace by default.",
+          "tag": "v2026.2.24"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Auto-reply/Heartbeat queueing — Dropped heartbeat runs when a session already has an active run instead of enqueueing a stale followup.",
+          "tag": "v2026.2.24"
+        },
+        {
+          "kind": "New",
+          "text": "Added provider-agnostic Talk configuration with legacy compatibility, and expose gateway Talk ElevenLabs config metadata for setup/status surfaces.",
+          "tag": "v2026.2.24"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Messaging tool dedupe — Treated originating channel metadata as authoritative for same-target message.send suppression in proactive runs (heartbeat/cron/exec-event).",
+          "tag": "v2026.2.24"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Doctor/Plugins — Auto-enable now resolves third-party channel plugins by manifest plugin id (not channel id).",
+          "tag": "v2026.2.24"
+        },
+        {
+          "kind": "Fixed",
+          "text": "macOS/Menu bar — Stopped reusing the injector delegate for the \"Usage cost (30 days)\" submenu to prevent recursive submenu injection loops when opening cost history.",
+          "tag": "v2026.2.24"
+        },
+        {
+          "kind": "New",
+          "text": "Added narrow-screen A2UI layout overrides.",
+          "sha": "f701224a699feb01873fd7bbf4732cdeca4d2d84"
+        },
+        {
+          "kind": "New",
+          "text": "Added screen-tab canvas restore flow.",
+          "sha": "1c0c58e30dadfe263350fe3029d178384e24be90"
+        },
+        {
+          "kind": "New",
+          "text": "Redesign voice mode layout for full-height conversation.",
+          "sha": "10a1593e0c61cfa3242c9205e098ec17c872fca2"
+        }
+      ]
+    }
+  ]
+}

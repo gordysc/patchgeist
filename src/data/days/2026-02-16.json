@@ -1,0 +1,210 @@
+{
+  "date": "2026-02-16",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added shortcuts for terminal close and chat with same Git state.",
+          "sha": "c42d6a6a6489c89d56830cdba7fee752afef5c14"
+        },
+        {
+          "kind": "New",
+          "text": "Added terminal word and line navigation arrow shortcuts.",
+          "sha": "765f4cd00bb05b4111f1279a8dac47b36665fccd"
+        },
+        {
+          "kind": "Improved",
+          "text": "Renamed local chat shortcut and surface terminal close hints.",
+          "sha": "bc22a71f10acf5d56ebc6f7b13966a7fc8fdc504"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed top-right toast enter and exit transforms.",
+          "sha": "5242bbbaded1389ba117dae8089f6d7f505bc2a5"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 24,
+      "releases": [
+        "v1.2.6"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added dfmt formatter support for D language files.",
+          "tag": "v1.2.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed inaccurate tips in TUI.",
+          "tag": "v1.2.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed unnecessary per-message title LLM calls.",
+          "tag": "v1.2.6"
+        },
+        {
+          "kind": "New",
+          "text": "Added cljfmt formatter support for Clojure files.",
+          "tag": "v1.2.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Made use of server dir path for file references in prompts.",
+          "sha": "16332a858396c23c1bf6fa673964ae306d5414ab"
+        },
+        {
+          "kind": "New",
+          "text": "Added session delete command.",
+          "sha": "b0afdf6ea4c016c46762b649adc30c0456814a43"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Normalize Linux Wayland/X11 backend and decoration policy.",
+          "sha": "60807846a92be5ab75367d8ca14b6b1bc697aebe"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now shows user warning when using default fallback metadata.",
+          "sha": "060a320e7dc2f64f5f8ef444a0b9c29a2e10f053"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Only emit unknown model warning on user turns.",
+          "sha": "bdea9974d9f41bc295defc1b7c4c0b4739913444"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.44"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed auth refresh errors.",
+          "tag": "v2.1.44"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Improved how Pi stores settings and handles errors while saving them.",
+          "sha": "de2736bad0bdc8998ab583c44af3aa8e4a519199"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 40,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Removed the endpoint for creating user access tokens.",
+          "sha": "2839506516f0b21e03604ee026318151e25b2caf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed thermal state notifications on intel macOS.",
+          "sha": "2c59293b69889610eba8f54920cca64c387308ba"
+        },
+        {
+          "kind": "New",
+          "text": "Added git init button to empty repository state.",
+          "sha": "909c147b4bf1a976b81cfaa36dbc862339521498"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled 'Add to Agent Thread' in worktree-less windows.",
+          "sha": "cf09993ab58d7a75bda95a7b36a9ebac13913496"
+        },
+        {
+          "kind": "Improved",
+          "text": "Allowed permissions on existing terminal tool calls.",
+          "sha": "c5bfa93bfbb6bfc2bf45fcfaea3ee31d70c0a3f3"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 877,
+      "releases": [
+        "v2026.2.15"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Gateway/Security — Redact sensitive session/path details from status responses for non-admin clients.",
+          "tag": "v2026.2.15"
+        },
+        {
+          "kind": "Improved",
+          "text": "Unlock rich interactive agent prompts with Components v2 (buttons, selects, modals, and attachment-backed file blocks) so for native interaction through Discord.",
+          "tag": "v2026.2.15"
+        },
+        {
+          "kind": "Improved",
+          "text": "Subagents — Nested sub-agents (sub-sub-agents) with configurable depth.",
+          "tag": "v2026.2.15"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Dev tooling — Harden git pre-commit hook against option injection from malicious filenames.",
+          "tag": "v2026.2.15"
+        },
+        {
+          "kind": "Improved",
+          "text": "Components v2 UI + embeds passthrough + exec approval UX refinements (CV2 containers, button layout, Discord-forwarding skip).",
+          "tag": "v2026.2.15"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Sandbox — Preserved array order in config hashing so order-sensitive Docker/browser settings trigger container recreation correctly.",
+          "tag": "v2026.2.15"
+        },
+        {
+          "kind": "New",
+          "text": "Added GOALS.md and SOUVENIR.md template files.",
+          "sha": "1a9a2e396f739772933aafe95be47bc162cdfa1a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated action rows for select interactions.",
+          "sha": "d1aa2323bd56cc4aff65856760d2ca81b3a3e631"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Doctor refers to deprecated auth command.",
+          "sha": "0af795287a02933b71bc7cdaf49eb59510a0aee0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Used proper pi-mono dark theme colors for export HTML.",
+          "sha": "ffe700bf94c7f49fdc861801fbd44d0fa72a5172"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed cross-agent session file paths in multi-agent setups.",
+          "sha": "90774c098ade256999a012ca32e1f6d12db22514"
+        }
+      ]
+    }
+  ]
+}

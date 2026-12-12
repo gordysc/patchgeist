@@ -1,0 +1,291 @@
+{
+  "date": "2026-11-09",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 68,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Web text in macOS browsers now uses the browser’s font smoothing.",
+          "sha": "962c79007a36e565ded5302a4c63eef956ec82e1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rune can decode GIF, WebP, BMP, ICO, and AVIF images, and animate GIF, WebP, and APNG.",
+          "sha": "d7946ee3d8a9cd1341492c0cb9a6eaa76d84a016"
+        },
+        {
+          "kind": "Improved",
+          "text": "The web app’s first-load font now includes Greek and Cyrillic characters.",
+          "sha": "f3160022ede63bca8354c1c85e5e4d3ab54937cb"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 124,
+      "releases": [
+        "v0.1.8"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Medium windows float the sidebar over the page.",
+          "tag": "v0.1.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The iPad inspector hides the sidebar where the page would get too narrow.",
+          "tag": "v0.1.8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Narrow agent awareness startup reads.",
+          "tag": "v0.1.8"
+        },
+        {
+          "kind": "New",
+          "text": "Listed Claude models reported by Claude Code.",
+          "tag": "v0.1.8"
+        },
+        {
+          "kind": "New",
+          "text": "Without an inspector column, the inspector is a sheet.",
+          "tag": "v0.1.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "iPad workspace tabs live in the sidebar and leave with it.",
+          "tag": "v0.1.8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Appearance settings no longer re-probe fonts on every open.",
+          "sha": "dca297cd1aefabb8258ad737a1dd0d91198a8179"
+        },
+        {
+          "kind": "Improved",
+          "text": "Switching threads no longer re-renders every sidebar row.",
+          "sha": "a0056dddb15fb6295dcbd2cbfd583c289e264c19"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changing file counts no longer re-render the chat view.",
+          "sha": "c1463af2055457c0d80978b6e32af2c9c84cf73d"
+        },
+        {
+          "kind": "New",
+          "text": "Long-press an image to save it to Photos.",
+          "sha": "9028d760b49e523145ff5a7fe92592f2b47ecd96"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Settings say custom instructions cover pull request descriptions.",
+          "sha": "8ab427c6077f1e8b75ea608a363006ccb697f5f6"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 59,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Time warming from the model's cache.ttl by default.",
+          "sha": "039765b0332a067b5ddad5b858288d1b239c360f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stopped warming a session after a ping misses the cache.",
+          "sha": "183007831d9d1f87ac16c762d4000c3fe8809660"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Shows the picked question answer as a raised card.",
+          "sha": "524afbb2bb0415f149ce3b5bed55b9783d65a79a"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enabled model catalog discovery with gateway OAuth.",
+          "sha": "6222faa3c463442b3788b2690108568786f6ffc7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Route terminal interface question answers through Cloud message admission.",
+          "sha": "e1cc96712f9ad4f5404fe821b9eba7ff29598816"
+        },
+        {
+          "kind": "Improved",
+          "text": "Preferred native clipboard images on macOS and honor image orientation.",
+          "sha": "0598a96e9361485fd4cd02f9c287aca627ad6ee1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Dismiss the model switch prompt when account usage recovers.",
+          "sha": "05cf8eeb14597044164d81b5ad12bd81d5f003b5"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.321"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Claude Fable 5.2 (claude-fable-5-2), now the default Fable model — 1M context, $8/$40 per Mtok with $0.20/Mtok cache reads.",
+          "tag": "v2.1.321"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a case where Bash permission checks judged a file write from the wrong folder and didn't prompt.",
+          "tag": "v2.1.321"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved how soon a Remote Control session whose process crashed can pick up a new message.",
+          "tag": "v2.1.321"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed deny rules and protected-file prompts not applying to the file that a cp or mv into a directory writes.",
+          "tag": "v2.1.321"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /config showing Manual as the default permission mode when new sessions start in auto mode.",
+          "tag": "v2.1.321"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a case where a read-only Bash command ran outside the sandbox without a permission prompt.",
+          "tag": "v2.1.321"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 49,
+      "releases": [
+        "v1.5.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Custom grep file readers no longer provide context lines, and remote search integrations should override the grep executor.",
+          "tag": "v1.5.1"
+        },
+        {
+          "kind": "Breaking",
+          "text": "OpenAI compatible models now omit an empty tools array, with a compatibility setting for proxies that still require it.",
+          "tag": "v1.5.1"
+        },
+        {
+          "kind": "New",
+          "text": "Pi update now lists each updated package with its npm version or git commit change.",
+          "tag": "v1.5.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Images in steering and follow-up messages.",
+          "tag": "v1.5.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Upgraded terminal Mermaid rendering to support more diagram types.",
+          "tag": "v1.5.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added GLM 5.3 to the Qwen Token Plan Individual model allowlist.",
+          "tag": "v1.5.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added syntax highlighting for Dart, Nix, Groovy, and Gradle files in read and write views.",
+          "tag": "v1.5.1"
+        },
+        {
+          "kind": "New",
+          "text": "The Familiar session and session management in the conversations tool.",
+          "sha": "03d97feaeb6880d3a929dee9acf60e2567252ce0"
+        },
+        {
+          "kind": "New",
+          "text": "Type-to-filter search in the terminal interface /settings list, as in pi.",
+          "sha": "02dbf8c5ee40f43804fd810ed04ccd79ada94fe2"
+        },
+        {
+          "kind": "New",
+          "text": "List preferred partner providers first in /login and /logout.",
+          "sha": "683a7a868f98ebf6d768d85e7a2d0133061d8f7a"
+        },
+        {
+          "kind": "New",
+          "text": "Resizable desktop sidebar, dragged at its edge and remembered per browser.",
+          "sha": "661608b72197940c6238bd2059a0f6d098d3e411"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 25,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed status entry icons overlapping right-side UI in narrow git panel.",
+          "sha": "96508041c7dbd7a302d2bf754ade77c3af107e8f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed opening zed://file and file:// links with a drive letter on Windows.",
+          "sha": "13d1a56e7879b10140bb5f12be6ba97c77e25784"
+        },
+        {
+          "kind": "New",
+          "text": "Adds support for opening files by abs path in the file finder.",
+          "sha": "483b746b568256e125538769ce5474a5347069a3"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 266,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Skipped hidden chat rail geometry reads.",
+          "sha": "d7f88abfaacfab0cecdf064c98853bf6be3ea3b1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept touch session links clear of row actions.",
+          "sha": "7c33e1dbe686dc88bc7a988e191f502955877a80"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Name the composer microphone button for screen readers.",
+          "sha": "1a64776c41c98502bf8a56f1057f21d55ab6f712"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fenced MCP sign-in offers only Sign out in plugin settings.",
+          "sha": "d325e9e069a5f3fda2fab49154248822e27c6c5a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "File search skips the first match when Enter confirms IME input in Safari.",
+          "sha": "e2320c33ac8a2c671223af2bd57d31a5af5147be"
+        }
+      ]
+    }
+  ]
+}

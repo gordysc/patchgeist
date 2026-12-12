@@ -1,0 +1,230 @@
+{
+  "date": "2026-01-14",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 96,
+      "releases": [
+        "v1.1.20",
+        "v1.1.19"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added missing metadata() and ask() definitions to ToolContext type.",
+          "tag": "v1.1.20"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed \"load more\" button behavior in desktop sidebar.",
+          "tag": "v1.1.20"
+        },
+        {
+          "kind": "Improved",
+          "text": "Deduplicate file references in sent prompts.",
+          "tag": "v1.1.20"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed plan mode when not in git worktree.",
+          "tag": "v1.1.20"
+        },
+        {
+          "kind": "New",
+          "text": "Added family to GPT 5.2 Codex in Codex plugin.",
+          "tag": "v1.1.19"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed duplicate radio button icon in MCP auth CLI interface.",
+          "tag": "v1.1.19"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved prompt for explore agent.",
+          "tag": "v1.1.19"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated User-Agent string to latest Chrome version in webfetch.",
+          "tag": "v1.1.19"
+        },
+        {
+          "kind": "New",
+          "text": "Added GitLab Duo Agentic Chat provider support.",
+          "tag": "v1.1.19"
+        },
+        {
+          "kind": "New",
+          "text": "Added AWS Web Identity Token File support for Bedrock.",
+          "sha": "3a9e6b558c883cde60398b05e7aab5242478a7b6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updated FAQ to include desktop and web links.",
+          "sha": "bb3926bf456a7da9db0b0fb45967da91569273d3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Skipped duplicate system prompt for Codex OAuth sessions.",
+          "sha": "f9fcdead552d8b8550c55fda3806aeafed107849"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 37,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Updated issue template to ask for terminal emulator.",
+          "sha": "24b88890cb956c34e0b3aba70dc8e90a4b40c54c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses current model for review.",
+          "sha": "92472e7baa73479e36227af9bfbd711a9487ec19"
+        },
+        {
+          "kind": "New",
+          "text": "Returned an error if the image sent by the user is a bad image.",
+          "sha": "dc3deaa3e7fe584872ddf2855da13111c8a5242f"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.7"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added showTurnDuration setting to hide turn duration messages.",
+          "tag": "v2.1.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed spinner briefly flashing when running local slash commands like /model or /theme.",
+          "tag": "v2.1.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Enabled MCP tool search auto mode by default for all users.",
+          "tag": "v2.1.7"
+        },
+        {
+          "kind": "New",
+          "text": "Added inline display of agent's final response in task notifications.",
+          "tag": "v2.1.7"
+        },
+        {
+          "kind": "New",
+          "text": "Added ability to provide feedback when accepting permission prompts.",
+          "tag": "v2.1.7"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Updated session naming for prompt URL widget.",
+          "sha": "951e9c88b8ebbce9d653bcc0e2cad73d8996a921"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now shows bun install instead of npm install in update notification when running under Bun.",
+          "sha": "5279bb92da2b5b86177ca6d7faa725b1a183b0dd"
+        },
+        {
+          "kind": "New",
+          "text": "Improved session picker search.",
+          "sha": "537bdb69728ed777111967fc54c080d5ab259c15"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keyboard shortcuts on non-Latin keyboard layouts.",
+          "sha": "15a9670db5bf81feee8bb76ee6426c85d982ef35"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 37,
+      "releases": [
+        "v0.219.4"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Agent: Added the ability to mark language models as favorites and pin them to the top of the list.",
+          "tag": "v0.219.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed terminal activation for uv and uv-workspace Python environments.",
+          "tag": "v0.219.4"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added the ability to queue messages in the agent panel.",
+          "tag": "v0.219.4"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added the ability to cycle through favorited models using the alt-tab keybinding.",
+          "tag": "v0.219.4"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added a right-click context menu for the thread view.",
+          "tag": "v0.219.4"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added MCP prompt support to agent threads.",
+          "tag": "v0.219.4"
+        },
+        {
+          "kind": "New",
+          "text": "Added right-click menu item for copying a given agent response's content.",
+          "sha": "0350e0ca874e22bc36a55bc16d5561c2ae8d0a82"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed copying from agent panel including extra backtick.",
+          "sha": "22415e5f495c88d3639e74c0a391cdb53c410cc6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed terminal command truncation in confirmation dialogs.",
+          "sha": "8150d59b27c973ef1df76fbb24fde7865695b88f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed clipboard line numbers when copying from multibuffer.",
+          "sha": "acfc71a42304a19d1c0b5753d3513c0ec0fa1547"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed last character of IME marked text not being deleted.",
+          "sha": "a1263830bbefb69cab87810682aeba4ec0c0499b"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 68,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Normalize user JIDs for group allowlists.",
+          "sha": "57b4865ab31c2ca79370d6b98840915be397c41e"
+        }
+      ]
+    }
+  ]
+}

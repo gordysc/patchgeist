@@ -1,0 +1,99 @@
+{
+  "date": "2026-06-14",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 31,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added SWR preview session state and resubscribe handling.",
+          "sha": "3c7862edd70ef9bd721dee3265897c29675926ad"
+        },
+        {
+          "kind": "Improved",
+          "text": "Wrap authorized clients in fading scroll area.",
+          "sha": "31e68229d6561c2062e1ff69597897a665bcde62"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 18,
+      "releases": [
+        "v1.17.7"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Plugin client requests now reuse the active server instead of assuming the default local port.",
+          "tag": "v1.17.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "MCP servers can now receive the current workspace as a client root.",
+          "tag": "v1.17.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Plugin-provided shell environment variables now apply to PTY sessions.",
+          "tag": "v1.17.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Shows shell command in ACP tool calls.",
+          "sha": "51461429f4eebf2d8f0a02f2fce8f25a54668585"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Dedupe plugin MCPs by app declaration name.",
+          "sha": "51316ead4a434e97928d1331e446d4bf274d44a5"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Session tree help now wraps to fit narrow terminals.",
+          "sha": "bb959aae017eedc8edaa91d01d0475d483ea9371"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Truncate long model names in config option selector.",
+          "sha": "c7987fabf7af8fc3140965f4d43f0713c79e81e6"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 134,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added tool search directory mode.",
+          "sha": "965fa05df38bb03e4e3bcf7d8e0cb1ccaba46778"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Forward image-only input on /v1/responses (parity with chat completions).",
+          "sha": "b72634f56de85e297de7a2478c70ff1ae29b4032"
+        }
+      ]
+    }
+  ]
+}

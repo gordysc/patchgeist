@@ -1,0 +1,248 @@
+{
+  "date": "2026-08-18",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Prevented quit shortcut spillover.",
+          "sha": "f3cb7f509595d304c6e2ccc7afe05c95ec45a7d8"
+        },
+        {
+          "kind": "New",
+          "text": "Showed project location in new thread picker.",
+          "sha": "fda740ad7b28334a6c579d801db22ad8f5914b5f"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 65,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Restored session request headers.",
+          "sha": "0033bb35599a359def31b53d73e885eb4c44d815"
+        },
+        {
+          "kind": "New",
+          "text": "Improved session export flow.",
+          "sha": "47af7462ea7224911e364cd38fc20e4041c08e13"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 74,
+      "releases": [
+        "rust-v0.148.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Export complete TUI conversations to Markdown with /export, either to the clipboard or a new file.",
+          "tag": "rust-v0.148.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Sandbox restrictions now fail closed for denied or unreadable paths across Linux and Windows.",
+          "tag": "rust-v0.148.0"
+        },
+        {
+          "kind": "New",
+          "text": "Fork sessions with codex exec fork, and archive or restore sessions from the TUI resume picker.",
+          "tag": "rust-v0.148.0"
+        },
+        {
+          "kind": "New",
+          "text": "View estimated thread credits or cost in /status, status lines, and terminal titles for eligible workspaces.",
+          "tag": "rust-v0.148.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Removed the experimental thread configuration endpoint.",
+          "sha": "ca08a58ab47779a966b86155e128325fdfb5af8a"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled MCP tool hooks in Codex sessions.",
+          "sha": "87070a77925cbffed8b34ddc99afaf40d56863aa"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports edu Plus and Edu Pro account plans.",
+          "sha": "657bd889ae28edcbf5395c103b479bf8b328704e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented Node REPL auth tokens from reaching child processes.",
+          "sha": "fe50b616899eef5aac0dacf1e2d36a09c109944b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex runs hooks with the captured session environment.",
+          "sha": "4d8c664a4976833b2142974bdba6e8d1a270d671"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.235"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added an optional spellcheck setting that underlines misspelled words in the prompt input as you type, using your installed aspell, hunspell, or ispell.",
+          "tag": "v2.1.235"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed whole-prompt-cache invalidation when a language server disconnected or reconnected mid-session.",
+          "tag": "v2.1.235"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the context-limit error to say when auto-compact is off and point to /config to re-enable it.",
+          "tag": "v2.1.235"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed nested markdown list items misaligning at depth 3+ and added a hanging indent to wrapped list items in the terminal UI.",
+          "tag": "v2.1.235"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved memory and CPU usage while cloud sessions such as /ultrareview or /autofix-pr run in the background.",
+          "tag": "v2.1.235"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.1.14"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed a multi-line paste submitting one prompt per line on terminals that do not honour bracketed paste.",
+          "tag": "1.1.14"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the /context panel, which is now scrollable and sized to the terminal.",
+          "tag": "1.1.14"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the setting that allows access outside your workspace, which now grants only read access.",
+          "tag": "1.1.14"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the CLI exiting silently when its language server failed, both at startup and while running.",
+          "tag": "1.1.14"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Enter being swallowed while the path-suggestion popup was still loading.",
+          "tag": "1.1.14"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 32,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pi now supports atomic acceptance and coherent observation.",
+          "sha": "beac75ecc2254713cc2d7f3ab682c015762cc481"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can now access provider context construction.",
+          "sha": "2509b5c037d366979f2febfce4174b88aeaadc6a"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 20,
+      "releases": [
+        "v1.15.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed an issue where the Cursor ACP agent would fail to start.",
+          "tag": "v1.15.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Git: Fixed the GPG passphrase modal appearing on every commit for users whose configured pinentry can supply the passphrase without Zed's help.",
+          "tag": "v1.15.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed project search not working in some non-Unicode files.",
+          "tag": "v1.15.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the git gutter width setting.",
+          "sha": "a7d74150ac7a663fdaa01ec5177e303baaf6c331"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for the \"...\" entry in file scan exclusions.",
+          "sha": "cf08569e82b052853927cc7bb00fcbc89c3480e1"
+        },
+        {
+          "kind": "New",
+          "text": "Added simple fullscreen mode that covers the notch.",
+          "sha": "2893b86b048a6e5877eb2f61dac97c172460ba07"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed markdown task list marker lookup.",
+          "sha": "fd5cd9398db1a9d3cdd8a5e4e084b2c9c25fe114"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 366,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Simplified settings experience for non-admin operators.",
+          "sha": "f8ba65636c23923ed4296fa76b7b4955c570d1d2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Aligned chat branch and PR rows.",
+          "sha": "c75d4dc9114272dbf7e8bea890d58c0e50dcbc69"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Shared Control UI terminals with chat agents.",
+          "sha": "bdbb0444ee4468d5b208b900f7541399cdbb56d3"
+        },
+        {
+          "kind": "New",
+          "text": "Render durable progress card in chat.",
+          "sha": "af599f2cf757286398f60a88861b90435a77554b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Honor sender tool policy for outbound file reads.",
+          "sha": "d7fe595ebb41d6076d3b9f31cce0c22124a9fbc0"
+        }
+      ]
+    }
+  ]
+}

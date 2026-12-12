@@ -1,0 +1,161 @@
+{
+  "date": "2026-07-02",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 52,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Resolved target session lineage outside router transition.",
+          "sha": "39dfbb53d016d50bb8d2113407b8e20c0bd800c7"
+        },
+        {
+          "kind": "New",
+          "text": "Added debug info dialog with copy to clipboard.",
+          "sha": "3adfb970bf071419599ca016ebd2b08361fa28e9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Scope session tab indicators to the tab's server.",
+          "sha": "1fb2ecc721daf03c29d81deca71717dbfbc291e6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Uses catalog display name in model switch notices.",
+          "sha": "33705e632a92a8961bdd3215b1bb159c1e0324f8"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles inherited availability metadata for Bedrock models correctly.",
+          "sha": "cbdd7f0047c120c6a406a191abaea3c18be702c4"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.199"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed idle subagents vanishing from the agent panel while other subagents were still working.",
+          "tag": "v2.1.199"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stacked slash-skill invocations like /skill-a /skill-b do XYZ now load all leading skills (up to 5), not just the first.",
+          "tag": "v2.1.199"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed subagents reporting API errors as successful results — the error is now reported to the parent agent.",
+          "tag": "v2.1.199"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed plan mode not prompting for state-changing browser tool calls.",
+          "tag": "v2.1.199"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the background-agent daemon on Linux killing itself and every running agent every ~50 seconds after an unclean shutdown left a corrupted worker record.",
+          "tag": "v2.1.199"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed opening or resuming a session with no new messages needlessly growing the transcript file.",
+          "tag": "v2.1.199"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.0.16"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed a crash occurring when executing background tasks or terminal commands that produce empty outputs (such as sleep).",
+          "tag": "1.0.16"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved model generation resilience by adding automatic client-side retries when encountering transient errors.",
+          "tag": "1.0.16"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed dynamically defined subagents by transitioning definitions from JSON to Markdown format, fixing an issue where dynamically created subagents failed to invoke.",
+          "tag": "1.0.16"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enabled Bedrock prompt caching for Claude 5.",
+          "sha": "114bacf3492ff9d66c1f4c235cd8d39a64fa686a"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 30,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed crash when trashing all untracked files.",
+          "sha": "442a3476bcaf8090e8e7ecaa4c0c1254236ff10f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic when discarding a draft workspace.",
+          "sha": "7eb4cb2bfa02618761389d5e760a9a9b6763f301"
+        },
+        {
+          "kind": "New",
+          "text": "Added collapsible file groups.",
+          "sha": "17090674b34288db75128f96dfb336116e058ff2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic when confirming completion across buffers.",
+          "sha": "2ec0e6c2d7024f684e8bc23ce5882419b81f7f11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic when restoring empty selections on undo/redo.",
+          "sha": "969c6c719ca10102903590e15601c55b57a8838e"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 215,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Kept Android gateway settings save idempotent.",
+          "sha": "ffda2f00a06c888d3907ec07eb0b442ea1fb8d20"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Used Bluetooth microphones for voice capture.",
+          "sha": "af9ab9f193b682c289ad344529d9b5f2c88ada59"
+        }
+      ]
+    }
+  ]
+}

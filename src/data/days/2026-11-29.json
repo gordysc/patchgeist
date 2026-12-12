@@ -1,0 +1,272 @@
+{
+  "date": "2026-11-29",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 132,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "App windows can keep a chosen width-to-height ratio while the user resizes them.",
+          "sha": "ff96b58518ff9300ba58f58011a6c2ade5b6644f"
+        },
+        {
+          "kind": "New",
+          "text": "Rune now reports the top inset reserved by the menu bar in full-screen mode.",
+          "sha": "02f9bd758ecef63e0c79f4724e0f6aa2db0b45dd"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 206,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "MCP servers and skills per thread, with settings defaults.",
+          "sha": "5f6bbfe579ba52d90e189a71be03928c951f2633"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Taps land and text fits in Android split screen on One UI.",
+          "sha": "92ef2e3774a5efc8a27ded567adb4e2371cee471"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A slow microphone refresh no longer revives an unplugged microphone.",
+          "sha": "cb5f0743144965905b00baeee55308b1b1e037c6"
+        },
+        {
+          "kind": "New",
+          "text": "Dismiss the overload notice from the sidebar pill.",
+          "sha": "531c977e5478af59418e4557ad99d2c11dc4465a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Searched lists every older settled thread that matches by message.",
+          "sha": "feda7d48f3c8b714c9672583b93d68a6d9351711"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 42,
+      "releases": [
+        "v2.4.3"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added MCP skills improvements, including per-version approval prompts when loading a skill from an MCP server.",
+          "tag": "v2.4.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed session.update in the plugin host silently ignoring the archived field.",
+          "tag": "v2.4.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Claude Agent subagent processes now stop automatically once the subagent goes idle.",
+          "tag": "v2.4.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Voice, embedding, and transcription models are now read from model config and Console settings instead of assuming hosted voice is always enabled.",
+          "tag": "v2.4.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "OpenMono Default Font: Code blocks and the built-in terminal in Desktop now use OpenMono with bundled Nerd Font icons by default.",
+          "tag": "v2.4.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Shipped the Automations view to all builds in the sidebar, titlebar, and Home.",
+          "tag": "v2.4.3"
+        },
+        {
+          "kind": "New",
+          "text": "Added coding benchmarks and model speed sections.",
+          "sha": "06a27274bb5c771b4a164a9e2ab578f363014ebb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fail over random web search on quota and provider errors.",
+          "sha": "1a5b3804ac2c896ceb78cb078e65e234a2a8bbe3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Re-gate model speeds behind model speeds flag.",
+          "sha": "62f9566e56f4f23b0cfc21cfbbd9cf52890bb3ce"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Included current title when regenerating session titles.",
+          "sha": "7e1e0293f95a07cf2451f7e0587ba7577e4a72b3"
+        },
+        {
+          "kind": "New",
+          "text": "Adds support for name frontmatter in markdown agent files.",
+          "sha": "c1d2d2eb62414bb99d73daf02fafbb0e8ae4bbb4"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles untracked file handling in the terminal interface Git diff correctly.",
+          "sha": "0c28cdec2bf05c19938a6fe58a251d1cfc1b4eb2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Carry local terminal interface settings through startup.",
+          "sha": "16022fda855cf6270f4a82a2eebc66467f93f6f6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex makes ctrl+C quit the startup folder trust prompt.",
+          "sha": "4999d8167b3c3c3204e3fd2c32779740952c5e9c"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.5.20"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed headless sessions (-p and --input-format stream-json) silently starting a new conversation with exit code 0 when passed an unknown --conversation ID.",
+          "tag": "1.5.20"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed inline rendering mode erasing reprinted conversation lines when the CLI clears and redraws the conversation without a terminal resize.",
+          "tag": "1.5.20"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 135,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Forwarding now reports a clear error when the conversation is unavailable.",
+          "sha": "8195f08ad993306277e5aeb61c33cfbae1a1915a"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Made shift-escape close git and debug panels in JetBrains keymap.",
+          "sha": "06e8349f72605d35a4f21557638fe28c657a7e83"
+        },
+        {
+          "kind": "Improved",
+          "text": "Avoided unnecessary traversal in zero-column mapping and range summaries.",
+          "sha": "9fa23a0cf0d173f29afc19998b029855ba298326"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 520,
+      "releases": [
+        "v2026.11.12",
+        "v2026.11.11"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Voice configuration — Swabble no longer replaces an unreadable config with defaults.",
+          "tag": "v2026.11.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Install channels — A Git installation can switch back to the npm package using the supported updater.",
+          "tag": "v2026.11.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "OpenAI models — GPT-6.1 Terra is now supported in the OpenClaw runtime.",
+          "tag": "v2026.11.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Scheduled tasks report real outcomes — A scheduled task no longer reports success when the model only prints the requested tool call without executing it.",
+          "tag": "v2026.11.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Encrypted messaging — Matrix delivers the first encrypted message after a Gateway restart, and WhatsApp keeps running if it cannot decrypt an attachment.",
+          "tag": "v2026.11.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex keeps replying across turns — Reused Codex workers deliver later answers without letting a late notification from an older turn finish the new one.",
+          "tag": "v2026.11.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Clean conversation previews — Conversation versions and session previews no longer show stray backticks after linked inline code.",
+          "tag": "v2026.11.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fresh Knowledge chats — Accepted the first message in a fresh chat with a large direct tool catalog instead of rejecting it as a context overflow.",
+          "tag": "v2026.11.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Linux updater feed — Release publication verifies public Linux updater download URLs before reusing them.",
+          "tag": "v2026.11.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Mattermost file captions — Long file captions keep named Markdown links intact instead of splitting them across posts.",
+          "tag": "v2026.11.11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Message formatting — Kept linked inline code intact in plain-text conversation previews, and keep named links whole when long Mattermost file captions are chunked.",
+          "tag": "v2026.11.11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Release and update reliability — Verify public Linux updater URLs before reusing them, and wait for the dispatched website run during stable closeout.",
+          "tag": "v2026.11.11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Made the chat sidebar swipe reachable on Android.",
+          "sha": "3f1c372a2363866d6f6509dd0bd5f86b20ee1549"
+        },
+        {
+          "kind": "New",
+          "text": "Offer Add to Home agent when Home sidebar is open.",
+          "sha": "4be636b4b775663c4fcde177efa280a09729d84f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reused chat history page group costs.",
+          "sha": "87944b79494fb12561beae8f1d35e551d87b887a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Tell users when a video uses a different aspect ratio.",
+          "sha": "594f65fbeabd1cc09e6b71f8b719b467448aa73d"
+        }
+      ]
+    }
+  ]
+}

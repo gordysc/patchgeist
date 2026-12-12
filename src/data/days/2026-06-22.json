@@ -1,0 +1,170 @@
+{
+  "date": "2026-06-22",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added persistent word-wrap setting for chat code blocks and tables.",
+          "sha": "fb1034546f989c11568ef1c4b5801e6a5372a07d"
+        },
+        {
+          "kind": "New",
+          "text": "Added main sidebar toggle.",
+          "sha": "b2d17b7108766a989374d670ff12de39b6c4d033"
+        },
+        {
+          "kind": "Improved",
+          "text": "Persist mobile composer selectors across drafts.",
+          "sha": "37ac970e289f6a79940c00e17c5a58114d94d4cf"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 40,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added an API for grouping hooks by namespace.",
+          "sha": "909a1a6d788bd516c22cfe8eb6c1a10e7dcc92a1"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 41,
+      "releases": [
+        "rust-v0.142.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "/plugins now organizes remote plugins into OpenAI Curated, Workspace, and Shared with me sections, while eligible turns can recommend and install relevant plugins.",
+          "tag": "rust-v0.142.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored reliable Linux TUI rendering after suspending with Ctrl+Z and resuming with fg.",
+          "tag": "rust-v0.142.0"
+        },
+        {
+          "kind": "New",
+          "text": "Configurable rollout token budgets track usage across agent threads, provide remaining-budget reminders, and abort turns when exhausted.",
+          "tag": "rust-v0.142.0"
+        },
+        {
+          "kind": "New",
+          "text": "/usage can now show and redeem earned usage-limit reset credits, with confirmation, retry, and refreshed availability states.",
+          "tag": "rust-v0.142.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses tool search for MCP tools by default.",
+          "sha": "c53b1dae09db40902c59f6a0d57d0dcc334926db"
+        },
+        {
+          "kind": "Improved",
+          "text": "Replaced remote images with model-visible error text.",
+          "sha": "7153affa0fef1653a9ee8d2b4864c50e8ec0d56d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Migrate environment context to model world state.",
+          "sha": "3b32d861c5ecc1e705812bc21177d0038e3c05ee"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.186"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added status filtering (press f) to the /workflows agent detail view.",
+          "tag": "v2.1.186"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed background session recaps being duplicated.",
+          "tag": "v2.1.186"
+        },
+        {
+          "kind": "Improved",
+          "text": "! bash commands now trigger Claude to respond to the output automatically.",
+          "tag": "v2.1.186"
+        },
+        {
+          "kind": "New",
+          "text": "Added a \"Skills\" section to the /plugin Installed tab.",
+          "tag": "v2.1.186"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed subagent transcript scroll position bleeding into the main transcript on exit.",
+          "tag": "v2.1.186"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed background task previews flashing raw tool names before the agent's plan loaded.",
+          "tag": "v2.1.186"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 27,
+      "releases": [
+        "v0.79.10"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed the find tool to respect nested git repository boundaries when parent .gitignore rules ignore the nested repo.",
+          "tag": "v0.79.10"
+        },
+        {
+          "kind": "New",
+          "text": "Extension events now explain why compaction ran and whether Pi will retry.",
+          "sha": "5b9b70d29cdfa3e71b45c26698c2226c21d762f9"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 29,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added setting to control default click behavior for git panel.",
+          "sha": "514b14ed49068de1075b65dfb7608c8454206d19"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed padding for editor.",
+          "sha": "14f9b9d077ea4de768408aa3bed285baacea13b0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Advertise model picker support to Cursor.",
+          "sha": "2df089ebe108f380dbc21dbdea9a9e4e740b5e7f"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 457,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Showed voice message duration via upload duration.",
+          "sha": "bfbf25e234ea6d553a3c19cd1831af639dce2f55"
+        }
+      ]
+    }
+  ]
+}

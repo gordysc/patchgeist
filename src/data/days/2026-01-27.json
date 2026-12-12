@@ -1,0 +1,163 @@
+{
+  "date": "2026-01-27",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 79,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Added connect provier in model selector.",
+          "sha": "7655f51e101b318efe0e6a23e05052b344348a90"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Don't show session skeleton after workspace reset.",
+          "sha": "ad624f65ee74a463997ffba97f5e5e153ced24ce"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 40,
+      "releases": [
+        "rust-v0.92.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Introduced a thread/unarchive RPC to restore archived rollouts back into active sessions.",
+          "tag": "rust-v0.92.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Windows sandbox logging now handles UTF-8 safely, preventing failures when truncating multibyte content.",
+          "tag": "rust-v0.92.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added filtering on the thread list in the app server to make large thread sets easier to browse.",
+          "tag": "rust-v0.92.0"
+        },
+        {
+          "kind": "New",
+          "text": "Multi-agent collaboration is more capable and safer, with an explorer role, better collab event mapping, and max-depth guardrails.",
+          "tag": "rust-v0.92.0"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled live web search for DangerFullAccess sandbox policy.",
+          "sha": "28051d18c6877108a8982fdcb7ae16f37b45e1a6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Defer initial context write to rollout file until first turn.",
+          "sha": "fc0fd85349429a90589e887095e853ace236a541"
+        },
+        {
+          "kind": "Improved",
+          "text": "Ask user question UI footer improvements.",
+          "sha": "19d8f71a98f382857deb08f70710f4086b93ef6b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Clarify external editor env var message.",
+          "sha": "3ae966edd8fdc194a0f7395c8cfcfc54b94c260b"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.20"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added arrow key history navigation in vim normal mode when cursor cannot move further.",
+          "tag": "v2.1.20"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed session compaction issues that could cause resume to load full history instead of the compact summary.",
+          "tag": "v2.1.20"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved fork conversation hint to show how to resume the original session.",
+          "tag": "v2.1.20"
+        },
+        {
+          "kind": "New",
+          "text": "Added external editor shortcut (Ctrl+G) to the help menu for better discoverability.",
+          "tag": "v2.1.20"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed agents sometimes ignoring user messages sent while actively working on a task.",
+          "tag": "v2.1.20"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed draft prompt being lost when pressing UP arrow to navigate command history.",
+          "tag": "v2.1.20"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 48,
+      "releases": [
+        "v0.220.7"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed excessive disk use from saved traces of application hangs.",
+          "tag": "v0.220.7"
+        },
+        {
+          "kind": "New",
+          "text": "Added ability to rename terminal tabs.",
+          "sha": "58a4a84e980249570652340459cf19d0ef36c1ae"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed ssh auth not updating entered password on windows.",
+          "sha": "8fb71083fe45fd38a226332ce94d823a70b9a85c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed native agent thread history notify refresh.",
+          "sha": "969fb8fe03d6336338b25775ac874c1123b09a02"
+        },
+        {
+          "kind": "New",
+          "text": "Added spinner while search is underway.",
+          "sha": "f6018800d3b3ee7e250f1541412dd62293b6a71b"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 138,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added support for Telegram quote (partial message replies).",
+          "sha": "284b54af42dc410b0909ee51530c1db3987ac18e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed legacy android packages.",
+          "sha": "9ec4c619e0400450c6e1e93399b4fd6e8c37f3ba"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Auto-scroll to bottom on user send.",
+          "sha": "d2b5037203ea260fe687316c7959b5d1538c9005"
+        }
+      ]
+    }
+  ]
+}

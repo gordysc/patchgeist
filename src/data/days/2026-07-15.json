@@ -1,0 +1,210 @@
+{
+  "date": "2026-07-15",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Legal modal header crash.",
+          "sha": "ecb35f75839925dd1ac6f854efeef5c9e291d11b"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 47,
+      "releases": [
+        "v1.18.2"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Mod+N as another shortcut for opening a new tab.",
+          "tag": "v1.18.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved default reasoning depth for Meta models.",
+          "tag": "v1.18.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept sessions with null archive times visible instead of dropping them from the home list.",
+          "tag": "v1.18.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored default model headers.",
+          "sha": "72cf7f12f3d201ef3cf38718660427ce30e05a4a"
+        },
+        {
+          "kind": "New",
+          "text": "Added command authentication attempts.",
+          "sha": "b5177adb5b2a5e7a4ed48e81359ada60da6931a8"
+        },
+        {
+          "kind": "New",
+          "text": "Adds support for directory moves from slash commands.",
+          "sha": "c1d2d7aba3df526e7e43e3f026aced36206f7362"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 38,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles skill completion around bound mentions with suffixes correctly.",
+          "sha": "b556ce3fecaafbd13db8253c82a949647a480f64"
+        },
+        {
+          "kind": "Improved",
+          "text": "Select the elevated Windows sandbox for network proxies.",
+          "sha": "4bc2c723efc6445ea833e2ffd1b11e48298fb8f4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Shut down Codex threads after approval scenarios.",
+          "sha": "08924bca0058eeaf179d2291af2c485123dbf2a2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Migrate plugin commands into skills on install.",
+          "sha": "2cd6ed750940fd4493298b4e602e2cae9a5a2afb"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.211"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed file uploads to Claude in Chrome from remote and CLI sessions.",
+          "tag": "v2.1.211"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved terminal layout and rendering performance.",
+          "tag": "v2.1.211"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /loop hiding the session from /resume after a single use.",
+          "tag": "v2.1.211"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed parallel Claude Code sessions all logging out simultaneously after wake-from-sleep when many sessions share one credential store.",
+          "tag": "v2.1.211"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed plugin MCP servers not reconnecting after an idle web session woke, leaving MCP calls failing until the next message.",
+          "tag": "v2.1.211"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Claude Code on Vertex and Bedrock attempting the default Opus model at startup and printing a spurious fallback notice when a model is explicitly configured.",
+          "tag": "v2.1.211"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Apps can now access dynamic provider refresh.",
+          "sha": "bd9e09db441f4c4dcad2f8a8446c8818303c7134"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reset pi terminal title after checking npm packages.",
+          "sha": "12545274ea1cc5b73dc28ef60c0d5e3a53190cc2"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 27,
+      "releases": [
+        "v1.11.3"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added \"Agent Panel\" and \"Git Panel\" items to the \"View\" menu.",
+          "tag": "v1.11.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved Git Panel performance by no longer re-checking repository access on every file change.",
+          "tag": "v1.11.3"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added support for searching (cmd-f on macOS, ctrl-f on Linux/Windows) inside of terminal threads.",
+          "tag": "v1.11.3"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Improved onboarding experience when installing ACP agents.",
+          "tag": "v1.11.3"
+        },
+        {
+          "kind": "New",
+          "text": "Added tag labels to the Git Panel commit history.",
+          "tag": "v1.11.3"
+        },
+        {
+          "kind": "New",
+          "text": "ACP: Added support for boolean toggles in ACP session configuration for agents that use them.",
+          "tag": "v1.11.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed include filters being ignored for non-ASCII search in multi-worktree projects.",
+          "sha": "1e22d1a83f8b1b7acc528d15cfab0644852380c0"
+        },
+        {
+          "kind": "New",
+          "text": "Added visual indicator for editor zoom.",
+          "sha": "367cd759636225affd1df3d10afc1199dbbb56e7"
+        },
+        {
+          "kind": "New",
+          "text": "Added LSP location pickers for references, definitions, and diagnostics.",
+          "sha": "63692b8b4724357fa63d6318b45f3c3fee6f672a"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 421,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Avoided rebuilding chat history during streaming.",
+          "sha": "1b1569c561a63f488e413d209216fce79e6f9c16"
+        },
+        {
+          "kind": "New",
+          "text": "Added timeouts to file upload HTTP requests.",
+          "sha": "e58dc0955f35c8199b6d53d88189fd4764ce2dda"
+        },
+        {
+          "kind": "New",
+          "text": "Added timeout to qa-bus state guarded fetch.",
+          "sha": "d11f30451925d8ee3f647d1147f62b99fc2ab19a"
+        }
+      ]
+    }
+  ]
+}

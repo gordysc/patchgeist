@@ -1,0 +1,70 @@
+{
+  "date": "2026-06-07",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 30,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Updated the scrollbar for sessions on the home screen.",
+          "sha": "2006259a02a87edf9e37f253cbddf3188309026b"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex preserves approval sandbox decisions in unified exec.",
+          "sha": "e6c470957de53572706afd19f7d8efb42985864c"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Position cursor for prompt history navigation.",
+          "sha": "59d70256684fd3d15c66e84587315e8a2b81245f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi makes keyboard protocol fallback response-driven.",
+          "sha": "130ae577acd76ea2f040f2e357b0f3e730a53883"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Workspace errors now have distinct types.",
+          "sha": "215ca2fb0b134d8185512ed3ccce9d4a0e30d6b7"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 197,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added live provider model catalog helper.",
+          "sha": "57e0bdaabe0adc5949816dff63a7a2e5743303ba"
+        },
+        {
+          "kind": "New",
+          "text": "Added theme mode selection.",
+          "sha": "3c73ff7689f046c07547c5d1f26975825ebc2dd0"
+        }
+      ]
+    }
+  ]
+}

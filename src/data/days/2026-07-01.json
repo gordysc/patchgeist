@@ -1,0 +1,231 @@
+{
+  "date": "2026-07-01",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Restored the ultrathink frame border effect.",
+          "sha": "7b9eef7ac29f9d4819c6411dfb1c5f04fef50264"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 69,
+      "releases": [
+        "v1.17.13"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a searchable v2 model picker and model management flow in the composer.",
+          "tag": "v1.17.13"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Force reasoning mode for OpenAI-compatible reasoning models so reasoning settings apply reliably on custom deployments.",
+          "tag": "v1.17.13"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved markdown and message layout alignment in the v2 session UI.",
+          "tag": "v1.17.13"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept pending question requests open while reviewing them, instead of dismissing them accidentally.",
+          "tag": "v1.17.13"
+        },
+        {
+          "kind": "New",
+          "text": "Improved markdown heading spacing in session timeline.",
+          "sha": "3136b1ba9779c91f74cd8ceabc8574d84880a0c9"
+        },
+        {
+          "kind": "New",
+          "text": "Added session resume flags.",
+          "sha": "2324a63fc65a29f34fc7472ce867d4ee859919ee"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 2,
+      "releases": [
+        "rust-v0.142.5"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Prevented full Responses WebSocket request payloads from being written to trace logs.",
+          "tag": "rust-v0.142.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added a time limit to WebSocket connection checks for Rendezvous.",
+          "sha": "042e61726d28d79cad6f307b2f3ab085861c2212"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.198"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added /dataviz skill for chart and dashboard design guidance with a runnable color-palette validator.",
+          "tag": "v2.1.198"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the /diff panel not refreshing when you switch branches or commit outside the session.",
+          "tag": "v2.1.198"
+        },
+        {
+          "kind": "Improved",
+          "text": "Claude in Chrome is now generally available.",
+          "tag": "v2.1.198"
+        },
+        {
+          "kind": "Improved",
+          "text": "Subagents now run in the background by default, so Claude keeps working while they run and is notified when they finish (previously a gradual rollout).",
+          "tag": "v2.1.198"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Cmd+click not opening URLs in fullscreen mode in Warp on macOS.",
+          "tag": "v2.1.198"
+        },
+        {
+          "kind": "Improved",
+          "text": "Background agents launched from claude agents now commit, push, and open a draft PR when they finish code work in a worktree, instead of stopping to ask.",
+          "tag": "v2.1.198"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.0.15"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added ctrl+g on the artifact view to open $EDITOR.",
+          "tag": "1.0.15"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a bug on Windows where print mode and other non-TUI command outputs were silently discarded when run in non-TTY environments (such as pipes or subprocesses).",
+          "tag": "1.0.15"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the /permissions panel to dynamically reload configurations from disk and prevent accidental overwrites.",
+          "tag": "1.0.15"
+        },
+        {
+          "kind": "New",
+          "text": "Added alt+v as an alternative paste shortcut on Windows to resolve issues where ctrl+v is intercepted by the terminal emulator, enabling reliable image pasting.",
+          "tag": "1.0.15"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Apps can now access model resolution helpers.",
+          "sha": "040f0a5197a4bf00ca3b55b44a424563cc5ae067"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds entry renderers for session entries.",
+          "sha": "ba10b60b512fed0c511cc639733611f9ad8d12cf"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 18,
+      "releases": [
+        "v1.9.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "MiniMax M3 Free was removed and deprecated OpenCode models are now Zen only.",
+          "tag": "v1.9.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Git panel sorting now uses separate sort and grouping preferences.",
+          "tag": "v1.9.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added in-thread search to the Agent Panel (Ctrl/Cmd+F).",
+          "tag": "v1.9.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed selecting custom language models whose model IDs contain slashes.",
+          "tag": "v1.9.0"
+        },
+        {
+          "kind": "New",
+          "text": "Improved saved thread model selection for cloud-based providers.",
+          "tag": "v1.9.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added an entry to the Agent Panel options menu to quickly add a remote MCP server.",
+          "tag": "v1.9.0"
+        },
+        {
+          "kind": "New",
+          "text": "Improved OpenAI-compatible provider setup for reasoning models.",
+          "tag": "v1.9.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Made the existing bookmark action add an unnamed bookmark again.",
+          "sha": "914cc661031a17c4e5e28901a5716bb8e638c621"
+        },
+        {
+          "kind": "New",
+          "text": "Added range-based whitespace and newline removal to buffer formatting.",
+          "sha": "b206841b4b17f742d8a9028a526aea79ffb44360"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 342,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added shared Codex login command surfaces.",
+          "sha": "48974b5765d36b5229dd22dba27952b6a10dcb25"
+        },
+        {
+          "kind": "New",
+          "text": "Added overflow-y:auto to workspace rail sections, prevent file list overflow.",
+          "sha": "c1e88db10facf5bc458603a7a606f776565f95a6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Document Android release failure stop rule.",
+          "sha": "03d23c56d14d450e6bc228c75db0c847aa44012b"
+        }
+      ]
+    }
+  ]
+}

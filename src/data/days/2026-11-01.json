@@ -1,0 +1,137 @@
+{
+  "date": "2026-11-01",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 53,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Closing a window no longer waits for input timing to post.",
+          "sha": "d868945038ab5e4ead3c835c58a7163dc051b316"
+        },
+        {
+          "kind": "Improved",
+          "text": "Folded content now animates smoothly in both directions.",
+          "sha": "1b0d5f69dfc2a5cb0ae3316de163bb4918a4e4dc"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 318,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Saving a shortcut no longer deletes rules it can't read.",
+          "sha": "a0d08d7550d54c394780c6f49e41b0cf210fd47e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Markdown images no longer shake on Android.",
+          "sha": "742a3bcf579c5ef6454c7593a899f1e573093d08"
+        },
+        {
+          "kind": "Improved",
+          "text": "Chat view redraws no longer re-render the composer or side chat timeline.",
+          "sha": "bcc6c08d751dec337f41c8684939776b60b3528f"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed pointer lock in the built-in browser.",
+          "sha": "a48a0766d66312c8848c4df31dc499bf6fbf2e60"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sorted the working-tree file list once per status read.",
+          "sha": "6a241eaee3ac770b314f9f7c68e9a87cab61ecf7"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added support for referencing skills stored in memory.",
+          "sha": "69269e4ebe309a08919b3c9be7948b9fd699c3a4"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports OSC 52 clipboard forwarding through GNU screen.",
+          "sha": "5e07d1f694972c0caa62c2e7d4108fa47695d2c7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses local Bazel for voice release builds.",
+          "sha": "4b4a5cf25aa5b064c866218b405c848745fd280f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sort agent center tasks by recency within status groups.",
+          "sha": "f7f1f0196c710238eb586b02110247a030644a6e"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pi can infer types from TypeBox schemas without depending on TypeBox.",
+          "sha": "6291b9bcc3ee9480c2caba8676fc2f6cd321eaa9"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Improved borrow and window error diagnostics.",
+          "sha": "c408f8efc41e51099a031d98190be773d7a5e713"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 537,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Let plugins post transcript-only chat notices.",
+          "sha": "f773079c3c9aac627a5680b6be35707719caff04"
+        },
+        {
+          "kind": "Improved",
+          "text": "Shared one radius across menu option rows.",
+          "sha": "b24dcc0c95e536480e8f25acfee0edadc4914639"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept search and scrape connections in their own scopes.",
+          "sha": "91041c83737c9ae4fa3c0801bc3a8c3d1a4d9c5f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Isolate mobile drawer system chrome updates.",
+          "sha": "52fb7e066e6c69081b8ccdb5ba65d9f8ad39272d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bounded model picker window membership scans.",
+          "sha": "076b9257b799af025ccc8474e336caf53703dfc5"
+        }
+      ]
+    }
+  ]
+}

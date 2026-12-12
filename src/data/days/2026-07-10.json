@@ -1,0 +1,194 @@
+{
+  "date": "2026-07-10",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 56,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added model comparison radar.",
+          "sha": "4a1982f5c951850a1820e7eb0c9ed4b4613a2912"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 37,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Apps can now access scheduled tasks in plugin details.",
+          "sha": "431ad23be4f463f5ab68adc79097448ed1622bc9"
+        },
+        {
+          "kind": "New",
+          "text": "Respected model support for reasoning summaries.",
+          "sha": "dffe1f02a3c4849478c4f412a69d25af2e6b9359"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex makes GPT-5.6 Sol the default Bedrock model.",
+          "sha": "610f09abcfbfd3e75dd5c37659c8f7a9e82a2f67"
+        },
+        {
+          "kind": "Improved",
+          "text": "Included terminal errors in turn completion events.",
+          "sha": "c4318c386de365bd0dd9595a08d55a30bb142d11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex honors personality = \"none\" in model instructions.",
+          "sha": "09ccae2c07d514d2201137e0940673aa04ef1006"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.206"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added directory path suggestions to /cd, matching /add-dir behavior.",
+          "tag": "v2.1.206"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed claude --resume and --continue not responding to keyboard input on startup.",
+          "tag": "v2.1.206"
+        },
+        {
+          "kind": "Improved",
+          "text": "Background agents now upgrade to a new version in the background right after a Claude Code update, instead of paying a slow stale-session upgrade when you attach.",
+          "tag": "v2.1.206"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed desktop sessions getting stuck showing \"running\" after a slash command was sent mid-turn.",
+          "tag": "v2.1.206"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed claude rm leaving the removed job in the daemon roster, causing the row to reappear in claude agents.",
+          "tag": "v2.1.206"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed an expired login failing every model with a misleading \"There's an issue with the selected model\" error instead of prompting to run /login.",
+          "tag": "v2.1.206"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.1.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added the --agent flag and agent/agents subcommand.",
+          "tag": "1.1.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed misaligned markdown tables containing file links in chat output.",
+          "tag": "1.1.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the session exit output by placing the resume command on its own line.",
+          "tag": "1.1.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added in-file keyword search (/) and jump navigation (n/N) to the artifact detail viewer.",
+          "tag": "1.1.1"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pi now supports message-anchored tool loading.",
+          "sha": "3d8f74357c169d24f996a1611ecc4be72b7744bd"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now supports bedrock API key login.",
+          "sha": "3ea064ea2a0f01965923ce32e1bd17466c502b23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi falls back to text clipboard paste.",
+          "sha": "d7a48d30a031f9c26eb304ead89a0dd1fb424b8f"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 17,
+      "releases": [
+        "v1.10.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Agent: Added GPT 5.6 Sol & Terra for ChatGPT subscription.",
+          "tag": "v1.10.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed edit file corrupting indentation when old text omits first-line indent.",
+          "sha": "7344a31ddc144f12bd8ee52328cfb9bd275c97f5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed duplicate terminal when starting a new agent thread.",
+          "sha": "af56cb75a8ef292e9cf9aba567983be98b385102"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed cmd-f not working when buffer is open.",
+          "sha": "585e4aab0891effe0875fc7329b6bd50e7705750"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed context wheel by including token usage in streaming responses.",
+          "sha": "04d03d1fe5afa9aac6312eb953612592872304f8"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 374,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Avoided per-character chat sanitizer rebuilds.",
+          "sha": "7809acfc24c2ef4ddcc79c8eecd4e44bac426e64"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Time out stalled external file uploads.",
+          "sha": "babc287afe566db59fa49533f3bbcb823f900b4b"
+        },
+        {
+          "kind": "New",
+          "text": "Detected session pull requests and pin status chips above the chat composer.",
+          "sha": "2d54be31ba68edb070732dc3d0511afb7c5ad32d"
+        },
+        {
+          "kind": "New",
+          "text": "Sessions sidebar redesign with agent sections, smart groups, and draft sessions.",
+          "sha": "fd2a2411b96a7d2452b4d7002f39331e1de982a7"
+        }
+      ]
+    }
+  ]
+}

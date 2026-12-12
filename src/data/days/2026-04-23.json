@@ -1,0 +1,362 @@
+{
+  "date": "2026-04-23",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 11,
+      "releases": [
+        "v0.0.21"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Claude Opus 4.5 to built-in Claude models.",
+          "tag": "v0.0.21"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Honored gitignored files in workspace search.",
+          "tag": "v0.0.21"
+        },
+        {
+          "kind": "Improved",
+          "text": "Try out blacksmith for releases.",
+          "tag": "v0.0.21"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Windows PATH hydration and repair.",
+          "tag": "v0.0.21"
+        },
+        {
+          "kind": "Improved",
+          "text": "Preserved provider bindings when stopping sessions.",
+          "tag": "v0.0.21"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Bypass xterm for global terminal shortcuts.",
+          "tag": "v0.0.21"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Claude session cwd resume drift.",
+          "sha": "188df6da074bf60af765881bdfd6e886ef83e6ee"
+        },
+        {
+          "kind": "New",
+          "text": "Added task sidebar auto-open setting.",
+          "sha": "00b5c3e1b3b06888282e5d5e0678a2e3a88eb607"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 55,
+      "releases": [
+        "v1.14.22",
+        "v1.14.21"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed session views and nested session items not getting stuck with stale state when switching between sessions.",
+          "tag": "v1.14.22"
+        },
+        {
+          "kind": "Improved",
+          "text": "Respected .npmrc settings during npm installs.",
+          "tag": "v1.14.22"
+        },
+        {
+          "kind": "New",
+          "text": "Added the high reasoning variant for supported Mistral Small models.",
+          "tag": "v1.14.21"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed project detection and caching for bare Git repos and worktrees.",
+          "tag": "v1.14.21"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved session compaction so long threads keep more useful context when older history is summarized.",
+          "tag": "v1.14.21"
+        },
+        {
+          "kind": "Improved",
+          "text": "Preserved UTF-8 BOMs when files are edited, patched, or rewritten through tools.",
+          "tag": "v1.14.21"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Uses git common dir for bare repo project cache.",
+          "sha": "3a082a0efd5eaa5296c929241bfe565d460c277b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fail fast on invalid session startup.",
+          "sha": "6196b81e0afb33cdcfb4b44e82f18e857d6c4dc5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved icon override handling in project edit dialog.",
+          "sha": "06066dbb7bd05a99526f7b6a5eaa499d1cf47f78"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 56,
+      "releases": [
+        "rust-v0.124.0",
+        "rust-v0.123.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "App-server sessions can now manage multiple environments and choose an environment and working directory per turn.",
+          "tag": "rust-v0.124.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed permission-mode drift so /permissions changes survive side conversations and updated Full Access state is correctly reflected in MCP approval handling.",
+          "tag": "rust-v0.124.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added first-class Amazon Bedrock support for OpenAI-compatible providers.",
+          "tag": "rust-v0.124.0"
+        },
+        {
+          "kind": "New",
+          "text": "Remote plugin marketplaces can now be listed and read directly, with more reliable detail lookups and larger result pages.",
+          "tag": "rust-v0.124.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added a built-in amazon-bedrock model provider with configurable AWS profile support.",
+          "tag": "rust-v0.123.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /copy after rollback so it copies the latest visible assistant response, not a pre-rollback response.",
+          "tag": "rust-v0.123.0"
+        },
+        {
+          "kind": "New",
+          "text": "Refreshed bundled model metadata, including the current gpt-5.4 default.",
+          "tag": "rust-v0.123.0"
+        },
+        {
+          "kind": "New",
+          "text": "Made plugin MCP loading accept both mcpServers and top-level server maps in .mcp.json.",
+          "tag": "rust-v0.123.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles plugin marketplace help usage correctly.",
+          "sha": "e18bfeec914c79c397a30a89a32fad1d0dafdb44"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.119",
+        "v2.1.118"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added prUrlTemplate setting to point the footer PR badge at a custom code-review URL instead of github.com.",
+          "tag": "v2.1.119"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Rewind overlay showing \"(no prompt)\" for messages with image attachments.",
+          "tag": "v2.1.119"
+        },
+        {
+          "kind": "Improved",
+          "text": "/config settings (theme, editor mode, verbose, etc.) now persist to ~/.claude/settings.json and participate in project/local/policy override precedence.",
+          "tag": "v2.1.119"
+        },
+        {
+          "kind": "Improved",
+          "text": "Plugins pinned by another plugin's version constraint now auto-update to the highest satisfying git tag.",
+          "tag": "v2.1.119"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Vim mode: Esc in INSERT no longer pulls a queued message back into the input.",
+          "tag": "v2.1.119"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a stray p character appearing at the prompt on startup in macOS Terminal.app via Docker or SSH.",
+          "tag": "v2.1.119"
+        },
+        {
+          "kind": "New",
+          "text": "Added vim visual mode (v) and visual-line mode (V) with selection, operators, and visual feedback.",
+          "tag": "v2.1.118"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed unreadable text in the \"new messages\" scroll pill and /plugin badges.",
+          "tag": "v2.1.118"
+        },
+        {
+          "kind": "Improved",
+          "text": "Merged /cost and /stats into /usage — both remain as typing shortcuts that open the relevant tab.",
+          "tag": "v2.1.118"
+        },
+        {
+          "kind": "New",
+          "text": "Added claude plugin tag to create release git tags for plugins with version validation.",
+          "tag": "v2.1.118"
+        },
+        {
+          "kind": "New",
+          "text": "Added a \"Don't ask again\" option to the auto mode opt-in prompt.",
+          "tag": "v2.1.118"
+        },
+        {
+          "kind": "Improved",
+          "text": "--continue/--resume now find sessions that added the current directory via /add-dir.",
+          "tag": "v2.1.118"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 46,
+      "releases": [
+        "v0.70.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Terminal progress indicators are now off by default and can be re-enabled in settings.",
+          "tag": "v0.70.0"
+        },
+        {
+          "kind": "New",
+          "text": "Searchable auth provider login flow: the /login provider selector now supports fuzzy search/filtering.",
+          "tag": "v0.70.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /model selector cancellation to request render instead of incorrectly triggering login selector.",
+          "tag": "v0.70.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated default model selection across providers to current recommended models.",
+          "tag": "v0.70.0"
+        },
+        {
+          "kind": "New",
+          "text": "GPT-5.5 Codex support: openai-codex/gpt-5.5 is available as a model option.",
+          "tag": "v0.70.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updated provider auth guidance and defaults.",
+          "sha": "f2f03616ab7f5e0db08b94c4dcd2cce8773615b0"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 74,
+      "releases": [
+        "v0.233.8",
+        "v0.233.7",
+        "v0.233.6"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Agent: Fixed an issue where clicking on \"New from summary\" would not do anything.",
+          "tag": "v0.233.8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Git: Fix create worktree hook tasks running when switching worktrees.",
+          "tag": "v0.233.8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Git: Fix remote branch picker.",
+          "tag": "v0.233.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a crash that could occur when git worktree creating fails.",
+          "tag": "v0.233.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bedrock: Fixed an issue where Opus 4.7 would not work because of an invalid model ID.",
+          "tag": "v0.233.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Shows \"Add to Agent Thread\" on first right-click.",
+          "sha": "3b98fca3383e027e0e6183280ed1b43cfe67a287"
+        },
+        {
+          "kind": "Fixed",
+          "text": "“Static” color theme from Dynamic + System mode always used the dark slot.",
+          "sha": "cb25ef95f5aec6c6ca64ace3ce33e57ccc374659"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 644,
+      "releases": [
+        "v2026.4.22"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Agents/MCP — Kept mcp.servers and bundle MCP tools available in Pi embedded.",
+          "tag": "v2026.4.22"
+        },
+        {
+          "kind": "New",
+          "text": "Providers/xAI — Added image generation, text-to-speech, and speech-to-text support.",
+          "tag": "v2026.4.22"
+        },
+        {
+          "kind": "New",
+          "text": "TUI — Added local embedded mode for running terminal chats without a Gateway while keeping plugin approval gates enforced.",
+          "tag": "v2026.4.22"
+        },
+        {
+          "kind": "Improved",
+          "text": "Onboarding — Auto-install missing provider and channel plugins during setup so first-run configuration can complete without manual plugin recovery.",
+          "tag": "v2026.4.22"
+        },
+        {
+          "kind": "Improved",
+          "text": "Defaulted claude-cli runs to warm stdio sessions.",
+          "tag": "v2026.4.22"
+        },
+        {
+          "kind": "New",
+          "text": "Providers/STT — Added Voice Call streaming transcription for Deepgram, ElevenLabs, and Mistral, alongside the existing OpenAI and xAI realtime STT paths.",
+          "tag": "v2026.4.22"
+        },
+        {
+          "kind": "New",
+          "text": "Added speech transcription through xAI.",
+          "sha": "012841816d1dedb07299d591fcf4b84318cde32d"
+        }
+      ]
+    }
+  ]
+}

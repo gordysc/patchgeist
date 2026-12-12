@@ -1,0 +1,324 @@
+{
+  "date": "2026-11-18",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 32,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Typing in Linux text fields no longer crashes the accessibility adapter.",
+          "sha": "d170ff6e4a9691e3db0b0ad83e7e719b720afc84"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can read the drawn and wrapped line positions and caret range in long text fields.",
+          "sha": "3ef98871fb72307872d44995777c543028d3bc50"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 98,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Antigravity turns no longer fail on a roots notification to the T3 MCP server.",
+          "sha": "6c0698c0af65fbd4563b027175bc80d3718a0e87"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Thread details rows no longer show stray scrollbars on touch screens.",
+          "sha": "3088d266654acbce33ea42a894b48f76aea264bd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Paste as Text pastes text when the clipboard also holds an image.",
+          "sha": "01cfac429d9854bb6a37a96735b5b2d9baf23b81"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Screen readers read a pull request's number once in thread details.",
+          "sha": "42763ff8b12bfb534363df4dd5f8f5f759f54990"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 44,
+      "releases": [
+        "v2.3.2",
+        "v2.3.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed GPT-6.2 models re-billing the system prompt as uncached input on every step.",
+          "tag": "v2.3.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added GPT 6.2 Sol and GPT 6.2 Astra, plus their fast variants, to the ChatGPT model list.",
+          "tag": "v2.3.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Claude Agent models falling back to a 200K context window when Claude Code adds or renames a model.",
+          "tag": "v2.3.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Comment on Selected Code: Selecting code in diff and file viewers now just selects it.",
+          "tag": "v2.3.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Compaction Without the Wait: As a session nears automatic compaction, the summary is now written in the background, so your next prompt doesn't pause for it.",
+          "tag": "v2.3.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed requests being rejected after switching models mid-session on OpenAI-compatible providers.",
+          "tag": "v2.3.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added Bun.file, Bun.write and Bun.Glob to Code Mode behind full codemode.",
+          "sha": "2f20ba65b7a586959af82ddc3b5b9236f777a81d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps the latest response copy visible at rest.",
+          "sha": "0220248dc102d6d7cf89fcf5f970ca22d4624b29"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Match file permission rules without case on macOS.",
+          "sha": "79bd2c6f11fd5ad011dbe5a1c31343c46e1e5294"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stopped waiting for plugins in the model, provider, generate, voice and websearch handlers.",
+          "sha": "ce7b4252d866735e4ecd606f1f8feb407f5953e7"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 84,
+      "releases": [
+        "rust-v0.170.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added WebRTC negotiation for realtime voice calls in the TUI.",
+          "tag": "rust-v0.170.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Removed duplicate file search results and fixed thread search snippets for queries containing whitespace.",
+          "tag": "rust-v0.170.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added experimental support for using identically named MCP servers across environments.",
+          "tag": "rust-v0.170.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added automatically refreshed authentication headers for OpenTelemetry HTTP exporters.",
+          "tag": "rust-v0.170.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles stale terminal dimensions in immediate terminal interface redraws correctly.",
+          "sha": "fc25d8f1203a152fe44d7a980edcab1a55f08fc9"
+        },
+        {
+          "kind": "New",
+          "text": "Codex allows per-tool approval reviewers for Codex apps.",
+          "sha": "1b80bd94127640438a78bd348e0f985fdb272766"
+        },
+        {
+          "kind": "Improved",
+          "text": "Treat statusless bio and cyber policy errors as terminal.",
+          "sha": "c5cff4335c1e4675227c8b89520aaf09564b9aa7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves queued agent messages when a parent turn is interrupted.",
+          "sha": "9d8ca1df71dd95e0bb77b22207236f29a83bdc5f"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.5.11"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added dragging a subagent's tab from the side panel into the message box in the Remote Control browser view.",
+          "tag": "1.5.11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed files larger than a few megabytes.",
+          "tag": "1.5.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed file and artifact tabs in the side panel of the Remote Control browser view to open with their sidebar closed.",
+          "tag": "1.5.11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed installing the CLI printing routine progress messages as lines starting with ERROR: logging before google.Init.",
+          "tag": "1.5.11"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi draws the sidebar's working dots instead of using braille glyphs (Android's font misplaces one).",
+          "sha": "499a58a3af5c26c71c466f9b58e355b1c9ee0b83"
+        },
+        {
+          "kind": "New",
+          "text": "Print resume command on its own line on exit.",
+          "sha": "63dec2621d3cb2e1f4d7cefd6df061e78c6de979"
+        },
+        {
+          "kind": "New",
+          "text": "Rebuild the sidebar as status/name/detail items grouped by project.",
+          "sha": "efd284ecca3788ca1345fdcc927a1f97e7ceeeaf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Write secret files by rename, never a hard link (Android forbids hard links).",
+          "sha": "7b570f3517d7f9a28824cd9e6aae9f8bf86e4de9"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 26,
+      "releases": [
+        "v1.29.2",
+        "v1.29.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added an official Snap package for Linux.",
+          "tag": "v1.29.2"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Helix mode again uses the system clipboard by default, while the never setting keeps the internal register behavior.",
+          "tag": "v1.29.1"
+        },
+        {
+          "kind": "New",
+          "text": "Improved the copy button on agent responses to briefly show a checkmark confirming the copy.",
+          "tag": "v1.29.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a crash when moving a project with a split diff to a new window.",
+          "tag": "v1.29.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added a branch mode to the Git Panel that lists all files changed since a base branch, such as origin/main.",
+          "tag": "v1.29.1"
+        },
+        {
+          "kind": "New",
+          "text": "Improved Git status refresh performance in very large repositories when many files change at once.",
+          "tag": "v1.29.1"
+        },
+        {
+          "kind": "New",
+          "text": "Improved the ordering of ACP agent config options in the message editor so the first option the agent provides appears next to the send button.",
+          "tag": "v1.29.1"
+        },
+        {
+          "kind": "New",
+          "text": "Improved the Git Panel's repository selector to distinguish repositories that share the same directory name.",
+          "tag": "v1.29.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed broken pipe error when blaming large untracked files.",
+          "sha": "58be7923cfef5964a0c24cbcffff24574d1117c0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed crash when a selection maps into the middle of a character.",
+          "sha": "621a6adf309668be4196271486621d20dd0fc7f7"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 384,
+      "releases": [
+        "v2026.10.33"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Startup responsiveness — Narrow session recovery reads and avoid delaying plugin startup on large session stores.",
+          "tag": "v2026.10.33"
+        },
+        {
+          "kind": "Improved",
+          "text": "Long conversations and large session stores use bounded export and recovery work.",
+          "tag": "v2026.10.33"
+        },
+        {
+          "kind": "Improved",
+          "text": "Installed skills can be searched and read on demand, helping agents find relevant instructions without putting every installed skill into the prompt.",
+          "tag": "v2026.10.33"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sessions can import existing Claude Code or Codex transcripts and move between local and cloud environments, with repository recipes and clearer cloud-startup progress.",
+          "tag": "v2026.10.33"
+        },
+        {
+          "kind": "New",
+          "text": "Voice calls — Added per-call briefs, reports, live steering, callbacks, and voicemail detection.",
+          "tag": "v2026.10.33"
+        },
+        {
+          "kind": "Improved",
+          "text": "macOS installation — Preserved the controlling terminal during shell installation so onboarding can install plugins without detached Node subprocesses aborting.",
+          "tag": "v2026.10.33"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored long-paste cards, sent as message text.",
+          "sha": "7e267d814ee51e316605eab4c20fd64bc4ccb84a"
+        },
+        {
+          "kind": "New",
+          "text": "Showed live Swarm progress inside chat turns.",
+          "sha": "6e805facc81a0da90c05e0d99210a56e9b797f6e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved complete Tool Search network pages.",
+          "sha": "852f25b33359715ed0a950b39aaec336b7f0c2f1"
+        }
+      ]
+    }
+  ]
+}

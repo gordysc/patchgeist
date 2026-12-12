@@ -1,0 +1,131 @@
+{
+  "date": "2026-04-25",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 53,
+      "releases": [
+        "v1.14.25"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed permission config preserving rule order and exposes full IntelliSense for tool permission keys.",
+          "tag": "v1.14.25"
+        },
+        {
+          "kind": "Improved",
+          "text": "LSP permission prompts now include request details like the operation, file, and cursor position.",
+          "tag": "v1.14.25"
+        },
+        {
+          "kind": "Improved",
+          "text": "Shell commands keep the correct working directory after login shell startup files run.",
+          "tag": "v1.14.25"
+        },
+        {
+          "kind": "New",
+          "text": "Added startup debug command.",
+          "sha": "1d728fc627b44b34179d4e53963b643fac867bf1"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 22,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Codex keeps slash command popup columns stable while scrolling.",
+          "sha": "0c785598b37dba00b4692a78f9fc725bd760db21"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds goal model tools (3 / 5).",
+          "sha": "32ace07ac57ef0c7774cbc6fe55ac089fa307868"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Check model.name for prompt caching and adaptive thinking.",
+          "sha": "5a07d946ef983e11ead2636f7a81c3a4c07a568c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi refreshes title after extension session rename.",
+          "sha": "c19e64a444373b558d5d0d44eb4d52877ea07593"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed offline lookup of clangd on Windows.",
+          "sha": "7cfdc0662539bb1ef0733e51f27d0647de213f3c"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 781,
+      "releases": [
+        "v2026.4.24"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Plugins that rewrite tool results must migrate from Pi’s embedded extension factory to the new registration API.",
+          "tag": "v2026.4.24"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Agents/heartbeat — Stopped injecting the heartbeat system prompt into non-heartbeat runs.",
+          "tag": "v2026.4.24"
+        },
+        {
+          "kind": "Improved",
+          "text": "Browser automation gets coordinate clicks, longer default action budgets, per-profile headless overrides, and steadier tab reuse/recovery.",
+          "tag": "v2026.4.24"
+        },
+        {
+          "kind": "New",
+          "text": "Plugins/Google Meet — Added OAuth and browser-state doctor/recovery flows.",
+          "tag": "v2026.4.24"
+        },
+        {
+          "kind": "Improved",
+          "text": "Talk, Voice Call, and Google Meet can use realtime voice loops that consult the full OpenClaw agent for deeper tool-backed answers.",
+          "tag": "v2026.4.24"
+        },
+        {
+          "kind": "New",
+          "text": "Gradium — Added a bundled text-to-speech provider with voice-note and telephony output support.",
+          "tag": "v2026.4.24"
+        },
+        {
+          "kind": "New",
+          "text": "Plugins/Google Meet — Added artifact and attendance workflows for conference records, recordings, transcripts, smart notes, and participant sessions.",
+          "tag": "v2026.4.24"
+        },
+        {
+          "kind": "New",
+          "text": "Added tweakcn custom theme import.",
+          "sha": "ead8be96fdd676de222b11824bd307266647c921"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Honor plugin install ledger in web search risk.",
+          "sha": "70d1871db75f95b030a972dc51889842459ca823"
+        }
+      ]
+    }
+  ]
+}

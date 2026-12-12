@@ -1,0 +1,151 @@
+{
+  "date": "2026-05-02",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed dialog footer button clipping in Git actions dialog.",
+          "sha": "4ceabac76493315e67c65b8e2212d54b79a66113"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 47,
+      "releases": [
+        "v1.14.33",
+        "v1.14.32"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed an issue with custom agents in plugins not loading.",
+          "tag": "v1.14.33"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Bedrock sessions that include reasoning content when switching models.",
+          "tag": "v1.14.32"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agents can use the global temp directory without extra permission prompts.",
+          "tag": "v1.14.32"
+        },
+        {
+          "kind": "Improved",
+          "text": "Shell mode in the prompt stays editable, so backspace, cursor movement, and other editing keys work again.",
+          "tag": "v1.14.32"
+        },
+        {
+          "kind": "Improved",
+          "text": "Unsupported image formats now fall back to text reads instead of being sent as image attachments.",
+          "tag": "v1.14.32"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Re-land workspace create payload accepts missing extra.",
+          "sha": "075f876e6fbaf3e02223e1add69d8b8e2901d5af"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored InstanceBootstrap init parameter for non-Effec….",
+          "sha": "430bde9e9bb8095ef1f6fd2e6f75c9106f61f05d"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles custom CA login behind TLS-inspecting proxies correctly.",
+          "sha": "9e905528bb97766c2d4b944fcfe46ca725a65c5d"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 9,
+      "releases": [
+        "v0.72.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v0.72.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now handles mismatch between models.dev and OpenCode Go (Qwen3.5/3.6, MiniMax M2.7) correctly.",
+          "sha": "c8edb256b9dc20f6fba798e5b90ef304b9e85d10"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed search bar Vim key handling.",
+          "sha": "1865133649ca1d3d546ca6b00ea6d52fa24fece8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed creating branch with base in remote.",
+          "sha": "648f7920192720b728a0e767df192871cd03e83c"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 862,
+      "releases": [
+        "v2026.5.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Added official npm-first catalogs for externalized channel, provider, and generic plugins.",
+          "tag": "v2026.5.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Gateway/startup and restart — Skipped plugin-backed auth-profile overlays during startup secrets preflight.",
+          "tag": "v2026.5.2"
+        },
+        {
+          "kind": "New",
+          "text": "Providers/xAI — Added Grok 4.3 to the bundled catalog and make it the default xAI chat model.",
+          "tag": "v2026.5.2"
+        },
+        {
+          "kind": "New",
+          "text": "Infra/path-guards — Added a fast path for canonical absolute POSIX containment checks.",
+          "tag": "v2026.5.2"
+        },
+        {
+          "kind": "New",
+          "text": "Agents/Codex — Added committed happy-path prompt snapshots for Codex/message-tool Telegram direct, Discord group, and heartbeat turns so prompt drift can be reviewed.",
+          "tag": "v2026.5.2"
+        },
+        {
+          "kind": "New",
+          "text": "Google Meet — Added live caption health for Chrome transcribe mode.",
+          "tag": "v2026.5.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "You can set the width of chat messages.",
+          "sha": "5fce2f6b0fb1e52a77e710da748c04b2de224deb"
+        }
+      ]
+    }
+  ]
+}

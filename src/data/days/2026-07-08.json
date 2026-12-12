@@ -1,0 +1,249 @@
+{
+  "date": "2026-07-08",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Updated the Clerk development tools.",
+          "sha": "e775bc62287da1ed2ac3499221be262a8638d7ba"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 55,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added model comparison pages.",
+          "sha": "5a533e366f60165efc3c0b1c6dcd872122845f8a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps session routes within layouts.",
+          "sha": "95013d2936c18fbb8a697c17ce4dad30b9010c09"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Route new session shortcut through tabs.",
+          "sha": "6cfe4bc34f61d5970536416f46e2c75a938ed9ec"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Route legacy drafts to session page.",
+          "sha": "83d633fd13677b75899801decd6c76609c99a7a4"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 44,
+      "releases": [
+        "rust-v0.143.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Remote plugins are now enabled by default, with richer catalog rows, npm marketplace sources, and visible remote/local versions.",
+          "tag": "rust-v0.143.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Windows ConPTY input handling for line endings and backspace, plus sandbox credential retry edge cases.",
+          "tag": "rust-v0.143.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added Amazon Bedrock GPT-5.6 Sol, Terra, and Luna models, with first-class support for max reasoning effort.",
+          "tag": "rust-v0.143.0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex can route authentication and Responses API traffic through macOS and Windows system proxies.",
+          "tag": "rust-v0.143.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex stops emitting legacy command events directly.",
+          "sha": "602dbb42dcc9504252525bb01182771f39c68cf1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Warn on Ultra with high multi-agent concurrency.",
+          "sha": "927004c06dc55565af17f0bc8eeb5e35fb990351"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex falls back to HTTP when Apple Git is unavailable.",
+          "sha": "8d83687aaa356f4102a0130ecddb7ea518c0200c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sanitize terminal controls in user messages.",
+          "sha": "9077300d7f05bf0f45212f43c87feafffead10b0"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.205",
+        "v2.1.204"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added an auto mode rule that blocks tampering with session transcript files.",
+          "tag": "v2.1.205"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a message sent while Claude was working being silently lost when the turn ended at the --max-turns limit.",
+          "tag": "v2.1.205"
+        },
+        {
+          "kind": "Improved",
+          "text": "/doctor is now a full setup checkup that can diagnose and fix issues.",
+          "tag": "v2.1.205"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed session-to-PR linking missing a PR created in a Bash call whose output exceeded the 30K inline limit.",
+          "tag": "v2.1.205"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Windows worktree removal deleting files outside the worktree when an NTFS junction or directory symlink existed inside it.",
+          "tag": "v2.1.205"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a crash when a file watcher was closed while a directory scan was still in flight.",
+          "tag": "v2.1.205"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed hook events not streaming during SessionStart hooks in headless sessions.",
+          "tag": "v2.1.204"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.1.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "You can cycle between the default, accept-edits and plan modes.",
+          "tag": "1.1.0"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pi now supports provider arguments for login.",
+          "sha": "312bc713bb469bcc4f727be7846bc6f0eaf113c4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now handles fork menu allowing user to double select an entry correctly.",
+          "sha": "86afffe01f6f9c28207a3c712f5cddad10332987"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now supports custom metadata in jsonl session headers.",
+          "sha": "7198e78f99d50776cce5368efe958e616f35156d"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 29,
+      "releases": [
+        "v1.10.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Format on save is now off by default except for languages with official formatters.",
+          "tag": "v1.10.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Agent, provider and MCP settings moved into the settings editor.",
+          "tag": "v1.10.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added llama.cpp as a language model provider.",
+          "tag": "v1.10.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed delayed clicks in the custom titlebar on macOS 27 Beta.",
+          "tag": "v1.10.0"
+        },
+        {
+          "kind": "New",
+          "text": "Made Esc dismiss agent notifications.",
+          "tag": "v1.10.0"
+        },
+        {
+          "kind": "New",
+          "text": "Improved agent thread summary and title generation to respect compaction boundaries.",
+          "tag": "v1.10.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added parent-anchored native popup windows (with wayland xdg popup implementation only so far).",
+          "sha": "546a16d64fa589c737a9e33dff02a129a673b21d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed expanded message editor staying auto-height during streaming.",
+          "sha": "c80020231bcc38c03db562d3c619dae20f1ab193"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated wayland-backend to fix Wayland file dialog crash.",
+          "sha": "dd68454633ac9fea8b42115ae09568e7395831e2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed content swap when an LSP rename also renames the file.",
+          "sha": "2243c13b9b224311fdb64362b2310c364f7dfbbb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed should log lsp request failure logic inversion.",
+          "sha": "01235732e683e524349585c06f290a4803806c48"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 78,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Made agent-duration histograms usable beyond 10s.",
+          "sha": "11a0e54ddd369006804c1f9c23ad35fb29f6122e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed container image upgrade migrations before gateway readiness.",
+          "sha": "b81666ca6af25c86cc099983a4358cdc5ea9ced8"
+        }
+      ]
+    }
+  ]
+}

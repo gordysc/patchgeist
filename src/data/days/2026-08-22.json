@@ -1,0 +1,163 @@
+{
+  "date": "2026-08-22",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Restored user PATH for remote servers.",
+          "sha": "49c2b4471c59b21759eb2e254e9c4fa2579888a3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Oversized thread queries no longer crash clients.",
+          "sha": "421088c27367da227d922ce999c1637416a6d0f4"
+        },
+        {
+          "kind": "New",
+          "text": "Threads and turns now know which client started them.",
+          "sha": "11f051373e79b38fa16f3ec1af825f5164907c1b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Render workspace images in chat markdown.",
+          "sha": "77c9d1eb5b6a48d38f6f0a2bb4a8cff8e4752ade"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 51,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added bottom terminal panel.",
+          "sha": "2ae3b82c245fec3db5993d9707f74d57d7446e13"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps model provider headers visible.",
+          "sha": "3a31c4ea801915c0b050df4b3842997ea62b6e93"
+        },
+        {
+          "kind": "New",
+          "text": "Added copy session ID command.",
+          "sha": "992446e85dbb129badf8d0da9b58fbaecf166ee1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Clear terminal line with command delete.",
+          "sha": "a7106ae0236020931516109c0c85f492e925cfe0"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added support for suspending an unfinished top-level turn.",
+          "sha": "4f39251a010a8bd7d692d25fb33832ff06f1635a"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.240"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Version 2.1.240 includes bug fixes and reliability improvements.",
+          "tag": "v2.1.240"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.1.19",
+        "1.1.18"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed --remote-control refusing to start whenever port was taken, so it now takes a free port from the operating system.",
+          "tag": "1.1.19"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for passing a project name to --project.",
+          "tag": "1.1.18"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed print mode (-p) exiting successfully with an empty response when the agent state stream was dropped mid-run.",
+          "tag": "1.1.18"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved audio attachments by recognizing the standard formats Gemini models accept.",
+          "tag": "1.1.18"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the artifact viewer footer by moving the outline shortcut next to the scroll and page hints.",
+          "tag": "1.1.18"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The command line now accepts a double dash to mark the end of options.",
+          "sha": "74786a748f5314cc2127ebbcfa2d732e9b8433f5"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Restored project LSP settings for extensions using old API versions.",
+          "sha": "7eec89207ccfbef7ba366da22fc885079a5c0296"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 147,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a Claude CLI 200K/1M context-window switch to the model picker.",
+          "sha": "041938bc2f73201c763f53584a59e25664650fa6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Made multi-user session avatars legible.",
+          "sha": "aca83ac00c7b73dc99a4d679b2b21cc4c0cd89c2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Recorded display-cap truncation structurally on projected chat messages.",
+          "sha": "736b0c424b7bc1f330d264f5c79a05cd6a4c30c2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Heartbeat runs no longer block visible turns.",
+          "sha": "d0700b3bc26bc409e4d7aaaf38f7e1d71053b2f3"
+        }
+      ]
+    }
+  ]
+}

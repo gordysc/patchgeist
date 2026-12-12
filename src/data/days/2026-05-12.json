@@ -1,0 +1,152 @@
+{
+  "date": "2026-05-12",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Used Effect child process for editor launches.",
+          "sha": "d15909af15602622c6bd1d10aa2e3e165117a1c8"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 107,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed flicker by avoiding redundant workspace session sync.",
+          "sha": "e36bc20f844fe3aa1ee581502cc921ebba072d3d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Remember selected model variant when switching sessions/projects.",
+          "sha": "d276d96cdfc03dc64cef820c5751d723915d9476"
+        },
+        {
+          "kind": "New",
+          "text": "Added DigitalOcean OAuth + Inference Routers.",
+          "sha": "159964b1724b4424a914ea49000314ae978bf2d3"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 20,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Default plugin creator to personal share flow.",
+          "sha": "fd24c00b0bb1c6d99b2553d8d903523f3d4a6681"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.140"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed native terminal cursor not staying at the input caret when the terminal loses focus.",
+          "tag": "v2.1.140"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated agent color palette.",
+          "tag": "v2.1.140"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /goal silently hanging when disableAllHooks or allowManagedHooksOnly is set — now shows a clear message instead of an indicator that never resolves.",
+          "tag": "v2.1.140"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed background service startup failing on machines with enterprise endpoint security by allowing more time.",
+          "tag": "v2.1.140"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Tool details can expand while an extension is waiting for confirmation.",
+          "sha": "d62c416cfdf99ba407cd66b18abe35dd09ec4af9"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 31,
+      "releases": [
+        "v1.1.8"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed a memory leak with diffing non-existing files with Zed cli.",
+          "tag": "v1.1.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed some issues where the activity indicator would show the wrong icon and not be clickable on errors present.",
+          "tag": "v1.1.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed an issue where project files would take a long time to appear when opening Zed on a file system that requires polling.",
+          "tag": "v1.1.8"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for custom git commands in the git graph context menu.",
+          "sha": "011bbf76a689281b5372c9067b420024f7855971"
+        },
+        {
+          "kind": "New",
+          "text": "Added tool choice field to DeepSeek request model.",
+          "sha": "166c53206eb1884836d47ad4869c3f492cb1d4ea"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed unreachable panic when running examples on Linux.",
+          "sha": "57765207c8c1d7efc38e68e04a81d0197b523e6e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved default button focus in macOS dialogs.",
+          "sha": "7ab0ce6e68fc9ef3dfbab3a9b7fd56090710b21c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic when multiple rewrite tool uses share a char offset counter.",
+          "sha": "064a17fd124b6edacf59d34d7781f1cb46fd0408"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 1306,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Telnyx Media Streaming for voice-call realtime.",
+          "sha": "bb1b075118e5bbccdf683b6f88b20e0d20aa3313"
+        },
+        {
+          "kind": "New",
+          "text": "Added message tool delivery hint to inbound context.",
+          "sha": "85bf8cdf8f6660a9fb4e906bd5243088a2d8a2ad"
+        }
+      ]
+    }
+  ]
+}

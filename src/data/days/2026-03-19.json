@@ -1,0 +1,182 @@
+{
+  "date": "2026-03-19",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Showed text input for adding projects on Linux desktop.",
+          "sha": "fb18b2de16195623427ec11b0c06e3245e7a8903"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 31,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Shows review on the empty session route.",
+          "sha": "41aa254db4b748b200861ee5e832b6fa3e47701e"
+        },
+        {
+          "kind": "New",
+          "text": "Added git-backed session review modes.",
+          "sha": "e6f521477959b1009153d8310fb90ac41d766b8b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stabilize agent and skill ordering in prompt descriptions.",
+          "sha": "2dbcd79fd211513b9acfafac0e2963f26424ba78"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 31,
+      "releases": [
+        "rust-v0.116.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a userpromptsubmit hook so prompts can be blocked or augmented before execution and before they enter history.",
+          "tag": "rust-v0.116.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed an agent job finalization race and reduced status polling churn for worker threads.",
+          "tag": "rust-v0.116.0"
+        },
+        {
+          "kind": "New",
+          "text": "App-server TUI now supports device-code ChatGPT sign-in during onboarding and can refresh existing ChatGPT tokens.",
+          "tag": "rust-v0.116.0"
+        },
+        {
+          "kind": "New",
+          "text": "Realtime sessions now start with recent thread context and are less likely to self-interrupt during audio playback.",
+          "tag": "rust-v0.116.0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds mcpServer/startupStatus/updated notification.",
+          "sha": "9e695fe83083ba5201f9b53021a56fec183d32c6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Case where agent is already closed.",
+          "sha": "32d2df5c1e97948cb5c55481f0b5fd3f8dfabf43"
+        },
+        {
+          "kind": "Improved",
+          "text": "Log automated reviewer approval sources distinctly.",
+          "sha": "fe287ac467e915a4a75fccb8ce7b7b82d5c12e53"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds /title terminal title configuration.",
+          "sha": "60cd0cf75eb29798c71bdfd80f1625e69a26d58d"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds graph representation of agent network.",
+          "sha": "70cdb17703a4310b7173642e011f7534d2b2624f"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.80"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added CLI tool usage detection to plugin tips, in addition to file pattern matching.",
+          "tag": "v2.1.80"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed --resume dropping parallel tool results.",
+          "tag": "v2.1.80"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved responsiveness of @ file autocomplete in large git repositories.",
+          "tag": "v2.1.80"
+        },
+        {
+          "kind": "New",
+          "text": "Added --channels (research preview) — allow MCP servers to push messages into your session.",
+          "tag": "v2.1.80"
+        },
+        {
+          "kind": "New",
+          "text": "Added source: 'settings' plugin marketplace source — declare plugin entries inline in settings.json.",
+          "tag": "v2.1.80"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "/model shows stale scoped models.",
+          "sha": "970774ec3ce2756f45b892ec1208bc73ba6f612d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated Discord invite link in issue template.",
+          "sha": "d026879cccfc524b2a85b711a9875bc340b1f35a"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 71,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed deleted files persisting in project search results.",
+          "sha": "0238d2d180c62ae3f53ed5fd9efb6d2569555706"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed crash from stale state after prepaint depth exhaustion.",
+          "sha": "19c8363a8e0d8a2f7a7181bab2c14d87390c0f25"
+        },
+        {
+          "kind": "New",
+          "text": "Added screen-sharing support on Wayland/Linux.",
+          "sha": "01fe4f694eb4fea282c5132b0c0667cea9a85666"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved clipboard support on Windows.",
+          "sha": "2aa366606328dd9ac52f0eea34b4c0bab9000101"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed rewrapping with an empty selection.",
+          "sha": "2051578819cff18ae6c4f2e2191724a00e5f3abd"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 205,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Android nodes can now search SMS messages.",
+          "sha": "c86de678f3eb054c3edb3e954220e1e63e4b4161"
+        }
+      ]
+    }
+  ]
+}

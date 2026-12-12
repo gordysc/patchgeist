@@ -1,0 +1,233 @@
+{
+  "date": "2026-06-17",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Improved inline panel, file preview, and MCP session handling.",
+          "sha": "b489ea52a85b6e6d698523a696f42d7fc730015f"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 7,
+      "releases": [
+        "v1.17.8"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a Home tab toggle so you can quickly switch between Home and your last tab.",
+          "tag": "v1.17.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "OpenAI-compatible providers now accept MCP tool schemas that previously failed validation.",
+          "tag": "v1.17.8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Session timelines load much faster and avoid flicker or scroll jumps.",
+          "tag": "v1.17.8"
+        },
+        {
+          "kind": "Improved",
+          "text": "The new desktop file and folder picker is faster and easier to navigate in the v2 layout.",
+          "tag": "v1.17.8"
+        },
+        {
+          "kind": "New",
+          "text": "Added a toggle for the Home tab in the new interface.",
+          "sha": "5c9e4ff21b547dfbca30cedf4a3c2c037794e87d"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 32,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports object-valued plugin MCP manifests.",
+          "sha": "1883dedc0e3499c8f42e08835540319ad7131d77"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds join key for MAv2 inter-agent messages.",
+          "sha": "45f603302c45269737db97443612bb4876365798"
+        },
+        {
+          "kind": "Improved",
+          "text": "Scope command approvals by execution environment.",
+          "sha": "1391d786bc63262aeaac2288fffbc7acc316e01d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Persist built-in image results reported as generating.",
+          "sha": "13151988537de2cb930183576710f9b59326aabc"
+        },
+        {
+          "kind": "Improved",
+          "text": "Gate remote plugin catalog by auth.",
+          "sha": "69bc0645acc474452e28f31a227b14b3a3f302cc"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.181"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added sandbox.allowAppleEvents opt-in setting that lets sandboxed commands send Apple Events on macOS.",
+          "tag": "v2.1.181"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Changed the Improved N memories line to no longer list individual files outside verbose mode.",
+          "tag": "v2.1.181"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the MCP OAuth browser page to match Claude Code's visual style and auto-close on success.",
+          "tag": "v2.1.181"
+        },
+        {
+          "kind": "New",
+          "text": "Added /config key=value syntax to set any setting from the prompt — works in interactive, -p, and Remote Control.",
+          "tag": "v2.1.181"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Write/Edit producing 0-byte or truncated files on network drives and cloud-synced folders.",
+          "tag": "v2.1.181"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed macOS TUI freezing at session start (Ctrl+C unresponsive) when Spotlight is busy reindexing.",
+          "tag": "v2.1.181"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.0.9"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added submodule support for plugins installation.",
+          "tag": "1.0.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a CPU compatibility issue on ARM64 devices without AES hardware support.",
+          "tag": "1.0.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hardened sandbox execution by adding .git to the core list of dangerous paths.",
+          "tag": "1.0.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Optimized customizations permissions: Automatically grants read-only access to the builtin customizations directory, eliminating redundant permission prompts on startup.",
+          "tag": "1.0.9"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Model search now recognizes queries that start with the provider name.",
+          "sha": "6d5ede31c8b8584b422bd0fa2ce10a39b2a0cdce"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 21,
+      "releases": [
+        "v1.7.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Extensions can no longer download language servers, debuggers or MCP servers for 32 bit systems.",
+          "tag": "v1.7.2"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The microphone volume preference was removed because volume normalization is now always enabled.",
+          "tag": "v1.7.2"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added auto-compaction and /compact to Zed Agent.",
+          "tag": "v1.7.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a crash when splitting a pane containing a commit view.",
+          "tag": "v1.7.2"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Improved agent skills management by moving it into the settings UI.",
+          "tag": "v1.7.2"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Improved the UX of the thread import flow.",
+          "tag": "v1.7.2"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Improved how we communicate problems relative to skills, in both the agent panel and the settings UI.",
+          "tag": "v1.7.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed project grouping for Git repo subdirectories.",
+          "sha": "45afbac0a5ab0d396e316ce0247fd41330c94d88"
+        },
+        {
+          "kind": "New",
+          "text": "Added agent sandbox permissions settings page.",
+          "sha": "54cd09218922eaf79f20681e0a987268a666f930"
+        },
+        {
+          "kind": "New",
+          "text": "Added debug asserts for search result ordering.",
+          "sha": "92399c67a1b187ae9495507f4d9b9fd6399794f4"
+        },
+        {
+          "kind": "New",
+          "text": "Added global setting to enable or disable the agent sandbox.",
+          "sha": "dd7e50e66bb00208421f94fd1e3d51fede3afe74"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 491,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Gemini CLI can now edit files.",
+          "sha": "b2f7d9ebc8ddf9977fe895495dc0409e34d37438"
+        }
+      ]
+    }
+  ]
+}

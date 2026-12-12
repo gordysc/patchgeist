@@ -1,0 +1,304 @@
+{
+  "date": "2026-11-06",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 61,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Windows native menus now match the window’s dark or light appearance.",
+          "sha": "90c1ff3a3008654577a042c00ae3e205155ece86"
+        },
+        {
+          "kind": "Improved",
+          "text": "Windows apps can use a custom title bar with snap layouts and native caption controls.",
+          "sha": "98a97bbfc78147f8d2a15f0fcb08e79c9c197a1e"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 167,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "A fork's same-named branch no longer hides the branch's own pull request.",
+          "sha": "df13391fb1b321b810cfab0e721ca858c65b931f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Call the highlights lexer through Nitro, up to 10x faster calls on Android.",
+          "sha": "6b53b3dc31179966f3f4c4272ffc93e1b281c4af"
+        },
+        {
+          "kind": "New",
+          "text": "Help search engines tell t3.codes apart from copycat sites.",
+          "sha": "59ec1bac9fc2624171854cfdb9c4140b0166a115"
+        },
+        {
+          "kind": "New",
+          "text": "A Labs setting hides tool calls so threads read like a chat.",
+          "sha": "3d78e915e3998eed664469486527b596af8f2f3e"
+        },
+        {
+          "kind": "Improved",
+          "text": "A slow host no longer delays other watched PRs' wakes (935 ms → 65 ms median).",
+          "sha": "56a85428d5b46b81e1706e5644ad0a459edf3318"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 83,
+      "releases": [
+        "v2.2.6"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added opencode run --worktree (-w), which starts the session in a new git worktree.",
+          "tag": "v2.2.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept legacy custom providers whose models set only part of limit.",
+          "tag": "v2.2.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "GUI Plugin Themes and New Slots: GUI plugins can now add color themes, render or add actions to code blocks, and use native settings and menu components.",
+          "tag": "v2.2.6"
+        },
+        {
+          "kind": "New",
+          "text": "Added Azure Messages support for Foundry Claude models.",
+          "tag": "v2.2.6"
+        },
+        {
+          "kind": "New",
+          "text": "Added Scroll on send in Settings.",
+          "tag": "v2.2.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps Home session location labels at the row end.",
+          "sha": "47935cae0d96703dad8b096ab09ee7a07655c7ad"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps custom providers whose model sets only part of limit.",
+          "sha": "4e9c00aa9a993643fea7b16f27c7e88cb289f145"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Uses the terminal's light or dark mode over a cached palette.",
+          "sha": "0ce87485e81705c65c1d62cc06fd82429ab73e81"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Cap the MCP startup wait before a model call at two seconds.",
+          "sha": "5de6a1399db0a236190d2febdb3457b9660c9754"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Tell search engines not to index dev.opencode.ai.",
+          "sha": "6e92017dfa7e4b96b3b0662be7b724a0a88f8b0b"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 74,
+      "releases": [
+        "rust-v0.167.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Opened the agent command center with codex agents --no-daemon.",
+          "tag": "rust-v0.167.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Saved chats stay visible after you switch model providers.",
+          "tag": "rust-v0.167.0"
+        },
+        {
+          "kind": "New",
+          "text": "Switch between connected backends from the terminal session picker and keep your drafts when switching.",
+          "tag": "rust-v0.167.0"
+        },
+        {
+          "kind": "New",
+          "text": "Opt into macOS or Windows system proxy settings from /experimental.",
+          "tag": "rust-v0.167.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Apps can now access chatGPT user IDs in account/read responses.",
+          "sha": "01ab354312f758c343c85c139d5fee3be0ec93f2"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds model-driven Guardian channel selection.",
+          "sha": "af83299ada26148091325c2198286c1373940027"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles opus header installation with relative symlink inputs correctly.",
+          "sha": "8842c09a7fca16650b86ca9c8442975b9bd46a15"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adapt multi-agent mode guidance for hosted tools.",
+          "sha": "e0aa0434f415b0c5bc0fb64abd7f03c5510f9ed6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Start cloud threads with the local GitHub project.",
+          "sha": "7de8a0afc0c14fb600ec657befafa1312845f155"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.319"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added an \"Earlier in this session\" row to /tasks that lists finished subagents.",
+          "tag": "v2.1.319"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the /diff pane opening blank in sessions where 64 or more turns edited files.",
+          "tag": "v2.1.319"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed auto mode with telemetry or feature flags off.",
+          "tag": "v2.1.319"
+        },
+        {
+          "kind": "New",
+          "text": "Added a note to /loop confirmations in cloud sessions that a timer stops with its container, with an offer of a loop that survives.",
+          "tag": "v2.1.319"
+        },
+        {
+          "kind": "New",
+          "text": "Added a warning when your claude.ai login ends and Claude Code continues on the sign-in from ant auth login.",
+          "tag": "v2.1.319"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a mistyped model name.",
+          "tag": "v2.1.319"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.5.2"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added skills from the cloud plugins you connected with /plugin to --remote-agent sessions.",
+          "tag": "1.5.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved agy -p runs so they no longer make a background model request to generate a conversation title that print mode never shows.",
+          "tag": "1.5.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed the default for macOS Option-key shortcuts such as alt+m.",
+          "tag": "1.5.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved Remote Control connections.",
+          "tag": "1.5.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed adding PDFs, other binary files, or files larger than about 8 MB to a remote project from /projects in --remote-agent sessions.",
+          "tag": "1.5.2"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 51,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The terminal interface chat marks the shown session read.",
+          "sha": "72e231bd359f72c1f606e628e329f809792dc75e"
+        },
+        {
+          "kind": "New",
+          "text": "Tools' chat look comes from the plugins that own them.",
+          "sha": "abc14343fd8008e34e5784fd8617e317041d1928"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed terminal links outside worktrees when the remote OS differs.",
+          "sha": "145bcfc1bc3a9c6963a13c634df0fa4efc6b522e"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for downloading bzip2 files.",
+          "sha": "0ad2e6b976a7e6a6808c4440b6566950a9ec4cf9"
+        },
+        {
+          "kind": "New",
+          "text": "Added endpoints for listing, adding, and removing crate owners.",
+          "sha": "0018500a6a6df7fa79bd4ca91561cf3eec3e1e3d"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 300,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added the Control UI account menu, linking dialogs and the Access page.",
+          "sha": "e29577b7d7df3204d49332afb88b95334a1e372a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Showed accurate errors when workspace files cannot be read.",
+          "sha": "b666abcaf646f07b0b4de884b526340c679e200d"
+        },
+        {
+          "kind": "New",
+          "text": "Preserved native execution and selected search accounts.",
+          "sha": "a30ec5d16b42aa6e689a53e9a619b12c7baf5697"
+        },
+        {
+          "kind": "New",
+          "text": "End the first provider add in a working chat.",
+          "sha": "04d93fb8469c59d6d9a86f0641be3a8f07a35729"
+        },
+        {
+          "kind": "Improved",
+          "text": "Prepare saved locale and preload compact Chat catalogs.",
+          "sha": "caaff17579aa55617ab207fb74ed1653dbe9c856"
+        }
+      ]
+    }
+  ]
+}

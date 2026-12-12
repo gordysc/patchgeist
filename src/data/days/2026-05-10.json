@@ -1,0 +1,119 @@
+{
+  "date": "2026-05-10",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 63,
+      "releases": [
+        "v1.14.46",
+        "v1.14.45"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a built-in customize-opencode skill so opencode config edits are less likely to break startup.",
+          "tag": "v1.14.46"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed old sessions with negative token counts causing message loads and Desktop startup to fail.",
+          "tag": "v1.14.46"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed numeric HTTP API query parameters in the generated OpenAPI spec and SDK for session and file endpoints.",
+          "tag": "v1.14.46"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a Plan Mode security bypass where subagents could ignore parent-agent deny rules.",
+          "tag": "v1.14.46"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Provider configs and API responses now accept models marked as active.",
+          "tag": "v1.14.45"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Opening a session no longer crashes when the messages request fails.",
+          "tag": "v1.14.45"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Older migrated sessions with missing diff file details load again.",
+          "tag": "v1.14.45"
+        },
+        {
+          "kind": "New",
+          "text": "Added a built-in skill for working with OpenCode itself.",
+          "sha": "10ea59066ff0cf4a416cff36d898d50c9d50642b"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Suppress taskkill output for MCP teardown on Windows.",
+          "sha": "e5d022297d8b085ba68cf54a6a1c5e7f4c049642"
+        },
+        {
+          "kind": "Improved",
+          "text": "Read cached metadata for installed Git plugins.",
+          "sha": "2abdeb34d5b7a0bbdf082ce8be1d5dae6c645ffd"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi now handles tool config in example in sdk.ts correctly.",
+          "sha": "c3ce1d33d4c5edf4c70c8a1f0839b1faca25cf6f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi shares theme across package scopes.",
+          "sha": "f8d0fa67dc67669374bf1442c2df9227f848a192"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Updated the free models available through OpenCode.",
+          "sha": "8bdd78e023805bdc1f8cae6dea79ef097cc49f46"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 1211,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Removed the dynamic tools profile option for Codex.",
+          "sha": "b79de62b3c48a75e45db4650782c824fc4fe9afc"
+        },
+        {
+          "kind": "New",
+          "text": "Added realtime voice OAuth controls.",
+          "sha": "7a2a31dede80577423d263ca8e7dd02c0f7d9021"
+        },
+        {
+          "kind": "Improved",
+          "text": "Project Tool Search target calls in transcripts.",
+          "sha": "769b11732beab053db8207dd4c3a12673fbac5f0"
+        }
+      ]
+    }
+  ]
+}

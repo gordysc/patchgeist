@@ -1,0 +1,247 @@
+{
+  "date": "2026-07-09",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Persist offline environment data and mobile preferences.",
+          "sha": "2250e3ee7a2c2bf3abca1aeccce90de30625736b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Exposed mobile PR indicator labels to accessibility.",
+          "sha": "f61fa9499d96fee825492aba204593c37b27e0cb"
+        },
+        {
+          "kind": "Improved",
+          "text": "Showed compact PR number badges in mobile thread rows.",
+          "sha": "8619ef22e9a173678b1ed2d00eae99b329a7c6b6"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 58,
+      "releases": [
+        "v1.17.18",
+        "v1.17.17",
+        "v1.17.16"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a model-specific system prompt for Meta Muse Spark.",
+          "tag": "v1.17.18"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented crashes and bad pricing data when GitHub Copilot returns models with a zero billing batch size.",
+          "tag": "v1.17.18"
+        },
+        {
+          "kind": "New",
+          "text": "Added a v2 free-model selector with faster access to more providers.",
+          "tag": "v1.17.17"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved Meta model handling for reasoning variants and provider requests.",
+          "tag": "v1.17.17"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated sub-agent task rows to match the v2 session design more closely.",
+          "tag": "v1.17.17"
+        },
+        {
+          "kind": "New",
+          "text": "Added an Open containing folder action for projects on the home screen.",
+          "tag": "v1.17.16"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Exposed reasoning effort variants for Grok models.",
+          "tag": "v1.17.16"
+        },
+        {
+          "kind": "Improved",
+          "text": "Remembered review panel mode and selected file per session.",
+          "tag": "v1.17.16"
+        },
+        {
+          "kind": "New",
+          "text": "Added a composer add menu for files, commands, context, and shell mode without losing draft text.",
+          "tag": "v1.17.16"
+        },
+        {
+          "kind": "New",
+          "text": "Added a provider setup tip on new sessions when no external providers are connected.",
+          "tag": "v1.17.16"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Handled session search fetch failures without crashing.",
+          "sha": "9ff7ef3fb0364e597084a8cd91f2ff1adb276346"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 37,
+      "releases": [
+        "rust-v0.144.1",
+        "rust-v0.144.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Ensured macOS package installs expose the code-mode host alongside the codex executable.",
+          "tag": "rust-v0.144.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed standalone installs failing when GitHub returns compact or reordered release metadata.",
+          "tag": "rust-v0.144.1"
+        },
+        {
+          "kind": "New",
+          "text": "Usage-limit reset credits now show their type and expiration, and let you choose which credit to redeem.",
+          "tag": "rust-v0.144.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Code Mode crashes in Intel macOS release binaries.",
+          "tag": "rust-v0.144.0"
+        },
+        {
+          "kind": "New",
+          "text": "Selecting Ultra reasoning now warns when high multi-agent concurrency could increase usage quickly.",
+          "tag": "rust-v0.144.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added a writes app-approval mode that allows declared read-only actions while prompting for writes.",
+          "tag": "rust-v0.144.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses the image generation extension by default.",
+          "sha": "a7c72aee8b385486746bfc2b48f5158a47526804"
+        },
+        {
+          "kind": "New",
+          "text": "Persist TurnItems for paginated thread rollouts.",
+          "sha": "2342b2c2a66b5ac2a07278afb4f5f38700be452e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now forwards originator to Codex Apps MCP.",
+          "sha": "b58952b0fa889f7958af37d057b521f3fdab4d3c"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 35,
+      "releases": [
+        "v0.80.6",
+        "v0.80.5"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "New opt-in thinking level above xhigh, natively supported on GPT-5.6 and adaptive Claude models, available across CLI (--thinking max), SDK, RPC, and model selection.",
+          "tag": "v0.80.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed inherited GPT-5.4 and GPT-5.5 long-context cost accounting while retaining the intentional 272K default context limit for models that require an explicit override.",
+          "tag": "v0.80.6"
+        },
+        {
+          "kind": "New",
+          "text": "Request-wide input-token pricing tiers for accurate long-context cost accounting, also configurable for custom models in models.json and modelOverrides.",
+          "tag": "v0.80.6"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v0.80.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi counts custom messages in compaction budget.",
+          "sha": "a6f720e6caf1cf429e382011156c015fa204c512"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 22,
+      "releases": [
+        "v1.10.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added support for GPT 5.6 Sol, Terra and Luna.",
+          "tag": "v1.10.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed workspace double-lease panic when reusing Git Graph.",
+          "sha": "76c93968da5b8b8809bdd72e4ad9e7d0e946bad0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed \"Task polled after completion\" panic.",
+          "sha": "2c4e44704c37ee87e59ac84e3e17388178b28545"
+        },
+        {
+          "kind": "New",
+          "text": "Added OpenAI Responses API custom tool support.",
+          "sha": "3e976e89bc3767a776965ee4589266b63caac23d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic removing blocks in split diff with companion edit at EOF.",
+          "sha": "9cdaff1492ce85a796dd845e83c6457a6be311da"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 416,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Removed the Context Profile presets card from Quick Settings.",
+          "sha": "8d6c54f513136ff204c5e254c2b33872cd4ea0d9"
+        },
+        {
+          "kind": "New",
+          "text": "Added timeouts to voice upload requests.",
+          "sha": "f8efe1463930412dfbc78810775fc476b580de10"
+        },
+        {
+          "kind": "New",
+          "text": "Added settings sidebar search.",
+          "sha": "fe2486247b6f10b493fb667790c37eb2a3663a2e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept file info basename on Windows paths.",
+          "sha": "e251bc4c2feda2d353a31fdd2e773ecb99968c9f"
+        },
+        {
+          "kind": "New",
+          "text": "Opened dashboard links in a sidebar browser.",
+          "sha": "d8d369b06581ad34a766381bbae2b2d9db4d9d04"
+        }
+      ]
+    }
+  ]
+}

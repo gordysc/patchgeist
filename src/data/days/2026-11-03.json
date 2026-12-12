@@ -1,0 +1,223 @@
+{
+  "date": "2026-11-03",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Strobe can drive and measure Rune applications.",
+          "sha": "ff88ec0b8459096be5537d5a8b8ba33d0c244a0d"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 266,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Streamed row updates no longer rescan question history.",
+          "sha": "a6a921c76335cff0a7869b84d05293ac4a50a048"
+        },
+        {
+          "kind": "New",
+          "text": "Added on-device Android dictation.",
+          "sha": "d1ec71e6ff8b46bacfbe103af72034eba3654e63"
+        },
+        {
+          "kind": "New",
+          "text": "Copied thread links open the mobile app.",
+          "sha": "b183048a823815175fd6991691f2acec456ea176"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stopped single-token message search at the best hit.",
+          "sha": "acad1d5a089875a52b710f2bf6558de7d96bf8de"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Delegated threads no longer share one provider event log.",
+          "sha": "67861fd9fbc8d65d755ee94f5a23c92f4dab7baa"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 26,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Keeps inline file links from shifting text.",
+          "sha": "15a863346f5f4565bf8bcd63abead5ebdc6fe6c5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restyle session mentions and rank @ session search.",
+          "sha": "6d1c444b8c53da667b51ed45b0a7c0aca1174674"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps focus on open dialogs when a question arrives.",
+          "sha": "1e322a3a0132b01200c824b609785ebe616fc35e"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 68,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex resolves saved Daybreak preferences against advertised model programs.",
+          "sha": "ac558e2a3264e1025fd8025fdd71d03dfbe8c86e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves prompt contrast when terminal colors are unavailable.",
+          "sha": "b59f2e27a08b278c937bcd6cdc7fe9c763cb47bd"
+        },
+        {
+          "kind": "Improved",
+          "text": "Budget retained file audio during remote compaction.",
+          "sha": "3780a5f7503a0fca253c9e1444060b1bdef817c0"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.317"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a check that asks before a web or shell tool call sends your account email address to the network.",
+          "tag": "v2.1.317"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed project and local MCP servers disconnecting after the first turn in some Claude desktop sessions.",
+          "tag": "v2.1.317"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed exit to skip the \"Background work is running\" prompt for plugin monitors.",
+          "tag": "v2.1.317"
+        },
+        {
+          "kind": "New",
+          "text": "Added a warning to /schedule when a new cloud scheduled task gets connectors you did not ask for, with how to remove them.",
+          "tag": "v2.1.317"
+        },
+        {
+          "kind": "New",
+          "text": "Added a notice in Claude Desktop's Code tab when your organization's remote managed settings haven't loaded for the session, and another once they do.",
+          "tag": "v2.1.317"
+        },
+        {
+          "kind": "New",
+          "text": "Added onFailure: \"block\" for Agent SDK hook callbacks, so a callback that fails blocks the action instead of letting it run.",
+          "tag": "v2.1.317"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 45,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "MCP OAuth sign-in in two halves, moved from coding-agent.",
+          "sha": "bb266bf359c21f3af5c4aa5e4701de21bc67f0d7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Take grep context lines from ripgrep instead of reading matched files.",
+          "sha": "8da141c2ad8f9e9b5e9d3e42d78c4ed90c4fe125"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Adds support for embedded views in context menu submenus.",
+          "sha": "37568ad7dc4ef5d20ec44c567223e72d37f096b1"
+        },
+        {
+          "kind": "New",
+          "text": "Added endpoints for listing, getting, and updating crates.",
+          "sha": "4ebf3eac14d5a29b356e2840085486799486e03b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Vim visual-block hang at wrapped EOF.",
+          "sha": "57dfd54adebb6d4a62cd1c42d397acb667a71c0a"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 555,
+      "releases": [
+        "v2026.10.10"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Cron — Missed slots with stale stored next-run times are no longer dropped.",
+          "tag": "v2026.10.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "MCP apps — Plugin apps can run across conversations and workspace files through a principal-bound relay.",
+          "tag": "v2026.10.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "MCP events can trigger automations, and session hovercards expose attached schedules.",
+          "tag": "v2026.10.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Cloud and desktop sessions — Local desktop onboarding, repository-aware cloud environments, and moving sessions between local and cloud are now first-class workflows.",
+          "tag": "v2026.10.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Mobile nodes — Android adds system, photos, contacts, calendar, and motion capabilities, while iOS gains an authenticated background presence beacon.",
+          "tag": "v2026.10.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Local models — Managed llama.cpp OCR, vision, and embedding-only setup join automatic first-run inference selection and provider wait-time reporting.",
+          "tag": "v2026.10.10"
+        },
+        {
+          "kind": "New",
+          "text": "Moved conversation versions into the session menu.",
+          "sha": "1104be46875438151ad2ab3db2894e806560e08f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Contain mobile settings help touch targets.",
+          "sha": "26b6aa17871bfbfded0513d875e34564d134545f"
+        },
+        {
+          "kind": "New",
+          "text": "Selected Qoder models in native chat.",
+          "sha": "4d2706f4860c9137065db384ff6ce48b7c7cf08d"
+        },
+        {
+          "kind": "New",
+          "text": "Fork conversations from the chat composer.",
+          "sha": "06c1a59bc20e36054d5544227cf1af5a542c6578"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "date": "2026-04-17",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 27,
+      "releases": [
+        "v0.0.20",
+        "v0.0.19"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Guarded against missing sidebarProjectGroupingOverrides in client settings.",
+          "tag": "v0.0.20"
+        },
+        {
+          "kind": "New",
+          "text": "Added \"Copy Image\" to right-click context menu.",
+          "tag": "v0.0.19"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed worktree base branch updates for active draft.",
+          "tag": "v0.0.19"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed Claude subscription-based model adjustment.",
+          "tag": "v0.0.19"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stabilize auth session cookies per server mode.",
+          "tag": "v0.0.19"
+        },
+        {
+          "kind": "Improved",
+          "text": "Handled deleted git directories as non-repositories.",
+          "tag": "v0.0.19"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resolved logical-to-physical key mismatch in project drag reorder.",
+          "tag": "v0.0.19"
+        },
+        {
+          "kind": "New",
+          "text": "Added ACP support with Cursor provider.",
+          "sha": "9c64f12ea033eaff8ddb3fb1bdd53b2a2ff24db9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Showed restore defaults only on General settings.",
+          "sha": "60387f67e99d68eba414d2c2e00c8ccdb145b0c3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Honor gitignored files in workspace search.",
+          "sha": "ed6b7fbf27973c8a5180e7074ba448d912c3cce4"
+        },
+        {
+          "kind": "New",
+          "text": "Added Claude Opus 4.5 to built-in Claude models.",
+          "sha": "a3b1df5224700a1d76e590e4d7b29fd5a7a8e4d6"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 130,
+      "releases": [
+        "v1.4.10",
+        "v1.4.9",
+        "v1.4.8"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a restore flow for sessions whose workspace is unavailable, with clearer workspace status indicators.",
+          "tag": "v1.4.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed agent cycling when no agent is selected and improved prompt key handling.",
+          "tag": "v1.4.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Restored workspace history on connect so existing sessions catch up before live sync resumes.",
+          "tag": "v1.4.10"
+        },
+        {
+          "kind": "New",
+          "text": "Added LLM Gateway as a provider, including config support and model usage reporting.",
+          "tag": "v1.4.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed --session-id so it opens the requested session after app startup.",
+          "tag": "v1.4.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Limited GitHub Copilot Opus 4.7 models to medium reasoning effort to avoid unsupported variants.",
+          "tag": "v1.4.9"
+        },
+        {
+          "kind": "New",
+          "text": "Added beta desktop settings to hide title bar tools like navigation, search, terminal, status, and file tree.",
+          "tag": "v1.4.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a crash when experimental mode was enabled.",
+          "tag": "v1.4.8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Let plugin tools return metadata in execute results.",
+          "tag": "v1.4.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved workspace session handling when a workspace no longer exists.",
+          "tag": "v1.4.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Ensured copilot model list filters out disabled models.",
+          "sha": "0068ccec35493e2657678a4ab0654a278bd14685"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Terminal interface resiliency when workspace is dead, disable directory filter in session list.",
+          "sha": "0bedea52b19515c69057866ec958769004147f66"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Conditionally show file tree in beta channel.",
+          "sha": "2415820ecdacf1c8a7c94572297515036207238e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved prompt input across unmount/remount cycles.",
+          "sha": "4bd5a158a5cbc09ac52df8dc7001fb3dc4110506"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 51,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The legacy Landlock feature flag is deprecated.",
+          "sha": "2967900d810e3f304999e6c51f5a76088759eee1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now uses BEL for terminal title updates.",
+          "sha": "2dd6734dd34661235289d55a21d188f8d65aea02"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated image resizing to fit 2048 square bounds.",
+          "sha": "120bbf46c1f659a6009ef80e7426c6b7cb9062af"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled tool search over dynamic tools.",
+          "sha": "6991be7eadda6bc37f15723b250709229c2be94b"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds cross-repo plugin sources to marketplace manifests.",
+          "sha": "0e111e08d0dfe58f982eb32a6379807f7dcafcff"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.113"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added sandbox.network.deniedDomains setting to block specific domains even when a broader allowedDomains wildcard would otherwise permit them.",
+          "tag": "v2.1.113"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed session recap auto-firing while composing unsent text in the prompt.",
+          "tag": "v2.1.113"
+        },
+        {
+          "kind": "Improved",
+          "text": "Remote Control clients can now query @-file autocomplete suggestions.",
+          "tag": "v2.1.113"
+        },
+        {
+          "kind": "Improved",
+          "text": "Windows: Ctrl+Backspace now deletes the previous word.",
+          "tag": "v2.1.113"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /insights crashing with EBUSY on Windows.",
+          "tag": "v2.1.113"
+        },
+        {
+          "kind": "Improved",
+          "text": "/extra-usage now works from Remote Control (mobile/web) clients.",
+          "tag": "v2.1.113"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 19,
+      "releases": [
+        "v0.67.68",
+        "v0.67.67"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v0.67.68"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Mistral Small 4 default thinking requests to use the model's supported reasoning control.",
+          "tag": "v0.67.67"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed auto-retry transient error detection to treat Network connection lost. as retryable, so dropped provider connections retry instead of terminating the agent.",
+          "tag": "v0.67.67"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed exported HTML transcripts so text selection no longer triggers click-based expand/collapse toggles.",
+          "tag": "v0.67.67"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed user-message turn spacing in interactive mode by restoring an inter-message spacer before user turns (except the first user message).",
+          "tag": "v0.67.67"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed system prompt dates to use a stable YYYY-MM-DD format instead of locale-dependent output, keeping prompts deterministic across runtimes and locales.",
+          "tag": "v0.67.67"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now uses SDK token auth and omit Bedrock display in GovCloud.",
+          "sha": "454b9619c784e7f3bcb460e54482204830703e26"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now uses npx shx for explicit versions.",
+          "sha": "27620f9383a888e9fcfbcbf39843486e1ed98d22"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 20,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Alt modifier stuck after Alt-Tab on Windows.",
+          "sha": "38270bc027a46671f680b09d06cd7a13a62bbc99"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed RefCell panic in cloud model token counting.",
+          "sha": "76aab0c35ca9b049fed1ec3d07702b5bbb24faed"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed double borrow panic when ACP process dies.",
+          "sha": "a5e78b02de143b64f9bf3a1bafd7c486f29cc5d2"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 310,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Resolved card-action chat type before dispatch.",
+          "sha": "90979d7c3ef7ec30b9f8aa6963a5e38d2f17d166"
+        },
+        {
+          "kind": "Improved",
+          "text": "Avoided broad web search discovery for single plugin config.",
+          "sha": "a464f5926b86b3108fc2f7e718cca41e1b84bd01"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Enabled undo/redo in webchat composer text input.",
+          "sha": "00951dc9f95d3f4863402f399acfe0e484133bec"
+        }
+      ]
+    }
+  ]
+}

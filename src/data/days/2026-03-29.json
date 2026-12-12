@@ -1,0 +1,289 @@
+{
+  "date": "2026-03-29",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 14,
+      "releases": [
+        "v0.0.15"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added copy action to error toast messages.",
+          "tag": "v0.0.15"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented provider model submenu overlap.",
+          "tag": "v0.0.15"
+        },
+        {
+          "kind": "Improved",
+          "text": "Persisted provider-aware model selections.",
+          "tag": "v0.0.15"
+        },
+        {
+          "kind": "Improved",
+          "text": "Preserved git action progress until HTTP completion.",
+          "tag": "v0.0.15"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pick sidebar fallback thread after delete.",
+          "tag": "v0.0.15"
+        },
+        {
+          "kind": "New",
+          "text": "Added VS Code Insiders and VSCodium to Open In editor picker.",
+          "tag": "v0.0.15"
+        },
+        {
+          "kind": "New",
+          "text": "Added keyboard shortcuts for jumping to sidebar threads.",
+          "sha": "58ba4f12633ef05f7a8ab707cba4cd7ccaad0d58"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed for broken Codex model selection for 'Text Generation Model'.",
+          "sha": "40e7dbdae9cbb4b5b9cfdb0c8b9672709034b810"
+        },
+        {
+          "kind": "New",
+          "text": "Added new GitHub users to VOUCHED.td.",
+          "sha": "afc807ac3f8cc827d5f30f587a599dd077f244ff"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 22,
+      "releases": [
+        "v1.3.6",
+        "v1.3.5",
+        "v1.3.4"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Typing in the variant picker now filters the list correctly.",
+          "tag": "v1.3.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed plugin hooks to properly handle async operations.",
+          "tag": "v1.3.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adjusted GPT prompt to be more minimal and fix file reference annoyances.",
+          "tag": "v1.3.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added prompt slot feature.",
+          "tag": "v1.3.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed web UI bundle build on Windows.",
+          "tag": "v1.3.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated opencode-gitlab-auth to 2.0.1.",
+          "tag": "v1.3.4"
+        },
+        {
+          "kind": "New",
+          "text": "Added single target plugin entrypoints.",
+          "tag": "v1.3.4"
+        },
+        {
+          "kind": "New",
+          "text": "Added TUI plugins support.",
+          "tag": "v1.3.4"
+        },
+        {
+          "kind": "New",
+          "text": "Added top spacing to session view and remove obsolete documentation prompt.",
+          "tag": "v1.3.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed token usage double-counting w/ anthropic & bedrock due to AI SDK v6 upgrade.",
+          "sha": "72c77d0e7b488dd1c0c62287b56623915b469506"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Ensured OPENCODE DISABLE CLAUDE CODE PROMPT is respected for project lvl CLAUDE.md.",
+          "sha": "afb6abff73bdc1577f7388d8273e2eba69849e08"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Removed terminal interface voice transcription feature.",
+          "sha": "3bbc1ce00395b6b31ed5940814a2dc4cf633228f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles app-server terminal interface MCP startup warnings regression correctly.",
+          "sha": "54d3ad1edea9414ba87ffe164191fed69d79ed96"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.87"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed messages in Cowork Dispatch not getting delivered.",
+          "tag": "v2.1.87"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 23,
+      "releases": [
+        "v0.64.0",
+        "v0.63.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "ModelRegistry no longer has a public constructor, so SDK callers must use its create or in memory factory.",
+          "tag": "v0.64.0"
+        },
+        {
+          "kind": "New",
+          "text": "Extensions and SDK callers can attach a prepareArguments hook to any tool definition.",
+          "tag": "v0.64.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed extension-queued user messages to refresh the interactive pending-message list so messages submitted while a turn is active are no longer silently dropped.",
+          "tag": "v0.64.0"
+        },
+        {
+          "kind": "New",
+          "text": "Extensions can customize the collapsed thinking block label via ctx.ui.setHiddenThinkingLabel().",
+          "tag": "v0.64.0"
+        },
+        {
+          "kind": "New",
+          "text": "Extension handlers can now use ctx.signal to forward cancellation into nested model calls, fetch(), and other abort-aware work.",
+          "tag": "v0.63.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed edit tool TUI rendering to defer large multi-edit diffs to the settled result.",
+          "tag": "v0.63.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Large multi-edit results no longer trigger full-screen redraws in the interactive TUI when the final diff is rendered.",
+          "tag": "v0.63.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi restores extension input source semantics.",
+          "sha": "7e1dd8880ceda4a01276351a1f9a3e7deb554bff"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi resolves pi-ai subpaths to source files.",
+          "sha": "170c66072d3d2a67cfde2be6d67ef404c6f3eb55"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed streaming edit file tool inserting newlines when old text ends with newline.",
+          "sha": "21da59dfd9de3be3535af0642766b62d55365ec9"
+        },
+        {
+          "kind": "New",
+          "text": "Added middle and right click mouse events for macOS.",
+          "sha": "3060e4170ea5ef0e6886b9ac1853aaead9ddd59f"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 286,
+      "releases": [
+        "v2026.3.28"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Qwen users need to migrate from the retired portal sign-in to Model Studio.",
+          "tag": "v2026.3.28"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Configuration migrations older than two months no longer run automatically.",
+          "tag": "v2026.3.28"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Agents/Anthropic — Recovered unhandled provider stop reasons as structured assistant errors instead of crashing the agent run.",
+          "tag": "v2026.3.28"
+        },
+        {
+          "kind": "New",
+          "text": "MiniMax — Added image generation provider for image-01 model, supporting generate and image-to-image editing with aspect ratio control.",
+          "tag": "v2026.3.28"
+        },
+        {
+          "kind": "Improved",
+          "text": "Plugins/Matrix TTS — Sent auto-TTS replies as native Matrix voice bubbles instead of generic audio attachments.",
+          "tag": "v2026.3.28"
+        },
+        {
+          "kind": "Improved",
+          "text": "MiniMax — Trimmed model catalog to M2.7 only, removing legacy M2, M2.1, M2.5, and VL-01 models.",
+          "tag": "v2026.3.28"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Made same-chat approvals work across channels.",
+          "sha": "574d3c521358b00ca041982901cfafe44554c898"
+        },
+        {
+          "kind": "New",
+          "text": "Added CJK fonts to browser image.",
+          "sha": "e06069c8c2e030a73748883bca18ad457ccaff7e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented self-chat dedupe false positives.",
+          "sha": "b29e180ef407c8e19407284ae8162f739f2ecafa"
+        },
+        {
+          "kind": "New",
+          "text": "Added configurable FTS5 tokenizer for CJK text support.",
+          "sha": "3ce48aff660a0dca487fb195132d53e6e0e404ed"
+        },
+        {
+          "kind": "Improved",
+          "text": "Note Control UI agents metadata/file fix.",
+          "sha": "bb9394e1239a948c31b571a62ed16f7b2ed1cd0a"
+        }
+      ]
+    }
+  ]
+}

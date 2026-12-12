@@ -1,0 +1,180 @@
+{
+  "date": "2026-11-07",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 71,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "You can scroll a tab strip by dragging a tab near either edge, and close the focused tab by keyboard.",
+          "sha": "b788feb9a3be94e07a41664a6eee308fade62619"
+        },
+        {
+          "kind": "Improved",
+          "text": "Apps can open additional windows and inspect their size and position.",
+          "sha": "8269c3d9b14e06b838a04f094529e73fb034e4e7"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 53,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added installable icons for Firefox on Android.",
+          "sha": "b19c9f038a27b1bad79dfc2f8941e904605f34ea"
+        },
+        {
+          "kind": "Improved",
+          "text": "Avoided lsof polling when Linux proc is usable.",
+          "sha": "bc46c0ff682395baa5c1ef1093571bc21d28d51d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Long command titles no longer end in a broken character.",
+          "sha": "a9752171080f264c7df6a979425d4dc2448a85b8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Android terminal sends hardware-keyboard arrows, Tab, and Escape to the PTY.",
+          "sha": "511238c3bd8388f26824f59c0ae1a4e70e0ee52d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Theme files saved with a UTF-8 BOM are published instead of rejected.",
+          "sha": "ce9b80671bbdf274d64109465963dc967cbe076a"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 54,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Keeps inline variant in legacy model references.",
+          "sha": "12b6efad8b5825ad7e1f22446e754f9ca393c27b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "List a child session when its exact ID is typed in the open menu.",
+          "sha": "4094ce182d2bb7c507ba9953430431cfe874df24"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Exclude commentary from generated session titles.",
+          "sha": "8bad789e1181aedb57327f41a2e24c4d710763d5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Saved session exports to the working directory.",
+          "sha": "cdd413cd203aa1af2307c990519796cac602fba4"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 45,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles authentication for git-attribution settings requests correctly.",
+          "sha": "0c58612c3c178428f38c907912cd52888ae5d6b9"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds keyboard and mouse navigation for sidebar tabs.",
+          "sha": "8044c6867ce14316876a6c7cec5efa44579f7eb7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Wire incremental exec tool updates into Code Mode sessions.",
+          "sha": "33b3f80a0935e51a49cbbda7d6473ef757d4241b"
+        },
+        {
+          "kind": "New",
+          "text": "Codex allows asynchronous model request budget checks.",
+          "sha": "c4f0e09912fd4c1173258ccd17e33284a876e826"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.5.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Improved the plugin sign-in screen in /plugin.",
+          "tag": "1.5.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed the error shown when Vertex AI reports that the selected model does not exist or that your Google Cloud project cannot use it.",
+          "tag": "1.5.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed files larger than the remote read limit being silently cut off in --remote-agent sessions.",
+          "tag": "1.5.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved auto-generated conversation titles.",
+          "tag": "1.5.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed agy plugin uninstall, agy plugin enable, agy plugin disable, and uninstalling from /plugin failing for plugins installed as symbolic links.",
+          "tag": "1.5.3"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 35,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Discord bots are global, links are made from a session.",
+          "sha": "9ec64fa13cfd1d0d159c396a79541baea1a731e3"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Hid read-only toggle on tabs that cannot be toggled.",
+          "sha": "b5cd310b3b54dfc659fcc06453e6358843dfe216"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 273,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Ask about a selection in a new session.",
+          "sha": "9151ac22e005c6a0567b0033d98b13913ac005b6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Large Skill Settings inventories is faster.",
+          "sha": "243e1c65d5f2f9349164358cd3feb2902530d79b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Follow visual order in the composer slash menu.",
+          "sha": "7043600cc494c5dcbf2a5b952fbd190bd1e1d7a7"
+        }
+      ]
+    }
+  ]
+}

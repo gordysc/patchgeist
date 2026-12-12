@@ -1,0 +1,235 @@
+{
+  "date": "2026-01-20",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 146,
+      "releases": [
+        "v1.1.28",
+        "v1.1.27"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added support for ACP audience by mapping to ignore and synthetic.",
+          "tag": "v1.1.28"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Terminal no longer hangs on exit or Ctrl+D and closes the pane properly.",
+          "tag": "v1.1.28"
+        },
+        {
+          "kind": "Improved",
+          "text": "Preserved tool input from running state for MCP tool results.",
+          "tag": "v1.1.28"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented sidebar height from overflowing in terminal UI.",
+          "tag": "v1.1.28"
+        },
+        {
+          "kind": "Improved",
+          "text": "Passed arguments to commands without explicit placeholders.",
+          "tag": "v1.1.28"
+        },
+        {
+          "kind": "Improved",
+          "text": "Register OAuth callback before opening browser in MCP.",
+          "tag": "v1.1.28"
+        },
+        {
+          "kind": "New",
+          "text": "Added 8px padding to recent sessions popover.",
+          "tag": "v1.1.27"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed message list overflow and scrolling issues.",
+          "tag": "v1.1.27"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed filetime assertions from patch tool.",
+          "tag": "v1.1.27"
+        },
+        {
+          "kind": "New",
+          "text": "Added space toggle hint to tool selection prompt.",
+          "tag": "v1.1.27"
+        },
+        {
+          "kind": "New",
+          "text": "Added ability to select project directory text in web interface.",
+          "tag": "v1.1.27"
+        },
+        {
+          "kind": "New",
+          "text": "Added tooltips to sidebar new session/workspace buttons.",
+          "sha": "8639b0767a5913e8758f9ca00c740ca5a743896c"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 28,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Codex now uses collaboration mode instead of model and effort.",
+          "sha": "5ae6e70801110da6245ba900a8f07bee3e3d53f1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Require approval for force delete on Windows.",
+          "sha": "80f80181c2923a3d57a63fb5eab27e6edbbaaae3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Deny.git file entries under writable roots.",
+          "sha": "f2de920185d074e4b4a4dadfdeab5e95b46f437b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Don't update the file's mtime on resume.",
+          "sha": "b0049ab644f99eb94529a991e99d8946a70ff01e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fix(tui) fix user message light mode background.",
+          "sha": "3078eedb24897837770661595bca2e09a0f36dd2"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.14"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added search to installed plugins list - type to filter by name or description.",
+          "tag": "v2.1.14"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed @ symbol incorrectly triggering file autocomplete suggestions in bash mode.",
+          "tag": "v2.1.14"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved backspace to delete pasted text as a single token instead of one character at a time.",
+          "tag": "v2.1.14"
+        },
+        {
+          "kind": "New",
+          "text": "Added history-based autocomplete in bash mode (!) - type a partial command and press Tab to complete from your bash command history.",
+          "tag": "v2.1.14"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for pinning plugins to specific git commit SHAs, allowing marketplace entries to install exact versions.",
+          "tag": "v2.1.14"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pi now shows session name in terminal title and footer.",
+          "sha": "2354bc571e6dc1f220db06b489c72c471c57ba93"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now handles viewport tracking and cursor positioning for overlays and content shrink correctly.",
+          "sha": "565488fde66da1391d54ff20aeb175916ea9dd83"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi falls back to 256color in Terminal.app.",
+          "sha": "236285b3909bc1bc7f16f74d1e337576ffbb18e2"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 25,
+      "releases": [
+        "v0.219.5"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added support for GPT-5.2-Codex via OpenAI API Key.",
+          "tag": "v0.219.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a crash that could occur when trying to edit edit prediction providers in the settings UI.",
+          "tag": "v0.219.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agent: Fixed a bug where the button to delete a thread stopped showing up.",
+          "tag": "v0.219.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed emoji being too small on Linux when using High DPI.",
+          "tag": "v0.219.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed crash when dragging pane items to split view.",
+          "sha": "a8bf82c4695537df215c3d8963fb03ac433fcf24"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for editing queued messages.",
+          "sha": "2ccca66dc18169757b608f4f0a0dd7fe83759153"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented panic when trying to configure edit prediction providers for language.",
+          "sha": "09ceec0a36539b7473fd91860675800e1b80a2f5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed being unable to reconnect when the remote server dies.",
+          "sha": "02a19f7a7443b9f4af6eac0d02704476f23de75c"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 240,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added search param to sessions.list RPC.",
+          "sha": "ddb7b5c6a42db1837c89fcda6eaf189ccd5c94cf"
+        },
+        {
+          "kind": "New",
+          "text": "Added avatar support for agent identity.",
+          "sha": "6402a48482b70ff1d4d7f5b659c8f876d1754118"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Avoided context-window-too-small misclassification.",
+          "sha": "d3c2b83f884021f67b7e0531f828933d1a3004f0"
+        },
+        {
+          "kind": "New",
+          "text": "Complete config page overhaul with sidebar nav, search, toggles, and diff view.",
+          "sha": "929d50b7d155c8ee96be91945beaa02a666a90b8"
+        }
+      ]
+    }
+  ]
+}

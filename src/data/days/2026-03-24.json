@@ -1,0 +1,193 @@
+{
+  "date": "2026-03-24",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 15,
+      "releases": [
+        "v0.0.14"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added resizable chat sidebar.",
+          "tag": "v0.0.14"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Added pointer cursor to add project button.",
+          "tag": "v0.0.14"
+        },
+        {
+          "kind": "Improved",
+          "text": "Showed project status dots when collapsed in the sidebar.",
+          "tag": "v0.0.14"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updated scroll button styles to improve user interaction.",
+          "tag": "v0.0.14"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updated add-project toggle label in cancel state.",
+          "tag": "v0.0.14"
+        },
+        {
+          "kind": "New",
+          "text": "Added terminal toggle button to chat header.",
+          "tag": "v0.0.14"
+        },
+        {
+          "kind": "Improved",
+          "text": "Surface context window usage in the UI.",
+          "sha": "8f3515572de09d41cbfe586a94696277ef000bb9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Handled prompt stream interrupt on session stop.",
+          "sha": "0a503d0cdeb4e6cd8a9952c930d6c61ce28104fa"
+        },
+        {
+          "kind": "New",
+          "text": "Added word wrapping setting and in-panel button.",
+          "sha": "d4a7e1ac0b03399376a0acde78b58365715415ae"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 44,
+      "releases": [
+        "v1.3.2",
+        "v1.3.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added heap snapshot functionality allowing users to capture memory snapshots of both TUI and server processes via the \"Write heap snapshot\" command.",
+          "tag": "v1.3.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added syntax highlighting support for Kotlin, HCL, Lua, and TOML files.",
+          "tag": "v1.3.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed session timeline jumping when scrolling.",
+          "tag": "v1.3.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved file tree panel to maintain its minimum width when resized.",
+          "tag": "v1.3.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added manual lock/unlock for theme mode.",
+          "tag": "v1.3.1"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled token caching for custom Amazon Bedrock providers.",
+          "tag": "v1.3.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added Poe as a built-in authentication provider with OAuth and API key support.",
+          "tag": "v1.3.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved plugin system robustness — agent/command resolution, async errors, hook timing, two-phase init.",
+          "sha": "814a515a8a2f474585ea061a99e1058b2bb8b374"
+        },
+        {
+          "kind": "New",
+          "text": "Added Poe OAuth auth plugin.",
+          "sha": "00d3b831fc74aecde4617a008f0f2292064d72a5"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 58,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Included marketplace loading error in plugin/list.",
+          "sha": "621862a7d18376c05f34be75d8c454a7937bc958"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex keeps zsh-fork release assets after removing shell-tool-mcp.",
+          "sha": "e89e5136bdd11931bb143fcafa2e89cc8313e99b"
+        },
+        {
+          "kind": "New",
+          "text": "Codex disables notifier v2 and start turn on agent interaction.",
+          "sha": "b51d5f18c7154498524b705ab2fbb81259d2bbed"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi stops chaining slash arg autocomplete after Tab.",
+          "sha": "21950c5ba434fcbd2f29f1264b329da0b130082d"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 42,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed incorrect worktree root for symlinked settings.json on Windows.",
+          "sha": "20724716ec1ea6b8f5be0d18ed027aad7890328c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed git panel context menu keybinding jitter.",
+          "sha": "45be23c56c2bfac6573920be7ad5a21943ec09c4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the spawn directory for agent servers in remote environments.",
+          "sha": "b478dfdf5e21a3bb5ae532d13c93b61694fdbe8f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Allowed model to respond with stringified array when it edits.",
+          "sha": "e9d1419c23f05325049c3dfe9742f627914a1e6c"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 304,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Used existence probes for empty memory search.",
+          "sha": "7d6d112656223bee0025457d64dbc6464ffc5566"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Validate agent workspace paths before writing identity files.",
+          "sha": "d60112287facfa4dfd01c14be8422a3f1ae0def6"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed compact retry after failed session compaction.",
+          "sha": "3a4cc89c53bc0977a478b5ad26e5a9e72c475a04"
+        }
+      ]
+    }
+  ]
+}

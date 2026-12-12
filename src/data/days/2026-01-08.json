@@ -1,0 +1,240 @@
+{
+  "date": "2026-01-08",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 47,
+      "releases": [
+        "v1.1.7"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added help text to debug command and subcommands.",
+          "tag": "v1.1.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed an issue with normal transform options conflicting with small model options when generating title.",
+          "tag": "v1.1.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Write truncated tool outputs to files.",
+          "tag": "v1.1.7"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed disabling .claude prompt and skills loading.",
+          "tag": "v1.1.7"
+        },
+        {
+          "kind": "New",
+          "text": "Added overlay sidebar for narrow screens to improve mobile experience.",
+          "tag": "v1.1.7"
+        },
+        {
+          "kind": "New",
+          "text": "Added interactive question tool for gathering user preferences and clarifying instructions.",
+          "tag": "v1.1.7"
+        },
+        {
+          "kind": "New",
+          "text": "Added Vesper theme.",
+          "sha": "119cc8c79513aeab8e7359a228fe4a2f564644a8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Cleanly restore terminal state on fatal error exit.",
+          "sha": "72062d22a0154306f8197285e062888c2c9197e7"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 41,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added support for branching a conversation into a new thread.",
+          "sha": "41a317321d113455ac972bd491089832331918e0"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 67,
+      "releases": [
+        "v0.40.0",
+        "v0.39.1",
+        "v0.39.0",
+        "v0.38.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Components now properly rebuild their content on theme change (tool executions, assistant messages, bash executions, custom messages, branch/compaction summaries).",
+          "tag": "v0.40.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SetTheme() now triggers a full rerender so previously rendered components update with the new theme colors.",
+          "tag": "v0.39.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Mac-system-theme.ts example now polls every 2 seconds and uses osascript for real-time macOS appearance detection.",
+          "tag": "v0.39.1"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The start hook now receives and returns the full system prompt instead of an appended prompt fragment.",
+          "tag": "v0.39.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Skill discovery now returns both skills and loading warnings.",
+          "tag": "v0.39.0"
+        },
+        {
+          "kind": "New",
+          "text": "Wayland clipboard support for /copy command using wl-copy with xclip/xsel fallback.",
+          "tag": "v0.39.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Abort messages now show correct retry attempt count.",
+          "tag": "v0.39.0"
+        },
+        {
+          "kind": "New",
+          "text": "--no-tools flag to disable all built-in tools, allowing extension-only tool setups.",
+          "tag": "v0.39.0"
+        },
+        {
+          "kind": "New",
+          "text": "Ctx.ui.getAllThemes(), ctx.ui.getTheme(name), and ctx.ui.setTheme(name | Theme) methods for extensions to list, load, and switch themes at runtime.",
+          "tag": "v0.39.0"
+        },
+        {
+          "kind": "New",
+          "text": "Pluggable operations for built-in tools enabling remote execution via SSH or other transports.",
+          "tag": "v0.39.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Extension UI factories now receive keybindings, and extension runtime setup methods and types were consolidated and renamed.",
+          "tag": "v0.38.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "--no-skills flag not preventing skills from loading.",
+          "sha": "c865ec1d1970952d89362425eca39ffacc9bde4c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Poll macOS system theme every 2 seconds in mac-system-theme extension.",
+          "sha": "e5e944475d8c65ca290d869f2f090d2009f0cc42"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now uses built-in renderers for tool overrides without custom renderers.",
+          "sha": "bbf0d92e8cefe166d455e3887d94dcdb2ccb76ae"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 45,
+      "releases": [
+        "v0.218.6"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed incorrect ordering of paths in the project diff when using the git panel's tree view.",
+          "tag": "v0.218.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed partially-staged files being fully staged and committed by default.",
+          "tag": "v0.218.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed settings search missing results when BM25 finds partial matches.",
+          "sha": "5ae3cf0d471924c43f7194f71dedcef6c9b797e4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated pulldown-cmark to v0.13.0 to fix crash.",
+          "sha": "74c36083502684734c089437c40301f259f2844c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved error message for credential write failures.",
+          "sha": "cfa478dde414e008138c1d8ec54c015ed3af47d6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Made reject/accept keybindings consistent with restore/stage.",
+          "sha": "7f645033f928f383e42e534b38cde152ee12077c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed base text in branch diff and text diff view not being highlighted.",
+          "sha": "e2cd9ac9b9687293503a52ceddd85f5ae0931a74"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 348,
+      "releases": [
+        "v2026.1.8"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Incoming direct messages now require pairing by default across Telegram, WhatsApp, Signal, iMessage, Discord and Slack.",
+          "tag": "v2026.1.8"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Each agent gets its own sandbox container and workspace by default.",
+          "tag": "v2026.1.8"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Message timestamps now use UTC, and the timestamp prefix option has been removed.",
+          "tag": "v2026.1.8"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Only authorized senders can use slash commands.",
+          "tag": "v2026.1.8"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Configured groups act as allowlists for WhatsApp, Telegram and iMessage.",
+          "tag": "v2026.1.8"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Mention requirements replace the auto-reply option for Discord, Slack and Telegram.",
+          "tag": "v2026.1.8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed compact command changes from elsewhere.",
+          "sha": "713eb898f6d7f4ddbe5f3aa5b2d382b8cece3ea5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Window chat + lazy tool output.",
+          "sha": "6a684fdf6ccdefdc380d16b2ebc371b801d1d4ca"
+        }
+      ]
+    }
+  ]
+}

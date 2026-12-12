@@ -1,0 +1,257 @@
+{
+  "date": "2026-01-22",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 89,
+      "releases": [
+        "v1.1.32",
+        "v1.1.31"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added workspace startup script to projects.",
+          "tag": "v1.1.32"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed new session button in app.",
+          "tag": "v1.1.32"
+        },
+        {
+          "kind": "Improved",
+          "text": "Print MCP stderr to OpenCode log file.",
+          "tag": "v1.1.32"
+        },
+        {
+          "kind": "Improved",
+          "text": "Ensured cat command triggers external directory permission check in Bash tool.",
+          "tag": "v1.1.32"
+        },
+        {
+          "kind": "Improved",
+          "text": "Write refresh tokens to OpenAI auth in Codex.",
+          "tag": "v1.1.32"
+        },
+        {
+          "kind": "Improved",
+          "text": "Made 'Learn More' link functional in theme settings.",
+          "tag": "v1.1.32"
+        },
+        {
+          "kind": "New",
+          "text": "Added chat.headers hook and update codex and copilot plugins to use it.",
+          "tag": "v1.1.31"
+        },
+        {
+          "kind": "Improved",
+          "text": "Marked subagent sessions as agent-initiated to exclude them from quota limits.",
+          "tag": "v1.1.31"
+        },
+        {
+          "kind": "New",
+          "text": "Added Gruvbox theme to Web and App.",
+          "tag": "v1.1.31"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Added weight to fuzzy search to maintain title priority.",
+          "sha": "510f595e25ae4a1d9873bca73fddfd45e0337002"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Match terminal toggle button size with sidebar and review toggles.",
+          "sha": "3b92d5c1c6fbdda017bf625c9e7692e3266dfec5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Uses message diffs, not session diffs.",
+          "sha": "877b0412c91b92f66f7bb3ee229304e583bc3d91"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports proxy for ws connection.",
+          "sha": "e117a3ff33074c41b03ac778f9399f547367dac9"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now handles formatting of codex features list correctly.",
+          "sha": "5d963ee5d96644a44115d9b0ce5950a0e5139127"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.17",
+        "v2.1.16"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed crashes on processors without AVX instruction support.",
+          "tag": "v2.1.17"
+        },
+        {
+          "kind": "New",
+          "text": "Added new task management system, including new capabilities like dependency tracking.",
+          "tag": "v2.1.16"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed out-of-memory crashes when resuming sessions with heavy subagent usage.",
+          "tag": "v2.1.16"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed session titles on the resume screen not respecting the user's language setting.",
+          "tag": "v2.1.16"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 43,
+      "releases": [
+        "v0.49.3"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added antigravity-image-gen.ts example extension for AI image generation via Google Antigravity.",
+          "tag": "v0.49.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed HTML export using default theme instead of user's active theme.",
+          "tag": "v0.49.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fuzzy matching now scores consecutive matches higher for better search relevance.",
+          "tag": "v0.49.3"
+        },
+        {
+          "kind": "New",
+          "text": "Markdown.codeBlockIndent setting to customize code block indentation in rendered output.",
+          "tag": "v0.49.3"
+        },
+        {
+          "kind": "New",
+          "text": "Added Alt+Delete as hotkey for delete word forwards.",
+          "tag": "v0.49.3"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now supports env vars and shell commands in headers.",
+          "sha": "e0742d8217a4572d944aa274656cd478519117c5"
+        },
+        {
+          "kind": "New",
+          "text": "Pi makes skill invocation messages collapsible.",
+          "sha": "7868b25a2b74fbe7e588bd4a5ecff002d80f0fba"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Only list built-in tools in system prompt.",
+          "sha": "73734a23a1cf114e6f3a7810d1aba4a3bc061e8c"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 42,
+      "releases": [
+        "v0.220.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed regression in tool call permission defaults for some terminal tool actions.",
+          "tag": "v0.220.3"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled configurable dismissal of language server notifications that do not require user interaction.",
+          "sha": "4bc3b710ee556bd20d4a92b6565b22a8fca8102c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed message editor stealing focus from other panels.",
+          "sha": "67e0cec0b1f0d758d120b0191679ae6ce90593a4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Visual mode flip on project search.",
+          "sha": "d42fe0bba45be15049270fffc9d1a38dce07b2fc"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic when committing from side-by-side view.",
+          "sha": "a5eb666951fb8999fe4181d175a8c7fcdba4e6b0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed double-lease panic when syncing selections in side-by-side diff.",
+          "sha": "ad8f41a7ce0d775156d359732e10405b678c6aec"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 207,
+      "releases": [
+        "v2026.1.21"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The Control UI rejects insecure HTTP connections without device identity by default.",
+          "tag": "v2026.1.21"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Message envelopes and system events use the host’s local time by default.",
+          "tag": "v2026.1.21"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resolved Windows exec paths with extensions and handle safe-bin exe names.",
+          "tag": "v2026.1.21"
+        },
+        {
+          "kind": "New",
+          "text": "Agents/UI — Added identity avatar config support and Control UI avatar rendering.",
+          "tag": "v2026.1.21"
+        },
+        {
+          "kind": "New",
+          "text": "Control UI — Added custom assistant identity support and per-session identity display.",
+          "tag": "v2026.1.21"
+        },
+        {
+          "kind": "Improved",
+          "text": "Heartbeat — Allowed explicit session keys and active hours.",
+          "tag": "v2026.1.21"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Removed the setup-token run option from onboarding.",
+          "sha": "7d93de710ebbb163c6c8628b35fa54c43ccbb95d"
+        },
+        {
+          "kind": "New",
+          "text": "Added sessions preview rpc and menu prewarm.",
+          "sha": "cadaf2c835f908b4227df98ddbf5e6775b0f99ba"
+        }
+      ]
+    }
+  ]
+}

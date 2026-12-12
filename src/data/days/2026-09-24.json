@@ -1,0 +1,217 @@
+{
+  "date": "2026-09-24",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 35,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added per-thread auto-settle switch.",
+          "sha": "0109670411d13b9e380766e98b386b2f756ecf5b"
+        },
+        {
+          "kind": "New",
+          "text": "Ran shell commands from chat in the thread terminal.",
+          "sha": "66129c6fd518aa01d873ebb47060b41c17312d60"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Switches announce their real state to screen readers.",
+          "sha": "21e2b7de0062a3c1dca7209ca48b736dd9a36c84"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 68,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Keeps session summary as an overlay.",
+          "sha": "f24fdeca7037804af8c30f21c9ddf65db1562b97"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Apply Gemini and Kimi schema handling by model name.",
+          "sha": "b098b0e06ff1245a6035822e5fc22406e8307fea"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Moved session when recovering missing directory.",
+          "sha": "efb8e23dcc8afca0a9a1bb5535266999d832f37d"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 87,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports file references in image edit requests.",
+          "sha": "51d66fdd3b75e1d34fdb82616e7e9c4089684b56"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles macOS system-alias matching in patch permission checks correctly.",
+          "sha": "6f51c65958ebdd5a57708e012d045f172fc9aab4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Surface Flex capacity failures as a distinct terminal error.",
+          "sha": "dafb133c5b7f6a95d77c7c0d288e86793c7cb937"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bound tool-call observations to the outgoing Responses message budget.",
+          "sha": "dbb875d23cfd1a327cf6b51d7b50dad4b4601268"
+        },
+        {
+          "kind": "Improved",
+          "text": "Separate selected plugin identities from MCP contributions.",
+          "sha": "e8098eb406170239aeef3ce63a1ce427f2b999ae"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.282"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a startup notice, and /status and claude doctor entries, listing telemetry variables in a project's settings files that were ignored or that turned telemetry off.",
+          "tag": "v2.1.282"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed more cases of continued or resumed sessions (--continue, --resume) re-sending earlier messages in a changed form.",
+          "tag": "v2.1.282"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the time to resume very large sessions, including ones that were never compacted.",
+          "tag": "v2.1.282"
+        },
+        {
+          "kind": "New",
+          "text": "Added a scrollbar to the /feedback drafts list in fullscreen mode.",
+          "tag": "v2.1.282"
+        },
+        {
+          "kind": "New",
+          "text": "Added a maxProseWidth setting that caps the width of Claude's prose in wide terminals while tables and code blocks keep the full width.",
+          "tag": "v2.1.282"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed earlier extended thinking being dropped when /model, /rename, /artifacts or another immediate slash command was used while Claude was working.",
+          "tag": "v2.1.282"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.2.10"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added medium verbosity mode to /config, between high and low.",
+          "tag": "1.2.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed pressing Esc while the suggestions dropdown is open interrupting the agent's turn.",
+          "tag": "1.2.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed the step title of commands that exit with a non-zero code from Errored to Failed.",
+          "tag": "1.2.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed machines set up with the old Remote Control installer script crash-looping after an upgrade.",
+          "tag": "1.2.10"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pi adds hidden-message toggle to HTML exports.",
+          "sha": "b2bd111f2d46eed1a4689c32f30fde6306498827"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Choose Kitty image dimensions by aspect distortion.",
+          "sha": "7cf037c218be969425c01c24568ddd7d4bc6ee2b"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds color values and theme styling.",
+          "sha": "56746909666ba3298d9e144b1e36dbe08470c594"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed missing and stale agent tool output.",
+          "sha": "557f85d25eb9f8f17c389c38c8168b53bf50aea4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed missing language injections in historical file buffer.",
+          "sha": "6990d3f6787c3f20d7844fb81945e4aaa4689f32"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed window controls shifting when the sidebar is open.",
+          "sha": "6fae7f351370811131fe0f614a14125f84819415"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed abandoned ACP session loads.",
+          "sha": "3ab0b5df18031e19b0267b189969ef1a991cd352"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 537,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Restored light mobile Talk button icons.",
+          "sha": "2d42a1da81dac257975f55b43fe9fec96b5c7fc0"
+        },
+        {
+          "kind": "New",
+          "text": "Showed live cloud worker pool in settings.",
+          "sha": "809808b76ad78fab4d69eaa02fb1b3e5ff127edb"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skipped warm prompt search when minimum cannot fit.",
+          "sha": "76c072404787ee78c822a0a134363762fe2be6c0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Apply Gateway writes without waiting for file events.",
+          "sha": "c35b657cf455aed5b34ccc75b168f6d38ab181ed"
+        }
+      ]
+    }
+  ]
+}

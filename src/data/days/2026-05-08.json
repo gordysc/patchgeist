@@ -1,0 +1,205 @@
+{
+  "date": "2026-05-08",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added configurable sidebar thread preview count.",
+          "sha": "466d8ee5b0a003b3f735dd25e21273539b515316"
+        },
+        {
+          "kind": "Improved",
+          "text": "Match sticky changed-files header tint to card background.",
+          "sha": "131234be3fa53d9b0daff3e8116138d5bad079ba"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 55,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added scout agent for repo research.",
+          "sha": "40d5ea1cf1b8029b1163a367275b3d2d9574e46c"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 52,
+      "releases": [
+        "rust-v0.130.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Plugin details now show bundled hooks, and plugin sharing exposes link metadata plus discoverability controls.",
+          "tag": "rust-v0.130.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Turn diffs stay accurate across apply-patch operations, including partial failures that still mutated files.",
+          "tag": "rust-v0.130.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added codex remote-control as a simpler entrypoint for starting a headless, remotely controllable app-server.",
+          "tag": "rust-v0.130.0"
+        },
+        {
+          "kind": "New",
+          "text": "App-server clients can page large threads with unloaded, summary, or full turn item views.",
+          "tag": "rust-v0.130.0"
+        },
+        {
+          "kind": "New",
+          "text": "Updated plugin share settings with discoverability.",
+          "sha": "ae15343243eecf363757ba9d8117e824ab718927"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled AWS login credentials for Bedrock auth.",
+          "sha": "9cbd4c0371a68b8877eab58633ceb51f22d45ef0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds bedrock Mantle client agent header.",
+          "sha": "bd42660cb48155206286ade3ec5030418cf4d3e7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles feature request Contributing link correctly.",
+          "sha": "c15ce42a12f497ffc1abb98277aa1c929d87413a"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports openai library tool.",
+          "sha": "80a408e201e3c01cf2943f88906d3fdbcd17065a"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.136"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed --resume / --continue not finding sessions when the project path contains underscores.",
+          "tag": "v2.1.136"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved error message when --worktree collides with an existing or stale worktree.",
+          "tag": "v2.1.136"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed worktree exit dialog warning about uncommitted files in the wrong directory after worktree removal.",
+          "tag": "v2.1.136"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed @ file picker not matching files created mid-session in small non-git directories.",
+          "tag": "v2.1.136"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed trailing whitespace in copied terminal output during streaming.",
+          "tag": "v2.1.136"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed @-mention file picker not finding files in directories with more than 100 entries.",
+          "tag": "v2.1.136"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi now shows option key on macOS.",
+          "sha": "91bacac739adf16e24a18e5f4f5b2855075c5ab9"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 31,
+      "releases": [
+        "v1.1.7"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed local zeta2 edit predictions using the wrong prompt format.",
+          "tag": "v1.1.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a rare panic when invoking helix motions on an editor that had not yet been laid out.",
+          "tag": "v1.1.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed missing reload implementation for markdown preview.",
+          "tag": "v1.1.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved UX when agent tries to edit unsaved buffer.",
+          "sha": "e78ddcac8d7bb36c3f68835c506f38f4850adb7d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Allowed specifying which model is used for subagents.",
+          "sha": "be83c952f6c03cb46905839332d7e919be5e572a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed table header alignment and apply alignment to cell content.",
+          "sha": "6151889ddfc70758f4e45bf52e858601d39f2165"
+        },
+        {
+          "kind": "New",
+          "text": "Added conditional check for auto discover in Ollama provider.",
+          "sha": "954ac0f3cac79178e76d498a7a1456b25df48aeb"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 1126,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Avoided DEP0190 when spawning.cmd files on Windows.",
+          "sha": "5adbbaa3cbcc20df26d5425318dbb71d2962fa55"
+        },
+        {
+          "kind": "New",
+          "text": "Added realtime voice modes.",
+          "sha": "5457462e62670839b1b7d793e22f7f38a76b8b0c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Avoided sorting session lookup paths.",
+          "sha": "d2cd9badd991d1224bb86ff42c8e97fd588f65c5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Compare file-target structurally not via fingerprint split.",
+          "sha": "8fb22fdfe24b66ca1df3218fee2a0ce77beb712a"
+        }
+      ]
+    }
+  ]
+}

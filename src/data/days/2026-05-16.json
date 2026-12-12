@@ -1,0 +1,173 @@
+{
+  "date": "2026-05-16",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 26,
+      "releases": [
+        "v1.15.3",
+        "v1.15.2",
+        "v1.15.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Reduced wasted work when reading very large files after output truncation.",
+          "tag": "v1.15.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed async commands losing the active instance context, which could break agent generation and GitHub-driven runs.",
+          "tag": "v1.15.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed sync events not reaching project-scoped subscribers in injected instances.",
+          "tag": "v1.15.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Newly pinned sessions now stay at the end of the pinned list instead of jumping to the top.",
+          "tag": "v1.15.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed opencode run --agent resolving project-local agents.",
+          "tag": "v1.15.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added pinned sessions with quick-switch slots in the session picker.",
+          "tag": "v1.15.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Avoided duplicate consecutive entries in prompt history.",
+          "tag": "v1.15.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Clarified how to recover when the npm package is installed without its native binary.",
+          "tag": "v1.15.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed file watching in repos where .git is a symlink.",
+          "tag": "v1.15.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Shows config error details on startup.",
+          "sha": "5911bd532d7c80e8426783e5151dd00f92dd1e76"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles windows doctor npm root probe correctly.",
+          "sha": "de9c5c0226f8f31b9ce7dfef8b9ad401126ca3b5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Trim model-visible description, cap to 5 models.",
+          "sha": "061a614d857e0f2289457770e90caf8a45b5e430"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 22,
+      "releases": [
+        "v0.74.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added standalone release artifacts for Windows ARM64.",
+          "tag": "v0.74.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed macOS clipboard access errors under sandboxed pasteboard denial so they do not abort the process.",
+          "tag": "v0.74.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added Together AI to built-in provider setup, /login API-key auth, and default model resolution.",
+          "tag": "v0.74.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the scoped model startup hint to show the configured model-cycle keybinding.",
+          "tag": "v0.74.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed .agents package provenance metadata to survive package-manager scans.",
+          "tag": "v0.74.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now uses configured model scope cycle hint.",
+          "sha": "43d3cdd48a62809d253e354123b72215f4cb16b4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updated clipboard native package.",
+          "sha": "bfd6535f7babc2f98d043794e2f705d208b046fb"
+        },
+        {
+          "kind": "New",
+          "text": "Pi allows skill names to differ from directories.",
+          "sha": "5d31e70b8a23008a745aa0315eeb6226694d481f"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Extract edit prediction and clipboard out of editor.rs.",
+          "sha": "f7ca86e6eeabd135645c4f25aa1ae83f5cf0231b"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 374,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed chat session picker agent switching.",
+          "sha": "f22c26a6cdcdf893cd82cdc73c9f7b788ca832c9"
+        },
+        {
+          "kind": "New",
+          "text": "Added native mac dashboard window.",
+          "sha": "5b383af736048b118cf535f2d29cc0bc302d710c"
+        },
+        {
+          "kind": "New",
+          "text": "Added assistant thread lifecycle.",
+          "sha": "80eeb688c1c26a840e0f1c8359cb5c7a8d45b6c8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Made chat links tappable.",
+          "sha": "07d2043081e3595a332f9c8fbec7c00986414707"
+        },
+        {
+          "kind": "Improved",
+          "text": "Strip inbound metadata from replayed user turns.",
+          "sha": "f7b1148bed05c6cf325a4919ce1d738a4510a605"
+        }
+      ]
+    }
+  ]
+}

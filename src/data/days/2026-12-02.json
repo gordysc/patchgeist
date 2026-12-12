@@ -1,0 +1,324 @@
+{
+  "date": "2026-12-02",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 145,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Linux AppImage apps now launch correctly when set to start with the desktop.",
+          "sha": "fbbee6d7b5e1bb5688095f693fa513c182bba5d8"
+        },
+        {
+          "kind": "New",
+          "text": "iOS apps can provide native haptic feedback and match animations to the display refresh.",
+          "sha": "7587a9ef8db7fb9a0d32712d9e3f76277a09ba1c"
+        },
+        {
+          "kind": "New",
+          "text": "iOS apps can use the system clipboard and Rune’s text editing actions.",
+          "sha": "7cc1a5736d71a80b81dc3ad580f919089462843c"
+        },
+        {
+          "kind": "New",
+          "text": "iOS accessibility features expose app controls to VoiceOver, Switch Control, and Voice Control.",
+          "sha": "f64ce275d21d4396aa3864b34c89f2dc0f994724"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 330,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added arrows and text to image annotations.",
+          "sha": "cd9cda589be5e096c71dd2259259c43fd42e1f32"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Remote browser streaming now runs above the previous 10 fps cap.",
+          "sha": "c5ad70ec3399000fad0e4a474227b0095bd55fbb"
+        },
+        {
+          "kind": "Improved",
+          "text": "Limit history reads before starting queued messages.",
+          "sha": "ab091dfeddf70a8aa445350e7ed6006e6034963e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A pull request line link opens its line after a failed file load.",
+          "sha": "93f2c5190dfaf92733697f0ab375e2aa57b84c58"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept image filenames when Android shares a photo with another file.",
+          "sha": "c27ae19937e08054f4db9c3cc527c9b59e1a8ac1"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 76,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Keeps JSON schema metadata at the root when wrapping agent schemas.",
+          "sha": "3c0c323bd020eeb69ab4a1161b4bb1343f040734"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Syncs external session archive events in inbox and lists.",
+          "sha": "3f8d69a055fe695d002f66c402af55784a95c0ec"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Retries in-flight MCP calls aborted by session-expiry reconnect.",
+          "sha": "705096748135fa2cd70201715cfe376eae59a82d"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 81,
+      "releases": [
+        "rust-v0.173.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Custom status lines can align items left, center, or right, or spread them across the terminal width.",
+          "tag": "rust-v0.173.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Opened sidebar previews refresh when files change on disk, even when an editor replaces the file on save.",
+          "tag": "rust-v0.173.0"
+        },
+        {
+          "kind": "New",
+          "text": "Terminal Markdown now renders multiline labels on Mermaid flowchart arrows, labeled underbraces in display equations, and \\widetilde over a single character.",
+          "tag": "rust-v0.173.0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex shares MCP connections by default and supports older local servers that require initialize as their first request.",
+          "tag": "rust-v0.173.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Removed the codex cloud and codex apply commands.",
+          "sha": "21e643d32e5da0639724a24a0a8c9f5fedc67b7a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles terminal interface Ctrl+C and Ctrl+D on non-ASCII keyboard layouts correctly.",
+          "sha": "7fbe0a8018eb3ea4db1cefa7cd37005c83b24bbc"
+        },
+        {
+          "kind": "Improved",
+          "text": "History and notes tools now expose pagination cursors.",
+          "sha": "923ced7a315029e473df791a36069dc3a02cc1a5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now shows workload identity account details in login status.",
+          "sha": "0f5e7be1a72a27341597f4ddf71ed90983e11093"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports explicitly declared hooks in Agent Plugins.",
+          "sha": "f85a6e05eb566baf74cddc8927a79ba0ee789804"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.5.22"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed /permissions showing a blank rule list after deleting entries from the bottom of a scrolled list or exiting the rule editor when other rules remained.",
+          "tag": "1.5.22"
+        },
+        {
+          "kind": "Improved",
+          "text": "The agent now uses commands compatible with Windows PowerShell 5.1 when PowerShell 7 is unavailable.",
+          "tag": "1.5.22"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved responsiveness in long conversations by keeping evicted step sizes cached in memory instead of reloading full step payloads from disk after every step.",
+          "tag": "1.5.22"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed subagents stopping idle without reporting back to their parent conversation after sending a message to a child subagent or a peer agent.",
+          "tag": "1.5.22"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed agy mcp add rejecting server commands starting with - after a -- separator and stripping any later -- intended for the server command's own arguments.",
+          "tag": "1.5.22"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed dynamically defined subagents ignoring the stop-hook continuation limit (default 10) and looping indefinitely when a stop hook repeatedly blocked completion.",
+          "tag": "1.5.22"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 330,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The model picker now shows the closest matching providers first.",
+          "sha": "6b97413d9a69d2dbfa2442073fcf04038149c0b7"
+        },
+        {
+          "kind": "New",
+          "text": "Model setup now enforces required values.",
+          "sha": "ffb767dc9618da84cd68d0a8b39a4f6b10194a29"
+        },
+        {
+          "kind": "New",
+          "text": "The add dialog and Settings now show the sign-in form in both light and dark themes.",
+          "sha": "cf0ebad600a4d704bc73c6dc2192cc7aa593d8f3"
+        },
+        {
+          "kind": "New",
+          "text": "Agents can use a Radius relay to reach Pi sessions and forward ports.",
+          "sha": "492bd42e5792c6f2e18ab50443260e2b14a5a26d"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 22,
+      "releases": [
+        "v1.31.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added thread-only choices in the Zed Agent's model, profile, and thinking effort pickers.",
+          "tag": "v1.31.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Inline Assist failing on Claude models that cannot turn thinking off.",
+          "tag": "v1.31.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added an Ultrafast response speed option for supported OpenAI and ChatGPT Subscription models.",
+          "tag": "v1.31.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added Markdown plans and subagent display for ACP agents.",
+          "tag": "v1.31.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for choosing a thinking level for Ollama models.",
+          "tag": "v1.31.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added automatic discovery of Amazon Bedrock models through inference profiles.",
+          "tag": "v1.31.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed blame for files in non-UTF-8 encodings.",
+          "sha": "1dc3387568519e65b46b550ce50ecdce9558037c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed absolute paths for Unix remotes on Windows.",
+          "sha": "1e928b8fb744dd1c66b30fa75bf3530b9c4b6457"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed searching for project-external files in agent completions.",
+          "sha": "a0fa6e1d385231fee87bf8bfa7f309f9b582008a"
+        },
+        {
+          "kind": "New",
+          "text": "Added macOS Quick Look to the Project Panel.",
+          "sha": "ac5625d58169cdafb176c7f37427a89dbe6abd34"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 514,
+      "releases": [
+        "v2026.12.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Long chats stay responsive.",
+          "tag": "v2026.12.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Code Mode handles model fallback.",
+          "tag": "v2026.12.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Package updates keep serving.",
+          "tag": "v2026.12.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Lower memory pressure on small hosts.",
+          "tag": "v2026.12.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Templates are ready sooner.",
+          "tag": "v2026.12.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Chats recover after interruption.",
+          "tag": "v2026.12.1"
+        },
+        {
+          "kind": "New",
+          "text": "The chat header now lets you share chats and invite people.",
+          "sha": "b0f5aa3f0ade65ffc72b69f2434ba7212a7388cd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored earlier chat when reopening an attached session.",
+          "sha": "165bce4dcdd0feb561c9b31b76e7787bd3486175"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reused the session index for message search results.",
+          "sha": "92d4cb9e377686662f07fb52828a80231f7b43f5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Resize each managed history image once instead of on every model request.",
+          "sha": "5c745f1a4989ae40f5cf9c74de6df251620cfd3e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept the device class picker open after saving a cloud profile.",
+          "sha": "e7327a17630ae3340a352857e5730e41a55d13fb"
+        }
+      ]
+    }
+  ]
+}

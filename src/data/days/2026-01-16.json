@@ -1,0 +1,294 @@
+{
+  "date": "2026-01-16",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 100,
+      "releases": [
+        "v1.1.25",
+        "v1.1.24"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Remembered last opened project in app.",
+          "tag": "v1.1.25"
+        },
+        {
+          "kind": "Improved",
+          "text": "Handled new session correctly in app.",
+          "tag": "v1.1.25"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reinstall plugins when cache module is missing.",
+          "tag": "v1.1.25"
+        },
+        {
+          "kind": "New",
+          "text": "Added version to session header and /status dialog.",
+          "tag": "v1.1.24"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed itemId stripping logic for GPT models.",
+          "tag": "v1.1.24"
+        },
+        {
+          "kind": "Improved",
+          "text": "Upgrade OpenTUI to v0.1.74 and fix tmux kitty keyboard regression.",
+          "tag": "v1.1.24"
+        },
+        {
+          "kind": "Improved",
+          "text": "Ensured that tool attachments aren't sent as user messages.",
+          "tag": "v1.1.24"
+        },
+        {
+          "kind": "Improved",
+          "text": "Used dynamic import for session event in config.ts to avoid circular dependency.",
+          "tag": "v1.1.24"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated GPT models prompt.",
+          "tag": "v1.1.24"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps primary model after subagent runs.",
+          "sha": "08b94a6890276d1e654696c3be3274521d99b508"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Added tab navigation in questions.",
+          "sha": "07e7ebdb8e50dc4f9a75b53983d08c20f28ba6cc"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Opened workspace if navigating to session in workspace.",
+          "sha": "2ccaa10e7961657322beff670b5522f404278c33"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Center dialog on page instead of session.",
+          "sha": "360765c5910f1391fd4712da5e0fa4044b15a307"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Search bar size and padding, and shortcut style.",
+          "sha": "3ba03a97dc8a8145cfb3c12b13210650742be319"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 22,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now shows forked from session id in /status.",
+          "sha": "c26fe645393534c47b8ae5e03b6037c1dfc0d504"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles token estimate during compaction correctly.",
+          "sha": "1fc72c647fd52e3e73d4309c3b568d4d5fe012b5"
+        },
+        {
+          "kind": "New",
+          "text": "/fork the current session instead of opening session picker.",
+          "sha": "e893e83eb9b5209ab4ac21206d6b9b86bf8ec5d2"
+        },
+        {
+          "kind": "New",
+          "text": "Propagate approval request of unsubscribed threads.",
+          "sha": "f5b3e738fbaa742a38071e367c18b1626837c25e"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.9"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added session URL attribution to commits and PRs created from web sessions.",
+          "tag": "v2.1.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed MCP server reconnection hanging when cached connection promise never resolves.",
+          "tag": "v2.1.9"
+        },
+        {
+          "kind": "New",
+          "text": "Added plansDirectory setting to customize where plan files are stored.",
+          "tag": "v2.1.9"
+        },
+        {
+          "kind": "New",
+          "text": "Added auto:N syntax for configuring the MCP tool search auto-enable threshold, where N is the context window percentage (0-100).",
+          "tag": "v2.1.9"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 58,
+      "releases": [
+        "v0.48.0",
+        "v0.47.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added quietStartup setting to silence startup output (version header, loaded context info, model scope line).",
+          "tag": "v0.48.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed crash during auto-compaction when summarization fails.",
+          "tag": "v0.48.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hardware cursor is now disabled by default for better terminal compatibility.",
+          "tag": "v0.48.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added editorPaddingX setting for horizontal padding in input editor (0-3, default: 0).",
+          "tag": "v0.48.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added bash-style argument slicing for prompt templates.",
+          "tag": "v0.48.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Extensions constructing an Editor directly must now pass the TUI as the first argument.",
+          "tag": "v0.47.0"
+        },
+        {
+          "kind": "New",
+          "text": "New input event in extension system for intercepting, transforming, or handling user input before the agent processes it.",
+          "tag": "v0.47.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Editor no longer corrupts terminal display when loading large prompts via setEditorText.",
+          "tag": "v0.47.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skill commands (/skill:name) are now expanded in AgentSession instead of interactive mode.",
+          "tag": "v0.47.0"
+        },
+        {
+          "kind": "New",
+          "text": "OpenAI Codex official support: Full compatibility with OpenAI's Codex CLI models (gpt-5.1, gpt-5.2, gpt-5.1-codex-mini, gpt-5.2-codex).",
+          "tag": "v0.47.0"
+        },
+        {
+          "kind": "New",
+          "text": "You can adjust horizontal padding in the input editor.",
+          "sha": "fe52ff00d2c6c1b7d58d30974fecf470dc9814b2"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 29,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed json-language-server not considering file types from project settings.",
+          "sha": "deb1b6e46a63729bba04b3862287b2b759cd9d98"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed relative line numbers breaking with nested folds.",
+          "sha": "10a536b328e35a798f11373118b8c8e0649cbb88"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adds support for loading a session for external agents.",
+          "sha": "43d53260757625489fd7967e92e318e9ecdb1abb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic handler not logging useful info.",
+          "sha": "c2f49c9e0a383a2469bb22134b46e94987094543"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed opening schemas via path args.",
+          "sha": "19be78c8d331c177a352699b4e59e2c01fa248e5"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 216,
+      "releases": [
+        "v2026.1.15"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Native chat on iOS now requires iOS 18 or later.",
+          "tag": "v2026.1.15"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Microsoft Teams support requires a separate plugin.",
+          "tag": "v2026.1.15"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Guarded model fallback against undefined provider/model values.",
+          "tag": "v2026.1.15"
+        },
+        {
+          "kind": "Improved",
+          "text": "Heartbeat — Per-agent configuration + 24h duplicate suppression.",
+          "tag": "v2026.1.15"
+        },
+        {
+          "kind": "New",
+          "text": "Plugins — Added provider auth registry + clawdbot models auth login for plugin-driven OAuth/API key flows.",
+          "tag": "v2026.1.15"
+        },
+        {
+          "kind": "Improved",
+          "text": "Security — Audit warns on weak model tiers.",
+          "tag": "v2026.1.15"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Microsoft Teams support moved to a separate plugin.",
+          "sha": "d9f9e93deeac27edc029f4c58d295fb8075ff08c"
+        },
+        {
+          "kind": "New",
+          "text": "Added user-invocable skill commands.",
+          "sha": "0d6af15d1cb8417124c1501d209a2f0d4cf2bb78"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Dropped unsigned gemini tool calls from history.",
+          "sha": "a7bec3340f5fbd0e0ef754f56c4903d3c7d581db"
+        },
+        {
+          "kind": "New",
+          "text": "Added remote attachment support for VM/SSH deployments.",
+          "sha": "7a9ff182608b0c083ed57e3f199495ac93f4a079"
+        }
+      ]
+    }
+  ]
+}

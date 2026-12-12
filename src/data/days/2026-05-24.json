@@ -1,0 +1,103 @@
+{
+  "date": "2026-05-24",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Preserved session update time during project migration.",
+          "sha": "c5c9a1d4354503331e274d6f991ff2511a2cd1c1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Made OPENCODE EXPERIMENTAL NATIVE LLM separate from OPENCODE EXPERIMENTAL.",
+          "sha": "db63eaf6ea43d37180569bf7aff7751e3faa3265"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added environment diagnostics to Codex Doctor.",
+          "sha": "9f42c89c0112771dc29100a6f3fc904049b2655f"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enabled OSC 8 for Windows Terminal.",
+          "sha": "3eb002766fff93e2b374132272b2a892d43c7ef3"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Avoided service files as a split point.",
+          "sha": "d066a736097666dbbb3dafeca4801088cff92010"
+        },
+        {
+          "kind": "New",
+          "text": "Added jitter to cursor position.",
+          "sha": "8bfe32010cf147fd7c8b80aa1863027dfa1cb1b8"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 230,
+      "releases": [
+        "v2026.5.22"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Parsed forum-topic delivery targets through the Telegram plugin instead of cron core.",
+          "tag": "v2026.5.22"
+        },
+        {
+          "kind": "Improved",
+          "text": "Packaging — Exclude documentation images and assets from the npm tarball.",
+          "tag": "v2026.5.22"
+        },
+        {
+          "kind": "Improved",
+          "text": "Media understanding — Stopped auto-probing Gemini CLI and use Antigravity CLI only as a lower-priority image/video fallback after configured provider APIs.",
+          "tag": "v2026.5.22"
+        },
+        {
+          "kind": "New",
+          "text": "Control UI/chat — Added search and Load More pagination to the chat session picker, keeping initial session loads bounded while making older conversations reachable.",
+          "tag": "v2026.5.22"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reuse a compatible Gateway startup plugin registry during dispatch so safe plugin dispatches avoid redundant registry loading.",
+          "tag": "v2026.5.22"
+        },
+        {
+          "kind": "Improved",
+          "text": "Crabbox/Testbox — Ran clean sparse-checkout Testbox syncs from a temporary full checkout and route remote changed gates through Corepack pnpm.",
+          "tag": "v2026.5.22"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented stale chat during session switches.",
+          "sha": "63a2f69601ea8eb2563ed74a0b55a9fdbd203414"
+        }
+      ]
+    }
+  ]
+}

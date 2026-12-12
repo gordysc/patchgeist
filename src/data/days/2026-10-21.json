@@ -1,0 +1,322 @@
+{
+  "date": "2026-10-21",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 207,
+      "releases": [
+        "v0.1.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Opened html render images in the image viewer.",
+          "tag": "v0.1.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Normalized Windows PATH keys in copied environments.",
+          "tag": "v0.1.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skipped Windows probes for desktop-prepared environments.",
+          "tag": "v0.1.1"
+        },
+        {
+          "kind": "New",
+          "text": "Mapped native hosts to the app theme.",
+          "tag": "v0.1.1"
+        },
+        {
+          "kind": "New",
+          "text": "Exposed themed native Android app bars.",
+          "tag": "v0.1.1"
+        },
+        {
+          "kind": "New",
+          "text": "Shared actionable toasts and native progress.",
+          "tag": "v0.1.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A Usage toggle shortcut now goes back instead of staying on Usage.",
+          "sha": "bee9ce829bb72503e3eaebeeb7397ba96b9762d0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Opening a pull request no longer crashes with \"Maximum update depth exceeded\".",
+          "sha": "d0c5d7c4ed90c9018e41853cde4f10043c72b12a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Typing no longer re-renders the traits picker or attach button.",
+          "sha": "c19d9977d483f8c661c9ad6bede0f1d8da517d31"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 145,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Shows the session header location as icons.",
+          "sha": "17332b6b3ddcdfa35c169f67648cc842380531c8"
+        },
+        {
+          "kind": "New",
+          "text": "Restored session summary and project menu actions.",
+          "sha": "3280180196f3402dcd46d6847ad4b22858529c72"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Announce availability through a session instruction entry.",
+          "sha": "28dce534b7cb73e73e1acc9796c7642e2586ff47"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 41,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles enterprise MCP credential selection and reauthentication correctly.",
+          "sha": "c419fd01a70dd1d05356da443ac44328bda2e6f4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Back off failed cloud skill and plugin catalog refreshes.",
+          "sha": "3fd08b540570a5dd9c61d98560a0231f7b43891f"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds an experimental command to migrate NFS databases to DELETE mode.",
+          "sha": "3c4c04b224b55ce0eefca7fb8503b6f128d32b7d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves provider model catalogs when refreshes fail.",
+          "sha": "067249a28329feec4a097f55413894acb4a6378a"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.307",
+        "v2.1.306"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added /claude-api api-version to move Claude API code to API version 2026-10-21.",
+          "tag": "v2.1.307"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed MCP servers showing \"needs authentication\" in claude -p on macOS while the login keychain was locked.",
+          "tag": "v2.1.307"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved Remote Control connect time for sessions whose transcript contains large pasted images or PDF reads.",
+          "tag": "v2.1.307"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /autocompact in cloud sessions going back to the default window after the session restarted.",
+          "tag": "v2.1.307"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed MCP servers being reported as timed out, and staying failed in headless runs, when a macOS or Linux computer went to sleep while they were connecting.",
+          "tag": "v2.1.307"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a conversation cleared with /clear sometimes coming back when a cloud or self-hosted runner session restarted.",
+          "tag": "v2.1.307"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed claude -p inside cloud sessions reporting \"Not logged in\" when started without the session's environment variables.",
+          "tag": "v2.1.306"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed an API error being replaced by \"prompt is too long\", and an unneeded compaction, in sessions with many MCP tools.",
+          "tag": "v2.1.306"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.4.4"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed long rows wrapping instead of truncating at the terminal width in /diff's Commit Tree and Per Turn lists, and Per Turn headers truncating prompts at 50 characters.",
+          "tag": "1.4.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved /compact and automatic compaction to retain tool declarations on summarization requests so the model API reuses its cached prompt prefix.",
+          "tag": "1.4.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed MCP client sessions and background connection routines leaking when tools/list failed during server startup or when the CLI shut down while a server was connecting.",
+          "tag": "1.4.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed several UI issues in Remote Control.",
+          "tag": "1.4.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed rendering and export bugs in Remote Control.",
+          "tag": "1.4.4"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 22,
+      "releases": [
+        "v1.4.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Image input for classifiers: codemode models.classify() accepts images for TypeSafe's Jev and Cloudflare's Clef models on typesafe, cloudflare-workers-ai, and OpenRouter.",
+          "tag": "v1.4.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed mcp.json files that start with a UTF-8 BOM failing to parse.",
+          "tag": "v1.4.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed the default NVIDIA model to nvidia/nemotron-3.5-super-vl-120b-a12b.",
+          "tag": "v1.4.0"
+        },
+        {
+          "kind": "New",
+          "text": "Rex terminal support: OSC 8 hyperlinks, truecolor, and inline images.",
+          "tag": "v1.4.0"
+        },
+        {
+          "kind": "New",
+          "text": "Models Configuration reference: every provider, model, model override, and compatibility field of models.json, generated from its schema.",
+          "tag": "v1.4.0"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now supports indexedDbStorage, a browser storage backed by IndexedDB (@earendil-works/pi-durable/storage/indexeddb).",
+          "sha": "16f5f0af4d85ca583d045ceb5ed6d646fcaf7761"
+        },
+        {
+          "kind": "New",
+          "text": "Image input for System One classifiers.",
+          "sha": "7f225f25d8a961f7db50fec50124c15d11013f93"
+        },
+        {
+          "kind": "New",
+          "text": "WAL reader, page checksums and segment container for SQLite replication.",
+          "sha": "4759f09fbcc1c62805d23c7a20ec40b1b1361e95"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 33,
+      "releases": [
+        "v1.25.2"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enabled session notices and context compaction for external agents using ACP.",
+          "tag": "v1.25.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed prompts to external agents being slow to send, or never sending, because of unneeded Git checkpoints.",
+          "tag": "v1.25.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added GPT-6 Astra, Claude Fable 5.1, and Claude Opus 5.5 to the Amazon Bedrock provider.",
+          "tag": "v1.25.2"
+        },
+        {
+          "kind": "New",
+          "text": "Improved startup time when restoring hundreds of editor selections.",
+          "tag": "v1.25.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added an \"Open SVG Preview\" option to the Project Panel's context menu for SVG files.",
+          "tag": "v1.25.2"
+        },
+        {
+          "kind": "New",
+          "text": "Reduced Zed's binary size by about 33% on macOS, 28% on Windows, and 7% on Linux.",
+          "tag": "v1.25.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed structured content in compatible chat completion streams.",
+          "sha": "3762891a55e238f3baa59155b8737a3862c3eb7c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented existing tabs on move from emitting AddItem on reordering.",
+          "sha": "2afec34882c99f95c3ec4b9848eec26b697e0ab7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed language injections in notebook cells.",
+          "sha": "9f03ff88e47ecf205cf7e9d0089b8c4017008c40"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adds support for ACP v2 session deletion.",
+          "sha": "d38a754e1b6399a9a6ef26bbbdd95417b57eb988"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 911,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added mobile pull request publication controls.",
+          "sha": "c5cdf8a805359702243b85f10286dc8ae7022dbc"
+        },
+        {
+          "kind": "New",
+          "text": "Updated a guest's original pull request.",
+          "sha": "b0e4320bc0408259418cd04a2651294b5607dcf7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented onboarding text overlap at accessibility sizes.",
+          "sha": "1c5fcc06fef2c7a5ac2b9b3f19ac455af1084cda"
+        },
+        {
+          "kind": "New",
+          "text": "Attach open files to the session draft.",
+          "sha": "f6580eb85f4db861cbb8b585abd95035ed6de73b"
+        }
+      ]
+    }
+  ]
+}

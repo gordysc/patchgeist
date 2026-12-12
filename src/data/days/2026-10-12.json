@@ -1,0 +1,210 @@
+{
+  "date": "2026-10-12",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 63,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Terminal colors no longer look washed out.",
+          "sha": "37e2acda5118d13c144efb009d4911ff8f65d6ed"
+        },
+        {
+          "kind": "Improved",
+          "text": "Expired PR diffs no longer stay in memory until restart.",
+          "sha": "499a53c307ec6a0fbff5c83efde355729bd7d343"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Context meter no longer reads 1000k just under a million tokens.",
+          "sha": "58d253231d83f669a2cdfefa5fe479751d22c582"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved theme contrast across surfaces and actions.",
+          "sha": "679b03e1c680d983cf89f5162c545342d6036ad3"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 34,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Install the native binary on Windows ARM64.",
+          "sha": "039eb85ba1df2dcb8c5d5c7e4856940105b10334"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Send unknown v1 openai-compatible model options in the request body.",
+          "sha": "5683367e27130fabcd1b5705115eaa5d9f9966e8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Bundle arm64 binaries for windows arm.",
+          "sha": "854b3bb9d7d889f9c6e8c4627405b84d45bbc631"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Codex now uses cached login credentials for Guardian decisions.",
+          "sha": "27e6192e84fa8a2969d9d56c2fbe05754205958b"
+        },
+        {
+          "kind": "New",
+          "text": "Codex allows turns when the agent message board is unavailable.",
+          "sha": "6c372fbef45f730b6d8aa727b0ec8332365588db"
+        },
+        {
+          "kind": "Improved",
+          "text": "Treat incomplete responses as terminal errors.",
+          "sha": "bc9cad3473d4092d34d11a8d050c2dc199a74959"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 44,
+      "releases": [
+        "v1.2.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Generated configuration schemas are published, and themes now receive validation at startup as well as reload.",
+          "tag": "v1.2.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Extension start hooks now cover custom message runs, and sessions count as busy while startup hooks run.",
+          "tag": "v1.2.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The JSON MCP listing now reports whether a server offers resources instead of resource counts.",
+          "tag": "v1.2.0"
+        },
+        {
+          "kind": "New",
+          "text": "Per-key OpenRouter model lists: with an OpenRouter key, Pi lists only the models that key may use, with the key's context size, max output, and prices.",
+          "tag": "v1.2.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed print mode (-p) exiting 0 without a warning when the final response was cut off at the model's output token limit.",
+          "tag": "v1.2.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed the showHardwareCursor setting to use only the terminal cursor instead of also drawing Pi's reverse-video cursor.",
+          "tag": "v1.2.0"
+        },
+        {
+          "kind": "New",
+          "text": "Published configuration schemas: add $schema to settings.json, models.json, keybindings, and themes for editor validation and completion.",
+          "tag": "v1.2.0"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now shows elapsed and total time on codemode rows.",
+          "sha": "014873d7d58b303bb832d5c9341dcf98ec5d27c9"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 13,
+      "releases": [
+        "v1.23.3"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added telemetry for usage of checkpointing feature in the agent panel.",
+          "tag": "v1.23.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed edit predictions retaining single worktree files.",
+          "tag": "v1.23.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Used latest v24 LTS nodejs version.",
+          "tag": "v1.23.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a permission in community automation.",
+          "sha": "4905e67333956e0d351a14884213aec45d9c4303"
+        },
+        {
+          "kind": "Improved",
+          "text": "Uses pairs for local terminal environments.",
+          "sha": "735bc10fd0f48d232ed72c5ad3cb460ddd7bfe24"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 886,
+      "releases": [
+        "v2026.10.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Stopped live npm dist-tag drift from failing already-validated release candidates.",
+          "tag": "v2026.10.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reported finalized update successes and suppressed channels as warnings instead of failures.",
+          "tag": "v2026.10.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed credential leaks across redaction chunk boundaries and redaction stalls on large tool output.",
+          "tag": "v2026.10.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed macOS crashes — The Swift compiler crash in the sidebar picker, Rosetta segfaults, Intel worker startup, and managed llama.cpp setup on macOS below 13.3.",
+          "tag": "v2026.10.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Defaulted OpenAI and Anthropic API-key routes to provider-native compaction.",
+          "tag": "v2026.10.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed subagent and ACP answers being truncated, superseded child answers delivered by late receipts, and requester turns stopping when completion delivery expires.",
+          "tag": "v2026.10.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Avoided rewriting activity after accepting chat input.",
+          "sha": "10bdf2c2ab1f65133461b2c3b487f5172934aa86"
+        },
+        {
+          "kind": "Improved",
+          "text": "Kept worker assets out of chat boot preloads.",
+          "sha": "6b80e1ae347e862092e95435ae850182572eebc8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reused settings and computer capabilities between turns.",
+          "sha": "ea7604ac5f307a5513cef69cae2cc0edbac717a5"
+        }
+      ]
+    }
+  ]
+}

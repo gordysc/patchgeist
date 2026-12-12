@@ -1,0 +1,215 @@
+{
+  "date": "2026-08-14",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added copying terminal selection with ctrl+c in the web app.",
+          "sha": "1add47b322ab1dfb5010bb363613650176b88088"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Terminal subprocess polling no longer floods the PID space.",
+          "sha": "80991402dcdc488838fb4d8b21171bd38d9ab0aa"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Handled files named HEAD in git status.",
+          "sha": "f0719072a1c6435b5a91243afc57bc8bf1f3e2b6"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 76,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added web search through Tavily.",
+          "sha": "3d3bbd48f94c004e7c686184c69dec1c7e0ebd1a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Enabled web search for Go.",
+          "sha": "4643e65ad6334de3e4e68dedc201d5fbb828c9fe"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Scope unread updates to focused terminal.",
+          "sha": "82b96eb495890158ac884849c0a1322527106bd7"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 68,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex lets extensions resolve approval reviews before Guardian.",
+          "sha": "23094236acac6fdc22f67a408ea8ccb8fac8e6e1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now forwards executor network policy decisions for auditing.",
+          "sha": "15fde8c1f2d48812c1ad3b5d2fb7a1e7da4053fa"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skipped terminal hyperlink layout when no links are present.",
+          "sha": "5186e2ccc305ab54a2bb1239fda3656d8b4ab950"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reuse the terminal interface startup account response during bootstrap.",
+          "sha": "aa1b81e46fa3e5325421fe833ac391043b704fb8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Delay the startup composer until first-login onboarding.",
+          "sha": "6d97d4c10230ee5af00ce323af26a489228743ba"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.233"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added GitLab merge request URL support to the --worktree flag and the claude agents view (where MRs display as !N).",
+          "tag": "v2.1.233"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed idle sessions on Linux sometimes keeping one CPU core at 100% when sandboxing is enabled.",
+          "tag": "v2.1.233"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved apps gateway error forwarding: 400/413 errors from Vertex, Foundry, and Claude Platform on AWS upstreams now carry the upstream's own message.",
+          "tag": "v2.1.233"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed cloud sessions occasionally being marked as lost when the environment shut down while Claude was waiting on a permission prompt.",
+          "tag": "v2.1.233"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Windows paths spelled with the NT \\??\\ device prefix bypassing UNC path validation, closing an NTLM credential-leak vector.",
+          "tag": "v2.1.233"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.1.13"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Improved the time to open a large conversation by loading step headers in batches and no longer reading each step's full payload just to read its type.",
+          "tag": "1.1.13"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved artifact list scrolling by caching each file's preview line count.",
+          "tag": "1.1.13"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved /codesearch resilience by falling back to a local search when the ripgrep binary cannot be executed.",
+          "tag": "1.1.13"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the /resume picker by relabeling its second tab.",
+          "tag": "1.1.13"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed corruption of the saved transcript when a background message appended to it while context compaction was rewriting it.",
+          "tag": "1.1.13"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed conversations disappearing from the /resume picker after cycling to the second tab and back.",
+          "tag": "1.1.13"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 77,
+      "releases": [
+        "v0.84.2"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Fullscreen transcript search — Search and navigate matches in fullscreen mode.",
+          "tag": "v0.84.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the subagent example dropping parent session model, thinking, and tool configuration.",
+          "tag": "v0.84.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed inherited Kimi Coding requests to use pi's runtime User-Agent header.",
+          "tag": "v0.84.2"
+        },
+        {
+          "kind": "New",
+          "text": "Configurable default tools — Choose startup built-in tools globally or per project.",
+          "tag": "v0.84.2"
+        },
+        {
+          "kind": "New",
+          "text": "Configurable fullscreen exit output — Print the transcript or only a resume hint on exit.",
+          "tag": "v0.84.2"
+        },
+        {
+          "kind": "New",
+          "text": "Pass session metadata to harness hosts.",
+          "sha": "95d74e8c6bb945a5fa7bf12f7f6ae109b43bc304"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "DeepSeek V4 models now support low reasoning effort.",
+          "sha": "24e25552b1259d56a6fdd7956a419ed9e8a1a25e"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 330,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Full v2 adapter with background window/element delivery.",
+          "sha": "2af5eca07f5e6580527caa5c9a3bd1fe53ed89f5"
+        },
+        {
+          "kind": "New",
+          "text": "Thicken chat effort slider into capsule rail.",
+          "sha": "f0076b0ca63bbc543d151f6f362f7f9783d637d2"
+        }
+      ]
+    }
+  ]
+}

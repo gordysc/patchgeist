@@ -1,0 +1,262 @@
+{
+  "date": "2026-05-04",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed repeated effect-language-service prepare hooks during bun install.",
+          "sha": "02dd47ea3185ae46e11d0b9e584dc5afc84a7458"
+        },
+        {
+          "kind": "New",
+          "text": "Added Bitbucket & Azure Devops providers.",
+          "sha": "91a03e074751e9dc732d0dddcd7b3a291caba34f"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 16,
+      "releases": [
+        "v1.14.34"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added PTY connection tickets so authenticated terminal websockets work more reliably across clients.",
+          "tag": "v1.14.34"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Azure Anthropic model resolution when using the Anthropic SDK.",
+          "tag": "v1.14.34"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved shell command handling for Bash, PowerShell, and cmd sessions.",
+          "tag": "v1.14.34"
+        },
+        {
+          "kind": "New",
+          "text": "Added v2 session failure events so clients can detect and show failed runs.",
+          "tag": "v1.14.34"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented terminal reconnect loops after recovery failures.",
+          "tag": "v1.14.34"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Allowed Codex Spark models when signing in with Codex OAuth.",
+          "tag": "v1.14.34"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a loop that could prevent terminal recovery.",
+          "sha": "a366128a93869ff5868223d3b4116764220b4266"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 46,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports multi-query memories search.",
+          "sha": "8ba294ea1335a9b8fef98c8754c12673c1d078d2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now uses shared paste burst interval on Windows.",
+          "sha": "36912ce3de1c039f7faaddd509d0465ff644e6c1"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports template interpolation in multi-agent usage hints.",
+          "sha": "f48b777717e09eb68ef34736d328e96f7a39e9ac"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves last model ids in feedback tags.",
+          "sha": "8126af38799f8244c75e2a34dc13974b1a96f94c"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds context lines to memories MCP search.",
+          "sha": "0269a46ab17ef832ab763b178c5ea74d3db248ef"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.128"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed drag-and-drop image upload hanging on \"Pasting text…\" when the image read fails.",
+          "tag": "v2.1.128"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bare /color (no args) now picks a random session color.",
+          "tag": "v2.1.128"
+        },
+        {
+          "kind": "Improved",
+          "text": "--plugin-dir now accepts .zip plugin archives in addition to directories.",
+          "tag": "v2.1.128"
+        },
+        {
+          "kind": "Improved",
+          "text": "/mcp now shows the tool count for connected servers and flags servers that connected with 0 tools.",
+          "tag": "v2.1.128"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed banner showing \"with X effort\" on models that don't support effort.",
+          "tag": "v2.1.128"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /plugin Components panel showing \"Marketplace 'inline' not found\" for plugins loaded via --plugin-dir.",
+          "tag": "v2.1.128"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 22,
+      "releases": [
+        "v0.73.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The built in Xiaomi provider now uses API billing, while Token Plan users must switch to the separate token plan provider.",
+          "tag": "v0.73.0"
+        },
+        {
+          "kind": "New",
+          "text": "Bash tool output now appears while commands run instead of only after completion.",
+          "tag": "v0.73.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed interactive sessions to exit when terminal input is lost instead of continuing in a broken state.",
+          "tag": "v0.73.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Bedrock Claude Opus 4.7 xhigh thinking requests by preserving the provider's native effort value.",
+          "tag": "v0.73.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed selector and autocomplete fuzzy ranking to prioritize exact matches.",
+          "tag": "v0.73.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The model configuration file now accepts comments and trailing commas.",
+          "sha": "bb25a3944c0a8747c99d4360d71eb659554d65a1"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 34,
+      "releases": [
+        "v1.0.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed an issue where agent failed to apply edits in some cases.",
+          "tag": "v1.0.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed incorrect model getting selected at startup.",
+          "sha": "038e2136fb983e497998b0465d729f0758531a29"
+        },
+        {
+          "kind": "New",
+          "text": "Added remote support for search operations.",
+          "sha": "149cd4e2bc2b0fc20eb65c688fe825454beeb949"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed handling of git repositories with an external git directory.",
+          "sha": "42f94204373f1ec53b179bdfdeff156b4162485b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic in render edit prediction cursor popover.",
+          "sha": "62a1e89f7bacad0df4da9ffa717d53e0256b37fd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic when pasting in read-only editor.",
+          "sha": "8a8293b3bd658fbca3a5415d6663346d1a8078a4"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 457,
+      "releases": [
+        "v2026.5.3-1",
+        "v2026.5.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed the installation scanner incorrectly blocking official bundled plugins.",
+          "tag": "v2026.5.3-1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "OpenAI/Google Meet — Fail realtime voice connection attempts when the socket closes before session.updated.",
+          "tag": "v2026.5.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Let Manual setup install optional official plugins.",
+          "tag": "v2026.5.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agents/tools — Skipped optional media and PDF tool factories when the effective tool denylist already blocks them.",
+          "tag": "v2026.5.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stopped Gateway startup and hot reload from auto-restoring invalid config.",
+          "tag": "v2026.5.3"
+        },
+        {
+          "kind": "New",
+          "text": "Tools/BTW — Added /side as a text and native slash-command alias for /btw side questions.",
+          "tag": "v2026.5.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agents/sandbox — Store sandbox container and browser registry entries as per-runtime shard files.",
+          "tag": "v2026.5.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Refined responsive Control UI chat controls.",
+          "sha": "098b72910dea29f47f150719bf2fcd713e670680"
+        }
+      ]
+    }
+  ]
+}

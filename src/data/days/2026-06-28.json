@@ -1,0 +1,80 @@
+{
+  "date": "2026-06-28",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 26,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Restored v2 model prompts.",
+          "sha": "60670194349dc9a9cf510cffd0fda6870bb8cee0"
+        },
+        {
+          "kind": "New",
+          "text": "Added session rename.",
+          "sha": "f4720be08eacba5ba3f02f9b41a3b02d837652ec"
+        },
+        {
+          "kind": "New",
+          "text": "Restored per-request system prompt.",
+          "sha": "04c6bed240ea466bbe70d08ea47394a62d794a4b"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Remote plugins are now enabled by default.",
+          "sha": "e428a12d2235fe2bc10b10bc45d245d1f491f3c7"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi now uses HTTP timeout for Codex SSE headers.",
+          "sha": "54113731b2e70ceb61ea1948fdfe83395ff2fd90"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed code lens not being resolved in remote workflows.",
+          "sha": "0deb6c0deaa91d12bafae3b76d41c965bd4d7615"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 123,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed iOS chat Dynamic Type text.",
+          "sha": "a54206f0f5d113c4294878cc5654ee327a406355"
+        },
+        {
+          "kind": "New",
+          "text": "Added marketplace feed entries command.",
+          "sha": "9bb004359ee5ee15b0881c2bce89bd4385db5a3a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Scanned PDF pages reach chat vision models.",
+          "sha": "07b934901a3247c504775f88eb958b628864889a"
+        }
+      ]
+    }
+  ]
+}

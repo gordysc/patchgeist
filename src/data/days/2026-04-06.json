@@ -1,0 +1,209 @@
+{
+  "date": "2026-04-06",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Zed support to Open actions via editor command aliases.",
+          "sha": "afc392439345ef4f3056661cb21669da12efc233"
+        },
+        {
+          "kind": "Improved",
+          "text": "Renamed \"Chat\" to \"Build\" in interaction mode toggle.",
+          "sha": "c6f57a106493e893233a38b3b1132978c942c88e"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 25,
+      "releases": [
+        "v1.3.17",
+        "v1.3.16"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Restored the default kitty keyboard handling on Windows terminals to avoid input issues from the workaround rollback.",
+          "tag": "v1.3.17"
+        },
+        {
+          "kind": "Improved",
+          "text": "Cloudflare Workers AI and AI Gateway now prompt for missing account details and show clear setup errors when required Cloudflare variables are missing.",
+          "tag": "v1.3.17"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for Azure model options on both chat and responses paths.",
+          "tag": "v1.3.16"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed output token totals when reasoning tokens are reported separately.",
+          "tag": "v1.3.16"
+        },
+        {
+          "kind": "Improved",
+          "text": "Exposed session model and mode config options through ACP.",
+          "tag": "v1.3.16"
+        },
+        {
+          "kind": "New",
+          "text": "Added a separating blank line before read tool file contents for clearer output.",
+          "tag": "v1.3.16"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Default Ctrl+Z to undo on Windows.",
+          "sha": "77a462c93022b0545a952d903d52f74feaa7105d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Shows clear error when Cloudflare provider env vars are missing.",
+          "sha": "eaa272ef7f034137746d2ed5d13383d9ef20ca8d"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 28,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Fallback curated plugin download from backend endpint.",
+          "sha": "03edd4fbee45e1f4fa736f1077b2df312d286f60"
+        },
+        {
+          "kind": "New",
+          "text": "Codex refreshes non-curated cache from plugin list.",
+          "sha": "e62d645e6721825fbae3bd2292f77957275c1bd5"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 6,
+      "releases": [
+        "v0.65.2"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v0.65.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Limited terminal redraws while streaming large amounts of output.",
+          "sha": "6f5f37f85a520cf5a5ceb2185822024673cb34a2"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 36,
+      "releases": [
+        "v0.230.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed a crash on windows with diffs.",
+          "tag": "v0.230.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed space not working in archive view's search editor.",
+          "sha": "5bd78e3f8eb9070ce9a8d7fdc71df7508633baae"
+        },
+        {
+          "kind": "New",
+          "text": "Added Ctrl+R open recent binding for macOS and Linux.",
+          "sha": "a92b242e01ac9d923cfa2a90aee103e152a6be6e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed an issue with streaming tools when model produces invalid JSON.",
+          "sha": "e2bba5526aad44206abe1f54db8a593b06ae34d3"
+        },
+        {
+          "kind": "New",
+          "text": "Added allow empty commits, detached worktree creation, and new git operations.",
+          "sha": "fb2bff879ce45b14f1cd6589edf1703e7ed4b37b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Uses multibuffer to fix symbol search when diff is present.",
+          "sha": "810822b5cd811363dd40ec16609c8cfc7aeec95e"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 971,
+      "releases": [
+        "v2026.4.5"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Older configuration aliases for voice, sandbox sessions, browser access and hooks have been removed.",
+          "tag": "v2026.4.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Clarify unavailable-approval replies so Matrix no longer claims chat approvals are unsupported when native exec approvals are merely unconfigured.",
+          "tag": "v2026.4.5"
+        },
+        {
+          "kind": "New",
+          "text": "Providers/ComfyUI — Added a bundled comfy workflow media plugin for local ComfyUI and Comfy Cloud workflows.",
+          "tag": "v2026.4.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agents/music generation — Ignore unsupported optional hints such as durationSeconds with a warning instead of hard-failing requests on providers like Google Lyria.",
+          "tag": "v2026.4.5"
+        },
+        {
+          "kind": "New",
+          "text": "Control UI/skills — Added ClawHub search, detail, and install flows directly in the Skills panel.",
+          "tag": "v2026.4.5"
+        },
+        {
+          "kind": "New",
+          "text": "Providers/request overrides — Added shared model and media request transport overrides across OpenAI-, Anthropic-, Google-, and compatible provider paths.",
+          "tag": "v2026.4.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Plugins/Lobster — Ran bundled Lobster workflows in process instead of spawning the external CLI.",
+          "tag": "v2026.4.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added web search contract sdk seam.",
+          "sha": "4603f231c36577238c29396b4988a59f2ceb1bbb"
+        },
+        {
+          "kind": "New",
+          "text": "Added max-height, flex layout, and scrollable command preview for mobile approval card.",
+          "sha": "0f8480ca0b6d0d24f95300a23400a4ba4a9b0774"
+        },
+        {
+          "kind": "New",
+          "text": "Added Bedrock embedding provider for memory search.",
+          "sha": "699b2320a85df12b5fc494554d6c72f9a55dcfee"
+        },
+        {
+          "kind": "Improved",
+          "text": "Preferred light web search contract artifacts.",
+          "sha": "ee04ba0386544249d10084aa1215c895e91041f6"
+        }
+      ]
+    }
+  ]
+}

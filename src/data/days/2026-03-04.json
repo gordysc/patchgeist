@@ -1,0 +1,271 @@
+{
+  "date": "2026-03-04",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 41,
+      "releases": [
+        "v0.0.0-alpha.19",
+        "v0.0.0-alpha.17",
+        "v0.0.0-alpha.16",
+        "v0.0.0-alpha.14"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Prevented Electron dev process leaks on restart.",
+          "tag": "v0.0.0-alpha.19"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v0.0.0-alpha.17"
+        },
+        {
+          "kind": "New",
+          "text": "Added startup Codex provider health checks and surface status in server config/chat banner + Windows BS.",
+          "tag": "v0.0.0-alpha.16"
+        },
+        {
+          "kind": "New",
+          "text": "Added desktop auto-update flow and publish updater metadata assets.",
+          "tag": "v0.0.0-alpha.16"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed worktree branch selector default and loading behavior.",
+          "tag": "v0.0.0-alpha.14"
+        },
+        {
+          "kind": "Improved",
+          "text": "Extract slash model suggestion filtering into app settings helper.",
+          "tag": "v0.0.0-alpha.14"
+        },
+        {
+          "kind": "New",
+          "text": "Added effect dependency to desktop app package.",
+          "sha": "41a8468b08e9a33ea2418fefc16f7c68e3778d7e"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 55,
+      "releases": [
+        "v1.2.17"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Prevented orphaned opencode subprocesses on shutdown.",
+          "tag": "v1.2.17"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reworked workspace integration and adaptor interface.",
+          "tag": "v1.2.17"
+        },
+        {
+          "kind": "Improved",
+          "text": "Validated agent when running with attach flag.",
+          "tag": "v1.2.17"
+        },
+        {
+          "kind": "Improved",
+          "text": "Delay dock animation on session load.",
+          "tag": "v1.2.17"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Loading session should be scrolled to the bottom.",
+          "sha": "2ccf21de991e996a3cb1006b513a573a90ddc4dd"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 36,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Notify terminal interface about plan mode prompts and user input requests.",
+          "sha": "f80e5d979d7a1872da11520507ae881860fa4268"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds a skills/changed v2 notification.",
+          "sha": "0fbd84081bf11065dfd0cd8d9f31faa6b599877a"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.68",
+        "v2.1.66"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Opus 4.6 now defaults to medium effort for Max and Team subscribers.",
+          "tag": "v2.1.68"
+        },
+        {
+          "kind": "Improved",
+          "text": "Re-introduced the \"ultrathink\" keyword to enable high effort for the next turn.",
+          "tag": "v2.1.68"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v2.1.66"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 24,
+      "releases": [
+        "v0.56.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Scoped model entries now inherit the current thinking level unless they specify one explicitly.",
+          "tag": "v0.56.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added gemini-3.1-flash-lite-preview fallback model availability in provider catalogs when upstream catalogs lag.",
+          "tag": "v0.56.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Groq Qwen3 reasoning effort mapping for OpenAI-compatible models.",
+          "tag": "v0.56.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated Antigravity Gemini 3.1 model metadata and request headers to match upstream behavior.",
+          "tag": "v0.56.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed compaction summary requests to avoid reasoning output for non-reasoning models.",
+          "tag": "v0.56.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed session selector display sanitization by stripping control characters from session display text.",
+          "tag": "v0.56.0"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds branchSummary.skipPrompt setting to skip summarization prompt.",
+          "sha": "f710c2705ddd26979863063d9e9b8be67ed4cde2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi preserves session thinking for scoped model cycling.",
+          "sha": "e64cd15c25885f6fa1bbf92e5fd2f108f8c49eef"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds OSC 133 user message markers support.",
+          "sha": "4cb1a56b531ffdb5222f5a0fc9db3f39db596ac0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Detected GNU screen TERM values and downgrade to 256color.",
+          "sha": "b4f9986d23281d13d10e438b4f6643a5aedff64f"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 42,
+      "releases": [
+        "v0.226.4",
+        "v0.225.13"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Deprecated Anthropic models and unused Git history actions were removed.",
+          "tag": "v0.226.4"
+        },
+        {
+          "kind": "New",
+          "text": "Added the ability to use a self-hosted OpenAI-compatible server for edit predictions.",
+          "tag": "v0.226.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a crash when using the editor minimal.",
+          "tag": "v0.226.4"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added support for Claude Sonnet 4.6 for Bedrock.",
+          "tag": "v0.226.4"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added the ability to undo the reject all action from agent-made changes.",
+          "tag": "v0.226.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Zed failing to initialize OpenGL on certain Linux devices.",
+          "tag": "v0.225.13"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Zed not being responsive on some Linux configurations.",
+          "tag": "v0.225.13"
+        },
+        {
+          "kind": "New",
+          "text": "Added ability to delete git worktrees from picker.",
+          "sha": "53fca25ba55db83824c04da4ea4fdfebce9b8d2b"
+        },
+        {
+          "kind": "New",
+          "text": "Added \"Paste as Plain Text\" to message editor context menu.",
+          "sha": "5418013a39673f80a6b73c506ba8e9292da63007"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed terminal path click failing when path is prefixed with '0:'.",
+          "sha": "83b05f1cbba7ab38d2aaae869ecfc3fef57cfcc0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Allowed for expanding the subagent thread when permissions are requested.",
+          "sha": "4668dbc83a773049f48f58728b5ca631fc47e5f3"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 126,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added daemon systemd user-bus fallback entry.",
+          "sha": "8c5692ac4a6c37529fbffe1194be9cf169c5aa9b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Linux daemon install checks when systemd user bus env is missing.",
+          "sha": "53b2479eed4aac7ccd7d0dab980ebf5199102930"
+        },
+        {
+          "kind": "New",
+          "text": "Switched Perplexity to native Search API.",
+          "sha": "230fea1ca6c9b77c7facc3f8c4281e5e7c75dc38"
+        }
+      ]
+    }
+  ]
+}

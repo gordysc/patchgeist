@@ -1,0 +1,164 @@
+{
+  "date": "2026-07-23",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 40,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed logical project grouping labels on mobile.",
+          "sha": "b3e51317e404109ebc41fe1c9e487d5d73367e76"
+        },
+        {
+          "kind": "New",
+          "text": "Added shared t3.json project configuration support.",
+          "sha": "1c9a6de26eb41f77dbf2f6039427f50f2e9f8b39"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 36,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Preserved first message in new sessions.",
+          "sha": "18fccac6ff8b6e27786869f2d03d86e1b6b1ac1a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps tools when Gemini tool choice is none.",
+          "sha": "193f6be99ca3e70f8ca001a7eb4f66cf78383fe9"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 44,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Apps can now access browser Use requirements through the app server.",
+          "sha": "41775559ca1ed253c2aa68db772a715cb348a9eb"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds trusted plugin script attribution.",
+          "sha": "5bdbd3ee90d746c3b8a040a53c434262ed07ee74"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves windows sandbox proxy settings in guardian sessions.",
+          "sha": "b115de97d710ebb6984a0d91080c6d19d9b7017a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves plugin attribution across command approvals.",
+          "sha": "9fc4e5a7aaf0d4da64e8bef74d2aac02c2d12c79"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adapt keyboard event reporting to the terminal.",
+          "sha": "fe0d472c4c3a5e1c5163808446e904cb4c20fc54"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi now uses llama context for output limit.",
+          "sha": "6abb4b06409912ac4f0c58fde0f37fd5f1d4c76a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi resolves bracketed scoped model ids as literals.",
+          "sha": "da8dd87260513101add46a802c3ace94a71e2d70"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 27,
+      "releases": [
+        "v1.12.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added the actual error message when Agent title generation failed.",
+          "tag": "v1.12.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed workspace diagnostics being cleared when closing a buffer.",
+          "tag": "v1.12.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved branch filtering with all, local, and remote options in the branch picker.",
+          "tag": "v1.12.0"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled ACP elicitations by default, allowing ACP agents to collect structured user input.",
+          "tag": "v1.12.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added the Git Graph context menu to the Git Panel's History tab.",
+          "tag": "v1.12.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added GPT-5.6 Sol, Terra, and Luna models to the Amazon Bedrock provider via the bedrock-mantle endpoint.",
+          "tag": "v1.12.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed horizontal autoscroll only revealing part of search matches.",
+          "sha": "6e1e050738edae5d145d160ebdf65e1dc25ba3ee"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed edit file failing to match exact mid-line old text fragments.",
+          "sha": "f8851b686cce07cabe052a9606fa1f8492f30283"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed first LSP server item flickering and staying highlighted when hovering between multiple language server entries in the status bar menu.",
+          "sha": "40dc154a7cc28270d2319873b0881ef053dc22b9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed JSON rainbow bracket colors across chunks.",
+          "sha": "7cdf2ae6b62c699670d6dcb04b9c7ffd06a35f1a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed expand/collapse button for non multibuffer items.",
+          "sha": "aa5603358d43961f9365433fbe2d2671d7c10465"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 215,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Restructure chat transcript for multi-user sessions.",
+          "sha": "29d5dcfac6a60efe1de0e3706e91833583eeffeb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Render managed chat media under base paths.",
+          "sha": "09c6d66d19b91e1ce6eb4058e387a8c5fae03a6c"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "date": "2026-09-26",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 58,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Per-thread settlement and PR checks no longer rebuild the whole thread list.",
+          "sha": "3b0a495b0e05d11dbf88ff2148e7c21b49508172"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Background git status fetches no longer fill the disk with failed repacks.",
+          "sha": "95030dc674883f0f2a7fd034b32ce742c8cf55d0"
+        },
+        {
+          "kind": "New",
+          "text": "Added chat width setting for wide screens.",
+          "sha": "04c15f34b756aadbff4c93ff07a217fa2398e5d5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Shutdown no longer rewrites every stopped session row.",
+          "sha": "574b18090281225de3449816c8366f0ee9ab886c"
+        },
+        {
+          "kind": "New",
+          "text": "Added keyboard navigation for usage.",
+          "sha": "daafcc4a972b25eb762962cb72575b1a2e583d61"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Skipped model selection after MCP connection.",
+          "sha": "37049a5a1343b0411d2990e6671cf4059c7ff415"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Catch completed MCP browser launcher failures.",
+          "sha": "b471c2b4495747353af768fbf2e0790c9d820ce2"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 23,
+      "releases": [
+        "rust-v0.157.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "rust-v0.157.1"
+        },
+        {
+          "kind": "New",
+          "text": "Codex allows macOS TLS trust evaluation in network-enabled Seatbelt profiles.",
+          "sha": "228ae3da8dda6edcff6a2078992e239729723a7d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles chatGPT browser sign-in for local app servers correctly.",
+          "sha": "0fbf0bedc25d0effec4b758030772468339d315c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses a consistent borderless session header in the terminal interface.",
+          "sha": "e8fdbf1f7c8710d6c03409230c78269dbb7a9746"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex makes onboarding login links easier to copy.",
+          "sha": "7ed14a27db9ea557a95ab093b449b8a9f9fe2554"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a theme that follows the system appearance.",
+          "sha": "bf8e4b953183009507e68697750179951095a60c"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed search highlights hiding text with opaque theme colors.",
+          "sha": "bda9c0bd43a8d235d82adb01ea5bc875b861ecfc"
+        },
+        {
+          "kind": "Improved",
+          "text": "Made feature upsell rendering a bit more efficient.",
+          "sha": "70e686c2a377f15423af4275d3c70f92374735b3"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 548,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Let owners hand keys, config, and skill edits to their agent in chat.",
+          "sha": "8fd72da7f2212ce86b77a36d95880b6a6eef8180"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stabilized the sidebar live subscription window.",
+          "sha": "810d015512176055e157105f27c6c7243973208a"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed collapsing chat link preview without opening url.",
+          "sha": "9bb0e452d9bb6f55947bb984fa1125af6a04b785"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "date": "2026-09-30",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Name the step that registers a mobile client.",
+          "sha": "c2fa9fc911daeac97df4760f95fc57dca42b84c8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stopped clipping the bottoms of diff file names.",
+          "sha": "c18e5ea6ed741443a8ec4a5d22d4b6939b0ecd21"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Let command menu descriptions use the full row width.",
+          "sha": "2a23c30ea60854cb17bec1a9d248032207c5d6b2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Opened workspace root links in the file explorer.",
+          "sha": "55ec55b1fb2e65f2736ff8420ae0373210c1911e"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 28,
+      "releases": [
+        "v1.18.34"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Sent namespaced session and parent-session identity headers with model requests.",
+          "tag": "v1.18.34"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Re-sign locally compiled macOS binaries so they run reliably on macOS 27+.",
+          "tag": "v1.18.34"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Made model capability defaults forward-compatible.",
+          "sha": "91b9bc52a4ec9055d805cb29f7a5716b4bd05687"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stopped retrying Z.ai Responses model and permission rejections.",
+          "sha": "5556ad563d01d672a0d14adaa140cd1732c4440c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Alert only for open session tabs.",
+          "sha": "bf97a0443fc1c4f44178067aa2439d0a6b129617"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 51,
+      "releases": [
+        "rust-v0.159.3"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Eligible local sessions signed in with ChatGPT can now show optional reminders to complete account security setup.",
+          "tag": "rust-v0.159.3"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds account security setup reminders to the terminal interface.",
+          "sha": "60947e234156ac12bdb7fba2477d3965f166bd34"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented npm alpha dist-tags from moving backward.",
+          "sha": "5602705c9622593785441bd6a79237bd24ee3418"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rename exec-server file handle management identifiers.",
+          "sha": "3b16b5a5b03aba9a960b5dedde48fb687863c6e9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex makes exec-server file reads cancellable between chunks.",
+          "sha": "f2b2e5b2a96d845a16d649f0984c0bd06c15ef37"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds a managed feature gate for in-app voice.",
+          "sha": "6996cde697b228fbf5695ce855b2498c5c668795"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.286"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a count such as \"2 of 5\" to the permission prompt when several permission requests stack up.",
+          "tag": "v2.1.286"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed claude --resume and --continue sometimes losing every turn after a batch of parallel tool calls when the earlier session crashed or was killed.",
+          "tag": "v2.1.286"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed the browser link from /ultrareview and claude ultrareview output.",
+          "tag": "v2.1.286"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed refusal and --fallback-model retries failing when the fallback model can't run fast.",
+          "tag": "v2.1.286"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed cloud sessions with very large histories never waking up because the container was stopped while the transcript was still loading.",
+          "tag": "v2.1.286"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed MCP error messages showing a credential's value when \"Bearer\" or \"Basic\" came before its key name.",
+          "tag": "v2.1.286"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.2.14"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed resuming a conversation whose history had a missing step.",
+          "tag": "1.2.14"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved remote-control start on Linux machines without a systemd user service manager.",
+          "tag": "1.2.14"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the sign-in error shown to accounts blocked for a Terms of Service violation.",
+          "tag": "1.2.14"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed --json-schema to reject plain text, bare type names such as string, and missing schema files instead of silently treating them as a string schema.",
+          "tag": "1.2.14"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 45,
+      "releases": [
+        "v0.99.2"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "/reload enables tools newly added to the defaultTools setting.",
+          "tag": "v0.99.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed codemode image() accepting malformed base64 data or unsupported image types.",
+          "tag": "v0.99.2"
+        },
+        {
+          "kind": "New",
+          "text": "Anthropic workload identity federation from the Anthropic SDK environment variables.",
+          "tag": "v0.99.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed codemode failing to start its script worker from the standalone Windows executable.",
+          "tag": "v0.99.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "MCP servers stay out of the way: servers with the default codemode exposure are no longer listed in the codemode description and no longer block the first prompt.",
+          "tag": "v0.99.2"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds copy code login method to Anthropic OAuth.",
+          "sha": "7a11fe1c723b942fa093edb8b00f051ddb9b6627"
+        },
+        {
+          "kind": "New",
+          "text": "Pi lets MCP servers authenticate with a provider login.",
+          "sha": "91f9f3b5dfd7a49dda90d6450de7313ba425b3ca"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 19,
+      "releases": [
+        "v1.22.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "External agent terminals no longer show local stop controls.",
+          "tag": "v1.22.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Thread sidebar preferences moved under the agent settings and existing values migrate automatically.",
+          "tag": "v1.22.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The active dock now closes with Control Alt W on every platform.",
+          "tag": "v1.22.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Terminal hyperlink patterns now inherit built in matches when using the ellipsis entry.",
+          "tag": "v1.22.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Zed no longer treats extra VS Code file watcher paths as overrides for ignored files.",
+          "tag": "v1.22.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added BYOK support for GPT-6.1 Sol with an OpenAI API key.",
+          "tag": "v1.22.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed “Add to .git/info/exclude” failing in secondary Git worktrees.",
+          "tag": "v1.22.0"
+        },
+        {
+          "kind": "New",
+          "text": "Improved performance when resolving OpenCode models.",
+          "tag": "v1.22.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added macOS three-finger Look Up and translation gestures for text in focused Markdown previews.",
+          "tag": "v1.22.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed cmd-click doing nothing on a symbol named after its file.",
+          "sha": "0bdc70c2ebfb3f75c597f04f3e9540f992c86626"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed agent notifications showing old title after rename.",
+          "sha": "414428c592384098ccad64d02dfeff447d8c8d50"
+        },
+        {
+          "kind": "New",
+          "text": "Added authoritative terminal display updates.",
+          "sha": "f2cdf3d5bd87c4240a634eafa05c51fcf9827ede"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed bracket not in scopes being ignored at end of buffer.",
+          "sha": "8e7fbcc131ec0f41cc4e78fbc8c50ef41f47b382"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 591,
+      "releases": [
+        "v2026.9.7"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Worktree sessions — Start a new chat in an isolated managed worktree from web, iOS, or Android so parallel sessions on one repository no longer collide.",
+          "tag": "v2026.9.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Model pickers — Group decision models by provider and drop the hover tooltip from the model picker.",
+          "tag": "v2026.9.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Let operators disable client file and image uploads to the Gateway.",
+          "tag": "v2026.9.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Installed Telnyx as an official external model provider through normal onboarding.",
+          "tag": "v2026.9.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Working status — Show the agent's latest commentary as a live status line while it works, clearing when the run ends and keeping approval and startup messages first.",
+          "tag": "v2026.9.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Chat media — Preview PDF attachments inline, move between expanded videos within a chat turn, and copy your own messages as Markdown.",
+          "tag": "v2026.9.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Native chat settings changes can overwrite a newer session or permission state.",
+          "sha": "a98fb670d31cb26d8f3e8f9579cf067dbd69b8da"
+        },
+        {
+          "kind": "New",
+          "text": "Added utility-model categorized Sessions boards.",
+          "sha": "8c02b95a1a695cf83f456f4ce896168124eb9de2"
+        },
+        {
+          "kind": "New",
+          "text": "Snooze sessions from the sidebar menu.",
+          "sha": "d63df96b48a69de1e191ed8524920693f7a9014f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Kept chat renders independent of history length.",
+          "sha": "d53b32bb96a2ba6adbc4cb1d736f9d1433bb78b5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stalled chat turns ask users to retry instead of answering from gathered context.",
+          "sha": "872c9ba2bbd58321977fac595996dd0b633f8c11"
+        }
+      ]
+    }
+  ]
+}

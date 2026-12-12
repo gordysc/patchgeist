@@ -1,0 +1,215 @@
+{
+  "date": "2026-03-18",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Starting implementation now consumes the associated plan.",
+          "sha": "0de5742b04887439d827bb51d10c2e3e849f67ea"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 36,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Added apply patch to EDIT TOOLS filter.",
+          "sha": "4b4dd2b882380919609340c404bdcb221cf457a3"
+        },
+        {
+          "kind": "New",
+          "text": "Contact form now pushes to salesforce 🙄.",
+          "sha": "a849a17e9329f0b4b0dbb85abf1366b51f935f8c"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 31,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports configuration tool suggest allowlist.",
+          "sha": "40a7d1d15b446991094c5ecfbb1d0f21f2d9ad40"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.79"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added \"Show turn duration\" toggle to the /config menu.",
+          "tag": "v2.1.79"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Ctrl+C not working in -p (print) mode.",
+          "tag": "v2.1.79"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved startup memory usage by ~18MB across all scenarios.",
+          "tag": "v2.1.79"
+        },
+        {
+          "kind": "New",
+          "text": "Added --console flag to claude auth login for Anthropic Console (API billing) authentication.",
+          "tag": "v2.1.79"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed claude -p hanging when spawned as a subprocess without explicit stdin.",
+          "tag": "v2.1.79"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 18,
+      "releases": [
+        "v0.60.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Unpinned packages are no longer updated at startup, and interactive mode instead checks for updates in the background.",
+          "tag": "v0.60.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Startup no longer updates unpinned npm and git packages automatically.",
+          "tag": "v0.60.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed bundled Bedrock Claude 4.6 model metadata to use the correct 200K context window instead of 1M.",
+          "tag": "v0.60.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed active model selection to refresh immediately after dynamic provider registrations or updates change the available model set.",
+          "tag": "v0.60.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Gemini 3 and Antigravity image tool results to stay inline as multimodal tool responses instead of being rerouted through separate follow-up messages.",
+          "tag": "v0.60.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now uses native clipboard text copy on desktop.",
+          "sha": "ce15f40769a59ef6432787c772cee69b1b26cc9e"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now supports prompt caching for Bedrock application inference profiles.",
+          "sha": "31d59f85134fdb31cf040ebc4796ed659ca80a1c"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds JSONL export/import for sessions.",
+          "sha": "fd385ecf064d5fda5d3dc0d08cfdd1ed1a3d7411"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 52,
+      "releases": [
+        "v0.228.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The deprecated Gemini preview model now migrates to Gemini 3.1 Pro.",
+          "tag": "v0.228.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Automatic indentation now supports syntax aware, preserve indentation and disabled modes.",
+          "tag": "v0.228.0"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added ability to @-mention your branch diff to include all changes since main as context.",
+          "tag": "v0.228.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a potential crash when deleting SSH servers too eagerly.",
+          "tag": "v0.228.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added the ability to quickly resolve merge conflicts with the agent.",
+          "tag": "v0.228.0"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Enabled thinking mode when using Anthropic models with Copilot.",
+          "tag": "v0.228.0"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Added Paste as Plain Text to the agent panel message editor right-click menu.",
+          "tag": "v0.228.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added starts open setting to git panel.",
+          "sha": "00bee4515e2c69fbcedcb7032420ce9dafce6aa7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed usability issues with automatically-created git worktrees.",
+          "sha": "2cc7d17f345df9fdf8c062cbcc041af7e9fd6c9c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed \"No Apps Available\" dialog when opening URIs on Linux/Wayland.",
+          "sha": "a245660533fb5c5b602f6ee2b0759ef7895d5ebc"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed @mention menu placement.",
+          "sha": "77425aae2de8ef8917a08a60807a69dc1992c784"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed scrolling selection out of view causes panel to close while zoomed.",
+          "sha": "8c9fc9f5585d2729fca9d14cfe0b28c8279a09bd"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 321,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added web search credential metadata.",
+          "sha": "bfecc58a620a02973199334f429fe5ce60881873"
+        },
+        {
+          "kind": "Improved",
+          "text": "Restored lobster and voice-call exports.",
+          "sha": "e17d10f7cd91dd1440f512f4b0697c22c72bf1a1"
+        },
+        {
+          "kind": "New",
+          "text": "Added plugin-sdk seam audit script.",
+          "sha": "ea476de1e488979a3e9e5bf32e4d4f20e563144f"
+        }
+      ]
+    }
+  ]
+}

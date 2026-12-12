@@ -1,0 +1,237 @@
+{
+  "date": "2026-03-20",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 11,
+      "releases": [
+        "v0.0.13",
+        "v0.0.12"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Used secret release app ID in release workflow.",
+          "tag": "v0.0.13"
+        },
+        {
+          "kind": "New",
+          "text": "Added scroll to bottom pill in chat view.",
+          "tag": "v0.0.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Unify focus ring styles across sidebar and app.",
+          "tag": "v0.0.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Upgrade oxfmt and oxlint tooling versions.",
+          "tag": "v0.0.12"
+        },
+        {
+          "kind": "New",
+          "text": "Added issue templates for automatic triage.",
+          "tag": "v0.0.12"
+        },
+        {
+          "kind": "New",
+          "text": "Added copy workspace path button to thread action menu.",
+          "tag": "v0.0.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updated scroll button styles to improve user interaction.",
+          "sha": "46e63b36121da87195280ef447e5d4f712a115e9"
+        },
+        {
+          "kind": "New",
+          "text": "Added pointer cursor to add project button.",
+          "sha": "8f11ea44a75ba1a350d888daa8f773ad716c5cd7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Showed project status dots when collapsed in the sidebar.",
+          "sha": "bc12421736fdf014953726b3a1e604652c45b088"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 28,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Updated stale account url/email on re-login.",
+          "sha": "24f9df5463df3a52a235bb6d9b7929c6764c327d"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 29,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Changed multi-agent to use path-like system instead of uuids.",
+          "sha": "79ad7b247bb6805853b00f55d2e992810ce949ea"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex distinguishes missing and empty plugin products.",
+          "sha": "35f8b87a5b396ac9780fa0100cf6fb1af5a5e282"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds realtime transcript notification in v2.",
+          "sha": "3431f01776de7ba2c87de294a973e0593d0123a2"
+        },
+        {
+          "kind": "New",
+          "text": "Preferred git for curated plugin sync.",
+          "sha": "e5f4d1fef59a3309339394575052c7cc1fff0996"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.81"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added --bare flag for scripted -p calls — skips hooks, LSP, plugin sync, and skill directory walks.",
+          "tag": "v2.1.81"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a crash on Node.js 18.",
+          "tag": "v2.1.81"
+        },
+        {
+          "kind": "Improved",
+          "text": "Resuming a session that was in a worktree now switches back to that worktree.",
+          "tag": "v2.1.81"
+        },
+        {
+          "kind": "New",
+          "text": "Added --channels permission relay — channel servers that declare the permission capability can forward tool approval prompts to your phone.",
+          "tag": "v2.1.81"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed plugin hooks blocking prompt submission when the plugin directory is deleted mid-session.",
+          "tag": "v2.1.81"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed voice mode silently swallowing retry failures and showing a misleading \"check your network\" message instead of the actual error.",
+          "tag": "v2.1.81"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 22,
+      "releases": [
+        "v0.61.1",
+        "v0.61.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Updated default models for zai, cerebras, minimax, and minimax-cn, and aligned MiniMax catalog coverage and limits with the current provider lineup.",
+          "tag": "v0.61.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed shared keybinding resolution to stop user overrides from evicting unrelated default shortcuts such as selector confirm and editor cursor keys.",
+          "tag": "v0.61.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Termux software keyboard height changes from forcing full-screen redraws and replaying TUI history on every toggle.",
+          "tag": "v0.61.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed ctrl+z suspend and fg resume reliability by keeping the process alive until the SIGCONT handler restores the TUI.",
+          "tag": "v0.61.1"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Keybinding IDs are now namespaced in configuration, with existing files migrated automatically.",
+          "tag": "v0.61.0"
+        },
+        {
+          "kind": "New",
+          "text": "Resizable sidebar in HTML share and export views.",
+          "tag": "v0.61.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed concurrent edit and write mutations targeting the same file to run serially.",
+          "tag": "v0.61.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added gpt-5.4-mini to the openai-codex model catalog.",
+          "tag": "v0.61.0"
+        },
+        {
+          "kind": "New",
+          "text": "Namespaced keybinding ids and a unified keybinding manager across the app and TUI.",
+          "tag": "v0.61.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Queue file mutations across edit and write.",
+          "sha": "74a46fc7ea19f8e0242c205b13f81df1bbb8ebf3"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added agent websites to the registry page.",
+          "sha": "3ee2f5b8116049f61014ed965ca6f2550ec61085"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adds support for terminal auth methods.",
+          "sha": "d1177dc43c397c4f96d4f8cd046dbdf5e092bc64"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 173,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Tavily as a bundled web search plugin with search and extract tools.",
+          "sha": "b36e456b09160b98779826302961c98b0ff09d9d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resolved Graph API chat ID for DM file uploads.",
+          "sha": "06845a1974a33b2f55af71366d819af246432e7f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Derive search provider metadata from plugin contracts.",
+          "sha": "3da66718f448b014d803015d2d93972ac8769fb0"
+        },
+        {
+          "kind": "New",
+          "text": "Truncate session JSONL after compaction to prevent unbounded growth.",
+          "sha": "c6968c39d6c24b13d8a259ba5025ae20d3c21950"
+        }
+      ]
+    }
+  ]
+}

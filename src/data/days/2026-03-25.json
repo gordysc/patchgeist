@@ -1,0 +1,250 @@
+{
+  "date": "2026-03-25",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added copy action to error toast messages.",
+          "sha": "8888f6a0c9ad2dfdce6b97d65c0cc08e889aad79"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented git actions and terminal toggle from overlapping.",
+          "sha": "2aa11ae076e9fc8251756431e5a4bf940054d0ef"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented provider model submenu overlap.",
+          "sha": "3289a25e57fe398176bfc85bd6849711ffa40352"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 37,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Restored git-backed review modes with effectful git service.",
+          "sha": "73e107250dd44afef244021694a3343d2cc9715a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Respected agent permission config for todowrite tool.",
+          "sha": "66a56551beb9299b0de694e5070afe22ab6bcad9"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 38,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles remote subagent switching and agent names correctly.",
+          "sha": "79359fb5e78d470c69a7b6e82291608ed685c3bb"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated plugin creator skill.",
+          "sha": "f5dccab5cf9674f46c8bd2cc9606d9d6cd94fadb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Default approval behavior for mcp missing annotations.",
+          "sha": "32c4993c8a17cb0608d747f268e3d543745de962"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds a flag for tool search.",
+          "sha": "e590fad50b832bebc68e7f18067cad5fe13a7d85"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.83"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added managed-settings.d/ drop-in directory alongside managed-settings.json.",
+          "tag": "v2.1.83"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Claude Code hanging on exit on macOS.",
+          "tag": "v2.1.83"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agents can now declare initialPrompt in frontmatter to auto-submit a first turn.",
+          "tag": "v2.1.83"
+        },
+        {
+          "kind": "New",
+          "text": "Added transcript search — press / in transcript mode (Ctrl+O) to search, n/N to step through matches.",
+          "tag": "v2.1.83"
+        },
+        {
+          "kind": "New",
+          "text": "Added CwdChanged and FileChanged hook events for reactive environment management.",
+          "tag": "v2.1.83"
+        },
+        {
+          "kind": "New",
+          "text": "Added disableDeepLinkRegistration setting to prevent claude-cli:// protocol handler registration.",
+          "tag": "v2.1.83"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pi adds sessionDir support in settings.json.",
+          "sha": "2b1fc90cd79d5d79652f3bd6222fa39bb805fcb9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi preserves file mutation queue ordering.",
+          "sha": "d38ad0cd6bd1c83151f2ae5ce919eb0991d9e59a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Subtract cached tokens from input in Google and Vertex cost calculation.",
+          "sha": "6d744f02ef7ac0c07e3853b5c63a935da02fdf80"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 45,
+      "releases": [
+        "v0.229.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Agent: Updated BYOK integration to support the new 1M context window for Claude Opus and Sonnet.",
+          "tag": "v0.229.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed binary files being misdetected as UTF-16 text, causing Zed to freeze.",
+          "tag": "v0.229.0"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Streaming text in threads now displays more fluidly.",
+          "tag": "v0.229.0"
+        },
+        {
+          "kind": "New",
+          "text": "Agent: Terminal tool permissions regexes can now match environment variables.",
+          "tag": "v0.229.0"
+        },
+        {
+          "kind": "New",
+          "text": "Project panel now colors folders containing deleted files.",
+          "tag": "v0.229.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added a numeric badge to the git panel sidebar icon showing the count of uncommitted changes.",
+          "tag": "v0.229.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Git Graph button flicker in Git panel.",
+          "sha": "0a4269ffa27927861d31d013965f98f77ddbae17"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed space not working in the search editor.",
+          "sha": "0a4dfe327a999b31350e8f35c6687bc6b3032b3f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed stale atlas key causing crash on None texture lookup.",
+          "sha": "34807eb14693e1f40207726ef6bcb1e3ab3b0103"
+        },
+        {
+          "kind": "New",
+          "text": "Added.tar.bz2 archive support for ACP agent server downloads.",
+          "sha": "3d5ec540f3c711a32849650708f41e395630be86"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed crash when moving panels.",
+          "sha": "954409d3a2704cbae5e8aedee0f48ab7e1439b36"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 181,
+      "releases": [
+        "v2026.3.24"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Security/sandbox media dispatch — Closed the mediaUrl/fileUrl alias bypass so outbound tool and message actions cannot escape media-root restrictions.",
+          "tag": "v2026.3.24"
+        },
+        {
+          "kind": "New",
+          "text": "Microsoft Teams — Added message edit and delete support for sent messages.",
+          "tag": "v2026.3.24"
+        },
+        {
+          "kind": "New",
+          "text": "Control UI/agents — Added a \"Not set\" placeholder to the default agent model selector dropdown.",
+          "tag": "v2026.3.24"
+        },
+        {
+          "kind": "Improved",
+          "text": "macOS app/config — Replaced horizontal pill-based subsection navigation with a collapsible tree sidebar using disclosure chevrons and indented subsection rows.",
+          "tag": "v2026.3.24"
+        },
+        {
+          "kind": "New",
+          "text": "macOS app/skills — Added \"Get your key\" homepage link and storage-path hint to the API key editor dialog, and show the config path in save confirmation messages.",
+          "tag": "v2026.3.24"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Embedded runs/secrets — Stopped unresolved SecretRef config from crashing embedded agent runs by falling back to the resolved runtime snapshot when needed.",
+          "tag": "v2026.3.24"
+        },
+        {
+          "kind": "New",
+          "text": "Added image generation provider and trim model catalog to M2.7.",
+          "sha": "e2e9f979cafa5629cbf57500b2c31f71ab1380b7"
+        },
+        {
+          "kind": "New",
+          "text": "Added Edge LaunchServices bundle IDs for macOS default browser detection.",
+          "sha": "2fe38b0201d8deac31d0b4a52e4f0f5eccf274ff"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Enforce operator.admin scope on /voice set config writes.",
+          "sha": "e34694733fc64931ed4a543c73d84ad3435d5df1"
+        },
+        {
+          "kind": "New",
+          "text": "Added width/height to context-notice SVG icon.",
+          "sha": "0bdb8ac7adc81c1e8abb6f3987a9b576aa456df0"
+        }
+      ]
+    }
+  ]
+}

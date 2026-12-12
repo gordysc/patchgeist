@@ -1,0 +1,253 @@
+{
+  "date": "2026-09-02",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 90,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Made context window indicator opt-in.",
+          "sha": "a19f01fc19d209d9962c4bb66372ed9e03e320a9"
+        },
+        {
+          "kind": "New",
+          "text": "Long-press file references for path and open actions.",
+          "sha": "9159b808d35a88e74fc91e11070f3270cdb321f9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Showed scroll-to-end as soon as the last message slips under the composer.",
+          "sha": "c742edd46c5b6792ec8647f934a4703f9103aa82"
+        },
+        {
+          "kind": "New",
+          "text": "Render HTML and PDF files in the file viewer.",
+          "sha": "d937e30759ceae421bf3cc1b84414de4b67df76c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Unify control sizing across settings pages.",
+          "sha": "b59b7d0af9536a2d61ddfcf8d33420b890b2faca"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 111,
+      "releases": [
+        "v1.18.27"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Defaulted provider header timeouts to five minutes so slow model startups fail less often.",
+          "tag": "v1.18.27"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Limited Anthropic thinking block binding to Claude 5.1+ models so older deployments do not reject requests.",
+          "tag": "v1.18.27"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Avoided unhandled errors when canceling timed-out SSE reads.",
+          "tag": "v1.18.27"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps terminal panes off by default on Windows.",
+          "sha": "268ca2f63d98d90a70ab5a71223ef2ec63d176d5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Grant Windows sandbox access during installation.",
+          "sha": "0b771030ede42c1443d93273bc14c33fc35f7dd1"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 65,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex adds free-form asynchronous user messages.",
+          "sha": "d6350e24be4d8151a090dd74811774618fe9ecd7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles punctuation in npm packaging documentation correctly.",
+          "sha": "ddf8a67ab09cd76b8adc0969f11ee1271179aba7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Harden Windows sandbox provisioning file handling.",
+          "sha": "add870a4bf226d87e0201b4e28ee6a159a49aed1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Package prepared runtimes with the voice host.",
+          "sha": "dc0dc4f15d2a5be395b6fa3deb2aca898f8a94d5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves target-native cwd in permission approval requests.",
+          "sha": "eb078b4f44b0c8099d376440d63ce5bbb11675bd"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.259"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added --json to claude plugin validate for a machine-readable validation report.",
+          "tag": "v2.1.259"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed concurrent sessions silently reverting each other's ~/.claude.json changes.",
+          "tag": "v2.1.259"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved terminal resize and first-render performance for long responses by reusing text measurements.",
+          "tag": "v2.1.259"
+        },
+        {
+          "kind": "New",
+          "text": "Added recognition of glab mr create/merge/close/reopen/note/update so GitLab merge requests show as MR !N in the collapsed tool summary and refresh the footer MR badge.",
+          "tag": "v2.1.259"
+        },
+        {
+          "kind": "New",
+          "text": "Added managedMcpServers managed setting: organizations can provide HTTP/SSE MCP servers to every user (same entry shape as .mcp.json).",
+          "tag": "v2.1.259"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the prompt cache being invalidated when the OAuth token refreshed in sessions with telemetry disabled.",
+          "tag": "v2.1.259"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.1.24"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed duplicate agent entries appearing in the /agents picker when an agent with the same name is discovered across multiple configuration sources or plugins.",
+          "tag": "1.1.24"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed orphaned annotation files accumulating in local storage when deleting conversations.",
+          "tag": "1.1.24"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /btw side questions in conversations with an active /goal being forced to continue and making unintended tool calls.",
+          "tag": "1.1.24"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Surface proxy stream EOF without terminal event as an error.",
+          "sha": "ebc374490952f3047808e9cf108ec0f04373c0da"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 28,
+      "releases": [
+        "v1.18.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Debugger step keys now match VS Code, with F10 stepping over and F11 stepping into.",
+          "tag": "v1.18.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Several older Google AI models were removed, and a newer Flash Lite model is now the default.",
+          "tag": "v1.18.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Linux release archives no longer include GLib libraries that could conflict with system plugins.",
+          "tag": "v1.18.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added Gemini 3.5 Flash-Lite to the Google AI models.",
+          "tag": "v1.18.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the inline assistant doing nothing when the model emitted reasoning before its tool call.",
+          "tag": "v1.18.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added Grok 4.5 and Grok 4.6 to the xAI models.",
+          "tag": "v1.18.0"
+        },
+        {
+          "kind": "New",
+          "text": "Improved memory usage during long agent sessions.",
+          "tag": "v1.18.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed 'Go Back' skipping the Git Graph view.",
+          "sha": "c3cf80c0d1be43f3b84e21ef2c82e91b0d78e788"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed misaligned borders around avatars with fractional display scale.",
+          "sha": "520d8bdaebe491fdb4a3656f6b76df53722165fd"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 633,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added icons to chat face switch.",
+          "sha": "2006b3bb19b4f0b9d99b192a294517394437c54c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Selected observer model slots in one pass.",
+          "sha": "d4eb1353071c0bc8e2d81c799b72da28d80c8129"
+        },
+        {
+          "kind": "New",
+          "text": "Let chat composer grow to 6 visible lines.",
+          "sha": "6a802e9a3781b106c2e84c2975a9839c6fd46f9f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reduced New Session payload and repeated settings reads.",
+          "sha": "feff169c052cbb1ae330c5f35a788108a13fbfa6"
+        }
+      ]
+    }
+  ]
+}

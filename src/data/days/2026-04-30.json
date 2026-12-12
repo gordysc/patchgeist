@@ -1,0 +1,215 @@
+{
+  "date": "2026-04-30",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Made thread archive button always visible on mobile.",
+          "sha": "532a1d891db03276764d2528b30a0e6f6c396b6a"
+        },
+        {
+          "kind": "New",
+          "text": "Added new GitHub users to VOUCHED.td.",
+          "sha": "e25ce07cc2501e317be78ff2690569734c224b0e"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed closing diff panel in non-git projects.",
+          "sha": "86c94b48522b279ca411067529dc89a9aca8ee7b"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 55,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Ensured user config takes precendence over plugin hooks for model resolution.",
+          "sha": "560baae15d806509f97f4b17a8e5811cf97face1"
+        },
+        {
+          "kind": "New",
+          "text": "Added CORS middleware to instance routes.",
+          "sha": "3398fd7719dee3f17ec6601c6ae9bf7fc4d7c8a5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved external dir and deny parent permissions in task child sessions.",
+          "sha": "d7701dbfb6c80fa82948cae2ddaf4df3963b668e"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 39,
+      "releases": [
+        "rust-v0.128.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added external agent session import, including background imports and imported-session title handling.",
+          "tag": "rust-v0.128.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Windows sandbox and PTY edge cases.",
+          "tag": "rust-v0.128.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added codex update, configurable TUI keymaps, plan-mode nudges, action-required terminal titles, and active-turn /statusline and /title edits.",
+          "tag": "rust-v0.128.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added persisted /goal workflows with app-server APIs, model tools, runtime continuation, and TUI controls for create, pause, resume, and clear.",
+          "tag": "rust-v0.128.0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds workspace plugin sharing APIs.",
+          "sha": "87d0cf1a62e99d10be62b57d0f1725f7ebdd0a3a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex moves plugin out of core.",
+          "sha": "7b3de6304154ea7cbc4575f9e7d9b96a617d2a3d"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds /hooks browser for lifecycle hooks.",
+          "sha": "93d53f655b8f9309b14b325367d2b4cf73932378"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 33,
+      "releases": [
+        "v0.71.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Built in Google Gemini CLI and Antigravity providers were removed, so existing configurations need another provider.",
+          "tag": "v0.71.0"
+        },
+        {
+          "kind": "New",
+          "text": "Mistral Medium 3.5 built-in model support.",
+          "tag": "v0.71.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed grep and find tool argument injection for flag-like search patterns.",
+          "tag": "v0.71.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed Google Gemini CLI and Google Antigravity built-in login, default model, documentation, and example extension support.",
+          "tag": "v0.71.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added ctx.ui.getEditorComponent() so extensions can wrap the currently configured custom editor factory.",
+          "tag": "v0.71.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed extension-triggered thinking level changes refreshing the interactive editor border immediately.",
+          "tag": "v0.71.0"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now supports session dir env.",
+          "sha": "8191d59c170c9bb336a82771e1826d25bb7ec1e0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now handles WSL clipboard image paste correctly.",
+          "sha": "0b8452c32f1aed2c74aa447ae7028de4d926a033"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds moonshot AI provider model support.",
+          "sha": "7dc1bed4785694f6c6d1d8e9c63e115802aed184"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed cursor style changes across windows.",
+          "sha": "1eba1ca72e2c5fc50ae54b034edbc799ff222dd8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed macOS traffic light position when performing a project search.",
+          "sha": "65e3cc246229fa2c7ee53d243ab3443d1fce3c8f"
+        },
+        {
+          "kind": "New",
+          "text": "Added git log / history for folders and whole project.",
+          "sha": "7cf3796221780291eb393a190bcc7fec1fb4cafb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed mouse cursor not switching to cursor pointer in git graph.",
+          "sha": "8068aeb09e286a935555a306748a80c9bae5e583"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 263,
+      "releases": [
+        "v2026.4.29"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added SQLite-backed plugin state store (api.runtime.state.openKeyedStore) for restart-safe keyed registries with TTL, eviction, and automatic plugin isolation.",
+          "tag": "v2026.4.29"
+        },
+        {
+          "kind": "Fixed",
+          "text": "CLI/cron — Warned when openclaw cron add --message omits a nonblank --agent.",
+          "tag": "v2026.4.29"
+        },
+        {
+          "kind": "Improved",
+          "text": "Active Memory — Returned bounded partial recall summaries when the hidden memory sub-agent times out.",
+          "tag": "v2026.4.29"
+        },
+        {
+          "kind": "Improved",
+          "text": "Memory grows into a people-aware wiki with provenance views, per-conversation Active Memory filters, partial recall on timeout, and bounded REM preview diagnostics.",
+          "tag": "v2026.4.29"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Security/tools — Configured tool sections (tools.exec, tools.fs) no longer implicitly widen restrictive profiles (messaging, minimal).",
+          "tag": "v2026.4.29"
+        },
+        {
+          "kind": "Improved",
+          "text": "Gateway/events — Surfaced spawnedBy on subagent chat and agent broadcast payloads so clients can route child session events without an extra session lookup.",
+          "tag": "v2026.4.29"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Skipped empty-text messages with no media to prevent blank session turns.",
+          "sha": "38aac708302a54ab3aef1aed40198ac5e39216c2"
+        }
+      ]
+    }
+  ]
+}

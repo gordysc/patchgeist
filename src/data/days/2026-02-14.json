@@ -1,0 +1,174 @@
+{
+  "date": "2026-02-14",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Improved thread composer focus behavior.",
+          "sha": "54e7dd96f73163a46f5ee6d0db652a7c55ee1d41"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 24,
+      "releases": [
+        "v1.2.2",
+        "v1.2.1",
+        "v1.2.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Vercel gateway variants.",
+          "tag": "v1.2.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Filtered sessions at database level to improve session list loading performance.",
+          "tag": "v1.2.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Showed all project sessions from any working directory.",
+          "tag": "v1.2.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Tweak websearch tool description date info to avoid cache busts.",
+          "tag": "v1.2.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added --dir option to run command.",
+          "tag": "v1.2.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented crash when tool inputs are malformed during opencode run.",
+          "tag": "v1.2.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Terminal resize handling fixed in app.",
+          "tag": "v1.2.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Moved timeout configuration from programmatic API to CLI flag.",
+          "tag": "v1.2.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Added WAL checkpoint on database open.",
+          "sha": "67c985ce82b3a0ef3b22bef435f58884a3aab990"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex adds structured network approval plumbing and policy decision model.",
+          "sha": "b527ee28907a7dcc68185f256c0441d90a07fe9d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Handled model-switch base instructions after compaction.",
+          "sha": "67e577da533d9fb5fbfdc2a904321f789e63736e"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enabled VT input mode on Windows.",
+          "sha": "9e22d3913a0e2c4ab4770c059d1224666a69ca8c"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed \"cannot seek backward\" crash in summaries for anchors.",
+          "sha": "0f84a366d94ed53af05517938d34b199cb650b5a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed RefCell panic in thermal/keyboard state callbacks.",
+          "sha": "9eb6fc098aadc2b5d9f9d98dc66c94ce16919e79"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic at non-UTF-8 character in paths on Linux.",
+          "sha": "e4f2492099cf76bc1eb1eda56eaf56ecf6fadbf8"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 568,
+      "releases": [
+        "v2026.2.13"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Added a write-ahead delivery queue with crash-recovery retries to prevent lost outbound messages after gateway restarts.",
+          "tag": "v2026.2.13"
+        },
+        {
+          "kind": "Improved",
+          "text": "Discord — Sent voice messages with waveform previews from local audio files (including silent delivery).",
+          "tag": "v2026.2.13"
+        },
+        {
+          "kind": "New",
+          "text": "Agents — Added synthetic catalog support for hf:zai-org/GLM-5.",
+          "tag": "v2026.2.13"
+        },
+        {
+          "kind": "New",
+          "text": "Discord — Added configurable presence status/activity/type/url (custom status defaults to activity text).",
+          "tag": "v2026.2.13"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Auto-install signal-cli via Homebrew on non-x64 Linux architectures.",
+          "tag": "v2026.2.13"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resolved configured openai-codex/gpt-5.3-codex-spark through forward-compat fallback during models list.",
+          "tag": "v2026.2.13"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Group chat messages now include the sender’s identity.",
+          "sha": "df7464ddf6fcc8847afc04c61e18a50ba5f63496"
+        },
+        {
+          "kind": "Fixed",
+          "text": "MP3 and M4A files now count as voice-compatible audio.",
+          "sha": "1b95220a99e07df5baedf02d128fd9087b0a9cb1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Download all files in multi-image messages.",
+          "sha": "c76288bdf13a50195504c4685c373e2c8766b61e"
+        }
+      ]
+    }
+  ]
+}

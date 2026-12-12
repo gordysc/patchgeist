@@ -1,0 +1,131 @@
+{
+  "date": "2026-01-24",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 137,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added model info as part of metadata.",
+          "sha": "4173adf5e2dc8449502a4cb2b73f0b904094ab19"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Removed terminal connection error overlay.",
+          "sha": "2f1be914cdd396ff777eeae920b45c9c820ab840"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Removed batman reference from experimental prompt.",
+          "sha": "eb7558ba8542344db7af489024abcc670ee14899"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds thread spawn source for collab tools.",
+          "sha": "515ac2cd19a22151388d16c2d6c73e604cdbd3a0"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 51,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Apps can now access copyToClipboard for extensions.",
+          "sha": "48fc57f321a48644cd9b2b1d2eee01e168e62af9"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 4,
+      "releases": [
+        "v0.220.5"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed authentication issues with Copilot.",
+          "tag": "v0.220.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Editor: Fix a crash that could happen when the editor visible line height is zero.",
+          "tag": "v0.220.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added SSH remote server for Windows.",
+          "sha": "9931c6f9444c87a0e48285a5c540f34fae2d2151"
+        },
+        {
+          "kind": "Improved",
+          "text": "Map diagonal resize cursor styles on Windows.",
+          "sha": "e9d94748e84aee680e456dc0cc3a65230f257fdb"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 228,
+      "releases": [
+        "v2026.1.23"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Sessions — Rejected array-backed session stores to prevent silent wipes.",
+          "tag": "v2026.1.23"
+        },
+        {
+          "kind": "Improved",
+          "text": "Moved Telegram TTS into core + enable model-driven TTS tags by default for expressive audio replies.",
+          "tag": "v2026.1.23"
+        },
+        {
+          "kind": "New",
+          "text": "Agents — Added Bedrock auto-discovery defaults + config overrides.",
+          "tag": "v2026.1.23"
+        },
+        {
+          "kind": "New",
+          "text": "Channels — Added Tlon/Urbit channel plugin (DMs, group mentions, thread replies).",
+          "tag": "v2026.1.23"
+        },
+        {
+          "kind": "Improved",
+          "text": "Allowed per-group tool allow/deny policies across built-in + plugin channels.",
+          "tag": "v2026.1.23"
+        },
+        {
+          "kind": "Improved",
+          "text": "Heartbeat — Per-channel visibility controls (OK/alerts/indicator).",
+          "tag": "v2026.1.23"
+        },
+        {
+          "kind": "New",
+          "text": "Added telegram-tts extension for voice responses.",
+          "sha": "5428c97685bdae1c2a388fd54ce352a2611b30a3"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for Google Workspace Add-on event format.",
+          "sha": "5991bed32e67f57c8dfcfb71d5371262ce27f1eb"
+        },
+        {
+          "kind": "New",
+          "text": "Added config.patch action for safe partial config updates.",
+          "sha": "60661441b1c231115d090607dd18fedb87d9f8ac"
+        }
+      ]
+    }
+  ]
+}

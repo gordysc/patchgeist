@@ -1,0 +1,200 @@
+{
+  "date": "2026-10-26",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 158,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Buttons and sidebar controls can show help text and keyboard shortcuts in tooltips.",
+          "sha": "8eb1a4e4adde6b767d97087bad9d852a1f83d3da"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rune’s icon set now includes microphone, keyboard, cursor, arrow, and sparkle symbols.",
+          "sha": "b92fd7bfc71c25f92f283216dfb751a6f152be50"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 203,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "An armed pull request confirm no longer outlives its button.",
+          "sha": "b424c6e429f189067897de45d7445d900feadc6a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Screen readers can wrap to the first and last message of a long thread.",
+          "sha": "6838e31b9c2942fa395fc05e27276776cd33dde5"
+        },
+        {
+          "kind": "New",
+          "text": "Thread rows drop the branch and lead with the title.",
+          "sha": "184d915d8774615a01ebae0350235a1039852e85"
+        },
+        {
+          "kind": "New",
+          "text": "\"failed to start\" screen helps users recover and report the crash.",
+          "sha": "433837752cf0561e8bcab297d959380ba9f5a894"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 77,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added LLM.loop to run tools until the model stops.",
+          "sha": "c87185bcb62dd141b0cc6cc0cd1c022c90ec0de5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Don't warm a session while its model request is running.",
+          "sha": "2bf756e3abe9d952f9a90331396ca4315b22b7ea"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Toggle MCP servers in the session's location from settings.",
+          "sha": "5b41e1f977db069603fe0c8f9c668a79e05b4013"
+        },
+        {
+          "kind": "New",
+          "text": "Added experimental Extraction API for Cloudflare Clairic.",
+          "sha": "b21b21babb94c393ca3e067ac6877275dc78023f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Made question highlight instant and hover-only.",
+          "sha": "e31647d68ecf1ecdbd67e2e7ba154d6f7f543f6d"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 107,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex adds GPT-6.1 Terra to model catalogs.",
+          "sha": "126a0ee92ed2c5e73cd8a8f7e37563e8527552d7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves tool output versions and history order in rollout traces.",
+          "sha": "e977cb394d12aacdb4b24a70ddee5b0069062759"
+        },
+        {
+          "kind": "Improved",
+          "text": "Extract plugin manager errors and box realtime handoff routing.",
+          "sha": "62f7f3418faffad238b74c5890ae075082deefb9"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds a plugin process host with bounded IPC and lifecycle management.",
+          "sha": "16effdfc8cf1a4635fb7daa72f0c6e24bcb980c5"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.311"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added --hold-idle-file and --max-hold-min to self-hosted-runner, to keep an idle session while your host reports processes it left running.",
+          "tag": "v2.1.311"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the @ file picker ignoring .ignore/.rgignore negation rules that re-include git-ignored files.",
+          "tag": "v2.1.311"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved /teleport and claude --teleport to warn when a compacted cloud session loads from its last compaction.",
+          "tag": "v2.1.311"
+        },
+        {
+          "kind": "New",
+          "text": "Added a tip for the Explanatory output style, shown when you ask Claude for explanations.",
+          "tag": "v2.1.311"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed standard-context sessions stopping with \"Usage credits required for 1M context\" when a request ran over 200K tokens.",
+          "tag": "v2.1.311"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Write and Edit stalling for up to 5 seconds after they ran, and reporting 0 lines changed, when changing thousands of lines in a file.",
+          "tag": "v2.1.311"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Harden handling of untrusted URLs, terminal text, and streamed data.",
+          "sha": "89c921d8b56b59e768b26e7f48b6832978119310"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rank tools first when the search query is their name.",
+          "sha": "ae823bc0bb1da5af6ad74f3d1b2fc89846b8502e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updated undici to 8.12.3 for security advisories.",
+          "sha": "66c2fa3d7ac5b14059767f4e6178a645e65cdf27"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed missing Git information for repository subfolders on Windows remotes.",
+          "sha": "bd9aa0ac058ab6a5b56eefb84a632a3700b01323"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 983,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Avoided resolving streamed chat sessions twice.",
+          "sha": "79eff52624c6d1787ce8a92cfdd133498a28ede9"
+        },
+        {
+          "kind": "New",
+          "text": "Judge V2 image state with hosted Jev.",
+          "sha": "09b55d361ad962544b2002ba895bed6e0054b3bd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Aligned menu shortcuts and share sidebar keycap badges.",
+          "sha": "c752ceeb68ed64b55a5bb35a6758854b5de9cd8e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reused document tokens across tool search views.",
+          "sha": "589d95cedb7f2d79b8be6ff0c96c50436ac1716f"
+        }
+      ]
+    }
+  ]
+}

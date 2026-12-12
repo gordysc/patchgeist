@@ -1,0 +1,122 @@
+{
+  "date": "2026-06-20",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 191,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added diff scope switching and provider update settings.",
+          "sha": "d2c0a6a48f50f319815a8cf5501f9e2e9b8ca617"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed PR creation from origin-based worktrees.",
+          "sha": "335e0b59ea8a1bbc381402d1fbea268e05095f74"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added unique user charts.",
+          "sha": "24c70ec9740da2a509d6291943afca1dc3cfdb2f"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex adds context window lineage IDs.",
+          "sha": "d1209bddfce79e8f6cafd7f9212a2df6915aec5d"
+        },
+        {
+          "kind": "New",
+          "text": "Codex allows resume and settings commands during tasks and MCP startup.",
+          "sha": "d66708232299bdbf373ec55b0d6b938c246cfa60"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.185"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The waiting indicator now appears after 20 seconds without an API response and shows when Claude will retry.",
+          "tag": "v2.1.185"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 11,
+      "releases": [
+        "v0.79.9"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed deep session branches taking quadratic time to build context or branch paths.",
+          "tag": "v0.79.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /model selector search to rank exact provider-prefixed matches before proxy-provider model ID matches.",
+          "tag": "v0.79.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed same-directory session switches to reuse imported extension modules while preserving fresh extension instances and lifecycle events.",
+          "tag": "v0.79.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed fuzzy edit matches to preserve untouched line blocks instead of rewriting the whole file through normalized content.",
+          "tag": "v0.79.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi makes session path traversal linear.",
+          "sha": "a1da88aed4a1584f4ad4e58bba2e3391760785a7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Apps can now access openRouter GLM-5.2 xhigh effort.",
+          "sha": "8597ebafd9f8930fc8e7251946999e21274694d4"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Limited how many tokens diagnostic messages can use.",
+          "sha": "45e84381e23e65cfff3dae39ad425a072bd017e8"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 399,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Failed chat diagnostics now redact sensitive details.",
+          "sha": "979925c19452296b387c83272a941df84c5f3c0c"
+        }
+      ]
+    }
+  ]
+}

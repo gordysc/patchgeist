@@ -1,0 +1,118 @@
+{
+  "date": "2026-05-26",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 41,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added acp-next session lifecycle.",
+          "sha": "15c5ec6d248c2d146ec7b6b9ce94b3aa66329ed3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Handled deleted session sync cache in V2 titlebar.",
+          "sha": "1a8fd0e1dca58a473d85500530dd45def3f512ab"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 41,
+      "releases": [
+        "rust-v0.134.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added search across local conversation history, including case-insensitive content matches with result previews.",
+          "tag": "rust-v0.134.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Allowed plugin skills to reuse shared plugin-level icon assets.",
+          "tag": "rust-v0.134.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added richer extension and hook context.",
+          "tag": "rust-v0.134.0"
+        },
+        {
+          "kind": "New",
+          "text": "Made --profile the primary profile selector across CLI, TUI permissions, and sandbox flows, with legacy profile configs rejected through migration guidance.",
+          "tag": "rust-v0.134.0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds named permission profile picker.",
+          "sha": "f6fd753039ae93651e37b1fbc0535b301e6027d4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex keeps raw output above composer in zellij.",
+          "sha": "833c19ed53a8db3c0d1ceb6b174958e847e7c68c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex restores legacy image detail values.",
+          "sha": "dc4e54d06152b3bb91a4e9989299b094d20ad827"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi now uses hyphenated Codex session header.",
+          "sha": "26f1e00f713ddea52a6d9981906b30326a0c0dba"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pi counts user image tokens in context estimates.",
+          "sha": "96f0edd02be13c607aaf98665577e82f975f2199"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 33,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Allowed agent tools to edit global skills.",
+          "sha": "7103c8c8e61e3ca278eacb424113008c944e40a9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Helix jump on selected lines.",
+          "sha": "158fcac15e00a132f332b733e7e76020e9afee9a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed g i and g a in Helix mode to match Helix semantics.",
+          "sha": "16ae765da82cef3049223f59d78e1e8147407d28"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 335,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added reaction approval helpers.",
+          "sha": "7d6b7f434c2eac9aefc4bb314320e4f6d4d10c02"
+        },
+        {
+          "kind": "New",
+          "text": "Added Windows stack-size respawn.",
+          "sha": "5e8f4981a52275f862917bc6c0e4074a0cc8d750"
+        }
+      ]
+    }
+  ]
+}

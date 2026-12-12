@@ -1,0 +1,199 @@
+{
+  "date": "2026-01-03",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added image preview support in session viewer.",
+          "sha": "5f93beed779d754b9e84240e21578ed3c82bee3c"
+        },
+        {
+          "kind": "New",
+          "text": "Added managed git worktrees.",
+          "sha": "052de3c556097a983c7c27e9a9a9cbc5d22b13c5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Made mcp status icon muted when no mcp servers are enabled.",
+          "sha": "12eea69f2e4430bb69f83a5d7851e64b2f84e78f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updated server URL normalization to retain path.",
+          "sha": "308e8060dc76b2e93374bddc7cf5aac3ef4e5c5f"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex avoids scroll stickiness at cell boundaries.",
+          "sha": "279283fe02bf0ce7f93a160db34dd8cf9c8f42c8"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 57,
+      "releases": [
+        "v0.32.3",
+        "v0.32.2",
+        "v0.32.1",
+        "v0.32.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "--list-models no longer shows Google Vertex AI models without explicit authentication configured.",
+          "tag": "v0.32.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Large images exceeding Anthropic's 5MB limit now retry with progressive quality/size reduction.",
+          "tag": "v0.32.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "JPEG/GIF/WebP images not displaying in terminals using Kitty graphics protocol (Kitty, Ghostty, WezTerm).",
+          "tag": "v0.32.3"
+        },
+        {
+          "kind": "New",
+          "text": "$ARGUMENTS syntax for custom slash commands as alternative to $@ for all arguments joined.",
+          "tag": "v0.32.2"
+        },
+        {
+          "kind": "New",
+          "text": "Shell commands without context contribution: use !!command to execute a bash command that is shown in the TUI and saved to session history but excluded from LLM context.",
+          "tag": "v0.32.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Edit tool diff not displaying in TUI due to race condition between async preview computation and tool execution.",
+          "tag": "v0.32.1"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The queue API was split into steering and follow up messages with separate methods, settings and RPC commands.",
+          "tag": "v0.32.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Extension message sending now takes delivery options, including whether a message interrupts or follows the current run.",
+          "tag": "v0.32.0"
+        },
+        {
+          "kind": "New",
+          "text": "Alt+Enter keybind to queue follow-up messages while agent is streaming.",
+          "tag": "v0.32.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "/model selector now opens instantly instead of waiting for OAuth token refresh.",
+          "tag": "v0.32.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Editor component now uses word wrapping instead of character-level wrapping for better readability.",
+          "tag": "v0.32.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pi now uses same header color for Available Tools as System Prompt.",
+          "sha": "f49d2aac12eae0d2a3ffc221e10a6823dc517df4"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds /quit and /exit slash commands to exit.",
+          "sha": "8f5466f42ab6d39e4a7b860b338c5752295e9d07"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now handles missing spacer between text and tool calls in HTML export correctly.",
+          "sha": "f090ec214aa4ebc5055e46a091ccf8c82cbcf0d8"
+        },
+        {
+          "kind": "New",
+          "text": "Configurable keybindings for all editor and app actions.",
+          "sha": "8f2682578b91c37ce987ea06512acbc7fc9a4d68"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed diff base text not being syntax-highlighted.",
+          "sha": "21eb233a387f5b622d47f6db6bee75aed35f07e3"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 210,
+      "releases": [
+        "v2.0.0-beta5"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Skill loading, installation and per-skill settings moved under the skills section.",
+          "tag": "v2.0.0-beta5"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Group session keys now include the messaging service, and older group DM keys are no longer recognized.",
+          "tag": "v2.0.0-beta5"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Discord and Telegram require explicit configuration to start with environment tokens.",
+          "tag": "v2.0.0-beta5"
+        },
+        {
+          "kind": "Breaking",
+          "text": "WhatsApp sender permissions and group mention settings moved to channel-specific configuration.",
+          "tag": "v2.0.0-beta5"
+        },
+        {
+          "kind": "New",
+          "text": "Expanded discord tool actions (reactions, stickers, polls, threads, search, moderation gates).",
+          "tag": "v2.0.0-beta5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Media — Preserved GIF animation when uploading to Discord/other providers (skip JPEG optimization for image/gif).",
+          "tag": "v2.0.0-beta5"
+        },
+        {
+          "kind": "New",
+          "text": "Added onboarding scroll gutter.",
+          "sha": "a35fb3a9b4a055d92e0d6afddc163d4b2676b492"
+        },
+        {
+          "kind": "New",
+          "text": "Added chat voice response guidance.",
+          "sha": "a72da30c9a225dbe13c0e98b69df93be81d9ee71"
+        },
+        {
+          "kind": "New",
+          "text": "Added per-session agent sandbox.",
+          "sha": "3b075dff8a4ada5cf720c0da57f2fdc470c6b06c"
+        },
+        {
+          "kind": "New",
+          "text": "Added forwarded message handling.",
+          "sha": "6464d93bbbfaed2c82f74995c3b1dc81fd9bfefd"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "date": "2026-01-05",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 68,
+      "releases": [
+        "v1.1.3",
+        "v1.1.2"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added system theme resolution and event handling to TUI.",
+          "tag": "v1.1.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed terminal long-running processes in app.",
+          "tag": "v1.1.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Passed image parts to custom commands.",
+          "tag": "v1.1.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Transform agent improvements and optimizations.",
+          "tag": "v1.1.3"
+        },
+        {
+          "kind": "New",
+          "text": "Added configuration options and authentication precedence for Bedrock.",
+          "tag": "v1.1.3"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for jp. prefix in Amazon Bedrock cross-region inference profiles.",
+          "tag": "v1.1.3"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed exit when viewing child session in TUI.",
+          "tag": "v1.1.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented main model thinking variant from applying to small model.",
+          "tag": "v1.1.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Handled skill scan failures for .claude files gracefully.",
+          "tag": "v1.1.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added session search functionality with debounced input and server-side filtering.",
+          "tag": "v1.1.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed permission rule matching to use permission field instead of pattern field.",
+          "tag": "v1.1.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added SVG preview support in session viewer.",
+          "tag": "v1.1.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed flicker and navigation when collapsing/expanding projects.",
+          "sha": "bbd1c071c4f3258cc2612f20a7ba306ac730060a"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Updated login instruction for headless environments.",
+          "sha": "c29afc0cf3d396d67f0926e2f32f9035ad894392"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses issuer URL in device auth prompt link.",
+          "sha": "7cf6f1c7230ab74b68add40d86e9aa105e94e972"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 75,
+      "releases": [
+        "v0.37.2",
+        "v0.37.1",
+        "v0.37.0",
+        "v0.36.0",
+        "v0.35.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Share viewer: deep links now scroll to the target message when opened via /share.",
+          "tag": "v0.37.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Bash tool now handles spawn errors gracefully instead of crashing the agent (missing cwd, invalid shell path).",
+          "tag": "v0.37.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Share viewer: copy-link buttons now generate correct URLs when session is viewed via /share (iframe context).",
+          "tag": "v0.37.1"
+        },
+        {
+          "kind": "New",
+          "text": "Shared viewer: copy-link button on messages to share URLs that navigate directly to a specific message.",
+          "tag": "v0.37.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Migration warnings now ignore fd.exe and rg.exe in tools/ on Windows.",
+          "tag": "v0.37.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Assume truecolor support for all terminals except dumb, empty, or linux (fixes colors over SSH).",
+          "tag": "v0.37.0"
+        },
+        {
+          "kind": "New",
+          "text": "Headless OAuth login: all providers now show paste input for manual URL/code entry, works over SSH without DISPLAY.",
+          "tag": "v0.37.0"
+        },
+        {
+          "kind": "New",
+          "text": "Experimental: OpenAI Codex OAuth provider support: access Codex models via ChatGPT Plus/Pro subscription using /login openai-codex.",
+          "tag": "v0.36.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Hooks and custom tools are now configured through extensions, while commands moved into prompts and their CLI flags were renamed.",
+          "tag": "v0.35.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Commands/ directories are automatically renamed to prompts/ on startup (both ~/.pi/agent/commands/ and .pi/commands/).",
+          "tag": "v0.35.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Ctx.ui.custom() - Full TUI component with keyboard handling.",
+          "tag": "v0.35.0"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now shows paste input immediately during OpenAI Codex login.",
+          "sha": "05b9d556560c3fa845811228bde7468a87faac62"
+        },
+        {
+          "kind": "Improved",
+          "text": "Expand configured extension directories from settings.json.",
+          "sha": "132ff1e7e4dcc96b1fea6e1ae544b221170b3fb0"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 42,
+      "releases": [
+        "v0.217.4"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed incorrect matches in completion labels.",
+          "tag": "v0.217.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed hangs when accepting agent file deletions.",
+          "sha": "32f71af03c7e193923e4c3e1489a9eaf0301e89b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed IME candidate window not appearing at cursor position.",
+          "sha": "4e0e7cfde76c4c441805ba759b9a5f89a6676328"
+        },
+        {
+          "kind": "New",
+          "text": "Added OpenAI Responses API support with chat completions capability flag.",
+          "sha": "84017bca89dd20ab68b4440ebb3c521f27fe1355"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled terminal activation for uv-managed environments.",
+          "sha": "8813abed0042bf61954c92c668b8a06449e52a26"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for Tailwind CSS Mode.",
+          "sha": "67fc92db055b5fb84ab9d207be152ccb068d301e"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 150,
+      "releases": [
+        "v2026.1.5-3",
+        "v2026.1.5-1",
+        "v2026.1.5"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Restored missing runtime files that caused installation errors with npx on Node 25.",
+          "tag": "v2026.1.5-3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "NPM package — Included dist/sessions so clawdbot agent resolves session helpers in npx installs.",
+          "tag": "v2026.1.5-1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node 25 — Avoided unsupported directory import by targeting qrcode-terminal/vendor/QRCode/index.js.",
+          "tag": "v2026.1.5-1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Android — Tapping the foreground service notification brings the app to the front.",
+          "tag": "v2026.1.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agent tools — New image tool routed to the image model (when configured).",
+          "tag": "v2026.1.5"
+        },
+        {
+          "kind": "New",
+          "text": "Models — Added image-specific model config (agent.imageModel + fallbacks) and scan support.",
+          "tag": "v2026.1.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Config — Defaulted model shorthands (opus, sonnet, gpt, gpt-mini, gemini, gemini-flash).",
+          "tag": "v2026.1.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "macOS — Treated location permission as always-only to avoid iOS-only enums.",
+          "tag": "v2026.1.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Control UI — Rendered Markdown in tool result cards.",
+          "tag": "v2026.1.5"
+        },
+        {
+          "kind": "New",
+          "text": "Added chat reading indicator.",
+          "sha": "234059811c392d931521de2d6b1469f0bca7bb95"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Removed settings sidebar toggle.",
+          "sha": "82c16a8bed75f748cbab38e384430c3065dca09a"
+        },
+        {
+          "kind": "New",
+          "text": "Added a skill for working with 1Password.",
+          "sha": "2ec9d75ac2d8ff7809c87323880382727048fb3e"
+        },
+        {
+          "kind": "New",
+          "text": "Added /model list alias.",
+          "sha": "cffbe79077c6c862375c0ad4d5b653bf99114150"
+        }
+      ]
+    }
+  ]
+}

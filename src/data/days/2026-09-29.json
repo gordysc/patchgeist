@@ -1,0 +1,338 @@
+{
+  "date": "2026-09-29",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 14,
+      "releases": [
+        "v0.0.44",
+        "v0.0.43"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pro Max accounts load, so Ultrafast shows up.",
+          "tag": "v0.0.44"
+        },
+        {
+          "kind": "New",
+          "text": "Added v2 preview store builds.",
+          "tag": "v0.0.43"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Avoided Intl.Segmenter in monogram validation (Hermes crash).",
+          "tag": "v0.0.43"
+        },
+        {
+          "kind": "Improved",
+          "text": "Isolated Material You conversion on Android.",
+          "tag": "v0.0.43"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Blocked incompatible server connections.",
+          "tag": "v0.0.43"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reuse Git index metadata during checkpoint capture.",
+          "tag": "v0.0.43"
+        },
+        {
+          "kind": "New",
+          "text": "Added send shortcut and follow-up controls.",
+          "tag": "v0.0.43"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Local-path remotes no longer crash legacy PR link projection.",
+          "sha": "38f3c62304bfe79ea6c9f75a17afb732b555f48d"
+        },
+        {
+          "kind": "New",
+          "text": "Saved Bitbucket credentials from Source Control settings.",
+          "sha": "5da55957d48dbd79c1a05b72bdf2479ae0956b1c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pull request badge sits on the sidebar row's baseline.",
+          "sha": "d2c9281b8112dc3b2991642c4bdb985e4b08b9bb"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 46,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Shows provider error bodies when no message is recognized.",
+          "sha": "14af33d53dc71bd41bbcb04b24bbbc3d3b651c8c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Share affinity in provider session headers.",
+          "sha": "1fc05ca5900e18a82a600dee5d2ee7f639c6f552"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Drop session ID and order instructions for prompt-cache reuse.",
+          "sha": "bda798b16759aaa6a6f9394e722b157f6f824553"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Aligned ChatGPT token sharing with updated partner guide.",
+          "sha": "0f830382531bff8ddf9b6946820402f40a6669c1"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 61,
+      "releases": [
+        "rust-v0.159.2",
+        "rust-v0.159.1",
+        "rust-v0.159.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Suppressed console windows flashing on Windows when Codex launches background processes and sandboxed commands.",
+          "tag": "rust-v0.159.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added GPT-6.1 Sol as the default model in the bundled catalog and Amazon Bedrock Mantle and Runtime catalogs.",
+          "tag": "rust-v0.159.1"
+        },
+        {
+          "kind": "New",
+          "text": "You can scroll the transcript while deciding whether to implement a plan.",
+          "tag": "rust-v0.159.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Local ChatGPT sign-in opens the browser reliably.",
+          "tag": "rust-v0.159.0"
+        },
+        {
+          "kind": "New",
+          "text": "App-server clients can paginate thread history from a specific item.",
+          "tag": "rust-v0.159.0"
+        },
+        {
+          "kind": "New",
+          "text": "New sessions get a compact welcome screen and consistent headers, with occasional tips during and after turns.",
+          "tag": "rust-v0.159.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles model provider lookup for terminal interface history correctly.",
+          "sha": "c248f6d48b97eb4a2aa56147a0b11b7d763278b9"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled multi-agent V2 and Ultra reasoning on Amazon Bedrock.",
+          "sha": "8ffd91e42aa001b7e897bea812b02f89264f9fa0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds an experimental flag for bundled tools in login shells.",
+          "sha": "17a9df60e420b58e3edc55efb1bb052e39492bbc"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves live tool-call metadata across request windows.",
+          "sha": "87d3e068478cb299cb25937e9793b5e5d5a7c668"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.285"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Claude Code refusing to start when the OS denies reading the managed settings file.",
+          "tag": "v2.1.285"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved plugin marketplace errors to name why a git address is refused instead of citing enterprise policy.",
+          "tag": "v2.1.285"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed files attached to a message sent over Remote Control being left out after a single failed download.",
+          "tag": "v2.1.285"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed SSH passphrase and new-host prompts from worktree and /teleport fetches taking over the terminal.",
+          "tag": "v2.1.285"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed cloud session creation and /remote-env reading only the newest 20 of an account's environments.",
+          "tag": "v2.1.285"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed cloud sessions that restarted after their conversation was compacted refusing the next update to an artifact the session had already read or published.",
+          "tag": "v2.1.285"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.2.13"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed the workspace trust dialog, the /help panel, and the sign-in and MCP authentication screens clipping text on narrow terminals of around 40 columns.",
+          "tag": "1.2.13"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved rendering efficiency, cutting CPU use and memory churn while the conversation view redraws.",
+          "tag": "1.2.13"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 40,
+      "releases": [
+        "v0.99.1",
+        "v0.99.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "GPT-6.1 Sol — Available on OpenAI, Azure OpenAI, and OpenAI Codex, and now the default OpenAI Codex model.",
+          "tag": "v0.99.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /login with OpenAI failing in the bundled release with a missing openai-chatgpt.js module error.",
+          "tag": "v0.99.1"
+        },
+        {
+          "kind": "New",
+          "text": "System theme — Pi's colors now come from your terminal's own palette by default.",
+          "tag": "v0.99.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the Fireworks default model pointing at the removed Kimi K2.6 model.",
+          "tag": "v0.99.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Renamed the inherited OpenAI Codex provider to \"OpenAI Codex (legacy)\".",
+          "tag": "v0.99.0"
+        },
+        {
+          "kind": "New",
+          "text": "Codemode and MCP — Connect MCP servers and let models run JavaScript that calls tools in parallel.",
+          "tag": "v0.99.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added codemode, tool search, and MCP support as built-in extensions.",
+          "tag": "v0.99.0"
+        },
+        {
+          "kind": "New",
+          "text": "Virtual models — Extensions can route each request to a different physical model.",
+          "tag": "v0.99.0"
+        },
+        {
+          "kind": "New",
+          "text": "First coding-agent tool turn (Package 16).",
+          "sha": "445770e032daddd4886cb4b9343eb903d4e65312"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now shows tool call arguments for MCP and fallback-rendered tools.",
+          "sha": "5257d0d5f3ab7d42550804f32c67a77b49f485d4"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Windows builds from non-ASCII checkout paths.",
+          "sha": "263fb111771c0932c8b0ab1cdf8b1a501ad3f19e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed issues with optional arguments when model calls a tool.",
+          "sha": "c32938c34c5674880ae3ec850c5d3faf54966c9a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed write to clipboard on Windows when string contains embedded nulls.",
+          "sha": "decbf641b18f1982b3475c037e7c5c554471574f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hid wrap guides in the agent message editor.",
+          "sha": "017f9b89aa26bfcb015b3f05c3f2dff64704338d"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 482,
+      "releases": [
+        "v2026.8.33"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Discord realtime ownership — Preserved speaker and playback ownership across voice lifecycle transitions.",
+          "tag": "v2026.8.33"
+        },
+        {
+          "kind": "New",
+          "text": "Current flagship models — Added Meta Muse Spark 1.3, Anthropic Fable 5.1, OpenAI GPT-6 Astra, and OpenAI/fal GPT Image 2.5 support to the extended-stable line.",
+          "tag": "v2026.8.33"
+        },
+        {
+          "kind": "Improved",
+          "text": "Complete GPT-5.6 family support — Preserved Sol, Terra, and Luna catalog, routing, migration, image, vision, and thinking behavior.",
+          "tag": "v2026.8.33"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Anthropic reasoning continuity — Preserved Fable 5.1 reasoning through model switches and runtime events.",
+          "tag": "v2026.8.33"
+        },
+        {
+          "kind": "Fixed",
+          "text": "OpenAI discovery — Required successful model discovery before offering GPT-6 Astra through OAuth.",
+          "tag": "v2026.8.33"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed large pasted text from composer preview.",
+          "sha": "da0b58125d33cf70ac6f6db283def27d2ccf0b9b"
+        },
+        {
+          "kind": "New",
+          "text": "Join Slack huddles as a signed-in Slack user.",
+          "sha": "c432db8665317d377d9e1763253dcbcacac62dd2"
+        }
+      ]
+    }
+  ]
+}

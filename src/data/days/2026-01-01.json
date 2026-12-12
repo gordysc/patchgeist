@@ -1,0 +1,114 @@
+{
+  "date": "2026-01-01",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 31,
+      "releases": [
+        "v1.0.223",
+        "v1.0.222"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "You can set the context window size in the app.",
+          "tag": "v1.0.223"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Subagents no longer trigger an “Agent not found” notification.",
+          "tag": "v1.0.223"
+        },
+        {
+          "kind": "New",
+          "text": "The desktop app now supports pseudoterminals on Windows.",
+          "tag": "v1.0.222"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Long timeouts are capped to prevent overflow warnings.",
+          "tag": "v1.0.222"
+        },
+        {
+          "kind": "New",
+          "text": "The desktop app now shows notifications when updates are available.",
+          "tag": "v1.0.222"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Commands now report an error when they name an invalid agent.",
+          "sha": "3b033245783899adefe2a42157e4e34cf8fb1234"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed permission handling for Bash commands such as rm and cd.",
+          "sha": "76186d19f3d45134ce5d2fac5959e1b02aadbb21"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Codex refreshes the model list when its cached version differs from the server’s.",
+          "sha": "66b7c673e96d61c4d767086c0ed438a4b163d357"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 42,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed extra spacing in tool output.",
+          "sha": "95868ea5e9874103a0cbf4f0b077861fdfc9b9eb"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pi shows a preview of edits before the tool runs.",
+          "sha": "1ed009e2cf49111881458453b7d24110dc124f02"
+        },
+        {
+          "kind": "New",
+          "text": "HTML exports now include images and are easier to read on mobile.",
+          "sha": "55fd8d9fed2f20ffa4f7a51f5e7e5f38b45f2de9"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Side-by-side diffs now use separate buffers for the left side.",
+          "sha": "554382a87e2f51496c2f907554e309d0e589b3d2"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 109,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added support for uploading files directly into messages.",
+          "sha": "6ea10dd153dc22d2a1498eef63c25d29f4465ce4"
+        },
+        {
+          "kind": "New",
+          "text": "Added space below the chat on macOS.",
+          "sha": "0a4c2f91f5b6aaf087fb5b70756d9a397a2533b3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Chat stays scrolled to the bottom when you switch sessions.",
+          "sha": "9180cbe821b8016cfcfc909820b78407ae02686b"
+        }
+      ]
+    }
+  ]
+}

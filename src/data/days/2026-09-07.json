@@ -1,0 +1,189 @@
+{
+  "date": "2026-09-07",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 75,
+      "releases": [
+        "v0.0.39"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Opened projects in the running desktop app.",
+          "tag": "v0.0.39"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved theme when toggling advanced colors.",
+          "tag": "v0.0.39"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bound persisted session lookups.",
+          "tag": "v0.0.39"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept latest command live between messages.",
+          "tag": "v0.0.39"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preview host files and stream videos across clients.",
+          "tag": "v0.0.39"
+        },
+        {
+          "kind": "New",
+          "text": "Opened markdown, HTML, and PDF files outside the workspace.",
+          "tag": "v0.0.39"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Made settings project scopes searchable and scrollable.",
+          "sha": "c8ec7df12415140c6413372f53e3be4fe2e959f8"
+        },
+        {
+          "kind": "New",
+          "text": "Opened the thread screen as soon as a new task is submitted.",
+          "sha": "5b68b2c8e1e971e4ee6956157a1698646ef52a55"
+        },
+        {
+          "kind": "Improved",
+          "text": "Kept the sidebar responsive during bulk thread updates.",
+          "sha": "252df7742047af8a1b859dc652b2f40b639d16b3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept sidebar drag dividers clear and gestures smooth.",
+          "sha": "4e969f3731aaa590889d74274b3b6dced6d86291"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Onboarding wizard now supports light mode.",
+          "sha": "ec36176e4f25fac7e3c380f6a4b646116e4ccf3d"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 66,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added session list and delete commands.",
+          "sha": "596dca4deec5002746d31b428d09ce35e54ff4f9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Removed bottom safe area while keyboard is open.",
+          "sha": "733f138dae2f50293dfbadb9c1b5ebe3daa91959"
+        },
+        {
+          "kind": "New",
+          "text": "Added a public-API browser plugin.",
+          "sha": "3ebc4b01b99a5fa52c16b023383315d77fcc2ef4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Brand macOS dev app as OpenCode Dev.",
+          "sha": "17f362e0fe78c962ad0c112b8c769417f1f1aec1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Respected the default CLI user agent.",
+          "sha": "a3bbcd5c730d8fb91b8b64a013e1408b4c21744f"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 63,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex adds live WebRTC voice conversations to the terminal interface.",
+          "sha": "b01c3986fd2e79b8a477a08d81430f52f22bc0dc"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex lets the app server resolve implicit model settings for CLI forks.",
+          "sha": "0e9589ffae082437e6793e8c24900e876dfdf86a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Exclude base instructions from the bundled model catalog.",
+          "sha": "8e694e955ae02ca737230a5468c55d5847074072"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex moves guardian image selection into shared context sections.",
+          "sha": "b4373e53ab79df7baadc6805dea54a060b820307"
+        },
+        {
+          "kind": "Improved",
+          "text": "Wire app-server user verification RPCs to the native provider.",
+          "sha": "ca6fb194b695dda38d8ccfcb5871b4dbd334b960"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Embed all session status spinners in the editor border.",
+          "sha": "c1d4c801114545f47c440921d8b3e04aeb1e565d"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed modifier key hints on macOS.",
+          "sha": "5bdfa7c8ab7c165c315edc119b68c51883abcef1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Honor preview setting for keyboard opens.",
+          "sha": "1d25e83fe8f448cf5007a6877a63c6d146071ec4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Uses fewer file descriptors on macOS to detect worktree root path changes.",
+          "sha": "63d15474c721581d942851ae42254309aaabd8f5"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 749,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Deleted beamed sessions from the sidebar row menu.",
+          "sha": "893e59465a59841b2de6ce150ac32b8aff28571a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved authored settings through updates and setup.",
+          "sha": "07636e80c7161c7c486d4dc0c83e641328978218"
+        },
+        {
+          "kind": "New",
+          "text": "Opened links as native Mac tabs in the Browser panel.",
+          "sha": "fea46682a940cae0077d5e7af01058935defa739"
+        },
+        {
+          "kind": "New",
+          "text": "Manage provider accounts from Models settings.",
+          "sha": "a81368f6b1c24f80111b8dd59b6f711e829660b3"
+        }
+      ]
+    }
+  ]
+}

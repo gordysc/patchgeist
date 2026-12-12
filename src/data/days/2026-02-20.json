@@ -1,0 +1,192 @@
+{
+  "date": "2026-02-20",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Removed duplicate inline wheel handler, use existing onTurnStripWheel useCallback in useEffect.",
+          "sha": "f039878edd64cac3cd7b3e5d95d41e228544b3aa"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 46,
+      "releases": [
+        "v1.2.10",
+        "v1.2.9"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Don't spawn sidecar if default is localhost server.",
+          "tag": "v1.2.10"
+        },
+        {
+          "kind": "Improved",
+          "text": "Build SDK to dist/ instead of dist/src.",
+          "tag": "v1.2.10"
+        },
+        {
+          "kind": "New",
+          "text": "Added missing id, sessionID, and messageID to MCP tool attachments.",
+          "tag": "v1.2.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed unnecessary deep clones from session loop and LLM stream.",
+          "tag": "v1.2.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Restored settings header mask.",
+          "tag": "v1.2.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stay pinned with auto-scroll on todos/questions/perms.",
+          "sha": "0ce61c817b74e31e08bd140611e2f7ae6ba1684c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved url slashes for root workspace.",
+          "sha": "1de12604cf74aaeacbff54d7feb18c7d41bea2b1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Adds support for variant in github action and opencode github run.",
+          "sha": "2410593023d2c61f05123c9b0faf189a28dfbeee"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 35,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Codex now shows model/reasoning hint when switching modes.",
+          "sha": "021e39b3031de7661245eff61ed9bbe11ffca531"
+        },
+        {
+          "kind": "New",
+          "text": "Better agent picker in terminal interface.",
+          "sha": "5a30cd3f92f28ba9a32b38c6d277b377493a253b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Require approval for destructive MCP tool calls.",
+          "sha": "d3cf8bd0fa6880b9a14ad8f9afb5a176adbc7291"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.50"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added support for startupTimeout configuration for LSP servers.",
+          "tag": "v2.1.50"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed memory leak in agent teams where completed teammate tasks were never garbage collected from session state.",
+          "tag": "v2.1.50"
+        },
+        {
+          "kind": "Improved",
+          "text": "Linux: Fixed native modules not loading on systems with glibc older than 2.30.",
+          "tag": "v2.1.50"
+        },
+        {
+          "kind": "New",
+          "text": "Added claude agents CLI command to list all configured agents.",
+          "tag": "v2.1.50"
+        },
+        {
+          "kind": "New",
+          "text": "Added WorktreeCreate and WorktreeRemove hook events, enabling custom VCS setup and teardown when agent worktree isolation creates or removes worktrees.",
+          "tag": "v2.1.50"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for isolation: worktree in agent definitions.",
+          "tag": "v2.1.50"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 51,
+      "releases": [
+        "v0.224.10",
+        "v0.224.9",
+        "v0.224.8"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed a crash when using the split diff view.",
+          "tag": "v0.224.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a crash in split diff view when a folded buffer was removed and re-added.",
+          "tag": "v0.224.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed an issue with relative line numbers where some rows would be missing their relative line number with deleted hunks showing.",
+          "tag": "v0.224.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic in load/copy thread to/from clipboard.",
+          "sha": "7e4eb4f72bdc3f3ea9a128ac0c699600df410834"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented panic when updating excerpts in split diff.",
+          "sha": "40c159c8f829d352c831e393522f811c98512c75"
+        },
+        {
+          "kind": "Improved",
+          "text": "Allowed the agent to reprompt an existing subagent.",
+          "sha": "9304e02b9a2e72169d9082f56fce2c632a02a8eb"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 86,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added mise configuration files and correct.agents entries.",
+          "sha": "72e937a591e2cbd710836a31a5e4cf8c3651eaba"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed voice command typing.",
+          "sha": "ab27d7b05abb28fb8d13f4d98d96bc12759f3778"
+        },
+        {
+          "kind": "Improved",
+          "text": "Restored announce chain + fix nested retry/drop regressions.",
+          "sha": "fe57bea088c7ad8c9dcef1721d9490daedc5cf00"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Returned false for zero-width active-hours window.",
+          "sha": "ae4907ce6e3d7163d5611107d6dbbef17d9923f3"
+        }
+      ]
+    }
+  ]
+}

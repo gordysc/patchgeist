@@ -1,0 +1,141 @@
+{
+  "date": "2026-03-30",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed duplicate highlight in composer slash command menu.",
+          "sha": "63584449002d93aab65599ec34d2352663d5caf7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed model settings getting stuck.",
+          "sha": "792ad4b5c1ed226be33d1623de8cbaf828f9053d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Scroll active item into view in composer menu.",
+          "sha": "4a4795e5f0f0083e16de64b86b499d8cca718b52"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved scroll when collapsing large changed-files trees.",
+          "sha": "d41781987cea30ad3ff7d344292ecdfbf9325900"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 28,
+      "releases": [
+        "v1.3.9",
+        "v1.3.8",
+        "v1.3.7"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed plugin entrypoint resolution for paths without leading dot.",
+          "tag": "v1.3.9"
+        },
+        {
+          "kind": "Improved",
+          "text": "The notes for v1.3.8 list no user-facing changes.",
+          "tag": "v1.3.8"
+        },
+        {
+          "kind": "New",
+          "text": "Added first-class PowerShell support on Windows.",
+          "tag": "v1.3.7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Plugin installs now preserve JSONC comments in configuration files.",
+          "tag": "v1.3.7"
+        },
+        {
+          "kind": "New",
+          "text": "Added theme colors for dialog textarea placeholders.",
+          "tag": "v1.3.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Agent value passed to chat.params and chat.headers hooks was not a string.",
+          "sha": "9f3c2bd861691e2415c027f87e23302b57026a6e"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a mailbox for the wait operation.",
+          "sha": "213756c9ab22b567d426fe1be9757705fb5862c9"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pi adds label timestamps to the session tree.",
+          "sha": "84d2b51a2e96759cb4a5694f69650705e98d4ea6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now handles bedrock throttling misidentification correctly.",
+          "sha": "a3bf1eb3992587d44ae572b465bfe652f2bfa83d"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 42,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed LSP extension commands failing at end of file.",
+          "sha": "2b4c217625f761a42f74bc3b578240bd79666fb5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed crash when LSP returns multiple nested definition ranges.",
+          "sha": "501e72dbe7961cfa598a8f43232427bbe9e5806b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed expanded message editor jitters while typing.",
+          "sha": "7f7520b98ed1a0ce03dab1d5ddcb87163f1bcdb8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panic in restore diff hunks when base text changes async.",
+          "sha": "22b71a8205dc782f3d67284941f3e469d6024c53"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 265,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added group chat history context for agent triggers.",
+          "sha": "943163a419df5562019ebbc1bfde38345a878ab9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Opened config files without shell interpolation.",
+          "sha": "5cc0bc936c4d6e2d9cf54ac81895a320e0cd0fbb"
+        }
+      ]
+    }
+  ]
+}

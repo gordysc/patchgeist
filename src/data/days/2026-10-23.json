@@ -1,0 +1,284 @@
+{
+  "date": "2026-10-23",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 228,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Apps can create masked secure text fields with a native keyboard guard.",
+          "sha": "de7732fff903e1aaa3aa5a21b4d74cf7767136aa"
+        },
+        {
+          "kind": "Fixed",
+          "text": "MacOS now uses its system font for keyboard symbols when the selected font lacks them.",
+          "sha": "0ebfa47bc64a2906582eede3e98681676a8dcf07"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Other platforms also fall back to their system font for missing keyboard symbols.",
+          "sha": "55406e55b9e112ab3a89f9f1328dcfdf9df72da0"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 59,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Forgejo skipped jobs no longer keep a pull request watch pending.",
+          "sha": "71a283aed253f23be1860a31d4ea48f1c06e0b1c"
+        },
+        {
+          "kind": "New",
+          "text": "Label and author filters search the host.",
+          "sha": "22dc1dabc6d3b1616d0fa5017268c086a77887bc"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reused a collator when sorting changed-file trees.",
+          "sha": "9828cad49f3e1ef4f9e037b3baaca19f4e4928fc"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Center Android composer text and pad wrapped drafts.",
+          "sha": "05cd55d2d039e16fc87ffd25f005c74794699fd4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A filtered list fills its page instead of waiting for a scroll.",
+          "sha": "30465453489c170eb5532ab8a992477d2ecd1dc7"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 104,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Cloudflare Workers AI image generation via the Run API.",
+          "sha": "43868389223f3553c6786c2f1cfa70a657f8a8bf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Give every session header hover state the same height.",
+          "sha": "1cbe48fe5d83a4cfbc2388259ce0d744c89160ed"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Uses a drawn slash in the model chip and widen the composer text inset.",
+          "sha": "2f44ad48d3e7ffd3435660376220b7463d1a1179"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Ignore a compaction buffer that leaves the model no room.",
+          "sha": "33726e8fc190a8c634a186c3f9eed530e806e1e3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Count running subagents from their session status.",
+          "sha": "3dca04a9561c017df3977e0c75c29e3e7f322c2a"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 48,
+      "releases": [
+        "rust-v0.164.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Saved reusable prompts and slash commands in ten numbered /presets slots, with a keyboard menu for quick access.",
+          "tag": "rust-v0.164.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Failed compaction no longer leaves partial summaries in conversation history, and background compaction failures fall back without panicking.",
+          "tag": "rust-v0.164.0"
+        },
+        {
+          "kind": "New",
+          "text": "Mask credentials during supported remote Bash commands and Zsh snapshot sessions.",
+          "tag": "rust-v0.164.0"
+        },
+        {
+          "kind": "New",
+          "text": "Set model, reasoning effort, speed, and permission profiles directly with inline /model and /permissions arguments.",
+          "tag": "rust-v0.164.0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex allows configuring GCP project and location in provider settings.",
+          "sha": "970111f6cb62cc02fe36a82ea7d71b37a2889c97"
+        },
+        {
+          "kind": "Improved",
+          "text": "Record skill and plugin catalog sizes on publication.",
+          "sha": "ea819e1f4d0759777106e5a6fb9984752b20f972"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds turn, tool, and skill attribution to traces.",
+          "sha": "b82d542aefbbcc1f46e508cdeaa4b454877d180f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Respected server approval policy defaults during terminal interface startup.",
+          "sha": "398500106707f0a3217c7cf83edc2bf226cc342f"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.310"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added the Monitor tool and plugin monitors on Bedrock, Vertex, and Foundry, and when telemetry or nonessential traffic is disabled.",
+          "tag": "v2.1.310"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed file read permission prompts not showing where a symbolic link leads.",
+          "tag": "v2.1.310"
+        },
+        {
+          "kind": "Improved",
+          "text": "Windows: Fixed PreToolUse and PermissionRequest hooks letting a tool call through when Git Bash is missing and the hook's command is only quoted strings.",
+          "tag": "v2.1.310"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed requests failing behind some gateways and compatible servers that reject the effort-2025-11-24 beta value or mid-conversation system messages.",
+          "tag": "v2.1.310"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a question's auto-continue timeout firing the moment the external editor closed after a long edit.",
+          "tag": "v2.1.310"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed compaction after a \"Prompt is too long\" error keeping too much of a conversation with dense text.",
+          "tag": "v2.1.310"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.4.6"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed terminal commands occasionally failing to start with argument list too long when the model returned a very large reasoning signature with the tool call.",
+          "tag": "1.4.6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved /diff to highlight the exact words that changed within each modified line, in every color scheme.",
+          "tag": "1.4.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the Esc disabled during file edits warning naming the wrong reject key when the prompt shows an extra choice.",
+          "tag": "1.4.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed sign-in not persisting across restarts on macOS and Windows for enterprise accounts, because the saved credential exceeded the system keychain's size limit.",
+          "tag": "1.4.6"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 30,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pi now shows model names in model selectors when they add information.",
+          "sha": "606af8662ec4c3f5b9047c0593b4138f3db5c30d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Bound image line search by tallest registered image.",
+          "sha": "1c8cb1781785f3baf66f3ba1edf8eb239fe35ba2"
+        },
+        {
+          "kind": "New",
+          "text": "Carry responseModel on pi-messages terminal events.",
+          "sha": "14c8118412bffc8f8df7a088fde51d2ffa74fd8f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Write forked session through one fd.",
+          "sha": "8ddc44ec8bccf74afb89bb92e8ceb41bcc19305b"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 14,
+      "releases": [
+        "v1.25.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Updated dependencies to address security vulnerabilities.",
+          "tag": "v1.25.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed reading the entire threads database after every thread save.",
+          "sha": "fda552edce4ab52373ebaaff168bd7417bd8010b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed scrollbar settings not applying to open scrollbars.",
+          "sha": "18512de483e4ed89633071c044ede7680098dfea"
+        },
+        {
+          "kind": "New",
+          "text": "Added a way to write credentials only if none exist.",
+          "sha": "79fe6a645f68f8c9230578f154bf99852d9f716f"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 631,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Resolved memory-search plugins once per plugin set, not per agent.",
+          "sha": "e62a91d42f4ba089e1eeb048c2b1c269ad03af44"
+        },
+        {
+          "kind": "New",
+          "text": "Let plugin tools show native views in chat.",
+          "sha": "1c2c8f033c6b34d766fd8ab377bc27417535cacd"
+        },
+        {
+          "kind": "Improved",
+          "text": "Defer menu navigation until first open.",
+          "sha": "69740ceee5847e56fd6e8b2a73629821549bb27d"
+        },
+        {
+          "kind": "New",
+          "text": "Added restart guidance to replayed settle wakes.",
+          "sha": "335c0ccf04e607452e41d1f947dbad3d2f4c4149"
+        }
+      ]
+    }
+  ]
+}

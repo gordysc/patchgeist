@@ -1,0 +1,381 @@
+{
+  "date": "2026-10-27",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 129,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Editors drawn by an app can now receive text from the system input method.",
+          "sha": "f5afb10e245210667a69a9eaa6a712e4397f9aba"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can set a window title.",
+          "sha": "a21211de300a4936bda05c002bc69e18f2857984"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can open a folder picker.",
+          "sha": "1108b34f620490f598a0412512dc8c5ae859957f"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 159,
+      "releases": [
+        "v0.1.3"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Thread header minimizes on the Duo while reading back through history.",
+          "tag": "v0.1.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "No more em dashes in product copy.",
+          "tag": "v0.1.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skipped unused Git output line parsing.",
+          "tag": "v0.1.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept subagent transcript updates off shell stream.",
+          "tag": "v0.1.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pinned all patched package versions.",
+          "tag": "v0.1.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Authored lists, merge progress, and author reviews match git.cafe.",
+          "tag": "v0.1.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Android diff ellipsis no longer measures text quadratically.",
+          "sha": "0b7caf2a199dc3915e7432807672657be61afd69"
+        },
+        {
+          "kind": "New",
+          "text": "Split wide Android Settings into two panes.",
+          "sha": "6f0f1a9851318ad7cf573ebb06bd368022c7a039"
+        },
+        {
+          "kind": "New",
+          "text": "Model labels show the name you'd say out loud.",
+          "sha": "56695ae3ec2aad931030af1e7e43852f741b9eef"
+        },
+        {
+          "kind": "New",
+          "text": "ACP session notices show as notices, not reply text.",
+          "sha": "323d9611ff49521357fdc205f667614602ec46b6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Dragging a microphone or environment route now saves its new place.",
+          "sha": "fe0e8d4ee12e4759ef1cc49155885afc1f5fce3c"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 91,
+      "releases": [
+        "v2.2.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added experimental image and decision generation APIs to plugins and sdk.",
+          "tag": "v2.2.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resolved model details once per prompt step.",
+          "tag": "v2.2.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Create, install and share Desktop plugins (experimental).",
+          "tag": "v2.2.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added image and decision entrypoints for catalog providers.",
+          "tag": "v2.2.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added configurable prompt cache TTLs per provider/model.",
+          "tag": "v2.2.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps prompt cache settings out of model variants.",
+          "sha": "24bf4d488acabad808b5374fc7fa26893f4c5e42"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Removed agent finish checkmark.",
+          "sha": "320445aa090d2223f35e6f5e971c08821ce8006d"
+        },
+        {
+          "kind": "New",
+          "text": "Added session location menu actions.",
+          "sha": "4ba064f653063365eca21895f1de7af5e880f660"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Drop model details tooltip from the composer model chip.",
+          "sha": "2cc6d4f0518569ad17751c5f6714199a3fbf01bf"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 81,
+      "releases": [
+        "rust-v0.165.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added GPT-6.1 Terra to the model catalogs.",
+          "tag": "rust-v0.165.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented queued agent messages from restarting work after an interrupt or a switch to Plan mode.",
+          "tag": "rust-v0.165.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added a repository filter to the session picker and directory grouping to the agent command center.",
+          "tag": "rust-v0.165.0"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled reasoning effort changes during a conversation by default for supported models.",
+          "tag": "rust-v0.165.0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports catalog headings for saved command-prefix notices.",
+          "sha": "e8e6a922c0008bc08bacc69dd2ce9b6c3c12944c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex keeps submitted prompts shaded when terminal colors are unavailable.",
+          "sha": "33d306d457a4632b22bebf214e0c25d91f90f6e8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex resolves guardian command path conventions inside ReviewAction.",
+          "sha": "a43fffca74f99ed88d842b236a20fc9b5d42ec85"
+        },
+        {
+          "kind": "Improved",
+          "text": "Replaced unavailable image references in model requests.",
+          "sha": "cb66dbecf21a057177d1c117dc21badcb2d7150d"
+        },
+        {
+          "kind": "New",
+          "text": "Codex allows model catalogs to customize approval instruction headings.",
+          "sha": "133c11db436b89fe93ddfed56e00a46319abc864"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.312"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added click to send: in fullscreen, clicking the \"to send now\" hint under a queued message sends it right away, as its key does.",
+          "tag": "v2.1.312"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed managed settings and organization policy not being fetched for the rest of the session after signing in from the VS Code extension.",
+          "tag": "v2.1.312"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed usage limit messages to call the 5-hour window the \"5-hour limit\" instead of the \"session limit\".",
+          "tag": "v2.1.312"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed per-directory and paths: skills not being found after a Bash cd deeper into a git repository.",
+          "tag": "v2.1.312"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed agent view reopening in shell mode after exiting with Ctrl+D from an empty ! input.",
+          "tag": "v2.1.312"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a rare case where the first reply after resuming a session in the terminal could be missing the next time the session was resumed.",
+          "tag": "v2.1.312"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.4.8"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed subagents failing to run when their custom agent's name contains a colon.",
+          "tag": "1.4.8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved Auto mode's review of commands that would leave the terminal sandbox: it now has more time to decide and stops any single slow check after 10 seconds.",
+          "tag": "1.4.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The agent now receives failed or interrupted tool calls as errors so it can recover on the next step.",
+          "tag": "1.4.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed conversations forked from one with an active /goal.",
+          "tag": "1.4.8"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi keeps open extension dialog visible when the editor component is replaced.",
+          "sha": "7853186d14c33ed4a983d694622ba2ac4cd62202"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed project name shown for repo.git bare clones on Windows remotes.",
+          "sha": "f2a60bb8b6c162593f38c02601e41083270d0433"
+        },
+        {
+          "kind": "New",
+          "text": "Added error treatment when trying to push from an outdated branch.",
+          "sha": "3c2f782514632c9f95d6d88911367d2336e116f1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed text system reference cycle through pooled line wrappers.",
+          "sha": "e4a3732b94eb0881e1d954201ed41ffd2abf18f6"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 915,
+      "releases": [
+        "v2026.10.8",
+        "v2026.9.35"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fresh OpenAI setup — First-run model metadata no longer restricts the model picker to one model.",
+          "tag": "v2026.10.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Startup and database resilience — Startup work no longer inherits a closed SQLite reader scope, so models, chat metadata and channel replies stay available.",
+          "tag": "v2026.10.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Channel accounts — Default Slack, Google Chat, X, Nextcloud Talk and Zalo accounts keep starting and keep their secrets after a named account is added.",
+          "tag": "v2026.10.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Remote access and history — Tailscale Serve and Funnel recover after tailscaled restarts, and cron history stays readable after provider changes.",
+          "tag": "v2026.10.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Doctor repairs — Retained transcripts verify after heading repairs, and repair keeps the Codex host compaction model.",
+          "tag": "v2026.10.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Doctor recovery messages — When Doctor cannot restore a Gateway it stopped, it prints the failure and how to start the Gateway.",
+          "tag": "v2026.10.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex native subagents settle correctly — Parents are no longer blocked after native children finish, are interrupted, or complete a follow-up.",
+          "tag": "v2026.9.35"
+        },
+        {
+          "kind": "Improved",
+          "text": "SQLite 3.54 data safety — Doctor and update snapshots now repair stale full-text indexes left by the SQLite tokenizer change instead of quarantining agent databases.",
+          "tag": "v2026.9.35"
+        },
+        {
+          "kind": "Improved",
+          "text": "Kimi K3.1 Pro — Moonshot/kimi-k3.1-pro, kimi/k3.1-pro, and their Highspeed variants get the K3 thinking, effort, and video controls.",
+          "tag": "v2026.9.35"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Gateway responsiveness — Bound regex and tag scans for Microsoft Teams HTML, tool-call-shaped replies, and long streamed markup.",
+          "tag": "v2026.9.35"
+        },
+        {
+          "kind": "New",
+          "text": "Reloading Knowledge no longer waits for running agent turns.",
+          "sha": "ba520be021c6781a96bb93a38f2b0f05f4996db6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept two-line sidebar titles readable with touch controls.",
+          "sha": "0cf3cad67340ff5a4b36e8914533671fee650cb9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skipped empty search fields and parentless navigation work.",
+          "sha": "ea33d63d20e148481b19920bcd77d365d7c8114f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reduced allocation in tool-heavy chat history.",
+          "sha": "72c0af87cf8f724e3cd1ef988e0ff2ffdb2a774f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Defer voice selection to call startup.",
+          "sha": "f7a6623bb0a8255e0f7d9f031450245eb86a0065"
+        }
+      ]
+    }
+  ]
+}

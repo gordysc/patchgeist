@@ -1,0 +1,210 @@
+{
+  "date": "2026-09-25",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 43,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Avoided rereading unchanged files in review previews.",
+          "sha": "4293433eccbe6c6661acd020e584ae5d2234bf1e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Scale Android controls with appearance text size.",
+          "sha": "7a12aff471ffe2b22b9fee495b04b32c43f45a37"
+        },
+        {
+          "kind": "Fixed",
+          "text": "New worktree threads no longer say \"checkout\" during setup.",
+          "sha": "13d6b30515e9d44bb4cc2d223b8b3179c2ba4c79"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 48,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fit model limits and recover compaction overflow.",
+          "sha": "61c2349cef77e42832362485db51dbb8ecf144c1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Don't crash when fs.watch throws (e.g. ENOSPC).",
+          "sha": "e8b3e19e85e11a31c2168db8756d4bc72bff0989"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 59,
+      "releases": [
+        "rust-v0.157.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added GPT-6 Sol and Luna, including Amazon Bedrock support and migration prompts for older models.",
+          "tag": "rust-v0.157.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved active voice conversations when switching threads.",
+          "tag": "rust-v0.157.0"
+        },
+        {
+          "kind": "New",
+          "text": "Added an f shortcut to fork conversations open in another app, preserving drafts and queued prompts.",
+          "tag": "rust-v0.157.0"
+        },
+        {
+          "kind": "New",
+          "text": "Made /import available in remote sessions and local background-server sessions.",
+          "tag": "rust-v0.157.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented stale voice answers from reappearing during speech recovery.",
+          "sha": "1f17a0a04b5c53ef2ea89b7d874764139321b26a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex keeps codex visible during external editor handoff.",
+          "sha": "d5355e95ef24de93ef4b3c070c7fc221a71a4e93"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds opt-in code-mode yielding on new user input.",
+          "sha": "1bf73324cadc72a53ed467edc7d3fd2b145a6166"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves model and access program pairs during compaction.",
+          "sha": "5f3180c79374bd9440db733e23ead8bc9f62d64b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bound agent message board SSE frames before parsing.",
+          "sha": "782826663df3e898d0c594a13f6f75cc2a498644"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.283"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added click-to-expand for truncated messages from your other sessions in fullscreen mode.",
+          "tag": "v2.1.283"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed stdio MCP servers being left running when the session ended while they were still starting.",
+          "tag": "v2.1.283"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved lists beside a search box.",
+          "tag": "v2.1.283"
+        },
+        {
+          "kind": "New",
+          "text": "Added deniedModels managed setting to block specific models, even when availableModels allows them.",
+          "tag": "v2.1.283"
+        },
+        {
+          "kind": "New",
+          "text": "Added x-claude-code-prompt-id to the gateway hint headers so LLM gateways can group the requests that serve one user prompt.",
+          "tag": "v2.1.283"
+        },
+        {
+          "kind": "New",
+          "text": "Added availableModelsMatch managed setting: with \"exact\", an availableModels entry allows only the model version it names, so new releases stay blocked until listed.",
+          "tag": "v2.1.283"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.2.11"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Mermaid diagrams and LaTeX rendering as rows of garbled placeholder characters in WezTerm and the VS Code integrated terminal.",
+          "tag": "1.2.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved reasoning effort level for models with different support, selectable with --effort or from the effort gauge in /effort and /model.",
+          "tag": "1.2.11"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Saved new session file at the first user message.",
+          "sha": "ff72faba28d10c86611863d0aaa5d3122f2d8cb0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hid line range for full-file read calls with null offset/limit.",
+          "sha": "49681e1b71c9c32cdfbf45c21f8e3cb3a8c8629d"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed terminal overflow in agent terminal output.",
+          "sha": "f8adffe9d145dc1d5ea693723a8e74959cc64684"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed project panel requiring two Left presses to collapse opened files’ parent.",
+          "sha": "a84858acb95381c8c40b730879ad0f9a0c70b294"
+        },
+        {
+          "kind": "New",
+          "text": "Added context menu to folders in tree view.",
+          "sha": "adc8d7918e4cfa59248e85239aee65a50440b27f"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 483,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added bounded PDF previews to chat attachments.",
+          "sha": "f5e400c8f33fa84c26c27523fcbfd2bf4e894f7d"
+        },
+        {
+          "kind": "New",
+          "text": "Showed declared plugin capabilities and setup guides.",
+          "sha": "5fdb5d942bbc8ae6325faca93f2cd72f50b874a6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Streamline the chat composer and attachment menu.",
+          "sha": "84e57221b7bd1dde476d89ffd885684fb23c384e"
+        }
+      ]
+    }
+  ]
+}

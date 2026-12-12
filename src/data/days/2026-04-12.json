@@ -1,0 +1,98 @@
+{
+  "date": "2026-04-12",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Claude and Codex now report token usage consistently.",
+          "sha": "7a008461fc48defe1481822021d9c8c757c24b2a"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Ensured images read by agent dont count against quota.",
+          "sha": "8b9b9ad31ee715301613f7254424590f0cc8805b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Respected gitignore for previously tracked files.",
+          "sha": "113304a058d569f00f758e0646fa360cf5b052d5"
+        },
+        {
+          "kind": "New",
+          "text": "Made gh copilot use msgs api when available.",
+          "sha": "cdb951ec2f2db96b08b3579bcf7af75f02d056d2"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex adds reverse history search to composer.",
+          "sha": "0393a485ed0b0577938259de3e3e3a0f02b4dcda"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports flattened deferred MCP tool calls.",
+          "sha": "720932ca3d1a347a8c069ab8602dc201ef337e22"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed semantic tokens missing when opening buffer from multibuffer.",
+          "sha": "a86de48c70e4bcc8c8da53eb5317726c74be7005"
+        },
+        {
+          "kind": "Improved",
+          "text": "Uses GitHub context for artifact name.",
+          "sha": "60a8b6f0034b5732efc36a7d836474a55c8e1419"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 391,
+      "releases": [
+        "v2026.4.11"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "macOS/Talk Mode — After granting microphone permission on first enable, continue starting Talk Mode instead of requiring a second toggle.",
+          "tag": "v2026.4.11"
+        },
+        {
+          "kind": "New",
+          "text": "Microsoft Teams — Added reaction support, reaction listing, Graph pagination, and delegated OAuth setup for sending reactions while preserving application-auth read paths.",
+          "tag": "v2026.4.11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Include asyncCompletion in the generated zod schema so documented async completion config no longer fails with an unrecognized-key error.",
+          "tag": "v2026.4.11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Channel file attachments broken by overly-broad HTML fallback.",
+          "sha": "2c211d171e88a8e6adee366d08404f7124764901"
+        }
+      ]
+    }
+  ]
+}

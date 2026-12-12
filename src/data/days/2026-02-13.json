@@ -1,0 +1,260 @@
+{
+  "date": "2026-02-13",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 32,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Electron dev env and streamline Git action toast.",
+          "sha": "9e3fa3e67f1642f43b89f6260b5b93d4295344b0"
+        },
+        {
+          "kind": "New",
+          "text": "Added close-terminal actions and state handling in thread drawer.",
+          "sha": "ee463f6b76a9217fa1d5eb03519c039bed3db1cb"
+        },
+        {
+          "kind": "New",
+          "text": "Added per-thread multi-terminal sessions and UI state.",
+          "sha": "800eb3b547aa5e073248f1db9272efe556df6928"
+        },
+        {
+          "kind": "New",
+          "text": "Added desktop-backed confirm dialog API for worktree deletion.",
+          "sha": "0068a93cfac7f799efed7b2501a17e0b52fbf18c"
+        },
+        {
+          "kind": "New",
+          "text": "Added dev runner for deterministic multi-instance port offsets.",
+          "sha": "15380f2b5f99065efb0100cc47ad96255594ae4e"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 32,
+      "releases": [
+        "v1.1.65"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added tool.definition hook for plugins to modify tool description and parameters.",
+          "tag": "v1.1.65"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resolved ACP hanging indefinitely in thinking state on Windows.",
+          "tag": "v1.1.65"
+        },
+        {
+          "kind": "Improved",
+          "text": "Toggle all provider models in settings.",
+          "tag": "v1.1.65"
+        },
+        {
+          "kind": "Improved",
+          "text": "Ensured @-mentioning a directory uses the read tool instead of deprecated list tool.",
+          "tag": "v1.1.65"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Uses prompt async endpoint to avoid timeout over VPN/tunnel.",
+          "sha": "e242fe19e48f6aa70e5c3f7d54f34d688181edb2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Performance optimization for showing large diff & files.",
+          "sha": "ebb907d646022d2e7bb8effc164e1f09943d64a9"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 46,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Prevented macOS idle sleep while turns run.",
+          "sha": "32da5eb3584b757cdc2745f35dec2e0fb9ecdc8d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves remote image attachments across resume/backtrack.",
+          "sha": "26a7cd21e20e56bcc8b4d1db232a34d941a0daf8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex reports syntax errors in rules file.",
+          "sha": "b98c8103280b18e7ba24fc18d284067694986c6d"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.42",
+        "v2.1.41"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed /resume showing interrupt messages as session titles.",
+          "tag": "v2.1.42"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved error message for many-image dimension limit errors with /compact suggestion.",
+          "tag": "v2.1.42"
+        },
+        {
+          "kind": "New",
+          "text": "Added Windows ARM64 (win32-arm64) native binary support.",
+          "tag": "v2.1.41"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed file resolution failing for @-mentions with anchor fragments.",
+          "tag": "v2.1.41"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved narrow terminal layout for prompt footer.",
+          "tag": "v2.1.41"
+        },
+        {
+          "kind": "New",
+          "text": "Added claude auth login, claude auth status, and claude auth logout CLI subcommands.",
+          "tag": "v2.1.41"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved /rename to auto-generate session name from conversation context when called without arguments.",
+          "tag": "v2.1.41"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 5,
+      "releases": [
+        "v0.52.12",
+        "v0.52.11"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Interactive mode now applies transport changes immediately to the active agent session.",
+          "tag": "v0.52.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Settings migration now maps legacy websockets: boolean to the new transport setting.",
+          "tag": "v0.52.12"
+        },
+        {
+          "kind": "New",
+          "text": "Added MiniMax M2.5 model entries for minimax, minimax-cn, openrouter, and vercel-ai-gateway providers, plus minimax-m2.5-free for opencode.",
+          "tag": "v0.52.11"
+        },
+        {
+          "kind": "New",
+          "text": "Pi adds configurable transport and codex websocket session caching.",
+          "sha": "a26a9cfabd05ccf774045b3685e50d3605516cdb"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 49,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed OpenDevContainer action panic due to double workspace entity lease.",
+          "sha": "1a491707e355773fddff76ec1a249a8858d045bd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed 'no thread found' error when restoring agent thread on workspace open.",
+          "sha": "46b986c5c6dbc8e66ddcf1f7108fc19612a06b6d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed search on input behavior.",
+          "sha": "a0eb63d1affb6e7b7991e477c7e05824d0250255"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed soft wrap premature wrapping with certain fonts.",
+          "sha": "0c29a0933f014027720352e438d5719e922c88c8"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 302,
+      "releases": [
+        "v2026.2.12"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Agent webhooks reject session key overrides in request bodies by default.",
+          "tag": "v2026.2.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Gateway — Drain active turns before restart to prevent message loss.",
+          "tag": "v2026.2.12"
+        },
+        {
+          "kind": "New",
+          "text": "CLI — Added openclaw logs --local-time to display log timestamps in local timezone.",
+          "tag": "v2026.2.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Gateway — Raised WS payload/buffer limits so 5,000,000-byte image attachments work reliably.",
+          "tag": "v2026.2.12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Security — Removed bundled soul-evil hook.",
+          "tag": "v2026.2.12"
+        },
+        {
+          "kind": "Improved",
+          "text": "Avoided redacting maxTokens-like fields during config snapshot redaction.",
+          "tag": "v2026.2.12"
+        },
+        {
+          "kind": "New",
+          "text": "Added silent support for voice messages.",
+          "sha": "b4359c84f799178f10acfd8dce6f5977f48031e6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Auto-wrap.md file references in backticks to prevent URL previews.",
+          "sha": "1055e71c4b3bc0fda10f1f8ccda25eba2d8f6917"
+        },
+        {
+          "kind": "New",
+          "text": "Added RTL support for Hebrew/Arabic text in webchat.",
+          "sha": "ae7e377747f7cc58fc36a14b4918ba1d67b1ad62"
+        },
+        {
+          "kind": "New",
+          "text": "Exposed /compact command in Telegram native menu.",
+          "sha": "7cbf607a8f4b75be6773f49e4134fb8d853b4307"
+        },
+        {
+          "kind": "New",
+          "text": "Embed actual event text in cron prompt.",
+          "sha": "c12f693c59ea0605054f10eeb4c291eff08bf799"
+        }
+      ]
+    }
+  ]
+}

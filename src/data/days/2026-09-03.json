@@ -1,0 +1,290 @@
+{
+  "date": "2026-09-03",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 95,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a file tree to the diff panel and pull request code tab.",
+          "sha": "1aa44a071f66bdfd9430356ab824b5a6985fb459"
+        },
+        {
+          "kind": "New",
+          "text": "Users can now choose whether links open in the default browser or in T3 Code.",
+          "sha": "18062da9425909a0a92bce0b692c9de6fbba56ee"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stopped indented code overflowing Android chat bubbles.",
+          "sha": "1575ada305b9686b9771df2dca304f391e85a76e"
+        },
+        {
+          "kind": "New",
+          "text": "Let users turn off composer collapse on blur and scroll.",
+          "sha": "03728361aa7beb9c13da320097450e6fe65aac3e"
+        },
+        {
+          "kind": "New",
+          "text": "Mod+w closes the active right panel tab before the window.",
+          "sha": "d4bd8923ad8cab346a854967015b06d9e5cd77f7"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 88,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added session project menu and polish header.",
+          "sha": "09157609b7f0f70d2ed069efa827f9e3bfd035f8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Shows execution failures in the viewed session.",
+          "sha": "0ae3bf743f1e32313cfa0e4c448a2473ac90515d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored uniform new session tab width.",
+          "sha": "21bbcc33a10a3c939d0c1dacdd0731061773814d"
+        },
+        {
+          "kind": "New",
+          "text": "Added desktop session import.",
+          "sha": "0f6393dab12be3762c22fa8ea1e4fa9e5c8971ee"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 43,
+      "releases": [
+        "rust-v0.153.2",
+        "rust-v0.153.1",
+        "rust-v0.153.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Corrected the GPT-6-Astra Fast tier description to say “2x speed, increased usage” instead of “1.5x.” This changes only the displayed text, not how requests run.",
+          "tag": "rust-v0.153.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added support for configuring GPT-6-Astra through the API without changing the default model or showing it in the model picker.",
+          "tag": "rust-v0.153.1"
+        },
+        {
+          "kind": "New",
+          "text": "The plugin CLI can list, install, and remove plugins from remote marketplaces.",
+          "tag": "rust-v0.153.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "TUI sessions reconnect after an external app-server connection drops, preserving drafts and transcripts while keeping uncertain or queued submissions paused for review.",
+          "tag": "rust-v0.153.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "App-server thread metadata includes nullable model and reasoningEffort fields.",
+          "tag": "rust-v0.153.0"
+        },
+        {
+          "kind": "New",
+          "text": "Vim mode now supports undo with u and redo with Ctrl+R, preserving complete drafts including pasted content and attachments.",
+          "tag": "rust-v0.153.0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds GPT-6-Astra to the bundled model catalog.",
+          "sha": "ed391d4dd21396715b66c278e6b451897672c93c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reload user config after local plugin installation.",
+          "sha": "2387310b528e3daad579f19d1083921e5fcb1a88"
+        },
+        {
+          "kind": "Improved",
+          "text": "Harden the macOS sandbox against terminal input injection.",
+          "sha": "ec84e692611d50d9c79c4bdad0a5785013975a72"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex preserves target-native paths in command approvals.",
+          "sha": "7a7c188682c3f3aae6c7efabf3acd1a9c7dfd3e6"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.260"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added /reload-plugins to headless sessions, so it appears in the Claude Code Desktop and SDK command lists.",
+          "tag": "v2.1.260"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Remote Control accepting a model pick that is not a valid model name.",
+          "tag": "v2.1.260"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed ctrl+l / cmd+k in fullscreen mode to clear the transcript view like a terminal clear.",
+          "tag": "v2.1.260"
+        },
+        {
+          "kind": "New",
+          "text": "Added a diff panel that opens beside the conversation in fullscreen mode and shows your uncommitted changes as Claude edits.",
+          "tag": "v2.1.260"
+        },
+        {
+          "kind": "New",
+          "text": "Added Claude apps gateway support for newer Claude Desktop keys in desktop policy blocks.",
+          "tag": "v2.1.260"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /rewind leaving stale file-read tracking from the rewound-away turns.",
+          "tag": "v2.1.260"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.1.25"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added an opt-in workspace-grouped view to the /resume conversation picker.",
+          "tag": "1.1.25"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed skill path matching and grouping in the /skills panel on Windows where host path separators (\\) caused global and workspace skills to be misclassified.",
+          "tag": "1.1.25"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed custom agents defined in Markdown to inherit ambient skills, rules, and subagents by default, matching the configuration of default agents.",
+          "tag": "1.1.25"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed relative path resolution in Markdown-defined custom agents so relative subagent and plugin paths resolve correctly against the agent definition's directory.",
+          "tag": "1.1.25"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 31,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "You can now search improvements.",
+          "sha": "7d399e7be83cb7ffb0236b2925ba21f2bc9efe18"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Download statically linked musl builds of fd and ripgrep on Linux.",
+          "sha": "6aedd1066e540642165aa30fa7b4a1b863778aa7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Process unterminated Codex SSE terminal events.",
+          "sha": "64eeb82a4694335ed9f6a4dc2fa6fb198d71ef26"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Keymap Editor \"Search by Keystrokes\" shortcut shadowed by the text finder.",
+          "sha": "d7b9b38584cdb1e778a781548d32da35b2be1e96"
+        },
+        {
+          "kind": "New",
+          "text": "Added a history list key context to the Git panel.",
+          "sha": "ed8d6004648e4e38a6879d9c80ac4406ad3d7266"
+        },
+        {
+          "kind": "New",
+          "text": "Added an option to keep hover listeners active after keyboard input.",
+          "sha": "f0d8b0b0cde9a5b5000017c1e60db3ebea274b88"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed layout issues with recently created GitHub accounts.",
+          "sha": "59b0c714ff054c7919b325b3bb281482c1e4f732"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 483,
+      "releases": [
+        "v2026.9.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "iOS fixes — Assistant text selection survives long press, duplicate replies after a history refresh are gone, and dependency resolution works with WebRTC 152.",
+          "tag": "v2026.9.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Linux desktop — First-run Gateway choices work without the CLI installed.",
+          "tag": "v2026.9.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Memory maintenance — Openclaw memory reset rebuilds derived indexes without deleting sessions, and recall outcomes from active memory are surfaced to the model.",
+          "tag": "v2026.9.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Installers — Windows installs tolerate npm stderr warnings, use basic parsing for MinGit downloads, and keep the portable Node extraction fallback.",
+          "tag": "v2026.9.1"
+        },
+        {
+          "kind": "New",
+          "text": "Moved dashboards into the chat side panel.",
+          "sha": "f55c48f7f3c40f6a500239b21f5fb1ecdb99c7c9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Classify file references without path arrays.",
+          "sha": "d30f88714e6dbcbd58dd775721e38b417cc36eb0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept notification settings cards full width.",
+          "sha": "781c4f48ff5601fb14dbcff3ff3ab201b66161f2"
+        },
+        {
+          "kind": "New",
+          "text": "Durable owner profile for single-user gateways.",
+          "sha": "847ad18e53964d38183d7debe6871cb9a503e7e8"
+        },
+        {
+          "kind": "New",
+          "text": "Selected message text on iOS and copy code blocks.",
+          "sha": "49df2ed99bda88f189e1c863cc64f3a9a5d64779"
+        }
+      ]
+    }
+  ]
+}

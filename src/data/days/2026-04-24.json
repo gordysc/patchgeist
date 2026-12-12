@@ -1,0 +1,208 @@
+{
+  "date": "2026-04-24",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 37,
+      "releases": [
+        "v1.14.24",
+        "v1.14.23"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added experimental HTTP API endpoints to list files, read file contents, and check project file status.",
+          "tag": "v1.14.24"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed DeepSeek assistant messages so reasoning is always included, avoiding provider formatting failures.",
+          "tag": "v1.14.24"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed inherited model configs so interleaved-capability models keep working when that field falls back to an existing model.",
+          "tag": "v1.14.24"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rendered all non-synthetic text in a user message instead of showing only the first text block.",
+          "tag": "v1.14.23"
+        },
+        {
+          "kind": "Improved",
+          "text": "Respected custom .npmrc registry settings when checking package versions and updates.",
+          "tag": "v1.14.23"
+        },
+        {
+          "kind": "New",
+          "text": "Added shell mode UI with cancel button, custom icon, and example placeholder.",
+          "sha": "4712f0f3c185fc3a348e2609689130fd2d901954"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 45,
+      "releases": [
+        "rust-v0.125.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "App-server plugin management can install remote plugins and upgrade configured marketplaces.",
+          "tag": "rust-v0.125.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "App-server now respects explicitly untrusted project config instead of auto-persisting trust.",
+          "tag": "rust-v0.125.0"
+        },
+        {
+          "kind": "New",
+          "text": "Model providers now own model discovery, with AWS/Bedrock account state exposed to app clients.",
+          "tag": "rust-v0.125.0"
+        },
+        {
+          "kind": "New",
+          "text": "Permission profiles now round-trip across TUI sessions, user turns, MCP sandbox state, shell escalation, and app-server APIs.",
+          "tag": "rust-v0.125.0"
+        },
+        {
+          "kind": "New",
+          "text": "Codex lets model providers own model discovery.",
+          "sha": "e8d80808182311d62e9ae91a9a03ddbc09a4b742"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now forwards codex Apps tool call IDs to backend metadata.",
+          "sha": "219c65dc2f7a2fdb2adef73d572189e80b7470e5"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can now access AWS account state from account/read.",
+          "sha": "432771c5fdcd63b04f6df398bb336578d1271f63"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 25,
+      "releases": [
+        "v0.70.2",
+        "v0.70.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed provider retry/timeout forwarding to omit undefined provider request controls.",
+          "tag": "v0.70.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added DeepSeek to built-in provider setup, default model resolution, and provider documentation.",
+          "tag": "v0.70.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /copy to avoid unbounded OSC 52 writes and clipboard races that could break terminal rendering or panic the native clipboard addon.",
+          "tag": "v0.70.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed CSI-u Ctrl+letter decoding inside bracketed paste, so pasted modified-key escape sequences no longer become literal editor text.",
+          "tag": "v0.70.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed GPT-5.5 generated context window metadata to use the observed 272k limit.",
+          "tag": "v0.70.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi avoids cmd.exe for git installs on windows.",
+          "sha": "7bd9f6500db85a4f6b0e680c6676f2bace818c95"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 46,
+      "releases": [
+        "v0.233.10",
+        "v0.233.9"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added support for GPT 5.5 and GPT 5.5 Pro via the OpenAI provider.",
+          "tag": "v0.233.10"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed agent threads appearing to be missing after upgrading to the parallel-agents sidebar.",
+          "tag": "v0.233.9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed showing unsupported window controls on Linux Wayland.",
+          "sha": "4d668fa3684c33b3a322f7064e075cec01bed400"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed agent thread sidebar covering window buttons.",
+          "sha": "6bf00800c63ed723015e489ffdb014bf177a67f1"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 566,
+      "releases": [
+        "v2026.4.23"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Media understanding — Honored explicit image-model configuration before native-vision skips.",
+          "tag": "v2026.4.23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved Codex provider metadata when adding models from chat or CLI commands, so manually added Codex models keep the right auth and routing behavior.",
+          "tag": "v2026.4.23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Providers/OpenAI — Stopped advertising the removed gpt-5.3-codex-spark Codex model through fallback catalogs, and suppress stale rows with a GPT-5.5 recovery hint.",
+          "tag": "v2026.4.23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Control UI/chat — Queue Stop-button aborts across Gateway reconnects so a disconnected active run is canceled on reconnect instead of only clearing local UI state.",
+          "tag": "v2026.4.23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Agents/OpenAI — Surfaced selected-model capacity failures from PI, Codex, and auto-reply harness paths with a model-switch hint instead of the generic empty-response error.",
+          "tag": "v2026.4.23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Plugins/QR — Replaced legacy qrcode-terminal QR rendering with bounded qrcode-tui helpers for plugin login/setup flows.",
+          "tag": "v2026.4.23"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The models add command is deprecated.",
+          "sha": "59e282527499386ebbc66f94de33fe77816a069b"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed chat.abort to stop agent RPC runs.",
+          "sha": "8cae2ed645ed8edfd108e3f7833d8498ff9d7f24"
+        }
+      ]
+    }
+  ]
+}

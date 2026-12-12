@@ -1,0 +1,130 @@
+{
+  "date": "2026-06-13",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 15,
+      "releases": [
+        "v1.17.6",
+        "v1.17.5"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Improved MCP server compatibility by declaring OpenCode's supported client capabilities.",
+          "tag": "v1.17.6"
+        },
+        {
+          "kind": "New",
+          "text": "Added external browser OAuth for the Snowflake Cortex provider.",
+          "tag": "v1.17.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Recovered expired MCP sessions instead of leaving MCP tools disconnected.",
+          "tag": "v1.17.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved project copy management and move-session flows in v2.",
+          "tag": "v1.17.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed commands using $ARGUMENTS so file contents are not injected twice.",
+          "tag": "v1.17.5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Snowflake Cortex now supports signing in through an external browser.",
+          "sha": "3f174531b9212d2c6ae1a24b8e21aa4e38e1a48c"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Gate plugin MCP servers by auth route.",
+          "sha": "5d7db08b61555784ce8b08e1a5a308432e9c06a5"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds auth mode to plugin manager constructor.",
+          "sha": "aef40ad91fdb8afed89bc6b2821e58cc6f929608"
+        },
+        {
+          "kind": "Improved",
+          "text": "Limit app-based plugin suggestions to remote catalogs.",
+          "sha": "044c1420a180207b1bc04fac82963233921ca2dd"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.177"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v2.1.177"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 11,
+      "releases": [
+        "v0.79.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed inherited OpenAI GPT-5.4/GPT-5.5 and OpenAI Codex GPT-5.4/GPT-5.4 mini/GPT-5.5 context window metadata to use the observed 272k-token Codex backend limit.",
+          "tag": "v0.79.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updated adaptive thinking model expectations.",
+          "sha": "6f29450e1339b37582796775749de3957936cd8d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated weekend policy in contributing to be less confusing.",
+          "sha": "f315d81491813682d02d659e55788fe227b3db2c"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Removed dead link in agent menu.",
+          "sha": "1e017d04b936da9e5d73ea70be34beff11a9d8f2"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed Prettier to read the.editorconfig files of the project when formatting from within Zed.",
+          "sha": "8589cbbf6bd03672478aae3387a12b9de8d1e67b"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 147,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Made workspace files panel collapsible.",
+          "sha": "d03932af18bf5543ff8269dca64a2948dd1c24d5"
+        }
+      ]
+    }
+  ]
+}

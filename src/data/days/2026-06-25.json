@@ -1,0 +1,221 @@
+{
+  "date": "2026-06-25",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Restored right panel inset when maximized.",
+          "sha": "c2776c233691ad1b6b9b891a500d9eac6c6586a2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Electron dev and packaged renderer startup.",
+          "sha": "31dfe3596e429725d95d31ecff396caa02a47d12"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 69,
+      "releases": [
+        "v1.17.11"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added session snapshots and revert controls so you can roll a session back to an earlier message, including file changes.",
+          "tag": "v1.17.11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Always print the MCP OAuth URL so manual sign-in still works when opening the browser flow.",
+          "tag": "v1.17.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the empty home state when you have no sessions.",
+          "tag": "v1.17.11"
+        },
+        {
+          "kind": "New",
+          "text": "Added Chrome-style tab cycle shortcuts with mod+1 through mod+9.",
+          "tag": "v1.17.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Restyle the jump-to-latest button in the v2 session view.",
+          "tag": "v1.17.11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Removed produce default values in server session state.",
+          "sha": "71402bcbc3537a9d6692c5914161beddfda590fe"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updated all v1 new-session icons.",
+          "sha": "40ddede2b10ceee718f384ce285e7c7c9ad4de63"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hid mobile titlebar setting in production.",
+          "sha": "5ea405bf81e3ab4b807e5cd1e4c39844023be751"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Adjust home search and header layout.",
+          "sha": "69f75dff1af4013d3c0d358634d65cb58ebee31a"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 49,
+      "releases": [
+        "rust-v0.142.2",
+        "rust-v0.142.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "MCP tools now use tool search by default when supported, improving tool discovery while preserving compatibility with older models and providers.",
+          "tag": "rust-v0.142.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Remote plugin catalogs now return curated featured-plugin rankings.",
+          "tag": "rust-v0.142.2"
+        },
+        {
+          "kind": "New",
+          "text": "Plugins can provide dedicated dark-mode logos through local manifests and remote catalogs.",
+          "tag": "rust-v0.142.2"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can display richer safety-buffering UI using server-provided visibility and faster-model metadata.",
+          "tag": "rust-v0.142.2"
+        },
+        {
+          "kind": "New",
+          "text": "Added opt-in Windows system proxy support for authentication, including PAC, WPAD, static proxies, and bypass rules.",
+          "tag": "rust-v0.142.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Apps can now access permission profile to shell tools.",
+          "sha": "c65cfeab1478c4c8356b42aca3d06c92b2730334"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Persist selected capability roots and resolve availability per model step.",
+          "sha": "8f02973d2541fb98d9a626f07d8f3661cb2a9e71"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pin MCP runtimes to model steps.",
+          "sha": "ee9e0f6387b91cd14008ea59a8e4315b2a2fdacb"
+        },
+        {
+          "kind": "Improved",
+          "text": "Project executor skills through World State.",
+          "sha": "5eebeb816905f44fd847124ea610922795362cbc"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.193"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added live file path autocomplete to bash mode (!).",
+          "tag": "v2.1.193"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed agent panel hiding sibling agents when viewing a subagent.",
+          "tag": "v2.1.193"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved /add-dir message when the directory is already a working directory.",
+          "tag": "v2.1.193"
+        },
+        {
+          "kind": "New",
+          "text": "Added auto-mode denial reasons to the transcript, the denial toast, and /permissions recent denials.",
+          "tag": "v2.1.193"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /model and other client-data-gated UI showing stale/empty state immediately after /login.",
+          "tag": "v2.1.193"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 25,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Updated OpenAI default model.",
+          "sha": "774288587fc0acf383f610767256ec663af74dfe"
+        },
+        {
+          "kind": "New",
+          "text": "Pi allows session id for no-session runs.",
+          "sha": "e454f50b48d7ca0ac984bccc166c3bfe96f5ad58"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pi now shows length stop errors.",
+          "sha": "f14b3594c16de2679709e3b1c7ba06277872ec93"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed delayed titlebar clicks on macOS 27 Beta.",
+          "sha": "ec7c11c65c577ee6b477ced99d41eb86636b6b2e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed example crash on Linux.",
+          "sha": "eae0b583c0cf820ae7bd66afb6f3fb72fd2838f8"
+        },
+        {
+          "kind": "New",
+          "text": "Added V4 edit prediction API types.",
+          "sha": "99129bb29ef77fed5f88741948046cec57a6ff9a"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 93,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Report omitted chat-history messages in truncation log.",
+          "sha": "c68484acc4b14a3cf2ee473aa7b7120f2d765daf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Bounded TTS/STT voice-list and transcription JSON response reads.",
+          "sha": "66e2fcc6f83eb6aef394401a19342d7af19b1478"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "date": "2026-10-11",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 105,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Agents can write and read pull request review guides.",
+          "sha": "18656a3402459d9d145bb3fa5767723531b27ac7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Timeline keeps live-following after returning from Settings.",
+          "sha": "83fbbc18f8718b0254e696f02b8e381386fd6c7b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Panel toggles no longer re-render the timeline and composer.",
+          "sha": "f6fa4776e7d748b0af3fdf43bf3af095522a5bd3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Updated toast download badge no longer hides behind the provider logo.",
+          "sha": "1d58b82eadd043f7f7034023d81661affcf94a90"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Terminal selection drags scroll at the window edge.",
+          "sha": "9e8c7206c873fc2e4c042a442abce269c20b5cd8"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 13,
+      "releases": [
+        "v1.19.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Allowed the OpenAI ultrafast service tier.",
+          "tag": "v1.19.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Ran opencode upgrade --major to upgrade to OpenCode 2.",
+          "tag": "v1.19.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Validated PTY connection origins and tickets before checking whether a PTY exists.",
+          "tag": "v1.19.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Link Go and Zen login directly to Console.",
+          "sha": "0d61729b3fa005cec9aa754c075a809663c736a4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resolved symlinked home path when detecting curl installs.",
+          "sha": "47e5e71599c1adf43119a125003c31c7b376675c"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Codex now supports windows clipboard text paste shortcuts in the terminal interface.",
+          "sha": "a9b0815167c27ab13719dd12d13b63e02b70d221"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles startup draft recovery for pending Vim Replace keys correctly.",
+          "sha": "97c1f628983a401b14fefc2b2b2573806c4e9931"
+        },
+        {
+          "kind": "Improved",
+          "text": "Handled broken pipes gracefully in plugin list output.",
+          "sha": "a07c8ebd57feedc4cf5dfe854c8e9101de54186b"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi keeps delayed terminal replies out of keyboard input.",
+          "sha": "edb2eb966d7ed7238e70c2216adab6f69aabe8bb"
+        },
+        {
+          "kind": "New",
+          "text": "Pi reports a terminal's foreground job with ptyForeground.",
+          "sha": "74613de659ed30e2578734c40e775c71e3076c2a"
+        },
+        {
+          "kind": "New",
+          "text": "Pi now uses pi.dev configuration schemas.",
+          "sha": "96abe9a5ad45005cae34ed1c52d42f71fc88bedc"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 600,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Rail starts clean with real shortcut icons and a one-row sidebar header.",
+          "sha": "1fed8f304f087bb35059e4cf86b727d4ff3bc730"
+        },
+        {
+          "kind": "Improved",
+          "text": "Preserved user envelopes across model requests.",
+          "sha": "aa311a4b2864361cac66571412a9ad9df6e60a24"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved menu focus when drawer gestures load.",
+          "sha": "a8a349b15b20240d387770378072c2ca51889596"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept experimental chat bubbles readable and opt-in.",
+          "sha": "670ad6a9b0fcf112ca3c8e285c6454e088721533"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Returned to the selected meeting from capture settings.",
+          "sha": "8fd7505a34f1592e0aa22ee2507283100ad5cfc5"
+        }
+      ]
+    }
+  ]
+}

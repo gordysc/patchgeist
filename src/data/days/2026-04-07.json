@@ -1,0 +1,164 @@
+{
+  "date": "2026-04-07",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The submit button now uses the correct singular or plural form for pending actions.",
+          "sha": "28e481eb24dc7e790b6d1ea963f20024b6a2bbc4"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 30,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Keeps user message variants scoped to model.",
+          "sha": "1f94c48bdd7ea69f05574ae90f20436a801c9ca2"
+        },
+        {
+          "kind": "New",
+          "text": "Added PDF attachment Drag and Drop.",
+          "sha": "3c96bf84688fa5e56977a1ff95a0b920f1749983"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed variant list keybind for the \"Switch model variant\" command.",
+          "sha": "e945436b6f71afa4860e68558de17c6fba88a1f7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Uses sentence case for theme mode command palette items.",
+          "sha": "2549a38a71d1cd01a70427221a9de988d1b3a62b"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 44,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Warn when bwrap cannot create user namespaces.",
+          "sha": "806e5f7c698595b5683da5e96335f4ce104424c5"
+        },
+        {
+          "kind": "New",
+          "text": "Codex now supports MCP Apps part 2 - Add meta to mcp tool call result.",
+          "sha": "252d79f5eb0bba6d7b5603055fb476c02470a55c"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.94"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added keep-coding-instructions frontmatter field support for plugin output styles.",
+          "tag": "v2.1.94"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed plugin skill hooks defined in YAML frontmatter being silently ignored.",
+          "tag": "v2.1.94"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed default effort level from medium to high for API-key, Bedrock/Vertex/Foundry, Team, and Enterprise users (control this with /effort).",
+          "tag": "v2.1.94"
+        },
+        {
+          "kind": "New",
+          "text": "Added hookSpecificOutput.sessionTitle to UserPromptSubmit hooks for setting the session title.",
+          "tag": "v2.1.94"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed scrollback showing the same diff repeated and blank pages in long-running sessions.",
+          "tag": "v2.1.94"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Shift+Space inserting the literal word \"space\" instead of a space character in search inputs.",
+          "tag": "v2.1.94"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Updated how Pi imports the readline module for compatibility with Deno.",
+          "sha": "377eca968436766bb00fcee573918d475eeec6aa"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 38,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added editor setting for changing regex mode default in vim searches.",
+          "sha": "46fc6938a6da938e381707a8c62fe5d0eb2a3d86"
+        },
+        {
+          "kind": "New",
+          "text": "Added fuzzy nucleo crate for order independent file finder search.",
+          "sha": "93438829c75f7f73dc14bba3c79b4626709a4b4e"
+        },
+        {
+          "kind": "New",
+          "text": "Added new thread git worktree/branch pickers.",
+          "sha": "ccb9e60a6258d57104cc56db87fe03024dd231ef"
+        },
+        {
+          "kind": "Improved",
+          "text": "Restored keyboard affordances.",
+          "sha": "e0272ca6f2aa9bb956dd2941a69b2ccf86e8b384"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed diagnostic rendering when semantic tokens set to full.",
+          "sha": "3ed1c32bf9a1ebb485e3da6cabc8b3c0a423beea"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 767,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added web search contract artifacts.",
+          "sha": "1c3f82dcefdb28c58c5c83249a32de0e98f7c8e7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed web search fallback explicitness.",
+          "sha": "59aea1e74d7cc82c7fd1e9b7dc35969dc31664db"
+        },
+        {
+          "kind": "New",
+          "text": "Added voice listener compat shim.",
+          "sha": "5a1cf20aeea75eb92088c0efd392a1ba2b37ada1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Narrow legacy web search compat providers.",
+          "sha": "5613f5a8345e50ba2d7d0987c69b125f100f7e6c"
+        }
+      ]
+    }
+  ]
+}

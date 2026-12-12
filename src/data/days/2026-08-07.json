@@ -1,0 +1,319 @@
+{
+  "date": "2026-08-07",
+  "entries": [
+    {
+      "project": "t3code",
+      "commitCount": 47,
+      "releases": [
+        "v0.0.32"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Regenerate thread titles from sidebar.",
+          "tag": "v0.0.32"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reduced thread feed scroll jank.",
+          "tag": "v0.0.32"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sends respond instantly, thread opens stop freezing.",
+          "tag": "v0.0.32"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restored sidebar v2 thread actions and terminal icon.",
+          "tag": "v0.0.32"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Disabled add project while disconnected.",
+          "tag": "v0.0.32"
+        },
+        {
+          "kind": "New",
+          "text": "Added project file picker (⌘P) and project content search (⇧⌘F).",
+          "tag": "v0.0.32"
+        },
+        {
+          "kind": "New",
+          "text": "Made sidebar artwork theme-aware.",
+          "sha": "f0fb406acf419c1ab3d37d5f42093c07921484b2"
+        },
+        {
+          "kind": "New",
+          "text": "Added modular theme library.",
+          "sha": "85b1734d4d4914e743044f0ea8cb38a796de7da5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept Android chat text from showing through the composer.",
+          "sha": "bd422fd8d1d960d9f75b9434cbc6b9128fbd3187"
+        },
+        {
+          "kind": "New",
+          "text": "Drag pinned threads into your own order.",
+          "sha": "5661c6116c9d6e9e93e59cf067fc02dd3303ceef"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 53,
+      "releases": [
+        "v1.18.15"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added much broader locale coverage across the desktop app.",
+          "tag": "v1.18.15"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Chronological message ordering now stays correct even when imported or legacy message IDs are out of order.",
+          "tag": "v1.18.15"
+        },
+        {
+          "kind": "Improved",
+          "text": "Export full session transcripts as JSON from the UI.",
+          "tag": "v1.18.15"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Repeated compaction now keeps earlier tool-call history in summaries instead of dropping orphaned results.",
+          "tag": "v1.18.15"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps model selection session scoped.",
+          "sha": "1eb3a43add5224786ce02124ca9c7e4f41cfdba5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Order shared messages by creation time.",
+          "sha": "20750c332e75dd68a10e88f9a0c6b1ca9ac41213"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preserved macOS app on window close.",
+          "sha": "b467518daea702962bf0091e1e55dafcb956e7b5"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 65,
+      "releases": [
+        "rust-v0.147.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Installed portable Agent Plugins and search across local, personal, workspace, and remote plugin catalogs.",
+          "tag": "rust-v0.147.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Redact secrets and complete bearer tokens from displayed commands and replayed conversation history.",
+          "tag": "rust-v0.147.0"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled cached web search and remote conversation compaction for Amazon Bedrock.",
+          "tag": "rust-v0.147.0"
+        },
+        {
+          "kind": "New",
+          "text": "Organize conversations into persistent, manually ordered sections and browse long transcripts incrementally.",
+          "tag": "rust-v0.147.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles subagent MCP startup status settling correctly.",
+          "sha": "4ffeddcbcc0dd72251433abff1ca9423e8017008"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex moves host skill prompt injection into the skills extension.",
+          "sha": "beac16cccd6702d1f1d26e231b9dca50ec6e25a2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex unifies plugin skill loading through the shared loader.",
+          "sha": "c5d94319715d2598a2e8b2b7d0e21a3b1e83aec6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Respected plugin skill availability in tool suggestions.",
+          "sha": "a9d59d8b8e4bcafc8425bee7c373cb8394a85e9b"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.224"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a cancel-and-confirm step when removing an unavailable paste changes a command's text.",
+          "tag": "v2.1.224"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed copy-on-select on Wayland sometimes not reaching the clipboard.",
+          "tag": "v2.1.224"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed recalled paste placeholder numbers to renumber when accepted into the input.",
+          "tag": "v2.1.224"
+        },
+        {
+          "kind": "New",
+          "text": "Added archive plugin source: install plugins from a zip over HTTPS without git or npm, with optional SHA-256 pinning.",
+          "tag": "v2.1.224"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed plugin install records being silently corrupted when the same plugin is installed in multiple projects.",
+          "tag": "v2.1.224"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Removed the 200-subagent-per-session spawn cap.",
+          "tag": "v2.1.224"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.1.11"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added an explicit refusal for the remaining interactive-only slash commands in print mode.",
+          "tag": "1.1.11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed commands being auto-approved while the session was in request-review or strict permission mode.",
+          "tag": "1.1.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved plugin enable and disable so config.json is the only place enablement lives, seeded once from each plugin's manifest.",
+          "tag": "1.1.11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved the artifact detail view by wrapping long lines in code files instead of clipping them at the right edge.",
+          "tag": "1.1.11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed an allowlist entry that tokenizes to zero command words.",
+          "tag": "1.1.11"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 31,
+      "releases": [
+        "v0.84.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Qwen Token Plan Individual — Use the built-in provider for models documented for Individual subscriptions.",
+          "tag": "v0.84.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed right-click not pasting clipboard text in fullscreen mode on Windows.",
+          "tag": "v0.84.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reduced worst-case automatic terminal theme detection delay from 200 ms to 100 ms by probing color-scheme and background support concurrently.",
+          "tag": "v0.84.1"
+        },
+        {
+          "kind": "New",
+          "text": "Authentication readiness checks — Use pi auth check to verify provider or model credentials, optionally emitting the resolved credential.",
+          "tag": "v0.84.1"
+        },
+        {
+          "kind": "New",
+          "text": "Added pi auth check provider/model auth preflight with optional credential output.",
+          "tag": "v0.84.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Complete JSONL crash and corruption handling.",
+          "sha": "4a0e2f115ad46d34c19d200c6a71fa79d264092d"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added synced repeating animations and phase-lock spinners.",
+          "sha": "4ed3738c4068495e12d4d78044b005e5ed9d3b8c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented scrolling to the end when expanding context compaction.",
+          "sha": "87e698fb6fd09e69a16c66ae83060ac1e3af3fd6"
+        },
+        {
+          "kind": "New",
+          "text": "Added new area labels to community PR track mapping.",
+          "sha": "c95e0c510518759a1db88892261e4152f396b549"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 192,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Made chat activity less visually noisy.",
+          "sha": "b921139203eb25aad35b3b9aa06c0969fc223dbf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Windows installer no longer reports failed doctor migration as complete.",
+          "sha": "aa7cf44c75a123a2724f20b05cd10d66cf7e65f3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reused lifecycle plugin metadata instead of per-turn rescans.",
+          "sha": "0aa85c7f83fe8ef3267f66b4fb2c5f38c97f0183"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stopped dropping user text that collides with recent outbound sends.",
+          "sha": "c25671cf275a4b5a339db182a5ba8bffc2e73c11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Failed compaction no longer zeroes live assistant usage.",
+          "sha": "c93b3f704569fb4f9d03fd3d6b6ace11a7dad127"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "date": "2026-01-23",
+  "entries": [
+    {
+      "project": "opencode",
+      "commitCount": 46,
+      "releases": [
+        "v1.1.34",
+        "v1.1.33"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added line selection functionality to the app.",
+          "tag": "v1.1.34"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a reactive feedback loop in the global project cache sync.",
+          "tag": "v1.1.34"
+        },
+        {
+          "kind": "New",
+          "text": "Added thinking presets for Google Vertex Anthropic provider.",
+          "tag": "v1.1.33"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed project icon color flash on load.",
+          "tag": "v1.1.33"
+        },
+        {
+          "kind": "Improved",
+          "text": "Session shouldn't be keyed.",
+          "tag": "v1.1.33"
+        },
+        {
+          "kind": "New",
+          "text": "Added weight to fuzzy search to maintain title priority in TUI.",
+          "tag": "v1.1.33"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Enabled dialog dismiss on model selector (dialog.tsx).",
+          "sha": "e376e1de16ef9b996f9d252e8f1765739baf7088"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Normalize path separators for session diff filtering on Windows.",
+          "sha": "8a216a6ad53e52a15b8e64038b4b84036b098ef0"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Codex now handles resume picker when user event appears after head correctly.",
+          "sha": "e0ae219f36b6850438dbf2a78cb6774a2b53d9dc"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex now uses machine scope instead of user scope for dpapi.",
+          "sha": "0e4adcd76033d3880d1b5fedda011e1faa6fd090"
+        },
+        {
+          "kind": "New",
+          "text": "Codex adds session source as otel metadata tag.",
+          "sha": "0fa45fbca4a33a4325bee1177c75f22c465e294e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Select default model from filtered presets.",
+          "sha": "45fe58159ebe241547e50b507caa9ee9de76be54"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.19"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added shorthand $0, $1, etc. for accessing individual arguments in custom commands.",
+          "tag": "v2.1.19"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /rename and /tag not updating the correct session when resuming from a different directory.",
+          "tag": "v2.1.19"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed skills without additional permissions or hooks to be allowed without requiring approval.",
+          "tag": "v2.1.19"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed resuming sessions by custom title not working when run from a different directory.",
+          "tag": "v2.1.19"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed file write preview omitting empty lines.",
+          "tag": "v2.1.19"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pi restores compaction-queued messages on Alt-Up.",
+          "sha": "80e6c4cf579e8a6633c412d6ba2dfea33c6a57ef"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 48,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added setting for controlling terminal tool stop button behavior.",
+          "sha": "19b4e432d968aa890fdb0ce6d4204e67a140f8e7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed inlay hint navigation for WSL/remote file paths.",
+          "sha": "30f8841d0480156f4fdf5b8202d05e17ca2da4cf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed panics that could occur when content mask had negative bounds.",
+          "sha": "01d72aa7d6de1117420c3cad14021f03c8a92a90"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adds support for unstable session/resume request.",
+          "sha": "01e67d832125a7713520e2b3f41b4e4fd1e5d35e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed LoadingLabel animation panic on CJK/emoji text.",
+          "sha": "4efe93cfbfd09a33cdcf649dc3507b0476d6def3"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 171,
+      "releases": [
+        "v2026.1.22"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Auto-reply — Only report a model switch when session state is available.",
+          "tag": "v2026.1.22"
+        },
+        {
+          "kind": "Improved",
+          "text": "Highlight — Compaction safeguard now uses adaptive chunking, progressive fallback, and UI status + retries.",
+          "tag": "v2026.1.22"
+        },
+        {
+          "kind": "New",
+          "text": "Providers — Added Antigravity usage tracking to status output.",
+          "tag": "v2026.1.22"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Agents — Sanitize assistant history text to strip tool-call markers.",
+          "tag": "v2026.1.22"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Discord — Clarify Message Content Intent onboarding hint.",
+          "tag": "v2026.1.22"
+        },
+        {
+          "kind": "New",
+          "text": "Slack — Added chat-type reply threading overrides via replyToModeByChatType.",
+          "tag": "v2026.1.22"
+        },
+        {
+          "kind": "New",
+          "text": "Added user bin directories to systemd service PATH for skill installation.",
+          "sha": "3d958d54663d5256c3662a9bf671301825609b7e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Auto-save voice wake words across apps.",
+          "sha": "69f645c662c4888845f69f8b00477d7d42bde4f3"
+        }
+      ]
+    }
+  ]
+}
