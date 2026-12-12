@@ -180,6 +180,18 @@
           "sha": "3416dccdceddf70ad229b5a1963d0735a7146c01"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The benchmark tooling now writes JSON output and declares a missing dependency.",
+          "sha": "dcd4ec28a13268f758facecde6eea93e0e791388",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

@@ -550,6 +550,18 @@
           "tag": "@sveltejs/adapter-netlify@7.1.1"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The React Compiler keeps labels on breaks out of a loop from inside a switch.",
+          "sha": "1b7f0e2940856d3bf7aaf4be97b5f236691feec3",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

@@ -248,6 +248,30 @@
           "sha": "fd628a57348d25fb433f63778e0239892ebb1da2"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The react-devtools-cdt-mcp package can now look up components from DOM elements.",
+          "sha": "2c8b73515961f005904a52dce943160991a0df13",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "During recovery, an incomplete tree is now treated as an error.",
+          "sha": "c3555f0ca2648380ccd3d6af23479610e72f6bf1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The react-devtools-cdt-mcp package now integrates with the chrome-devtools-mcp project.",
+          "sha": "d0d623d4c1ac02391a3bc97c8c0e8fee9cdfea2c",
+          "topic": "Agents and automation"
+        }
+      ]
     }
   ]
 }

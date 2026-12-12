@@ -224,6 +224,24 @@
           "sha": "fbbb4c7d3c4ff3a3792a58db26c6be77996a392d"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "DOM no longer emulates bubbling for toggle and beforetoggle events.",
+          "sha": "b6da52273c9822d516591d6cd83a27c0f79791a0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fragment compareDocumentPosition now works correctly for the root container.",
+          "sha": "9b9385327857d1211fb4dc022122d897fb38bc5a",
+          "topic": "Files and search"
+        }
+      ]
     }
   ]
 }

@@ -236,6 +236,36 @@
           "sha": "5b316e5402cd7c1bce0afc33cba66fda5f62157c"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Fizz now builds the render lifetime controller only when it is needed.",
+          "sha": "3d050805e802e6c340d2f0c0962dd5a1616a44a4",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "The React Compiler avoids a deep AST clone and quadratic-time code generation.",
+          "sha": "b939280bb3e2d79f62fd62aa264cbf2a3d5b90a2",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The React Compiler no longer makes an unnecessary clone during effect inference.",
+          "sha": "8c94e0e1d90d5aa76d343a2a524bd22cba608f5f",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "CI build workers are now sharded by measured bundle build times.",
+          "sha": "bd6ea412c6732b3b946a2827fcaac3a1c8f2e863",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

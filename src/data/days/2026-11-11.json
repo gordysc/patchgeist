@@ -383,6 +383,24 @@
           "sha": "93df19518c97925d04bcdf18e810946a48cf1249"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Flight streams no longer hang after being aborted synchronously.",
+          "sha": "1620f7b943eb5de6a055e8eb042ad6e36b5317d4",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "DevTools' standalone editor launcher now uses Node's process object.",
+          "sha": "cb7c59ecdb7b620ed3d6ce0bf669d7502daedf13",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

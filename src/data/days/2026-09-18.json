@@ -275,6 +275,18 @@
           "sha": "5d8722c60977efb6e4606fefd9750c2349af410a"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The compiler now bails out on use of the arguments object.",
+          "sha": "59aff3e18cb5b3a336c280bbfa57ec37999511b9",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

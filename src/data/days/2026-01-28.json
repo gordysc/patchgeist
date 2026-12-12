@@ -298,6 +298,36 @@
           "sha": "2164e2089e4a6421a2d0a1ec78e008b6d131b108"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Internal test fixtures were added for text node support in FragmentInstance.",
+          "sha": "90b2dd442cc05048b2a6ade5020c463ab0499eca",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Performance track labels now show removed props with a minus sign instead of a dash.",
+          "sha": "87ae75b33f71eb673c55ddb3a147a9e58b7d05bd",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "Performance tracks now handle arrays containing bigints inside deep objects.",
+          "sha": "ff191f24b5f49252672ac4d3c46ef1e79cf7290d",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "Server Components restore original function names in dev server callstacks served with unsafe-eval.",
+          "sha": "c0c37063e2cd8976d839998573012d48d303ada0",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

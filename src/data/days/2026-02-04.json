@@ -338,6 +338,36 @@
           "sha": "2ca047d370b78ffe0f4506246e819ef5f7760331"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "An internal feature flag, enableEffectEventMutationPhase, was added to the React codebase.",
+          "sha": "3aaab92a265ebeb43b15e7c30c2f1dfb9fcd5961",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The exhaustive-deps check no longer misbehaves with Flow type casting.",
+          "sha": "c137dd6f5484f1bb68a64f07dd0e40d474a29759",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server Components no longer hit a stack overflow when handling deep async chains.",
+          "sha": "cf993fb457417e0f20535b1fd42c3f45df966583",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "View transitions are now enabled in the open source react-test-renderer package.",
+          "sha": "f84ce5a45c47b1081a09c17eea58c16ef145c113",
+          "topic": "Layout and graphics"
+        }
+      ]
     }
   ]
 }

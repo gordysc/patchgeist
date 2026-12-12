@@ -303,6 +303,18 @@
           "tag": "@sveltejs/kit@2.54.0"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "DevTools now ignores new production renderers when a page already uses a worse version.",
+          "sha": "7b5b561bd2dda205ed8f397864379003b707d4ae",
+          "topic": "Layout and graphics"
+        }
+      ]
     }
   ]
 }

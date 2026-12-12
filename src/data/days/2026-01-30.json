@@ -270,6 +270,18 @@
           "sha": "db036286aff6620545640b59c2333f6599c62f85"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The React Compiler fixes source locations reported for return statements.",
+          "sha": "64b4605cb82367fa78a08b99bbee1c800e6af21a",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

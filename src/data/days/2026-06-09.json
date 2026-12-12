@@ -350,6 +350,30 @@
           "sha": "e2854b7f4b12f1e14057c052d438146db1176278"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The Rust compiler's native binding no longer depends on the regex package.",
+          "sha": "34b78a2897cc208260a88e6b62ecaf9ca2a9dfe4",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "The native compiler binary's release profile now enables fat LTO and stripping.",
+          "sha": "7e71552e4924150e3a62837f060f0337b44c57d2",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "The React Compiler has been ported to Rust in this update.",
+          "sha": "03e775554a34e1508fcf0e82d13ea8d41ee271d7",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

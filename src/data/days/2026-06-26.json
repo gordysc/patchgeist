@@ -200,6 +200,18 @@
           "sha": "3726a7a67c949a160283df7db6033b440e229171"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "A native version value was missing from commit artifacts and is now included.",
+          "sha": "68631c0453b08e2c7c96a40910f4c91db1f66d5a",
+          "topic": "Code review and Git"
+        }
+      ]
     }
   ]
 }

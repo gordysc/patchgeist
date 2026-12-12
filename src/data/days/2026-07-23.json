@@ -226,6 +226,36 @@
           "sha": "781205c41cc5696eb862e5c13356c301a0368983"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "DevTools buffers Bridge messages while the extension reconnects.",
+          "sha": "28cd4bb08f1b66808bede284fca978cc9b065154",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "DevTools now validates the invariants that Store operations must hold.",
+          "sha": "d87711f8d0a45e6950fef15183ad6f9ec827b8b0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "DevTools hardens the types for its Bridge and Wall lifecycles.",
+          "sha": "fc08438abd8fe11f819f609fefc39f06a279ef5b",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The standalone Bridge in DevTools now shuts down when its socket closes.",
+          "sha": "218efce013b05907e05ee80ab5d848f990fcf6b9",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

@@ -339,6 +339,18 @@
           "sha": "2a5ad53cb887dc9016a4866a37b51f2fb8a37c2d"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Internal tests now make the enableSuspenseyImages flag dynamic.",
+          "sha": "00f063c31d60308f8e4e0fd349b89ed043b9ea54",
+          "topic": "Files and search"
+        }
+      ]
     }
   ]
 }

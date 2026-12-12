@@ -402,6 +402,18 @@
           "sha": "5c189fefa5073082252c46f22234c229bf6b4b79"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Flight fixes a missing key warning for an outlined static child holding a lazy node.",
+          "sha": "e04279e76e2703ceb0d99c3599f0b74f01770dd4",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

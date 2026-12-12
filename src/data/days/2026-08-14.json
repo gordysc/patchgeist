@@ -283,6 +283,18 @@
           "sha": "fb0e21cf32a5b8546ee97ddf18a24a900bb71509"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "React turns on the enableParallelTransitions feature flag so transitions can render in parallel.",
+          "sha": "eb8feb71096eec5c885b2a4c7d8d030d3622f265",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

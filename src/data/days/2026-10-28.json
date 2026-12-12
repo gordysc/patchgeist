@@ -337,6 +337,18 @@
           "sha": "d695947d0f2b4654be07e2b54ff819fff99057c6"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The Rust-based React Compiler no longer panics on non-ASCII names in ref detection.",
+          "sha": "16a1d5d780b9cbbe2e1ac5f3dc6db8df6e7983ec",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

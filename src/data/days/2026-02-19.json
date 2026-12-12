@@ -289,6 +289,30 @@
           "sha": "6df9d332fd9647cfba92a677ad5e1bd87438937f"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Server Components can now transport Error.cause values in their payloads.",
+          "sha": "2ba3065527cbabc9778363e78a411653cd4cd215",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Suspense boundaries with suspensey CSS are no longer outlined during shell flush.",
+          "sha": "38cd020c1fb8a1e88b7852160796f411926a6fac",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Server Components now walk parsed JSON rather than using a reviver to read payloads.",
+          "sha": "f247ebaf44317ac6648b62f99ceaed1e4fc4dc01",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

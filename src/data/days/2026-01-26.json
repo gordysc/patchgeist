@@ -201,6 +201,59 @@
           "sha": "77213e72aa179427d3855ba14c20d6cb20032916"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 5,
+      "releases": [
+        "v19.2.4",
+        "v19.1.5",
+        "v19.0.4"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "React 19.2.4 adds more denial-of-service mitigations to Server Actions and hardens Server Components.",
+          "tag": "v19.2.4",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "React 19.1.5 also gets the Server Actions denial-of-service mitigations and Server Components hardening.",
+          "tag": "v19.1.5",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "React 19.0.4 also gets the Server Actions denial-of-service mitigations and Server Components hardening.",
+          "tag": "v19.0.4",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server Components now have corrected react-markup types for server references.",
+          "sha": "8c34556ca8df0dab34bbaf68e0dd15cd4a5e3f7f",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Flight Reply processing gains more denial-of-service mitigations, and Server Components are hardened further.",
+          "sha": "10680271fab565e0edf948d3a6dc9d30e83df94c",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "An internal component performance tracking flag is now fixed to a static value everywhere.",
+          "sha": "699abc89cea33d5aa0b443050ae27c2fea7cb3cb",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "DevTools now applies component filters as soon as it first loads.",
+          "sha": "3e319a943cff862b8fbb8e96868f9f153a9e199d",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

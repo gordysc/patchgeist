@@ -371,6 +371,36 @@
           "sha": "f4dc5d63f94fb2d3094f73dd972c9591d23dd6aa"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Server Reference decoding is disabled in the FB Flight bundler because it is unsupported.",
+          "sha": "16453bcd12becf76340caa793d185cec1b80ebef",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "React no longer crashes when a deleted hidden Activity's suspended data resolves.",
+          "sha": "952f45b70dab4c01371303e7e9118b63300ba96b",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Fiber reconciler now pings a throttled retry when a new render cancels its timeout.",
+          "sha": "65cf7ab7ef62a6e4cc4e496ffd896db4eebfdbbf",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fizz now preserves the external runtime configuration when resuming.",
+          "sha": "64df855d338232201efcbbc55cf3e1bf98ad67af",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

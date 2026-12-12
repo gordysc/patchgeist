@@ -236,6 +236,30 @@
           "sha": "dbe5d72c058168132693e59d4b30d21e56aef03f"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Fragment instances are now notified when text is added or removed.",
+          "sha": "78f5c504b732aec0eb12514bc2cf3f27a8143dd2",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "DevTools removed an experimental internal build flag and its related code.",
+          "sha": "8374c2abf13fa803233025192b8d7e87de70b087",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Minor internal refactors were made to DOM fragment instance code.",
+          "sha": "cd515d7e22636238adef912356f522168946313d",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

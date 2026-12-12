@@ -287,6 +287,24 @@
           "sha": "4da6320db8d70b73b93e142e4bb6ba9173be3b97"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Client-rendered content is now asserted for a rejected lazy element in tests.",
+          "sha": "82c44beb444eda5230c063eaa163d01f38817211",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "The enableFragmentRefs feature flag was cleaned up and removed from the codebase.",
+          "sha": "00f48cecfc34b371a03f3c601819439cb16e2e96",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

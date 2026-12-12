@@ -246,6 +246,24 @@
           "sha": "17d03b5b841cc89d8bc3b396f5fdefeca5907297"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "React Native now uses the new event dispatching pipeline.",
+          "sha": "0418c8a8b61a2328fd8e9105a6f49093ee91b436",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The React Native renderer now dispatches events using EventTarget.",
+          "sha": "568244232e29a0d4524544344aa280917580e8f7",
+          "topic": "Layout and graphics"
+        }
+      ]
     }
   ]
 }

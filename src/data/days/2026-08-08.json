@@ -250,6 +250,18 @@
           "sha": "9703b94b51d71ffd5ebbce8229d35695db790f15"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Fizz adds a new onBrowserBailout option for server rendering.",
+          "sha": "2042572329425f9ebf35ae6287ea5bab72b2c497",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

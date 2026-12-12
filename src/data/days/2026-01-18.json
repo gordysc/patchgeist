@@ -139,6 +139,24 @@
           "sha": "637bda02384ca846cc0eeba8d23917757511eb81"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Internal Flight tests that failed intermittently have been fixed.",
+          "sha": "195fd2286bcc3286859651d6709e5ae5a250335b",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "A silent test reporter was added to the test suite.",
+          "sha": "d87298ae166b84cf6fcc8f9dbc25d2e320309841",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

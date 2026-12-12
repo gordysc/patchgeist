@@ -247,6 +247,18 @@
           "sha": "b684e88f8bc2a11b511d57330468f8eaceb7d359"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Server Components now avoid main-thread stalls from large debug strings.",
+          "sha": "f0dfee38f8a4b8d04867362a9f7b633426aec3c6",
+          "topic": "Workspace"
+        }
+      ]
     }
   ]
 }

@@ -345,6 +345,36 @@
           "tag": "@sveltejs/adapter-node@5.5.5"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The react-devtools-facade gained tests for multiple roots and multiple renderers.",
+          "sha": "552037d01b1c18986f8809e095b63592f13d74b6",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "The react-devtools-facade package now includes implementations of profiler tools.",
+          "sha": "0653fccd6547df6a7442a55e01b90a98eb4478de",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "The react-devtools-facade now supports an already-installed DevTools hook.",
+          "sha": "e92ecef2806692f34e9d535da77405eb28464625",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fizz finalizes the postponed next segment ID once the prelude has flushed.",
+          "sha": "b1786c319e5647678d7fb9922743f56078062b73",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

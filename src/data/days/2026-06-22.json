@@ -240,6 +240,30 @@
           "tag": "@sveltejs/adapter-node@5.5.6"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fizz fixes how it tracks modulepreload links for non-script resources.",
+          "sha": "247fbb452d8ae7f1ed1919edffc6f58f57be3a1e",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "React DevTools no longer leaves a trailing percent sign in console formatting.",
+          "sha": "53b5c3c9f1cfb04187eaf1182aa1acc5dfe831fa",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Rust compiler now uses rustc-hash FxHasher for all of its maps and sets.",
+          "sha": "06b2a50f321502514443f675eaa44be8ae826218",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

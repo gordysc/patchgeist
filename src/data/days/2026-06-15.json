@@ -262,6 +262,24 @@
           "sha": "2b6dc0af0f0157b6b8a2e406e2be2b199bf596d5"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "React Server Components now prune debug info when chunks error.",
+          "sha": "d9158919c598836c47fc61c1ba5f4d79d8fea69a",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "DevTools internals were reworked to stop pulling React into its build output.",
+          "sha": "bf76955e0f2886b7f0bd6eb24154be1ad90393e5",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

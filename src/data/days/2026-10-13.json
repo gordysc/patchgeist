@@ -269,6 +269,18 @@
           "sha": "76e5cea3a87b3b405a4833a6a43f6c4209167bc2"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Fizz now postpones a task aborted while rendering from where it started.",
+          "sha": "07dde64da1abd1525120b9ae49672386486e33c3",
+          "topic": "Agents and automation"
+        }
+      ]
     }
   ]
 }

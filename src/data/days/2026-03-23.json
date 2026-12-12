@@ -197,6 +197,18 @@
           "sha": "00369db2f3e89d459dac95be7eba2b2c4da081df"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "DevTools now shows the subtree for Activity and dims it in hidden mode.",
+          "sha": "ed69815cebae33b0326cc69faa90f813bb924f3b",
+          "topic": "Layout and graphics"
+        }
+      ]
     }
   ]
 }

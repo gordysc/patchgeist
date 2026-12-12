@@ -350,6 +350,18 @@
           "sha": "69b5787a41b2c60bab944430c43484cf3375459e"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The React Compiler no longer adds an unneeded cache import for functions it discards.",
+          "sha": "008a6d4aeba7a1d93c097f8978b5bc657a117231",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

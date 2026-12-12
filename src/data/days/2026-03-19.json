@@ -192,6 +192,24 @@
           "sha": "b328bf74bd4fba4dc13b948505a4b309c87d2258"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "React Native's Fabric renderer now has basic View Transition support.",
+          "sha": "6a04c369f1b182c6b1d8153f173653c8d59a5965",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "View Transitions are now enabled in the internal React Native build.",
+          "sha": "d594643e5e5b662f064c584018ab3773754c792d",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

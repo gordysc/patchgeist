@@ -632,6 +632,30 @@
           "sha": "fc8b9cee843228a20ad4778472ded3a785f69ece"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "React Native now reads the view transition flag from its feature flags.",
+          "sha": "6a4aab55647bed92567edd127b0deb5ff72b1e20",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A boundary no longer gets stuck on its fallback when a nested fallback suspends.",
+          "sha": "f0e50bd4d29b3f89c3d6df0493e89282116f2db1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Activity is no longer revealed without a committed transition.",
+          "sha": "7b277e7c05e630b8ef6d5e36845cbd023330fadc",
+          "topic": "Code review and Git"
+        }
+      ]
     }
   ]
 }

@@ -324,6 +324,53 @@
           "tag": "@sveltejs/kit@2.57.0"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 4,
+      "releases": [
+        "v19.2.5",
+        "v19.1.6",
+        "v19.0.5"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "React 19.2.5 adds more cycle protections to Server Components.",
+          "tag": "v19.2.5",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "React 19.1.6 also gets the additional Server Components cycle protections.",
+          "tag": "v19.1.6",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "React 19.0.5 also gets the additional Server Components cycle protections.",
+          "tag": "v19.0.5",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Server Components now include more cycle protections than before.",
+          "sha": "404b38c764cf86e6f2ec42f873bb33ce114256d3",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The eslint-plugin-react-hooks bundle dev guard for the internal www build is fixed.",
+          "sha": "733d3aaf99e30627ec25174da9d39efbaa97dba3",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "DevTools no longer shows spurious warnings when creating a Suspense timeline from a Transition.",
+          "sha": "0c44b96e97c595198f30bdbe0f637f92ed74ed95",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

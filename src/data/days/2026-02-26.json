@@ -318,6 +318,30 @@
           "tag": "@sveltejs/adapter-node@5.5.4"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "React Native now exposes the event as a global variable during dispatch.",
+          "sha": "98ce535fdb6ff559a5dd76b58c1bcaa983804957",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Internal lint cleanup removed an unused variable from the codebase.",
+          "sha": "b4a8d298450fd1fd274445fe8554e5fc18c5e12c",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "React Native corrects the timeStamp property of SyntheticEvent.",
+          "sha": "a48e9e3f10fed06c813399ccae8a28db7dd76683",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

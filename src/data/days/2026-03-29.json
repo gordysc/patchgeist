@@ -308,6 +308,18 @@
           "sha": "7ffbb768fe4f0b90d61f3293a2ef09ba7337c578"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Server Components now transport the errors property of AggregateError.",
+          "sha": "74568e8627aa43469b74f2972f427a209639d0b6",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

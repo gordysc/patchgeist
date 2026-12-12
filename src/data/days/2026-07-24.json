@@ -341,6 +341,18 @@
           "sha": "a1bfeb9de906ae140b9cdc7d7eeaf0ee652a7bcc"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Fiber now removes properties from singletons only on release.",
+          "sha": "b685b40d870b90a975da28c8d22ecf0ba910b1a1",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

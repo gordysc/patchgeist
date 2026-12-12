@@ -414,6 +414,42 @@
           "sha": "3bc9234a3a556c85eb0ccd4947a4340046d29e15"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Custom renderer host config capability flags are now typed as booleans.",
+          "sha": "3c9e637e01e71813555a789a3db5777cfde9de1c",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Trusted Types integration code is now unconditional after its feature flag was landed.",
+          "sha": "b618bbb4422693bbb8d387180687b3f510300f42",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "A stray enableFastAddPropertiesInDiffing flag was removed from the codebase.",
+          "sha": "5efc6eda70dd9ec6a9d6d6c7131c279d524f38df",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Improved",
+          "text": "Effect event mutation phase behavior was landed and its feature flag was removed.",
+          "sha": "924dbea9b5391e238d035c46f42cac8a9bbea32b",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The component performance track is now enabled in internal www test runs.",
+          "sha": "791476cb6215613957cdac1073facc06db32f9ee",
+          "topic": "Performance"
+        }
+      ]
     }
   ]
 }

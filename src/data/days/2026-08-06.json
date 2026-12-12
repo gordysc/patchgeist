@@ -219,6 +219,18 @@
           "sha": "295e4cddebeaf32b3a6fb57bd5526227d24e32b0"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "DevTools now correctly extracts names from nested higher-order components.",
+          "sha": "ec61f187fe39b0aa8ec6b508f2553b2047dc30cc",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

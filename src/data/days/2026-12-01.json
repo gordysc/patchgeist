@@ -324,6 +324,24 @@
           "sha": "57b14a035afe546e47f7a8742c87d88caf46e345"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Unpaired surrogates are kept out of UTF-8 text chunks in Flight.",
+          "sha": "9ebee98d5cf9bafac3c6aa52ff39a9e53eaf4e9e",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Flight stops adding rows once a render's last task has completed.",
+          "sha": "f732f2ad70f3334c7631b4cf7da413b0471521ea",
+          "topic": "Agents and automation"
+        }
+      ]
     }
   ]
 }

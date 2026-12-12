@@ -220,6 +220,30 @@
           "sha": "242f2e7c5b350525b55a7b4c06c67e377f9cdd97"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The changelog now includes entries for patch releases across the 19.0, 19.1 and 19.2 lines.",
+          "sha": "92f4fda361a6fdc108fd5c8f4ae25058eca804b4",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Tests now cover multi-byte code units in the stream APIs.",
+          "sha": "cb71f2e2610ada0b9974a936d81c22f339167de3",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "The react-devtools-facade component lookup now accepts an includeHooks option.",
+          "sha": "d4e44545a984186fc97783e130896e9c2e5c1a63",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

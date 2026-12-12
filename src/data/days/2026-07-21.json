@@ -314,6 +314,53 @@
           "sha": "c99a6cfb7fec133aa85a6de59b43fc442aedc41a"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 3,
+      "releases": [
+        "v19.2.8",
+        "v19.1.9",
+        "v19.0.8"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "React 19.2.8 decodes Server Components payloads faster.",
+          "tag": "v19.2.8",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "React 19.1.9 also gets the faster Server Components decoding.",
+          "tag": "v19.1.9",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "React 19.0.8 also gets the faster Server Components decoding.",
+          "tag": "v19.0.8",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "DOM now handles blur on Fragments that sit below Document.",
+          "sha": "862e275a1c150edcefab6d8ba3306192ffd6edfa",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Server reply decoding in FlightReply has received performance improvements.",
+          "sha": "81e442eaf3fbfabd2367a0d8691ec0df13a3add0",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fiber detects useSyncExternalStore mutations missed while an Activity tree was hidden.",
+          "sha": "2860e00cf8780dc2d59b87f3ff28ac88b908660f",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

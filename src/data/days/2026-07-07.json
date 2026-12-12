@@ -257,6 +257,36 @@
           "sha": "dec671f6634570053a1439a62440f2edb3044aeb"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Fast Refresh now remounts correctly when an edit changes a component's kind.",
+          "sha": "eb343c7ccb2d475cbdf0231b4af3d1df7d4135d6",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Compiler now treats JSX tags that are not lowercase as components, in Rust.",
+          "sha": "12a4baeca157fa8ae0cbd6463595ea7f3af10c26",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Effects no longer run on moved children in StrictMode.",
+          "sha": "129154cedf159a4f4a76634889e98d06760278cc",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "React no longer sets innerHTML when its value has not changed.",
+          "sha": "b8f50c93942929e0736941d2065bce5598d6484b",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

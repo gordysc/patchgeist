@@ -244,6 +244,18 @@
           "sha": "8cc203abe729c004d6e15fc31d553286f9b06cea"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "React DOM no longer leaks FragmentInstance listeners, and capture options now follow the DOM spec.",
+          "sha": "142cfde89edab3d4eabd6335458b4c8736cebfb6",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

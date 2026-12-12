@@ -260,6 +260,24 @@
           "sha": "a0fbe2a3e985bc5cf5c14774ae7a231fd243d918"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Typos in the documentation have been fixed.",
+          "sha": "c0c29e89066df60c8340d4e853d38b5843c165ab",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Fixed",
+          "text": "useDeferredValue no longer gets stuck in its deferred state.",
+          "sha": "c0d218f0f3e02ed581f74096e56baa947213135d",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

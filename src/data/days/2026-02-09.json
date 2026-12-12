@@ -191,6 +191,36 @@
           "sha": "e83246ea9e0498cc3ca10417de66622d544eefde"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Duplicate debug information is no longer recorded for array children.",
+          "sha": "eab523e2a99583703b13536670dfdd8a3b1e26e0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "DevTools no longer captures durations for disconnected subtrees while profiling.",
+          "sha": "c6bb26bf833c5d91760daf28fa2750b81067ac30",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "DevTools now lets you rename props on Host Components.",
+          "sha": "6a939d0b54a0e1aded58652a307cfc083b691d67",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "DevTools no longer reports false re-renders for nodes that are filtered out.",
+          "sha": "24f215ce8b0e17a230fbb7317919a6ae0c324f35",
+          "topic": "Layout and graphics"
+        }
+      ]
     }
   ]
 }

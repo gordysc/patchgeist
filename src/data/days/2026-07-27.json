@@ -238,6 +238,24 @@
           "sha": "6a670dc778561e1fc504c2ccce864a46c2027dcf"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Flight chunks now define their then method with Object.defineProperty.",
+          "sha": "9ceb1e7d9e20bd0302cf6ab31b038c5ec673178d",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fiber no longer reacquires HostSingletons during dev effect validation.",
+          "sha": "756fdd476e82b0cad3776d7de083250b20f86524",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

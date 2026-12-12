@@ -365,6 +365,24 @@
           "tag": "@sveltejs/adapter-static@3.0.11"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "CI now validates Flight npm packages and checks browser cache hits.",
+          "sha": "2363bc2b85edc36889a739f3581a879eb75f4fb8",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "Most CI jobs now run on the Node 24 runtime.",
+          "sha": "ce01166db71f77c703f778d5aa2c6e8daa597f45",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

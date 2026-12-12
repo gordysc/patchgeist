@@ -231,6 +231,18 @@
           "sha": "af15c6cab2fbfe6bae51dc1fa77a9271df996a47"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "DOM scrolling now handles empty Fragments that sit below containers.",
+          "sha": "fa5212c188a1598cbc3a29b9abd753c83373a565",
+          "topic": "Layout and graphics"
+        }
+      ]
     }
   ]
 }

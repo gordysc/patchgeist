@@ -354,6 +354,24 @@
           "sha": "ee2f55b1e3338d2fa92a25fe53d095129edf1002"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The Rust compiler now preserves ref access location across phi joins.",
+          "sha": "f1f7ed2ac267a21dd2e3e67c4a606b9cf56e360b",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "DevTools' cdt-mcp end-to-end tests now use a newer chrome-devtools-mcp release.",
+          "sha": "8425b6915e8ebe2b12bf4bd42975bfccfa62fc5c",
+          "topic": "Agents and automation"
+        }
+      ]
     }
   ]
 }

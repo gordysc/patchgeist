@@ -180,6 +180,30 @@
           "sha": "a58aad785b69725210068b43c9bacca7abe0399a"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Fiber now collects Host Singleton children of Fragments.",
+          "sha": "3a717e42438afac81020cdec297dadb5613a4304",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Flight's thenable protocol now includes a pending weak state.",
+          "sha": "9b5b4d51e5be870d396a9568701259e5eb053668",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fiber now warns when use() is called conditionally based on cache state.",
+          "sha": "cbb046ab92b66dfc4ad1e1ea30d4b8beae6f2c24",
+          "topic": "Performance"
+        }
+      ]
     }
   ]
 }

@@ -624,6 +624,30 @@
           "tag": "@sveltejs/adapter-cloudflare@9.0.1"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Ledgers are now forwarded from a decoded response.",
+          "sha": "edae846a9a17442c00429f2b15375afbfa0376c9",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "The remaining built-in Ledger kinds have been added.",
+          "sha": "15d2420f54f3c1bb2b213e7cf5a959f2a582ed67",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "A full test suite for Ledgers was added.",
+          "sha": "25d9ce24b26baa12974348b93dfb6a99c388b956",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

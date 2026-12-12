@@ -272,6 +272,24 @@
           "sha": "03670ad1a5a54cc9813147b07233e1e76d1f938d"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "React DOM now uses an updated list of CSS shorthand properties.",
+          "sha": "3f0b9e61c467cd6e09cac6fb69f6e8f68cd3c5d7",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Server Component replies bail out early when the Blob backing entry is not a Blob.",
+          "sha": "12ba7d81297abac61012a36f20d4a9d22b9210d9",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

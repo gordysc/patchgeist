@@ -275,6 +275,30 @@
           "sha": "c6562a92cb908058cab3fabad075a94ad9cc6e39"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "ViewTransition now accepts new parentEnter and parentExit props in React.",
+          "sha": "ec0fca31f419e821018fc67bc88f2ce62ffb2050",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "The react-devtools-cdt-mcp package gained end-to-end coverage using chrome-devtools.",
+          "sha": "7df975a0c56de0e9d0d6d9c36a000185db58fc00",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fizz stops firing onAllReady after the shell has errored.",
+          "sha": "a1a6bc89742fbe8e1f9680a3051fdedc111fb378",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

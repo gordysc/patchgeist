@@ -301,6 +301,30 @@
           "sha": "f9c1859dc0b82223cf59a56a77c8d278e4d8d9ca"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Server Component performance measures in Flight now carry React metadata tags.",
+          "sha": "6c6f84fff59a9a3d4b433517409af151d2551b39",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A useDeferredValue re-render while in the initial state has been fixed.",
+          "sha": "976e87ce22e417ae87395d4d0a5488eba3b07b02",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "useDeferredValue no longer loses a ping when its deferred render suspends.",
+          "sha": "e358bedd839c99034ffef454030523bd73d225fd",
+          "topic": "Layout and graphics"
+        }
+      ]
     }
   ]
 }

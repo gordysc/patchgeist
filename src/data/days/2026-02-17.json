@@ -233,6 +233,18 @@
           "sha": "8c2384a346825d54eb4281f9da854388fb4d81b3"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The React Compiler now tracks locations for dependencies.",
+          "sha": "4ac47537dda5f370dffa185a2e26f8301bf73d45",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

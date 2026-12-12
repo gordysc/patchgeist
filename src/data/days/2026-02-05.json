@@ -391,6 +391,36 @@
           "sha": "b9da77cc805eed0a32bb02915dd757ab9b0006a8"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Parallel transitions are now disabled in the canary release channel.",
+          "sha": "95ffd6cd9c794842e5c8ab36150296afab1ae70c",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "DevTools now uses a distinct separator character between breadcrumbs.",
+          "sha": "1c66ac740c650083f008805ed605e8826832dd4c",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "DevTools no longer shows scrollbars in Suspense breadcrumbs.",
+          "sha": "8b276df415a29bee586473bfced9191b25166790",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "DevTools now throws an error when asked to clone a node that does not exist.",
+          "sha": "b9323509be66759201c6a752233370970c2a613f",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

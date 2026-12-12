@@ -328,6 +328,36 @@
           "tag": "@sveltejs/kit@2.69.2"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Fast Refresh now applies edits to a memo comparison function.",
+          "sha": "4400d6c802df45407e7303a6f84a8dcfabde84ff",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fast Refresh now sets the fiber tag from the resolved type when mounting.",
+          "sha": "3b9b59f7cb4ab9f00c84d9b8cdf2e45eb4bb4b88",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fast Refresh unifies how hot reload resolves component types.",
+          "sha": "df4bd1b4e99269ac9f3ce3a47ef2e23f76fb1b97",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Tests now assign the Error Proxy stack correctly on newer Node.js releases.",
+          "sha": "e3e813d4d6cd61746676f207f0847c744fb3ad64",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

@@ -148,6 +148,36 @@
           "sha": "a1b7154039ac540b5d6fea712cfdd34b9e049e0a"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Internal React Compiler validation passes now record errors on the environment.",
+          "sha": "e3e5d95cc457eb1ba54431bc95604aa931fc6adf",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The React Compiler gained internal infrastructure for accumulating errors in its environment.",
+          "sha": "eca778cf8bf88b2a62a5244f94a0084593ffbf14",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "New",
+          "text": "A fault tolerance planning document was added to the React Compiler project.",
+          "sha": "0dbb43bc57d27a79ecf4c78508089a36bd08ef5d",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Unused fallback compilation pipeline code was removed from the React Compiler.",
+          "sha": "8b6b11f703a1f92dd2bb2e0e3b93a1836dc06de6",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

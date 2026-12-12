@@ -162,6 +162,18 @@
           "sha": "bdd109985d7460c6af8b71602b05b8f673b08c81"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The React Compiler playground now parses compiler configs using json5.",
+          "sha": "2c2fd9d12c7159efef81e7ea6ec899943cf7ca33",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

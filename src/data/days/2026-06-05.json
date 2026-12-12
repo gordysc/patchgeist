@@ -228,6 +228,24 @@
           "sha": "8497697df335376007de1db282516235a2088675"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The Flow type checker was upgraded to a newer release in the React codebase.",
+          "sha": "900ae094d85b11c67d53dd14af50a2bda5db4495",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "A second Flow update moved the codebase to an earlier Flow release line.",
+          "sha": "fbb137059e4aacfaab1d36516e9b55050b4a0454",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

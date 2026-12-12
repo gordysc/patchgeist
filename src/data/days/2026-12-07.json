@@ -471,6 +471,42 @@
           "tag": "@sveltejs/kit@3.5.1"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Fabric text instances now keep their identity across updates.",
+          "sha": "2b2d8c5b601a16736093df30e2342d0958be4c1b",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "The eslint-plugin-react-hooks pipeline now uses flow-parser in place of hermes-parser.",
+          "sha": "ec57b8ff4b6e9ae7f2de1f71968648c99b252130",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fiber no longer leaves stale context below a Suspense fallback or hidden Activity.",
+          "sha": "106789f4e49e3222bd28f175b8551920a6284964",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "An old child is no longer left in the DOM after an Activity is hidden and revealed.",
+          "sha": "a092d47cc4515b4f4d9ee5c6f01b917a7f125df9",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Suspense retries or transitions no longer get stuck after an interruption.",
+          "sha": "133026cc1bf490e8df5f0019c8c9d07e08b2da46",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

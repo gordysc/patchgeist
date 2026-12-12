@@ -255,6 +255,30 @@
           "sha": "a70cc4f2ca24e7099c898456085ffe18d191657e"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "DevTools removes the old Timeline profiler code that was no longer used.",
+          "sha": "7dfc7ccd12d0294debc69b9b9b4e9dd1fd42e08a",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "DevTools removes the Timeline profiler tab and suggests using React Performance tracks instead.",
+          "sha": "c7cab6664db1b18c78044dde5317722acbeac1cd",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "The DevTools Profiler empty states were redesigned around one primary action for users.",
+          "sha": "0011363766afbea28f1bb76d165cbbbdee67b51f",
+          "topic": "Files and search"
+        }
+      ]
     }
   ]
 }

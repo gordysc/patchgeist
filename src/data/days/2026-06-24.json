@@ -365,6 +365,24 @@
           "sha": "9161740c0e4dc61e29d40ca95235639a0ce759c4"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Server Components warn more specifically when binary data has a toJSON method, such as Node Buffer.",
+          "sha": "e2659d9d50d5bfca44b72daf961ff28e3696ea1a",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "React DOM now supports fetchPriority for module resources loaded through Float.",
+          "sha": "39c2c1d45001021a99f507f83b946c6b08c8bbdf",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

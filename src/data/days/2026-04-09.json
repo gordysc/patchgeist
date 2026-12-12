@@ -318,6 +318,18 @@
           "tag": "@sveltejs/kit@2.57.1"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The React Hooks ESLint plugin www build now loads ReactFeatureFlags properly.",
+          "sha": "705268dcd16779b1f51f234cebaa588d761202ce",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

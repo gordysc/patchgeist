@@ -231,6 +231,36 @@
           "sha": "df32f6fe86cdd0b68b650e3e4631e5896453dcd3"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Performance tracks no longer enumerate typed array properties in development builds.",
+          "sha": "e71a6393e66b0d2add46ba2b2c5db563a0563828",
+          "topic": "Performance"
+        },
+        {
+          "kind": "New",
+          "text": "React DevTools adds a new parent stack tool to its toolset.",
+          "sha": "3508aee63d59b7d4eb8e82171b78ef214a2487ca",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fizz guards its shell-error callbacks instead of nulling them out on the request.",
+          "sha": "7ce677d40659f0fefd8ce122480716d0c8e926b4",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The react-devtools-cdt-mcp E2E tests now run in continuous integration.",
+          "sha": "6ca51ab1bd0d726eb4beb8a32f7ad162109710ed",
+          "topic": "Agents and automation"
+        }
+      ]
     }
   ]
 }

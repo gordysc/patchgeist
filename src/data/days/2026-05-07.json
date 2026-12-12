@@ -351,6 +351,18 @@
           "sha": "ea0b9a7ff85de5d83e113a09f4463b6a06826f97"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The Fiber renderer now tracks stylesheet preloads when they are explicitly preloaded.",
+          "sha": "d5736f098edee62c44f27b053e6e48f5fa443803",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

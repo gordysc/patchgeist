@@ -186,6 +186,30 @@
           "sha": "9d963e437f68946d8202cb045486a16c3465e0da"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The Rust compiler now keeps AST subtrees it does not inspect as raw JSON text.",
+          "sha": "b49e04151e1c2cd34f4612e43c5e38edf5da56e2",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Rust compiler now returns its compiled AST by value rather than as JSON.",
+          "sha": "ae6fe8a3e1d6806d4ed7c0f3930ad4de2f24ef2c",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The React Compiler no longer ships OXC and SWC plugins, which those projects now handle.",
+          "sha": "d3da2008202390d8bf532cb55d47e184b38c89a9",
+          "topic": "Workspace"
+        }
+      ]
     }
   ]
 }

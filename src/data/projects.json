@@ -66,5 +66,11 @@
     "name": "SvelteKit",
     "repo": "sveltejs/kit",
     "description": "The Svelte framework for building web apps, with routing, server rendering and adapters for any host."
+  },
+  {
+    "id": "react",
+    "name": "React",
+    "repo": "facebook/react",
+    "description": "The JavaScript library for building user interfaces for the web and native apps."
   }
 ]

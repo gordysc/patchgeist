@@ -234,6 +234,18 @@
           "sha": "40c625b0fd38c85081303c62cbb99a8a22ed633f"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Infinite render loop detection now warns about possible loops instead of interrupting.",
+          "sha": "b4546cd0d4db2b913d8e7503bee86e1844073b2e",
+          "topic": "Layout and graphics"
+        }
+      ]
     }
   ]
 }

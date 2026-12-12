@@ -363,6 +363,30 @@
           "sha": "1b79845e117f417b63fa399149816d73882c27ea"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Rust compiler crate publishing workflows were added to the repository.",
+          "sha": "fba23062c47c205839c1cff054ae8a5c380eec43",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fragment listeners are now cleaned up when their signal aborts.",
+          "sha": "21c89c9fa087b23897999a74a378851e3c50b25c",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "DevTools now correctly reconciles content that has a fallback Fiber.",
+          "sha": "0209ef8a77bcf423cb31029e050a0722a71ebd03",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

@@ -285,6 +285,30 @@
           "tag": "@sveltejs/kit@2.49.5"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The detection of changed Hooks has been improved in React.",
+          "sha": "53daaf5aba1827c2f6c6e01ae1318c36f5a1902e",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "DevTools shows a fallback in the inspected element pane when nothing is selected.",
+          "sha": "bb8a76c6cc77ea2976d690ea09f5a1b3d9b1792a",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "DevTools adds a React Element pane to the browser's Elements panel.",
+          "sha": "fae15df40ef878fda68756176d501a4cb83cc9bc",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

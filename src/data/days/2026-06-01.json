@@ -205,6 +205,47 @@
           "sha": "68130800586634f17812f3b0837d869a36725e98"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "releases": [
+        "v19.2.7",
+        "v19.1.8",
+        "v19.0.7"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "React 19.2.7 restores FormData entries in Server Actions that went missing in 19.2.6.",
+          "tag": "v19.2.7",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "React 19.1.8 restores FormData entries in Server Actions that went missing in 19.1.7.",
+          "tag": "v19.1.8",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "React 19.0.7 restores FormData entries in Server Actions that went missing in 19.0.6.",
+          "tag": "v19.0.7",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fizz server rendering now aborts tasks that suspend after an abort during render.",
+          "sha": "557e28fae7cbd4cf2714d556f6d8a3a42f7d8ce2",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Fizz server renderer now completes its abort work inside a scheduled task.",
+          "sha": "3c882b4ab64cbbd2b2ad3b75f75afdedd7c83c00",
+          "topic": "Agents and automation"
+        }
+      ]
     }
   ]
 }

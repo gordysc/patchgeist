@@ -301,6 +301,18 @@
           "sha": "2eed638671196bb4734d7e17f5f6d70a2b704b5d"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The test suite now uses a newer release of Jest.",
+          "sha": "2dc7da790d6388b95b83198ca9b588b2ad5f5c0b",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

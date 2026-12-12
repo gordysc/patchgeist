@@ -283,6 +283,18 @@
           "sha": "289afbf3314f50d6160ca75bdf99ed8fbf88cc47"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Fragment refs are now detached during the mutation phase of a commit.",
+          "sha": "eafeac097ba51e1eab809c07102126bd5f8e5425",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

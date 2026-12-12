@@ -219,6 +219,18 @@
           "sha": "0a9b67e5292b36c5af15917fbff4bd19114ee44a"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new react-flight-server-fb package supports Meta's internal bundler.",
+          "sha": "ad5dfc82b7107728da1430dd142f75b97b684dac",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

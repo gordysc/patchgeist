@@ -250,6 +250,24 @@
           "sha": "509dd146696b2c77ae3ac8ac2435773864520016"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The compiler now checks component params before scanning their bodies.",
+          "sha": "6e9c55c3a24f8b981c2883c2bb99b0aaf0e7d782",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler now treats a zero-argument new Date() call as impure during render.",
+          "sha": "ff8f88fcd2fb6e5db70e08c674c04b4314747d65",
+          "topic": "Layout and graphics"
+        }
+      ]
     }
   ]
 }

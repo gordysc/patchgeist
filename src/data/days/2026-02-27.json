@@ -261,6 +261,24 @@
           "sha": "c5b3f6098696b3569409282d41adbdfd2ca3fb93"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The enableHiddenSubtreeInsertionEffectCleanup internal flag was cleaned up in the codebase.",
+          "sha": "e0cc7202e14418b453c69c4f06dc00c64151f202",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "React DOM now supports the maskType prop on SVG elements.",
+          "sha": "843d69f077032064798f94b419a22ab5f35f5a6c",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

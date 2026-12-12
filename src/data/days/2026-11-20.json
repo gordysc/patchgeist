@@ -368,6 +368,30 @@
           "sha": "e62065c2ef514e3643827392730a3b2045ef07fb"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Ledger entries are now written to the response stream.",
+          "sha": "043ce5953cb1849280fc18edb8c20066896e4d83",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The interrupted-write test in Flight now writes the faulty chunk in its own flush.",
+          "sha": "e1a76b49105d67da3b7ba82e1b4d82637c7715f9",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Internal flag cleanup tried removing legacy mode again in the rn-fb configuration.",
+          "sha": "7b22099e3cfde41ea2fa27ebfbfc34623b4d1a4b",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

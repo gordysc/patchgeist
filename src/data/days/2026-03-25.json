@@ -264,6 +264,18 @@
           "sha": "bdbbe07e41622745d3b924bcfef43ccf2fcd7d8f"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The eslint-plugin-react-hooks build now supports ReactFeatureFlags internally.",
+          "sha": "3cb2c42013eda273ac449126ab9fcc115a09d39d",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

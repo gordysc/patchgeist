@@ -308,6 +308,42 @@
           "sha": "1155adbd23895df389a7669bc3a29e6f0d852def"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Gesture revert commits are now entangled with their matching Action commits.",
+          "sha": "35a81cecf7d5be11dbf589575b1c93fdf224ba4a",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Fixed",
+          "text": "View transitions inside SuspenseList no longer hit a null stateNode.",
+          "sha": "3926e2438fd65a0fb2c7807b5a633ba147408ab9",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "React commits the gesture lane when a gesture ends closer to its target state.",
+          "sha": "4028aaa50c92f1a546cd1aeac421bfabd66bef68",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Improved",
+          "text": "Gesture rendering can now keep the original work-in-progress tree as a suspended commit.",
+          "sha": "4cf906380d5d3282f1df3c8c34cf642e86a3a0a3",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "New",
+          "text": "Server Components can now serialize cyclic references when unwrapping lazy elements.",
+          "sha": "6baff7ac763c475087ab5ebf7eef5d0b9f4436df",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

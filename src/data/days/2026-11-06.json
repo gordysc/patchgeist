@@ -337,6 +337,24 @@
           "sha": "8e8b4f0a93e460826899fb0d75adc000336ea561"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Hooks now work correctly in Server Components that are streamed with Flight.",
+          "sha": "5b6109643a00e2681499234fd328d16c966deae4",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "An infinite loop caused by useDeferredValue during suspended hydration or retry is fixed.",
+          "sha": "d71b537241d26861df496413db2142c7ba192c25",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

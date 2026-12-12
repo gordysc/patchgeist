@@ -234,6 +234,18 @@
           "tag": "@sveltejs/enhanced-img@0.10.3"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Internal feature flag cleanup was made in the React Compiler.",
+          "sha": "b16b768fbd95fff334b15d36b8f141010d68869e",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

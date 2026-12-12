@@ -216,6 +216,30 @@
           "sha": "5d05ca6f606cf68417e4ed1ccb68cd77383f1f0f"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Internal test tooling for profiling commit trees moved into the versioned renderer.",
+          "sha": "65db1000b944c8a07b5947c06b38eb8364dce4f2",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Fixed",
+          "text": "DevTools now builds the commit tree correctly for initial operations.",
+          "sha": "2a879cdc95228b1b3b4cdc81cfc04599716b5562",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Improved",
+          "text": "Internal cleanup of the enableHalt feature flag was completed.",
+          "sha": "9a5996a6c144b4d6950b840f2098eff0117b5ac2",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

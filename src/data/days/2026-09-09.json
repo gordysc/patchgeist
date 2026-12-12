@@ -357,6 +357,165 @@
           "sha": "7bf4fee6cb41f663429b447a491c361a846837fd"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 5,
+      "releases": [
+        "v19.3.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "React DOM server APIs add an onBrowserBailout option for observing browser deferrals.",
+          "tag": "v19.3.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "React adds the ViewTransition and addTransitionType APIs for View Transition animations.",
+          "tag": "v19.3.0",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fast Refresh now finds and remounts edits to components wrapped in lazy.",
+          "tag": "v19.3.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fragment Refs add refs to Fragment so platforms can compose behavior.",
+          "tag": "v19.3.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "React now enables integration with the Trusted Types API.",
+          "tag": "v19.3.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Transitions now render independently, so a slow transition no longer holds up unrelated ones.",
+          "tag": "v19.3.0",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "New",
+          "text": "React adds a DEV-only warning when a component seems unblocked by a conditional use() call.",
+          "tag": "v19.3.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Several more Fast Refresh fixes and improvements landed in this release.",
+          "tag": "v19.3.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fast Refresh now applies edits to a memo() comparison function.",
+          "tag": "v19.3.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fast Refresh no longer crashes when an edit changes the kind of a component's type.",
+          "tag": "v19.3.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fast Refresh now uses a unified approach to resolving hot reload types.",
+          "tag": "v19.3.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "StrictMode effects are now double-invoked after Fast Refresh edits.",
+          "tag": "v19.3.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Performance Tracks no longer crash when accessing the $$typeof property.",
+          "tag": "v19.3.0",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "Performance Tracks now handle function names that are not strings.",
+          "tag": "v19.3.0",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "Performance Tracks use a minus sign instead of an en dash for removed props.",
+          "tag": "v19.3.0",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "Performance Tracks now handle arrays containing bigints in deep objects.",
+          "tag": "v19.3.0",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "Performance Tracks no longer enumerate typed array props in DEV builds.",
+          "tag": "v19.3.0",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "Performance Tracks now bail out of diffing wide objects and arrays.",
+          "tag": "v19.3.0",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Improved",
+          "text": "Performance Tracks clear potentially large performance measures in DEV builds.",
+          "tag": "v19.3.0",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Performance Tracks fix a missing else branch for renders without props changes.",
+          "tag": "v19.3.0",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Improved",
+          "text": "Activity has a set of fixes included in this release.",
+          "tag": "v19.3.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "A changelog entry for this React release was added.",
+          "sha": "a58f939795502a579c02d584600df5369d864c3b",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "React Native globals were moved to a private RN interface module.",
+          "sha": "1d34f91dfde6bba84d08b683aaba164c7194dacb",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "DevTools corrected the repository URL in the react-devtools-cdt-mcp package metadata.",
+          "sha": "4558a1691bf8eeac8c429d5efbbb7b51507b8b7c",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "The react-devtools-cdt-mcp package is now built when published to npm.",
+          "sha": "fa8375cdb6c2d2b678ec2b87216b3d3f826d7474",
+          "topic": "Agents and automation"
+        }
+      ]
     }
   ]
 }
