@@ -121,16 +121,34 @@ const histories = new Map();
 // Some release posts point to the full changelog in the project repository.
 // Read only the expected file at that tag, never a URL supplied by a release author.
 export async function publishedNotes(repo, tag, body, get = request) {
+  if (repo === 'vuejs/core' && /^v\d+\.\d+\.\d+$/.test(tag) && body.includes('refer to [CHANGELOG.md]'))
+    return changelogSection(await changelogFile(repo, 'CHANGELOG.md', tag, get), tag.slice(1));
   if (
     repo !== 'openclaw/openclaw' ||
     !/^v[0-9.]+$/.test(tag) ||
     !body.includes('openclaw-release-publication:docs-v1')
   )
     return body;
-  const url = new URL('https://api.github.com/repos/' + repo + '/contents/CHANGELOG/' + tag.slice(1) + '.md');
+  return changelogFile(repo, 'CHANGELOG/' + tag.slice(1) + '.md', tag, get);
+}
+
+async function changelogFile(repo, path, tag, get) {
+  const url = new URL('https://api.github.com/repos/' + repo + '/contents/' + path);
   url.searchParams.set('ref', tag);
   const file = await get(url, { headers: githubHeaders() });
   return file.encoding === 'base64' ? Buffer.from(file.content, 'base64').toString('utf8') : '';
+}
+
+// Keep only one version's notes from a changelog that lists every release.
+export function changelogSection(changelog, version) {
+  const lines = changelog.split(/\r?\n/);
+  const start = lines.findIndex((line) => /^#{1,2}\s/.test(line) && line.includes('[' + version + ']'));
+  if (start < 0) return '';
+  const end = lines.findIndex((line, i) => i > start && /^#{1,2}\s/.test(line));
+  return lines
+    .slice(start + 1, end < 0 ? undefined : end)
+    .join('\n')
+    .trim();
 }
 
 export async function releasesFor(repo, date) {
@@ -179,7 +197,7 @@ export function releaseCandidates(tag, notes) {
       .trim();
     if (
       text.length < 12 ||
-      /^(thanks|full changelog|new contributors|https?:|#\d+\s|chore|ci:|test:|docs:|refactor:|bump )/i.test(
+      /^(thanks|full changelog|new contributors|https?:|#\d+\s|chore|ci:|test:|docs:|deps:|refactor:|bump )/i.test(
         text,
       )
     )
@@ -202,7 +220,7 @@ export function releaseCandidates(tag, notes) {
       : /^(fix|resolv|correct|prevent)/i.test(text) || headings.some((h) => /^(?:bug )?fixes$/i.test(h))
         ? 'Fixed'
         : /^(added|new|introduc|support for|feat[(:])/i.test(text) ||
-            headings.some((h) => /^(?:new features|added)$/i.test(h))
+            headings.some((h) => /^(?:(?:new )?features|added)$/i.test(h))
           ? 'New'
           : 'Improved';
     candidates.push({ tag, text: text.slice(0, 600), kind, topic: topicFor(text) });

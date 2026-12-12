@@ -361,6 +361,51 @@
           "sha": "7ed4e63062deff7ac7ce994116c31ac6c46e5a4c"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 10,
+      "releases": [
+        "v3.5.29"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "withAsyncContext now prevents a component instance leak.",
+          "tag": "v3.5.29",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server rendering now renders className as an escaped string.",
+          "tag": "v3.5.29",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Transition now prevents an enter animation from starting while a leave is in progress.",
+          "tag": "v3.5.29",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "JSX types now allow more flexible class attribute declarations.",
+          "sha": "521157d0c3c56ae685a30164687ed88460f8cedf",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Transition now prevents an enter animation from starting while a leave is in progress.",
+          "sha": "df059f890460e4c703b62a54f410627ff29c489b",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "withAsyncContext now prevents a component instance leak.",
+          "sha": "702284f6a7d0dd6d4e648142e7977a3eb02d77f5",
+          "topic": "Editing and input"
+        }
+      ]
     }
   ]
 }

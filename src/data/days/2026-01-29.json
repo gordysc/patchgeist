@@ -304,6 +304,18 @@
           "sha": "3830f76b4a7631646b1832b77219e37b90b389c7"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Non-major dependency versions are now updated to their latest releases.",
+          "sha": "e9a078fbef39f4ed66995935879635d75f21c6c8",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

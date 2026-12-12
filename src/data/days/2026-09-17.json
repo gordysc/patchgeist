@@ -393,6 +393,105 @@
           "sha": "ed30c2ce5e06cc4b9ab31f9a3dd20635987a8d7a"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 20,
+      "releases": [
+        "v3.5.43"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Single-file component CSS variable parsing now ignores comment delimiters inside strings and CSS url functions.",
+          "tag": "v3.5.43",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single-file components now prepend a semicolon for await inside a switch case.",
+          "tag": "v3.5.43",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single-file components now restore the await scope correctly when leaving nested blocks.",
+          "tag": "v3.5.43",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single-file component compilation now reuses parsed parent tsconfig files when walking configs.",
+          "tag": "v3.5.43",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Leave hooks now run for hydration placeholders.",
+          "tag": "v3.5.43",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Array copy methods on reactive arrays now preserve readonly wrappers.",
+          "tag": "v3.5.43",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Children rendered with v-once are now unmounted after the parent rerenders.",
+          "tag": "v3.5.43",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The looseEqual helper now handles circular references.",
+          "tag": "v3.5.43",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Style values now preserve text that looks like a comment.",
+          "tag": "v3.5.43",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Nested Suspense boundaries no longer lose their patches during hydration.",
+          "tag": "v3.5.43",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Style values now preserve text that looks like a comment.",
+          "sha": "b9456cb40db714a6f573a1713d92e96d4c9e9533",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Array copy methods on reactive arrays now preserve readonly wrappers.",
+          "sha": "599f35bbb21f3d78b7aa0818342ab4f27442a333",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single-file components now prepend a semicolon for await inside a switch case.",
+          "sha": "9a1df69b63fecd743919af89a419783dd030b9f7",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single-file component compilation now reuses parsed parent tsconfig files when walking configs.",
+          "sha": "d6febaab8c0d95a6320e7e37276c00e8159e9cb2",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Children rendered with v-once are now unmounted after the parent rerenders.",
+          "sha": "d720338d5d29c1fac82abbe6f7066fe703ce624d",
+          "topic": "Layout and graphics"
+        }
+      ]
     }
   ]
 }

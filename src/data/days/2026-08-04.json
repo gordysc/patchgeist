@@ -363,6 +363,42 @@
           "sha": "2bee438f0a08154087c007e00515cb2eb1c2b6ed"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 20,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Transition now supports a Teleport component as its child.",
+          "sha": "77061fe88608a5ab77fec705ff65cb81779eb01c",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Vue now warns in development when innerHTML or textContent overrides an element's children.",
+          "sha": "684a8defd2fdcba7eafa0c817b97ae1fab2c8b75",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "v-model on text inputs now preserves what the user typed before hydration.",
+          "sha": "2468464798a0fc050f86f8fa0bb96a34851bd824",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Slots now handle nullish values passed through v-bind slot props.",
+          "sha": "2506700b289c5277eb465bf959ce0ea23329094d",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The scheduler now avoids a stack overflow when flushing very large post-flush callback arrays.",
+          "sha": "c04a45d15498ebba0de3ceae674b88ac43cb9e76",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

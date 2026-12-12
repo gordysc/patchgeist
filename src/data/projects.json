@@ -78,5 +78,11 @@
     "name": "Rust",
     "repo": "rust-lang/rust",
     "description": "The Rust programming language’s compiler, standard library and documentation tools."
+  },
+  {
+    "id": "vue",
+    "name": "Vue",
+    "repo": "vuejs/core",
+    "description": "The progressive JavaScript framework for building web user interfaces, with reactivity, single-file components and server rendering."
   }
 ]

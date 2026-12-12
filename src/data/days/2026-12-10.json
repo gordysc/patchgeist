@@ -676,6 +676,36 @@
           "sha": "f90a5c91a00d1f725174d9c4c36565cbcc7a6ac0"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The template compiler now marks cached single-space text vnodes as cached.",
+          "sha": "597cc5461a1fe6156e97a5ec178d8419246516d4",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The template compiler now keeps the colon before a directive argument inside v-pre.",
+          "sha": "c38f697f17840716c2ce6cdaba26ed7853b1c1e3",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Cloned component vnodes whose source lies outside the current block are now tracked correctly.",
+          "sha": "374a046fd4445af9ab3a7d573f951344c5b84ac9",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Compat mode does not leak listeners into $props during props updates anymore.",
+          "sha": "2fec7d53e6075b00df500c54a60373a27c11cab9",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

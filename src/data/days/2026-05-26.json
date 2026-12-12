@@ -170,6 +170,18 @@
           "topic": "Performance"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The postcss dependency is now updated to a newer patch release.",
+          "sha": "6e2bf14df30333e0bc5438478780d6c7b2d7b231",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

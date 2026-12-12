@@ -312,6 +312,105 @@
           "sha": "b5e4b4ca797f82bd8c03e0c59f469bde6b24af4c"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 24,
+      "releases": [
+        "v3.5.31"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Single-file components now allow Node.js subpath import patterns in asset URLs.",
+          "tag": "v3.5.31",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "defineModel now supports a template literal as the model name.",
+          "tag": "v3.5.31",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "toRef now normalizes property keys before dependency lookup, and its types are improved.",
+          "tag": "v3.5.31",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Memoized v-for vnodes that are detached are now invalidated after unmount.",
+          "tag": "v3.5.31",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "mergeProps now preserves nullish event handlers.",
+          "tag": "v3.5.31",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A v-model listener is no longer merged when its value is null or undefined.",
+          "tag": "v3.5.31",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Teleport mounting and updates are now deferred until Suspense resolves.",
+          "tag": "v3.5.31",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "v-model now checks the active element correctly when inside Shadow DOM.",
+          "tag": "v3.5.31",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server rendering now cleans up component effect scopes after the render finishes.",
+          "tag": "v3.5.31",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Suspense no longer unmounts the active branch twice when wrapped in a Transition.",
+          "tag": "v3.5.31",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "New",
+          "text": "Single-file components now allow Node.js subpath import patterns in asset URLs.",
+          "sha": "95c33560c9af369d44a7670d0c3b93fb62323be2",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Suspense now updates its vnode element correctly when a branch updates itself.",
+          "sha": "a2c17004c84e5ce3c4e82e35b806ba381144eed3",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A v-model listener is no longer merged when its value is null or undefined.",
+          "sha": "b39e0329f67354702f4e417e55c15c61d2439657",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Teleport mounting and updates are now deferred until Suspense resolves.",
+          "sha": "88ed04501555b9257df8d7ad86d844c2c2136e50",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Memoized v-for vnodes that are detached are now invalidated after unmount.",
+          "sha": "560def426fc38c1710fda7ddd1ac634d67897960",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

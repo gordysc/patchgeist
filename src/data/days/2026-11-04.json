@@ -374,6 +374,36 @@
           "sha": "b5419bb63d25f8cba414b843cd2b54457dd98a35"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Transition in out-in mode now handles a leave that finishes immediately.",
+          "sha": "70599b52fbf1a9e91ee2bf112090c7e520937b56",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Suspense now skips a root replacement in a retained nested boundary that is showing its fallback.",
+          "sha": "a47af770142812f04a4637a616cea3dc0d072eaa",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Transition now switches modes correctly around a keyed Suspense boundary.",
+          "sha": "ff0b341687dcd8699f1b29b4f64ab5f28c5f9b54",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Components whose root has no element now anchor on the async placeholder.",
+          "sha": "b5abf8c23b48fd276a8611120c12d0676e795762",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

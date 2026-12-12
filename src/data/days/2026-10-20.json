@@ -336,6 +336,18 @@
           "sha": "689d717c6dd2651b14e1f3979fe79f6494eb299b"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The disablepictureinpicture and disableremoteplayback attributes are now treated as boolean attributes.",
+          "sha": "ef81ddcfc94399c043b349a986a1b231b6bac7d6",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

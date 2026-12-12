@@ -806,6 +806,30 @@
           "sha": "3bbd0660f4ed2a8c96dbc798f52599be76837aaf"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The scheduler flush during hydration is now scoped so it affects only the relevant work.",
+          "sha": "fc6940a2c4ec009d686bc8757fa6829915d02a31",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Compat mode now avoids caching parent and propsData in the options cache.",
+          "sha": "a077f3af44400f1146085215011c2bf2a2bc6c7e",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Public instance typings now guard against RawBindings being typed as any.",
+          "sha": "d2a06f56356326e10171d6b8cd7aba4b08a2fbce",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

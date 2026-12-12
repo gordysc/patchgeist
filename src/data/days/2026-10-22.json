@@ -325,6 +325,18 @@
           "sha": "7189d39d9ce936881b8132c6addeaf3e295cd455"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "v-model on a select now respects the number modifier for Set values.",
+          "sha": "0ff253bfba3ee8d3d65448bd44ad890fd01b0ecd",
+          "topic": "Agents and automation"
+        }
+      ]
     }
   ]
 }

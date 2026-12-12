@@ -305,6 +305,117 @@
           "sha": "a7af37d3c19627b0157355d858c774fe4c4449b0"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 13,
+      "releases": [
+        "v3.5.44"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The compat build now exposes the setup proxy that compiled script setup components need.",
+          "tag": "v3.5.44",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The compiler now wraps the v-for key in parentheses inside the v-memo cache guard.",
+          "tag": "v3.5.44",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Fixed",
+          "text": "v-html now stringifies 0 and false correctly.",
+          "tag": "v3.5.44",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "v-show now gets the Transition persisted flag injected in production builds.",
+          "tag": "v3.5.44",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single-file components now report an error when defineModel prop options reference a destructured prop.",
+          "tag": "v3.5.44",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Async custom elements removed while their component loads are now skipped instead of mounted.",
+          "tag": "v3.5.44",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "hydrateOnVisible now observes the children of a root that uses display contents.",
+          "tag": "v3.5.44",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "KeepAlive now unmounts a pruned current component whose vnode was cloned on mount.",
+          "tag": "v3.5.44",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reactive arrays no longer mutate native array iterators.",
+          "tag": "v3.5.44",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Watcher callbacks run inside another effect do not track dependencies.",
+          "tag": "v3.5.44",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A watcher created with the once option now stops when its callback throws.",
+          "tag": "v3.5.44",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Shallow reactive collections now preserve their shallow semantics.",
+          "tag": "v3.5.44",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Comparing full props now detects newly added prop keys.",
+          "tag": "v3.5.44",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server rendering now propagates errors thrown by async setup.",
+          "sha": "693037486f38b3d3acf4cdf7b9850917c44cf9cb",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Transition now handles component roots that are wrapped in comments.",
+          "sha": "ff3501429d4970c37194708b055492a56d9e5be5",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Watcher callbacks run inside another effect do not track dependencies.",
+          "sha": "db00fe9819eb17f0a5bde7e1fcfafe5984e267a3",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "v-html now stringifies 0 and false correctly.",
+          "sha": "9f3b4377c4bb5ff32b35ff08ce7670f6be6f5dbb",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

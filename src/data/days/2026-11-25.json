@@ -684,6 +684,18 @@
           "sha": "936ec7b82d23932005659500b0b8308839386592"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "JSX typings now include text content properties that were previously missing.",
+          "sha": "50aaa3c75d4caed0a73b85e870ed907a76f9ec44",
+          "topic": "Editing and input"
+        }
+      ]
     }
   ]
 }

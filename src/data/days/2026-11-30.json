@@ -362,6 +362,18 @@
           "sha": "ecc2ee2ecb4b8eaa36c502162a5c1f03d4691227"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Single-file components now follow re-exports to the real declaration when resolving types.",
+          "sha": "6a04291c82f6e4f82864d5ac3b13970862d8bf91",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

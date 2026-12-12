@@ -353,6 +353,18 @@
           "sha": "c37dd4b726233efb78460caeb7657989f999dbb4"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Hydration in production builds now unwraps cached Transition appear children correctly.",
+          "sha": "bbadb238d9f5bc1f2fbe3412bf2c53df95ead63e",
+          "topic": "Performance"
+        }
+      ]
     }
   ]
 }

@@ -383,6 +383,18 @@
           "sha": "7f04ca52bddaf079d06bb4b9c8088089117ed8af"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Watchers created with the once option now prevent reentrant callback runs.",
+          "sha": "009507782ab7bd1ee3b280b91406e54b904f12d5",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

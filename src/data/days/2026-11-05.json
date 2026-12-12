@@ -419,6 +419,135 @@
           "sha": "47471972cedb617c314b11717eb250c5bddf34ef"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 22,
+      "releases": [
+        "v3.5.45"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Single-file component compilation now skips enumerating tsconfig includes when they are unused.",
+          "tag": "v3.5.45",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The compiler now copies node locations when cloning instead of recomputing them.",
+          "tag": "v3.5.45",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The compiler now preserves the semantics of static boolean bindings.",
+          "tag": "v3.5.45",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single-file components now respect catch and switch lexical scopes.",
+          "tag": "v3.5.45",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hot module reload now retries reloads after pending async roots resolve.",
+          "tag": "v3.5.45",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hydration now updates a component element only when it replaces the component host node.",
+          "tag": "v3.5.45",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "KeepAlive now caches a resolved Suspense child right away.",
+          "tag": "v3.5.45",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Fixed",
+          "text": "KeepAlive now unmounts a child that was deactivated before it was cached.",
+          "tag": "v3.5.45",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Fixed",
+          "text": "onScopeDispose callbacks now run in a stopped effect scope.",
+          "tag": "v3.5.45",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Components whose root has no element now anchor on the async placeholder.",
+          "tag": "v3.5.45",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Directive mounted hooks are now called with the latest binding.",
+          "tag": "v3.5.45",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The placeholder of an unmounted pending async component is now removed.",
+          "tag": "v3.5.45",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A component whose async setup rejects no longer renders anything.",
+          "tag": "v3.5.45",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stopped error boundaries are now skipped for async failures.",
+          "tag": "v3.5.45",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The disablepictureinpicture and disableremoteplayback attributes are now treated as boolean attributes.",
+          "tag": "v3.5.45",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Single-file component compilation now skips enumerating tsconfig includes when they are unused.",
+          "sha": "16124033bb800f3c0baa6557770eb781cb95a419",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Suspense now drops the unmount hooks of a pending branch when the boundary is unmounted.",
+          "sha": "d04b66234c7aea96bd4c23aeb4f78d4f72d0c2f1",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Improved",
+          "text": "Passing setup context attrs as vnode props now copies the raw attrs.",
+          "sha": "823c74459a0a9d76be623b5cc335d980dd2d5229",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Suspense now keeps a discarded component marked as unmounted.",
+          "sha": "1dc8cdf9362ff20345bea6f456a0341e1506b577",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Suspense now keeps its timeout counting when the root is switched again while pending.",
+          "sha": "a045acda24053a948e66e09d296a5133f0d34cec",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

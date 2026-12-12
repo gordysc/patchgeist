@@ -314,6 +314,18 @@
           "sha": "80fdf73bad6588d5a1a20d6e83ce6d702273a27f"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Server rendering now rejects carriage returns in attribute names.",
+          "sha": "a2b40db9a83b36ed9da3a16403cf8f040262d73f",
+          "topic": "Layout and graphics"
+        }
+      ]
     }
   ]
 }

@@ -297,6 +297,42 @@
           "sha": "05f8a75f64a65e51a2f9fef13a9167e0602bb6b5"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Server rendering compilation now renders static style attributes at compile time.",
+          "sha": "2629c891931019ebb93faf9e9e7919a108b344e9",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A component whose async setup rejects no longer renders anything.",
+          "sha": "f64bfa57e0acba8150325abe598fe4e287e17692",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Suspense now patches same-root updates of nested boundaries inside retained content.",
+          "sha": "2dbcea8fd10d6c314fd1b0ac9d0d32da912664f4",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Suspense now keeps the async root update retry across a discarded pending branch.",
+          "sha": "06bea732eb3db651cbe1feeb0a46e8e4c48ecf42",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Suspense now resolves the boundary when async setup rejects without an error handler in development.",
+          "sha": "a14aa0bdc5d7640f4941db785d7a51ec7b005f13",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

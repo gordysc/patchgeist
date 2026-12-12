@@ -511,6 +511,18 @@
           "sha": "0d3f87bf13ecd2f6eb8b98147dae59ceb98262ae"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Server rendering now injects CSS variables into the root element of a Transition.",
+          "sha": "44234e82bf4fcb234968061d7a51e37ea9f39e71",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

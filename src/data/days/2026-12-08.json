@@ -696,6 +696,24 @@
           "sha": "ce7d8357cfe12310c14878e828316f8e6741733b"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Suspense now releases the dependency of an async child that a timeout fallback has unmounted.",
+          "sha": "13c67bd85bc1c8205a7c03ac4f2d25d226326596",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hydration now skips re-assigning innerHTML or textContent when the value is unchanged.",
+          "sha": "836af0e536da43b1ba093a99c99c54674830e970",
+          "topic": "Editing and input"
+        }
+      ]
     }
   ]
 }

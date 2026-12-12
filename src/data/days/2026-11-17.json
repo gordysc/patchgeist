@@ -585,6 +585,24 @@
           "sha": "023e87181e28bb5d87aa5ad1b092c9c501039a8f"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Single-file components now match tsconfig include and exclude patterns relative to the config file.",
+          "sha": "f897fa3478ad3e1ba2060933d09af2ba854faebb",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single-file components now resolve configDir relative to the tsconfig files that reference it.",
+          "sha": "2e2f7c6bef54a85a3ce8db768b11c5562385b65d",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

@@ -336,6 +336,48 @@
           "sha": "881bfb672ccf27fda25d30c65b93db43acbc7383"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The compiler now hints at using the defineModel ref when v-model is used directly on a prop.",
+          "sha": "9ea9b6c2fcf644f41f4db718f9681b6ccaa8fcee",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Shallow reactive collections now preserve their shallow semantics.",
+          "sha": "b600466135e0910d142d14f56ffec933c1c420a2",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reactive arrays no longer mutate native array iterators.",
+          "sha": "7f9d45d15bd10b6b9b136eb2b3a8879b449fec0d",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Comparing full props now detects newly added prop keys.",
+          "sha": "702fa61be9344852989bcd178681adec13264469",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server rendering now honors falsy vnode content overrides.",
+          "sha": "c11c5c8f07c8527b537b9ce6d801f80bbdd12129",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rendering a root now flushes only the jobs that the root render itself queued.",
+          "sha": "0bea14b962f1f6e27d2d994132efc2269945ab0f",
+          "topic": "Layout and graphics"
+        }
+      ]
     }
   ]
 }

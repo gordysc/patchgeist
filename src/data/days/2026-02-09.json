@@ -257,6 +257,99 @@
           "sha": "5fa914c13ab73fedd774eff2d55a5a65f2f32d64"
         }
       ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 23,
+      "releases": [
+        "v3.5.28"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Transition done callbacks no longer receive an unexpected cancelled parameter.",
+          "tag": "v3.5.28",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single-file components now also try resolving imports from mts and cts files.",
+          "tag": "v3.5.28",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single-file components using withDefaults now generate the params that were previously missing.",
+          "tag": "v3.5.28",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Effect scopes are now flagged to skip reactivity, which prevents them from being converted to reactive objects.",
+          "tag": "v3.5.28",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Cached text vnodes no longer retain their element reference during static traversal.",
+          "tag": "v3.5.28",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Child components now do not update needlessly when their style remains unchanged.",
+          "tag": "v3.5.28",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Async components now handle an update that happens before they resolve correctly.",
+          "tag": "v3.5.28",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "withModifiers now handles a null or undefined handler without errors.",
+          "tag": "v3.5.28",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Teleport now handles the target anchor correctly when it is disabled.",
+          "tag": "v3.5.28",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Single-file components now also try resolving imports from mts and cts files.",
+          "sha": "c09d41ffe150903b1fcd69a6f6bdeea2d2c6c243",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Cached text vnodes no longer retain their element reference during static traversal.",
+          "sha": "4ace79ac4c66a4f96cd330b47474ce117bc851ab",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "An outdated dependency update entry is now removed from the changelog.",
+          "sha": "68dbcf7261ec57804eafaa5c00a96958d59197c9",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Async components now handle an update that happens before they resolve correctly.",
+          "sha": "e71c26c03d44c9c93569ed7ebfe7dabaf3bbdb06",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Child components now do not update needlessly when their style remains unchanged.",
+          "sha": "57866b5af1aff7ce1026b529443b81465c56f802",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

@@ -7,6 +7,7 @@ import {
   pending,
   commitsFor,
   releaseHistory,
+  changelogSection,
   publishedNotes,
   releaseCandidates,
   shortlist,
@@ -329,5 +330,39 @@ test('authenticated release pagination requests only changelog fields and reject
   await assert.rejects(
     releaseHistory('example/tool', async () => ({ errors: [{ message: 'partial' }] }), true),
     /partial/,
+  );
+});
+
+test('Vue releases read their version from the changelog at the pinned tag', async () => {
+  const changelog = [
+    '## [3.5.28](https://github.com/vuejs/core/compare/v3.5.27...v3.5.28) (2026-02-09)',
+    '### Features',
+    '* **runtime-core:** support custom element slots',
+    '## [3.5.27](https://github.com/vuejs/core/compare/v3.5.26...v3.5.27) (2026-01-19)',
+    '### Bug Fixes',
+    '* **ssr:** handle v-bind modifiers during render attrs',
+    '* **deps:** update all non-major dependencies',
+  ].join('\n');
+  const notes = await publishedNotes(
+    'vuejs/core',
+    'v3.5.27',
+    'For stable releases, please refer to [CHANGELOG.md](https://github.com/vuejs/core/blob/main/CHANGELOG.md) for details.',
+    async (url) => {
+      assert.equal(url.href, 'https://api.github.com/repos/vuejs/core/contents/CHANGELOG.md?ref=v3.5.27');
+      return { encoding: 'base64', content: Buffer.from(changelog).toString('base64') };
+    },
+  );
+  assert.equal(
+    notes,
+    '### Bug Fixes\n* **ssr:** handle v-bind modifiers during render attrs\n* **deps:** update all non-major dependencies',
+  );
+  assert.deepEqual(
+    releaseCandidates('v3.5.27', notes).map((item) => item.text),
+    ['ssr: handle v-bind modifiers during render attrs'],
+  );
+  assert.equal(changelogSection(changelog, '3.5.29'), '');
+  assert.deepEqual(
+    releaseCandidates('v3.5.28', changelogSection(changelog, '3.5.28')).map((item) => item.kind),
+    ['New'],
   );
 });
