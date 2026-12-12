@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-09",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 327,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Grid rows and columns can size themselves to fit their contents.",
+          "sha": "1470a79c2af47ecda8995cb11f9171d21a25c22e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rune prepares custom visual effects in the background so the interface can stay responsive.",
+          "sha": "d0dbbc296166c39b81b6438efa0fed3f52248e9e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Apps now detect changes in pen pressure even when the pen stays still during a long drag.",
+          "sha": "feb07974d61a5fc1b815d1fd7bfb92b1c6128a1a"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 217,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new panel on web and mobile shows the agents working under your main agent.",
+          "sha": "db982ed7f4ddab607432382cd5b49574cdb6d28d"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Projects page loads faster for people with hundreds of projects.",
+          "sha": "247dbcafd1b69a92664cde3e21d249b687e0a8b8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Changing two project settings quickly no longer undoes the first change.",
+          "sha": "5067180ad72702dea2983478ae00d5260e946c43"
+        }
+      ]
+    }
+  ]
+}

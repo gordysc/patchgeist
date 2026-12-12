@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-06",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 91,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Apps can use the same screen navigation stack across platforms.",
+          "sha": "6b6f7e5840a72bfe71158cecb58b9e074aec627c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Scrolling through grids reuses rows that Rune has already drawn.",
+          "sha": "360374b80324e4ea555047307108070ddbf24d2c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Dragging an item no longer triggers hover effects on unrelated controls.",
+          "sha": "5b14bde0248acf2951ce6eb97020a12f47d10b15"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 206,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "You can turn on read-aloud to hear responses across devices.",
+          "sha": "66ff3db82ebf19d0d278935b043fb972953dc070"
+        },
+        {
+          "kind": "Improved",
+          "text": "Earlier messages start loading as you scroll back through a conversation.",
+          "sha": "db11a56cfaaa56e7029443f0fc148aa5fca8f771"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Claude threads can recover when an idle session loses its conversation.",
+          "sha": "de0bc69004a98d8dfcfb06dfd80c8cda415dac0a"
+        }
+      ]
+    }
+  ]
+}

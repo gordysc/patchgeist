@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-11",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 313,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Text can now follow a curved path, like the edge of a circular dial.",
+          "sha": "9370c30d3881308676793cd5ddfd90aba18a63eb"
+        },
+        {
+          "kind": "Improved",
+          "text": "Idle windows use less GPU memory, even with the performance panel open.",
+          "sha": "386995af3ec3495e8a0aacd69f60d6b0a72396cf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Dragging a table divider now resizes the two columns on either side of it.",
+          "sha": "5cd8acdfc66e39a477d82848b50c2b7732e51698"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 409,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Drag a thread onto a project folder to move it there.",
+          "sha": "945f7001efb8443c753346cd27c95cef9f04f546"
+        },
+        {
+          "kind": "Improved",
+          "text": "Voice notes sent from mobile now use half as much data.",
+          "sha": "a3bd62a786f95d25901304039b3e935ee7fab92b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "One-line setup scripts now finish correctly in zsh with line editor plugins.",
+          "sha": "f0b0b976f49aab99f18af5fcf761963a45796f99"
+        }
+      ]
+    }
+  ]
+}

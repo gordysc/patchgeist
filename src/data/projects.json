@@ -1,0 +1,14 @@
+[
+  {
+    "id": "rune",
+    "name": "Rune",
+    "repo": "anomalyco/rune",
+    "description": "A Rust framework for building native apps on desktop, mobile and the web."
+  },
+  {
+    "id": "t3code",
+    "name": "T3 Code",
+    "repo": "pingdotgg/t3code",
+    "description": "A workspace for running coding agents like Codex and Claude Code from a computer or phone."
+  }
+]

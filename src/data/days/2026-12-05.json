@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-05",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 192,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Apps can customize the shape of the typing cursor and how it pulses.",
+          "sha": "56ed47d499fbf71d2f6d34377ca6d5701a1fd33c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rune skips some pointer checks when nothing on screen has moved.",
+          "sha": "e7a02cd34be0067f3f2841855eda4f8d9bbd84b9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hidden pop-ups can retry drawing when another window moves out of the way on macOS.",
+          "sha": "bb2342cda0d0faa8460d80d8beca6ba72fbebdee"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 283,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The mobile model picker puts older models behind a “Show more” button.",
+          "sha": "32d8583a1c745027d8c4b23b36a8f82da3dfd35a"
+        },
+        {
+          "kind": "Improved",
+          "text": "The mobile app does less work to load photos.",
+          "sha": "4d11ab3b426fca686e00d2e12d429c298f309357"
+        },
+        {
+          "kind": "Fixed",
+          "text": "You can move threads again in projects that use Git submodules.",
+          "sha": "167440c952527ac3202e58b761d9f4761b4c84a1"
+        }
+      ]
+    }
+  ]
+}

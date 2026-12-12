@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-07",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 103,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Apps can pause and resume animated images across an entire window.",
+          "sha": "78ef8c6ba03ff4560ec1cb63bffd77e660d96559"
+        },
+        {
+          "kind": "Improved",
+          "text": "Android apps can reuse graphics work saved from a previous launch.",
+          "sha": "7de5a329cbf8e3db46e404d6ce95667c7ebc7fab"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Touch scrolling adjusts when the scrollable area changes while your finger is down.",
+          "sha": "105be317a92eb1f86e0dbf113ab6a39add1231c7"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 233,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Take a photo directly from the mobile attachment menu.",
+          "sha": "359eededacd1001f8d35ccff5abc2e3bca5de049"
+        },
+        {
+          "kind": "Improved",
+          "text": "Select several threads at once to snooze or sort them on mobile.",
+          "sha": "4ecbea7a925aba6f4d57b42f2c2863c11a2bec3c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Whole-word searches now find matches buried below hundreds of partial results.",
+          "sha": "5034b6711db49302bd4e81477c8c018a47f6290a"
+        }
+      ]
+    }
+  ]
+}

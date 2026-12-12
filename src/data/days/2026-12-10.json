@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-10",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 646,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Mac apps can now accept files dropped onto their menu bar icons.",
+          "sha": "86e090c2a65fb5b28238334b1bf1a72b3e7afdd8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Long lists reuse more of what’s already on screen as you scroll at fractional zoom levels.",
+          "sha": "d995e3a9289d360114e0713fef5e006ce908559e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Invalid characters in a color code no longer crash Lottie animations.",
+          "sha": "e18a98793ab11cbde5d1fb896b7deb53ea026e2f"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 368,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Linked environments are available to everyone without turning on Labs.",
+          "sha": "7eb91c3ad81ad7d7499eff1f8d04cd5ca6a4f0eb"
+        },
+        {
+          "kind": "Improved",
+          "text": "The mobile app shows fresh content on the home screen sooner after reopening.",
+          "sha": "ac43523dc6df17351d75da588033fb342a698eff"
+        },
+        {
+          "kind": "Fixed",
+          "text": "EPUB previews now keep the borders and dividing lines of the original tables.",
+          "sha": "d0b7e8529669e78d0736e6ee3f92ff394d5d538f"
+        }
+      ]
+    }
+  ]
+}

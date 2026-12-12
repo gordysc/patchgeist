@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-08",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 173,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Windows and Linux apps can now embed Rune inside an existing window.",
+          "sha": "4a601966803e41737b0e95bdd28c2a017b92ced5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rune skips drawing some objects hidden behind solid layers.",
+          "sha": "72d748a216f7f30f5dfe5d7fff569c70f0f20657"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Video surfaces now handle 10-bit images with a wider range of colors.",
+          "sha": "fbfefb94964cc673dfda94cc8bf53ff6f313b924"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 262,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "An experimental desktop feature lets you open a thread in its own window.",
+          "sha": "194c0fba615bd1619e5b4cf2591d3b5b74d7ac04"
+        },
+        {
+          "kind": "Improved",
+          "text": "Opening an Azure DevOps work item takes fewer requests.",
+          "sha": "aa1e4041ce39c850a78a561cf04c5b2aa9091abb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Queued comments stay on the line you quoted after you refresh the page.",
+          "sha": "10e01ce3deaae824beca2a3ea009826bee2837eb"
+        }
+      ]
+    }
+  ]
+}
