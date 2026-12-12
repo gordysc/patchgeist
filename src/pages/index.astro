@@ -1,0 +1,154 @@
+---
+import '@fontsource-variable/dm-sans';
+import '../styles/global.css';
+import { ArrowUpRight, CalendarDays, ChevronDown, Copy, Link, GitCommitHorizontal, LayoutGrid, Moon, Rss, Search, Sparkles, Sun, Wrench, X, Zap } from '@lucide/astro';
+import projects from '../data/projects.json';
+import { feed, base, displayDate } from '../feed';
+
+const icon = { New: Sparkles, Improved: Zap, Fixed: Wrench };
+const rss = new URL(base + 'rss.xml', Astro.site);
+const source = 'https://github.com/gordysc/patchgeist';
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Patchgeist — Daily open source changelog</title>
+    <meta name="description" content="Catch up on Rune and T3 Code with daily open source highlights in plain English, linked to the original commits." />
+    <link rel="icon" href={base + 'ghost.svg'} />
+    <link rel="canonical" href={new URL(base, Astro.site)} />
+    <link rel="alternate" type="application/rss+xml" title="Patchgeist" href={rss} />
+    <script is:inline>
+      try {
+        if ((localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')) === 'dark')
+          document.documentElement.dataset.theme = 'dark';
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <header>
+      <nav class="wrap">
+        <a class="brand" href={base}><img src={base + 'ghost.svg'} width="33" height="33" alt="" />Patchgeist</a>
+        <a class="nav-link selected" aria-current="page" href={base}>Changelog</a>
+        <button class="nav-link" data-dialog="projects">Projects</button>
+        <button class="nav-link" data-dialog="about">About</button>
+        <span class="divider"></span>
+        <button class="square theme" aria-label="Toggle dark mode" title="Toggle dark mode"><Moon /><Sun /></button>
+        <button class="primary" data-dialog="subscribe"><Rss size={17} /> RSS feed</button>
+      </nav>
+    </header>
+    <main>
+      <section class="sky">
+        <img class="valley" alt="" src={base + 'valley.png'} fetchpriority="high" />
+        <div class="wrap">
+          <div>
+            <h1>Daily changelog</h1>
+            <p>Open source updates, in plain English.</p>
+          </div>
+          <div class="spirit" aria-hidden="true">
+            <img src={base + 'courier.svg'} alt="" />
+            <i></i><i></i><i></i><i></i>
+          </div>
+        </div>
+      </section>
+      <div class="wrap">
+        <div class="controls">
+          <div class="filters" role="group" aria-label="Filter by project">
+            <button data-filter="" aria-pressed="true"><LayoutGrid size={16} /> All projects</button>
+            {projects.map(p => <button data-filter={p.id} aria-pressed="false"><img class={'logo ' + p.id} src={base + p.id + '.svg'} alt=""/>{p.name}</button>)}
+          </div>
+          <label class="search">
+            <Search size={18} />
+            <input id="search" type="search" aria-label="Search updates" placeholder="Search updates" />
+            <kbd>/</kbd>
+          </label>
+          <button class="square calendar" data-dialog="dates" title="Filter by date" aria-label="Filter by date"><CalendarDays size={19} /></button>
+          <button id="clear-date" hidden><span></span><X size={15} /></button>
+        </div>
+        <div id="results">
+          {feed.map((day, index) => (
+            <section class="day" data-date={day.date}>
+              <div class="dateline">
+                <h2><time datetime={day.date}>{displayDate(day.date)}</time></h2>
+                {index === 0 && <span class="latest">Latest</span>}
+              </div>
+              {day.entries.map(entry => {
+                const url = 'https://github.com/' + entry.repo;
+                return (
+                  <article data-project={entry.id} id={entry.anchor}>
+                    <div class="project">
+                      <img class={'logo ' + entry.id} src={base + entry.id + '.svg'} alt="" />
+                      <h3>{entry.name}</h3>
+                      <a class="repo" href={url} target="_blank" rel="noopener">{entry.repo} <ArrowUpRight size={14} /></a>
+                      <a class="commits" href={url + '/commits?since=' + day.date + 'T00:00:00Z&until=' + day.date + 'T23:59:59Z'} target="_blank" rel="noopener">
+                        <GitCommitHorizontal size={18} />{entry.commitCount} {entry.commitCount === 1 ? 'commit' : 'commits'}
+                      </a>
+                      <span class="divider"></span>
+                      <button class="share square" data-copy={'#' + entry.anchor} title="Copy link" aria-label={'Copy link to ' + entry.name + ' on ' + day.date}><Link size={17} /></button>
+                    </div>
+                    <ul>
+                      {entry.highlights.map(({kind,text,sha}) => {
+                        const Icon = icon[kind];
+                        return (
+                          <li>
+                            <a href={url + '/commit/' + sha} target="_blank" rel="noopener" title="View commit on GitHub">
+                              <span class={'kind ' + kind}><Icon size={14} /> {kind}</span>
+                              <span>{text}</span><ArrowUpRight size={15} class="go" />
+                            </a>
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  </article>
+                )
+              })}
+            </section>
+          ))}
+        </div>
+        <div class="empty" hidden>
+          <h2>No matching updates</h2>
+          <button class="primary" id="clear">Clear filters</button>
+        </div>
+        <button class="more" hidden>Show older updates <ChevronDown size={16} /></button>
+      </div>
+    </main>
+    <footer class="wrap">
+      <a href={source} target="_blank" rel="noopener">Patchgeist on GitHub <ArrowUpRight size={15} /></a>
+      <a href={rss}><Rss size={15} /> RSS feed</a>
+    </footer>
+
+    <dialog id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Tracked projects</h2>
+      {projects.map(p => (
+        <div class="listing">
+          <button data-show={p.id}><img class={'logo ' + p.id} src={base + p.id + '.svg'} alt=""/>{p.name}</button>
+          <p>{p.description}</p>
+          <a href={'https://github.com/' + p.repo} target="_blank" rel="noopener">{p.repo}<ArrowUpRight size={15}/></a>
+        </div>
+      ))}
+    </dialog>
+    <dialog id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About Patchgeist</h2>
+      <p>Patchgeist turns a day of open source activity into a handful of highlights. We check each project’s default branch after midnight UTC.</p>
+      <p>These summaries cover changes to the code. Some may still be waiting for a release. Select any highlight to read the original commit on GitHub.</p>
+      <a href={source} target="_blank" rel="noopener">See how it works <ArrowUpRight size={16} /></a>
+    </dialog>
+    <dialog id="dates" aria-labelledby="dates-title">
+      <h2 id="dates-title">Filter by date</h2>
+      <div class="dates">
+        <button data-day="">All dates</button>
+        {feed.map(day => <button data-day={day.date}>{displayDate(day.date)}</button>)}
+      </div>
+    </dialog>
+    <dialog id="subscribe" aria-labelledby="rss-title">
+      <h2 id="rss-title">Follow with RSS</h2>
+      <p>Add this link to your feed reader to get new updates from every tracked project.</p>
+      <a href={rss}>{rss.href}<ArrowUpRight size={16} /></a>
+      <button class="primary" data-copy={rss.href}><Copy size={16} /> Copy feed link</button>
+    </dialog>
+    <template id="close"><button class="square close" aria-label="Close"><X size={20} /></button></template>
+    <div role="status" hidden></div>
+    <script src="../controls.ts"></script>
+  </body>
+</html>
