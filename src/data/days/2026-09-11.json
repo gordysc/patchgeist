@@ -263,6 +263,30 @@
           "sha": "c14304154e4b5c35ebdcc8c73f26a8e1c00d1b5b"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fragment compareDocumentPosition no longer throws a TypeError when given document.",
+          "sha": "019019be403c3269e15b8d7ebefb57d30f84086b",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Cleanup removed the enableFragmentRefsScrollIntoView feature flag from the codebase.",
+          "sha": "9a78595327baffc7d8008c701daee0080efb5c9e",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "New",
+          "text": "The compiler now supports update expressions on captured variables.",
+          "sha": "d0a776cde3fcc8218b424ee20be8659a59b927fe",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

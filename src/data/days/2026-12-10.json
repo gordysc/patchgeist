@@ -622,6 +622,36 @@
           "sha": "e87580147c8ae76451e36c25acd4c33d064c1590"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Flight assigns a late Error.cause to the Error in DEV builds.",
+          "sha": "b5cdbc463b4b45680bad4fec214bf58ccad2323d",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Flight's fuzz tests now cover Server Functions, elements and Errors.",
+          "sha": "ae6cb5be8911aba06f401322c3da1555d64cc724",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Fuzz tests were added for plain values, Promises and client modules in Flight.",
+          "sha": "877b29804b0dc1c5d51fe3c4d5b97c11f9144c46",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Jest child process exit status is now forwarded in test runs.",
+          "sha": "a810eee9ee3b272419b39910d0483eb6d116c9c7",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

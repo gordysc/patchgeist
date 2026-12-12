@@ -268,6 +268,24 @@
           "sha": "0f26c133d3c5c19ed375f097b1eb27f6ce1928cd"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fiber fixes a hang when updating a dehydrated boundary inside a hidden tree.",
+          "sha": "9a81195bed0ded96e10a13f753dce05bee8cc97b",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "React Native updates its ReactPrivate and InitializeCore imports for the Strict API.",
+          "sha": "96fcba90138e9f1a73ee1cc4f79a653ec12fc3a9",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

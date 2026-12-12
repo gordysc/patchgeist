@@ -271,6 +271,54 @@
           "sha": "415f856fb61bc28f99981a98b89f6c9399720d92"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Flight ignores missing owner and stack data that arrives after the end of the stream.",
+          "sha": "df6aa4ec76cff5b3adde531c6fe8c36099e0469b",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "DevTools upgrades dependencies used by the react-devtools-cdt-mcp end-to-end fixture.",
+          "sha": "176df75ab93ca28b03d54ce99cfede8b257f6ce4",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Dependencies for the DevTools release script in scripts/devtools were updated.",
+          "sha": "aa28e6d15ab08e9838b3921ce2fc97a690c2047a",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Vulnerable transitive dependencies in the DevTools yarn.lock were refreshed.",
+          "sha": "a4168abb87a11be2c961c18464e1b4d1a2b4d081",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The node-fetch dependency is overridden for the legacy isomorphic-fetch package in DevTools.",
+          "sha": "2e905a1150740791194755018ab8c08ed48c689a",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "react-devtools-shell now uses upgraded immutable and semver packages.",
+          "sha": "542580590877db2835238f1d396b64db7f643103",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "The improve-images script was removed from the react-devtools-extensions package.",
+          "sha": "ae719c2a70127cc2df549ae4fd15923588cfdafd",
+          "topic": "Files and search"
+        }
+      ]
     }
   ]
 }

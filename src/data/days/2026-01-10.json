@@ -177,6 +177,18 @@
           "sha": "d9290137bc1fbbe119426b30677f55124f115bb3"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "DevTools now attaches async information to the parent of Suspense in filtered fallbacks.",
+          "sha": "5aec1b2a8d1bcafb43a7ddb64dc37eacad081bea",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

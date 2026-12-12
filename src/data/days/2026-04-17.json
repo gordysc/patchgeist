@@ -356,6 +356,94 @@
           "sha": "b77f00dbdb1a37ba611e153f1cce2e898fb83d63"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 7,
+      "releases": [
+        "eslint-plugin-react-hooks@7.1.1",
+        "eslint-plugin-react-hooks@7.1.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "eslint-plugin-react-hooks adds a deprecated no-op component-hook-factories rule for backwards compatibility.",
+          "tag": "eslint-plugin-react-hooks@7.1.1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "eslint-plugin-react-hooks now adds support for the ESLint v10 release.",
+          "tag": "eslint-plugin-react-hooks@7.1.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "eslint-plugin-react-hooks fixes an exhaustive-deps bug that involved Flow type casting.",
+          "tag": "eslint-plugin-react-hooks@7.1.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "eslint-plugin-react-hooks now skips compilation for non-React files to improve performance.",
+          "tag": "eslint-plugin-react-hooks@7.1.0",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Fixed",
+          "text": "eslint-plugin-react-hooks now fixes useEffectEvent checks inside component syntax.",
+          "tag": "eslint-plugin-react-hooks@7.1.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "eslint-plugin-react-hooks reports fewer false negatives in its set-state-in-effect validation.",
+          "tag": "eslint-plugin-react-hooks@7.1.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "eslint-plugin-react-hooks improves ref validation for non-mutating functions and event handler props.",
+          "tag": "eslint-plugin-react-hooks@7.1.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler diagnostics in eslint-plugin-react-hooks now report all errors instead of stopping at the first.",
+          "tag": "eslint-plugin-react-hooks@7.1.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "eslint-plugin-react-hooks improves source locations and error display in compiler diagnostics.",
+          "tag": "eslint-plugin-react-hooks@7.1.0",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "New",
+          "text": "Fabric now checks for null before calling fabricSuspendOnActiveViewTransition.",
+          "sha": "1ddff43c41147b880c22eb363e07aade5a71c5d9",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The ESLint plugin for React Hooks changelog was updated with a newer release.",
+          "sha": "d1727fbf987392749b374f3afe62227d2c70fc41",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "eslint-plugin-react-hooks restores a no-op for the removed component-hook-factories rule.",
+          "sha": "bc249804d3c2ea6ee95bc5543c3735a65d1239b5",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Strict Mode now double-invokes Effects during hydration in the Fiber renderer.",
+          "sha": "67e47593b607ecc08ac59361d8aba7ad2eef028a",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

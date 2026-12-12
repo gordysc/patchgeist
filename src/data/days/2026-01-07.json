@@ -232,6 +232,30 @@
           "sha": "b9468236599fe54645273f498835cc9be944dee6"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "CI now runs the DevTools test build as its own job with fewer shards.",
+          "sha": "0e180141bf9b859efdbe067cf1eb850e22048bf8",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "CI gains a size-balanced test sequencer that spreads tests more evenly across shards.",
+          "sha": "d6cae440e34c6250928e18bed4a16480f83ae18a",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "CI raises the number of DevTools test shards and extends their timeout.",
+          "sha": "00908be9ff2d033ab5340e2a250b6288909d41a0",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

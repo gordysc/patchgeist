@@ -294,6 +294,30 @@
           "sha": "724811d044c27311d0e0b4304cbf0bd934dcbcc1"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The Rust compiler moves to hmac-sha256 and updates its napi and similar dependencies.",
+          "sha": "560db51408f4c186016ccdd8062af75a77c22104",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Compiler now counts loop reassignments as the enclosing scope reassigning the variable.",
+          "sha": "0ca9d2077245a026f3b1430cede786a69d312434",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The react-devtools-facade package has been scaffolded with an installFacade building block.",
+          "sha": "77df6e1db10c55bab61c064f4e74fa3524e0200d",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

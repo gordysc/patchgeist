@@ -250,6 +250,18 @@
           "sha": "ec15c3b7b14a09b64c8bf0a3f117fbf16302a9b3"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Performance tracks now handle function names that are not strings.",
+          "sha": "da64117876002bd60baa9e93cad77421bbf0293f",
+          "topic": "Performance"
+        }
+      ]
     }
   ]
 }

@@ -290,6 +290,36 @@
           "sha": "d7c613ae749cfebc805d9c1565bf4b16d1631340"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Fragment event listeners now attach to text children after they are committed.",
+          "sha": "18c30e7a5e8467fff8c51267dff37c59404c8ce2",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fragment instance commit helpers were moved into their own internal module.",
+          "sha": "22e4f993c7ce9373c95aef093b003f84249e2045",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fragment listeners now also apply to children inserted into portals later.",
+          "sha": "fdaa617ce526e359f2cfa0d800646bdbd07b7123",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Find host siblings for nested empty Fragments.",
+          "sha": "db4ee659e9671848c283eb5fbe08daa1e81caebc",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

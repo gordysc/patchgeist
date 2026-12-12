@@ -269,6 +269,24 @@
           "sha": "705646f2f70fd8097d13d85de8347a74b6c443af"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "React DOM's HTML parser rules were updated for the new select parser.",
+          "sha": "ff7445e636429ab26ce3d388535a79c845d88c94",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fragment IntersectionObserver targets are now unobserved after they exit.",
+          "sha": "065bc84eb50914fa1bc60983eac0b0b717186d74",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

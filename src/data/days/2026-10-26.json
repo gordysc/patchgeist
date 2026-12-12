@@ -223,6 +223,30 @@
           "sha": "eb663fe6f4d8eceed2558d02d5e0c179beb86a93"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The React Compiler now preserves signed zero during constant propagation and code generation.",
+          "sha": "fd51cb10dd154aee73e4e7948005c02968651c3d",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "The React Compiler now allows ref access inside PerformanceObserver and ReportingObserver callbacks.",
+          "sha": "c050dbdd9d7fe6a9282c8e4f937c960d30f8ab04",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "React Native's PanResponder.create typing was corrected, clearing a react-hooks/refs false positive.",
+          "sha": "9ca7a2713e2602dd5b75bd3f74024d5fc93d2116",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

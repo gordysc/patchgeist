@@ -349,6 +349,18 @@
           "tag": "@sveltejs/kit@2.53.2"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Trusted Types integration was added under the enableTrustedTypesIntegration internal flag.",
+          "sha": "074d96b9dd57ea748f2e869959a436695bbc88bf",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

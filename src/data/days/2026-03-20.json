@@ -251,6 +251,18 @@
           "sha": "69fdff9d30f4794f503a1700d16b07d20455248f"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "DevTools internal cleanup moves the getInternalReactConstants helper into its own module.",
+          "sha": "8b2e903a7447d370eb77bb117bc4c0ae240ce831",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

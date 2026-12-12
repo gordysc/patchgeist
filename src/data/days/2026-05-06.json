@@ -332,6 +332,41 @@
           "sha": "1aebbdef06065cef6566525ca4a042ffb8fb5308"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "releases": [
+        "v19.2.6",
+        "v19.1.7",
+        "v19.0.6"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "React 19.2.6 brings type hardening and performance improvements to Server Components.",
+          "tag": "v19.2.6",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "React 19.1.7 also gets the Server Components type hardening and performance improvements.",
+          "tag": "v19.1.7",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "React 19.0.6 also gets the Server Components type hardening and performance improvements.",
+          "tag": "v19.0.6",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "Server Components reply handling gains type hardening and performance improvements.",
+          "sha": "dd453071d976a2afc0c7fcd10f1821c621be61df",
+          "topic": "Performance"
+        }
+      ]
     }
   ]
 }

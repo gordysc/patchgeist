@@ -147,6 +147,30 @@
           "tag": "@sveltejs/kit@2.70.1"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "DOM scrolling now targets text siblings of empty Fragments rather than the parent.",
+          "sha": "2ba07c6d52ba851ed896a50477d99aa7b70c7a08",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stack overflow recovery now also applies to retries in the Fizz server renderer.",
+          "sha": "689a4fa44169f945a32308959f42e852fbb66017",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "The Fizz server renderer now supports nested enter and exit ViewTransition animations.",
+          "sha": "83840902c890f0eb85decda239ef6b1b14945779",
+          "topic": "Layout and graphics"
+        }
+      ]
     }
   ]
 }

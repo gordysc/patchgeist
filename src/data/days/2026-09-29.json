@@ -406,6 +406,18 @@
           "sha": "12ae0b9f7b1b92a0356dadcd87d47f8a1707bf3e"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The compiler removed unused collections from its HIR passes.",
+          "sha": "7c6ac13e19fef500b7f669a16bbd01ecc95965ca",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

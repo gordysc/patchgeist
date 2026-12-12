@@ -439,6 +439,24 @@
           "sha": "ace2116d95e13293dbc1e26b5b7d780202fd02dd"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "DevTools now shows its own empty state for roots that are not suspended by anything.",
+          "sha": "6066c782fe06b65e98a410741d994f620321fe11",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The DevTools Suspense tab is now enabled by default.",
+          "sha": "705055d7ac3da03927758b22d8aea4b2e5913961",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

@@ -338,6 +338,24 @@
           "sha": "b82ba8167c6014f1ec2e003d7d31a2bd62d737d1"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Files synced to React Native now use modern Flow syntax throughout.",
+          "sha": "e730b5e65a154bd8fdba26c89288d7d9846b98ab",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "References to the GitHub repository were updated throughout the codebase.",
+          "sha": "dbc37501ffeaf8fec45af5898caf1c3d64ad10bf",
+          "topic": "Code review and Git"
+        }
+      ]
     }
   ]
 }

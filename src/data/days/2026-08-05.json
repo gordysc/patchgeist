@@ -285,6 +285,24 @@
           "sha": "7dc23798cde97b5616049ba8d443a07e8c558bdc"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "DevTools Profiler's commit view now includes a component search field.",
+          "sha": "11eddecd916843f31d88630e4d6f8ab7f52b3a8c",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Improved",
+          "text": "A conditional use warning is now enabled for the experimental release channel.",
+          "sha": "1d4758e0f6aae560024b36ce07ed8a67b3f7d78f",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

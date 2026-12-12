@@ -264,6 +264,36 @@
           "sha": "53d37f93cf1f46995264398d4e54bb27bd1e75dd"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "React DevTools facade consolidates its owner stack tool naming.",
+          "sha": "3c3bcea37fae2f4ceaa18c6035faa5e6dd837ce6",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Release channel artifact cleanup is fixed for local builds.",
+          "sha": "1b7ae3a142cd9f798ad9a89ed21ae058cfebe531",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "A test now asserts that aborted Replies reject their Promises.",
+          "sha": "76caf32216b6c9b4653eddc3e3d14b5ae12e0109",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "DevTools now discloses ignore-listed stack frames in its output.",
+          "sha": "52912a14531dad54d7844c83bc0e35f2c6a74c11",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

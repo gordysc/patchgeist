@@ -931,6 +931,18 @@
           "sha": "ba8c2bf6a260d73d511c8e55a937960956f092c6"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "DevTools now hardens its React Native environment detection.",
+          "sha": "d1a08db8453db70462bb43f156b2b34203d45ca3",
+          "topic": "Workspace"
+        }
+      ]
     }
   ]
 }

@@ -322,6 +322,30 @@
           "sha": "47ebf9311512c3cac576b7e30fb0192856cf8cdc"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "React Native now treats RCTSelectableText as a Text component.",
+          "sha": "61db53c179a80a40beec3cc220da05bfdbb02efd",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "DevTools now aligns the breadcrumbs separator correctly.",
+          "sha": "3a2bee26d23a21cfb04313372a0c0ca46101b785",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "React DOM now supports the onFullscreenChange and onFullscreenError events.",
+          "sha": "4842fbea02c48fa5cfcb28eb6ceaec12f6f41a45",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

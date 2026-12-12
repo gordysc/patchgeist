@@ -327,6 +327,18 @@
           "sha": "8614b016e3be4247cb1aae615870f4c23a0622b3"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Server References now work for arbitrary object types in Flight.",
+          "sha": "71f725593739d2cb5866a282a1075d581831722f",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

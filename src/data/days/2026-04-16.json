@@ -374,6 +374,36 @@
           "sha": "50cc685cfa75219d3d18603e40e11da147d76928"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The ESLint plugin for React Hooks changelog was updated for a new release.",
+          "sha": "77319e2af0f9adf4269fc209879c351a8d71da21",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Server rendering now adds extra protection against task reentrancy in the Fizz renderer.",
+          "sha": "4b073f4887f48aabf040ac56b980160b801c8099",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "The legacy Paper renderer has been removed from React Native.",
+          "sha": "56922cf751fab6c7ab4c12ddbbd15839959fa255",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fabric now wires up createViewTransitionInstance and suspendOnActiveViewTransition for View Transitions.",
+          "sha": "f6fe4275c7ec869e20a4b91f70df88cdc14d5161",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

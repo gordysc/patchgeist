@@ -312,6 +312,30 @@
           "sha": "9a4b343bd8ab0060dc624fbdd139155fc4a0a1dc"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Flight keeps an element pending while a referenced row is still resolving.",
+          "sha": "6c0e1047e392da04bccb36e84c04e1d1412901d6",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "DevTools has an independent npm publish workflow for react-devtools-cdt-mcp.",
+          "sha": "2728bd39e6de6a4ccf2bef8cfd1cc0b880f20c17",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The Rust compiler's ToInt conversion now matches JavaScript semantics.",
+          "sha": "503efb486276224939be1e0bd05458d4e4f22737",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

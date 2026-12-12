@@ -237,6 +237,18 @@
           "sha": "5ce9c84324eaf423c8e1ea796c55d37f04d35f1c"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Server Components now skip transferring referenced debug info during resolution.",
+          "sha": "47d1ad1454759859c5a2b29616658e10a1ce049f",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

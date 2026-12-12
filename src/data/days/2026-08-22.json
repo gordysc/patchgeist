@@ -212,6 +212,24 @@
           "sha": "428e5efeedba49ccd42d43f85e53707f6704931c"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "A caller's signal no longer keeps a finished Flight or Fizz render alive.",
+          "sha": "77ed3f545226ac9a834db7490a616b650c2a87a8",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Flight now aborts the cache signal when debug objects are retained.",
+          "sha": "055705ca01766d2a4379261b05e7990a849bdedc",
+          "topic": "Performance"
+        }
+      ]
     }
   ]
 }

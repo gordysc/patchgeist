@@ -292,6 +292,36 @@
           "sha": "5c79eb400a20f756e49773a28eb53fa4d29c0b94"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "React Native now shows event information in React scheduler tracks.",
+          "sha": "4cc5b7a90bac7e1f8ac51a9ac570d3ada3bddcb3",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "React no longer warns when rendering data block scripts.",
+          "sha": "e6f1c33acf81d9865863ab149d24726f43a56db0",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fragment host node handling is now more stable internally.",
+          "sha": "9c0323e2cf9be543d6eaa44419598af56922603f",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "DevTools internal cleanup moves pure helper functions out of the renderer.",
+          "sha": "aac12ce597b49093a5add54b00deee3d8980f874",
+          "topic": "Layout and graphics"
+        }
+      ]
     }
   ]
 }

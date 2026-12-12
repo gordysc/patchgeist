@@ -256,6 +256,18 @@
           "sha": "81cd545dd78b60ee994a04d8abacb58bf63584d7"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Cancelled view transitions now get a suffix added to their names.",
+          "sha": "4a3d993e52fd6bcadd9c3029c75df3c22684f69c",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

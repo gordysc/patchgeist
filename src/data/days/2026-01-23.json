@@ -277,6 +277,42 @@
           "tag": "@sveltejs/adapter-node@5.5.2"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Local Claude files are now ignored by git in the repository.",
+          "sha": "24d8716e366909129ffd66670e1e530e6796097d",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "The repository's worktree script has received several improvements.",
+          "sha": "a688a3d18cfd911bf9c5e6a7ddc1af7c061b9653",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Improved",
+          "text": "The React Compiler area gained Claude-specific files and settings.",
+          "sha": "2af6822c2108eabc0228d7809aa27c00bb2ebb53",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Summaries of the React Compiler passes were added to help agents during development.",
+          "sha": "870cccd656bc0188c04ef8b53e8f7f1b78d486d9",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "The React Compiler's snap workflow for debugging errors has been improved.",
+          "sha": "c3b95b0979757edb9507a7b0c80fc220a96330b3",
+          "topic": "Agents and automation"
+        }
+      ]
     }
   ]
 }

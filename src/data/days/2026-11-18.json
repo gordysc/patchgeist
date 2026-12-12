@@ -492,6 +492,24 @@
           "tag": "@sveltejs/adapter-node@6.0.5"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The Ledgers dedupe map now includes each row's ID.",
+          "sha": "63d9c806be677e9c2394696ca4a91f52e01eec6d",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Initial scaffolding for Flight Ledgers was added behind a feature flag.",
+          "sha": "452c22cae121f087fe3b428d9b841bdab0d8f9bd",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

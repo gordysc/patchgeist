@@ -336,6 +336,24 @@
           "sha": "1dbff3fec2a335242af8b556c36513dbf9602ea5"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "React Server Components now resolve models before calling JSON.stringify.",
+          "sha": "ad78e251e2f64638a326c038fe130b5ed00a2726",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Rust compiler now represents string values as WTF-16 aware JsString values.",
+          "sha": "0038f63c0d6f65236796b58e5753cca9fd2a3668",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

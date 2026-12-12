@@ -229,6 +229,36 @@
           "sha": "159aece0654db020f95bc414f6a21f25fbc5f22f"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Renaming, deleting, and overriding state now treat work tags consistently.",
+          "sha": "70890e7c58abccef35a6498f7ee702d608be79d6",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "DevTools now shows React.optimisticKey in key positions.",
+          "sha": "e49335e961a77a45be32ad6c9c1877cbe2fe91f4",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "DevTools no longer leaks memory when hoistable elements are unmounted.",
+          "sha": "f23aa1d9f5034e7cfbd3e6015ce102bb72a005a0",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Internal test snapshots of Suspense trees now include uniqueSuspenders.",
+          "sha": "49c3b270f9991fbecbe2b9c29c27e19a54fb4466",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

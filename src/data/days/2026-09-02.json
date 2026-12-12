@@ -303,6 +303,42 @@
           "sha": "0876d633145088c7a5213e9f530cf2fed96ce35d"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Fizz adds the nonce attribute to rendered import maps.",
+          "sha": "f4e439e1980f0748091f7d36c2005f0463197ed7",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Rust compiler now propagates errors raised while lowering blocks.",
+          "sha": "0bbf02475c7b61a618551f1cf10c9bebf336f285",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The conditional use() warning is now enabled in React's Canary builds.",
+          "sha": "0d69e20fc03a7b2c750c3245d0ad19fb8e6f3b30",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Flight no longer throws a RangeError from exponentially growing debug info.",
+          "sha": "8f0043721ef508420ae3855d8e9f910b1fec1c85",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "DevTools extension release inputs now come from one commit.",
+          "sha": "33b4555488b580c286dccde4ed52395241f1a1f5",
+          "topic": "Code review and Git"
+        }
+      ]
     }
   ]
 }

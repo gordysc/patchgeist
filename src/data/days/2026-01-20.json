@@ -280,6 +280,36 @@
           "sha": "ed82a9f30c3d58aa2af97133a9e1059c49ecf01e"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "View Transition and Gesture Transition events now accept clean up callbacks.",
+          "sha": "c55ffb5ca3b2ba3a09a978629d5a1548c0e8085b",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "A Gesture warning no longer appears when the root is cloned.",
+          "sha": "d343c39cce2909d65a46ffe9fc5270bfad98c4b9",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Gesture animations are now properly cleaned up in React.",
+          "sha": "a49952b303a646c17f4d667956639300840a3e5b",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "New",
+          "text": "React now supports the onGestureEnter, onGestureExit, onGestureShare and onGestureUpdate events.",
+          "sha": "4bcf67e74657086ff7d8f951d6365db06cf1f72c",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

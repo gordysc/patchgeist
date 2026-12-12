@@ -205,6 +205,18 @@
           "sha": "d11f30451925d8ee3f647d1147f62b99fc2ab19a"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The flag that enables microtasks in React Native was cleaned up internally.",
+          "sha": "b740af2510de1e19fcb399abb862af26ff95ac80",
+          "topic": "Agents and automation"
+        }
+      ]
     }
   ]
 }

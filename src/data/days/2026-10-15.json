@@ -432,6 +432,18 @@
           "sha": "ff563253d3fea13e6985de5b88cdade70720ee61"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Internal release tooling now awaits the GitHub CLI check before verifying artifacts.",
+          "sha": "098d2e87a1f7142947418d15f63f975b58c4685b",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

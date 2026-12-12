@@ -290,6 +290,36 @@
           "sha": "ceaa5b7667f383c9f623856f02cd8e2ac081a536"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Flight runs scheduled work in the request's own async context.",
+          "sha": "a1612768da16aab57c3d22f0c9b338fb7fd6e826",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Flight builds a tee's model rows by value instead of parsing them.",
+          "sha": "6f939cd3ead5bf42edb035cce55dd4c478801b60",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "A Flight Client in the same process can now read a render through a tee.",
+          "sha": "2a3c4b0abbac00defaf0237b11807f43130f6c32",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Every row is now handed to a tee as the server emits it.",
+          "sha": "c88796722c81e7929c0354fb2bbb3c7584c5d6b4",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

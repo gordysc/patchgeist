@@ -272,6 +272,18 @@
           "sha": "1611c617a1ec1b32e10627c2815fb7e6673f3157"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "React DOM no longer warns about no-op scrollIntoView calls on empty Fragments.",
+          "sha": "371801103e8796cd0c57da28671bcc802c2972f7",
+          "topic": "Layout and graphics"
+        }
+      ]
     }
   ]
 }

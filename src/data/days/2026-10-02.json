@@ -363,6 +363,18 @@
           "sha": "de073c56faf955fc69dc2db60d1bf5e6d0af2e33"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "React fixed an infinite loop that occurred during error recovery.",
+          "sha": "278794d7dee9cd2a3a2aaf9f0b2a4b8b747d74ee",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

@@ -194,6 +194,18 @@
           "sha": "ee8047b443598d337f9b0a0098389fa8df001b87"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "React DOM now suggests the correct casing for a misspelled credentialless iframe attribute.",
+          "sha": "94643c3b8516928e4cc7fad99912272670a0a990",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

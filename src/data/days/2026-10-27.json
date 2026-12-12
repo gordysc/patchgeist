@@ -443,6 +443,24 @@
           "sha": "352981356b22f775b0fbe6475fd19c7680ab5c9a"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "React Native now calls dispatchNativeEvent even when the event target is null.",
+          "sha": "dc9aed364252a34966f4f2c4a98272317fdddb60",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "React DOM now uses SyntheticTransitionEvent for onTransitionRun, onTransitionStart and onTransitionCancel.",
+          "sha": "e9df86ca6991b779ee50bc744ad8bbdeefa9bae6",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

@@ -323,6 +323,18 @@
           "sha": "ab5c253efb2546ead74db4c8c9b4c7639d97e0ed"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "DevTools no longer reconnects its proxy port while a page is prerendering.",
+          "sha": "7023f501b644815e29a621875c0379ea757905f6",
+          "topic": "Layout and graphics"
+        }
+      ]
     }
   ]
 }

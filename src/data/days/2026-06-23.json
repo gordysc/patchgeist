@@ -298,6 +298,24 @@
           "sha": "21849601f5b3b552ee0c5628a5d39625c44ba7b9"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Standalone error messages now avoid injecting HTML into their output.",
+          "sha": "99e86060ac35ea81153ac39ddab9b4cd744d9391",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The enableEagerAlternateStateNodeCleanup flag was internally cleaned up in React.",
+          "sha": "8a5274d8c8ce8649661656003e6e54e19f6dc0c3",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

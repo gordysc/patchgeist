@@ -279,6 +279,36 @@
           "sha": "16472884aa39450b12ade247a733b1640e7fcb9a"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Error messages now say action state instead of form state.",
+          "sha": "93882bd40ee48dc6d072dfc0b6cc7801fac1be31",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The test noop renderer is now typechecked against the host config and renderer API.",
+          "sha": "5e4279134dbc29116407a5ec515e74e2c0ae5018",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Test runs now fail on recoverable errors that were not asserted.",
+          "sha": "ee4699f5a1833bd12701d21556f36376d6ebad8b",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The Fiber createContainer argument order is now fixed internally.",
+          "sha": "3bc2d414287e62a7b74731c6c7b837270353a339",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

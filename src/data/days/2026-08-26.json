@@ -429,6 +429,36 @@
           "sha": "d8ed432e924b725dab597a36df5ddfebf6080e18"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "DOM now copies source onto the synthetic toggle event.",
+          "sha": "29d9d3184484b03cb0369e0494617207df777b7a",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fragment event listener options that are omitted now behave like capture set to false.",
+          "sha": "a1124489a5e8f81e16ac957699a60038b965f502",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The test suite no longer leaks mocked performance clocks into later test files.",
+          "sha": "3c397fe76015d6988cdcb6f74aff978a3cc6a37a",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "The test suite dropped its custom toThrow override for legacy V8 error messages.",
+          "sha": "269bd40a953a5339ad47c643f9b9dbce88ab878d",
+          "topic": "Workspace"
+        }
+      ]
     }
   ]
 }

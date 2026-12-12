@@ -407,6 +407,30 @@
           "sha": "daeafc06f96a640d675bf10dee96e152803ecb88"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "React now correctly handles replaying during hydration in the Fiber renderer.",
+          "sha": "c18662405cc436646411647f8a8965c1c0594c3c",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Test helpers for console errors now require exact error messages to match.",
+          "sha": "3e1abcc8d7083a13adf4774feb0d67ecbe4a2bc4",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "DevTools now has minimal support on pages that use a sandbox Content-Security-Policy.",
+          "sha": "583e20033220bc17a590a25624f6251c6b101ff4",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

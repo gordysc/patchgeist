@@ -251,6 +251,18 @@
           "sha": "7f1db0430b2ad771fff965990ec42d0fccf9528a"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Fragment deletion effects now also run for HostText children.",
+          "sha": "98803845b96fad0a2c04bbe9df16d9a257c20de3",
+          "topic": "Editing and input"
+        }
+      ]
     }
   ]
 }

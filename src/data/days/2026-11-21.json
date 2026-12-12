@@ -231,6 +231,18 @@
           "sha": "a6dcfec1307c91a0a71b66612bed4eea5c283a50"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Server-side support for captureLedgers has now been implemented in the React server.",
+          "sha": "33e52451f2ab39e0a4d186256b2b4d55277e6041",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

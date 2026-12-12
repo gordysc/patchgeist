@@ -265,6 +265,24 @@
           "sha": "04f9ab4f64a25c2fecac65ccd97cf4663eb9c1fa"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "React DOM's browser API gained support for lazy reasons in this update.",
+          "sha": "807d21fdfdcf0da588e4ce3bdb9e8e539a34b5a1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Flight transfers key validation of lazy nodes to the point they are unwrapped.",
+          "sha": "8366f3389d3717d718b447ebff0e6a785c7e2d4d",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

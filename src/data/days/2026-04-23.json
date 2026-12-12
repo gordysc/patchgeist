@@ -444,6 +444,18 @@
           "tag": "@sveltejs/kit@2.58.0"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Source code formatting was fixed, a change with no described user-facing effect.",
+          "sha": "561ed529b3a6a16e5b2b76fa5ee86c09f959686c",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

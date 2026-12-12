@@ -249,6 +249,18 @@
           "sha": "cf71080d10dd5c86fe27d6f3f6bff2b35718ddb9"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "DevTools documents the react-devtools-cdt-mcp package for npm users.",
+          "sha": "9b7a0d4029ee31f84446383b6530075f423e9904",
+          "topic": "Agents and automation"
+        }
+      ]
     }
   ]
 }

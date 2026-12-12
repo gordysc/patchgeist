@@ -319,6 +319,24 @@
           "sha": "71e82053ace295607290b5c719f57b6f17ef9bd8"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The React Hooks ESLint plugin now supports ESLint v10.",
+          "sha": "e8c6362678c8bc86a02b8444d2c3f597b3dc4e22",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "DevTools now checks that a Suspense child node exists before removing it.",
+          "sha": "03ca38e6e7b84cf20438c1d333636b3d662ca726",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

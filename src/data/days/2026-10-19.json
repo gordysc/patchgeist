@@ -260,6 +260,30 @@
           "sha": "c7476484fa0bb7be0447f9b8c985e17db24f7072"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "resumeAndPrerender can now postpone an existing boundary again.",
+          "sha": "e92156b119d847b8dfa0fd1c5bb77ef5563962ec",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed truncated prerender output under backpressure in Fizz.",
+          "sha": "a679270829ac5786fe7cd3b65acd289d5338dbc7",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "The rendered shell is now preserved when a prerender is aborted synchronously.",
+          "sha": "ba39b32a467ea462ffb06db242da2bfc09e23af8",
+          "topic": "Layout and graphics"
+        }
+      ]
     }
   ]
 }

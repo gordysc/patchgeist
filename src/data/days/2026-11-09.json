@@ -328,6 +328,30 @@
           "sha": "bd4731f4a3f2d02f7c5353086717840ae84f5c60"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "React Native removes the legacy event dispatching pipeline.",
+          "sha": "4ae637b6c352672643929bd79012c1d5c98295b3",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "DevTools fixes empty file names in stack frames when running under Hermes.",
+          "sha": "dff16c8f20cbeb64357628a938f46046a1cdfd48",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "New",
+          "text": "DevTools adds a Suspense tab entry point to the react-devtools-fusebox package.",
+          "sha": "b05c0b75fd9778536152eead30814c9ca90c810a",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

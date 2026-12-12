@@ -258,6 +258,30 @@
           "sha": "70636540c53231a959d24f16b794ff0b124ad648"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "React DOM no longer hides siblings after a dehydrated Activity.",
+          "sha": "9f2e1f888e5675e0feb12b4e58ecfae36b14cd4d",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Remaining facebook/react mentions were migrated across the project.",
+          "sha": "e8738f0c628b4c321c5ce8077390ba48a8208341",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The React Compiler no longer treats comparing a ref-reading function as a ref access.",
+          "sha": "2f5370a81170cda42424b10e45a200c341cd54ea",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

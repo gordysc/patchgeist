@@ -274,6 +274,30 @@
           "tag": "@sveltejs/enhanced-img@0.10.4"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Server Components now clear the chunk reason after successful module initialization.",
+          "sha": "5e9eedb57843dc161defdf93ed457ab7d982e324",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Focus handling is fixed for delegated and already focused elements.",
+          "sha": "c80a07509582daadf275f36ffe7a88c3b12e9db4",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fragment ref feature flags are now enabled across all React builds.",
+          "sha": "1e3152365df2f7a23a5ad947e83f40914413be16",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

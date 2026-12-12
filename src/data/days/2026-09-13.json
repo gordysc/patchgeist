@@ -117,6 +117,24 @@
           "sha": "1105aec934b9a44d512e91d94157be0ef5a82568"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Flight and DevTools now strip the whole async prefix from V8 stack frame names.",
+          "sha": "ccea5fd23ea30723aaaca6cc11075796c0c3c8ba",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "React DOM now adds support for the onAnimationCancel event.",
+          "sha": "564923c8e59b7e903a1e432bbcb9105c33455767",
+          "topic": "Layout and graphics"
+        }
+      ]
     }
   ]
 }

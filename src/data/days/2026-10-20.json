@@ -288,6 +288,18 @@
           "sha": "00d716d323b25665bef891772d7e57e1841c702a"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "React now ensures unique useId values in large trees.",
+          "sha": "ab0d927f53f6e1b5dcfc2c4e9fc438bdb5ffb678",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

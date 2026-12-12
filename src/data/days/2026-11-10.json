@@ -525,6 +525,18 @@
           "sha": "014dfec3df98be8edf6e217e98309c12ba51b4cf"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Internal Flow typings for React Native types gained a name function type parameter.",
+          "sha": "fe719f77ba3e4b5fb3ebe13787bfbd0ed911da19",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

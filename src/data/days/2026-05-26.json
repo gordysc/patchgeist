@@ -146,6 +146,30 @@
           "sha": "339339986d9ae27cdcde5780d6395712cb834010"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "React's build output no longer transpiles computed property names.",
+          "sha": "cafd63bcf755ed163cfe07f3c685311233da5a9f",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The React release process was unified, with no user-facing change described.",
+          "sha": "75b0945b18f4a60c80c931fd8067d9c715957879",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Redundant dependency caches were removed from the CI pipeline.",
+          "sha": "926fa8554175bbe335fe50494231bcd13c49e078",
+          "topic": "Performance"
+        }
+      ]
     }
   ]
 }

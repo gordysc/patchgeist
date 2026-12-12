@@ -250,6 +250,24 @@
           "sha": "9cdca56634c24c56e5bca25d26b03d46b3ef8e9c"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pending work in the Fizz server renderer can now specialize its abort reasons.",
+          "sha": "43bcbf80065a4913b6a4eb69f4e001165974f11b",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Internal cleanup of the enableActivity feature flag in the React codebase.",
+          "sha": "63e95c2b51d9e9b8b9e15d656c1e11c393277699",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

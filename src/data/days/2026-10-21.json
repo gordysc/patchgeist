@@ -420,6 +420,18 @@
           "sha": "547977b64021b5c6003c1ee569ced648e04d6868"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The Rust-based React Compiler now places Unicode diagnostic underlines in the correct positions.",
+          "sha": "9ffcb463b0ab01a42e781d4dc2e00f3a1b97a188",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

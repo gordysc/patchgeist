@@ -564,6 +564,18 @@
           "tag": "@sveltejs/adapter-static@4.0.1"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "View Transitions error classification was updated for Chrome 153.",
+          "sha": "c5ec5c6d180ad951048668ed113c443211bc2623",
+          "topic": "Workspace"
+        }
+      ]
     }
   ]
 }

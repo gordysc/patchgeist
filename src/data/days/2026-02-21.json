@@ -162,6 +162,18 @@
           "sha": "9f7eb7ec71626b83306f59391b548109578c46ac"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Context now propagates correctly through suspended Suspense boundaries.",
+          "sha": "ab18f33d46171ed1963ae1ac955c5110bb1eb199",
+          "topic": "Editing and input"
+        }
+      ]
     }
   ]
 }

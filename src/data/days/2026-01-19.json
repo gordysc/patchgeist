@@ -209,6 +209,18 @@
           "sha": "5f982e28793ed001f5adb8fabea1d2a1f3247c71"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Fizz now pushes a stalled use call onto the owner stack and debug task.",
+          "sha": "41b3e9a67004eb42631a9ff4504c56d22e2f97f0",
+          "topic": "Agents and automation"
+        }
+      ]
     }
   ]
 }

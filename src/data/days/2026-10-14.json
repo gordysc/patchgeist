@@ -440,6 +440,60 @@
           "tag": "@sveltejs/adapter-cloudflare@8.0.1"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 4,
+      "releases": [
+        "v19.3.1",
+        "v19.2.9",
+        "v19.1.10",
+        "v19.0.9"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "React 19.3.1 improves the Server Components transport protocol.",
+          "tag": "v19.3.1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "React 19.2.9 also gets the improved Server Components transport protocol.",
+          "tag": "v19.2.9",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "React 19.1.10 also gets the improved Server Components transport protocol.",
+          "tag": "v19.1.10",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "React 19.0.9 also gets the improved Server Components transport protocol.",
+          "tag": "v19.0.9",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Server Components now use an improved Flight transport protocol.",
+          "sha": "0c9913ae87283f96e868a8f1c20a3389827632d0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Overlapping replay slots after a prerender abort were fixed.",
+          "sha": "e25b4a4c40d6e02cc6615b763cd4b820a4dec01c",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The React Compiler's refs lint no longer falsely flags IntersectionObserver callbacks.",
+          "sha": "efa3189556def56c2825c85d6c525d980ea32417",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

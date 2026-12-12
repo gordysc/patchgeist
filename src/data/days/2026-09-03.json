@@ -345,6 +345,24 @@
           "sha": "f0678384edee7dafa542e13613e36f2cda0f3f63"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The repository's MAINTAINERS file was updated for the project.",
+          "sha": "18df76f617f9c8624585b8efde769d59e13308b2",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "DevTools MCP tool for finding components by DOM element no longer advertises hooks.",
+          "sha": "d9f4e76bd6582ef86048fefcedda9d5b041ae62f",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

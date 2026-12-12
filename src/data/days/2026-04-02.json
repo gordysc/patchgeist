@@ -205,6 +205,18 @@
           "sha": "b411f904135bee50ddd1658719ede70db991579f"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Internal benchmark fixture for Server Components server rendering was added.",
+          "sha": "1b45e2439289fd8e094c44161c89e06c5488671e",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

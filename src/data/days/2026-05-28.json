@@ -332,6 +332,18 @@
           "sha": "bac704d3d3af623999e0524da1e9667a86146f06"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Builds on backport branches now get artifact attestations.",
+          "sha": "6b5ea125577d0f96eecafa53553b1a80172d1a11",
+          "topic": "Code review and Git"
+        }
+      ]
     }
   ]
 }

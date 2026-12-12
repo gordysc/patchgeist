@@ -216,6 +216,18 @@
           "sha": "c24e552cc9b6aa02517feddbe6a785a04c8ad7f3"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Class component frame descriptions now call the constructor with the new keyword.",
+          "sha": "8fc5763b8acb3fe8ca8c350cff7675a5bce2b332",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

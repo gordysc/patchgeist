@@ -226,6 +226,18 @@
           "sha": "a85396c7f06fbe3bc4b63ede9625417bda196605"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "DevTools no longer crashes when rendering a new class component in a simulated error state.",
+          "sha": "014138df87869b174956f90a33fd6cf66e160114",
+          "topic": "Layout and graphics"
+        }
+      ]
     }
   ]
 }

@@ -305,6 +305,24 @@
           "sha": "03cca65be3f502638e7a5fc564cde1a50ab2bcff"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The React Compiler keeps declared Freeze effects on frozen values for ref validation.",
+          "sha": "a6b912fbe77f698ad43c922f206db0d4f4ad7485",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "The React Compiler now allows ref access inside ResizeObserver and MutationObserver callbacks.",
+          "sha": "23cd68d093f9368f2be8fbbfd765791b5ad72272",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

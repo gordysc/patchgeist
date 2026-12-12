@@ -293,6 +293,30 @@
           "sha": "8871b5444413d0c7d7ef4d260996c3b5c359d0b8"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The ESLint plugin for React Hooks now skips compilation for non-React files.",
+          "sha": "03ee29da2f3a7dcd1a7a22ed9b4d13eeceb9da57",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Messages sent by DevTools hook installer and settings injector scripts now have types.",
+          "sha": "cdbd55f44004cf77a61c178952e34d4514414519",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fibers with alternates are now treated as mounted by getNearestMountedFiber.",
+          "sha": "b546603bcb309a52343fd6a7b8751145205f8ac1",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

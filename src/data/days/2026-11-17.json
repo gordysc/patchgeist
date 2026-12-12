@@ -507,6 +507,30 @@
           "tag": "@sveltejs/kit@3.2.1"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "DevTools now exposes the Suspense suspended state in facade inspection results.",
+          "sha": "6ff257439b3919fc8dcc643b635e09d62fa74d0e",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Regressions in useDeferredValue introduced by an earlier change are fixed.",
+          "sha": "1cd5eb8e0edb0b3a1ba33de9c886d91627f8b5ac",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The React Compiler will not outline 'use no memo' functions or recurse into them.",
+          "sha": "a8342585c75bebaaca5d73e3724f4744e940ec09",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

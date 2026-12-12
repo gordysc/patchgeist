@@ -301,6 +301,42 @@
           "tag": "@sveltejs/kit@2.53.1"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The React Compiler has improved ref validation for functions that do not mutate.",
+          "sha": "e33071c6142ae5212483a63b87d5d962860e535a",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The ReactDevToolsBackend module now loads correctly with AMD.",
+          "sha": "bd76b456c127222f59888953348d40cf8f03e3a0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "React Compiler docs gained a fault tolerance summary, and the planning doc was removed.",
+          "sha": "b354bbd2d231fdeeec31d438c8e7c54877eee4ac",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Early-exit, formatting, and style issues in the React Compiler pipeline were fixed.",
+          "sha": "c92c57971541915a69ad23abe9fdd14ac56b3975",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "React DevTools Client can now connect to a different host, port, or path.",
+          "sha": "c0060cf2a695d719152c939cfc3cced8f7da3e52",
+          "topic": "Code review and Git"
+        }
+      ]
     }
   ]
 }

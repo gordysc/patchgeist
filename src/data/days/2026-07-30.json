@@ -207,6 +207,30 @@
           "sha": "08d7e2a1b327d4e68c217f6e7d6b305732c82b1b"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "React DOM introduces a new browser() API for applications.",
+          "sha": "15f7cd693e102c568df501eeeb9684f507e0ec0b",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "DevTools resets its extension backend on the pagehide event.",
+          "sha": "0f42eac25e44090837e92304ac08d8d430ceef0a",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "DevTools creates extension panels before React is detected on the page.",
+          "sha": "7acf00566e35c40817342654438a5757c6c41d0e",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

@@ -263,6 +263,30 @@
           "tag": "@sveltejs/kit@2.50.2"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "React DOM submit events now include the submitter.",
+          "sha": "7b023d7073aa700b48674ae1985235b8c4755880",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Server Components now show a one-time warning in development when eval is disabled.",
+          "sha": "ed4bd540ca67f1c4db65f009ad726a5ae1a0af01",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "React DOM now fires onReset when forms are reset automatically.",
+          "sha": "dcab44d757dee6fa8d40db56715732e891a3b729",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

@@ -267,6 +267,18 @@
           "sha": "84411cc4c2f892a072694d0ac8a35464ca14b292"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The CI build job now runs Java setup in the background during setup.",
+          "sha": "f789f203e8b1e639330e51c828809f03619ac177",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

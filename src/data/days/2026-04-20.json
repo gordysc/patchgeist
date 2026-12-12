@@ -263,6 +263,24 @@
           "sha": "b34cc27732a6409c323d2eb723405a95642ea0ba"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "React DOM now recognizes credentialless as a boolean attribute for iframes.",
+          "sha": "306a01b4e0242e9379ba971c8925670651f16818",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Contributor credit for the ESLint v10 support change is now attributed correctly.",
+          "sha": "3ee1fe4a8ead714cee51be09f64ecd3a81df1acb",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

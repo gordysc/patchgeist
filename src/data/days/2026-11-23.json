@@ -439,6 +439,30 @@
           "sha": "c89472f991b9afcbab284f23f1b0779845655277"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Suspense pings now run in the async context of the render that suspended.",
+          "sha": "89d7b2b4afda0e557dca094fa571779259e853db",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Puppeteer was upgraded in release tooling to remediate CVE-2019-5786.",
+          "sha": "64e28797cdb008a2a20945f774063067d199db99",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Feature flags were changed so legacy mode is disabled everywhere.",
+          "sha": "00269d9d9f0ecc79a329ee7df5ae1230930c40c6",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

@@ -307,6 +307,24 @@
           "sha": "2dd74c8c86ae4855c3e9d74d8cf241e86dcd5b36"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A worktree script has been added to the repository.",
+          "sha": "6a0ab4d2dd62dfdf8881ba1c3443c6d5acedc871",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Improved",
+          "text": "An internal flag for hydration lane scheduling has been removed.",
+          "sha": "2d8e7f1ce358e8cddc3aae862007269b6bac04ba",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

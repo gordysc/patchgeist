@@ -143,6 +143,18 @@
           "sha": "0777dcccc7a71d77ac54d35503286d2fa90cf2f7"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The Node.js server renderToPipeableStream now handles the debug channel flag correctly.",
+          "sha": "2dd9b7cf76c31df5d7e26e5199e3c362c3e94f95",
+          "topic": "Layout and graphics"
+        }
+      ]
     }
   ]
 }

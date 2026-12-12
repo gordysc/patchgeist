@@ -246,6 +246,18 @@
           "sha": "f01905ac01406d6198b19d4e0a5826e5ce5d2a43"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Infinite loops found only via enableInfiniteRenderLoopDetection now get an explicit warning.",
+          "sha": "fef12a01c826ce5b8458e82240c659bf51108a46",
+          "topic": "Layout and graphics"
+        }
+      ]
     }
   ]
 }

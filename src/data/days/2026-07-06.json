@@ -329,6 +329,36 @@
           "tag": "@sveltejs/kit@2.69.1"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The react-devtools console keeps specifiers literal when no argument is supplied.",
+          "sha": "aa43b0fbd85a11014b17bd6678e439674478859f",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Flow code now applies the new type cast syntax.",
+          "sha": "23def8fd0bd46f8ee56f81190b2bdebe37fd573a",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The react-devtools console now substitutes the %i and %f format specifiers.",
+          "sha": "00bacdeb1fccbd492198c83a62f8620104607629",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "DevTools search results for components can now be navigated directly.",
+          "sha": "5afc23a2b6784d2c085a67f2a3cf9d84e7e6c301",
+          "topic": "Files and search"
+        }
+      ]
     }
   ]
 }

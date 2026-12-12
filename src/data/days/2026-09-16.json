@@ -287,6 +287,30 @@
           "sha": "de4041400bff607c7f61847bd6dd45a8feaa21ef"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The Rust compiler now matches JavaScript semantics for exponentiation.",
+          "sha": "2b19aecd0e9111b774fad0fad9862e50bcb5bc8a",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The test suite stopped polyfilling AbortController for its tests.",
+          "sha": "2c68870bcc453a76334ec941732040829f0fbea9",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "The compiler gained a regression test for useEffectEvent reading a later declared variable.",
+          "sha": "98cec2ec262ee5eb32ffb39d694bec64f0c05732",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

@@ -244,6 +244,24 @@
           "tag": "@sveltejs/kit@2.60.0"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "New unit tests now cover ViewTransition event callbacks.",
+          "sha": "f6790c1068234252ecb65b515f170dca825cdcad",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Server Components no longer drops FormData entries when decoding replies from Busboy.",
+          "sha": "b91823e21434ac665450e67ddc6f816710255938",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

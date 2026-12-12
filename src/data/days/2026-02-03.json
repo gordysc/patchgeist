@@ -290,6 +290,42 @@
           "sha": "37293a5c913b014e823bc823f2c8c6da38b88d6e"
         }
       ]
+    },
+    {
+      "project": "react",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Performance tracks no longer crash when accessing the $$typeof property.",
+          "sha": "6853d7ab2f73989f31fb5a8ed652bd58225ead26",
+          "topic": "Performance"
+        },
+        {
+          "kind": "New",
+          "text": "Server Components now allow context providers to come from client modules.",
+          "sha": "3e00319b352092949ba146e70829310fe6362062",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The React Compiler fixes handling of for loops inside try/catch blocks.",
+          "sha": "cd0c4879a2959db91f9bd51a09dafefedd95fb17",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "An internal async debug info flag is now enabled in all environments.",
+          "sha": "e32c1261219a9d665f392a4799b8a24ea326f1a1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "An internal flag for the Activity feature was cleaned up.",
+          "sha": "3419420e8b8415c80ead82e4d95f0a039380aee5",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }
