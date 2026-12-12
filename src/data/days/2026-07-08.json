@@ -244,6 +244,57 @@
           "sha": "b81666ca6af25c86cc099983a4358cdc5ea9ced8"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 17,
+      "releases": [
+        "v26.5.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Blob objects gain a textStream() method for reading their text as a stream.",
+          "topic": "Highlights",
+          "tag": "v26.5.0"
+        },
+        {
+          "kind": "New",
+          "text": "The module loader adds a --experimental-import-text flag.",
+          "topic": "Modules and TypeScript",
+          "tag": "v26.5.0"
+        },
+        {
+          "kind": "New",
+          "text": "The perf hooks module now samples delay once per event loop iteration.",
+          "topic": "Diagnostics",
+          "tag": "v26.5.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "TLS hostname checks now match IPv6 hosts against IP address certificate names.",
+          "topic": "Networking and HTTP",
+          "sha": "1d87a240505ab59ee23df3de892c9baff3ae9cc8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Merged stream iterators no longer drain their source streams.",
+          "topic": "Streams",
+          "sha": "0032189dbe7c1e9a8e65178d6d50bcb620d6b1d3"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled npm package is updated to version 11.18.0 on main.",
+          "topic": "Dependencies",
+          "sha": "fd350185539242b7d383ebf38f6041f10b472b39"
+        },
+        {
+          "kind": "New",
+          "text": "ffi gains a getCurrentEventLoop function.",
+          "topic": "Other updates",
+          "sha": "3e8aa7de27a16f315c5ee76bda9924a66e7514c1"
+        }
+      ]
     }
   ]
 }

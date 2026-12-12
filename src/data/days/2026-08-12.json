@@ -230,6 +230,42 @@
           "sha": "c631b1a45edb4a56ab06d27623ba3b60e2086958"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The --check flag now works with ambiguous ESM files.",
+          "topic": "Highlights",
+          "sha": "1b2de5e052fc0fb95fd7fb6846dcec4ade598e9e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Histograms in the performance hooks module have an improved implementation.",
+          "topic": "Performance",
+          "sha": "bfa3e982ec3ed8d30b525707948bbf9045967195"
+        },
+        {
+          "kind": "Improved",
+          "text": "Each TLSWrap instance uses about 20 fewer bytes.",
+          "topic": "Performance",
+          "sha": "3ad942784a4e2100084a20a5aeb22a0abc9745c0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "zlib validates the record count in the central directory.",
+          "topic": "Other updates",
+          "sha": "00f0f8cf8acced9e9e6f7256955a1480c98fb1e8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "FFI fast calls now check the ranges of pointer BigInt arguments.",
+          "topic": "Other updates",
+          "sha": "2fbd056876d5cca78114ea823c05997406e930ea"
+        }
+      ]
     }
   ]
 }

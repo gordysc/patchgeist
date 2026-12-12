@@ -212,6 +212,30 @@
           "sha": "bebba124e884d47156fc08f8ac017f459b75bec6"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "fs.stat and fs.promises.stat accept a throwIfNoEntry option.",
+          "topic": "Highlights",
+          "sha": "31bf4fb6e552ebec14283469c5697e0cc16814de"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled V8 engine includes a cherry-picked upstream change.",
+          "topic": "Dependencies",
+          "sha": "6682787d687c1fdeeb69740abcb4a25bb6628b66"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The events module no longer calls resume after close.",
+          "topic": "Streams",
+          "sha": "dbe5d72c058168132693e59d4b30d21e56aef03f"
+        }
+      ]
     }
   ]
 }

@@ -224,6 +224,42 @@
           "sha": "7fa3825e80cb888c58b116066cda3ca870802a9c"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "DEP0201 is promoted to a runtime deprecation in the stream module.",
+          "topic": "Highlights",
+          "sha": "ac6375417a5305433c735c781d0f6d1eaec9f2ba"
+        },
+        {
+          "kind": "New",
+          "text": "util styleText now accepts color aliases.",
+          "topic": "Other updates",
+          "sha": "a62f6411aeac95d7c17bd4ac806b4843b11592c9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Coverage now works for mocked CommonJS modules imported from ESM.",
+          "topic": "Test runner",
+          "sha": "6f7b948a492edb4a12f52a33bcb61775bfc17d5e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "tracePromise now behaves consistently when given non-Promise values.",
+          "topic": "Diagnostics",
+          "sha": "b4ea3238330c7ef215a5ab6414ef01fa83cd318a"
+        },
+        {
+          "kind": "Improved",
+          "text": "The latin1 search path in indexOf now uses stack allocation.",
+          "topic": "Performance",
+          "sha": "f08e2e06eb382de9f4a7bc0578de6fdea5db47a4"
+        }
+      ]
     }
   ]
 }

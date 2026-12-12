@@ -279,6 +279,42 @@
           "sha": "213d5133e76d5863a0cf36d20079ee82ea157538"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The --vfs-mount and --vfs-load startup flags are added for virtual file systems.",
+          "topic": "Highlights",
+          "sha": "6a7f94c9bf95a0d0dc4d5e159b1b43cf9f2a41a0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "TLS propagates the singleUse option to the secure context.",
+          "topic": "Networking and HTTP",
+          "sha": "e204ae8ce527f434ae5fe84f5a2568e2ae19a749"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stream broadcast retains buffered data when it has zero consumers.",
+          "topic": "Streams",
+          "sha": "41a1ed212096bfaed97f63f03a1047265bb5af89"
+        },
+        {
+          "kind": "Improved",
+          "text": "Asymmetric key algorithms are now identified by name in crypto.",
+          "topic": "Crypto",
+          "sha": "1a3712d1f895525592989b47ba5edd31b70a1a0b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A QUIC timeout regression introduced earlier on the development branch is fixed.",
+          "topic": "Networking and HTTP",
+          "sha": "fa95cd5be1af505337dac9f4205d279a8a0b9a31"
+        }
+      ]
     }
   ]
 }

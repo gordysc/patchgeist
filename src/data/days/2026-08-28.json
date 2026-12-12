@@ -241,6 +241,48 @@
           "sha": "4b49d9e670be1f24fcdeebe80c1eca3d3288b6b4"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The crypto module adds a generic MAC API.",
+          "topic": "Highlights",
+          "sha": "1d8062421e558205e121c44796cdbae4f214c303"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bundled OpenSSL is upgraded to version 3.5.8.",
+          "topic": "Dependencies",
+          "sha": "15d5d623cd3858347cc15d7457613cee0683ce86"
+        },
+        {
+          "kind": "New",
+          "text": "The ffi module is now enabled by default.",
+          "topic": "Other updates",
+          "sha": "9f04fcd70d28ac691f592d3c0c1e00a28998eb51"
+        },
+        {
+          "kind": "Fixed",
+          "text": "sqlite sessions stay alive across SQLite callbacks.",
+          "topic": "Other updates",
+          "sha": "76aeacf6877dff12e3f0990c40b8d86782c81049"
+        },
+        {
+          "kind": "Improved",
+          "text": "http coalesces chunked writes during auto-corking.",
+          "topic": "Networking and HTTP",
+          "sha": "a382c1c8edc7a43f6555898f4dd6b85cbdce0be6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "openAsBlob reports the libuv error when it cannot stat a file.",
+          "topic": "File system",
+          "sha": "05447419fbc708fbedaa7bc9740dcd242fab0d08"
+        }
+      ]
     }
   ]
 }

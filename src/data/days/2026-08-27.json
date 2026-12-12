@@ -226,6 +226,48 @@
           "topic": "macOS"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The permission model blocks fsync and fdatasync on FileHandle objects.",
+          "topic": "Security",
+          "sha": "d6e67a5e3040c8f901a8316f5bbf903f83b1448d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "RSA-PSS now handles oversized salts correctly.",
+          "topic": "Crypto",
+          "sha": "1a6ab3cc8b75c1d464f1117bd2652066041a995b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "JWK usages are now validated before the key operations field.",
+          "topic": "Crypto",
+          "sha": "4788fb7ab8b660031e0aab1a870c8461c69c0ad1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Private SPKI export now reports the correct error.",
+          "topic": "Crypto",
+          "sha": "3615979a06b66592e036bbd38acc2b609543ee3e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "rmSync error messages for non-ASCII paths are fixed.",
+          "topic": "File system",
+          "sha": "37aeecc7b6c991048f0d9157840d081d7c67e5c9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The --build-sea output keeps ELF segments on separate pages.",
+          "topic": "Platforms",
+          "sha": "a2bbe4e39f94242be08788c29ba8c68929a4b522"
+        }
+      ]
     }
   ]
 }

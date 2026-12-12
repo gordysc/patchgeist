@@ -164,6 +164,60 @@
           "sha": "8c87695196c26beb7be3eed3b25b7709335004dd"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 68,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The node:sqlite module is marked as stable.",
+          "topic": "Highlights",
+          "sha": "d3fdcc647b07e4331fa3a6a6d746f02405770499"
+        },
+        {
+          "kind": "Improved",
+          "text": "The --process-timeout option is no longer experimental.",
+          "topic": "Other updates",
+          "sha": "10f56c3331870f1760123baeb751f6c12e704787"
+        },
+        {
+          "kind": "Fixed",
+          "text": "node:sqlite binds an empty ArrayBuffer as an empty blob.",
+          "topic": "Other updates",
+          "sha": "ec97d645b7124b4fff72b0668eda5630666e4115"
+        },
+        {
+          "kind": "Fixed",
+          "text": "fs write no longer aborts when the length is negative zero.",
+          "topic": "File system",
+          "sha": "2566f1b73da7f6acc82198c90798e5b920a70d7b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "https Agent names now encode all TLS fields.",
+          "topic": "Networking and HTTP",
+          "sha": "97d5d90135e0263acf3ca8b902befa803587556a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "TLS no longer aborts on a negative zero sessionTimeout.",
+          "topic": "Networking and HTTP",
+          "sha": "a3596b6c79bc1146c461da90a2e18ca38efe6590"
+        },
+        {
+          "kind": "Fixed",
+          "text": "net validates onread buffers before each read.",
+          "topic": "Networking and HTTP",
+          "sha": "d53c5810abeb325ad2e45869bdd5e35627ee3ba8"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled ICU library is updated to version 79.1.",
+          "topic": "Dependencies",
+          "sha": "01f381e47c66129c406c692f6e0dc537ef7a1c47"
+        }
+      ]
     }
   ]
 }

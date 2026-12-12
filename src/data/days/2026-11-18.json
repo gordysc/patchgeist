@@ -322,6 +322,48 @@
           "sha": "852f25b33359715ed0a950b39aaec336b7f0c2f1"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "TLS renegotiation is documented as deprecated, and an allowRenegotiation option opts back in.",
+          "topic": "Highlights",
+          "sha": "b7df44bf9c85a6104b9158b616999e3d2c58be5d"
+        },
+        {
+          "kind": "New",
+          "text": "Single executable apps with the virtual file system gain source maps.",
+          "topic": "Other updates",
+          "sha": "273f2176a3491fe17de6031daf458b97deb8f80b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Test rerun IDs are scoped to the entry file.",
+          "topic": "Test runner",
+          "sha": "20a93ab52b6bb3fdc50bb8f66c84681e36aa86c0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The test runner resolves entryFile against the cwd option.",
+          "topic": "Test runner",
+          "sha": "19cb3948967843d03b281dcb7b130d53b5d9d89d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "opendir() validates bufferSize before opening the directory.",
+          "topic": "File system",
+          "sha": "1fb0cd69784931c7433c2428ef33810e98155572"
+        },
+        {
+          "kind": "Fixed",
+          "text": "QUIC handles application-specific no-error codes.",
+          "topic": "Networking and HTTP",
+          "sha": "3e797cbda2d80e88255d9a0b69d4c415dfe7617a"
+        }
+      ]
     }
   ]
 }

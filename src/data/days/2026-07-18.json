@@ -176,6 +176,30 @@
           "sha": "5fdb0cd24e68cd27c54ec32c821e8d0165b2e7ac"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Piped streams resume flow when an errored destination is removed.",
+          "topic": "Highlights",
+          "sha": "39f427d3ccda6d0fa8de7dcc13f9df6085819200"
+        },
+        {
+          "kind": "Fixed",
+          "text": "assert and util no longer throw a TypeError on Maps with null keys.",
+          "topic": "Other updates",
+          "sha": "9df0e9b4d4a5be5ce7506fae44acb6667bb68d6b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "HTTP/2 no longer throws when a socket proxy is destroyed.",
+          "topic": "Networking and HTTP",
+          "sha": "fb5d01f2d1aa9ba9cf67ab6a4100a813c98fba14"
+        }
+      ]
     }
   ]
 }

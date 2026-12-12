@@ -124,6 +124,48 @@
           "sha": "f603fa58fec7f4b0cd4d50255d34d759a8e39861"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A minimal node:vfs subsystem is added for virtual file systems.",
+          "topic": "Highlights",
+          "sha": "c9562ddb82dde83eb6e9c62aa8055b345a46b575"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Each stateless transform fused into a pipeline is now flushed.",
+          "topic": "Highlights",
+          "sha": "837910d298b0e1bd0c93491d51c0022f13e830f1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "toWritable no longer makes duplicate writes.",
+          "topic": "Streams",
+          "sha": "8d3245e551eb98f910119595a7c9103eae7744a4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Abort reasons now propagate through share and broadcast streams.",
+          "topic": "Streams",
+          "sha": "a7d544697ad037e2d0054309851d1af948bb72e8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "WebCrypto is hardened against prototype pollution.",
+          "topic": "Crypto",
+          "sha": "dfe2d47fe1e12b7935983e60ccea946c5ba3f529"
+        },
+        {
+          "kind": "New",
+          "text": "Precise coverage start is now exposed to the JavaScript runtime through the inspector.",
+          "topic": "Diagnostics",
+          "sha": "c9dbb866838f7f175ee42aaa38f72af436859475"
+        }
+      ]
     }
   ]
 }

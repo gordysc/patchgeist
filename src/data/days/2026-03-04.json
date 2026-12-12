@@ -267,6 +267,18 @@
           "sha": "230fea1ca6c9b77c7facc3f8c4281e5e7c75dc38"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "TransformStream no longer hits a race when canceled while a write is pending.",
+          "topic": "Highlights",
+          "sha": "16472884aa39450b12ade247a733b1640e7fcb9a"
+        }
+      ]
     }
   ]
 }

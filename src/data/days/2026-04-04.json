@@ -178,6 +178,18 @@
           "sha": "103bebd651a5fe4e123fe4e7a1c0d66a9181327d"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "IncomingMessage objects now have a signal property.",
+          "topic": "Networking and HTTP",
+          "sha": "bf1aebcc37d97ed7073cf1e4aaf313568128aa0b"
+        }
+      ]
     }
   ]
 }

@@ -291,6 +291,48 @@
           "sha": "49df2ed99bda88f189e1c863cc64f3a9a5d64779"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 38,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "node:bench gives developers a built-in module for writing and running benchmarks.",
+          "topic": "Highlights",
+          "sha": "4d2f7a6f4c02b2d7f757acc143073deb15c7de45"
+        },
+        {
+          "kind": "New",
+          "text": "Histogram objects gain a meanCI API for the confidence interval of the mean.",
+          "topic": "Performance",
+          "sha": "06d23c293c7846e951b2e008e7009f1b39a86018"
+        },
+        {
+          "kind": "Improved",
+          "text": "Writing files now completes in one thread pool round trip.",
+          "topic": "File system",
+          "sha": "e3244199337c4e759642f777700929c73f1db456"
+        },
+        {
+          "kind": "Fixed",
+          "text": "net.BlockList.fromJSON now handles IPv4-mapped IPv6 rules correctly.",
+          "topic": "Networking and HTTP",
+          "sha": "095fdd3721d4417fd30a1f7bc3bccae80896ec5a"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The domain module is now runtime-deprecated.",
+          "topic": "Other updates",
+          "sha": "6071f8bc32d95b7c9245f4048956f029760fc86d"
+        },
+        {
+          "kind": "New",
+          "text": "Single executable apps can mount their bundled assets as a virtual file system.",
+          "topic": "File system",
+          "sha": "4e207b1c3446ecbb722231d0736304ca88df6a2e"
+        }
+      ]
     }
   ]
 }

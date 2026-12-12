@@ -185,6 +185,42 @@
           "sha": "d7ea7bfdae683f9061abd36f9e13ae778a8ce5f6"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Asynchronous module customization hooks are removed.",
+          "topic": "Highlights",
+          "sha": "cb05e4d0c24d41ece3793cf1fe342855dee53916"
+        },
+        {
+          "kind": "Fixed",
+          "text": "X509Certificate operations now throw on errors.",
+          "topic": "Crypto",
+          "sha": "bd08ba304ea8cb7f5f3e8fcc9c5bfedd14c9ed34"
+        },
+        {
+          "kind": "New",
+          "text": "The virtual file system gains callback readv and writev handlers.",
+          "topic": "Other updates",
+          "sha": "0b4d0ac5a28d960b2d344d4d61ee9618b2fea2b6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Utf8Stream closes its file descriptor after a pending write.",
+          "topic": "Streams",
+          "sha": "7996b180af6649865c9f6cf8cd654700672a4b60"
+        },
+        {
+          "kind": "Fixed",
+          "text": "HTTP/2 sends a deferred stream reset when a stream is destroyed.",
+          "topic": "Networking and HTTP",
+          "sha": "f8ab6107a45c9f0a7a859ab36dbf2ab00cd61122"
+        }
+      ]
     }
   ]
 }

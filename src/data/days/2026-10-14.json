@@ -293,6 +293,64 @@
           "sha": "bc68b6b39265b1635a6866bdeea1623dad5fdf60"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 9,
+      "releases": [
+        "v26.12.0",
+        "v24.22.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Node.js throws when WebAssembly or RX support is missing.",
+          "topic": "Highlights",
+          "tag": "v26.12.0"
+        },
+        {
+          "kind": "New",
+          "text": "The http module gains websocketMask() and websocketUnmask() helpers.",
+          "topic": "Networking and HTTP",
+          "tag": "v26.12.0"
+        },
+        {
+          "kind": "New",
+          "text": "Node.js 24 also gets the crypto.parsePKCS12() function for parsing PKCS12 data.",
+          "topic": "Crypto",
+          "tag": "v24.22.0"
+        },
+        {
+          "kind": "New",
+          "text": "Node.js 24 also gets a generic MAC API in the crypto module.",
+          "topic": "Crypto",
+          "tag": "v24.22.0"
+        },
+        {
+          "kind": "New",
+          "text": "Node.js 24 also gets util.throttle() and util.debounce().",
+          "topic": "Other updates",
+          "tag": "v24.22.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "node:sqlite builds result rows as shared-shape objects.",
+          "topic": "Other updates",
+          "sha": "68df1db7b030718cd62fb89eef51960d4c858970"
+        },
+        {
+          "kind": "Improved",
+          "text": "URL search params sorting uses less buffering.",
+          "topic": "Other updates",
+          "sha": "dd7235cb6a55e9987551719ee57de9c3ff59d115"
+        },
+        {
+          "kind": "Fixed",
+          "text": "AsyncLocalStorage keeps its store when callbacks run through AsyncResource.",
+          "topic": "Other updates",
+          "sha": "a0ce8f152bb1536b2c06dcfcc69db080bcdb6cd5"
+        }
+      ]
     }
   ]
 }

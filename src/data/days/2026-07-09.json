@@ -244,6 +244,18 @@
           "topic": "macOS"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Blob.stream() no longer leaks the source buffer.",
+          "topic": "Highlights",
+          "sha": "243905ae417a1aca330f9796f7173e92b520b1b6"
+        }
+      ]
     }
   ]
 }

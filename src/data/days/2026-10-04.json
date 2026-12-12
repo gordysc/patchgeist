@@ -136,6 +136,54 @@
           "sha": "c81826ac97b71710ac6731d1e7d1647827ae2ed9"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 49,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The bundled V8 JavaScript engine is updated to 15.2.124.38.",
+          "topic": "Highlights",
+          "sha": "07fa7280c1d5e68885de818fb8d5cbb8f7a5d5d7"
+        },
+        {
+          "kind": "Improved",
+          "text": "The native addon module version moves to 151.",
+          "topic": "Other updates",
+          "sha": "aa1d7b53ac860af29eba8576b7b26f873d5eb16c"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The jitless and lite modes are removed from Node.js.",
+          "topic": "Other updates",
+          "sha": "7e39b8781aa25d4c3477f5add9d31a00b50e2802"
+        },
+        {
+          "kind": "Improved",
+          "text": "Some Web Crypto warnings are no longer printed.",
+          "topic": "Crypto",
+          "sha": "773bdd175d0bd10e339dc7099e5bd32056d7408b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "FFI exportArrayBuffer() now checks its argument type correctly.",
+          "topic": "Other updates",
+          "sha": "04904eb4ca488300816cc260cf794598c16a65ab"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A V8 race condition for AIX is fixed in the bundled engine.",
+          "topic": "Platforms",
+          "sha": "109aaa78bdaf48f0a2c1f34d35e69dcfa2e49c34"
+        },
+        {
+          "kind": "Improved",
+          "text": "The madvise call is supported on all illumos revisions.",
+          "topic": "Platforms",
+          "sha": "a4c868738f7af30585f975af297d1b97ef340f32"
+        }
+      ]
     }
   ]
 }

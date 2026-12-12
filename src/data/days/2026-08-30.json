@@ -88,6 +88,36 @@
           "sha": "6c93c1cb4ffc1d4deafca33ac5885da31445500a"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "sqlite rejects closing a session from inside a callback.",
+          "topic": "Other updates",
+          "sha": "01c1300dfc168ddce2b44e719bd50eba5ed22015"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node-API async callbacks now enter the environment context.",
+          "topic": "Other updates",
+          "sha": "df1aa932b8fb4d1c98c42d6be62c1ef8a1677914"
+        },
+        {
+          "kind": "Fixed",
+          "text": "zlib no longer waits for paused ZIP iterators.",
+          "topic": "Other updates",
+          "sha": "884f9cd62da0bc43b39ec560afd82700dc8adb6f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Exporting a public key as PKCS8 now reports the correct error.",
+          "topic": "Crypto",
+          "sha": "e7a63704f7128c19aa1d7698702031adbcb3859b"
+        }
+      ]
     }
   ]
 }

@@ -106,6 +106,48 @@
           "sha": "bef33563756f4de2c93d21d800cd4eb5825adb9c"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "ML-DSA and ML-KEM are now wired up for builds that use BoringSSL.",
+          "topic": "Highlights",
+          "sha": "550f195277eebff9fa6ed940ae7ea4563d8b3f5c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The Date properties on fs.Stats objects are now enumerable.",
+          "topic": "Highlights",
+          "sha": "a9b0a83e82e4a91f8b86b134858af559696ad24c"
+        },
+        {
+          "kind": "New",
+          "text": "Web Cryptography supports ChaCha20-Poly1305 in builds that use BoringSSL.",
+          "topic": "Crypto",
+          "sha": "be9f78f0dc8159e39d30cb1267e6ba1c2ac12d63"
+        },
+        {
+          "kind": "New",
+          "text": "Web Cryptography supports AES-KW in builds that use BoringSSL.",
+          "topic": "Crypto",
+          "sha": "07431982bb70a859632c702418f129d9daaf477e"
+        },
+        {
+          "kind": "Improved",
+          "text": "pipeTo takes a fast path when its source is a synchronous iterable.",
+          "topic": "Streams",
+          "sha": "1f371fcffbd6424187ee478f20810255c4a9efea"
+        },
+        {
+          "kind": "Fixed",
+          "text": "stream merge now handles object-like sources correctly.",
+          "topic": "Streams",
+          "sha": "bc906671a8afce57a41ee981b198ebbc95b25087"
+        }
+      ]
     }
   ]
 }

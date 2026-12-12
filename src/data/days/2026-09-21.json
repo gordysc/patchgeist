@@ -224,6 +224,24 @@
           "sha": "f7dae76bee98e557f6c4fafb4c4f2136034c8d64"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Node-API no longer crashes when a module version does not match.",
+          "topic": "Other updates",
+          "sha": "67a44165dbc46b912f1b3b4c0ca3346f9b6a1765"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Discarded FileHandle transfers now close their file descriptor.",
+          "topic": "File system",
+          "sha": "513981d1d5fa705ec6a0d2b98ef8313a8c02d234"
+        }
+      ]
     }
   ]
 }

@@ -293,6 +293,77 @@
           "sha": "9716ae37bd17a77f68321bf28a54f1193f2fa346"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 30,
+      "releases": [
+        "v26.5.1",
+        "v24.18.1",
+        "v22.23.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "HTTP/2 now defers reset stream processing while the stream is in scope.",
+          "topic": "Security",
+          "tag": "v26.5.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Permission checks no longer grant access through radix split nodes.",
+          "topic": "Security",
+          "tag": "v26.5.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "HTTPS agent keys now tell apart PFX object arrays.",
+          "topic": "Security",
+          "tag": "v26.5.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "HTTPS session reuse now binds identity checks to each reuse.",
+          "topic": "Security",
+          "tag": "v26.5.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 24 also gets the HTTP/2 header memory fix.",
+          "topic": "Security",
+          "tag": "v24.18.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 24 also gets the permission radix split node fix.",
+          "topic": "Security",
+          "tag": "v24.18.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 22 also gets the HTTP/2 header memory fix.",
+          "topic": "Security",
+          "tag": "v22.23.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 22 also gets the permission radix split node fix.",
+          "topic": "Security",
+          "tag": "v22.23.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The IncomingMessage signal is no longer aborted when the message closes normally.",
+          "topic": "Networking and HTTP",
+          "sha": "f8f8aa2ca9715aca1fc3a306a8c20b0682917dff"
+        },
+        {
+          "kind": "Fixed",
+          "text": "AbortSignal.any() no longer leaks observed composite signals.",
+          "topic": "Other updates",
+          "sha": "6d0db4a556b6a60aa69286c4d80f3a60c05d65bd"
+        }
+      ]
     }
   ]
 }

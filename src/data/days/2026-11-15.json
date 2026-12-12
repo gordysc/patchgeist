@@ -158,6 +158,48 @@
           "sha": "b03fd2fed06290144fd405b5c1aaf1fd1da161dc"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "node --run no longer aborts on filesystem errors.",
+          "topic": "Highlights",
+          "sha": "c07db8c5c1b1b18e1e0e088b83f56922c142c0cf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "fs.writev retries now use the correct file position.",
+          "topic": "File system",
+          "sha": "2e59a6da78adddd4334ebbaf2f3d2e5c84150120"
+        },
+        {
+          "kind": "Fixed",
+          "text": "fs.ReadStream now respects setDefaultHighWaterMark.",
+          "topic": "File system",
+          "sha": "537a20c113528da44323edf78deb83cc93c3a30a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "fs.glob handles globstar section bounds correctly.",
+          "topic": "File system",
+          "sha": "47d6da0884dee87675e5f6e8bdf4a33b729cb744"
+        },
+        {
+          "kind": "Improved",
+          "text": "Strings are written to streams without being flattened first.",
+          "topic": "Performance",
+          "sha": "e18f10645c3c02814ca04a9d798dd15c2f21ef6c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The URL href setter validates its receiver first.",
+          "topic": "Networking and HTTP",
+          "sha": "13475276bc4fc589718c593bbb089284f3b42ea3"
+        }
+      ]
     }
   ]
 }

@@ -247,6 +247,18 @@
           "sha": "21479e2b10bdacfe9113b844d55afe81892fea18"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "HTTP/2 flushes the final GOAWAY frame after pending writes.",
+          "topic": "Highlights",
+          "sha": "6728a1cfe024be07f560f09ffa73f394704b5442"
+        }
+      ]
     }
   ]
 }

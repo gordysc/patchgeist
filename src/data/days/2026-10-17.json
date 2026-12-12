@@ -150,6 +150,42 @@
           "sha": "5563f0d9cbe1701d62afa42e64874f55a60c2488"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "require(esm) now works on the module.register() hooks thread.",
+          "topic": "Highlights",
+          "sha": "c526694ae90cfca7439a41ba5822c0dcc64a7e7d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "QUIC now validates error codes for streams.",
+          "topic": "Networking and HTTP",
+          "sha": "f88a1d25e9dc48a7f838280b236c4d74f76231a3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "BlockList rejects a peer when its address is unavailable.",
+          "topic": "Networking and HTTP",
+          "sha": "269cab632090e50d75e7180ed22df773ab7fba0a"
+        },
+        {
+          "kind": "Improved",
+          "text": "The vfs module can mount in permission audit mode.",
+          "topic": "File system",
+          "sha": "62ca1bae5a2ba9fd63041464e90a6073e7dd0392"
+        },
+        {
+          "kind": "Improved",
+          "text": "TransformStream construction does less work.",
+          "topic": "Streams",
+          "sha": "4e75b714df611f0721b19f4d9dcdf85e694cf5a2"
+        }
+      ]
     }
   ]
 }

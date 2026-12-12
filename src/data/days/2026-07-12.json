@@ -76,6 +76,54 @@
           "sha": "cfe88cfd40bbdadf00fe14a2e594e2096cea3c04"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "TCP servers and sockets can now be transferred to worker threads.",
+          "topic": "Highlights",
+          "sha": "47b6ef28e658cf7829f6ca0948fdfa627aee7d7b"
+        },
+        {
+          "kind": "New",
+          "text": "The test runner adds context.log() and a test:log event.",
+          "topic": "Test runner",
+          "sha": "892976d17a4060cf647eb9613ce643e6b597daaa"
+        },
+        {
+          "kind": "Fixed",
+          "text": "http no longer emits socket errors after a complete response.",
+          "topic": "Networking and HTTP",
+          "sha": "17163ead3326a2eda3253c392474c777405a04c7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The http performance entries now report the correct request URL port and proxied path.",
+          "topic": "Networking and HTTP",
+          "sha": "2d7fee04f4c77c2638d7450aa0a8cfb8a28f6fce"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Blob native line endings now normalize a lone carriage return.",
+          "topic": "Other updates",
+          "sha": "19a95f3d4b4c42e6c016d461f1a05a9dffe3794c"
+        },
+        {
+          "kind": "Improved",
+          "text": "MIMEParams accessors ignore letter case when matching parameter names.",
+          "topic": "Other updates",
+          "sha": "b4c7be323e94e0af8a0f7532c98253dc0afd598e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Writable writevSync now validates chunks before queuing them.",
+          "topic": "Streams",
+          "sha": "14166a59ccde5751cb8bfe301b50d3d3ff2b6176"
+        }
+      ]
     }
   ]
 }

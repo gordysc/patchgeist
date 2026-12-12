@@ -241,6 +241,45 @@
           "sha": "4aa548cf7de9a6c3d9620d5f1c3c4af49cece7ac"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 12,
+      "releases": [
+        "v25.8.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Diagnostics channels now have C++ support, so native code can use them.",
+          "topic": "Highlights",
+          "tag": "v25.8.0"
+        },
+        {
+          "kind": "New",
+          "text": "DatabaseSync gets a limits property in the sqlite module.",
+          "topic": "Other updates",
+          "tag": "v25.8.0"
+        },
+        {
+          "kind": "New",
+          "text": "Node.js adds a new --permission-audit command line flag.",
+          "topic": "Other updates",
+          "tag": "v25.8.0"
+        },
+        {
+          "kind": "New",
+          "text": "The test runner exposes a worker ID for concurrent test execution.",
+          "topic": "Test runner",
+          "tag": "v25.8.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Source map URLs in dynamic imports are now parsed correctly.",
+          "topic": "Modules and TypeScript",
+          "sha": "afc30b71a8f032ae02307d609d1e9a975a96748a"
+        }
+      ]
     }
   ]
 }

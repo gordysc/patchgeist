@@ -160,6 +160,48 @@
           "sha": "09c6d66d19b91e1ce6eb4058e387a8c5fae03a6c"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "node:sqlite no longer has use-after-free bugs in exec and applyChangeset.",
+          "topic": "Highlights",
+          "sha": "fd41198dff0f902c9fe66c481034eb5a02efb288"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stateful stream transforms now skip null output.",
+          "topic": "Streams",
+          "sha": "68dc116f340c3e22202dc2dd69cd5f74ec63e3f3"
+        },
+        {
+          "kind": "Improved",
+          "text": "ClientRequest now propagates highWaterMark to its OutgoingMessage.",
+          "topic": "Networking and HTTP",
+          "sha": "fe5037baa9297a90a3354d4c126604742ed5e39e"
+        },
+        {
+          "kind": "Improved",
+          "text": "QUIC server sessions are emitted after the TLS ClientHello is processed.",
+          "topic": "Networking and HTTP",
+          "sha": "f9715fc595b2fa2f0d3a5069817298b6ccbb1444"
+        },
+        {
+          "kind": "Improved",
+          "text": "zlib now validates pledgedSrcSize as a safe integer.",
+          "topic": "Other updates",
+          "sha": "de6eeece8fa1c8521e7534a0f5fed3a4e20ebdff"
+        },
+        {
+          "kind": "Fixed",
+          "text": "ffi now preserves strings during reentrant calls.",
+          "topic": "Other updates",
+          "sha": "241fb9a8f1b43277e24ae4f7171060b78975e0e5"
+        }
+      ]
     }
   ]
 }

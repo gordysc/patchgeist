@@ -419,6 +419,48 @@
           "sha": "7c3ae94606c4fcee50a9f70ec83bcfa53b649fa7"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "fs.readFileSync with utf8 no longer overflows on short reads.",
+          "topic": "Highlights",
+          "sha": "8d514c7b0e47e1b802c56f4abc177d165a961e3b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "fs no longer swallows exceptions thrown by completion callbacks.",
+          "topic": "File system",
+          "sha": "c9f1d2d31976eb04c69606074127724502abb4e9"
+        },
+        {
+          "kind": "New",
+          "text": "The child process subprocess object gains a timedOut property.",
+          "topic": "Other updates",
+          "sha": "c2591daac54c0a7744751031caa4eca04c4233d3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "pipeTo watchers keep their async context.",
+          "topic": "Streams",
+          "sha": "d56c1639226d510d430e73c90604a310febcd28c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "zstd output from zlib no longer includes an extra empty frame.",
+          "topic": "Other updates",
+          "sha": "1d3835e7dd524f2813e5b761be6cd2f20597f8c9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resetting an Unzip stream restarts format detection.",
+          "topic": "Other updates",
+          "sha": "c1cbf1f7780cca3c5dfebdd4b0b5a414134817d4"
+        }
+      ]
     }
   ]
 }

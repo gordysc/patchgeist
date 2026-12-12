@@ -269,6 +269,54 @@
           "sha": "70a8c2a1c99d061134c26216f88568e0e4cff560"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "net.BoundSocket now supports Unix domain socket paths.",
+          "topic": "Highlights",
+          "sha": "b420cb649d497051f4686cf3cddf4f276d6682b0"
+        },
+        {
+          "kind": "New",
+          "text": "Node.js now has built-in Perfetto tracing support.",
+          "topic": "Diagnostics",
+          "sha": "5022b94fb5ba2dd8f4dbccd4c9bc11db8fc989a6"
+        },
+        {
+          "kind": "Improved",
+          "text": "The readline createInterface function has less overhead.",
+          "topic": "Performance",
+          "sha": "9041ad047aa07f5f0d8e29b97667aa70e572ee20"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single-source merged streams now abort pending reads.",
+          "topic": "Streams",
+          "sha": "7bee75438f2f35803c43de7b269a711657eca8d1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A libuv assertion that fired on Windows is fixed.",
+          "topic": "Platforms",
+          "sha": "0fae62c58139e5bbe72bd9a4a4b349791e55e6b5"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled amaro package is updated to 1.1.11.",
+          "topic": "Modules and TypeScript",
+          "sha": "7d42b0b06cfbed52a340934b6f5cf58492bd6d7b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stream broadcast overflow now throws a RangeError.",
+          "topic": "Streams",
+          "sha": "e383a1da48e821d7284ffca7b2bbb366412acd11"
+        }
+      ]
     }
   ]
 }

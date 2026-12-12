@@ -202,6 +202,36 @@
           "topic": "Telegram"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Calling Hmac.digest more than once is now runtime-deprecated.",
+          "topic": "Highlights",
+          "sha": "463e56fb000f3e2943d68973bfb4fde9378c942a"
+        },
+        {
+          "kind": "New",
+          "text": "dgram.Socket gains a synchronous bindSync method.",
+          "topic": "Networking and HTTP",
+          "sha": "723dd38882584f95b80f53a0baf1b9562bcee28c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "util.inspect formats -0 correctly when numericSeparator is enabled.",
+          "topic": "Other updates",
+          "sha": "3ad2463848c91b53943bbeb19bda200cad45190c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The debugger waits for initialization after run and restart.",
+          "topic": "Diagnostics",
+          "sha": "c2f20136b1d3c7a57357820e6dffecf5db8d30fb"
+        }
+      ]
     }
   ]
 }

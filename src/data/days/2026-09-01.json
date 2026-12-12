@@ -333,6 +333,18 @@
           "sha": "4561ff89c9fa0de546185b4a41a471eeebf15502"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Bundled Corepack moves to 0.36.0 on the development branch.",
+          "topic": "Dependencies",
+          "sha": "46c8af48eceaed4744c06d5791435190d656c1fd"
+        }
+      ]
     }
   ]
 }

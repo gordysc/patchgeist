@@ -207,6 +207,48 @@
           "sha": "a5e9b3189d0acd769868951656e5fc6ff1647ba5"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 24,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The test runner can now mock dual packages with conditional exports.",
+          "topic": "Highlights",
+          "sha": "9d94b6548a8c3c18e5985ce2aef84b2bd8ea9ce0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The --harmony-import-attributes flag is removed.",
+          "topic": "Modules and TypeScript",
+          "sha": "21f0f2786f02f930acd56c0665dc65a8bb1693f5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "sqlite rejects reentry while parameters are being bound.",
+          "topic": "Other updates",
+          "sha": "5fc9f1f2ffaec17cab984694adc1885df9602210"
+        },
+        {
+          "kind": "Improved",
+          "text": "The portable compile cache is no longer split by user ID.",
+          "topic": "Modules and TypeScript",
+          "sha": "adad4d650d01af5fa3a3536d29e397a24497c463"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The test runner searches directories again for --test.",
+          "topic": "Test runner",
+          "sha": "838a3e90510c2fba5222d35f9e74ec85364e2bb9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Child processes on Windows are no longer killed by SIGWINCH.",
+          "topic": "Platforms",
+          "sha": "967734924033a1c2626cc7bf8cec2657ccce18e8"
+        }
+      ]
     }
   ]
 }

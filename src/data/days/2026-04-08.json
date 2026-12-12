@@ -268,6 +268,18 @@
           "sha": "f2c0482d3cd89a776bb7912adf4ad1c4163e1543"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The bundled ngtcp2 QUIC library is updated to 1.22.0.",
+          "topic": "Dependencies",
+          "sha": "586403f0c4420d9961bbdd50ac2cd8798f2767ac"
+        }
+      ]
     }
   ]
 }

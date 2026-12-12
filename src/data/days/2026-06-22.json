@@ -165,6 +165,36 @@
           "sha": "bfbf25e234ea6d553a3c19cd1831af639dce2f55"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Blob gains a textStream method that reads its text as a stream.",
+          "topic": "Highlights",
+          "sha": "3d3c7eae0f5d1ed39c41782f7fa0c5e379e90654"
+        },
+        {
+          "kind": "New",
+          "text": "The JUnit reporter adds timestamps to test suites.",
+          "topic": "Test runner",
+          "sha": "546b5967f9e3da22762e7cc17ad408988f41e71f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "pipeTo observes abort signals while waiting on its source.",
+          "topic": "Streams",
+          "sha": "a0263feb16097893ea8ea79e69dc8b04ca7b76db"
+        },
+        {
+          "kind": "Improved",
+          "text": "Watch mode prints the name of the changed file that triggers a restart.",
+          "topic": "Other updates",
+          "sha": "ac6ee057fbd783bb9a1b1a9155ad72ae64da7fe1"
+        }
+      ]
     }
   ]
 }

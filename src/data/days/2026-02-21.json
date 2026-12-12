@@ -126,6 +126,24 @@
           "sha": "2cdbadee1f8fcaa93302d7debbfc529e19868ea4"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "http2 adds a strictSingleValueFields option to relax header validation.",
+          "topic": "Highlights",
+          "sha": "0fccfa421ba25754f109ef58f7d64eca89c93180"
+        },
+        {
+          "kind": "Improved",
+          "text": "The sqlite module is marked as a release candidate.",
+          "topic": "Other updates",
+          "sha": "c9acf345922bd758fbb3f16ee6256aa165260219"
+        }
+      ]
     }
   ]
 }

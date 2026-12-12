@@ -240,6 +240,48 @@
           "topic": "iOS"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The vfs module gains ComposableProvider for layered mounts.",
+          "topic": "Highlights",
+          "sha": "ad55417d8a4374e90a4154f80070f77c3b247585"
+        },
+        {
+          "kind": "Improved",
+          "text": "net races address family attempts during autoselection.",
+          "topic": "Networking and HTTP",
+          "sha": "9746ebce077fceddcf0e8b11e85839a4cc11f6bb"
+        },
+        {
+          "kind": "Improved",
+          "text": "MIME parsing in the util module is faster.",
+          "topic": "Performance",
+          "sha": "6812e92dea0c5fb502d9e382e8cfc059f77e02b4"
+        },
+        {
+          "kind": "Improved",
+          "text": "The config file feature is now marked as stable.",
+          "topic": "Other updates",
+          "sha": "3c577146aa641755179bd07fab9db1a18993091f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js fixes how it handles config files.",
+          "topic": "Other updates",
+          "sha": "019e869ad3a3941cd83d6b77fb1d4b3eaad2d64c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Watch mode escapes quotes and backslashes in node options.",
+          "topic": "Other updates",
+          "sha": "85df70eecc2b7a4c611608f3ffc371e3882ad1a4"
+        }
+      ]
     }
   ]
 }

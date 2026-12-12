@@ -244,6 +244,36 @@
           "sha": "ea2e9ce8bdab75068177b0ee7022cce509ebbd78"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Reading length from Storage.prototype no longer crashes Node.js.",
+          "topic": "Highlights",
+          "sha": "fda667a6c899e6ad741fe08603991fabf2fbe96d"
+        },
+        {
+          "kind": "Improved",
+          "text": "TextDecoder with the fatal option no longer validates UTF-8 twice.",
+          "topic": "Performance",
+          "sha": "4639dcb4197299e0117f6b338b5bda26af819852"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pending reads are rejected when an iterator throws.",
+          "topic": "Streams",
+          "sha": "7dbded23af87b93ab21b2c126a8bddf276bb2b0b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "node:ffi now validates void as a parameter type in getFunction and getFunctions.",
+          "topic": "Other updates",
+          "sha": "31c40f00731bde3286285b27a92e4f695ffcf509"
+        }
+      ]
     }
   ]
 }

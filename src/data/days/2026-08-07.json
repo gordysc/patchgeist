@@ -319,6 +319,30 @@
           "sha": "c93b3f704569fb4f9d03fd3d6b6ace11a7dad127"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "dns setServers now validates the port range.",
+          "topic": "Highlights",
+          "sha": "e2d7b3416402e611fdb023fb4531bf5b861721b6"
+        },
+        {
+          "kind": "New",
+          "text": "Windows-only fs open flags are now exposed.",
+          "topic": "File system",
+          "sha": "985aa07b486263e93de5dd5055bfc5ec3821d9a0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The sqlite SQLTagStore now clears its bindings correctly.",
+          "topic": "Other updates",
+          "sha": "8fc73417fbb685a7adc8ce12161b48f97072356b"
+        }
+      ]
     }
   ]
 }

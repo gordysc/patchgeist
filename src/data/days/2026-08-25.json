@@ -195,6 +195,48 @@
           "topic": "Control UI"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Crypto discovers ciphers that OpenSSL providers offer.",
+          "topic": "Highlights",
+          "sha": "e7a69c499242d270df50a29d2bef5642aff03c13"
+        },
+        {
+          "kind": "New",
+          "text": "Crypto discovers hashes that OpenSSL providers offer.",
+          "topic": "Crypto",
+          "sha": "025e88f981fde833920756b22a031305d260e175"
+        },
+        {
+          "kind": "Fixed",
+          "text": "KeyObject brand checks no longer throw exceptions.",
+          "topic": "Crypto",
+          "sha": "ebd88be3dda625ba1318ff71bb6475ad3fa8c475"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Buffer indexOf no longer aborts on a lone surrogate needle.",
+          "topic": "Other updates",
+          "sha": "54b4e372f39329ff0f3688e135c2e09cbdf434f4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Recursive readdir no longer stats every entry.",
+          "topic": "File system",
+          "sha": "e618b1b0923b34f611cbf1d79ce78a12bd24d13f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bundled root certificates are updated to NSS 3.126.",
+          "topic": "Crypto",
+          "sha": "a0abb4764b22d0e29d642b96ec9b179005383e82"
+        }
+      ]
     }
   ]
 }

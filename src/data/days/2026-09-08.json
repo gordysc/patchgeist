@@ -219,6 +219,75 @@
           "sha": "1f4517ae9b79d1596fdfe36207f4f004cef405f8"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 34,
+      "releases": [
+        "v24.21.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Root certificates are updated to NSS 3.126.",
+          "topic": "Crypto",
+          "tag": "v24.21.0"
+        },
+        {
+          "kind": "New",
+          "text": "Crypto can now load private keys through STORE loaders.",
+          "topic": "Crypto",
+          "tag": "v24.21.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled OpenSSL is updated to version 3.5.8 for this release.",
+          "topic": "Dependencies",
+          "tag": "v24.21.0"
+        },
+        {
+          "kind": "New",
+          "text": "Performance histograms gain statistical hypothesis testing.",
+          "topic": "Performance",
+          "tag": "v24.21.0"
+        },
+        {
+          "kind": "New",
+          "text": "The util module adds a MIMEType.parse method that does not throw on invalid input.",
+          "topic": "Other updates",
+          "tag": "v24.21.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "net.BlockList gets performance improvements.",
+          "topic": "Networking and HTTP",
+          "tag": "v24.21.0"
+        },
+        {
+          "kind": "New",
+          "text": "net.BoundSocket can now be sent to threads and child processes.",
+          "topic": "Networking and HTTP",
+          "sha": "f955c20dd15d9af27b157f73cf02185407369a22"
+        },
+        {
+          "kind": "Fixed",
+          "text": "rmSync on Windows can now remove read-only files.",
+          "topic": "File system",
+          "sha": "2987a5965f1f5c6d9f0023406389c57002e63629"
+        },
+        {
+          "kind": "Improved",
+          "text": "zlib zstd decoding now handles data split across chunk boundaries.",
+          "topic": "Other updates",
+          "sha": "7055c484ff74e72c5ed30bf1b19b8f8d4e793d11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "PBKDF2 now validates its iteration count limit.",
+          "topic": "Crypto",
+          "sha": "51cb9f46a5308a26aad70dc8af117da34a14eba4"
+        }
+      ]
     }
   ]
 }

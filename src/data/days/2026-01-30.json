@@ -240,6 +240,36 @@
           "sha": "0b7aa8cf1d2a318795ee23dc1ef10fc9873a365f"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "TextEncoder encodes text faster by using the simdutf library.",
+          "topic": "Highlights",
+          "sha": "f200685d9930404d610a52d9e06513bf0a821ed4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The test runner now handles the expectFailure option correctly.",
+          "topic": "Test runner",
+          "sha": "ea83d326f7bc568a421b7f108f07e935c786d0f7"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled undici is updated to version 7.19.2.",
+          "topic": "Dependencies",
+          "sha": "a83765935eee0864d9ddd5afa731c0fd56396583"
+        },
+        {
+          "kind": "Improved",
+          "text": "Test runner todo and failure results are shown in different styles.",
+          "topic": "Test runner",
+          "sha": "db036286aff6620545640b59c2333f6599c62f85"
+        }
+      ]
     }
   ]
 }

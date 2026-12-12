@@ -229,6 +229,24 @@
           "sha": "d761b98adc6ff2c824b95d0b2a7a54dfa1177d18"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "fs.Stats and fs.BigIntStats gain Temporal.Instant support for their time values.",
+          "topic": "Highlights",
+          "sha": "4ee756741b41592ad80bfb7d95d0011d756ed744"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The test runner no longer hangs on incomplete V8 frames.",
+          "topic": "Test runner",
+          "sha": "debe2ed2efd377d301282e4c64489ca2a9d7b028"
+        }
+      ]
     }
   ]
 }

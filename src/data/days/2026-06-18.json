@@ -148,6 +148,77 @@
           "sha": "1fc97cf05dfdbf6cb36d25b07200592366f5d170"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 22,
+      "releases": [
+        "v26.3.1",
+        "v24.17.0",
+        "v22.23.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "TLS server identity checks now normalize the hostname.",
+          "topic": "Security",
+          "tag": "v26.3.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "WebCrypto cipher operations now guard the output length.",
+          "topic": "Security",
+          "tag": "v26.3.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "HTTP/2 caps the originSet size to prevent unbounded memory growth.",
+          "topic": "Security",
+          "tag": "v26.3.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hostnames with embedded NUL bytes are rejected by dns and net.",
+          "topic": "Security",
+          "tag": "v26.3.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 24 also gets the TLS hostname and WebCrypto cipher output fixes.",
+          "topic": "Security",
+          "tag": "v24.17.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 24 also gets the HTTP/2 memory cap and the NUL byte hostname fix.",
+          "topic": "Security",
+          "tag": "v24.17.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 22 also gets the TLS hostname and WebCrypto cipher output fixes.",
+          "topic": "Security",
+          "tag": "v22.23.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 22 also gets the HTTP/2 memory cap and the NUL byte hostname fix.",
+          "topic": "Security",
+          "tag": "v22.23.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Advanced child process IPC messages are serialized natively.",
+          "topic": "Other updates",
+          "sha": "a1074b84604d074cccd4796eff9f6e23cb648d4c"
+        },
+        {
+          "kind": "New",
+          "text": "The experimental fast FFI call API covers almost all other platforms.",
+          "topic": "Platforms",
+          "sha": "f6156ce0046ae78e6c10a8e1d72a420f1d65e16e"
+        }
+      ]
     }
   ]
 }

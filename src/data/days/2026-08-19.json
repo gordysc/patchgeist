@@ -217,6 +217,42 @@
           "sha": "24a1139188b6e33be6041ad7f36486c4a5875cae"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "fs reads small files in one thread pool round trip.",
+          "topic": "Highlights",
+          "sha": "542e2b22b991d4fc10b2b59c2623d3e12ffca75a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Module loading caches the nearest parent package.json per directory.",
+          "topic": "Modules and TypeScript",
+          "sha": "9c641c590f92c0d332e1cd9dd16f0a57b4166dee"
+        },
+        {
+          "kind": "Fixed",
+          "text": "FFI rejects direct SharedArrayBuffer pointers.",
+          "topic": "Other updates",
+          "sha": "4bd98213351a36fe623f6c8cec32a5c1be24e736"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Buffer string writes now guard against offset overflow.",
+          "topic": "Other updates",
+          "sha": "59c976f68725d7e734e84d49334e80b106515875"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stream pull now rejects when the signal aborts during flush.",
+          "topic": "Streams",
+          "sha": "c79868f1020c0020ca0db328b90e267ba003c91c"
+        }
+      ]
     }
   ]
 }

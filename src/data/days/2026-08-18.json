@@ -247,6 +247,24 @@
           "sha": "d7fe595ebb41d6076d3b9f31cce0c22124a9fbc0"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "UTF-8 writes of two-byte strings use simdutf.",
+          "topic": "Performance",
+          "sha": "55e4ca33f3a6dfe364bd9558b726576a6d1a2fba"
+        },
+        {
+          "kind": "Improved",
+          "text": "sqlite all and get reuse cached column names.",
+          "topic": "Other updates",
+          "sha": "cf30b2e2c710a75c625dd82f8e575a9e39d7b1c8"
+        }
+      ]
     }
   ]
 }

@@ -314,6 +314,42 @@
           "sha": "bbce2b3fead43eab0b5ae8a2bc5f7693fee981d7"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "process.exit() no longer hangs while joining workers.",
+          "topic": "Highlights",
+          "sha": "77fdeb6fa089b1261c34c1576056f3f4ae1680b5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "QUIC servers now honor the enableEarlyData option.",
+          "topic": "Networking and HTTP",
+          "sha": "5884b8e766f486fcf92202e0c31f7a80204ce61c"
+        },
+        {
+          "kind": "New",
+          "text": "Worker threads gain a diagnostics channel for the main registry.",
+          "topic": "Diagnostics",
+          "sha": "50ba1ec6c2b33bf18f21958af500d9e0e8144c7f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "fd-based fs APIs stay enabled in permission audit mode.",
+          "topic": "File system",
+          "sha": "3fda34e186258b34b583218fa2a96bf37a74ca88"
+        },
+        {
+          "kind": "Improved",
+          "text": "The module compile cache is disabled while V8 coverage is collected.",
+          "topic": "Diagnostics",
+          "sha": "dcaf43a167f14bd8209361ec7f2179f0ac71e7a9"
+        }
+      ]
     }
   ]
 }

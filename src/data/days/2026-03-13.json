@@ -236,6 +236,24 @@
           "sha": "63802c1112886be6b1043524cb536b1ab7999921"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "SubtleCrypto now rejects ML-KEM and ML-DSA PKCS#8 imports that have no seed.",
+          "topic": "Highlights",
+          "sha": "8ccbe8e38430d278455ac2ed3a5e2aa4c7acfcce"
+        },
+        {
+          "kind": "Improved",
+          "text": "ML-KEM and ML-DSA PKCS#8 exports now default to the seed-only format.",
+          "topic": "Crypto",
+          "sha": "da5843b91d4347845ab3bedc6b82dcf2348ab477"
+        }
+      ]
     }
   ]
 }

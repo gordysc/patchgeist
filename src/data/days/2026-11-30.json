@@ -202,6 +202,82 @@
           "sha": "85c13390626e882bb55d5533a2dad0dfe1fe9c93"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 16,
+      "releases": [
+        "v26.14.0",
+        "v24.23.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Child process subprocess objects gain a timedOut property.",
+          "topic": "Other updates",
+          "tag": "v26.14.0"
+        },
+        {
+          "kind": "New",
+          "text": "fs adds mkstemp() for creating temporary files.",
+          "topic": "File system",
+          "tag": "v26.14.0"
+        },
+        {
+          "kind": "New",
+          "text": "The test runner adds mockReturnValue and promise helpers.",
+          "topic": "Test runner",
+          "tag": "v26.14.0"
+        },
+        {
+          "kind": "New",
+          "text": "zlib adds a crc32c checksum function to its API.",
+          "topic": "Other updates",
+          "tag": "v26.14.0"
+        },
+        {
+          "kind": "New",
+          "text": "Node.js adds the --experimental-strip-private-modules flag.",
+          "topic": "Modules and TypeScript",
+          "tag": "v26.14.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The AbortSignal implementation is faster than before.",
+          "topic": "Performance",
+          "tag": "v26.14.0"
+        },
+        {
+          "kind": "New",
+          "text": "Node.js 24 also gets the Buffer.stringLength() and isLatin1 APIs.",
+          "topic": "Other updates",
+          "tag": "v24.23.0"
+        },
+        {
+          "kind": "New",
+          "text": "Node.js 24 also gets histogram.diff() and histogram.snapshot().",
+          "topic": "Performance",
+          "tag": "v24.23.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "http uses the environment proxy when an agent has no proxyEnv option.",
+          "topic": "Networking and HTTP",
+          "sha": "f3af49da3bd7de5c1da5be66584cd3ea97d44f80"
+        },
+        {
+          "kind": "Fixed",
+          "text": "http re-checks pending data before flushing on reused sockets.",
+          "topic": "Networking and HTTP",
+          "sha": "91f81708a1e4f25ba14f89107ba8552acba24838"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The --no-experimental-sqlite flag is removed.",
+          "topic": "Other updates",
+          "sha": "1611823f4628f8b449755eda43bbeacdf8dff204"
+        }
+      ]
     }
   ]
 }

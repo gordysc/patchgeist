@@ -220,6 +220,18 @@
           "sha": "5400766b3c280234e492ac0ab2ea810b75be0686"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The bundled undici networking library is updated to version 7.18.2.",
+          "topic": "Highlights",
+          "sha": "b9468236599fe54645273f498835cc9be944dee6"
+        }
+      ]
     }
   ]
 }

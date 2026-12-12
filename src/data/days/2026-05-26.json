@@ -116,6 +116,36 @@
           "topic": "Command line"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The permission API gains a permission.drop function.",
+          "topic": "Highlights",
+          "sha": "956e2a2b86a9e51aca6ac0471a3b5034f77b7bdf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The test runner now ends suite diagnostics channel events correctly.",
+          "topic": "Test runner",
+          "sha": "cebe4248aff54f6420fd24a8bb7884e5a452e955"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bundled root certificates are updated to NSS 3.123.1.",
+          "topic": "Crypto",
+          "sha": "8bb63edee771faf5d16ba2831536c3d978f75afe"
+        },
+        {
+          "kind": "Fixed",
+          "text": "pbkdf2 and scrypt now convert a negative zero keylen to zero.",
+          "topic": "Crypto",
+          "sha": "339339986d9ae27cdcde5780d6395712cb834010"
+        }
+      ]
     }
   ]
 }

@@ -187,6 +187,24 @@
           "sha": "2e50f167cefa2486def693a76d926e74802d7014"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The experimental node:ffi module no longer garbage collects a DynamicLibrary too early.",
+          "topic": "Highlights",
+          "sha": "9c0101860e771b69b5229ced41bbfcae84fe554d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Temporal is now included in the set of frozen intrinsics.",
+          "topic": "Other updates",
+          "sha": "637a98adff0f39be2af62b9ced5f47316ee3b5ef"
+        }
+      ]
     }
   ]
 }

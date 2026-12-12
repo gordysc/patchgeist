@@ -286,6 +286,24 @@
           "topic": "Android"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The child process module adds a tracing channel for spawn calls.",
+          "topic": "Highlights",
+          "sha": "764e9a756082d38fe58d467e2bb1d7e7d56e96de"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Crypto handles null buffer memory correctly when converting values to V8.",
+          "topic": "Crypto",
+          "sha": "488a854cf5fcc014934361f87f48bf401da5ae4b"
+        }
+      ]
     }
   ]
 }

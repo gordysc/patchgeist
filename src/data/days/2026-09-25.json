@@ -208,6 +208,60 @@
           "topic": "Android"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 63,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Node.js gains a --process-timeout flag for limiting how long a process runs.",
+          "topic": "Highlights",
+          "sha": "823d229adcbbeb4f6cbf8eaace136ae34d680d76"
+        },
+        {
+          "kind": "Improved",
+          "text": "Argon2 derivation no longer uses worker threads.",
+          "topic": "Crypto",
+          "sha": "cf36e304e37875675103f5de3fe7ff5b9f5dfd32"
+        },
+        {
+          "kind": "New",
+          "text": "Histogram objects in the performance hooks module gain a diff() method.",
+          "topic": "Performance",
+          "sha": "a3bb551ea70c7e0b1377c5b97d5d186cd66095cd"
+        },
+        {
+          "kind": "New",
+          "text": "Histogram objects in the performance hooks module gain a snapshot() method.",
+          "topic": "Performance",
+          "sha": "b9e257f5cb0c7b8067869a1dffdf63e8eaf134f9"
+        },
+        {
+          "kind": "Improved",
+          "text": "The HTTP server skips lowercase conversion on its hot path.",
+          "topic": "Networking and HTTP",
+          "sha": "4bd56b3590b5a1dc10dc2ce8ee1652d3dd657615"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Crypto now reports the actual modulus length of RSA keys.",
+          "topic": "Crypto",
+          "sha": "618f7934644cb96d0419af4cb61d3505febb3554"
+        },
+        {
+          "kind": "Improved",
+          "text": "Web Crypto accepts short AES-GCM initialization vectors.",
+          "topic": "Crypto",
+          "sha": "d0cbb41986550917851446aaf14a6e75672a7f5b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Buffer indexOf now handles an odd UTF-16LE start offset correctly.",
+          "topic": "Other updates",
+          "sha": "f2051778427047ae7bef80de0f08ae400f8eb47f"
+        }
+      ]
     }
   ]
 }

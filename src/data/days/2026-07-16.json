@@ -274,6 +274,42 @@
           "topic": "macOS"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "net.BoundSocket now supports synchronous connect.",
+          "topic": "Highlights",
+          "sha": "39ed68cd7cb58eea58e237a9e07162d3a63bffe6"
+        },
+        {
+          "kind": "New",
+          "text": "QUIC now supports TLS certificate compression.",
+          "topic": "Networking and HTTP",
+          "sha": "cc8594a9b1dfc157f6f6872a238f09cc0cf44b62"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Virtual read streams no longer race with async iteration.",
+          "topic": "File system",
+          "sha": "a27fe2198a9891e7d1d4053f991b9ffc40755ee2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "fs.cp symlink and EEXIST handling is fixed on Windows.",
+          "topic": "Platforms",
+          "sha": "75692197e65ba4934008678730aea307cf9c6dfb"
+        },
+        {
+          "kind": "Improved",
+          "text": "Push iterator throw() calls now reject with the error they are given.",
+          "topic": "Streams",
+          "sha": "608112affae2cf44d2f8a0a6bfe7967193b459c8"
+        }
+      ]
     }
   ]
 }

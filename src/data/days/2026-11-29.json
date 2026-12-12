@@ -269,6 +269,60 @@
           "sha": "594f65fbeabd1cc09e6b71f8b719b467448aa73d"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 30,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Experimental ShadowRealm support is removed from Node.js.",
+          "topic": "Highlights",
+          "sha": "02cca56648da4aa101ecb37b618e89968380475f"
+        },
+        {
+          "kind": "New",
+          "text": "fs.Stats gains a static isStats() method.",
+          "topic": "File system",
+          "sha": "a7e1f8e8eaa5a5f3b008f27e8d6697edb2473d93"
+        },
+        {
+          "kind": "Fixed",
+          "text": "vm module createCachedData() works in any module status.",
+          "topic": "Modules and TypeScript",
+          "sha": "4b26c7208df2b009ca9d8c7060d5620d7c868660"
+        },
+        {
+          "kind": "Improved",
+          "text": "Node.js speeds up its WHATWG web streams implementation.",
+          "topic": "Streams",
+          "sha": "63c39dca59ad65406e3903e60a6a6386e9c5617c"
+        },
+        {
+          "kind": "Improved",
+          "text": "CompressionStream processes chunks without threadpool round trips.",
+          "topic": "Streams",
+          "sha": "722bff76cca529dd166d83eea46653c742d5d682"
+        },
+        {
+          "kind": "New",
+          "text": "URL adds an experimental URLPatternList.",
+          "topic": "Networking and HTTP",
+          "sha": "f6bb3e749f36fd8126fbf5697d6cb11bafabc369"
+        },
+        {
+          "kind": "Fixed",
+          "text": "require() works for re-exported CJS dependencies after the cache is deleted.",
+          "topic": "Modules and TypeScript",
+          "sha": "f0890131725c7cfc491865d25fde2c2a88f43e9a"
+        },
+        {
+          "kind": "New",
+          "text": "Stack traces can hide internal frames with a new option.",
+          "topic": "Diagnostics",
+          "sha": "8ec2665e6eef09736008f6f76309196880e6f3ff"
+        }
+      ]
     }
   ]
 }

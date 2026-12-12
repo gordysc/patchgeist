@@ -167,6 +167,24 @@
           "sha": "dca9809590eb6e7725c4cf7e4e7e7ac1468790d7"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Web Workers now gain ref and unref methods.",
+          "topic": "Highlights",
+          "sha": "d288ad35c0826458a3a2a3f05cdf0381a04f9404"
+        },
+        {
+          "kind": "Improved",
+          "text": "builtinModules is now derived from the enabled builtin set.",
+          "topic": "Modules and TypeScript",
+          "sha": "7b0de5e9e6a66dfb6b1d4f705aa193067228ae3b"
+        }
+      ]
     }
   ]
 }

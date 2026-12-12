@@ -244,6 +244,24 @@
           "sha": "25f458a9076f20a9641ccc31eace7c032b63c919"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Web Locks now expose diagnostics channels, which tools can subscribe to.",
+          "topic": "Highlights",
+          "sha": "1989f4d25413b5d62da9f1b4ef9bcb1d1780f0ad"
+        },
+        {
+          "kind": "New",
+          "text": "WebAssembly ES module imports can now bring in JavaScript string constants.",
+          "topic": "Modules and TypeScript",
+          "sha": "a936d8968f9d63736092a3de60b2b2c403b2ad12"
+        }
+      ]
     }
   ]
 }

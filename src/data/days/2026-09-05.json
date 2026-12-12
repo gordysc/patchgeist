@@ -193,6 +193,42 @@
           "sha": "16193bbd737e5d114a6adc2482054693d86264d3"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "node:bench runFile now accepts URL and Buffer paths.",
+          "topic": "Highlights",
+          "sha": "0cd23edcedb7001596a097bceb466336d472b9a9"
+        },
+        {
+          "kind": "New",
+          "text": "node:bench context objects gain a diagnostic API.",
+          "topic": "Other updates",
+          "sha": "12d7bb9262227314d9fcaeb9b2dc0b49b2b606f4"
+        },
+        {
+          "kind": "New",
+          "text": "node:bench now emits a bench:plan event that announces the benchmark plan.",
+          "topic": "Other updates",
+          "sha": "09de6104f2cc4a31889b40ed7d05294ee70134bd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Multi-prime RSA keys in JWK format are now handled correctly.",
+          "topic": "Crypto",
+          "sha": "6f41e415639b5ec3dd816e44945cc73b4d7651e3"
+        },
+        {
+          "kind": "New",
+          "text": "Web Cryptography now supports Hybrid KEMs.",
+          "topic": "Crypto",
+          "sha": "2d2250529d88060464f90e552b7939d6d318b079"
+        }
+      ]
     }
   ]
 }

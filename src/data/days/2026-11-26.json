@@ -281,6 +281,54 @@
           "sha": "d4ba7878aff6eef314eb924067f37079194717e4"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "writeReport errors now suggest the --allow-fs-write flag.",
+          "topic": "Highlights",
+          "sha": "8592b1c8f3409c4cd7923d96b2d4f2f376a1e5e0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "REPL promise handling regression is fixed.",
+          "topic": "Other updates",
+          "sha": "b663e55882511aed0079aa8adc8333860d76031e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "QUIC no longer leaks handles for HTTP/3 known header names.",
+          "topic": "Networking and HTTP",
+          "sha": "2dd55c3d477612736f5e6c980b35dcc6986b5dba"
+        },
+        {
+          "kind": "Fixed",
+          "text": "fs rejects oversized mode values instead of aborting.",
+          "topic": "File system",
+          "sha": "31fff58ab208805f6948d7d271774a1706cef64c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "TextDecoder resets after a decoding error.",
+          "topic": "Other updates",
+          "sha": "3c150875828e6b668a467f7dd9b4c63e518c9680"
+        },
+        {
+          "kind": "Improved",
+          "text": "QUIC now creates streams synchronously instead of asynchronously.",
+          "topic": "Networking and HTTP",
+          "sha": "7da2308afc413664f1b5d62a0d44a5ce0a4322f5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Web Locks now performs its receiver check correctly.",
+          "topic": "Other updates",
+          "sha": "c698e79e2e69f8483fc2960dc80c6521569aca2c"
+        }
+      ]
     }
   ]
 }

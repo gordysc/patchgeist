@@ -171,6 +171,30 @@
           "topic": "Slack"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "http2 accepts an http1Options option for configuring HTTP/1 fallback.",
+          "topic": "Highlights",
+          "sha": "8df6332f8a240a89da234bc60c041fca2923ba4c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Watch mode now reads its flags from execArgv.",
+          "topic": "Other updates",
+          "sha": "65df9ad6438ca0c852a8f208361ae9507e072c9e"
+        },
+        {
+          "kind": "Improved",
+          "text": "The test runner reports the interrupted test when it receives SIGINT.",
+          "topic": "Test runner",
+          "sha": "7215ea428cfa2e21817126cdb5437640805a1e64"
+        }
+      ]
     }
   ]
 }

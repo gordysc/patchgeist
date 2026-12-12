@@ -158,6 +158,18 @@
           "sha": "3d6914aaad58c3f02ad23c6e4677801a6f100f4c"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "HTTP/2 now preserves multiple content-encoding header values.",
+          "topic": "Highlights",
+          "sha": "b48b454e037643e1e2eb51a2dc26f5b45b4700a4"
+        }
+      ]
     }
   ]
 }

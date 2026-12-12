@@ -487,6 +487,36 @@
           "sha": "be31c0ccc2e8a76c9f76c30dd7fa142e86666cbf"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "AbortSignal.any() now keeps its timeout sources alive.",
+          "topic": "Highlights",
+          "sha": "aafad9009ab1391ff668e34e2e6b98bdfae5bc89"
+        },
+        {
+          "kind": "Fixed",
+          "text": "node:sqlite now allows enabling extensions in permission audit mode.",
+          "topic": "Other updates",
+          "sha": "0610a76a54a0fd9f973a480d543e4ed8f0b55673"
+        },
+        {
+          "kind": "Fixed",
+          "text": "await using now works with cleartext HTTP/2 servers that have idle sessions.",
+          "topic": "Networking and HTTP",
+          "sha": "c87d92cc389c5a076319ac3fb1ba3bf9438ddfa5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "HTTP/2 compat streams are destroyed when a request times out.",
+          "topic": "Networking and HTTP",
+          "sha": "0c5be9dfd6cd508222ff33b27a7b5ab892a70379"
+        }
+      ]
     }
   ]
 }

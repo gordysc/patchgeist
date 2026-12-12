@@ -185,6 +185,60 @@
           "sha": "97e81ce0d5d96449449b545b80fb0c989c591c78"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 31,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "pipeToSync() accepts a failOnIncompleteClose option.",
+          "topic": "Highlights",
+          "sha": "04bd7378a2a07b996efc8c3c6ad0abb2e743c704"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Writes to a closed QUIC stream writer reject with a TypeError.",
+          "topic": "Networking and HTTP",
+          "sha": "1caad8efb4c05d98e303a8fe4058bb2c14468a62"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Writes to a closed fromWritable() writer reject with a TypeError.",
+          "topic": "Streams",
+          "sha": "b8090ca4f6b966da81eef7705af91c1f84e5b351"
+        },
+        {
+          "kind": "Improved",
+          "text": "stream/iter accepts explicit budgets below 16384.",
+          "topic": "Streams",
+          "sha": "12e34ca588d8dcda891d4fefe2d807d3a124f495"
+        },
+        {
+          "kind": "Improved",
+          "text": "The test runner reruns failing todo tests inside suites.",
+          "topic": "Test runner",
+          "sha": "38a5f107bb4ca9e0b68dd554a39ff207a617f07a"
+        },
+        {
+          "kind": "Improved",
+          "text": "http2 response getHeaders() calls run faster.",
+          "topic": "Networking and HTTP",
+          "sha": "b823c3a21e1a9143964144e2e292c8aaddf634f8"
+        },
+        {
+          "kind": "New",
+          "text": "Node.js adds an --allow-fs-vfs permission flag.",
+          "topic": "File system",
+          "sha": "ff31c97032c56f23e881185e2236836645d257ef"
+        },
+        {
+          "kind": "Improved",
+          "text": "process.finalization is marked as a release candidate.",
+          "topic": "Other updates",
+          "sha": "4e09bf3fb2326dc3649e0066ee42ee9b186181a4"
+        }
+      ]
     }
   ]
 }

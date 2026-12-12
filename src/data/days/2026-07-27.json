@@ -196,6 +196,18 @@
           "sha": "7e8afba7032503b83e68b54d100b14a7f33617ab"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "QUIC stream reset codes are serialized as strings.",
+          "topic": "Highlights",
+          "sha": "58795e9733c33f7155ed11804658d1c3f0479e63"
+        }
+      ]
     }
   ]
 }

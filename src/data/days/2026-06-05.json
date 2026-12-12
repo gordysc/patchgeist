@@ -180,6 +180,36 @@
           "sha": "17ab517047ead979971779d176d74ebabdd5f218"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Native addons can register cleanup hooks on ObjectWrap objects.",
+          "topic": "Highlights",
+          "sha": "215027c8eded2e23c43bbc05df1d1e71c4aa195f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "node:sqlite fixes a stack use-after-scope bug in function callbacks.",
+          "topic": "Other updates",
+          "sha": "25ffc1a164f27fc859d16132b795ddf1d439bf00"
+        },
+        {
+          "kind": "Improved",
+          "text": "Buffer.byteLength uses simdutf for two-byte UTF-8 strings.",
+          "topic": "Performance",
+          "sha": "4035c57bc69adacbe72d7e1a66977f0619f84403"
+        },
+        {
+          "kind": "Fixed",
+          "text": "closeIdleConnections now also closes sockets that have not sent a request.",
+          "topic": "Networking and HTTP",
+          "sha": "d3a822a947d67324aaf16f04146ea40d4950bfcd"
+        }
+      ]
     }
   ]
 }

@@ -168,6 +168,42 @@
           "sha": "5278a8f2ed9ef49819d483e298d61f3d2656451b"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 29,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "crypto.parsePKCS12 is added for parsing PKCS12 containers.",
+          "topic": "Highlights",
+          "sha": "6fc8826ea4af10701222959411fb42493029bfc4"
+        },
+        {
+          "kind": "Breaking",
+          "text": "net servers now throw when listen is called more than once.",
+          "topic": "Networking and HTTP",
+          "sha": "e03e2f6486f87438cc3fa5448e48e4b9dd94163e"
+        },
+        {
+          "kind": "New",
+          "text": "Node.js adds node:bench behind the --experimental-bench flag.",
+          "topic": "Other updates",
+          "sha": "dff7a160fe9cdb5b164511b4b7a824a130c3c26a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A failed spawn no longer kills its own process group.",
+          "topic": "Other updates",
+          "sha": "ce20f7acb3f399eec45dacf8e46d94add36a7cc3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "JUnit test reports escape quotes correctly.",
+          "topic": "Test runner",
+          "sha": "dc3b46f749d2d9b1f3284f3d4011da3d1ff89509"
+        }
+      ]
     }
   ]
 }

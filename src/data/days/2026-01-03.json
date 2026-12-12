@@ -195,6 +195,18 @@
           "sha": "6464d93bbbfaed2c82f74995c3b1dc81fd9bfefd"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "fs.statfs now validates its path argument.",
+          "topic": "Highlights",
+          "sha": "95852d71568af81ff740c226635ea1b5aafb70a1"
+        }
+      ]
     }
   ]
 }

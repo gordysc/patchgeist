@@ -125,6 +125,36 @@
           "sha": "d03932af18bf5543ff8269dca64a2948dd1c24d5"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "setKeepAlive now accepts the keepalive probe interval and probe count.",
+          "topic": "Highlights",
+          "sha": "1efdce3353d7e76aa0a9531a0e76e69a6114e89b"
+        },
+        {
+          "kind": "New",
+          "text": "Debugger probe mode accepts a --max-hit option.",
+          "topic": "Diagnostics",
+          "sha": "8c4ec8a67454af0b430f30a11d68e76b4de66c46"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bundled npm is upgraded to version 11.17.0.",
+          "topic": "Dependencies",
+          "sha": "36bcfa79138a563142d4ab8b494420b6ab074dfc"
+        },
+        {
+          "kind": "New",
+          "text": "fs.readFile accepts buffers supplied by the caller.",
+          "topic": "File system",
+          "sha": "de67c5ca63e27b7ba4e6d710f03961f8ca23f5ca"
+        }
+      ]
     }
   ]
 }

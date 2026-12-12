@@ -121,6 +121,48 @@
           "sha": "bb6e4b1dee8687495d593b062c437d28f3dfb95a"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 30,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The --no-experimental-websocket flag is removed.",
+          "topic": "Highlights",
+          "sha": "057e591f7ce4ae6dd0eed637a840a150bbe66b93"
+        },
+        {
+          "kind": "New",
+          "text": "Histograms in the performance hooks module gain statistical hypothesis testing.",
+          "topic": "Performance",
+          "sha": "524dee437222c0851bd28f9be6f6a2cba9a7a9ed"
+        },
+        {
+          "kind": "New",
+          "text": "The tty module adds raw-vt and io raw modes.",
+          "topic": "Platforms",
+          "sha": "0b89f8fe472c6e996970cc846036cab6f55b26d6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "fs glob no longer skips sibling entries after an early return.",
+          "topic": "File system",
+          "sha": "0ea2c86b5b70fdab268597e8c51040c703ee1328"
+        },
+        {
+          "kind": "Fixed",
+          "text": "dgram bind errors are no longer swallowed when a callback is given.",
+          "topic": "Networking and HTTP",
+          "sha": "97c7e327f1a3f8394f7f1555668b1ca04a979f86"
+        },
+        {
+          "kind": "Fixed",
+          "text": "stream share no longer drains its source eagerly.",
+          "topic": "Streams",
+          "sha": "f96dccc2717cf8a1457aa930e49ce4998ee0020a"
+        }
+      ]
     }
   ]
 }

@@ -126,6 +126,48 @@
           "sha": "f90cef67c8103436b3a928fc5c83a924a41d7008"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The repl now adds basic syntax highlighting to its input.",
+          "topic": "Highlights",
+          "sha": "4a5eb1cf73babe1ff38354570b65308d3ad23897"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reverse DNS lookups no longer read the hosts file.",
+          "topic": "Networking and HTTP",
+          "sha": "54a50957643f02b5918d7d26afbb855b5ee59a68"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Closing a half-open Duplex.toWeb() writable no longer raises an uncatchable error.",
+          "topic": "Streams",
+          "sha": "4314d136f0d4c5ab4a5505122710fd70579a6e9e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A sqlite session that outlives its database no longer crashes.",
+          "topic": "Other updates",
+          "sha": "d4d35c6363af31a52764d1fb63e8a99734226997"
+        },
+        {
+          "kind": "New",
+          "text": "ModuleHooks objects now implement Symbol.dispose.",
+          "topic": "Modules and TypeScript",
+          "sha": "2c4ea73ae97be7accd4bc46e6e963f4c4c2d85e2"
+        },
+        {
+          "kind": "Improved",
+          "text": "The module loader now normalizes paths before lookup.",
+          "topic": "Modules and TypeScript",
+          "sha": "c8da4ec206ede4c5bc4e4cde027e4261532343cb"
+        }
+      ]
     }
   ]
 }

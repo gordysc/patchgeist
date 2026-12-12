@@ -222,6 +222,30 @@
           "sha": "8efbe8c1ed584966d23e2df5cd04d13b1ac14be9"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The writable web stream adapter accepts shared array buffer sources.",
+          "topic": "Streams",
+          "sha": "9cae81932c586b72d972380c4409f0e5f65651f6"
+        },
+        {
+          "kind": "New",
+          "text": "The test runner publishes to TracingChannel for OpenTelemetry instrumentation.",
+          "topic": "Test runner",
+          "sha": "c7d05fc0d3fb0e98ecd7a2c164cc9687af483bb5"
+        },
+        {
+          "kind": "New",
+          "text": "QuicEndpoint gains a listening property and QuicStream gains destroy().",
+          "topic": "Networking and HTTP",
+          "sha": "f01905ac01406d6198b19d4e0a5826e5ce5d2a43"
+        }
+      ]
     }
   ]
 }

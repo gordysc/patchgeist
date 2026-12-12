@@ -184,6 +184,48 @@
           "sha": "4971b9f5184ef200eb6aa6bac098dd493b4f45d5"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "util.debounce delays calls to a function until calls stop arriving.",
+          "topic": "Highlights",
+          "sha": "27cdfbe13be5eff04522cb5918bbf409dd5f771c"
+        },
+        {
+          "kind": "New",
+          "text": "util.throttle limits how often a function can run.",
+          "topic": "Other updates",
+          "sha": "c081d10d7e436f3c99d0c1f4dd2097207cb011ad"
+        },
+        {
+          "kind": "New",
+          "text": "ffi can load libraries from a mounted virtual file system.",
+          "topic": "File system",
+          "sha": "a4bb025f2895b41507e8ac58fd5e6dcf38bde066"
+        },
+        {
+          "kind": "Fixed",
+          "text": "QUIC readable streams are no longer truncated on stop-sending, abort, or timeout.",
+          "topic": "Networking and HTTP",
+          "sha": "11ed32572b396084264f793f21a6e74e347576e3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Mounted virtual file system paths now go through all fs hooks.",
+          "topic": "File system",
+          "sha": "ea51c141d5fe20b415d5aa1ae996fb14283c7354"
+        },
+        {
+          "kind": "Fixed",
+          "text": "http2 now settles pending write callbacks when a stream is destroyed.",
+          "topic": "Networking and HTTP",
+          "sha": "e13c138a2c4c60da78769c77cd29defa4b29c2c9"
+        }
+      ]
     }
   ]
 }

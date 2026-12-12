@@ -135,6 +135,24 @@
           "sha": "8e81bf774e30e09572407259201a953fca8cfc29"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "vm proxy sandboxes now answer property queries correctly.",
+          "topic": "Highlights",
+          "sha": "0b07f2cadf7de04eccbfb1a681f8133c6843ca8b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bundled OpenSSL sources are updated to 3.5.7.",
+          "topic": "Crypto",
+          "sha": "0a58d4461d9c31e42744a9c975f58d4c816337b5"
+        }
+      ]
     }
   ]
 }

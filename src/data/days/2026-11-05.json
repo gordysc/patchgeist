@@ -244,6 +244,42 @@
           "sha": "a956ef1714527423cd63af107189e963db53dd7e"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Blob and File now follow the Web IDL specification.",
+          "topic": "Highlights",
+          "sha": "aead708af41d3e83ef0eefd4096860609618f477"
+        },
+        {
+          "kind": "Improved",
+          "text": "HTTP batches body spans once per parser execution.",
+          "topic": "Networking and HTTP",
+          "sha": "36452f15c50d77faf32d679ad1ca411b68614974"
+        },
+        {
+          "kind": "Fixed",
+          "text": "HTTP/2 compat push response streams now handle errors.",
+          "topic": "Networking and HTTP",
+          "sha": "4830c1180c3113866141d203f7f858423606dcf8"
+        },
+        {
+          "kind": "Improved",
+          "text": "createHmac() reuses HMAC contexts between calls.",
+          "topic": "Crypto",
+          "sha": "1eaaeee72c288766d5e52c7a90a757f397dfdb5d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Synchronous crypto operations now cache digests.",
+          "topic": "Crypto",
+          "sha": "3295b92089e5a33486d6541ed60401bb5499595f"
+        }
+      ]
     }
   ]
 }

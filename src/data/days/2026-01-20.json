@@ -232,6 +232,36 @@
           "sha": "929d50b7d155c8ee96be91945beaa02a666a90b8"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "SQLite defensive mode is enabled by default in node:sqlite.",
+          "topic": "Highlights",
+          "sha": "f475aea034d90c201afb1de2123995a409ff6eed"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled root certificates are updated to NSS 3.119.",
+          "topic": "Crypto",
+          "sha": "3ecd33944f4d7bb4031942ec6349fa0b6385aeef"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled V8 engine is patched to version 14.3.127.18.",
+          "topic": "Dependencies",
+          "sha": "87d7db19185462e485e721a6f6897dab3e1891fb"
+        },
+        {
+          "kind": "Improved",
+          "text": "Lookups for missing package.json files are now cached.",
+          "topic": "Performance",
+          "sha": "91a99786ae70bc1b16bb95f6035edfdd903513d5"
+        }
+      ]
     }
   ]
 }

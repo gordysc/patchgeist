@@ -276,6 +276,24 @@
           "sha": "6d83619d7a89f88ac7ce4b7e5a4849cd87066fcf"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The test runner gains mockReturnValue and promise helpers.",
+          "topic": "Highlights",
+          "sha": "f513ec7e7cad019368f26528041e9684ab12fba6"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled undici HTTP client is updated to version 8.12.2.",
+          "topic": "Dependencies",
+          "sha": "4096767d365e4296c36fbc52aa5e568d948141d6"
+        }
+      ]
     }
   ]
 }

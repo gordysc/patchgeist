@@ -179,6 +179,42 @@
           "sha": "9ee74069b0249d9ce8e9c07ba7969971a057ae47"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "SubtleCrypto.supports() now reports support more accurately.",
+          "topic": "Crypto",
+          "sha": "e1cdcec71899c3ae03df055aac02fb520d16e762"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The task runner escapes Windows environment variables.",
+          "topic": "Platforms",
+          "sha": "73eed9be27928abadb87c6d4e5c3205fce113fdb"
+        },
+        {
+          "kind": "New",
+          "text": "sqlite exposes prepared statement statistics.",
+          "topic": "Other updates",
+          "sha": "f46e96fe54b1e240efa4b0a1b694b8aa2ef186a4"
+        },
+        {
+          "kind": "New",
+          "text": "The test runner tag filter now accepts boolean expressions.",
+          "topic": "Test runner",
+          "sha": "a674c5d1a35b98aebe34391ea7d9677bd3d4ee73"
+        },
+        {
+          "kind": "Fixed",
+          "text": "FFI rejects detached ArrayBuffers and ArrayBufferViews.",
+          "topic": "Other updates",
+          "sha": "525e8f43e08aeaca491f409de19a5dc685438711"
+        }
+      ]
     }
   ]
 }

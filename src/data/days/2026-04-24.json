@@ -203,6 +203,54 @@
           "sha": "8cae2ed645ed8edfd108e3f7833d8498ff9d7f24"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 40,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "fs.glob gains a followSymlinks option that controls whether symbolic links are followed.",
+          "topic": "File system",
+          "sha": "4744070f5171d0add29831d511d8e5ad6dbd4d71"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Buffer indexOf and lastIndexOf fix bugs in their end parameter handling.",
+          "topic": "Other updates",
+          "sha": "8176c2ce8d4dd999edf317171cc0a5327bb7798f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "HTTP requests no longer leak an error listener when created and destroyed synchronously.",
+          "topic": "Networking and HTTP",
+          "sha": "24280308dc9d0956402e0ee95df4ac148adb491a"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled V8 engine is updated to 14.6.202.33.",
+          "topic": "Dependencies",
+          "sha": "f1e0b83e7b307ac022c9ce297efca911b83cd986"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A race condition in the bundled V8 engine is fixed on AIX.",
+          "topic": "Platforms",
+          "sha": "b07bc44831d647a297874b50184a83d6ea3172d6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The Windows build is fixed by a patch to the bundled V8.",
+          "topic": "Platforms",
+          "sha": "512c5aae35b9e06f0313a01cc2f4c5ebc307792c"
+        },
+        {
+          "kind": "Improved",
+          "text": "The illumos build supports madvise across all illumos revisions.",
+          "topic": "Platforms",
+          "sha": "2bae6acd770e410f467b29822b78c43bc6c28e9c"
+        }
+      ]
     }
   ]
 }

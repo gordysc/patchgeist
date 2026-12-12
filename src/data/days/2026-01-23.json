@@ -200,6 +200,30 @@
           "sha": "69f645c662c4888845f69f8b00477d7d42bde4f3"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The inspector gains initial support for storage inspection.",
+          "topic": "Highlights",
+          "sha": "ec564135f429b6eb0b82910cace8b29eb1868b2a"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled npm is updated to version 11.8.0.",
+          "topic": "Dependencies",
+          "sha": "44bd0303a55e05b881ccdcc1b2ecb352db24d431"
+        },
+        {
+          "kind": "Fixed",
+          "text": "AIX builds detect the gcc version correctly when CXX includes ccache.",
+          "topic": "Platforms",
+          "sha": "b0ae89c6c553e9c4f41f1c9e34c6e07b7253c956"
+        }
+      ]
     }
   ]
 }

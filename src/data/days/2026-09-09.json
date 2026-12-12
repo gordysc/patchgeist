@@ -288,6 +288,57 @@
           "sha": "a791a2ce8c9849558d35617c00e26186fc969c12"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 18,
+      "releases": [
+        "v26.8.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The security posture for experimental features is refined in this release.",
+          "topic": "Security",
+          "tag": "v26.8.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Undici is updated to 8.10.2 in this release.",
+          "topic": "Networking and HTTP",
+          "tag": "v26.8.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled OpenSSL is updated to version 3.5.8 for this release.",
+          "topic": "Dependencies",
+          "tag": "v26.8.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Crypto key preparation is optimized on the development branch.",
+          "topic": "Crypto",
+          "sha": "e026733cd0689a2d49ddffc21cd693449301d878"
+        },
+        {
+          "kind": "New",
+          "text": "The http2 module adds a connectionWindowSize option.",
+          "topic": "Networking and HTTP",
+          "sha": "b12688c6e6e59d439779be91c940d5bc3f67d3fa"
+        },
+        {
+          "kind": "Fixed",
+          "text": "node:sqlite now always copies a changeset before applying it.",
+          "topic": "Other updates",
+          "sha": "f9072f37ed965d89b09bc2659780cecc1c7376a6"
+        },
+        {
+          "kind": "New",
+          "text": "fs.promises.open on the virtual file system now returns a FileHandle.",
+          "topic": "File system",
+          "sha": "dfcfe251f869150dd655141e343a05d153e83e59"
+        }
+      ]
     }
   ]
 }

@@ -116,6 +116,30 @@
           "topic": "xAI"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "zlib gains a rejectGarbageAfterEnd option.",
+          "topic": "Highlights",
+          "sha": "2902b2b0c872383ddfa4b69285d8984c53bae830"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Web stream gzip decompression rejects trailing gzip members.",
+          "topic": "Streams",
+          "sha": "7c43441222e9fa459d751c23fb1226c868d9d2e1"
+        },
+        {
+          "kind": "New",
+          "text": "The crypto module gets TypeScript typings.",
+          "topic": "Modules and TypeScript",
+          "sha": "47d2d620290f2301fe34ecf4190fb8a6f1cbfb1f"
+        }
+      ]
     }
   ]
 }

@@ -319,6 +319,77 @@
           "sha": "f6580eb85f4db861cbb8b585abd95035ed6de73b"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 24,
+      "releases": [
+        "v26.12.1",
+        "v24.22.1",
+        "v22.23.4"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "TLS rejects non-canonical IP addresses, a High severity fix.",
+          "topic": "Security",
+          "tag": "v26.12.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "DNS resolve inputs are now validated for null bytes, a High severity fix.",
+          "topic": "Security",
+          "tag": "v26.12.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The HTTP agent data guard now works without I/O, a Medium severity fix.",
+          "topic": "Security",
+          "tag": "v26.12.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Random number caches are reset across snapshots, a Medium severity fix.",
+          "topic": "Security",
+          "tag": "v26.12.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 24 also gets the fix that rejects non-canonical TLS IP addresses.",
+          "topic": "Security",
+          "tag": "v24.22.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 24 also gets the DNS resolve input validation for null bytes.",
+          "topic": "Security",
+          "tag": "v24.22.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 22 also gets the fix that rejects non-canonical TLS IP addresses.",
+          "topic": "Security",
+          "tag": "v22.23.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 22 also gets the DNS resolve input validation for null bytes.",
+          "topic": "Security",
+          "tag": "v22.23.4"
+        },
+        {
+          "kind": "Improved",
+          "text": "TLS reads buffered records with a single read.",
+          "topic": "Networking and HTTP",
+          "sha": "c7974d998223c6c78fffe51f63eae8aedbca992d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Crypto hardens X.509 conversion and formatting.",
+          "topic": "Crypto",
+          "sha": "697ecce05e7d72cf9278cae15278f51016d6e3b2"
+        }
+      ]
     }
   ]
 }

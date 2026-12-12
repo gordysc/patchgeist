@@ -90,6 +90,36 @@
           "sha": "f4aff83c510699ed1a4cdb3e3be6eb95cf52ebbc"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "URL parsing now uses the simdutf library through ada.",
+          "topic": "Highlights",
+          "sha": "1bc0fdd9221057248664e8de6e2dbd7ed2ba07a7"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled undici HTTP client is updated to 7.24.3.",
+          "topic": "Networking and HTTP",
+          "sha": "4579957ee953194f9469cc2dfed4f164ac81799b"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled libuv library is updated to 1.52.1.",
+          "topic": "Dependencies",
+          "sha": "5bebd7eaea287ccf187b02c8d6afa863cf326a58"
+        },
+        {
+          "kind": "Improved",
+          "text": "Heap profile collection in workers has been optimized.",
+          "topic": "Performance",
+          "sha": "82409af5a27f5af6c30e5b2752100bbcbcb97165"
+        }
+      ]
     }
   ]
 }

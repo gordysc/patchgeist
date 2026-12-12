@@ -199,6 +199,30 @@
           "sha": "589d95cedb7f2d79b8be6ff0c96c50436ac1716f"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The bundled OpenSSL is upgraded to version 4.1.0.",
+          "topic": "Highlights",
+          "sha": "79239a48f1999c7ffa6b0a37ffb823485587d0b0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled V8 JavaScript engine moves to 15.6.75.25.",
+          "topic": "Dependencies",
+          "sha": "352e81424feef226f04423d48752f0845d616196"
+        },
+        {
+          "kind": "Improved",
+          "text": "node:sqlite no longer clears bindings before every run.",
+          "topic": "Other updates",
+          "sha": "eb663fe6f4d8eceed2558d02d5e0c179beb86a93"
+        }
+      ]
     }
   ]
 }

@@ -253,6 +253,30 @@
           "sha": "a1d5dce7abf4ed628f61b4794834b7c880b2ee76"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Web streams have faster read and pipeTo paths.",
+          "topic": "Highlights",
+          "sha": "199daab0b0822d6063a73b9362bfce8667d2a112"
+        },
+        {
+          "kind": "Improved",
+          "text": "The ESM loader is now loaded in the startup snapshot.",
+          "topic": "Performance",
+          "sha": "ad1078c0a636b7bcdb5da6e6f897b697247eceb5"
+        },
+        {
+          "kind": "Improved",
+          "text": "styleText runs faster when validateStream is set to false.",
+          "topic": "Performance",
+          "sha": "a73cda9f232d7bc8301ad715a3b66c28ebe6234b"
+        }
+      ]
     }
   ]
 }

@@ -308,6 +308,36 @@
           "sha": "f0d8048aa3b4bd90c83560c0e1e85a0cc3babc00"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "URLSearchParams(null) now produces a null= entry, as the spec requires.",
+          "topic": "Highlights",
+          "sha": "62d143a5511a94e6877845db4d6db4b71ac24d87"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled undici HTTP client is updated to version 8.4.0.",
+          "topic": "Networking and HTTP",
+          "sha": "c64f6af332a7ffd14f47922acfdf000f6fe34bba"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Recursive fs.watch no longer reports events from sibling folders with a shared prefix.",
+          "topic": "File system",
+          "sha": "716a92effc7764319f786f5b37edd8e0720e7f5d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stream readers check for completion before applying backpressure.",
+          "topic": "Streams",
+          "sha": "549833792e416e6a127f209f5cae3b459e5e1251"
+        }
+      ]
     }
   ]
 }

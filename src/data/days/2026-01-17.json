@@ -161,6 +161,42 @@
           "sha": "d9c29f5ce536ec265f73ab0627f131abed7794cc"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "TypeScript support detection is fixed in jitless mode.",
+          "topic": "Highlights",
+          "sha": "04c88288638e6eb96ec4ac4977eade83a56b50c4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "fs.cp respects errorOnExist when copying directories.",
+          "topic": "File system",
+          "sha": "24b16509d414cb2f48bb933109c4ac9c7303e0a9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The test runner no longer leaks memory while it runs tests.",
+          "topic": "Test runner",
+          "sha": "79ddd1ba10322269777b9de0b9271794eade16cc"
+        },
+        {
+          "kind": "Fixed",
+          "text": "fs.globSync no longer throws ENOTDIR when a file is treated as a directory.",
+          "topic": "File system",
+          "sha": "13a662f55986717313bc5d66e9476e138b681cc8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Deep comparison of sets and maps with mixed types is fixed in assert and util.",
+          "topic": "Other updates",
+          "sha": "955d34788415738a0bdc7c91e61384bbf30fa5ac"
+        }
+      ]
     }
   ]
 }

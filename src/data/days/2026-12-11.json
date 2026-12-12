@@ -877,6 +877,36 @@
       "releases": [
         "v2026.12.9"
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Restores the default key lengths for SHA-3 HMAC.",
+          "topic": "Highlights",
+          "sha": "8166595528cf077ff61ee6460db807acf77663fd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "net listen() removes its abort listener when it fails.",
+          "topic": "Networking and HTTP",
+          "sha": "4d8f7d5cc6b571e6f9614cb481e9601115a64c8c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "REPL no longer depends on a user-mutable globalThis.",
+          "topic": "Other updates",
+          "sha": "0dff7b9b2dcd6dc261d9821448ac7b7f7489bb8c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A Web Locks request lifecycle bug is fixed.",
+          "topic": "Other updates",
+          "sha": "1e66640cf0607719cf8003f724731ef4b5df4351"
+        }
+      ]
     }
   ]
 }

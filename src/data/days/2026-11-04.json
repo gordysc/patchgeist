@@ -290,6 +290,42 @@
           "sha": "844d0222bd65e979eea562a3973ee8f83e90e26e"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "FFI now supports calling functions through pointers.",
+          "topic": "Highlights",
+          "sha": "bea4d26011cdea85f125b06fbf7124fb38c9f591"
+        },
+        {
+          "kind": "New",
+          "text": "X509Certificate gains new inspection getters.",
+          "topic": "Crypto",
+          "sha": "e86ce8b97584e2a3516cf1fec7dcc74c38f1d17d"
+        },
+        {
+          "kind": "New",
+          "text": "X509Certificate objects now support V8 serialization.",
+          "topic": "Crypto",
+          "sha": "d36e9ba1f8b1d6977a8efdf91263d98a1b4af910"
+        },
+        {
+          "kind": "Fixed",
+          "text": "HTTP/2 response memory checks no longer count queued data.",
+          "topic": "Networking and HTTP",
+          "sha": "20daf9a4c73e32950d17ca837ae668f03184361b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Diffie-Hellman parameter checks are skipped for recognized groups.",
+          "topic": "Crypto",
+          "sha": "3b209b2cd7f43a23f45fde746ce01215e82a3d75"
+        }
+      ]
     }
   ]
 }

@@ -234,6 +234,48 @@
           "sha": "a37efbafbec59a00bb1c2e78ad1b2f5927bb01c1"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Buffer gains stringLength to measure a string’s encoded size.",
+          "topic": "Highlights",
+          "sha": "22ab7d77f1c14f8ff2991cd373ea0d5afca43243"
+        },
+        {
+          "kind": "New",
+          "text": "Single executable apps gain vfsArchive to serve assets from a ZIP archive.",
+          "topic": "File system",
+          "sha": "1b2629df7adb53e69f4c470d40476c5c5da55d63"
+        },
+        {
+          "kind": "Improved",
+          "text": "The HTTP server makes fewer allocations for each request.",
+          "topic": "Networking and HTTP",
+          "sha": "357ba2f676126e2c0e54dca4c47085fce975836b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "uvMetricsInfo counters are no longer truncated.",
+          "topic": "Performance",
+          "sha": "adc26bc82f5835dca7b89326cd3cfa85f29eb358"
+        },
+        {
+          "kind": "New",
+          "text": "performanceNodeTiming adds uvMetricsInfoBigInt, which reports counters as BigInt values.",
+          "topic": "Performance",
+          "sha": "97af3d7da562406b75d1baeecb79ef8105d4b92a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "TLS preserves CN name constraints with OpenSSL 4.1.",
+          "topic": "Networking and HTTP",
+          "sha": "4d1ab3ed8d353c01e186fb3559852f634b933f0f"
+        }
+      ]
     }
   ]
 }

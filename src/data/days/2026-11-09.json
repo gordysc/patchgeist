@@ -292,6 +292,30 @@
           "sha": "e2320c33ac8a2c671223af2bd57d31a5af5147be"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "TLS rejects hostnames that contain forbidden code points.",
+          "topic": "Highlights",
+          "sha": "9aa379e22fafbd2521430ab2013c63f4d706d757"
+        },
+        {
+          "kind": "Improved",
+          "text": "Single executable apps generate a compile cache for their virtual file system modules.",
+          "topic": "Other updates",
+          "sha": "5d59de845c196112f03538b5077936f56de5bad6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Worker threads preload streams into the startup snapshot.",
+          "topic": "Performance",
+          "sha": "f344e7f552e3656bd37517151c5dc87d22b33771"
+        }
+      ]
     }
   ]
 }

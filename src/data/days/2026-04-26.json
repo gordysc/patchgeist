@@ -77,6 +77,30 @@
           "sha": "d9e9e61e77bc7d32d22feaa6e4c40fcf0b1bdc71"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The default keepAliveTimeout for HTTP servers is now 65 seconds.",
+          "topic": "Highlights",
+          "sha": "9f7526984084b7f6d694653eee047cd5b8836ae9"
+        },
+        {
+          "kind": "New",
+          "text": "CPU profiling gains new options in the v8 module.",
+          "topic": "Diagnostics",
+          "sha": "4e332e0aa8b6f975a4f926af1154fa813095a8fe"
+        },
+        {
+          "kind": "Improved",
+          "text": "URLSearchParams optimizes set and delete when keys are duplicated.",
+          "topic": "Other updates",
+          "sha": "c20269679eef1923fa308215bdf55c0c12b8fd5c"
+        }
+      ]
     }
   ]
 }

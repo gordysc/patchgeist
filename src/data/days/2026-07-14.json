@@ -281,6 +281,18 @@
           "sha": "d8d2f83cc1969968d95d105e7430a98b56dd4bbd"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The bundled libffi foreign function library is updated to version 3.7.1.",
+          "topic": "Highlights",
+          "sha": "ed6c3ac32bbf6c723670630490aa326a99451c7e"
+        }
+      ]
     }
   ]
 }

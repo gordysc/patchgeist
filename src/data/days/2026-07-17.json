@@ -162,6 +162,36 @@
           "sha": "9d3389008d1a312cf41b290b81411a024d22922f"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "HTTP/2 no longer has a use-after-free when receiving or sending reset stream frames.",
+          "topic": "Highlights",
+          "sha": "46de80de88c6ab0fc1fa27aa4d51804c7e989da4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "vfs lchmod now updates the mode of the symlink itself.",
+          "topic": "File system",
+          "sha": "1d4e86ec7f9cbd7b45a06e7f7997307fc89f909c"
+        },
+        {
+          "kind": "Improved",
+          "text": "QUIC sessions keep their stats after they close.",
+          "topic": "Networking and HTTP",
+          "sha": "c1bd1c4c7e166a2ed903261287adbf73d58d1d39"
+        },
+        {
+          "kind": "Improved",
+          "text": "Glob pattern matching in fs now uses a pattern cache.",
+          "topic": "Performance",
+          "sha": "b8f81e9760ed97ab70c12b780ad2de08ba2326ea"
+        }
+      ]
     }
   ]
 }

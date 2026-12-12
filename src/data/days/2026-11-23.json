@@ -373,6 +373,54 @@
           "topic": "macOS"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "TLS renegotiation is disabled by default and warns when it is enabled.",
+          "topic": "Highlights",
+          "sha": "1ad01d3f39d2a760b19233ef112d3e25929f98de"
+        },
+        {
+          "kind": "Fixed",
+          "text": "http no longer reuses expired free sockets.",
+          "topic": "Networking and HTTP",
+          "sha": "642300f7aa7fc168dbb7805a3303ec87f599e50d"
+        },
+        {
+          "kind": "New",
+          "text": "Source maps gain a decoder for scope information.",
+          "topic": "Modules and TypeScript",
+          "sha": "527dd80a41a72201f0979e23af036149545b9b53"
+        },
+        {
+          "kind": "Fixed",
+          "text": "QUIC connect() no longer aborts when the handshake fails.",
+          "topic": "Networking and HTTP",
+          "sha": "237d19297d5c536fa0be3845b40694d4acf429d0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "fs now reads data when highWaterMark is 0.",
+          "topic": "File system",
+          "sha": "45d1554464dee09e2b6819c3cd1334dd612743cd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Streams retry a read after construct when highWaterMark is 0.",
+          "topic": "Streams",
+          "sha": "d2dbf592ec294ae41e56268e098a17446e05d01c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "os no longer aborts on a negative zero pid or priority.",
+          "topic": "Other updates",
+          "sha": "3ece3fdb438928d74e97aaa09a488f51e77eaf8d"
+        }
+      ]
     }
   ]
 }

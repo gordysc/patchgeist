@@ -200,6 +200,18 @@
           "sha": "427f926e7c2d763e362f59678c6486b6f2f4aec4"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "node:sqlite validates the name and options given to aggregate().",
+          "topic": "Highlights",
+          "sha": "c0daf393e412aa98cf88793f0470bfaf250a7778"
+        }
+      ]
     }
   ]
 }

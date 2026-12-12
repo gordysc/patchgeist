@@ -180,6 +180,18 @@
           "sha": "c86de678f3eb054c3edb3e954220e1e63e4b4161"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "QuotaExceededError is now implemented as a DOMException-derived interface.",
+          "topic": "Highlights",
+          "sha": "b328bf74bd4fba4dc13b948505a4b309c87d2258"
+        }
+      ]
     }
   ]
 }

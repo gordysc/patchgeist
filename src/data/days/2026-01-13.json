@@ -323,6 +323,90 @@
           "sha": "7ce902b0967f6ef507ebcf43cf8eedead3ab93e7"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 15,
+      "releases": [
+        "v25.3.0",
+        "v24.13.0",
+        "v22.22.0",
+        "v20.20.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Symlink APIs under the permission model now require full read and write access.",
+          "topic": "Highlights",
+          "tag": "v25.3.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "futimes is disabled when the permission model is enabled.",
+          "topic": "Security",
+          "tag": "v25.3.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The permission model now checks network access when a pipe wrap connects.",
+          "topic": "Security",
+          "tag": "v25.3.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "TLSSocket now has a default error handler.",
+          "topic": "Security",
+          "tag": "v25.3.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Exceptions from TLS callbacks are routed through error handlers.",
+          "topic": "Security",
+          "tag": "v25.3.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 24 also gets the symlink and futimes permission fixes.",
+          "topic": "Security",
+          "tag": "v24.13.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 24 also gets the TLSSocket error handler and TLS callback fixes.",
+          "topic": "Security",
+          "tag": "v24.13.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 22 also gets the symlink and futimes permission fixes.",
+          "topic": "Security",
+          "tag": "v22.22.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 22 also gets the TLSSocket error handler and TLS callback fixes.",
+          "topic": "Security",
+          "tag": "v22.22.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 20 also gets the symlink and futimes permission fixes.",
+          "topic": "Security",
+          "tag": "v20.20.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 20 also gets the TLSSocket error handler and TLS callback fixes.",
+          "topic": "Security",
+          "tag": "v20.20.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Node.js thread names now carry a node- prefix.",
+          "topic": "Other updates",
+          "sha": "daeafc06f96a640d675bf10dee96e152803ecb88"
+        }
+      ]
     }
   ]
 }

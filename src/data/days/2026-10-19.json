@@ -200,6 +200,54 @@
           "sha": "8c968d596cf28d98dbfe1f2d18f7b995a5824f6f"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "tlsSocket.socket gives access to the raw stream beneath TLS.",
+          "topic": "Highlights",
+          "sha": "135b70e6707fe2eef715bc56c7a338edc621d24e"
+        },
+        {
+          "kind": "New",
+          "text": "Package exports gain a worker condition for Web Worker threads.",
+          "topic": "Modules and TypeScript",
+          "sha": "8ae0ad0683555abca523c0bb7798bd58fe50173e"
+        },
+        {
+          "kind": "New",
+          "text": "Node.js adds an --experimental-strip-private-modules flag.",
+          "topic": "Modules and TypeScript",
+          "sha": "2052d0dcdf7f75e9d65618db8f7e60027ef94588"
+        },
+        {
+          "kind": "New",
+          "text": "The fs module gains mkstemp() for creating temporary files.",
+          "topic": "File system",
+          "sha": "1a885caa6e7f5fb0372ba774c021335b7389dda9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "QUIC stream opening accepts a null body.",
+          "topic": "Networking and HTTP",
+          "sha": "107133ceb87ad9e7c33f3234a2cef652d69055ac"
+        },
+        {
+          "kind": "Fixed",
+          "text": "WASI accepts wasm i32 pointers that have the high bit set.",
+          "topic": "Other updates",
+          "sha": "1d5f8e6cba0cd5a7f939165a0bd0ca6c09e13ad1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "scrypt no longer leaks errors from its parameter checks.",
+          "topic": "Crypto",
+          "sha": "fccdbc8b99c4579636f4b7e980731f79cbc64231"
+        }
+      ]
     }
   ]
 }

@@ -304,6 +304,107 @@
           "topic": "Microsoft Teams"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 21,
+      "releases": [
+        "v26.8.1",
+        "v26.8.0",
+        "v24.20.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "This out-of-band release fixes node --version, which reported an alpha version.",
+          "topic": "Highlights",
+          "tag": "v26.8.1"
+        },
+        {
+          "kind": "New",
+          "text": "Cipher and Decipher now support SIV and GCM-SIV modes.",
+          "topic": "Highlights",
+          "tag": "v26.8.0"
+        },
+        {
+          "kind": "New",
+          "text": "Histograms in the performance hooks module gain statistical hypothesis testing.",
+          "topic": "Performance",
+          "tag": "v26.8.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The net.BlockList class now has improved performance.",
+          "topic": "Networking and HTTP",
+          "tag": "v26.8.0"
+        },
+        {
+          "kind": "New",
+          "text": "The REPL now adds basic syntax highlighting.",
+          "topic": "Other updates",
+          "tag": "v26.8.0"
+        },
+        {
+          "kind": "New",
+          "text": "zlib adds ZipEntry, ZipFile, and ZipBuffer classes.",
+          "topic": "Other updates",
+          "tag": "v26.8.0"
+        },
+        {
+          "kind": "New",
+          "text": "util adds a non-throwing MIMEType.parse method.",
+          "topic": "Other updates",
+          "tag": "v26.8.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The diagnostics channel TracingChannel is now stable.",
+          "topic": "Diagnostics",
+          "tag": "v26.8.0"
+        },
+        {
+          "kind": "New",
+          "text": "Node.js 24 also gets permission.drop for the permission model.",
+          "topic": "Other updates",
+          "tag": "v24.20.0"
+        },
+        {
+          "kind": "New",
+          "text": "Node.js 24 also implements package maps in the module loader.",
+          "topic": "Modules and TypeScript",
+          "tag": "v24.20.0"
+        },
+        {
+          "kind": "New",
+          "text": "Node.js 24 also gets the node:stream/iter implementation.",
+          "topic": "Streams",
+          "tag": "v24.20.0"
+        },
+        {
+          "kind": "New",
+          "text": "The fs glob function adds a maxDepth option.",
+          "topic": "File system",
+          "sha": "a00cf06a0e0ebaf09d5a05f25a06983efd1d05b3"
+        },
+        {
+          "kind": "New",
+          "text": "Histograms can be exported and imported as CBOR.",
+          "topic": "Performance",
+          "sha": "4d95cec69be7171147df6ba5fff73e2842a4c37c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hmac.digest() no longer returns uninitialized memory.",
+          "topic": "Security",
+          "sha": "6737aa35b8e28b7af5ea57261a46090857f77b36"
+        },
+        {
+          "kind": "Fixed",
+          "text": "HTTP/2 write deadlock with larger window sizes is fixed.",
+          "topic": "Networking and HTTP",
+          "sha": "37887a3f0ebbed947e7fc0fc5c2c56eeb3db2a57"
+        }
+      ]
     }
   ]
 }

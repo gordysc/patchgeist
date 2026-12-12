@@ -168,6 +168,30 @@
           "sha": "b978b53dbb9e006493e637132652a5b09caf9503"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "node inspect now accepts a --help flag and has improved docs.",
+          "topic": "Highlights",
+          "sha": "78bbee385b04c164bfee8fa90c0c698b3325af6b"
+        },
+        {
+          "kind": "New",
+          "text": "QUIC supports the --allow-net permission flag.",
+          "topic": "Networking and HTTP",
+          "sha": "58cd0b8df278d1932dac036e3ea93c16d1a7aaa6"
+        },
+        {
+          "kind": "Improved",
+          "text": "The type of ReadableStreamBYOBRequest.view is narrowed to Uint8Array.",
+          "topic": "Modules and TypeScript",
+          "sha": "0a60e9013bb975ec7c3ea12a324962fd62df7eaa"
+        }
+      ]
     }
   ]
 }

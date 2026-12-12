@@ -144,6 +144,51 @@
           "sha": "e162676e51a90662cfc6dc035e0939c5e8198ca8"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 5,
+      "releases": [
+        "v25.5.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The --build-sea flag generates a single executable application with the Node.js binary.",
+          "topic": "Highlights",
+          "tag": "v25.5.0"
+        },
+        {
+          "kind": "New",
+          "text": "The test runner can expect a test case to fail.",
+          "topic": "Test runner",
+          "tag": "v25.5.0"
+        },
+        {
+          "kind": "New",
+          "text": "fs.watch now accepts a new ignore option.",
+          "topic": "File system",
+          "tag": "v25.5.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "SQLite defensive mode is enabled by default in node:sqlite.",
+          "topic": "Other updates",
+          "tag": "v25.5.0"
+        },
+        {
+          "kind": "New",
+          "text": "node:sqlite prepare accepts an options argument.",
+          "topic": "Other updates",
+          "tag": "v25.5.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "module._load is no longer wrapped unless tracing is enabled.",
+          "topic": "Modules and TypeScript",
+          "sha": "644ba1f7e6cc67d9b68083897abd7b602a3c548f"
+        }
+      ]
     }
   ]
 }

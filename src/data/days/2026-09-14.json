@@ -170,6 +170,36 @@
           "topic": "Desktop"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The performance hooks module adds SlidingWindowHistogram for tracking values over a sliding window.",
+          "topic": "Highlights",
+          "sha": "c327212373689b970425777b847a767ed6860494"
+        },
+        {
+          "kind": "Improved",
+          "text": "Performance hooks reuse a buffer for libuv metrics.",
+          "topic": "Performance",
+          "sha": "312db1e3d24d9159fd337643facebc2ae8e09d8e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "http2 no longer asserts when a stream handler destroys the session.",
+          "topic": "Networking and HTTP",
+          "sha": "0e32ee21149ca4955fce7b377fa70cef90c9dfc2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "HTTP responses that exceed the header limit are now rejected.",
+          "topic": "Networking and HTTP",
+          "sha": "e5778f78c51e03bc582719ce9f935057b55be8da"
+        }
+      ]
     }
   ]
 }
