@@ -9,14 +9,19 @@ interface Props {
   title: string;
   subtitle: string;
   description?: string;
-  directory?: boolean;
+  section?: 'Changelog' | 'Projects' | 'About';
 }
-const { heading, title, subtitle, description = subtitle, directory = false } = Astro.props;
+const { heading, title, subtitle, description = subtitle, section = 'Changelog' } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const image = new URL(base + 'patchgeist-card.png', Astro.site);
 const imageAlt =
   'Patchgeist — Daily changelogs in plain English. A pixel art ghost carries a letter above a moonlit manor.';
 const rss = new URL(base + 'rss.xml', Astro.site);
+const links = [
+  { label: 'Changelog', href: base },
+  { label: 'Projects', href: base + 'projects/' },
+  { label: 'About', href: base + 'about/' },
+];
 const source = 'https://github.com/gordysc/patchgeist';
 ---
 
@@ -62,24 +67,26 @@ const source = 'https://github.com/gordysc/patchgeist';
           <img src={base + 'ghost.svg'} width="33" height="33" alt="" />
           Patchgeist
         </a>
-        <a
-          class:list={['nav-link', { selected: !directory }]}
-          aria-current={!directory ? 'page' : undefined}
-          href={base}
-        >
-          Changelog
-        </a>
-        <a
-          class:list={['nav-link', { selected: directory }]}
-          aria-current={directory ? 'page' : undefined}
-          href={base + 'projects/'}
-        >
-          Projects
-        </a>
-        <button class="nav-link" data-dialog="about">
-          About
-        </button>
+        <div class="page-links">
+          {links.map(({ label, href }) => (
+            <a
+              class:list={['nav-link', { selected: label === section }]}
+              aria-current={label === section ? 'page' : undefined}
+              href={href}
+            >
+              {label}
+            </a>
+          ))}
+        </div>
         <span class="divider"></span>
+        <a
+          class="square github"
+          href={source}
+          aria-label="Patchgeist on GitHub"
+          title="Patchgeist on GitHub"
+          target="_blank"
+          rel="noopener"
+        ></a>
         <button class="square theme" aria-label="Toggle dark mode" title="Toggle dark mode">
           <Moon />
           <Sun />
@@ -124,20 +131,6 @@ const source = 'https://github.com/gordysc/patchgeist';
       </a>
     </footer>
 
-    <dialog id="about" aria-labelledby="about-title">
-      <h2 id="about-title">About Patchgeist</h2>
-      <p>
-        Patchgeist checks GitHub after midnight UTC. For open source projects we highlight changes on the
-        default branch. For Claude Code and Antigravity CLI we summarize published release notes.
-      </p>
-      <p>
-        Automated summaries can miss details, and some changes may still be waiting for a release. Select any
-        highlight to read its source on GitHub.
-      </p>
-      <a href={source} target="_blank" rel="noopener">
-        See how it works <ArrowUpRight size={16} />
-      </a>
-    </dialog>
     <dialog id="subscribe" aria-labelledby="rss-title">
       <h2 id="rss-title">Follow with RSS</h2>
       <p>Add this link to your feed reader to get new updates from every tracked project.</p>

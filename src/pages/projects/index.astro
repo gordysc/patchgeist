@@ -7,7 +7,12 @@ import DirectoryTabs from '../../components/DirectoryTabs.astro';
 import Logo from '../../components/Logo.astro';
 ---
 
-<Layout heading="Projects" title="Projects — Patchgeist" subtitle="Browse the projects we follow." directory>
+<Layout
+  heading="Projects"
+  title="Projects — Patchgeist"
+  subtitle="Browse the projects we follow."
+  section="Projects"
+>
   <div class="wrap directory">
     <DirectoryTabs />
     {projects.map((p) => {

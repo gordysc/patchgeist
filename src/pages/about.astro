@@ -1,0 +1,128 @@
+---
+import { ArrowUpRight, GitCommitHorizontal, GitPullRequest, Rss, Tag } from '@lucide/astro';
+import Layout from '../components/Layout.astro';
+import { base } from '../feed';
+const repo = 'https://github.com/gordysc/patchgeist';
+---
+
+<Layout
+  heading="About Patchgeist"
+  title="About Patchgeist"
+  subtitle="A daily digest of developer tools."
+  description="Learn how Patchgeist turns GitHub commits and release notes into daily changelogs, how to check a source and how to suggest a project."
+  section="About"
+>
+  <div class="wrap about">
+    <div>
+      <h2>How the daily changelog works</h2>
+      <p>
+        Patchgeist checks GitHub after midnight UTC and picks out changes from the previous day. We look for
+        things you can see or use, like a new shortcut, a faster search or a fix for a crash. Busy days get
+        more coverage.
+      </p>
+      <h2>Has a change shipped?</h2>
+      <p>Look beside the project name to see where an update came from.</p>
+      <dl>
+        <dt>
+          <GitCommitHorizontal size={19} /> Commit count
+        </dt>
+        <dd>
+          These changes landed on the project’s default branch. They may still be waiting for a release.
+        </dd>
+        <dt>
+          <Tag size={18} /> Version number
+        </dt>
+        <dd>
+          These highlights come from a published GitHub release. Select the version to read the full release
+          notes.
+        </dd>
+      </dl>
+      <h2>Check a summary</h2>
+      <p>
+        A language model running on GitHub Actions drafts the daily summaries. It can miss details or get them
+        wrong. Select any highlight to read the original commit or release on GitHub. If you spot a mistake,{' '}
+        <a href={repo + '/issues/new'}>report it</a> with a link to the source.
+      </p>
+    </div>
+    <aside aria-label="Patchgeist links">
+      <h2>Follow along</h2>
+      <a href={base + 'projects/'}>
+        Browse projects <ArrowUpRight size={16} />
+      </a>
+      <button data-dialog="subscribe">
+        <Rss size={16} /> Subscribe via RSS
+      </button>
+      <a href={repo + '/blob/main/CONTRIBUTING.md'}>
+        <GitPullRequest size={16} /> Suggest a project
+      </a>
+      <a href={repo}>
+        Patchgeist on GitHub <ArrowUpRight size={16} />
+      </a>
+    </aside>
+  </div>
+</Layout>
+<style>
+  .about {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 255px;
+    gap: 60px;
+    margin-top: 38px;
+    align-items: start;
+  }
+  p,
+  dd {
+    color: var(--type);
+    line-height: 1.7;
+    margin-top: 10px;
+  }
+  p + h2,
+  dl + h2 {
+    margin-top: 30px;
+  }
+  dt {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 18px;
+    font-weight: 700;
+  }
+  dt svg {
+    color: var(--accent);
+  }
+  dd {
+    margin: 4px 0 0 27px;
+  }
+  aside {
+    display: grid;
+    gap: 18px;
+    justify-items: start;
+    padding: 22px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 17px;
+    font-size: 15px;
+  }
+  aside h2 {
+    font-size: 20px;
+  }
+  a,
+  button {
+    color: var(--accent);
+    font-weight: 600;
+  }
+  p a {
+    display: inline;
+    text-decoration: underline;
+  }
+  a:hover,
+  button:hover {
+    text-decoration: underline;
+  }
+  @media (max-width: 780px) {
+    .about {
+      grid-template-columns: 1fr;
+      gap: 28px;
+      margin-top: 26px;
+    }
+  }
+</style>
