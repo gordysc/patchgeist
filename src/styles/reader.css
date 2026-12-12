@@ -94,16 +94,18 @@ button,a,input { -webkit-tap-highlight-color:transparent; }
 .choices {display:grid;grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px;margin-top:16px;}
 .choices button {padding:12px; font-size:14px; text-align:left; border-radius:10px; border:1px solid var(--line);justify-content:flex-start;}
 .choices button svg {margin-left:auto;}
+@media (max-width:1000px) and (min-width:741px) {
+  header nav {gap:14px;}
+  header nav .github,header nav .theme {margin-inline:-7px;}
+  header .brand {font-size:21px;gap:6px;}
+}
 @media (max-width:940px) and (min-width:741px) {
-  header nav {gap:17px;}
-  header nav .github,header nav .theme {margin-inline:-6px;}
-  header .brand {font-size:22px;gap:7px;}
   .scope .selector span {max-width:154px;}
   .tools .search {flex:auto;}
 }
-@media (max-width:800px) and (min-width:741px){
-  header nav {gap:13px;}
-  header nav .primary {padding-inline:12px;}
+@media (max-width:850px) and (min-width:741px){
+  header nav {gap:12px;}
+  header nav .primary {font-size:0;gap:0;padding:9px;}
 }
 @media (max-width:740px) {
   .reader {margin-top:20px;}
@@ -280,4 +282,7 @@ button,a,input { -webkit-tap-highlight-color:transparent; }
 @media(max-width:850px){
   .detail-layout aside {max-height:none;gap:8px;}
   .detail-layout aside .action {margin:0;}
+}
+@media (max-width:370px) {
+  header .page-links {font-size:12px;}
 }

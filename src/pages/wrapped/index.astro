@@ -1,0 +1,5 @@
+---
+import { recaps, wrappedPath } from '../../recaps';
+import { base } from '../../catalog';
+return Astro.redirect(recaps.length ? wrappedPath(recaps[0].year) : base, 301);
+---

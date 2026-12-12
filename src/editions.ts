@@ -12,7 +12,7 @@ export type Edition = {
   versions: number;
 };
 
-function weight({ item, index }: Story) {
+export function weight({ item, index }: Story) {
   const { kind, text, tag } = item;
   let score = { New: 6, Improved: 3, Fixed: 4, Breaking: 6 }[kind];
   if (tag) score += 4;

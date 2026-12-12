@@ -1,0 +1,608 @@
+---
+import { ArrowLeft, ArrowRight, ArrowUpRight, Download, Link, Sparkles } from '@lucide/astro';
+import Layout from '../../../../components/Layout.astro';
+import Logo from '../../../../components/Logo.astro';
+import WrappedYear from '../../../../components/WrappedYear.astro';
+import { ChangeLabel } from '../../../../components/ReaderUI';
+import { base, displayDate, repoPath, kinds } from '../../../../feed';
+import { labels } from '../../../../tags';
+import { storyPath } from '../../../../digests';
+import { recaps, recapPaths, wrappedPath } from '../../../../recaps';
+
+export const getStaticPaths = recapPaths;
+type Props = ReturnType<typeof recapPaths>[number]['props'];
+const { year, stats, project, range, list } = Astro.props;
+const path = wrappedPath(year, project?.id);
+const home = project ? repoPath(project.repo) : base;
+const title = (project ? project.name + ' · ' : '') + 'Patchgeist Wrapped ' + year;
+const format = (n: number) => n.toLocaleString('en-US');
+const quantity = (n: number, label: string) => format(n) + ' ' + label + (n === 1 ? '' : 's');
+const scope = project ? 'for ' + project.name : 'across ' + quantity(list.length, 'project');
+const description = [
+  range + ' · ' + quantity(stats.count, 'highlight'),
+  quantity(stats.releases, 'stable release') +
+    ' and ' +
+    quantity(stats.active, 'active day') +
+    ' ' +
+    scope +
+    '.',
+].join(', ');
+const peak = Math.max(...stats.months.map((m) => m.count));
+const selected = stats.months.findIndex((m) => m.count === peak);
+const monthNames = Array.from({ length: 12 }, (_, i) =>
+  new Date(Date.UTC(+year, i)).toLocaleString('en-US', { month: 'long', timeZone: 'UTC' }),
+);
+const others = list.filter((p) => p.project.id !== project?.id);
+const years = recaps.filter((r) => !project || r.list.some((p) => p.project.id === project.id));
+---
+
+<Layout
+  section="Wrapped"
+  heading={title}
+  title={title}
+  subtitle={description}
+  card={{ path: path + 'card.png', alt: title + '. ' + description }}
+>
+  <section slot="hero" class="cover">
+    <img class="landscape" src={base + 'manor-night.png'} alt="" />
+    <div class="wrap">
+      <div>
+        <div class="eyebrow">
+          <Sparkles size={16} /> Patchgeist Wrapped
+        </div>
+        <h1>
+          {project && <Logo project={project} />}
+          {project?.name ?? 'The year in code'}
+          <span class="visually-hidden"> · Patchgeist Wrapped {year}</span>
+        </h1>
+        <p>
+          {range}
+          {!project && <a href="#projects"> · {quantity(list.length, 'project')}</a>}
+        </p>
+        <div class="sharing">
+          <button data-copy={path}>
+            <Link size={16} /> Copy link
+          </button>
+          <a
+            href={path + 'card.png'}
+            download={'patchgeist-' + (project ? project.id + '-' : '') + year + '.png'}
+          >
+            <Download size={16} /> Download card
+          </a>
+        </div>
+      </div>
+      <WrappedYear year={year} />
+    </div>
+  </section>
+  <div class="wrap recap">
+    <div class="totals">
+      <div>
+        <b>{format(stats.count)}</b>Highlights
+      </div>
+      <div>
+        <b>{format(stats.releases)}</b>Stable releases
+      </div>
+      <div>
+        <b>{stats.active}</b>Active days
+      </div>
+      <div>
+        <b>
+          {stats.streak} <small>{stats.streak === 1 ? 'day' : 'days'}</small>
+        </b>
+        Longest streak
+      </div>
+    </div>
+    {project && (
+      <nav class="return" aria-label="More recaps">
+        <a href={wrappedPath(year)}>
+          <ArrowLeft size={16} /> All projects
+        </a>
+        <a href={home}>
+          {project.name} changelog <ArrowRight size={16} />
+        </a>
+      </nav>
+    )}
+    <div class="panels">
+      <article class="replay">
+        <h2>Month by month</h2>
+        <p>Pick a month to revisit a highlight.</p>
+        <div class="bars" role="group" aria-label="Highlights by month">
+          {stats.months.map(({ count }, i) => (
+            <button
+              disabled={!count}
+              aria-label={monthNames[i] + ', ' + quantity(count, 'highlight')}
+              aria-pressed={i === selected}
+              aria-controls={count ? 'moment-' + i : undefined}
+              title={monthNames[i] + ' · ' + quantity(count, 'highlight')}
+            >
+              <span style={{ height: (100 * count) / peak + '%' }}></span>
+              <abbr>{monthNames[i].slice(0, 3)}</abbr>
+            </button>
+          ))}
+        </div>
+        <div aria-live="polite">
+          {stats.months.map(
+            ({ story, count }, i) =>
+              story && (
+                <div id={'moment-' + i} hidden={i !== selected}>
+                  <strong>
+                    {monthNames[i]} · {quantity(count, 'highlight')}
+                  </strong>
+                  <a href={storyPath(story)}>
+                    <span>
+                      <Logo project={story.entry} /> {story.entry.name} · {displayDate(story.date, 'medium')}{' '}
+                      · {story.item.tag ?? 'Development'} <ArrowUpRight size={16} />
+                    </span>
+                    {story.item.text}
+                  </a>
+                </div>
+              ),
+          )}
+        </div>
+      </article>
+      <article class="topics">
+        <h2>Top topics</h2>
+        <p>Highlights can cover several topics.</p>
+        {stats.topics.map(([id, count]) => (
+          <a href={home + '?tag=' + id} title={'Browse ' + labels[id] + ' across all dates'}>
+            {labels[id]} <b>{format(count)}</b>
+            <i style={{ width: (100 * count) / stats.topics[0][1] + '%' }}></i>
+          </a>
+        ))}
+        {!stats.topics.length && <p>No topics tagged this year.</p>}
+      </article>
+    </div>
+    <article class="mix">
+      <div>
+        <h2>What changed</h2>
+        <div class="kinds">
+          {kinds.map((kind) => (
+            <div>
+              <ChangeLabel kind={kind} /> {format(stats.kinds[kind])}
+            </div>
+          ))}
+        </div>
+      </div>
+      <div>
+        <h2>Busiest day</h2>
+        <a href={home + '?date=' + stats.peak.date + '#updates'}>
+          {displayDate(stats.peak.date, 'medium')} · {quantity(stats.peak.count, 'highlight')}{' '}
+          <ArrowRight size={16} />
+        </a>
+      </div>
+    </article>
+    {others.length > 0 && (
+      <section id="projects" class="collection">
+        <h2>
+          {project ? 'More projects' : 'Choose a project'} · {year} Wrapped
+        </h2>
+        <div>
+          {others.map(({ project: p, stats: s }) => (
+            <a href={wrappedPath(year, p.id)}>
+              <Logo project={p} />
+              <span>
+                <strong>{p.name}</strong>
+                {quantity(s.count, 'highlight')}
+              </span>
+              <ArrowRight size={17} />
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+    {years.length > 1 && (
+      <nav class="filters" aria-label="Wrapped by year">
+        {years.map((r) => (
+          <a href={wrappedPath(r.year, project?.id)} aria-current={year === r.year ? 'page' : undefined}>
+            {r.year}
+          </a>
+        ))}
+      </nav>
+    )}
+    <p class="note">
+      Patchgeist counts published highlights, including updates that may appear in both development and
+      release notes. {project?.source === 'releases' ? 'This project tracks stable releases only. ' : ''}
+      An active day has at least one highlight. Streaks count consecutive UTC days.{' '}
+      <a href={base + 'about/'}>
+        How Patchgeist works <ArrowRight size={14} />
+      </a>
+    </p>
+  </div>
+</Layout>
+<script>
+  const months = document.querySelectorAll<HTMLButtonElement>('.bars button[aria-controls]');
+  for (const button of months) {
+    button.addEventListener('click', () => {
+      for (const month of months) {
+        month.setAttribute('aria-pressed', String(month === button));
+        document.getElementById(month.getAttribute('aria-controls')!)!.hidden = month !== button;
+      }
+    });
+  }
+</script>
+<style>
+  .cover {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: #241949;
+    color: white;
+  }
+  .landscape {
+    position: absolute;
+    z-index: -1;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: max(100%, 1320px);
+    height: 100%;
+    image-rendering: pixelated;
+  }
+  .cover .wrap,
+  .eyebrow,
+  h1,
+  .sharing,
+  .return,
+  .mix,
+  .kinds,
+  .collection a,
+  .replay a span {
+    display: flex;
+    align-items: center;
+  }
+  .cover .wrap {
+    justify-content: space-between;
+    padding: 58px 0 95px;
+  }
+  .eyebrow {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    color: #ffe7a4;
+    font-weight: 800;
+    gap: 9px;
+  }
+  h1 {
+    font-size: clamp(36px, 5vw, 62px);
+    gap: 15px;
+    margin: 12px 0 8px;
+  }
+  h1 :global(.logo) {
+    width: 0.92em;
+    height: 0.92em;
+    border-radius: 22%;
+  }
+  h1 :global(.rune) {
+    padding: 0.15em;
+  }
+  .cover p {
+    font-size: 17px;
+    color: #f3ebff;
+    font-weight: 540;
+  }
+  .cover p a {
+    margin-left: 4px;
+  }
+  .cover p a:hover {
+    color: white;
+    text-decoration: underline;
+  }
+  .sharing {
+    gap: 12px;
+    margin-top: 24px;
+    font-size: 14px;
+    font-weight: 650;
+  }
+  .sharing > * {
+    padding: 11px 15px;
+    border-radius: 10px;
+    background: #fff;
+    color: #352452;
+  }
+  .sharing a {
+    background: #332260cc;
+    color: white;
+    box-shadow: inset 0 0 0 1px #ffffff70;
+  }
+  .sharing > :hover {
+    background: #ffe7a4;
+    color: #352452;
+  }
+  .totals,
+  .panels,
+  .collection > div {
+    display: grid;
+    gap: 18px;
+  }
+  .totals {
+    position: relative;
+    margin-top: -42px;
+    grid-template-columns: repeat(4, 1fr);
+    text-align: center;
+    gap: 0;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    box-shadow: 0 6px 20px #2816450a;
+    padding: 22px 0;
+    color: var(--dim);
+    font-weight: 550;
+    font-size: 15px;
+  }
+  .totals div + div {
+    border-left: 1px solid var(--line);
+  }
+  b {
+    font-variant-numeric: tabular-nums;
+  }
+  .totals b {
+    display: block;
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 830;
+    letter-spacing: -0.055em;
+    line-height: 1.12;
+    margin-bottom: 4px;
+    color: var(--accent);
+  }
+  .totals div:nth-child(2) b {
+    color: var(--green);
+  }
+  .totals div:nth-child(3) b {
+    color: var(--blue);
+  }
+  .totals div:nth-child(4) b {
+    color: var(--brown);
+  }
+  small {
+    font-size: 0.55em;
+    letter-spacing: -0.03em;
+  }
+  .return {
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 24px;
+  }
+  .return a,
+  .mix a,
+  .note a {
+    font-size: 14px;
+    color: var(--accent);
+    font-weight: 660;
+  }
+  .return a:hover,
+  .mix a:hover,
+  .note a:hover {
+    text-decoration: underline;
+  }
+  .panels {
+    margin: 22px 0 18px;
+    grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  }
+  .panels article {
+    margin: 0;
+  }
+  article p,
+  .note {
+    color: var(--dim);
+    font-size: 14px;
+    margin-top: 5px;
+    line-height: 1.55;
+  }
+  .bars {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 5px;
+    height: 128px;
+    margin: 22px 0 18px;
+  }
+  .bars button {
+    display: grid;
+    grid-template-columns: 100%;
+    grid-template-rows: 1fr auto;
+    align-items: end;
+    justify-items: center;
+    gap: 7px;
+    font-size: 13px;
+    color: var(--dim);
+  }
+  .bars span {
+    width: 80%;
+    background: color-mix(in srgb, var(--accent) 39%, var(--tint));
+    border-radius: 5px 5px 1px 1px;
+    min-height: 2px;
+  }
+  .bars button:disabled span {
+    visibility: hidden;
+  }
+  .bars button:is([aria-pressed='true'], :enabled:hover) {
+    color: var(--accent);
+    font-weight: 800;
+  }
+  .bars button:is([aria-pressed='true'], :enabled:hover) span {
+    background: var(--accent);
+  }
+  .replay strong {
+    font-size: 14px;
+    color: var(--accent);
+  }
+  .replay a {
+    display: block;
+    line-height: 1.45;
+    font-size: 16px;
+    font-weight: 580;
+    overflow-wrap: anywhere;
+  }
+  .replay a span {
+    overflow-wrap: anywhere;
+    color: var(--dim);
+    font-size: 13px;
+    gap: 6px;
+    margin: 10px 0 5px;
+    flex-wrap: wrap;
+  }
+  .topics a {
+    display: flex;
+    position: relative;
+    justify-content: space-between;
+    font-weight: 620;
+    font-size: 15px;
+    margin-top: 19px;
+    padding-bottom: 12px;
+  }
+  .topics b {
+    font-size: 14px;
+    color: var(--dim);
+  }
+  .topics a::before,
+  .topics i {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 6px;
+    background: var(--tint);
+    border-radius: 6px;
+  }
+  .topics i {
+    background: var(--accent);
+  }
+  .mix {
+    gap: 26px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+  .kinds {
+    flex-wrap: wrap;
+    gap: 12px 22px;
+    font-weight: 700;
+    margin-top: 14px;
+  }
+  .mix a {
+    margin-top: 14px;
+  }
+  .collection {
+    margin: 32px 0;
+  }
+  .collection > div {
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 16px;
+    gap: 12px;
+  }
+  .collection a {
+    padding: 18px;
+    gap: 12px;
+    background: var(--surface);
+    border-radius: 14px;
+    border: 1px solid var(--line);
+  }
+  .collection a:hover {
+    border-color: var(--accent);
+  }
+  .collection :global(.logo) {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+  }
+  .collection :global(.rune) {
+    padding: 6px;
+  }
+  .collection span {
+    margin-right: auto;
+    color: var(--dim);
+    font-size: 13px;
+  }
+  .collection strong {
+    display: block;
+    font-size: 17px;
+    letter-spacing: -0.03em;
+    color: var(--ink);
+  }
+  .collection a:hover strong {
+    color: var(--accent);
+  }
+  .note {
+    margin-top: 24px;
+  }
+  @media (max-width: 850px) {
+    .panels {
+      grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+    }
+    .collection > div {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .bars {
+      gap: 1px;
+    }
+    .bars button {
+      font-size: 11px;
+    }
+    .cover .wrap {
+      padding: 48px 0 88px;
+    }
+  }
+  @media (max-width: 700px) {
+    .panels {
+      grid-template-columns: 1fr;
+    }
+    .totals {
+      font-size: 13px;
+    }
+    .totals b {
+      font-size: 30px;
+    }
+  }
+  @media (max-width: 640px) {
+    .cover .wrap {
+      flex-direction: column-reverse;
+      text-align: center;
+      gap: 12px;
+      padding: 52px 0 76px;
+    }
+    .landscape {
+      mask-image: linear-gradient(black, #0004 45%, #0004 70%, black);
+    }
+    .eyebrow,
+    h1,
+    .sharing {
+      justify-content: center;
+    }
+    .eyebrow {
+      font-size: 12px;
+    }
+    .sharing {
+      gap: 8px;
+      margin-top: 18px;
+      font-size: 13px;
+    }
+    .sharing > * {
+      padding: 11px 12px;
+    }
+    .cover p {
+      font-size: 15px;
+    }
+    .totals {
+      grid-template-columns: 1fr 1fr;
+      row-gap: 20px;
+      padding: 18px 0;
+    }
+    .totals div:nth-child(3) {
+      border: 0;
+    }
+    .collection > div {
+      grid-template-columns: 1fr;
+    }
+    .kinds {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      font-size: 14px;
+    }
+    .bars {
+      height: 105px;
+    }
+    .bars button {
+      font-size: clamp(10px, 2.7vw, 13px);
+    }
+  }
+</style>

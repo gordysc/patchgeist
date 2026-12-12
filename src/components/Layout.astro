@@ -4,6 +4,7 @@ import '../styles/global.css';
 import '../styles/reader.css';
 import { ArrowUpRight, Copy, Moon, Rss, Sun, X } from '@lucide/astro';
 import { base } from '../catalog';
+import { recaps, wrappedPath } from '../recaps';
 import Courier from './Courier.astro';
 import { siteRSS } from '../subscriptions';
 
@@ -12,7 +13,7 @@ interface Props {
   title: string;
   subtitle: string;
   description?: string;
-  section?: 'Changelog' | 'Projects' | 'About' | 'Digests' | 'Tools';
+  section?: 'Changelog' | 'Projects' | 'About' | 'Digests' | 'Wrapped' | 'Tools';
   feedPath?: string;
   card?: { path: string; alt: string };
   lost?: boolean;
@@ -38,6 +39,7 @@ const links = [
   { label: 'Changelog', href: base },
   { label: 'Digests', href: base + 'digests/' },
   { label: 'Projects', href: base + 'projects/' },
+  ...(recaps.length ? [{ label: 'Wrapped', href: wrappedPath(recaps[0].year) }] : []),
   { label: 'About', href: base + 'about/' },
 ];
 const source = 'https://github.com/gordysc/patchgeist';
@@ -121,23 +123,25 @@ const source = 'https://github.com/gordysc/patchgeist';
       </nav>
     </header>
     <main id="main">
-      <section class="sky">
-        <picture>
-          <source media="(max-width: 540px)" srcset={base + 'mobile-day.png'} />
-          <img class="manor day-art" alt="" src={base + 'manor-day.png'} />
-        </picture>
-        <picture>
-          <source media="(max-width: 540px)" srcset={base + 'mobile-night.png'} />
-          <img class="manor night-art" alt="" src={base + 'manor-night.png'} />
-        </picture>
-        <div class="wrap">
-          <div>
-            <h1>{heading}</h1>
-            <p>{subtitle}</p>
+      <slot name="hero">
+        <section class="sky">
+          <picture>
+            <source media="(max-width: 540px)" srcset={base + 'mobile-day.png'} />
+            <img class="manor day-art" alt="" src={base + 'manor-day.png'} />
+          </picture>
+          <picture>
+            <source media="(max-width: 540px)" srcset={base + 'mobile-night.png'} />
+            <img class="manor night-art" alt="" src={base + 'manor-night.png'} />
+          </picture>
+          <div class="wrap">
+            <div>
+              <h1>{heading}</h1>
+              <p>{subtitle}</p>
+            </div>
+            <Courier />
           </div>
-          <Courier />
-        </div>
-      </section>
+        </section>
+      </slot>
       <slot />
     </main>
     <footer class="wrap">

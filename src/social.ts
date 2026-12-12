@@ -1,4 +1,5 @@
-import { GlobalFonts, createCanvas, loadImage, type SKRSContext2D } from '@napi-rs/canvas';
+import { GlobalFonts, createCanvas, loadImage, type Canvas, type SKRSContext2D } from '@napi-rs/canvas';
+import type { summarize } from './wrapped';
 import { base, logoPath } from './catalog';
 import { displayDate, preview, type Entry, type Kind, type Project } from './model';
 
@@ -35,10 +36,10 @@ const palette: Record<Kind, [string, string]> = {
   Breaking: ['#692846', '#ffc2da'],
 };
 
-export async function socialImage(project: Project, date?: string, entry?: Entry) {
+async function nightScene(project?: Project) {
   const canvas = createCanvas(1200, 630);
   const ctx = canvas.getContext('2d');
-  const logo = logoPath(project);
+  const logo = project && logoPath(project);
   const [manor, ghost, icon] = await Promise.all([
     asset('manor-night.png'),
     asset('courier.svg'),
@@ -82,6 +83,16 @@ export async function socialImage(project: Project, date?: string, entry?: Entry
   ctx.imageSmoothingEnabled = false;
   ctx.drawImage(ghost, 960, 142, 168, 168);
   ctx.imageSmoothingEnabled = true;
+  return { canvas, ctx, icon };
+}
+
+async function png(canvas: Canvas) {
+  const bytes = await canvas.encode('png');
+  return new Response(new Uint8Array(bytes), { headers: { 'Content-Type': 'image/png' } });
+}
+
+export async function socialImage(project: Project, date?: string, entry?: Entry) {
+  const { canvas, ctx, icon } = await nightScene(project);
   setFont(ctx, 820, 40, -1.8);
   ctx.fillStyle = '#f6f1ff';
   ctx.fillText('Patchgeist', 68, 82);
@@ -150,6 +161,61 @@ export async function socialImage(project: Project, date?: string, entry?: Entry
     ctx.fillStyle = '#fff';
     lines(ctx, project.description, 850, 3).forEach((line, i) => ctx.fillText(line, 68, 340 + i * 51, 850));
   }
-  const bytes = await canvas.encode('png');
-  return new Response(new Uint8Array(bytes), { headers: { 'Content-Type': 'image/png' } });
+  return png(canvas);
+}
+
+export async function wrappedImage(
+  year: string,
+  range: string,
+  stats: ReturnType<typeof summarize>,
+  project?: Project,
+) {
+  const { canvas, ctx, icon } = await nightScene(project);
+  setFont(ctx, 800, 40, -1.6);
+  ctx.fillStyle = '#ffe9a5';
+  ctx.fillText('Patchgeist Wrapped ' + year, 68, 85);
+  setFont(ctx, 550, 28);
+  ctx.fillStyle = '#e3d8ff';
+  ctx.textAlign = 'right';
+  ctx.fillText(range, 1132, 83);
+  ctx.textAlign = 'left';
+  if (icon) {
+    ctx.save();
+    ctx.beginPath();
+    ctx.roundRect(68, 139, 82, 82, 18);
+    ctx.clip();
+    const rune = project?.id === 'rune';
+    ctx.fillStyle = rune ? '#112237' : '#faf7ff';
+    ctx.fillRect(68, 139, 82, 82);
+    if (rune) ctx.drawImage(icon, 80, 151, 58, 58);
+    else ctx.drawImage(icon, 68, 139, 82, 82);
+    ctx.restore();
+  }
+  ctx.fillStyle = 'white';
+  setFont(ctx, 840, 90, -4);
+  ctx.fillText(project?.name ?? 'The year in code', icon ? 174 : 68, 212, 730);
+  const figures = [
+    [stats.count, 'Highlights', '#8bffda'],
+    [stats.releases, 'Stable releases', '#ffe9a5'],
+    [stats.active, 'Active days', '#ffc2da'],
+  ] as const;
+  figures.forEach(([value, label, color], i) => {
+    const x = 68 + i * 285;
+    setFont(ctx, 820, 75, -3);
+    ctx.fillStyle = color;
+    ctx.fillText(value.toLocaleString('en-US'), x, 336, 265);
+    setFont(ctx, 580, 28);
+    ctx.fillStyle = '#f6f1ff';
+    ctx.fillText(label, x, 376);
+  });
+  const peak = Math.max(...stats.months.map((m) => m.count));
+  stats.months.forEach(({ count }, i) => {
+    const height = count ? Math.max(1, Math.round((count / peak) * 78)) : 2;
+    ctx.fillStyle = !count ? '#776398' : count === peak ? '#ffe9a5' : '#c6aaff';
+    ctx.fillRect(68 + i * 49, 499 - height, 37, height);
+  });
+  setFont(ctx, 680, 28);
+  ctx.fillStyle = 'white';
+  ctx.fillText('patchgeist.com/wrapped', 68, 561);
+  return png(canvas);
 }

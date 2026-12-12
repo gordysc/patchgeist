@@ -1,5 +1,5 @@
 ---
-import { ArrowUpRight } from '@lucide/astro';
+import { Sparkles, ArrowUpRight } from '@lucide/astro';
 import projects from '../../../data/projects.json';
 import Layout from '../../../components/Layout.astro';
 import Feed from '../../../components/Feed.astro';
@@ -7,12 +7,14 @@ import Follow from '../../../components/Follow';
 import Logo from '../../../components/Logo.astro';
 import Activity from '../../../components/Activity.astro';
 import { routeParams, orgPath, ownerOf, repoPath } from '../../../feed';
+import { recaps, wrappedPath } from '../../../recaps';
 import { projectRSS } from '../../../subscriptions';
 export function getStaticPaths() {
   return projects.map((project) => ({ params: routeParams(project.repo), props: { project } }));
 }
 const { project } = Astro.props;
 const owner = ownerOf(project.repo);
+const recap = recaps.find((r) => r.list.some((p) => p.project.id === project.id));
 ---
 
 <Layout
@@ -34,6 +36,11 @@ const owner = ownerOf(project.repo);
       <div>
         <p>{project.description}</p>
         <div class="profile-links">
+          {recap && (
+            <a href={wrappedPath(recap.year, project.id)}>
+              <Sparkles size={14} /> {recap.year} Wrapped
+            </a>
+          )}
           <a href={orgPath(owner)}>More from @{owner}</a>
           <a href={'https://github.com/' + project.repo}>
             {project.repo} <ArrowUpRight size={14} />

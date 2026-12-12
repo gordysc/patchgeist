@@ -93,6 +93,23 @@ for (const dateUrl of index.days) {
     }
   }
 }
+// Cross-check each yearly and project recap against the published monthly archive.
+for (const [year, days] of Object.entries(Object.groupBy(months, (day) => day.date.slice(0, 4)))) {
+  const entries = days.flatMap((day) => day.entries).filter((e) => e.highlights.length);
+  if (!entries.length) continue;
+  for (const id of new Set([null, ...entries.map((e) => e.project)])) {
+    const path = 'wrapped/' + year + '/' + (id ? id + '/' : '');
+    const html = read(path + 'index.html');
+    const count = entries.reduce((sum, e) => sum + (!id || e.project === id ? e.highlights.length : 0), 0);
+    const total = count.toLocaleString('en-US') + (count === 1 ? ' highlight,' : ' highlights,');
+    assert.ok(html.includes(' · ' + total), path);
+    assert.ok(
+      html.includes('property="og:image" content="' + new URL(path + 'card.png', site).href + '"'),
+      path,
+    );
+    card(html);
+  }
+}
 const weekly = json('digests/weekly');
 for (const edition of [...json('digests/daily'), weekly.latest, ...weekly.fridays].filter(Boolean)) {
   const page = read(local(edition.url).path);
