@@ -235,6 +235,54 @@
           "sha": "5aafce8b0c63732813f885c9ab8e26480fd778c1"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The module loader now loads most ES modules synchronously.",
+          "topic": "Highlights",
+          "sha": "c89ec290f0f82f544e39e6e5f2eab3b6de2c1cca"
+        },
+        {
+          "kind": "New",
+          "text": "The http module adds websocketMask() and websocketUnmask() helpers.",
+          "topic": "Networking and HTTP",
+          "sha": "3a4454151a5e551d2f4fb2f7518343f6e645a419"
+        },
+        {
+          "kind": "Fixed",
+          "text": "QUIC now validates session close error codes.",
+          "topic": "Networking and HTTP",
+          "sha": "a4f6d7587b9e3017826410652d828b4be4967ba9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "QUIC destroys a stream when its promise body is invalid.",
+          "topic": "Networking and HTTP",
+          "sha": "8314231539dfc9d12ec17777ffd8735f90db52de"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Watch flags no longer accept their underscore alias spellings.",
+          "topic": "Other updates",
+          "sha": "57bb81779be411b906feb7ce6481d42679f0d01b"
+        },
+        {
+          "kind": "New",
+          "text": "The test runner adds mock call assertions to t.assert.",
+          "topic": "Test runner",
+          "sha": "fcfb7ecc0ba1199eb336877f2e652bcb21e867be"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled root certificates are updated to NSS 3.129.",
+          "topic": "Crypto",
+          "sha": "01008ba75dc0f9da3a4cab4a25ca5422af68c887"
+        }
+      ]
     }
   ]
 }

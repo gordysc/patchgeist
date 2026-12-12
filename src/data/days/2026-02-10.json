@@ -184,6 +184,39 @@
           "sha": "49c60e9065d98a6848e62c717315eb91eeaa6038"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "releases": [
+        "v25.6.1",
+        "v24.13.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Node.js replaces the cjs-module-lexer dependency with merve.",
+          "topic": "Highlights",
+          "tag": "v25.6.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Node.js 24 adds support for building with Python 3.14.",
+          "topic": "Platforms",
+          "tag": "v24.13.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Node.js 24 marks --heapsnapshot-near-heap-limit as stable.",
+          "topic": "Diagnostics",
+          "tag": "v24.13.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Node.js 24 updates the bundled root certificates to NSS 3.119.",
+          "topic": "Dependencies",
+          "tag": "v24.13.1"
+        }
+      ]
     }
   ]
 }

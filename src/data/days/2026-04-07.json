@@ -162,6 +162,24 @@
           "sha": "5613f5a8345e50ba2d7d0987c69b125f100f7e6c"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "duplexPair now propagates destruction between its two sides.",
+          "topic": "Streams",
+          "sha": "68e5f873aaf084cd627a9e6bf0fe6e4e76d0208d"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled undici HTTP client is updated to 8.0.2.",
+          "topic": "Dependencies",
+          "sha": "78efdf7ea56cde1e69af8da3adffc256c40fee1a"
+        }
+      ]
     }
   ]
 }

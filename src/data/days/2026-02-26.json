@@ -242,6 +242,42 @@
           "sha": "17578d77e1d90ec96401bbe1e32d03fdf318bcd7"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Node.js adds a --permission-audit flag for the permission model.",
+          "topic": "Highlights",
+          "sha": "a8eb690e0a1764ceea9ef5ad190f484ce15dff81"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Web stream pipeTo defers writes as the WHATWG streams spec requires.",
+          "topic": "Streams",
+          "sha": "abddfc921bf2af02a04a6a5d2bca8e2d91d80958"
+        },
+        {
+          "kind": "New",
+          "text": "Native C++ code can publish events on diagnostics channels.",
+          "topic": "Diagnostics",
+          "sha": "17bfd68a6003c120089b962f0c788a04906df8f2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "afterEach hooks now run when a test is skipped at runtime.",
+          "topic": "Test runner",
+          "sha": "2ae6d8f2d60884fccfdfcba6b3ff98f5d6fe3190"
+        },
+        {
+          "kind": "New",
+          "text": "The test runner exposes the message from expectFailure.",
+          "topic": "Test runner",
+          "sha": "2e1265a4443ef00dad08f0da96b9e10874b14d86"
+        }
+      ]
     }
   ]
 }

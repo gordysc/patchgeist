@@ -124,6 +124,42 @@
           "sha": "e5f86ed368392d21e49d06dbf069fa384e3d929d"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 28,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Undici is updated to 8.10.2 on the development branch.",
+          "topic": "Networking and HTTP",
+          "sha": "8af75451e9041cd6058080ad3d4a65546797b418"
+        },
+        {
+          "kind": "Fixed",
+          "text": "fs.mkdtemp returns a Buffer when the prefix is a Buffer.",
+          "topic": "File system",
+          "sha": "1f53d7ee3fe12dc98ce8acb2972f9d69f02ab929"
+        },
+        {
+          "kind": "Fixed",
+          "text": "pipeTo with an already aborted signal now applies destination failure handling.",
+          "topic": "Streams",
+          "sha": "1ed73da6a05f25696ca47696fc18999b0fc54914"
+        },
+        {
+          "kind": "Fixed",
+          "text": "end() now waits for writes that were already pending to drain before EOF.",
+          "topic": "Streams",
+          "sha": "e6332d61755ee728076aee3b2877022da6443a66"
+        },
+        {
+          "kind": "Fixed",
+          "text": "canWrite and ondrain now reflect the physical capacity of a stream.",
+          "topic": "Streams",
+          "sha": "7b61c62a3f741b1ba4ae7abafcafec692c812a04"
+        }
+      ]
     }
   ]
 }

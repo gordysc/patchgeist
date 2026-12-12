@@ -119,6 +119,30 @@
           "sha": "bc475f0172d15a896596d35969441ff57e1356f2"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "http2 respondWithFile no longer leaks file handles.",
+          "topic": "Highlights",
+          "sha": "f0be1c00da356954ba7f47e5c39fe7dc0e85fe89"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled V8 engine includes a backported upstream change.",
+          "topic": "Dependencies",
+          "sha": "b220fbe455797f8225b461bd5bddd0bc16f0c834"
+        },
+        {
+          "kind": "Improved",
+          "text": "Structured clone skips a heap allocation in its internal implementation.",
+          "topic": "Performance",
+          "sha": "0777dcccc7a71d77ac54d35503286d2fa90cf2f7"
+        }
+      ]
     }
   ]
 }

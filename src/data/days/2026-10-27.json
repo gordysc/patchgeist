@@ -377,6 +377,42 @@
           "sha": "f7a6623bb0a8255e0f7d9f031450245eb86a0065"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "events reports the original once() listener when a listener is removed.",
+          "topic": "Highlights",
+          "sha": "98dbf6070e8439e530f1678b11962a0f3719e1f6"
+        },
+        {
+          "kind": "New",
+          "text": "ZipEntry in zlib gains methods for reading raw content.",
+          "topic": "Other updates",
+          "sha": "7622ebb3d739b21da8e7eb1cc6d98f302cdfbf9e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "FFI frees the libuv error message when dlopen fails.",
+          "topic": "Other updates",
+          "sha": "c9b30827e8e7b0713177504579d11f4425be2961"
+        },
+        {
+          "kind": "Improved",
+          "text": "Engine checks in the bundled npm accept alpha versions.",
+          "topic": "Dependencies",
+          "sha": "75191c45afebca2e633eeb94ab95ccfdd7cfae76"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled undici is updated to version 8.12.3.",
+          "topic": "Dependencies",
+          "sha": "0f2a5394a505f0751283490f50ec65a49158b39a"
+        }
+      ]
     }
   ]
 }

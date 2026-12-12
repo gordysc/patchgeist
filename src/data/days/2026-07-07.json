@@ -179,6 +179,54 @@
           "topic": "Control UI"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The vm module can now intercept access to restricted global properties.",
+          "topic": "Highlights",
+          "sha": "4ee211788387ff955187cdfc6a5b86294644617e"
+        },
+        {
+          "kind": "New",
+          "text": "The test runner now reports entryFile in its TestStream events.",
+          "topic": "Test runner",
+          "sha": "f4c85d5d82d33286449ddf929fb5532b0840374b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Async iteration over WHATWG byte streams is faster.",
+          "topic": "Streams",
+          "sha": "309213f5d808548cbb7257cf5cce8fea52cf3f0e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "StatementSync.all() in node:sqlite now reads the column count after stepping.",
+          "topic": "Other updates",
+          "sha": "47e332d22799fe29cfd13123a99e875e5114444e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "QUIC no longer crashes when no onstream handler is set.",
+          "topic": "Networking and HTTP",
+          "sha": "2e8f4d7ad214332538ca9eed52269c92dfced8db"
+        },
+        {
+          "kind": "Improved",
+          "text": "HTTP/2 now makes fewer allocations for each request.",
+          "topic": "Performance",
+          "sha": "03e7945fffe8a3226aff842bf117ee004f9ef6c0"
+        },
+        {
+          "kind": "Improved",
+          "text": "vfs recursive mkdir now follows symlinked directories.",
+          "topic": "File system",
+          "sha": "d3be8ab51570bf0e8f19f05646e53df9a53c2273"
+        }
+      ]
     }
   ]
 }

@@ -143,6 +143,42 @@
           "sha": "c984e6d8df9694eef92171ddd7d0d97384c851fe"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Modules run by embedders can use import() and import.meta.",
+          "topic": "Highlights",
+          "sha": "911b158d1d0f1bb2b3d7417f3c9c65a2817498ba"
+        },
+        {
+          "kind": "Fixed",
+          "text": "--build-sea now uses a corrected default executable path.",
+          "topic": "Other updates",
+          "sha": "30adc7c2f30bbcde1ede78520fc5fb5a937fff53"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Closing a zstd stream releases the memory held by its zstd context.",
+          "topic": "Streams",
+          "sha": "6df454be70228b306b78946d49a354cd2ffc1782"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The REPL no longer leaks a file handle when it initializes history.",
+          "topic": "Other updates",
+          "sha": "71b36ee68ae492077436708bc4e334ad519046ad"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled npm is upgraded to version 11.9.0.",
+          "topic": "Dependencies",
+          "sha": "287eb492a6c83f6d3d4dfc74a6e4cd18072bf581"
+        }
+      ]
     }
   ]
 }

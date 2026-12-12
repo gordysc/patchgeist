@@ -227,6 +227,42 @@
           "sha": "4d59623b97ae1dd1788c368dcc75d3bffaa4de25"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "fs.glob is now implemented natively instead of in JavaScript.",
+          "topic": "Highlights",
+          "sha": "a8f2bf007eaba2b625dc36e231e9411134e6ed43"
+        },
+        {
+          "kind": "New",
+          "text": "Implicit directories in ZIP archives can now be renamed through the vfs.",
+          "topic": "File system",
+          "sha": "c8b346e98e8333df9d372c874a9787c4b6a3f546"
+        },
+        {
+          "kind": "Fixed",
+          "text": "TLS defers JavaScript calls that re-enter the SSL state machine.",
+          "topic": "Networking and HTTP",
+          "sha": "46bbfc46f8771120c81ae2b4a2453fe9d7b4f1c0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Concurrent isolates no longer race on the external reference list.",
+          "topic": "Other updates",
+          "sha": "8dca4b7ecb6c19779bba324fe7d440a472aec843"
+        },
+        {
+          "kind": "Fixed",
+          "text": "zlib now rejects invalid zstd dictionaries.",
+          "topic": "Other updates",
+          "sha": "c14304154e4b5c35ebdcc8c73f26a8e1c00d1b5b"
+        }
+      ]
     }
   ]
 }

@@ -296,6 +296,24 @@
           "sha": "69bf333dde5043b05a117381946ef91d01aed3cc"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The module loader now implements package maps.",
+          "topic": "Highlights",
+          "sha": "2f2b81095bdc2fa30afdd33389fbbe292010a5c4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Buffer.prototype.copy runs through an optimized path.",
+          "topic": "Performance",
+          "sha": "4383f67279f2e35fd5fc5590fa34c66c183de26c"
+        }
+      ]
     }
   ]
 }

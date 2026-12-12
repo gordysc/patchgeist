@@ -290,6 +290,24 @@
           "sha": "7a9ff182608b0c083ed57e3f199495ac93f4a079"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Synchronous fs functions no longer validate the file descriptor twice.",
+          "topic": "Highlights",
+          "sha": "40958eb13a98901a3e1f737795293912784105b5"
+        },
+        {
+          "kind": "New",
+          "text": "TypeScript typings now cover the string decoder module.",
+          "topic": "Modules and TypeScript",
+          "sha": "1155adbd23895df389a7669bc3a29e6f0d852def"
+        }
+      ]
     }
   ]
 }

@@ -147,6 +147,24 @@
           "sha": "bbd2854c45f364082b3b8ffa9943eea17f6b2b9a"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Encoding Buffers backed by SharedArrayBuffer no longer has a race condition.",
+          "topic": "Highlights",
+          "sha": "17e41962a7ec0d0af105936e9655545377c39e18"
+        },
+        {
+          "kind": "New",
+          "text": "The http module gains an httpValidation option for configuring header value validation.",
+          "topic": "Networking and HTTP",
+          "sha": "51c89fa3a8398831f6c2efea5364c006757d9fd4"
+        }
+      ]
     }
   ]
 }

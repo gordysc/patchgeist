@@ -245,6 +245,36 @@
           "sha": "8cdc80a2071863c6c4ee53e9704cf58e78ab63a1"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Stopping one environment no longer terminates the next environment on the same isolate.",
+          "topic": "Highlights",
+          "sha": "0de4fcceb9372b5974f7bacc315d90f82f456d67"
+        },
+        {
+          "kind": "Improved",
+          "text": "V8 is seeded from the OS random number generator instead of the OpenSSL DRBG.",
+          "topic": "Crypto",
+          "sha": "43d3fe95581cb599611dc8e1aae9a79a900998b8"
+        },
+        {
+          "kind": "Improved",
+          "text": "EC crypto skips extra key reconstruction when sizing signatures and exporting keys.",
+          "topic": "Crypto",
+          "sha": "45b4ef2221537ac218155d0448fb9ac30242d79d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Buffer decoding of UTF-16LE now works for unaligned input.",
+          "topic": "Other updates",
+          "sha": "b805fb5158a33f6dc0c213165edddc35045f4eb3"
+        }
+      ]
     }
   ]
 }

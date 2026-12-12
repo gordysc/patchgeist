@@ -550,6 +550,60 @@
       "releases": [
         "v2026.12.8"
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 36,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The test runner has a new tree reporter for its test output.",
+          "topic": "Highlights",
+          "sha": "19ff3908ed4b9aa564c2f1e62df57dadfa1b475f"
+        },
+        {
+          "kind": "Improved",
+          "text": "module.stripTypeScriptTypes is now marked as stable.",
+          "topic": "Modules and TypeScript",
+          "sha": "153e1a41d7e8f1922efd370a6ff0c5d0139c2125"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Writable.toWeb() no longer drops chunks around writableNeedDrain.",
+          "topic": "Streams",
+          "sha": "da46d7e2743d33bcbe45ab977ca6fdf167188a5d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "zlib no longer crashes when async buffers are detached or resized.",
+          "topic": "Streams",
+          "sha": "74f3f778b49593e7a69c601608d897d0673de962"
+        },
+        {
+          "kind": "Fixed",
+          "text": "server.close() now also closes connections that are still busy.",
+          "topic": "Networking and HTTP",
+          "sha": "f33606c12393060c68f75916aab8792f6e0ec5b8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The child process module now rejects invalid environment variable names.",
+          "topic": "Other updates",
+          "sha": "bad5ce5e2609a6f607ea939d0b597a9ed1d567a0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "buffer.fill() honors an explicit end when offset is undefined.",
+          "topic": "Other updates",
+          "sha": "92d2e0da6d6b166969e1eba45e7efb96e4fb9c55"
+        },
+        {
+          "kind": "New",
+          "text": "The node:sqlite Database object gains a wal option.",
+          "topic": "Other updates",
+          "sha": "8af90d18693d2b9ba684b584ff0ccb34a915c1e5"
+        }
+      ]
     }
   ]
 }

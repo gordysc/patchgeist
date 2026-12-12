@@ -202,6 +202,42 @@
           "sha": "f7d31bdc56699f9faf056a2dc254b0fec6b9ce3e"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "QUIC no longer loops forever when a buffering stream receives a stop sending signal.",
+          "topic": "Highlights",
+          "sha": "a876a12a61eb471077d82660e647607846dc3fae"
+        },
+        {
+          "kind": "Improved",
+          "text": "WebCrypto dictionary members now enforce numeric ranges.",
+          "topic": "Crypto",
+          "sha": "52db8747c95025ca3b8c1bc7d5697857d40a52fd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The esm text format is registered only when it is enabled.",
+          "topic": "Modules and TypeScript",
+          "sha": "4df7d44a9881de75e7bb51a095443ee9feb273e1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "TLS 1.3 resumption without a client certificate now reports the correct authorized state.",
+          "topic": "Networking and HTTP",
+          "sha": "c59cd6b046e7834b231ef68cb1e3efc0d38e9c5e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Synchronous zstd in zlib validates pledgedSrcSize.",
+          "topic": "Other updates",
+          "sha": "c3de450f263ecb1d4ddb02bb67d781bf43b9fe2b"
+        }
+      ]
     }
   ]
 }

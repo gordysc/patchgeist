@@ -271,6 +271,48 @@
           "sha": "f244099124e1e70b78a3150d049618b3098343b5"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "node:sqlite passes errors from Database option getters through.",
+          "topic": "Highlights",
+          "sha": "1bffd1d0a3bf02201faa14551f5835cefe7f894c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "promises.watch() in vfs handles an already aborted signal.",
+          "topic": "File system",
+          "sha": "fcb1aa83f642290dd29f2876ceca0bc52bf90782"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Open memory handles in vfs stay in sync with their file.",
+          "topic": "File system",
+          "sha": "44d5d57ad261f63eae6c4b1bd9b0c23edc231c9d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Dropping env permissions now rejects wildcard references.",
+          "topic": "Other updates",
+          "sha": "a7e06d975d23573849daaf87438cb3ee5cf5f08c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Blob sizes are no longer truncated to 32 bits.",
+          "topic": "Other updates",
+          "sha": "1c12ff166756c8ddd830cb4742953314065fcacc"
+        },
+        {
+          "kind": "Fixed",
+          "text": "FFI no longer leaks handles in fast buffer arguments.",
+          "topic": "Other updates",
+          "sha": "e0619bb7e39092f191685f156449f8783fe712f7"
+        }
+      ]
     }
   ]
 }

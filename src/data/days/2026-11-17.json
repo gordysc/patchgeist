@@ -341,6 +341,48 @@
           "sha": "7338e1c1e4c1bd2a664e1964c3cb360d556083b8"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 35,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Crypto wires up SLH-DSA through the BoringSSL backend.",
+          "topic": "Highlights",
+          "sha": "3ea95474bef89fddc6d1980049935d6b96588052"
+        },
+        {
+          "kind": "New",
+          "text": "Crypto wires up SHAKE256 through the BoringSSL backend.",
+          "topic": "Crypto",
+          "sha": "65f22467359441135b0d3b295f400c3a863b5a9d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "HTTP/2 client requests now enforce maxSessionMemory.",
+          "topic": "Networking and HTTP",
+          "sha": "cdc1dacdd568d9f0a95631bc63f6364fc4c31b58"
+        },
+        {
+          "kind": "Fixed",
+          "text": "util.debounce and util.throttle no longer leak abort listeners.",
+          "topic": "Other updates",
+          "sha": "d2da05f14be593f3f1017617790e118a3bd825fd"
+        },
+        {
+          "kind": "New",
+          "text": "Inspector probe mode can attach to a running process.",
+          "topic": "Diagnostics",
+          "sha": "1c40cface6c9d5b1e093b52292e47e5249f5a780"
+        },
+        {
+          "kind": "New",
+          "text": "The diagnostics channel module adds a threadpool work event.",
+          "topic": "Diagnostics",
+          "sha": "6a536f95f706d222883e0134472449162e93c8e8"
+        }
+      ]
     }
   ]
 }

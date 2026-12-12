@@ -251,6 +251,81 @@
           "topic": "Microsoft Teams"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 7,
+      "releases": [
+        "v25.9.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Test runner module mocks take one exports option, where a default property sets the default export.",
+          "topic": "Highlights",
+          "tag": "v25.9.0"
+        },
+        {
+          "kind": "New",
+          "text": "The stream/iter module has a new implementation in this release.",
+          "topic": "Highlights",
+          "tag": "v25.9.0"
+        },
+        {
+          "kind": "New",
+          "text": "AsyncLocalStorage now supports using scopes.",
+          "topic": "Other updates",
+          "tag": "v25.9.0"
+        },
+        {
+          "kind": "New",
+          "text": "The command line adds a --max-heap-size option.",
+          "topic": "Other updates",
+          "tag": "v25.9.0"
+        },
+        {
+          "kind": "New",
+          "text": "The crypto module adds the TurboSHAKE and KangarooTwelve Web Cryptography algorithms.",
+          "topic": "Crypto",
+          "tag": "v25.9.0"
+        },
+        {
+          "kind": "New",
+          "text": "The REPL supports customizable error handling.",
+          "topic": "Other updates",
+          "tag": "v25.9.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The REPL no longer depends on the node:domain module.",
+          "topic": "Other updates",
+          "tag": "v25.9.0"
+        },
+        {
+          "kind": "New",
+          "text": "Single executable applications can include a code cache for an ESM entrypoint.",
+          "topic": "Other updates",
+          "tag": "v25.9.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "module.register() is now runtime-deprecated.",
+          "topic": "Modules and TypeScript",
+          "sha": "0dfdec9542c88582fbf005f0758a502fc87d64ff"
+        },
+        {
+          "kind": "New",
+          "text": "Test suite contexts expose passed, attempt, and diagnostic properties.",
+          "topic": "Test runner",
+          "sha": "cdc577484ba61f98b158880e2a3078628affa5e8"
+        },
+        {
+          "kind": "New",
+          "text": "The test runner adds a getTestContext() function.",
+          "topic": "Test runner",
+          "sha": "c5a83ab77c2e79d2e48070a6b20237079c3ff973"
+        }
+      ]
     }
   ]
 }

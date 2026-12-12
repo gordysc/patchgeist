@@ -206,6 +206,42 @@
           "sha": "cd0a1235a30c266cfaaf3211cd41e57bc5007845"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 20,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "WebCrypto disables non-FIPS paths when FIPS mode is on.",
+          "topic": "Crypto",
+          "sha": "ed9f464b31ec0d81399d70b2fad804608d191f68"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Test file wrappers are no longer filtered by tag.",
+          "topic": "Test runner",
+          "sha": "2749388e44ac789b68e027d434cf7d9a59d62c26"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bundled undici is updated to version 8.10.0.",
+          "topic": "Dependencies",
+          "sha": "a576f1cd497c0b0735a4444de0efb9fbe9988090"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bundled OpenSSL builds AVX-512 assembly when compiled with clang.",
+          "topic": "Performance",
+          "sha": "175cd52c3b78c18d8ce816ffd1b5b282dbdf3d0d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "sqlite prepare now rejects SQL that contains no statement.",
+          "topic": "Other updates",
+          "sha": "cb9bb66780936138b360e61d50133fdf080998e3"
+        }
+      ]
     }
   ]
 }

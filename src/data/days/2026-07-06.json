@@ -173,6 +173,42 @@
           "sha": "91d4e8ed8e668f155f59f24c21e11ef77532a703"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The inspector no longer crashes when it writes to a closed socket.",
+          "topic": "Highlights",
+          "sha": "8a84e6be900edfb5764e4ec9acff0c0b0c4d8f34"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Async iteration now preserves the state of half-open Duplex streams.",
+          "topic": "Streams",
+          "sha": "6adfff9d5f1730ad8d2b86ebba0bfaef4d516166"
+        },
+        {
+          "kind": "Improved",
+          "text": "zlib now validates the flush value for all stream types.",
+          "topic": "Other updates",
+          "sha": "3d09f011783d555e85acda60f1a8da8b82b6c948"
+        },
+        {
+          "kind": "Improved",
+          "text": "buffer.isUtf8 and buffer.isAscii get a faster call path.",
+          "topic": "Performance",
+          "sha": "c9f872154a85a3f731a4f98f33047f9ee34195b9"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled undici HTTP client is updated to 8.7.0.",
+          "topic": "Dependencies",
+          "sha": "0c138da549b88ad828200be8bc23973180bc82ec"
+        }
+      ]
     }
   ]
 }

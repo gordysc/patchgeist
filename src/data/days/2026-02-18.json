@@ -250,6 +250,24 @@
           "sha": "95aa5480a0ef4a6ad43266f93eceba745f15ced8"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Single executable applications can use an ES module as their entry point.",
+          "topic": "Highlights",
+          "sha": "af0d6d424810838a6ce44e154c25d676f74fea5b"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled llhttp HTTP parser is updated to version 9.3.1.",
+          "topic": "Dependencies",
+          "sha": "128d2a6f2bb0b61643bc7b047df7ae09d015fce8"
+        }
+      ]
     }
   ]
 }

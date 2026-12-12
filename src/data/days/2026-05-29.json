@@ -205,6 +205,36 @@
           "sha": "61031d1b1cec097806a078318e9bbbd86ea35069"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The default Buffer.poolSize is increased to 64 KiB.",
+          "topic": "Highlights",
+          "sha": "dbec31c54629e6a42daaa869e05d40e169a88f06"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hex color styling in util now uses a cache and a fast path.",
+          "topic": "Performance",
+          "sha": "6f29e1a292e4c8be770ab7583e107524aad8b3b9"
+        },
+        {
+          "kind": "Improved",
+          "text": "fs/promises calls are routed to mounted node:vfs instances.",
+          "topic": "File system",
+          "sha": "569369f92773911fa4e97d89869f0f996f448149"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled npm package is upgraded to version 11.16.0.",
+          "topic": "Other updates",
+          "sha": "30a7e289b607fd91cfbc6e7bef961a0f1f85f1cc"
+        }
+      ]
     }
   ]
 }

@@ -127,6 +127,18 @@
           "sha": "950f8a04ea550a51c98719a04fc8929217353dff"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "node:sqlite enables the SQLite Percentile extension.",
+          "topic": "Highlights",
+          "sha": "637bda02384ca846cc0eeba8d23917757511eb81"
+        }
+      ]
     }
   ]
 }

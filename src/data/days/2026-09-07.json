@@ -189,6 +189,42 @@
           "sha": "a81368f6b1c24f80111b8dd59b6f711e829660b3"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 22,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "util.markPromiseAsHandled tells Node.js a promise has a handler, so it is not reported as unhandled.",
+          "topic": "Highlights",
+          "sha": "8fb89abb8d80422e19eb778ec637c6ba66526efd"
+        },
+        {
+          "kind": "Improved",
+          "text": "fs.cp copies directory trees on the thread pool.",
+          "topic": "File system",
+          "sha": "29667e046b953029b5544a48884721b931602af0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "cpSync creates directories with the source directory’s mode.",
+          "topic": "File system",
+          "sha": "d25ef922d6bb994b3d656432790d6e5bb7a925c3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stream write request objects are created only when they are needed.",
+          "topic": "Streams",
+          "sha": "b113d09c7145d5727f8d9382723b4b842f069014"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stream read buffers are now allocated from a shared slab.",
+          "topic": "Performance",
+          "sha": "0f5cb92cf35297d40d9d13b1982f920c3ba31ac8"
+        }
+      ]
     }
   ]
 }

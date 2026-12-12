@@ -126,6 +126,36 @@
           "sha": "0134c781cd1f51c6acb68da643ecf4ab92632950"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Node.js adds support for Web Workers in the worker module.",
+          "topic": "Highlights",
+          "sha": "b9afdd0b87392420d7020b989ce710b42ec93a34"
+        },
+        {
+          "kind": "New",
+          "text": "The CLI accepts --experimental-repl-await as a no-op flag.",
+          "topic": "Other updates",
+          "sha": "86066045eabbb5d15734755df4f315a2c8ced243"
+        },
+        {
+          "kind": "New",
+          "text": "sqlite adds a diagnostics channel for its events.",
+          "topic": "Diagnostics",
+          "sha": "c7b962c222b0c567bfad8a6347aaea58eb071b9f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Web streams create fewer promises on hot paths.",
+          "topic": "Streams",
+          "sha": "ec1a8dff6b9bdff74dfeb9dc70f80e9fcc42130e"
+        }
+      ]
     }
   ]
 }

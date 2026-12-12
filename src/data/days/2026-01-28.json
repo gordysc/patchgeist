@@ -250,6 +250,36 @@
           "sha": "1c98b9dec8da59cb44c4c1c28269a9d6ec92f4b3"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The async hooks createHook() function accepts a new trackPromises option.",
+          "topic": "Highlights",
+          "sha": "8c380ded4606a0c719a7f8bb7914b7a8f5041d31"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pooled Buffers can no longer have their ArrayBuffer transferred.",
+          "topic": "Other updates",
+          "sha": "6cc2ed56dae896078eff38083d9bd2ba42ffac38"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled corepack is updated to version 0.34.6.",
+          "topic": "Dependencies",
+          "sha": "032e56d2b118e9dd4b0c9e34d74d7851b2cb5166"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled V8 engine includes one cherry-picked change.",
+          "topic": "Dependencies",
+          "sha": "859332bf76a0f56953105b0e3822663b39b41132"
+        }
+      ]
     }
   ]
 }

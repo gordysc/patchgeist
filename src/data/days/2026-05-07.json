@@ -264,6 +264,75 @@
           "sha": "3f217964d1f9063d7ad5ea8851eaac02b8c31b5c"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 3,
+      "releases": [
+        "v26.1.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The experimental node:ffi module loads dynamic libraries and calls native symbols, behind the --experimental-ffi flag.",
+          "topic": "Highlights",
+          "tag": "v26.1.0"
+        },
+        {
+          "kind": "New",
+          "text": "crypto.randomUUIDv7() is now available for generating version 7 UUIDs.",
+          "topic": "Crypto",
+          "tag": "v26.1.0"
+        },
+        {
+          "kind": "New",
+          "text": "The test runner can randomize the order in which tests run.",
+          "topic": "Test runner",
+          "tag": "v26.1.0"
+        },
+        {
+          "kind": "New",
+          "text": "fs.stat accepts a signal option for aborting the call.",
+          "topic": "File system",
+          "tag": "v26.1.0"
+        },
+        {
+          "kind": "New",
+          "text": "IncomingMessage objects gain a signal property.",
+          "topic": "Networking and HTTP",
+          "tag": "v26.1.0"
+        },
+        {
+          "kind": "New",
+          "text": "node inspect supports edit-free runtime expression probes.",
+          "topic": "Diagnostics",
+          "tag": "v26.1.0"
+        },
+        {
+          "kind": "New",
+          "text": "crypto.diffieHellman accepts key data directly.",
+          "topic": "Crypto",
+          "tag": "v26.1.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "stream duplexPair now propagates destruction between its two sides.",
+          "topic": "Streams",
+          "tag": "v26.1.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Crypto now rejects invalid raw key imports.",
+          "topic": "Crypto",
+          "sha": "1fd494962864ce545cb0a2fb961a3056210273ab"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Synchronous module hooks are no longer skipped by require() in CommonJS modules imported from ESM.",
+          "topic": "Modules and TypeScript",
+          "sha": "4f44c6f5fe03a174cbb4b5fbbbbe30ab9b29086f"
+        }
+      ]
     }
   ]
 }

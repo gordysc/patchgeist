@@ -189,6 +189,36 @@
           "sha": "5e8cb77e79178df3c7ed0df7a0628b79bb5092c3"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "RSA public exponents of four bytes now convert correctly.",
+          "topic": "Crypto",
+          "sha": "27c7f4deab92077f83d01d8c9be87e572edeb5ab"
+        },
+        {
+          "kind": "Improved",
+          "text": "Startup snapshot callbacks avoid quadratic shift operations.",
+          "topic": "Performance",
+          "sha": "b6b6e960cf36f91f19b0ba3fd4527020e57f858a"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled npm package is updated to version 11.13.0.",
+          "topic": "Dependencies",
+          "sha": "19f909896862b0eda8f16ff2af49db2998032268"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A failed execve call now throws instead of aborting the process.",
+          "topic": "Other updates",
+          "sha": "0a9b67e5292b36c5af15917fbff4bd19114ee44a"
+        }
+      ]
     }
   ]
 }

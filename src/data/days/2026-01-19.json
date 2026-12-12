@@ -152,6 +152,63 @@
           "sha": "e6a4cf01eee300417e5c42368de557fe2253bb63"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 14,
+      "releases": [
+        "v25.4.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The CLI adds --require-module and --no-require-module flags.",
+          "topic": "Highlights",
+          "tag": "v25.4.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Loading ES modules with require() is marked as stable.",
+          "topic": "Modules and TypeScript",
+          "tag": "v25.4.0"
+        },
+        {
+          "kind": "New",
+          "text": "events.listenerCount() accepts EventTarget objects.",
+          "topic": "Other updates",
+          "tag": "v25.4.0"
+        },
+        {
+          "kind": "New",
+          "text": "http.setGlobalProxyFromEnv() configures a global proxy from the environment.",
+          "topic": "Networking and HTTP",
+          "tag": "v25.4.0"
+        },
+        {
+          "kind": "New",
+          "text": "Package subpath imports can now start with #/.",
+          "topic": "Modules and TypeScript",
+          "tag": "v25.4.0"
+        },
+        {
+          "kind": "New",
+          "text": "node:sqlite prepare accepts an options argument.",
+          "topic": "Other updates",
+          "sha": "efa76211327fe1c3ac977ce7d4415ff871005e02"
+        },
+        {
+          "kind": "Fixed",
+          "text": "HTTP/2 validates the initialWindowSize setting as the HTTP/2 spec requires.",
+          "topic": "Networking and HTTP",
+          "sha": "57a71cd50dc78657367eb822ec2a3bfe1c0ef54a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Child process IPC reads the length header as an unsigned 32-bit number.",
+          "topic": "Other updates",
+          "sha": "5f982e28793ed001f5adb8fabea1d2a1f3247c71"
+        }
+      ]
     }
   ]
 }

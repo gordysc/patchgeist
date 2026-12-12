@@ -296,6 +296,112 @@
           "sha": "905a74d1bad2b82198f2fb3161b807a71a008f19"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 47,
+      "releases": [
+        "v26.11.1",
+        "v26.11.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The buffer module gains an isLatin1 function.",
+          "topic": "Highlights",
+          "tag": "v26.11.0"
+        },
+        {
+          "kind": "New",
+          "text": "The buffer module adds Buffer.stringLength().",
+          "topic": "Other updates",
+          "tag": "v26.11.0"
+        },
+        {
+          "kind": "New",
+          "text": "The http module adds isValidHeaderName() and isValidHeaderValue().",
+          "topic": "Networking and HTTP",
+          "tag": "v26.11.0"
+        },
+        {
+          "kind": "New",
+          "text": "The http2 module gains a connectionWindowSize option.",
+          "topic": "Networking and HTTP",
+          "tag": "v26.11.0"
+        },
+        {
+          "kind": "New",
+          "text": "The perf hooks histogram gains diff() and snapshot() methods.",
+          "topic": "Performance",
+          "tag": "v26.11.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "process.ref and process.unref are now stable.",
+          "topic": "Other updates",
+          "tag": "v26.11.0"
+        },
+        {
+          "kind": "New",
+          "text": "A new --process-timeout flag is available for process exit.",
+          "topic": "Other updates",
+          "tag": "v26.11.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Alpine Linux is promoted to tier 2 support.",
+          "topic": "Platforms",
+          "tag": "v26.11.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Node.js 26.11.1 reverts recent documentation build changes. See the full change list on GitHub.",
+          "topic": "Other updates",
+          "tag": "v26.11.1"
+        },
+        {
+          "kind": "New",
+          "text": "stream/iter gains dump() and dumpSync() methods.",
+          "topic": "Streams",
+          "sha": "9e6dd49a1272bde85ba1156b4639a0a762e6836a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "node:bench now sets the exit code when a run() call fails.",
+          "topic": "Performance",
+          "sha": "cd18965041118eeac069a4f886385ad6c4956c5f"
+        },
+        {
+          "kind": "Improved",
+          "text": "node:bench now defaults to 10 warmup invocations.",
+          "topic": "Performance",
+          "sha": "299f76cb734281cfd12da71ae745875e45e83e33"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled V8 JavaScript engine is updated to 15.5.35.20.",
+          "topic": "Dependencies",
+          "sha": "6b28cb0909afbeb8d95dc5956673633fc22a273b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "node:sqlite throws on oversized strings instead of aborting.",
+          "topic": "Other updates",
+          "sha": "aa1bf2cc37539bfeeef8faf80c9d31a64cb78026"
+        },
+        {
+          "kind": "Fixed",
+          "text": "enableDefensive() now persists across a node:sqlite database reopen.",
+          "topic": "Other updates",
+          "sha": "4dfcf1d2e9f0afcb9e24b0bb960cc750a18cb077"
+        },
+        {
+          "kind": "Improved",
+          "text": "Web stream buffer copies use a native routine.",
+          "topic": "Streams",
+          "sha": "a7e9f3b3aeb1331774c3595369e7eda201135932"
+        }
+      ]
     }
   ]
 }

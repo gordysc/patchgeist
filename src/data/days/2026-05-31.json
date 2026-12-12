@@ -94,6 +94,42 @@
           "sha": "40f99e474a357ab376c40966b4a8bceb0ef60110"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "QUIC gains a listEndpoints API for listing its endpoints.",
+          "topic": "Highlights",
+          "sha": "0fe48b693d78877fc85686f7f76ba99d39c3137f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "crypto converts a negative zero argument to zero before native calls.",
+          "topic": "Crypto",
+          "sha": "9b7e761ddf785267e134b5fca037cad871ab2e34"
+        },
+        {
+          "kind": "Fixed",
+          "text": "net BlockList converts negative zero prefixes to zero.",
+          "topic": "Networking and HTTP",
+          "sha": "8bab410245a3a170412a4b23a9eb7607c857a27c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "zlib.crc32 converts a negative zero seed to zero.",
+          "topic": "Other updates",
+          "sha": "9e58d9d244126ebd6f086e0dc2dab63719ff1bc6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pending broadcast reads are settled when their iterator returns.",
+          "topic": "Streams",
+          "sha": "040c51c98f4f3a65e36db64e2eb431294201fdf5"
+        }
+      ]
     }
   ]
 }

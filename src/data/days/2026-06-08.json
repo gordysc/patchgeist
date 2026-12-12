@@ -205,6 +205,36 @@
           "sha": "81234fbf127ef21e077829a6afa1a11f192404d6"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The pipeToSync stream method now counts bytes correctly.",
+          "topic": "Highlights",
+          "sha": "696030d7a1e915dff2b71db2342159e2852f1631"
+        },
+        {
+          "kind": "Improved",
+          "text": "events.addAbortListener is faster because it caches its options object.",
+          "topic": "Performance",
+          "sha": "3449b86708b57c480a37893484c54f680e6007f0"
+        },
+        {
+          "kind": "Improved",
+          "text": "HTTP/2 session memory accounting now includes header memory.",
+          "topic": "Networking and HTTP",
+          "sha": "ba82a4124a597908c1dbbf1819628c04bad4ca06"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Test runner watch mode uses the correct working directory when isolation is none.",
+          "topic": "Test runner",
+          "sha": "45c7071b4a0db38903f46b2ea0ce2122e5e3a577"
+        }
+      ]
     }
   ]
 }

@@ -148,6 +148,24 @@
           "sha": "26f633b604fd59b8a76a15808c68cec2d58f849a"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Buffer methods now accept an end parameter.",
+          "topic": "Other updates",
+          "sha": "f2fda6013ae35af449c24b6568a98b4ce1a2771e"
+        },
+        {
+          "kind": "Improved",
+          "text": "The sqlite module uses one-byte strings for ASCII text and internalizes column names.",
+          "topic": "Performance",
+          "sha": "ef8f8f886c880c26baddd17d917f69b09f024b0a"
+        }
+      ]
     }
   ]
 }

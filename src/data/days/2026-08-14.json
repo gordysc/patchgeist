@@ -211,6 +211,60 @@
           "sha": "f0076b0ca63bbc543d151f6f362f7f9783d637d2"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 20,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Async iteration of Readable streams is faster.",
+          "topic": "Performance",
+          "sha": "4551732bf1137bdc1e49d26ab6e26bec9c065e8d"
+        },
+        {
+          "kind": "New",
+          "text": "sqlite adds a persistent flag for prepared statements.",
+          "topic": "Other updates",
+          "sha": "c8996eaec9d8c1cc1c10c820a5b2ca4f32cb3542"
+        },
+        {
+          "kind": "Fixed",
+          "text": "sqlite rejects connection access from authorizer callbacks.",
+          "topic": "Other updates",
+          "sha": "c4b755ee002319928fa0cd60bc5ef7a69f3296a8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stream cancellation now keeps falsy cancellation reasons.",
+          "topic": "Streams",
+          "sha": "bc813a7a6dcf9d8c7320f5dffa6e8089fb9ccf68"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The zlib deprecation DEP0184 has reached end of life.",
+          "topic": "Other updates",
+          "sha": "967d4af5658dcbbc1e864f824854c405a7a53777"
+        },
+        {
+          "kind": "Fixed",
+          "text": "zlib archiving no longer hangs on a FIFO or device.",
+          "topic": "Other updates",
+          "sha": "13ea0579da96594bd90b775a72c95b3606b00b80"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Inspector no longer calls into JavaScript from V8 interrupts.",
+          "topic": "Diagnostics",
+          "sha": "3a35e48ea75ad93b79bb42f10ab1599628d0461b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "FFI refreshes cached string buffers on every call.",
+          "topic": "Other updates",
+          "sha": "54ac460a6bd7d901a11b61338c654f63a3433868"
+        }
+      ]
     }
   ]
 }

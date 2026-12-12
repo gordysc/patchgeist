@@ -242,6 +242,48 @@
           "sha": "0aa27dda06d9f0b5f04ca2433d6697522a6c718a"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 26,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pipe connections now expose the peer name.",
+          "topic": "Highlights",
+          "sha": "d2c9ac02cb1a3a59508dcf50cb8764e58d569832"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Recursive mkdir() reports EROFS when the file system is read only.",
+          "topic": "File system",
+          "sha": "a055d9f2ccdabc4652b9d8b5720fbab7280928e5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "cpSync() stats the source through symlinks when dereference is set.",
+          "topic": "File system",
+          "sha": "85eb0c704b69a0e2a85c29bedde718a2c00e80bf"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled undici HTTP client is updated to 8.13.1.",
+          "topic": "Networking and HTTP",
+          "sha": "31761388e94d289f87c60ece599451c51c6afd37"
+        },
+        {
+          "kind": "Improved",
+          "text": "The native heap profile serializer now runs faster.",
+          "topic": "Diagnostics",
+          "sha": "e7db48902e56568e5d61767d746a655e72861c8f"
+        },
+        {
+          "kind": "Improved",
+          "text": "stream/consumers arrayBuffer() no longer builds an intermediate Blob.",
+          "topic": "Streams",
+          "sha": "506a5656958935ef1f88d1d83cadfc88d6a2c476"
+        }
+      ]
     }
   ]
 }

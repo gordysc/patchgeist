@@ -269,6 +269,75 @@
           "sha": "dca9cecaeed9577375988e4ccb3d94023d1c7e57"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 41,
+      "releases": [
+        "v24.16.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "crypto.randomUUIDv7() is now available for generating version 7 UUIDs.",
+          "topic": "Highlights",
+          "tag": "v24.16.0"
+        },
+        {
+          "kind": "New",
+          "text": "node inspect gains edit-free runtime expression probes.",
+          "topic": "Diagnostics",
+          "tag": "v24.16.0"
+        },
+        {
+          "kind": "New",
+          "text": "fs.stat accepts a signal option for aborting the call.",
+          "topic": "File system",
+          "tag": "v24.16.0"
+        },
+        {
+          "kind": "New",
+          "text": "fs.statfs results now include an frsize field.",
+          "topic": "File system",
+          "tag": "v24.16.0"
+        },
+        {
+          "kind": "New",
+          "text": "IncomingMessage objects gain a signal property.",
+          "topic": "Networking and HTTP",
+          "tag": "v24.16.0"
+        },
+        {
+          "kind": "New",
+          "text": "The test runner supports randomizing the order in which tests run.",
+          "topic": "Test runner",
+          "tag": "v24.16.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "stream duplexPair propagates destruction between its two sides.",
+          "topic": "Streams",
+          "tag": "v24.16.0"
+        },
+        {
+          "kind": "New",
+          "text": "An experimental DTLS API is now implemented for datagram TLS connections.",
+          "topic": "Highlights",
+          "sha": "436748fc28cc177596a0384b8894152a920e5d5a"
+        },
+        {
+          "kind": "New",
+          "text": "QuicEndpoint accepts a reusePort option.",
+          "topic": "Networking and HTTP",
+          "sha": "add5210c7393f8080eef7b5532ab4067a0951741"
+        },
+        {
+          "kind": "New",
+          "text": "QUIC gains a handshake timeout and default connection limits.",
+          "topic": "Networking and HTTP",
+          "sha": "4eae6f10af51d824160542d7574eb72367ac2c33"
+        }
+      ]
     }
   ]
 }

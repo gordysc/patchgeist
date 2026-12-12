@@ -106,6 +106,30 @@
           "sha": "9a94194329de9b880c1698acf06224e4e5e83fae"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new race condition error code is added for ES module loading.",
+          "topic": "Modules and TypeScript",
+          "sha": "adeb14a3fdcf19647bff5cf6c964f7c80f3257f9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The Blob constructor now handles sequence arguments correctly.",
+          "topic": "Other updates",
+          "sha": "df5a92517bbd8a3e903be736946b864dfe24f797"
+        },
+        {
+          "kind": "New",
+          "text": "Test runner events now include a testId property.",
+          "topic": "Test runner",
+          "sha": "31b9e609797e6a5ddce1b0eefe40a5fef2d168a8"
+        }
+      ]
     }
   ]
 }

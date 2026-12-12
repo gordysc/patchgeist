@@ -437,6 +437,48 @@
           "sha": "ed4583908a358183c5d027000f7a4fb89ecac9ce"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 25,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "node:sqlite enforces the permission model in Database.",
+          "topic": "Highlights",
+          "sha": "5440ac1f66a0986e08519ace929634cfff2a1e82"
+        },
+        {
+          "kind": "New",
+          "text": "node:sqlite statements gain a columnCount getter.",
+          "topic": "Other updates",
+          "sha": "36ca6a74f19204e710057645c9c28974fc459362"
+        },
+        {
+          "kind": "Improved",
+          "text": "Source maps in installed packages are skipped by default.",
+          "topic": "Diagnostics",
+          "sha": "1d069afb5385364a94a0874557dd040dfefdc75c"
+        },
+        {
+          "kind": "Improved",
+          "text": "ESM skips a percent-decoding copy for data URLs with no escapes.",
+          "topic": "Modules and TypeScript",
+          "sha": "da97d87f9ab4fe48518a7dac9db7efccd36e2e76"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Line separator and paragraph separator characters now count as line terminators.",
+          "topic": "Other updates",
+          "sha": "0623b0d4c72813e714ea5dccf805f98760ed0caa"
+        },
+        {
+          "kind": "Improved",
+          "text": "--process-timeout output now includes workers.",
+          "topic": "Diagnostics",
+          "sha": "b4e974cc3aafae2714dd94b3efce10f4a9a0d2cb"
+        }
+      ]
     }
   ]
 }

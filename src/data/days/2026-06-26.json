@@ -152,6 +152,24 @@
           "sha": "ff35f3bb2cd6c9cc0fd8e28676b0d812e8e92725"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Node.js adds an --experimental-import-text flag.",
+          "topic": "Highlights",
+          "sha": "54296cb6f08c4fa37eb75e4156d396280c85309d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The diagnostics channel module returns the original thenable.",
+          "topic": "Diagnostics",
+          "sha": "5551dfc299f6e5daeef6ea41e65a22b4560e3496"
+        }
+      ]
     }
   ]
 }

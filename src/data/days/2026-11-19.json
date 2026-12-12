@@ -342,6 +342,54 @@
           "sha": "f03cea11e22279aff7be580296b1fc025537614c"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 42,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The native module version is now 155, so existing native addons must be rebuilt.",
+          "topic": "Highlights",
+          "sha": "441a758ceddc0221ce2c6252d37b32f2adedf6c8"
+        },
+        {
+          "kind": "New",
+          "text": "QUIC stream creation accepts a waitUntilAvailable option.",
+          "topic": "Networking and HTTP",
+          "sha": "3521a6e3115174e84acd1f933d13dbf817c5ed05"
+        },
+        {
+          "kind": "New",
+          "text": "HTTP/2 informational header methods accept a callback.",
+          "topic": "Networking and HTTP",
+          "sha": "f442b5a2328ac02af3cdff4d0b53ba02d1fccf81"
+        },
+        {
+          "kind": "Improved",
+          "text": "Buffer 64-bit BigInt accessors now use typed arrays.",
+          "topic": "Performance",
+          "sha": "41918c1d44e7156fb0525daf12693ca959f6c111"
+        },
+        {
+          "kind": "Fixed",
+          "text": "TLS sockets are destroyed after fatal errors.",
+          "topic": "Networking and HTTP",
+          "sha": "371ac095ac2025a917651e4cdf2f5b69113cbc2b"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled V8 JavaScript engine is updated to 15.8.62.44.",
+          "topic": "Dependencies",
+          "sha": "ecb98ee45be233954903e9505ecf79424129a05e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "HTTP/2 response reads no longer fail after a clean stream reset.",
+          "topic": "Networking and HTTP",
+          "sha": "eda8de765bcc738142677553613ac908a41b69e0"
+        }
+      ]
     }
   ]
 }

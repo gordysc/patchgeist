@@ -284,6 +284,30 @@
           "sha": "bb9394e1239a948c31b571a62ed16f7b2ed1cd0a"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "DEP0203 and DEP0204 are now runtime deprecations in the crypto module.",
+          "topic": "Highlights",
+          "sha": "adac0774843839cce25d526942b448c28aa53777"
+        },
+        {
+          "kind": "Improved",
+          "text": "EC JWK key import has been optimized in the crypto module.",
+          "topic": "Crypto",
+          "sha": "f3633ef4c8e4e3fcc27b293993d238e9fd3cfc46"
+        },
+        {
+          "kind": "Improved",
+          "text": "EventEmitter no longer clones its listeners array on every emit.",
+          "topic": "Performance",
+          "sha": "7ffbb768fe4f0b90d61f3293a2ef09ba7337c578"
+        }
+      ]
     }
   ]
 }

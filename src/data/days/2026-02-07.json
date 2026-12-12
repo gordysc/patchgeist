@@ -151,6 +151,24 @@
           "sha": "82419eaad60d4618fa2e8d644a968a54468f9aa6"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Converting one-byte strings to UTF-8 bytes now uses the simdutf library.",
+          "topic": "Performance",
+          "sha": "28979fb5951ac0fb4a975e9ee7e0b2ed8db3fe4c"
+        },
+        {
+          "kind": "Improved",
+          "text": "node:sqlite no longer copies large text values when binding them as parameters.",
+          "topic": "Other updates",
+          "sha": "346ad95c3cdf32891727b9fd81fd7a2bf9a30a69"
+        }
+      ]
     }
   ]
 }

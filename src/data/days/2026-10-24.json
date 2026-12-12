@@ -218,6 +218,42 @@
           "sha": "f10a13ad985013ad0f4b8aeebefb529cec39c6b8"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "TLS 1.3 ciphers are configured through BoringSSL.",
+          "topic": "Highlights",
+          "sha": "a0b41707646f2a946175c3d697fa8ad7d21c46c3"
+        },
+        {
+          "kind": "Improved",
+          "text": "The crypto module wires up SHA-3 through BoringSSL.",
+          "topic": "Crypto",
+          "sha": "7e582954396511798bba959914ce3f64c046820a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "HTTP/2 detects streams that nghttp2 abandons.",
+          "topic": "Networking and HTTP",
+          "sha": "41b1e6845a40a2328d6fb208462aac97d89b3ccc"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Builds with older OpenSSL 3.0 releases are fixed.",
+          "topic": "Crypto",
+          "sha": "91c4436158c615b0e3bb1b6a02c2c85eea0d1adf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "FFI drains task queues after event loop callbacks run.",
+          "topic": "Other updates",
+          "sha": "1eb734d568c9db7278c37a37e89d44a3356cdb63"
+        }
+      ]
     }
   ]
 }

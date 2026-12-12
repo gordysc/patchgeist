@@ -148,6 +148,24 @@
           "sha": "85bf8cdf8f6660a9fb4e906bd5243088a2d8a2ad"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The test runner gains a tags option and can filter tests by tag name.",
+          "topic": "Highlights",
+          "sha": "b06aee06d3b89970ce825255ea599a7e468ca074"
+        },
+        {
+          "kind": "Improved",
+          "text": "Node.js improves how it enumerates system certificates on macOS.",
+          "topic": "Crypto",
+          "sha": "c363bec2f0df8b6654e6d14dae577d9aea2d98c0"
+        }
+      ]
     }
   ]
 }

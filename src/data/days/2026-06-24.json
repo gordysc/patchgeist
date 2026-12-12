@@ -284,6 +284,57 @@
           "sha": "605aede38c10787e74303aec1eef696af6c1927d"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 8,
+      "releases": [
+        "v26.4.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The module loader now implements package maps.",
+          "topic": "Highlights",
+          "tag": "v26.4.0"
+        },
+        {
+          "kind": "New",
+          "text": "node:vfs adds a minimal virtual file system subsystem.",
+          "topic": "Other updates",
+          "tag": "v26.4.0"
+        },
+        {
+          "kind": "New",
+          "text": "fs.readFile accepts caller-supplied buffers.",
+          "topic": "File system",
+          "tag": "v26.4.0"
+        },
+        {
+          "kind": "New",
+          "text": "setKeepAlive now accepts the keepalive probe interval and probe count.",
+          "topic": "Networking and HTTP",
+          "tag": "v26.4.0"
+        },
+        {
+          "kind": "New",
+          "text": "TLS adds a certificateCompression option.",
+          "topic": "Networking and HTTP",
+          "tag": "v26.4.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "closeIdleConnections now also closes sockets that have not sent a request.",
+          "topic": "Networking and HTTP",
+          "tag": "v26.4.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The perf hooks module samples event loop delay on each iteration.",
+          "topic": "Diagnostics",
+          "sha": "c5635b82c95bf9229017fe1cb2538d12949e6bcb"
+        }
+      ]
     }
   ]
 }

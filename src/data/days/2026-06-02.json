@@ -182,6 +182,30 @@
           "sha": "4115f0c82f63729fe51064af86c416778d201cea"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "zlib deflate setup now handles a version error edge case.",
+          "topic": "Highlights",
+          "sha": "458c37b019c8c9a88124b591ca398267e7d784b0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stream pipeTo handles its promises through an optimized path.",
+          "topic": "Streams",
+          "sha": "6af90267de37798713cd097836c1a89f3ec311bf"
+        },
+        {
+          "kind": "Improved",
+          "text": "The test runner no longer recompiles coverage globs for every file.",
+          "topic": "Test runner",
+          "sha": "75b16f1f4ed2984b304c015ca39f5533d8473336"
+        }
+      ]
     }
   ]
 }

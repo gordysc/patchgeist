@@ -188,6 +188,48 @@
           "sha": "ac077018331088b97c27f5924ff1f264053da8d8"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The bundled Undici HTTP client is updated to 8.3.0.",
+          "topic": "Highlights",
+          "sha": "21a92e8d862844db7b884fde2c2ed6f6e5a9fbf1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Writing a string chunk with the buffer encoding is no longer allowed.",
+          "topic": "Highlights",
+          "sha": "f352556da863c3ad8c32acbe853f3018946b623b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Readable.toWeb terminates streams consistently with stream finished handling.",
+          "topic": "Streams",
+          "sha": "783b3824831053fb020c17d456505ed76dfaef87"
+        },
+        {
+          "kind": "Improved",
+          "text": "verifyOneShot now accepts an aligned set of input types.",
+          "topic": "Crypto",
+          "sha": "7acaa0fc912d7545c2a94c35fa067070977d9951"
+        },
+        {
+          "kind": "Improved",
+          "text": "SourceMap skips defensive cloning by freezing its data.",
+          "topic": "Performance",
+          "sha": "b1387e6aedc5e05d11939efd3bb5b8c3caf5fc22"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled Corepack tool is updated to version 0.35.0.",
+          "topic": "Other updates",
+          "sha": "55920df97595db73664d3c50736fdb02c45e4feb"
+        }
+      ]
     }
   ]
 }

@@ -317,6 +317,42 @@
           "sha": "b1a2aa2c3f32088b1426a210167ce82b05c591c4"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "QUIC now classifies crypto errors correctly.",
+          "topic": "Highlights",
+          "sha": "cfea9922e7d656bfe29d697a6031f5d823377512"
+        },
+        {
+          "kind": "Fixed",
+          "text": "QUIC now converts internal error codes correctly.",
+          "topic": "Networking and HTTP",
+          "sha": "aadb9118eddacede53a954e6aa0055b2f4dc774f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "FFI registerCallback now rejects arguments that come after the callback.",
+          "topic": "Other updates",
+          "sha": "ddb055941b1901755ef33c208118815b3c586acb"
+        },
+        {
+          "kind": "Improved",
+          "text": "FFI int32 and uint32 arguments now accept -0.",
+          "topic": "Other updates",
+          "sha": "5c1dcf6b1e2fefb3c17cbcea6f9f8042ab8c312b"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Random fill functions in crypto now reject immutable buffers.",
+          "topic": "Crypto",
+          "sha": "250037174eebbd78461154858b3dd46494c491aa"
+        }
+      ]
     }
   ]
 }

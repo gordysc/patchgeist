@@ -267,6 +267,48 @@
           "sha": "7f9a46ea820550717b0436e57397b6e550de829c"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "fs mkdtemp no longer writes out of bounds for long prefixes.",
+          "topic": "Security",
+          "sha": "94724212bfb253850817b721b30ee4f9a0aac857"
+        },
+        {
+          "kind": "Fixed",
+          "text": "ASN.1 string to UTF-8 conversion now checks for errors.",
+          "topic": "Other updates",
+          "sha": "575abdf51c878a5144c663e22bc2122da8e744e0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js reports an unreadable package.json as an error.",
+          "topic": "Modules and TypeScript",
+          "sha": "c4cfa637d3a28cf00c01a478485dfd0f82ea6dd2"
+        },
+        {
+          "kind": "New",
+          "text": "The JUnit reporter adds a classname hierarchy.",
+          "topic": "Test runner",
+          "sha": "e2cb91d08ad8ef17b15e13e335925dae1aa17412"
+        },
+        {
+          "kind": "New",
+          "text": "Windows now defines the sync, dsync, and direct open flags.",
+          "topic": "Platforms",
+          "sha": "6d603523056fcd1b63c91684efeb7ecbe3dc30a5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "QUIC keeps incoming streams open when they have a consumer.",
+          "topic": "Networking and HTTP",
+          "sha": "fd5b13557f1f2b6f4be7dd6a954a65f9d68a5294"
+        }
+      ]
     }
   ]
 }

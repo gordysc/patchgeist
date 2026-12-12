@@ -251,6 +251,30 @@
           "topic": "iOS"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Child processes now receive the config file permission flags.",
+          "topic": "Highlights",
+          "sha": "882adc580cfee14536423bfffe67b23b860b3525"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The test runner reports load errors when test isolation is set to none.",
+          "topic": "Test runner",
+          "sha": "6d5e30987117e072bb4638c0535946464a314b7e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A race in node:bench record acknowledgement is fixed.",
+          "topic": "Performance",
+          "sha": "f9defa61fa95bcce4fa2e04b1204ca703d6604a2"
+        }
+      ]
     }
   ]
 }

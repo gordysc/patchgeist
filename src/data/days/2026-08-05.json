@@ -198,6 +198,63 @@
           "sha": "e17bc58877072f994297839a25890e316bbbd0ee"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 22,
+      "releases": [
+        "v26.7.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "This release adds Perfetto support to Node.js.",
+          "topic": "Highlights",
+          "tag": "v26.7.0"
+        },
+        {
+          "kind": "New",
+          "text": "ModuleHooks now implements Symbol.dispose.",
+          "topic": "Modules and TypeScript",
+          "tag": "v26.7.0"
+        },
+        {
+          "kind": "New",
+          "text": "The test runner adds the --test-coverage-include-all flag.",
+          "topic": "Test runner",
+          "tag": "v26.7.0"
+        },
+        {
+          "kind": "New",
+          "text": "sqlite can now bind ArrayBuffer values to statements.",
+          "topic": "Other updates",
+          "sha": "62acd4888c9bfd93898f044cbd76ebffefae7e72"
+        },
+        {
+          "kind": "New",
+          "text": "The util module adds a non-throwing MIMEType.parse method.",
+          "topic": "Other updates",
+          "sha": "9e59c1abd6a12bbf9e8de192b5846f2a1f0a42ad"
+        },
+        {
+          "kind": "Improved",
+          "text": "Node.js reports why --enable-fips failed.",
+          "topic": "Diagnostics",
+          "sha": "b79dcdf1dfc0238f3cc08b960990571824463658"
+        },
+        {
+          "kind": "Fixed",
+          "text": "dns resolveAny now handles large address replies.",
+          "topic": "Networking and HTTP",
+          "sha": "3e6cca0e6a6f6c8ca23cb02cdac9493936c71f4c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Detached ArrayBuffers are now treated as empty by buffer.",
+          "topic": "Other updates",
+          "sha": "6bab948d3425cec5aac793dbd953746f52be5bfa"
+        }
+      ]
     }
   ]
 }

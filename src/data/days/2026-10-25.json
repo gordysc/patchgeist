@@ -128,6 +128,48 @@
           "sha": "26fc0d78d64e0c4ee9ab3a0519702c12c34a95ca"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "OpenSSL engine support ends in crypto, https and tls.",
+          "topic": "Highlights",
+          "sha": "a2cd8aa883e374e463ab3f9d34856fc0a128890d"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The DEP0093 crypto deprecation reaches End-of-Life.",
+          "topic": "Crypto",
+          "sha": "fb8d52d75adac8b4f7af27e5b43a18d42533cfa6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "node:sqlite retries backup steps that report busy or locked.",
+          "topic": "Other updates",
+          "sha": "d630b5d88bc19c10443b3d83b723b7b052fa0c7f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "node:sqlite backup() checks that its source is a Database.",
+          "topic": "Other updates",
+          "sha": "e20da720c8e26f36e415dce22088888343d2cdfe"
+        },
+        {
+          "kind": "Fixed",
+          "text": "vfs readlink, realpath and mkdtemp now handle encoding correctly.",
+          "topic": "File system",
+          "sha": "c7ae7ab5b92090070aa61fde591fbce86f8af51b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Parked stream writes keep their async context.",
+          "topic": "Streams",
+          "sha": "60e6c84f4e353c8a1444c3982365af41e0d1e9ec"
+        }
+      ]
     }
   ]
 }

@@ -250,6 +250,69 @@
           "sha": "b3757443acae4bce4848edf0020b189bf2b5a639"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 24,
+      "releases": [
+        "v26.10.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "crypto.parsePKCS12 is added for parsing PKCS12 containers.",
+          "topic": "Highlights",
+          "tag": "v26.10.0"
+        },
+        {
+          "kind": "New",
+          "text": "fs gains openAsBlobSync to open a file as a Blob synchronously.",
+          "topic": "File system",
+          "tag": "v26.10.0"
+        },
+        {
+          "kind": "New",
+          "text": "net.BoundSocket can be sent to threads and child processes.",
+          "topic": "Networking and HTTP",
+          "tag": "v26.10.0"
+        },
+        {
+          "kind": "New",
+          "text": "util.markPromiseAsHandled tells Node.js a promise has a handler, so it is not reported as unhandled.",
+          "topic": "Other updates",
+          "tag": "v26.10.0"
+        },
+        {
+          "kind": "New",
+          "text": "The ffi module can load libraries from a mounted virtual file system.",
+          "topic": "File system",
+          "tag": "v26.10.0"
+        },
+        {
+          "kind": "New",
+          "text": "node:sqlite supports virtual tables through createModule.",
+          "topic": "Other updates",
+          "sha": "dd9f4dac3296640327d0151912dcc3de90ab385a"
+        },
+        {
+          "kind": "Improved",
+          "text": "util.inspect shows the error and suppressed properties of SuppressedError.",
+          "topic": "Diagnostics",
+          "sha": "ed9ad59672c447727725d97ed98f87e4d525f8c4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The test runner no longer reuses a worker ID that a running file holds.",
+          "topic": "Test runner",
+          "sha": "e898f5ce5953e3539b3e0f6765a5735e2ccfe409"
+        },
+        {
+          "kind": "Fixed",
+          "text": "watch mode strips its own flags from the options passed to the child process.",
+          "topic": "Other updates",
+          "sha": "1eacebb1430892ae0328b94bc1e025000986e1e9"
+        }
+      ]
     }
   ]
 }

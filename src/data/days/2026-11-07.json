@@ -178,6 +178,30 @@
           "sha": "7043600cc494c5dcbf2a5b952fbd190bd1e1d7a7"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "http emits “drain” after flushing coalesced chunks.",
+          "topic": "Highlights",
+          "sha": "66c5a027b638b33b73120b1238512236c02e10fb"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bundled undici, the HTTP client library, is updated to 8.12.4.",
+          "topic": "Dependencies",
+          "sha": "d1a16216fda39bf65931e65d0a04cf9f3bb23e7d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Node.js upgrades its bundled npm to version 12.2.2.",
+          "topic": "Dependencies",
+          "sha": "a43bfb5bb27fd0338258aef1adecc0fc355c6b85"
+        }
+      ]
     }
   ]
 }

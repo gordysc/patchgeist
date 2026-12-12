@@ -287,6 +287,81 @@
           "sha": "d7f489f85ed65c8af3c929bd1b6613a6e965f561"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 10,
+      "releases": [
+        "v24.15.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Loading ES modules with require(esm) is now marked as stable.",
+          "topic": "Highlights",
+          "tag": "v24.15.0"
+        },
+        {
+          "kind": "New",
+          "text": "The command line adds --require-module and --no-require-module options.",
+          "topic": "Modules and TypeScript",
+          "tag": "v24.15.0"
+        },
+        {
+          "kind": "New",
+          "text": "The test runner shows an interrupted test when it receives SIGINT.",
+          "topic": "Test runner",
+          "tag": "v24.15.0"
+        },
+        {
+          "kind": "New",
+          "text": "fs.stat and fs.promises.stat accept a throwIfNoEntry option.",
+          "topic": "File system",
+          "tag": "v24.15.0"
+        },
+        {
+          "kind": "New",
+          "text": "Socket gains setTOS and getTOS methods for setting and reading the type of service.",
+          "topic": "Networking and HTTP",
+          "tag": "v24.15.0"
+        },
+        {
+          "kind": "New",
+          "text": "http2 accepts http1Options to configure HTTP/1 fallback.",
+          "topic": "Networking and HTTP",
+          "tag": "v24.15.0"
+        },
+        {
+          "kind": "New",
+          "text": "KeyObject APIs now support raw key formats.",
+          "topic": "Crypto",
+          "tag": "v24.15.0"
+        },
+        {
+          "kind": "New",
+          "text": "The sqlite module adds a limits property to DatabaseSync.",
+          "topic": "Other updates",
+          "tag": "v24.15.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Web APIs now reject SharedArrayBuffer inputs, as the spec requires.",
+          "topic": "Other updates",
+          "sha": "bee10872588ae9e9bd700ca5822b72b74b3e4799"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled undici HTTP client is updated to 8.1.0.",
+          "topic": "Dependencies",
+          "sha": "d7ab0277d7458734301d3cb487b0c35c61c85e29"
+        },
+        {
+          "kind": "Fixed",
+          "text": "An empty --experimental-config-file value is now accepted.",
+          "topic": "Other updates",
+          "sha": "2071c446309ed28a1f1ad17eef155342b23b17fd"
+        }
+      ]
     }
   ]
 }

@@ -197,6 +197,48 @@
           "sha": "2a48569bfbb8177fd8ed232ab56fd3cb983d42a6"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 32,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Spawning a child process clears its timeout timer when spawning fails with an error.",
+          "topic": "Other updates",
+          "sha": "b69172459c4c4c817170b6794b228ae9cbddc042"
+        },
+        {
+          "kind": "Fixed",
+          "text": "FileHandle.read coerces its length argument the same way fs.read does.",
+          "topic": "File system",
+          "sha": "32597d3d9980064dcaaeac2839321da217e954ac"
+        },
+        {
+          "kind": "Fixed",
+          "text": "node:sqlite throws on an invalid URL path instead of aborting.",
+          "topic": "Other updates",
+          "sha": "25b205bd90eef0123b70588c8a388a9c24b4970b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Trace events no longer abort when Node.js does not own the V8 platform.",
+          "topic": "Diagnostics",
+          "sha": "c636b05c9e2106148e8e4e3c2f7e6784bcaa6d2b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Duplex.from destroys its async function when that function returns early.",
+          "topic": "Streams",
+          "sha": "0bf9e9f8331cc67cec92c8c9ad203e4d9736e03f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Half-open sockets are now destroyed after stream iteration.",
+          "topic": "Streams",
+          "sha": "795585e87e1ad20720ac2ccf610a1f4de73ac504"
+        }
+      ]
     }
   ]
 }

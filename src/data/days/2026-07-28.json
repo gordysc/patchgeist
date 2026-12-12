@@ -202,6 +202,36 @@
           "sha": "895bf61ea0d37fdf7d1caa6e8e0c2d8ddd393f50"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The net module adds an experimental net/promises API.",
+          "topic": "Highlights",
+          "sha": "6d8baeabb0d9b2a0e1e27174e65d0cde97698f46"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled SQLite library is updated to version 3.53.4.",
+          "topic": "Dependencies",
+          "sha": "ede6d6ad77e53b4b5c299bc5a893c9831b1fde76"
+        },
+        {
+          "kind": "Improved",
+          "text": "URLPattern results now list their properties in WebIDL order.",
+          "topic": "Other updates",
+          "sha": "b4bbb128facfb9048f7af57ae81b4588cc714d58"
+        },
+        {
+          "kind": "Fixed",
+          "text": "vfs lchown now updates symlink metadata.",
+          "topic": "File system",
+          "sha": "b2a024b1ad3373d405ca55af23f59dd4cd696c2f"
+        }
+      ]
     }
   ]
 }

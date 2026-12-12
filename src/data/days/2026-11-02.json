@@ -188,6 +188,42 @@
           "sha": "ccac42bac50d3cde4119f1a80b30d0e3a0b24db2"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Writes that arrive during WritableStream close are now rejected.",
+          "topic": "Highlights",
+          "sha": "70e1db3deb6ed16dad31ace0dbc61e0d8c6be0ff"
+        },
+        {
+          "kind": "Fixed",
+          "text": "watchFile listeners are now forwarded through the real file system provider of the virtual file system.",
+          "topic": "File system",
+          "sha": "76e8b64e5b5514bd58ee5de5efdd57f0c4d77b8a"
+        },
+        {
+          "kind": "Improved",
+          "text": "ESM format detection no longer reparses package.json files.",
+          "topic": "Modules and TypeScript",
+          "sha": "45df6b73d59e5133118df73e8d5537e30fa33440"
+        },
+        {
+          "kind": "Fixed",
+          "text": "QUIC now retains readers for readable streams.",
+          "topic": "Networking and HTTP",
+          "sha": "1389475f66a722eab83547797491c3e879de3f7f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Writes from fromWeb streams now keep their async context.",
+          "topic": "Streams",
+          "sha": "12065411c9a4b0c8a8674d749ed940e3203d3a77"
+        }
+      ]
     }
   ]
 }

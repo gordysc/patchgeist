@@ -200,6 +200,42 @@
           "sha": "b0e8a985ee11ac94aa76513f4da6b5693334c409"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The --run flag lists scripts when it has no command.",
+          "topic": "Highlights",
+          "sha": "5e48fb3a1e60b3df2b325c38d9bc8a3b390f2307"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The permission model guards UDP handle adoption.",
+          "topic": "Security",
+          "sha": "18eaa732c33a5537e6870b0af0881772e67280b0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The addon permission is enforced for linked bindings.",
+          "topic": "Security",
+          "sha": "46a7dbd2d016412b574f7b4a81aa5908048c48f8"
+        },
+        {
+          "kind": "Improved",
+          "text": "readFileUtf8 uses sized reads for large files.",
+          "topic": "File system",
+          "sha": "18fb35a8b5a306978c100fb150e5b36ba4050818"
+        },
+        {
+          "kind": "Fixed",
+          "text": "stripVTControlCharacters now strips OSC 8 hyperlinks.",
+          "topic": "Other updates",
+          "sha": "5b316e5402cd7c1bce0afc33cba66fda5f62157c"
+        }
+      ]
     }
   ]
 }

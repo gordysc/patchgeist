@@ -339,6 +339,42 @@
           "sha": "9b11465147cb3e6567940da1ea9f6ff0616d4d7c"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "node:bench adds options for garbage collection.",
+          "topic": "Highlights",
+          "sha": "e256fcb78be109bec04284105de2508087ba7599"
+        },
+        {
+          "kind": "New",
+          "text": "node:bench reporters include system information.",
+          "topic": "Performance",
+          "sha": "7a388150760c88b9d97a8b9e95860e86286980a3"
+        },
+        {
+          "kind": "Improved",
+          "text": "node:bench avoids dead code elimination in benchmarked code.",
+          "topic": "Performance",
+          "sha": "c905bedc9019166231dd371964ffb9ff0c78261a"
+        },
+        {
+          "kind": "Improved",
+          "text": "node:bench defaults the number of operations to 1.",
+          "topic": "Performance",
+          "sha": "e3499df9b4115f52d96cf510e3b4249825e00041"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The terminal state is restored on exit only when it changed.",
+          "topic": "Other updates",
+          "sha": "726d4d4b00edc261b75fcf25842c120f1dc09339"
+        }
+      ]
     }
   ]
 }

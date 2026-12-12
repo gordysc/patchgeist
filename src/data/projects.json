@@ -54,5 +54,11 @@
     "name": "OpenClaw",
     "repo": "openclaw/openclaw",
     "description": "A personal AI assistant that connects to the apps and messaging services you use."
+  },
+  {
+    "id": "nodejs",
+    "name": "Node.js",
+    "repo": "nodejs/node",
+    "description": "The JavaScript runtime for building servers, command-line tools and scripts."
   }
 ]

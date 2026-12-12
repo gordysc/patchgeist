@@ -334,6 +334,54 @@
           "sha": "c432db8665317d377d9e1763253dcbcacac62dd2"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The http module adds isValidHeaderName and isValidHeaderValue checks.",
+          "topic": "Highlights",
+          "sha": "44ba289f55f3dbfa932ab159f73ba29c2e645586"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Raw key export now reports a proper error for the wrong key type.",
+          "topic": "Crypto",
+          "sha": "d57738e5a5d013e38da6a0b8559e830f80facb32"
+        },
+        {
+          "kind": "Fixed",
+          "text": "zlib no longer aborts when decodeStrings is set to false.",
+          "topic": "Other updates",
+          "sha": "b42c0ccfa3bfd8800c432080a166b49c5c166206"
+        },
+        {
+          "kind": "Improved",
+          "text": "Async zstdCompress now declares its input size up front.",
+          "topic": "Other updates",
+          "sha": "fa4af164144545f15dbc46bc5fe72fef80da278a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Worker termination discards messages still waiting in the queue.",
+          "topic": "Other updates",
+          "sha": "e6b3f96cd071f10a47c70ba26b860aa0beb6eef2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "node:sqlite throws when a string value is too large.",
+          "topic": "Other updates",
+          "sha": "c5b7a06d9b7c6ddd4567ca4019be7dae3a48fada"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bundled Undici is updated to 8.11.2 on the development branch.",
+          "topic": "Networking and HTTP",
+          "sha": "914c1c8a6f0765eb0b0f030e52234d69a220bc2e"
+        }
+      ]
     }
   ]
 }

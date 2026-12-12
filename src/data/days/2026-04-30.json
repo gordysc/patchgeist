@@ -213,6 +213,24 @@
           "topic": "Feishu"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "pathToFileURL no longer crashes on a malformed UNC hostname.",
+          "topic": "File system",
+          "sha": "80e0f14f8eaf4909e330900c3caebd3ddd3d210b"
+        },
+        {
+          "kind": "New",
+          "text": "The http2 compatibility response exposes writable stream state.",
+          "topic": "Networking and HTTP",
+          "sha": "f625c4b9e3376b981f53b1394ddb8f58cf22b78d"
+        }
+      ]
     }
   ]
 }

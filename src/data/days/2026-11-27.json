@@ -222,6 +222,54 @@
           "sha": "e769c8ba051b21832d54ae7249c816f496a897d9"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Importing text files no longer needs the --experimental-import-text flag.",
+          "topic": "Highlights",
+          "sha": "949f252ce85386cbef8a4627358d23c8d8c8446a"
+        },
+        {
+          "kind": "New",
+          "text": "HTTP/2 compat requests now accept a signal option.",
+          "topic": "Networking and HTTP",
+          "sha": "d8333204b67dee34e1d97b2b2cfe123d2df2305d"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Generated certificate subjects no longer accept null, matching subject alternative names.",
+          "topic": "Crypto",
+          "sha": "f966e9f015622232fa27fb377f1df8a955206396"
+        },
+        {
+          "kind": "Fixed",
+          "text": "X509 AKI and SKI generation consistently rejects empty input.",
+          "topic": "Crypto",
+          "sha": "4afd7d61ef54ce9bf784ba2189ee8fae5d16e39a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "X509 generation with PSS uses the correct default salt length.",
+          "topic": "Crypto",
+          "sha": "6ce2fae7f0a5d38f86ffac01eb7e332077caa7dc"
+        },
+        {
+          "kind": "Fixed",
+          "text": "http keeps forwarding the socket drain event after a response completes.",
+          "topic": "Networking and HTTP",
+          "sha": "7ed1ca025672d9a7858deec1c09cc88f16808a97"
+        },
+        {
+          "kind": "Fixed",
+          "text": "node:sqlite no longer aborts on oversized SQL text.",
+          "topic": "Other updates",
+          "sha": "2fdac690b4707ba223e44829f5f9b5c5fd3e16f6"
+        }
+      ]
     }
   ]
 }

@@ -155,6 +155,76 @@
           "sha": "4c136a7dea45af362b4913e80d82996c4d2fd90d"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 27,
+      "releases": [
+        "v26.6.0",
+        "v24.19.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The test runner adds context.log() and a test:log event.",
+          "topic": "Highlights",
+          "tag": "v26.6.0"
+        },
+        {
+          "kind": "New",
+          "text": "The ffi module adds a getCurrentEventLoop function.",
+          "topic": "Other updates",
+          "tag": "v26.6.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The test runner reports entryFile in TestStream events.",
+          "topic": "Test runner",
+          "tag": "v26.6.0"
+        },
+        {
+          "kind": "New",
+          "text": "Node.js 24 also gets blob.textStream() for reading Blob text as a stream.",
+          "topic": "Streams",
+          "tag": "v24.19.0"
+        },
+        {
+          "kind": "New",
+          "text": "Node.js 24 also lets net setKeepAlive set the TCP keepalive interval and count.",
+          "topic": "Networking and HTTP",
+          "tag": "v24.19.0"
+        },
+        {
+          "kind": "New",
+          "text": "Node.js 24 also exposes ReadableStreamTee from the stream module.",
+          "topic": "Streams",
+          "tag": "v24.19.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Argon2 no longer bypasses FIPS mode in crypto.",
+          "topic": "Security",
+          "sha": "b6a9111efcaa04fb8224c89bba133f0aa17c0871"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Closing a sqlite database now invalidates its sessions.",
+          "topic": "Other updates",
+          "sha": "f00fb7505183973b926a703e71b6cd15883fc4f5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SNICallback certificate selection in TLS is fixed.",
+          "topic": "Networking and HTTP",
+          "sha": "745d8967460c40d890c85592a7310a46747d473f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "KDF failures now keep the original OpenSSL error.",
+          "topic": "Crypto",
+          "sha": "a9377589276f8bc4a927db7105cc87db8c1aa152"
+        }
+      ]
     }
   ]
 }

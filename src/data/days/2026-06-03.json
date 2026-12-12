@@ -214,6 +214,24 @@
           "sha": "c2d7b4a486b1fe179f3c0aaee1a78f79c550c9f7"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Cipher creation now handles cipher context allocation failures.",
+          "topic": "Highlights",
+          "sha": "f47f941e74f45148fc57f7660261ccec3225e7a4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "fs.watch recursive scans now skip directories that were deleted.",
+          "topic": "File system",
+          "sha": "4d7996fb5629e79d8183e4db015cc2b35d65cfdd"
+        }
+      ]
     }
   ]
 }

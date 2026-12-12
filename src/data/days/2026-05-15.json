@@ -247,6 +247,60 @@
           "sha": "472523360d88522006da27634ba3f85022bb7f29"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The writeInformation method sends arbitrary 1xx informational status codes.",
+          "topic": "Highlights",
+          "sha": "03f27fef16a526a4fc6df36ec284ed20db9e9fab"
+        },
+        {
+          "kind": "Fixed",
+          "text": "fromWritable() now uncorks pending writev writes when a chunk errors.",
+          "topic": "Highlights",
+          "sha": "c0327d3cbb982c75cb2233e9f4ed483e39c03c73"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled SQLite is updated to 3.53.1.",
+          "topic": "Other updates",
+          "sha": "a91d859506be3e84055457ff5c08eb12e5b44bd0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "QUIC sends the correct OpenSSL alert for ALPN mismatches.",
+          "topic": "Networking and HTTP",
+          "sha": "f190a048c34e89151ce5c6ccd9fa8a20d3a5da96"
+        },
+        {
+          "kind": "Fixed",
+          "text": "http2 writeEarlyHints now validates headers other than link headers.",
+          "topic": "Networking and HTTP",
+          "sha": "274d799ad1bc3c5abcb1f5c2f3bce51233c51e9c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The test runner tracks context correctly across diagnostics channel events.",
+          "topic": "Test runner",
+          "sha": "fa1e1f4fd43c086a18b18d522aea0645b9a643f2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "REPL history no longer deduplicates lines by comparing normalized input against raw history.",
+          "topic": "Other updates",
+          "sha": "676e9da784e6ab2b89c097b2ef1cde09cf44bf01"
+        },
+        {
+          "kind": "Fixed",
+          "text": "toReadableSync keeps its batch intact after backpressure.",
+          "topic": "Streams",
+          "sha": "64820738972c21354c6c6abd96144d449054ac7d"
+        }
+      ]
     }
   ]
 }

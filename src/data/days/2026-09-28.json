@@ -211,6 +211,36 @@
           "sha": "ed911c3e467792a94eb2167ecbaea0728ddff92a"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "require() no longer allocates a cache key string on every call.",
+          "topic": "Highlights",
+          "sha": "471fe813bb38c687a1bde205d98f7750c23a664e"
+        },
+        {
+          "kind": "New",
+          "text": "The buffer module adds isLatin1 to check Latin-1 content.",
+          "topic": "Other updates",
+          "sha": "b59840b593060534a9b508020d9ca01a7163e471"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Negative indexes on large buffers now work correctly.",
+          "topic": "Other updates",
+          "sha": "e6d47201e15fba0537ebf9f91840f7cabbb868e3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "http2 emits close for compatibility responses to aborted HEAD requests.",
+          "topic": "Networking and HTTP",
+          "sha": "191a3b2db41fe1fe39ee2f88dab0aabf0792a390"
+        }
+      ]
     }
   ]
 }

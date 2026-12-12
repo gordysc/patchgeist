@@ -296,6 +296,42 @@
           "sha": "3cb4f33d3c8d148676249f33e6502165f813fe08"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "QUIC failures now come with specific error codes and messages.",
+          "topic": "Highlights",
+          "sha": "e1ae3a56f9ca252df6e559cdee9e5d39bc61d536"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Concurrent reads from a share consumer are now serialized.",
+          "topic": "Streams",
+          "sha": "5174c66ca9d4c6f6b091f1cfdab6de83ca2b99d4"
+        },
+        {
+          "kind": "Improved",
+          "text": "ESM helpers are now loaded eagerly in the startup snapshot.",
+          "topic": "Performance",
+          "sha": "d85421229c53bd256dd46777a6a538c19e109c8f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Test coverage now ignores lines of TypeScript that are erased.",
+          "topic": "Test runner",
+          "sha": "8d0a3b84ff4b1e5bb1b0d54265ebd553bb29930e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "http2 emits the session close event before the stream close event.",
+          "topic": "Networking and HTTP",
+          "sha": "bac704d3d3af623999e0524da1e9667a86146f06"
+        }
+      ]
     }
   ]
 }

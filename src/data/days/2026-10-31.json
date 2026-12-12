@@ -208,6 +208,30 @@
           "sha": "61411ec0d309f2dd651165d845d395e6318b9fde"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Node-API fixes a crash during shutdown in thread-safe function finalization.",
+          "topic": "Highlights",
+          "sha": "e97c75e15482eba7a4208e68a763fc0a0fcc9ee9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "HTTP/2 releases queued data memory when a stream is cancelled.",
+          "topic": "Networking and HTTP",
+          "sha": "80a74e1813ddbb5b0bd507e1e09bc02790c452a2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "FFI keeps a DynamicLibrary alive while its callbacks are registered.",
+          "topic": "Other updates",
+          "sha": "d44625a4b80c672215b469906ce583ce7eeeebaf"
+        }
+      ]
     }
   ]
 }

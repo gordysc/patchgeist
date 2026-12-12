@@ -229,6 +229,36 @@
           "sha": "9166b233185cc69ab3b48cf23692dc5a5f5cdb65"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "EventEmitter once() and removeListener() have less overhead.",
+          "topic": "Highlights",
+          "sha": "384d7a40ce99c01823e72ea80934afdbc328be66"
+        },
+        {
+          "kind": "New",
+          "text": "node inspect probe mode now accepts the --cond flag.",
+          "topic": "Diagnostics",
+          "sha": "8c6cbb8e0a7d927e0cb8ce8ad040cbcac2a2b85a"
+        },
+        {
+          "kind": "Improved",
+          "text": "EventEmitter no longer keeps references to removed event names.",
+          "topic": "Other updates",
+          "sha": "35115c05adcf6ec81f4a69b8ac7e8d1b7420c206"
+        },
+        {
+          "kind": "Improved",
+          "text": "WHATWG stream request queues now use a ring buffer.",
+          "topic": "Streams",
+          "sha": "ace91de608624432632f3b052022aadf8bf8a35d"
+        }
+      ]
     }
   ]
 }

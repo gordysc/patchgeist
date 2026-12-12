@@ -160,6 +160,24 @@
           "sha": "3ed01adabc68665f74c0750340e7813f424876d1"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Node-API adds a call that sets an object’s prototype.",
+          "topic": "Highlights",
+          "sha": "ae5cbdae561cf8255df68ddf388bc2ff0b91b624"
+        },
+        {
+          "kind": "Improved",
+          "text": "The process.cwd() error message is clearer when it fails.",
+          "topic": "Other updates",
+          "sha": "3518af036c7446e91a34f89811a3f4b7199bb5ba"
+        }
+      ]
     }
   ]
 }

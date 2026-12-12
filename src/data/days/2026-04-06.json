@@ -206,6 +206,36 @@
           "sha": "ee04ba0386544249d10084aa1215c895e91041f6"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Inspector webstorage events now convert keys and values to strings.",
+          "topic": "Diagnostics",
+          "sha": "449a93adc18f3a794738b2653700299153d25370"
+        },
+        {
+          "kind": "New",
+          "text": "Classic stream adapters now support stream/iter.",
+          "topic": "Streams",
+          "sha": "500c3a53e3d56f843e907963d858e242c1aaa453"
+        },
+        {
+          "kind": "New",
+          "text": "Inspector collects webstorage data automatically.",
+          "topic": "Diagnostics",
+          "sha": "d93935bf72a18ead8f35dc32f31746b96c4b970e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Inspector now returns errors when emitting a CDP protocol event fails.",
+          "topic": "Diagnostics",
+          "sha": "4f08c6478d6ecd073c03536b8a6c473232e16c37"
+        }
+      ]
     }
   ]
 }

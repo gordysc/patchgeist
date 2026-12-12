@@ -76,6 +76,18 @@
           "sha": "bf156386aa5cb1bc4a840d7e0a1a7d2d67dd9af9"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The stream module now exposes ReadableStreamTee for splitting a readable stream in two.",
+          "topic": "Highlights",
+          "sha": "4d27d802e67c4a11e6fbdd3d020b1209daa0dc3f"
+        }
+      ]
     }
   ]
 }

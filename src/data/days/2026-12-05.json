@@ -428,6 +428,36 @@
       "releases": [
         "v2026.12.3"
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Node.js gains a --tls-groups command-line option.",
+          "topic": "Highlights",
+          "sha": "d5943f5ae9e21a08fb83a211115d2a5f414c6390"
+        },
+        {
+          "kind": "New",
+          "text": "The tls module adds a getGroups() function.",
+          "topic": "Crypto",
+          "sha": "b4e1e7ae8044cd08a2f162a7b5b4d685b532b956"
+        },
+        {
+          "kind": "Improved",
+          "text": "queueMicrotask skips AsyncResource creation when only AsyncLocalStorage is active.",
+          "topic": "Performance",
+          "sha": "f1dbb12a8d15379c27bed3448c811671f08f911b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Windows stack traces no longer print incorrect frame names.",
+          "topic": "Diagnostics",
+          "sha": "d01a5bc5df6ef67a89143ce91a406356abda5a05"
+        }
+      ]
     }
   ]
 }

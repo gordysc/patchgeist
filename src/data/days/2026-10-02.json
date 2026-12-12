@@ -333,6 +333,36 @@
           "topic": "macOS"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "fs.cpSync keeps the original timestamps of files it skips.",
+          "topic": "Highlights",
+          "sha": "7fab6566c09400f8141ebe2a2c8d077d8abc934f"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled timezone data is updated to version 2026e.",
+          "topic": "Dependencies",
+          "sha": "90d71c113abb366abe5bff7fc3bf497f51b05c3e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "FFI optimized calls now validate pointer ranges.",
+          "topic": "Other updates",
+          "sha": "463711aa555f8bdaf72547721a4f4bc27190b67b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "FFI toArrayBuffer() now throws when an allocation fails.",
+          "topic": "Other updates",
+          "sha": "de073c56faf955fc69dc2db60d1bf5e6d0af2e33"
+        }
+      ]
     }
   ]
 }

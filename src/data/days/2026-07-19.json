@@ -90,6 +90,30 @@
           "sha": "c69d6e148e2a09a9445a4cdee4f0c5355056bc89"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "node --help output is now styled using util.styleText.",
+          "topic": "Highlights",
+          "sha": "0bcc6ef01e2020f7253cd9bde1bd663cbb2d975a"
+        },
+        {
+          "kind": "Improved",
+          "text": "KangarooTwelve customization parameters are now limited to 512 bytes.",
+          "topic": "Crypto",
+          "sha": "d90d9d55ad30878afd88364628bb917ac1630fbe"
+        },
+        {
+          "kind": "Improved",
+          "text": "Timers no longer hold a reference to the async store after firing.",
+          "topic": "Other updates",
+          "sha": "d25cde436d82b9dcb3b7e6877bdf4f84f625afe9"
+        }
+      ]
     }
   ]
 }

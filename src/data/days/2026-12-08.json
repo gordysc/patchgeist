@@ -559,6 +559,48 @@
       "releases": [
         "v2026.12.5"
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "tlsSocket.getNegotiatedGroup() is a new method on TLS sockets.",
+          "topic": "Highlights",
+          "sha": "43924401997709a97b825031dd68eb37a48dbc04"
+        },
+        {
+          "kind": "New",
+          "text": "TLS handshakes and contexts now publish events to diagnostics channels.",
+          "topic": "Diagnostics",
+          "sha": "60a2553fa82fa56fbd03f74c9ea149da97d97a44"
+        },
+        {
+          "kind": "New",
+          "text": "Asymmetric crypto operations now publish events to a diagnostics channel.",
+          "topic": "Diagnostics",
+          "sha": "bace9e111c83980229da2746239d4ce0c0f37741"
+        },
+        {
+          "kind": "Improved",
+          "text": "The BlockList private ranges list now includes 0.0.0.0/8 and the IPv6 unspecified address.",
+          "topic": "Networking and HTTP",
+          "sha": "0509017616dbe252e18c560953ca7be3f1dd5171"
+        },
+        {
+          "kind": "Fixed",
+          "text": "HTTP connections still writing a response are no longer destroyed.",
+          "topic": "Networking and HTTP",
+          "sha": "c73ffce8b9a39993396fb59e7b4b66c840a78c1b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "getMaxListeners() now works for NodeEventTarget objects.",
+          "topic": "Other updates",
+          "sha": "234efd70702e889cf3ad30be34ad0417afca8bdd"
+        }
+      ]
     }
   ]
 }

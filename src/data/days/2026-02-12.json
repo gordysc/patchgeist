@@ -292,6 +292,18 @@
           "sha": "3b6bd202dac6755577509c12efd02689ed0fcdf5"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Certificate serial numbers are now always returned in uppercase.",
+          "topic": "Highlights",
+          "sha": "4a13a62cf4e9fe9d961c8fd3d2df4994e37471e7"
+        }
+      ]
     }
   ]
 }

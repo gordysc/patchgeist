@@ -227,6 +227,24 @@
           "sha": "03d23c56d14d450e6bc228c75db0c847aa44012b"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "TLS sockets now report the TLS groups that were negotiated with the peer.",
+          "topic": "Highlights",
+          "sha": "d3ed6c153c7561cb9eaf1593dfe41f33584a7a6a"
+        },
+        {
+          "kind": "Improved",
+          "text": "http now validates options.path when it is written in absolute form.",
+          "topic": "Networking and HTTP",
+          "sha": "fd3419178e40efbb38e934dcaf543486df79b14e"
+        }
+      ]
     }
   ]
 }

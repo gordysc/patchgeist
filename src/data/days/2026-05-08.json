@@ -201,6 +201,18 @@
           "sha": "8fb22fdfe24b66ca1df3218fee2a0ce77beb712a"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "TLS now raises an unsupported renegotiation error when renegotiation is attempted.",
+          "topic": "Highlights",
+          "sha": "34e62e967a31316faa5c2991f93162a79d7d978f"
+        }
+      ]
     }
   ]
 }

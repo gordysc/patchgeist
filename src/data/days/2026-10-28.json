@@ -255,6 +255,58 @@
           "sha": "67a7001050ff57c67f73123713670e3e0af234ad"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 21,
+      "releases": [
+        "v26.13.0",
+        "v24.22.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Node.js 26 enters Long Term Support under the codename Lithium.",
+          "topic": "Highlights",
+          "tag": "v26.13.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 24 streams keep the async context of parked writes, and the bundled V8 gets several backported fixes.",
+          "topic": "Streams",
+          "tag": "v24.22.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Session reuse is fixed for sockets provided to net and tls.",
+          "topic": "Networking and HTTP",
+          "sha": "1ef43aea1670900e01b64d901346ae0090cbe649"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Large async zlib one-shot calls grow their output buffer as needed.",
+          "topic": "Other updates",
+          "sha": "c7b1b6207b2ebb41300db3f5295735e3b5d9f18c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "HTTP/2 clears the session timeout before marking it destroyed.",
+          "topic": "Networking and HTTP",
+          "sha": "663f666fdaedb920d87371468324c909fee2cf2e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "X.509 issuer checks now keep the errors they raise.",
+          "topic": "Crypto",
+          "sha": "0fc31021c1e8f0005fec1451c90df7620a2f6f3a"
+        },
+        {
+          "kind": "Improved",
+          "text": "The module compile cache now stores compiled WebAssembly modules.",
+          "topic": "Modules and TypeScript",
+          "sha": "ec7a28f2e074f0ea16ecd4d2a3511b334fa4b0de"
+        }
+      ]
     }
   ]
 }

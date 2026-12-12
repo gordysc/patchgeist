@@ -425,6 +425,24 @@
       "releases": [
         "v2026.12.4"
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "test:diagnostic events now include a kind property.",
+          "topic": "Test runner",
+          "sha": "2bf883a673edca93d5d5a9eb32585b7d2e6d6069"
+        },
+        {
+          "kind": "Fixed",
+          "text": "DNS queries are no longer denied in permission audit mode.",
+          "topic": "Networking and HTTP",
+          "sha": "89c19a33129ad453408dca056f77e6f313038be0"
+        }
+      ]
     }
   ]
 }

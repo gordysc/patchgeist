@@ -105,6 +105,42 @@
           "sha": "397e09e1af63afb5adde507017a6a4c66c801b5e"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Private keys can now be loaded through STORE loaders in crypto.",
+          "topic": "Highlights",
+          "sha": "565c3daebf97fd35265cf7fad92065cc2f3a3ff6"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The net Server.prototype._listen2 method is now runtime deprecated.",
+          "topic": "Highlights",
+          "sha": "a6e7e6a95e47ac8fe23537583419dccd5c8ee163"
+        },
+        {
+          "kind": "Fixed",
+          "text": "FFI refCallback and unrefCallback no longer crash.",
+          "topic": "Other updates",
+          "sha": "f43086d1e4d67e0a19e08da146a889b7b11e105a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "FFI fast calls after a library is closed are now rejected.",
+          "topic": "Other updates",
+          "sha": "c55eb4acb18e2a3b7f996b2253723f0936bde263"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bundled root certificates are updated to NSS 3.125.",
+          "topic": "Crypto",
+          "sha": "93b1088401399ac4c975ccc93944674b388ba80d"
+        }
+      ]
     }
   ]
 }

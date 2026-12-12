@@ -205,6 +205,30 @@
           "sha": "9d77e5c3b75bf90f8a0e08a7495307d5491b7c65"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Stream destroy no longer fails intermittently during HTTP/2 teardown.",
+          "topic": "Highlights",
+          "sha": "64a762b7d3f076890a4bc7df219519dc54b5ab5c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "sqlite applyChangeset now isolates errors thrown by filters.",
+          "topic": "Other updates",
+          "sha": "ab95309457e04e2bfa09331972f390ee619420b1"
+        },
+        {
+          "kind": "Improved",
+          "text": "TracingChannel is now marked as stable in diagnostics channel.",
+          "topic": "Diagnostics",
+          "sha": "d512d2dec9862b32dcd780397127e44ac4b3860f"
+        }
+      ]
     }
   ]
 }

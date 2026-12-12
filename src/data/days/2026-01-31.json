@@ -195,6 +195,18 @@
           "sha": "582a4e261a6820a0b6373987f6769c77a564ba1b"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "A segfault in node:sqlite SQLTagStore is fixed.",
+          "topic": "Highlights",
+          "sha": "f6464c57f6d36894506ac92ef3e6951c999b5ed2"
+        }
+      ]
     }
   ]
 }

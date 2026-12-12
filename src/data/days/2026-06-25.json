@@ -216,6 +216,30 @@
           "sha": "66e2fcc6f83eb6aef394401a19342d7af19b1478"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "X.509 certificates with large RSA exponents are now handled.",
+          "topic": "Highlights",
+          "sha": "652d033fb76974ad7bdb721ac125d34e3896487f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Diffie-Hellman generator validation is fixed for large values.",
+          "topic": "Crypto",
+          "sha": "6bda0abf73b7d78e8615312c6a51c5ba8eb4b463"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled V8 engine gets several backported fixes.",
+          "topic": "Dependencies",
+          "sha": "74567b2115663d245ac3e202169cb1b3ea03d59a"
+        }
+      ]
     }
   ]
 }

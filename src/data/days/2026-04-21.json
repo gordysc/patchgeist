@@ -152,6 +152,36 @@
           "sha": "4fdd005b88967a2eca5e20b600b8ffae3ce57b39"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Crypto adds JWK support for ML-KEM and SLH-DSA key types.",
+          "topic": "Crypto",
+          "sha": "c29a34cd48cb30d656a21a904d4eb7c9746a21a1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "http now rejects addTrailers calls made after finish.",
+          "topic": "Networking and HTTP",
+          "sha": "b2248fd37020cbffc7415e01f89d44171e4963d9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Streams reject duplicate nested transferables.",
+          "topic": "Streams",
+          "sha": "a6e83689258efaef28ee4ff1a4a71d1c78a75f22"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stream duplexify destroys both sides together, which prevents leaks.",
+          "topic": "Streams",
+          "sha": "dd852934fcdb8084e916cdc6951e0607607e10a8"
+        }
+      ]
     }
   ]
 }

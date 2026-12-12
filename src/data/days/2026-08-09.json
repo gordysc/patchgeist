@@ -87,6 +87,48 @@
           "sha": "055a2dc6ced54dbf0669e3d88fbb53593dfc66d0"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 26,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "crypto adds an mgf1Hash option for RSA-OAEP.",
+          "topic": "Highlights",
+          "sha": "11423b10079e505be18ab4ef07226ce05bf413c9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "sqlite deserialize now rejects calls made inside a callback.",
+          "topic": "Other updates",
+          "sha": "b2b7405d2635b9bc7638fb5d378d72c2d5f33c82"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single executable applications now handle NUL bytes in asset keys.",
+          "topic": "Other updates",
+          "sha": "cf44862eb3db8d35074e6275fa3880e6f3ec9dd6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single executable config JSON rejects trailing content.",
+          "topic": "Other updates",
+          "sha": "bc6db3e879bbb949274689f02a4424aee6b6e9e5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "http now emits drain when a socket is taken over.",
+          "topic": "Networking and HTTP",
+          "sha": "0700e749eb991b0ca1857c3e5f3c57558c6b1ec1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The task runner matches cmd.exe case-insensitively on Windows.",
+          "topic": "Platforms",
+          "sha": "ab9afa9267ab90fd852031d12f10586d873c865e"
+        }
+      ]
     }
   ]
 }

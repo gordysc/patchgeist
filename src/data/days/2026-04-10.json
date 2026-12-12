@@ -249,6 +249,42 @@
           "topic": "Microsoft Teams"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Watch mode no longer crashes on Linux when an --env-file-if-exists file is missing.",
+          "topic": "Other updates",
+          "sha": "726b22048a0dba34fa1cf6282f7411ffb07befc1"
+        },
+        {
+          "kind": "New",
+          "text": "The sqlite module adds serialize() and deserialize() methods.",
+          "topic": "Other updates",
+          "sha": "4a41a002f6b357d8400d7679ed53bd78aa21bbfe"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Writable fromWeb no longer leaves an unhandled rejection in writev.",
+          "topic": "Streams",
+          "sha": "20cacec5c601918dcd5ead8ffb8665b2e70d40a0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled OpenSSL is updated to 3.5.6.",
+          "topic": "Dependencies",
+          "sha": "8a0bf4acb84d6f3b01086dacb8df79b446884199"
+        },
+        {
+          "kind": "Fixed",
+          "text": "pause and resume now do nothing on destroyed streams.",
+          "topic": "Streams",
+          "sha": "4dc18ef29d2a5670729e43206eae1dbc2975bdd8"
+        }
+      ]
     }
   ]
 }

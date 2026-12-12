@@ -74,6 +74,48 @@
           "sha": "fc2d2d595cccd6046d73f42f3d35800695f7eb85"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "QUIC gains hostname verification support.",
+          "topic": "Highlights",
+          "sha": "2e3daf6e4dd50e3f4f279f443acaf727fd817ca8"
+        },
+        {
+          "kind": "New",
+          "text": "QUIC streams now support an idle timeout setting.",
+          "topic": "Highlights",
+          "sha": "866caa61f3b8f3a6f4f3e0ebb28ced0953ef3431"
+        },
+        {
+          "kind": "New",
+          "text": "QUIC endpoints now support a block list option.",
+          "topic": "Networking and HTTP",
+          "sha": "59a4ec18923dae900262bdeb1fbf40716d862258"
+        },
+        {
+          "kind": "New",
+          "text": "QUIC adds rate limiting for session creation.",
+          "topic": "Networking and HTTP",
+          "sha": "15ad3a606b39ad261a48238b572b5dd23474bda4"
+        },
+        {
+          "kind": "Improved",
+          "text": "The QUIC preferred address policy now defaults to ignore.",
+          "topic": "Networking and HTTP",
+          "sha": "444ba160e3581b28762d1d456dd6d7fc86de5d18"
+        },
+        {
+          "kind": "Fixed",
+          "text": "node:sqlite passes xFilter only when a user callback is provided.",
+          "topic": "Other updates",
+          "sha": "b9203ee79fbf6d8800e968ce095c8431619779f4"
+        }
+      ]
     }
   ]
 }

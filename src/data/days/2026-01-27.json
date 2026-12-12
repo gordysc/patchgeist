@@ -158,6 +158,18 @@
           "sha": "d2b5037203ea260fe687316c7959b5d1538c9005"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "TextDecoder uses the same implementation in builds with and without ICU.",
+          "topic": "Highlights",
+          "sha": "e15541524280039c6f325093630d75baeb55e3d3"
+        }
+      ]
     }
   ]
 }

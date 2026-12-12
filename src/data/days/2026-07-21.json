@@ -248,6 +248,54 @@
           "sha": "b521a85d85f6290f49d747848f818c14e3230be5"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Zstd in zlib now accepts an ArrayBuffer dictionary.",
+          "topic": "Highlights",
+          "sha": "cecfdceed31b11e3d19ecd9c8a4bc8cdea06c5a4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "RSA-PSS legacy public keys keep their original DER encoding.",
+          "topic": "Crypto",
+          "sha": "09384895588b5de66d6dc6fdf2247ae0cbb7ed46"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Crypto now handles incomplete RSA private keys.",
+          "topic": "Crypto",
+          "sha": "3cfb063bd4b51632d2cf398ce4094bbf3eadba4a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "zlib now rejects truncated input in Zstd streams.",
+          "topic": "Other updates",
+          "sha": "8c1d1284cd87cca70a795744e15ed2f3823b109d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stream share() now handles the drop-newest behavior correctly.",
+          "topic": "Streams",
+          "sha": "4991131590829d9fbfa505ece12fa5b78fc7a569"
+        },
+        {
+          "kind": "Improved",
+          "text": "Permission audit mode no longer throws on denied access.",
+          "topic": "Other updates",
+          "sha": "51c09eae6c176f6a41efcf4f53be7d486f2cb4b8"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled timezone data is updated to 2026c.",
+          "topic": "Dependencies",
+          "sha": "607190701a29b84e1a9f093247068bce33becab8"
+        }
+      ]
     }
   ]
 }

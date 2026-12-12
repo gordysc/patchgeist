@@ -173,6 +173,18 @@
           "sha": "4fd7feb0fd4ec16c48ed983980dba79a09b3aaf5"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new GetSSLCtx C++ API lets native addons access OpenSSL contexts.",
+          "topic": "Highlights",
+          "sha": "2263b4d6f1dbb8c9355184899e4970359aa8ab13"
+        }
+      ]
     }
   ]
 }

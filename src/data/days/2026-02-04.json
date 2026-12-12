@@ -308,6 +308,24 @@
           "topic": "iMessage"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "DNS SRV lookups on Windows no longer fail with ECONNREFUSED.",
+          "topic": "Highlights",
+          "sha": "8c323899ffd289465d838138c41be3e5d8e572e4"
+        },
+        {
+          "kind": "Improved",
+          "text": "HTTP header parsing now uses slab allocation.",
+          "topic": "Performance",
+          "sha": "5e818c974b772df811ee24ec9a1a4d30696a46ba"
+        }
+      ]
     }
   ]
 }

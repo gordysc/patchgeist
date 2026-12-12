@@ -104,6 +104,18 @@
           "sha": "628fc2119257de7f8dd1b44e4a1be3970ab06eec"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The crypto module adds randomUUIDv7() for generating version 7 UUIDs.",
+          "topic": "Crypto",
+          "sha": "dec597354bd5e6cee40d71bd64e15bdb8de62cf6"
+        }
+      ]
     }
   ]
 }

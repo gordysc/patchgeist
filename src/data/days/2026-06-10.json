@@ -274,6 +274,18 @@
           "sha": "a4a4c766170a125adedf94f51453dc747685a4d2"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "FFI includes a semicolon fix for riscv64 and some other platforms.",
+          "topic": "Highlights",
+          "sha": "4241d0d9686c53a19e4abd7ebee701ecdbaf4f05"
+        }
+      ]
     }
   ]
 }

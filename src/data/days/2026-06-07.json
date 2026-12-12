@@ -66,6 +66,18 @@
           "sha": "3c73ff7689f046c07547c5d1f26975825ebc2dd0"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pending pull reads are rejected when the stream is aborted.",
+          "topic": "Highlights",
+          "sha": "822ef3afb64cf649ba8d263c61f14d6f06d62529"
+        }
+      ]
     }
   ]
 }

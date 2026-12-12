@@ -227,6 +227,48 @@
           "sha": "f6f8607be6640f8ee0cc5bb34545af9a1cb983a5"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 22,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The vfs module integrates with CommonJS and ESM module loaders.",
+          "topic": "Highlights",
+          "sha": "4d9cb71fa290f8f79fcd344bbb52930d547b4c1c"
+        },
+        {
+          "kind": "New",
+          "text": "permission.has and permission.drop accept URL or Uint8Array references.",
+          "topic": "Other updates",
+          "sha": "c4336d90c02e3ae820e2d921c64a7f9804fbe2ff"
+        },
+        {
+          "kind": "Fixed",
+          "text": "fs glob no longer descends into symlinks for ** unless symlinks are followed.",
+          "topic": "File system",
+          "sha": "9f1e44cfef3b583b4b46865b5ce151b42beca3e0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The recursive fs.watch fallback watches directories instead of files.",
+          "topic": "File system",
+          "sha": "2ec0f9ac60c58fd48fb7983cc9eb9069259289ac"
+        },
+        {
+          "kind": "Fixed",
+          "text": "fs cp now preserves directory timestamps.",
+          "topic": "File system",
+          "sha": "8fe4b642eaad00308a86e56360494d7d7decc9bf"
+        },
+        {
+          "kind": "Improved",
+          "text": "TLS reads the peer certificate chain without consuming it.",
+          "topic": "Networking and HTTP",
+          "sha": "705646f2f70fd8097d13d85de8347a74b6c443af"
+        }
+      ]
     }
   ]
 }

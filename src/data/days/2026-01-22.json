@@ -253,6 +253,42 @@
           "sha": "cadaf2c835f908b4227df98ddbf5e6775b0f99ba"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The --build-sea flag builds a single executable application directly with the Node.js binary.",
+          "topic": "Highlights",
+          "sha": "b935a3970bd141a272e829b54ecde0f990f07eb1"
+        },
+        {
+          "kind": "New",
+          "text": "fs.watch now accepts a new ignore option.",
+          "topic": "File system",
+          "sha": "f70020305c5416792e5517211b53e3d6d44fc282"
+        },
+        {
+          "kind": "Fixed",
+          "text": "rawHeaders no longer exceed the maxHeadersCount limit.",
+          "topic": "Networking and HTTP",
+          "sha": "34abee5b3bd3576fc8b01dd012a430e173adc08c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The inspector handles compressed responses correctly.",
+          "topic": "Diagnostics",
+          "sha": "186c7a9c74eaeb5742792d00fc098ecf2e971ed9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "localStorage returns undefined when no file is provided.",
+          "topic": "Other updates",
+          "sha": "fa703276104faa049acc4fa0944bcf8679dc34b6"
+        }
+      ]
     }
   ]
 }

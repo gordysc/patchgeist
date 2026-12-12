@@ -243,6 +243,27 @@
           "sha": "e11be576fbbbbdeae405de2890dee2e1572e5c55"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 7,
+      "releases": [
+        "v25.8.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Extensionless CommonJS files in type module packages now load correctly.",
+          "topic": "Highlights",
+          "tag": "v25.8.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled time zone data is updated to the 2026a release.",
+          "topic": "Dependencies",
+          "sha": "ce6e451c2a2c3f22fa37742aa309fe546aec4cbe"
+        }
+      ]
     }
   ]
 }

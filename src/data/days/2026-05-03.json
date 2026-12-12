@@ -91,6 +91,18 @@
           "sha": "975891153f9814d26625a275cc9e82e6f42c72d3"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Inspector network events for HTTP requests now report correct absolute URLs.",
+          "topic": "Highlights",
+          "sha": "b2f6aa30653b14f30dc7364b17ddd9a1b85e790e"
+        }
+      ]
     }
   ]
 }

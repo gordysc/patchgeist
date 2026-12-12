@@ -196,6 +196,30 @@
           "sha": "052dc59526a2dfdab64b3b16d8fe31650d902856"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "vm now copies property descriptors correctly.",
+          "topic": "Highlights",
+          "sha": "787912e426dd88a5ce54c06c56720261241c04a1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "path.win32.normalize no longer mishandles Windows reserved names.",
+          "topic": "File system",
+          "sha": "b0a4f162df5ebb4a41fb6c8e15e8bdbe0d695a3d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The test runner filters execArgv for child tests in its fallback path.",
+          "topic": "Test runner",
+          "sha": "242f2e7c5b350525b55a7b4c06c67e377f9cdd97"
+        }
+      ]
     }
   ]
 }

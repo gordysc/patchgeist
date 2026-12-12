@@ -195,6 +195,18 @@
           "sha": "a3747b1ee3ae3d1bcdb29a7306daf48c7236d0bf"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The bundled ICU library is updated to version 78.2.",
+          "topic": "Highlights",
+          "sha": "1bd7f62d139ceb5c60ba9b198c25434deb7106e7"
+        }
+      ]
     }
   ]
 }
