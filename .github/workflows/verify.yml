@@ -1,0 +1,43 @@
+name: Check contributions
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Verify site
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: npm ci
+      - run: npm test
+      - run: npm run check
+      - run: npm run build
+      - name: Preview tracked repositories
+        if: github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && !startsWith(github.ref, 'refs/heads/daily/'))
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo '## Tracked projects' >> "$GITHUB_STEP_SUMMARY"
+          jq -r '.[].repo' src/data/projects.json | while read -r repo; do
+            gh api "repos/$repo" --jq 'if .private or .archived or .disabled then error("Repository unavailable") else "- [\(.full_name)](\(.html_url)) on \(.default_branch)" end' >> "$GITHUB_STEP_SUMMARY"
+          done
+      - uses: actions/upload-artifact@v7
+        if: github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && !startsWith(github.ref, 'refs/heads/daily/'))
+        with:
+          name: site-preview
+          path: dist/
+          retention-days: 7

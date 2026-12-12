@@ -11,6 +11,18 @@
           "sha": "1470a79c2af47ecda8995cb11f9171d21a25c22e"
         },
         {
+          "kind": "New",
+          "text": "Windows screen readers can receive announcements when live content changes.",
+          "sha": "0976966785f98bf3dcb352f83228f0810b85211b",
+          "topic": "Accessibility"
+        },
+        {
+          "kind": "New",
+          "text": "Assistive tools on Windows can identify table headers.",
+          "sha": "9895b7a30f234fd264c2d1ee8fc2b34d6f350fbe",
+          "topic": "Accessibility"
+        },
+        {
           "kind": "Improved",
           "text": "Rune prepares custom visual effects in the background so the interface can stay responsive.",
           "sha": "d0dbbc296166c39b81b6438efa0fed3f52248e9e"
@@ -19,6 +31,54 @@
           "kind": "Fixed",
           "text": "Apps now detect changes in pen pressure even when the pen stays still during a long drag.",
           "sha": "feb07974d61a5fc1b815d1fd7bfb92b1c6128a1a"
+        },
+        {
+          "kind": "New",
+          "text": "Mac accessibility tools can read row and column headings.",
+          "sha": "b21805f2eb9b90823f1142de842e9389f78cb9b5",
+          "topic": "Accessibility"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can hide a component without losing its state.",
+          "sha": "e363055a3c7a15fbe30f45a102877151eaaeb41d",
+          "topic": "Layout and navigation"
+        },
+        {
+          "kind": "New",
+          "text": "Oversized sections can snap into place while still letting you scroll through their contents.",
+          "sha": "5e7d901de3001ea76c19135d4d46d12635c0e1dd",
+          "topic": "Layout and navigation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keyboard focus moves into and out of embedded native views.",
+          "sha": "f9e231b768c13f10e4918d80f824b1b6e62520ae",
+          "topic": "Layout and navigation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Very long lists keep more precise scroll positions.",
+          "sha": "6dd348962abba0c438756a1ae2c0805fdfe52892",
+          "topic": "Layout and navigation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rune can read two common Windows clipboard image formats directly.",
+          "sha": "1c58f0731f8875575e5eba9d8b818c277c4f4789",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Name sorting follows the local language on Linux and the web.",
+          "sha": "0b5f8c4d0aaeb75abd42df361c7941d06739b0d3",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Dismissing a pop-up menu on Mac no longer repeats the click on its trigger.",
+          "sha": "964c606ea1e358486aa0964426ec7a17c2be5310",
+          "topic": "Desktop"
         }
       ]
     },
@@ -32,6 +92,18 @@
           "sha": "db982ed7f4ddab607432382cd5b49574cdb6d28d"
         },
         {
+          "kind": "Fixed",
+          "text": "Mobile search finds project names without typing accents.",
+          "sha": "38ee3a8f4b39415c983c95c8b50a2e408783ade1",
+          "topic": "Projects and chats"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Thread groups keep their position in the sidebar while agents run.",
+          "sha": "fa678e8788e31ab11e201f37dabf935bebb0f728",
+          "topic": "Projects and chats"
+        },
+        {
           "kind": "Improved",
           "text": "The Projects page loads faster for people with hundreds of projects.",
           "sha": "247dbcafd1b69a92664cde3e21d249b687e0a8b8"
@@ -40,6 +112,54 @@
           "kind": "Fixed",
           "text": "Changing two project settings quickly no longer undoes the first change.",
           "sha": "5067180ad72702dea2983478ae00d5260e946c43"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Returning to a thread keeps the completed worktree setup card visible.",
+          "sha": "68e0c120fd9ab8792314e6f90a2e40b5f25575a9",
+          "topic": "Projects and chats"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The move menu disables unavailable destinations for threads outside Git.",
+          "sha": "8432bce00562e15321258cdffd0f6a63c6d95e04",
+          "topic": "Projects and chats"
+        },
+        {
+          "kind": "Improved",
+          "text": "Local dictation stays responsive when the computer is busy.",
+          "sha": "3a227f1ec9166ed3fcef86ae697642c9ac4c5f2d",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The Linux app skips copying unused East Asian fonts while idle.",
+          "sha": "723d7cfbb790e3e767cb5bfb2817697573dfd0e8",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "Office and ZIP previews stop reading an entry when it exceeds the size limit.",
+          "sha": "05a6de799bb6dbeb57186807aa11da0c3a1363be",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Command-line errors no longer corrupt JSON output.",
+          "sha": "4c4cf7e073b5077797446afb19f5f295d5d00b48",
+          "topic": "Terminal and files"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The terminal cursor stays inside its cell and preserves link underlines.",
+          "sha": "0864af3d4d05c66d95503e7a1391871699d60408",
+          "topic": "Terminal and files"
+        },
+        {
+          "kind": "Improved",
+          "text": "Opening a file location in a custom Windows file manager no longer starts PowerShell.",
+          "sha": "f121120812279d6b391b2f334ed3cde9d5e29959",
+          "topic": "Terminal and files"
         }
       ]
     }

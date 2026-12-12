@@ -7,8 +7,50 @@
       "highlights": [
         {
           "kind": "New",
-          "text": "Users can opt-in for larger source limits and scaled file loaders.",
+          "text": "Apps can opt into loading larger images and scale them as they load.",
           "sha": "f43095acd1bc6c95d45a967858644a6d75861a31"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can show a placeholder while content loads.",
+          "sha": "ba5908636fc9d4dae6a3fd40ba67d495bb36c260",
+          "topic": "Windows and controls"
+        },
+        {
+          "kind": "New",
+          "text": "Sliders can hide their handle and set a custom step size for keyboard input.",
+          "sha": "4ff9204352bfca438f2532f607caffc043eaa104",
+          "topic": "Windows and controls"
+        },
+        {
+          "kind": "New",
+          "text": "Tray icons can open their menu on a primary click and have an accessible label.",
+          "sha": "43184d69cc1aceae980bf9bd4221a08319e749d1",
+          "topic": "Windows and controls"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Middle-click scrolling now moves in the correct horizontal direction.",
+          "sha": "fe99973645f9445ba128718b2125190b2fb230c1",
+          "topic": "Windows and controls"
+        },
+        {
+          "kind": "New",
+          "text": "Wide-color windows preserve Display P3 images.",
+          "sha": "0a0f2e84e552bcddcf109933127e4b42a89933f9",
+          "topic": "Text and images"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Inline math works before non-English text and punctuation.",
+          "sha": "35feb144becdca494112387d6c34e7688cf0252e",
+          "topic": "Text and images"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can update a small part of an image instead of uploading the whole thing.",
+          "sha": "124eaa739131f36d46fb2739bed5281b28994ee0",
+          "topic": "Text and images"
         }
       ]
     },
@@ -25,6 +67,42 @@
           "kind": "Improved",
           "text": "The server no longer stalls when many agents read thread history at once.",
           "sha": "f3e5eaed8c8c7bee90bbb2bfc48721d0c050cda4"
+        },
+        {
+          "kind": "New",
+          "text": "You can manually unload the speech model.",
+          "sha": "c5ba8711d77e19397c2bf94d9e22789fba9e6319",
+          "topic": "Files and audio"
+        },
+        {
+          "kind": "New",
+          "text": "Preview Mac disk images in the files panel.",
+          "sha": "d5fe4380365093d70802eaaff5f2e07ad148a691",
+          "topic": "Files and audio"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A timed-out sheet switch preserves your scroll position in the original sheet.",
+          "sha": "dd458e8549a35ca72a0e27a22df4a72eb70552c8",
+          "topic": "Files and audio"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Quoted message searches find words containing combining accents.",
+          "sha": "74eaca7d5a77292d71b3e8ebc7ca1e58cb7962d0",
+          "topic": "Search and navigation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Settings search recognizes the Japanese title for Version Control.",
+          "sha": "a94df7ee9125c3e9335875af8591ffe4535a2553",
+          "topic": "Search and navigation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Automatic project initials no longer repeat a single Indic character group.",
+          "sha": "8bb108ae528e6b4da3265d47411bfe306e89edac",
+          "topic": "Search and navigation"
         }
       ]
     }

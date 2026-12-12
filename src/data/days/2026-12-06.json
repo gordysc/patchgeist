@@ -19,6 +19,42 @@
           "kind": "Fixed",
           "text": "Dragging an item no longer triggers hover effects on unrelated controls.",
           "sha": "5b14bde0248acf2951ce6eb97020a12f47d10b15"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A second video player on macOS no longer freezes on its first frame.",
+          "sha": "816b11f698caf4ad3b66b5f74b7206dd3c538839",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Holding a navigation shortcut no longer makes Mac menus flash.",
+          "sha": "bf09bd401c09284d5e847d14daa2b1e0ddf08900",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The diagnostic tool now checks for runtime libraries on Linux.",
+          "sha": "626f354f16b67e0b35c055cfe9024d1d8391f55f",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Developers can see why Rune skipped a frame.",
+          "sha": "e50348f786894b39de972d4ec764f1bd98213831",
+          "topic": "Development"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resizing a window during a scripted test also resizes its capture.",
+          "sha": "b33c26be5791fae3de2d89fd50feb55df7edb164",
+          "topic": "Development"
+        },
+        {
+          "kind": "New",
+          "text": "Automated app runs now perform cleanup when the app quits.",
+          "sha": "8b29a57bae81bde5ba4a7d8c041ae7a520e8ba02",
+          "topic": "Development"
         }
       ]
     },
@@ -32,6 +68,18 @@
           "sha": "66ff3db82ebf19d0d278935b043fb972953dc070"
         },
         {
+          "kind": "New",
+          "text": "Install and sign in to Claude Code, Codex and Antigravity from the welcome page.",
+          "sha": "b375db6849ac29e0cf159295cc918a902656fe22",
+          "topic": "Getting started"
+        },
+        {
+          "kind": "New",
+          "text": "Pin favorite environments to keep them at the top.",
+          "sha": "31eda1ce8a25b5457791472826125c329c15fc8d",
+          "topic": "Getting started"
+        },
+        {
           "kind": "Improved",
           "text": "Earlier messages start loading as you scroll back through a conversation.",
           "sha": "db11a56cfaaa56e7029443f0fc148aa5fca8f771"
@@ -40,6 +88,42 @@
           "kind": "Fixed",
           "text": "Claude threads can recover when an idle session loses its conversation.",
           "sha": "de0bc69004a98d8dfcfb06dfd80c8cda415dac0a"
+        },
+        {
+          "kind": "New",
+          "text": "Renaming an environment updates its name on every device.",
+          "sha": "8623a6c9c60fe6c6014081c29e14f27992c40fdc",
+          "topic": "Getting started"
+        },
+        {
+          "kind": "New",
+          "text": "Thread details show total storage and a breakdown by disk.",
+          "sha": "3e81f8a7ad1b00967bdedc7b49ae31b64034e0a4",
+          "topic": "Getting started"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The iPad app can reopen your last chat even when it’s outside the current thread list.",
+          "sha": "b52f7e10c3e74257d404afd3445a195c8b9bced8",
+          "topic": "Writing and navigation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Number shortcuts answer waiting questions instead of typing into the message box.",
+          "sha": "1009c3294c3c90d68da9552c77d05f052d855687",
+          "topic": "Writing and navigation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Alt+Enter no longer sends a guest message.",
+          "sha": "79af0414ba9667643d17d347be631ac5d591fa24",
+          "topic": "Writing and navigation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Typing skips a full search of available keyboard shortcuts.",
+          "sha": "02373d69578fe91eb024ba2db5825c95d36c0558",
+          "topic": "Writing and navigation"
         }
       ]
     }

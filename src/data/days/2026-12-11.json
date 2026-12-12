@@ -11,6 +11,18 @@
           "sha": "9370c30d3881308676793cd5ddfd90aba18a63eb"
         },
         {
+          "kind": "New",
+          "text": "iOS apps can use the system’s drag and drop gestures.",
+          "sha": "1f1ab65449f693186f82299c8ab3fe1630b71eb5",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "New",
+          "text": "Drag selected text to move it, copy it or send it to another app.",
+          "sha": "de435f5a2298e0b9cd2781a8a9e18bfc0050922d",
+          "topic": "Input and editing"
+        },
+        {
           "kind": "Improved",
           "text": "Idle windows use less GPU memory, even with the performance panel open.",
           "sha": "386995af3ec3495e8a0aacd69f60d6b0a72396cf"
@@ -19,6 +31,114 @@
           "kind": "Fixed",
           "text": "Dragging a table divider now resizes the two columns on either side of it.",
           "sha": "5cd8acdfc66e39a477d82848b50c2b7732e51698"
+        },
+        {
+          "kind": "New",
+          "text": "Android keyboards can insert images and GIFs directly into a text field.",
+          "sha": "95958759a61f73178597915ba92231deffe99da1",
+          "topic": "Input and editing"
+        },
+        {
+          "kind": "New",
+          "text": "Android apps can check spelling using the system spell checker.",
+          "sha": "037b02768f45a04c81775a2c343dbeda7373f67f",
+          "topic": "Input and editing"
+        },
+        {
+          "kind": "New",
+          "text": "Mac text fields can use Smart Quotes, Smart Dashes and system text replacements.",
+          "sha": "f09b9311d0f5fd16ffde8670c9340ddb7c112fa0",
+          "topic": "Input and editing"
+        },
+        {
+          "kind": "New",
+          "text": "Apps on iOS can read accessibility preferences like Bold Text and Smart Invert.",
+          "sha": "a964d7e556d8db483fac10303cfc53d151639a6b",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "New",
+          "text": "Each iOS screen can choose its orientation and whether to show the status bar.",
+          "sha": "e96b0bc6d50835276eb0370464ccffea7d7f8d3b",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "New",
+          "text": "Android apps can receive one or several items from the share menu.",
+          "sha": "724482337028935fbc8ddd66d1c43abba2e980cb",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "New",
+          "text": "Android apps can respond as you swipe back, before you finish the gesture.",
+          "sha": "a5f98057173ef96b8a6f72c8dd2563874832aa33",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "New",
+          "text": "A compact menu bar can fit behind a single button.",
+          "sha": "046d9fcaae7e7a0104f51fb2af18457108ff53f4",
+          "topic": "Menus and controls"
+        },
+        {
+          "kind": "New",
+          "text": "Dialogs can put an extra action next to the close button.",
+          "sha": "aba485db140b49fe67a239808e9ab82a74bc4589",
+          "topic": "Menus and controls"
+        },
+        {
+          "kind": "New",
+          "text": "Keyboard navigation can reach rows in a long list before they appear on screen.",
+          "sha": "8b117985dc50602de8340c7968febe51a2abf21a",
+          "topic": "Menus and controls"
+        },
+        {
+          "kind": "New",
+          "text": "Pop-up panels can stay inside a chosen area of the window.",
+          "sha": "6af9702348670ff5e578182e78239be1a69bd0f6",
+          "topic": "Menus and controls"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can opt into opening HEIF and HEIC photos.",
+          "sha": "33223c1e759d4acfc627227043e5279c6c913836",
+          "topic": "Images and media"
+        },
+        {
+          "kind": "New",
+          "text": "Recording now works on Windows, Linux and the web, with support for WebM and Opus.",
+          "sha": "db116cc8bae95f2de92f21b7f8bd8f69c2f73cef",
+          "topic": "Images and media"
+        },
+        {
+          "kind": "New",
+          "text": "Android apps can play video and audio through native Android media tools.",
+          "sha": "8aed060e62bcf8ba13ad86de58da9d9291763ecd",
+          "topic": "Images and media"
+        },
+        {
+          "kind": "New",
+          "text": "Web apps can download fonts as they need them.",
+          "sha": "406c9f07ae754aaa7a0b909ea550cb3bb2fe2f94",
+          "topic": "Web and system services"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can react when the system clock or time zone changes.",
+          "sha": "41616f372bd96817438c4105b6a18526c5449be7",
+          "topic": "Web and system services"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can check whether a network connection is available and detect changes.",
+          "sha": "7c9367e4745c1aecc485699cf55b25d03be70e53",
+          "topic": "Web and system services"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can group notifications, set their urgency and list delivered alerts.",
+          "sha": "d2c3ad145fbb72b23bed72d0b22a217807f63e8d",
+          "topic": "Web and system services"
         }
       ]
     },
@@ -32,6 +152,18 @@
           "sha": "945f7001efb8443c753346cd27c95cef9f04f546"
         },
         {
+          "kind": "New",
+          "text": "Set a keyboard shortcut to cite selected text.",
+          "sha": "cb2627f04788ec40b9fff94be1d592ae791700c7",
+          "topic": "Review and collaboration"
+        },
+        {
+          "kind": "New",
+          "text": "Approve a pull request from its header in two clicks.",
+          "sha": "11271e69232612c31385206847bafab014ca8294",
+          "topic": "Review and collaboration"
+        },
+        {
           "kind": "Improved",
           "text": "Voice notes sent from mobile now use half as much data.",
           "sha": "a3bd62a786f95d25901304039b3e935ee7fab92b"
@@ -40,6 +172,132 @@
           "kind": "Fixed",
           "text": "One-line setup scripts now finish correctly in zsh with line editor plugins.",
           "sha": "f0b0b976f49aab99f18af5fcf761963a45796f99"
+        },
+        {
+          "kind": "New",
+          "text": "Citation comments now have separate Save and Send actions.",
+          "sha": "b335e59b20e333ddeb2ae1504ad81730368e9671",
+          "topic": "Review and collaboration"
+        },
+        {
+          "kind": "New",
+          "text": "Thread group headings show how many threads have a pull request.",
+          "sha": "54bf99c63c30d88a314f5048e690cebff1560352",
+          "topic": "Review and collaboration"
+        },
+        {
+          "kind": "New",
+          "text": "Pending approval requests appear on a single card.",
+          "sha": "0244187c6ceb6508699942e5252c872839a8c9b0",
+          "topic": "Review and collaboration"
+        },
+        {
+          "kind": "New",
+          "text": "GPT-6.3 Astra is now the default model for Codex.",
+          "sha": "5769aab5fc8c7649637d0b634436bdcb142fd199",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "The scheduled tasks page offers three examples to help you create your first task.",
+          "sha": "ce4877b74a991b239118da3ea238940605944dab",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "A thread can notify the agent that started it when its work is done.",
+          "sha": "221c0da518aa5f80c89d1429af944cfc0161e777",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Thread menus show keyboard shortcuts for the open thread.",
+          "sha": "048060a11ada9962ee6cd739a08602aa6f915553",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Voice input tells you when there’s no microphone connected.",
+          "sha": "8d1497d40095b50ca7f81549cbff423b25c2ab09",
+          "topic": "Voice and attachments"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Claude no longer inserts raw JSON into cleaned-up dictation.",
+          "sha": "52bd6935776ae60dd5af992da348cac60abb2d73",
+          "topic": "Voice and attachments"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Voice model downloads show their progress in high contrast mode.",
+          "sha": "dfe784a08f269936141fae243cc269e9b9ef393a",
+          "topic": "Voice and attachments"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Clicking a stack of images opens the one you can see.",
+          "sha": "0c79c8413f61c4ec50866f4ab9f50d29f04d5865",
+          "topic": "Voice and attachments"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The message editor rejects incomplete images even if their headers look valid.",
+          "sha": "1f84700a8038b28a9dd1ea72576233e43ae9dbe7",
+          "topic": "Voice and attachments"
+        },
+        {
+          "kind": "Fixed",
+          "text": "T3 Connect sign-in recovers if you launch the app offline.",
+          "sha": "44576f6ffff0b42dd3160aa505e77ef3a64d17b1",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Filter buttons stay visible after closing a menu on iOS.",
+          "sha": "319453210a41905530647b4879cd0ca99682cecd",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Unfolding a phone no longer cuts off thread titles in the sidebar.",
+          "sha": "2a40e52f90fab26d0d0b36c3bfe252a9d95d53eb",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Less common thread actions now sit under a More menu on mobile.",
+          "sha": "00788552c86ffd6bb19bcb2902e8db83cccbe98e",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The Nitro mobile app opens HTML files in a built-in preview.",
+          "sha": "eea23ed79f68aa71baee44a334460b9134a46143",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Long right-to-left titles keep their opening words in issue and pull request lists.",
+          "sha": "7724a70e5333510e0a6f52c27c0cd9f0d29ae280",
+          "topic": "Reading and accessibility"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Screen readers can announce an attached image’s upload status.",
+          "sha": "33ee8713bd5d177395588e7016f64c027e4b4c8c",
+          "topic": "Reading and accessibility"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Right-to-left thread titles read in the correct order in hover previews.",
+          "sha": "d5a08b224794780c0dcd76d01caa8776346639b6",
+          "topic": "Reading and accessibility"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Terminal links recognize quoted names containing commas or ampersands.",
+          "sha": "5413302cfd8930ea4a2d39c5f6bbd892d263bd3e",
+          "topic": "Reading and accessibility"
         }
       ]
     }

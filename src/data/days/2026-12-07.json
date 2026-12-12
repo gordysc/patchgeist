@@ -19,6 +19,42 @@
           "kind": "Fixed",
           "text": "Touch scrolling adjusts when the scrollable area changes while your finger is down.",
           "sha": "105be317a92eb1f86e0dbf113ab6a39add1231c7"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can highlight a specific range of text within a line of a diff.",
+          "sha": "69366a597159fb8c12c2a21c5c61a204ce13760f",
+          "topic": "Reading changes"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can choose the colors used to display a diff.",
+          "sha": "075e66e641b14254a77f56c0570eb9a1ee4bf496",
+          "topic": "Reading changes"
+        },
+        {
+          "kind": "New",
+          "text": "Dialogs can scroll their contents and set their own padding.",
+          "sha": "705551c5a6a110ed8e7bf25e797d0cfc78cc9a12",
+          "topic": "Reading changes"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Drag actions now count middle and secondary mouse clicks.",
+          "sha": "c2a0188c75eaafdfab07539fde37abdeb909a5f5",
+          "topic": "Desktop and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Linux file pickers can match file extensions regardless of capitalization.",
+          "sha": "74aeeb785c75d2559a7e907ea723b1df4007a009",
+          "topic": "Desktop and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Image controls and scrolling behave more smoothly when the app is idle.",
+          "sha": "a6a4541d86e201d9aa9aeb4a46f4f377f2526078",
+          "topic": "Desktop and input"
         }
       ]
     },
@@ -32,6 +68,18 @@
           "sha": "359eededacd1001f8d35ccff5abc2e3bca5de049"
         },
         {
+          "kind": "Fixed",
+          "text": "Exact phrases rank higher than partial matches in the command palette.",
+          "sha": "17fc05cd9b4038d7de9efcb9771e1a6fe1977e2b",
+          "topic": "Search"
+        },
+        {
+          "kind": "Fixed",
+          "text": "File searches show the total number of matches in each file.",
+          "sha": "2cbe7624324f4a5dfa8d32c1fb5163d101b06c55",
+          "topic": "Search"
+        },
+        {
           "kind": "Improved",
           "text": "Select several threads at once to snooze or sort them on mobile.",
           "sha": "4ecbea7a925aba6f4d57b42f2c2863c11a2bec3c"
@@ -40,6 +88,42 @@
           "kind": "Fixed",
           "text": "Whole-word searches now find matches buried below hundreds of partial results.",
           "sha": "5034b6711db49302bd4e81477c8c018a47f6290a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "With a side chat open, Find starts from the visible match in the thread.",
+          "sha": "4d5c84d5c8a629555f06e54329a244c4a8b5e9e4",
+          "topic": "Search"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Whole-word search finds matches beyond the end of a line preview.",
+          "sha": "1432414a5d5d3803fc011facb6fbf4186efb5e6b",
+          "topic": "Search"
+        },
+        {
+          "kind": "New",
+          "text": "Vibration during streaming is off by default on mobile.",
+          "sha": "fc35459970cf3b596e947a77b08eeee57b8a759f",
+          "topic": "Mobile and desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The desktop quit hint stays above open pop-ups.",
+          "sha": "1329d710f2de5f5bc266b2e01a6abe0a006f1f00",
+          "topic": "Mobile and desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A rejected first commit no longer leaves files staged in a new repository.",
+          "sha": "0efff52d0b5c32482d7735cbbc708aae72e9cebf",
+          "topic": "Mobile and desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hiding tests in a mobile pull request keeps loading results until a file is visible.",
+          "sha": "20c6be0f7184b0c0d8ee508e44b226d0c6e781c1",
+          "topic": "Mobile and desktop"
         }
       ]
     }

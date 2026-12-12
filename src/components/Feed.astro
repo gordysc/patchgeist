@@ -1,0 +1,76 @@
+---
+import { ArrowUpRight, CalendarDays, ChevronDown, GitCommitHorizontal, LayoutGrid, Link, Search, X } from '@lucide/astro';
+import projects from '../data/projects.json';
+import { feed as archive, base, ownerOf, organizations, displayDate } from '../feed';
+import Logo from './Logo.astro';
+import Highlights from './Highlights.astro';
+
+interface Props { selected?: string; owner?: string }
+const { selected, owner } = Astro.props;
+const choices = owner ? organizations[owner]! : projects;
+const current = projects.find(p => p.id === selected);
+const feed = selected || owner
+  ? archive.map(day => ({ ...day, entries: day.entries.filter(entry => selected ? entry.id === selected : ownerOf(entry.repo) === owner) })).filter(day => day.entries.length)
+  : archive;
+---
+      <div class="wrap">
+        {current && <div class="context"><a href={base + 'orgs/' + ownerOf(current.repo) + '/'}>More from @{ownerOf(current.repo)}</a><a href={'https://github.com/' + current.repo}>{current.repo}<ArrowUpRight size={14}/></a></div>}
+        <div class="controls">
+          <nav class="filters" aria-label="Filter by project">
+            <a href={owner ? base + 'orgs/' + owner + '/' : base} aria-current={!selected ? 'page' : undefined}><LayoutGrid size={16} /> All projects</a>
+            {choices.map(p => (
+              <a href={base + 'projects/' + p.id + '/'} aria-current={selected === p.id ? 'page' : undefined}>
+                <Logo project={p} />{p.name}
+              </a>
+            ))}
+          </nav>
+          <label class="search">
+            <Search size={18} />
+            <input id="search" type="search" aria-label="Search updates" placeholder="Search updates" />
+            <kbd>/</kbd>
+          </label>
+          <button class="square calendar" data-dialog="dates" title="Filter by date" aria-label="Filter by date"><CalendarDays size={19} /></button>
+          <button id="clear-date" hidden><span></span><X size={15} /></button>
+        </div>
+        <div id="results">
+          {feed.map((day, index) => (
+            <section class="day" data-date={day.date}>
+              <div class="dateline">
+                <h2><time datetime={day.date}>{displayDate(day.date)}</time></h2>
+                {index === 0 && <span class="latest">Latest</span>}
+              </div>
+              {day.entries.map(entry => {
+                const url = 'https://github.com/' + entry.repo;
+                return (
+                  <article data-project={entry.id} id={entry.anchor}>
+                    <div class="project">
+                      <Logo project={entry} />
+                      <h3><a href={base + 'projects/' + entry.id + '/'}>{entry.name}</a></h3>
+                      <a class="repo" href={url} target="_blank" rel="noopener">{entry.repo} <ArrowUpRight size={14} /></a>
+                      <a class="commits" href={url + '/commits?since=' + day.date + 'T00:00:00Z&until=' + day.date + 'T23:59:59Z'} target="_blank" rel="noopener">
+                        <GitCommitHorizontal size={18} />{entry.commitCount} {entry.commitCount === 1 ? 'commit' : 'commits'}
+                      </a>
+                      <span class="divider"></span>
+                      <button class="share square" data-copy={'#' + entry.anchor} title="Copy link" aria-label={'Copy link to ' + entry.name + ' on ' + day.date}><Link size={17} /></button>
+                    </div>
+                    <Highlights entry={entry} />
+                  </article>
+                )
+              })}
+            </section>
+          ))}
+        </div>
+        <div class="empty" hidden>
+          <h2>{feed.length ? 'No matching updates' : 'No updates yet'}</h2>
+          <button class="primary" id="clear" hidden={!feed.length}>Clear filters</button>
+        </div>
+        <button class="more" hidden>Show older updates <ChevronDown size={16} /></button>
+      </div>
+    <dialog id="dates" aria-labelledby="dates-title">
+      <h2 id="dates-title">Filter by date</h2>
+      <div class="dates">
+        <button data-day="">All dates</button>
+        {feed.map(day => <button data-day={day.date}>{displayDate(day.date)}</button>)}
+      </div>
+    </dialog>
+<script src="../filters.ts"></script>

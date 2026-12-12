@@ -19,6 +19,42 @@
           "kind": "Fixed",
           "text": "Hidden pop-ups can retry drawing when another window moves out of the way on macOS.",
           "sha": "bb2342cda0d0faa8460d80d8beca6ba72fbebdee"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can draw slanted boxes within their original bounds.",
+          "sha": "16739f5cd80519ea50a2689ef988e865cc22b1f5",
+          "topic": "Layout"
+        },
+        {
+          "kind": "New",
+          "text": "Text can have different offsets and wrapping rules on each line.",
+          "sha": "8bbfb4133201eb628ac40cee2885da495cd7195c",
+          "topic": "Layout"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fading an element in and out works when it contains text or other elements.",
+          "sha": "a570e9c853d6808e226f207c244ce073e3166042",
+          "topic": "Layout"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Tapping a touchscreen no longer triggers unwanted hover movement.",
+          "sha": "604b9023f31834fc0dfda13401a68d7c27c26f08",
+          "topic": "Input and testing"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Dragging a window can preserve focus on the active control.",
+          "sha": "44b3808728c6d7ac3f388a2b004624e1ab7c8c14",
+          "topic": "Input and testing"
+        },
+        {
+          "kind": "New",
+          "text": "Developers can test date and time pickers without opening a window.",
+          "sha": "0cbcdfff28514644ec24ae470301f111bc0e8ff6",
+          "topic": "Input and testing"
         }
       ]
     },
@@ -32,6 +68,18 @@
           "sha": "32d8583a1c745027d8c4b23b36a8f82da3dfd35a"
         },
         {
+          "kind": "New",
+          "text": "Manage MCP servers in Tools settings or import them from an agent.",
+          "sha": "be12c40832a271b32f7a47eb77cf4db6e6ae74d3",
+          "topic": "Agents and search"
+        },
+        {
+          "kind": "New",
+          "text": "An experimental gateway makes connected MCP servers available to every agent.",
+          "sha": "8532924644352bc128d5c96e75868d74f66e2353",
+          "topic": "Agents and search"
+        },
+        {
           "kind": "Improved",
           "text": "The mobile app does less work to load photos.",
           "sha": "4d11ab3b426fca686e00d2e12d429c298f309357"
@@ -40,6 +88,42 @@
           "kind": "Fixed",
           "text": "You can move threads again in projects that use Git submodules.",
           "sha": "167440c952527ac3202e58b761d9f4761b4c84a1"
+        },
+        {
+          "kind": "New",
+          "text": "Searches across environments show fewer results from background agents.",
+          "sha": "7183ecbaaae1597f3f8d9cdc2b16e586864224d2",
+          "topic": "Agents and search"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The active thread shows a badge when other agents are running.",
+          "sha": "cdfc3a783e9a31d911fe4915bf0b7499984d2f77",
+          "topic": "Agents and search"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Undoing an archive reopens the thread.",
+          "sha": "7e6956b312f6db988df3a3a5eaf98cf742b14da9",
+          "topic": "Chat"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Archiving a thread preserves the draft for a new chat in that project.",
+          "sha": "7df5c0fcf768cc890b4541e01c1a1f6b8fe0b9ff",
+          "topic": "Chat"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The editor warns when a pasted image hasn’t arrived yet.",
+          "sha": "ba7703727a2e6d11345cede3bf768ff7ea85166e",
+          "topic": "Chat"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Generated videos are easier to save on iOS.",
+          "sha": "aacb49720148c1c64c472c24c18e63847ac7336f",
+          "topic": "Chat"
         }
       ]
     }

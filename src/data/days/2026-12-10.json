@@ -11,6 +11,18 @@
           "sha": "86e090c2a65fb5b28238334b1bf1a72b3e7afdd8"
         },
         {
+          "kind": "New",
+          "text": "Apps can prepare PDF page previews without blocking the interface.",
+          "sha": "34c46fa18349392a01036c3b7fcbe7955562d5fc",
+          "topic": "Images and layout"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can read an image’s basic details without decoding every pixel.",
+          "sha": "346294f9e7638effb631e63cc0230416dfdef511",
+          "topic": "Images and layout"
+        },
+        {
           "kind": "Improved",
           "text": "Long lists reuse more of what’s already on screen as you scroll at fractional zoom levels.",
           "sha": "d995e3a9289d360114e0713fef5e006ce908559e"
@@ -19,6 +31,54 @@
           "kind": "Fixed",
           "text": "Invalid characters in a color code no longer crash Lottie animations.",
           "sha": "e18a98793ab11cbde5d1fb896b7deb53ea026e2f"
+        },
+        {
+          "kind": "New",
+          "text": "Hovering over an element can change its corner radius without changing its layout.",
+          "sha": "83af118a9b4f9f28cdbc99a9d9fd2f4285b01661",
+          "topic": "Images and layout"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can set a single badge for their Dock icon.",
+          "sha": "45b882e04c5f4766851882af9b9ac41845619d71",
+          "topic": "macOS"
+        },
+        {
+          "kind": "New",
+          "text": "Embedded Rune views can use a transparent background on Mac.",
+          "sha": "67f453d43e1612a8d1502d97da2b624db73bec31",
+          "topic": "macOS"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The video player keeps its stream loader while preparing a preview image.",
+          "sha": "704c4b599d4f7ef036c603aa555e19a600b08fc3",
+          "topic": "macOS"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Lifting your finger at the end of a drag no longer triggers an extra move.",
+          "sha": "34a1d599e207bfe085a1698c54b3e25166c03244",
+          "topic": "Touch and focus"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A long press can still lead into another touch action when there’s no secondary target.",
+          "sha": "4ab9177712af17ef910379394a9e0666b539a55c",
+          "topic": "Touch and focus"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keyboard shortcuts can fall back to physical keys for complex characters.",
+          "sha": "8c41621a8c8406c07b6d861460e1caef8bf96033",
+          "topic": "Touch and focus"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Inline code keeps its own typography when the surrounding text uses special font features.",
+          "sha": "08d0c38b0519d8f7aaa1a5c530e92a99ca7e370f",
+          "topic": "Touch and focus"
         }
       ]
     },
@@ -32,6 +92,18 @@
           "sha": "7eb91c3ad81ad7d7499eff1f8d04cd5ca6a4f0eb"
         },
         {
+          "kind": "New",
+          "text": "Press Space to accept a suggested prompt on mobile.",
+          "sha": "5f21365eea1b8321733519e993ae9bd0aa84c178",
+          "topic": "Writing and navigation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Dictated text for citations and questions survives switching threads.",
+          "sha": "edc1b8e482ca9b871da1662dff0725593e362346",
+          "topic": "Writing and navigation"
+        },
+        {
           "kind": "Improved",
           "text": "The mobile app shows fresh content on the home screen sooner after reopening.",
           "sha": "ac43523dc6df17351d75da588033fb342a698eff"
@@ -40,6 +112,60 @@
           "kind": "Fixed",
           "text": "EPUB previews now keep the borders and dividing lines of the original tables.",
           "sha": "d0b7e8529669e78d0736e6ee3f92ff394d5d538f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Collapsing a thread group keeps the open conversation visible.",
+          "sha": "0684d4f470a85f2b4fad865e0e9f9354af7566fd",
+          "topic": "Writing and navigation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Suggestions in the message editor no longer cover an open panel.",
+          "sha": "241d005b0c51052a25131205c9905713d20fb286",
+          "topic": "Writing and navigation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Settings search finds accented names even if you leave out the accents.",
+          "sha": "5ab5e461d3c794758d515eb84ff4ae5f5c95b22e",
+          "topic": "Writing and navigation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Icon buttons at the top of the sidebar are easier to tap.",
+          "sha": "133707cec7b952a0b5022d28e0edb2d5e0862042",
+          "topic": "Writing and navigation"
+        },
+        {
+          "kind": "New",
+          "text": "Set or restore a custom interface from the command palette.",
+          "sha": "74e78975656afb5d6677ce3e6c668c4eb745d2a1",
+          "topic": "Settings and connection"
+        },
+        {
+          "kind": "Fixed",
+          "text": "OpenRouter sign-in errors no longer show an internal server address.",
+          "sha": "67a7cd86c5edba31e6d7e3507f9392999fd11d9d",
+          "topic": "Settings and connection"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reconnecting reuses unchanged thread rows.",
+          "sha": "5074e01102b1ba6997757b0a8312cccf92e5bf48",
+          "topic": "Settings and connection"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Raw HTML stays intact after quoted math.",
+          "sha": "90840d7f8a87320b970bbf509746fe414beb8dd5",
+          "topic": "Documents"
+        },
+        {
+          "kind": "Fixed",
+          "text": "PowerPoint alternatives in ODP format no longer show empty note placeholders as speaker notes.",
+          "sha": "0b1cb7ad8456ad568521030665cf93733218a304",
+          "topic": "Documents"
         }
       ]
     }

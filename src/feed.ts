@@ -3,7 +3,7 @@ import projects from './data/projects.json';
 type Entry = {
   project: string;
   commitCount: number;
-  highlights: { kind: 'New' | 'Improved' | 'Fixed'; text: string; sha: string }[];
+  highlights: { kind: 'New' | 'Improved' | 'Fixed'; text: string; sha: string; topic?: string }[];
 };
 type Day = { date: string; entries: Entry[] };
 
@@ -23,3 +23,6 @@ export const feed = Object.values(days)
 export const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 export const displayDate = (date: string, style: 'full' | 'medium' = 'full') =>
   new Date(date).toLocaleDateString('en-US', { dateStyle: style, timeZone: 'UTC' });
+
+export const ownerOf = (repo: string) => repo.split('/')[0].toLowerCase();
+export const organizations = Object.groupBy(projects, p => ownerOf(p.repo));

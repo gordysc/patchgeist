@@ -11,6 +11,18 @@
           "sha": "4a601966803e41737b0e95bdd28c2a017b92ced5"
         },
         {
+          "kind": "New",
+          "text": "Apps can read additional pen and stylus data.",
+          "sha": "f68a6cf86a5a178590ac7cca4da0c9130bba2324",
+          "topic": "Input and controls"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Double and triple taps use the same allowance for finger movement.",
+          "sha": "65d0a2bb7bee40a2c673e95b99f949ee3f44f84c",
+          "topic": "Input and controls"
+        },
+        {
           "kind": "Improved",
           "text": "Rune skips drawing some objects hidden behind solid layers.",
           "sha": "72d748a216f7f30f5dfe5d7fff569c70f0f20657"
@@ -19,6 +31,42 @@
           "kind": "Fixed",
           "text": "Video surfaces now handle 10-bit images with a wider range of colors.",
           "sha": "fbfefb94964cc673dfda94cc8bf53ff6f313b924"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Scrolling a row into view now accounts for the on-screen keyboard.",
+          "sha": "8901a2f7a4877ffc0e2e5035b95e16ae2e20e51f",
+          "topic": "Input and controls"
+        },
+        {
+          "kind": "New",
+          "text": "Sortable items and groups can have descriptions.",
+          "sha": "7c6071beff9313d2285609fd5e1c13155cb636d6",
+          "topic": "Input and controls"
+        },
+        {
+          "kind": "New",
+          "text": "Mac and iOS apps can use two-way voice audio with echo cancellation.",
+          "sha": "3b7c8e447419f12a4d13fa64dfc5dc4f2f2fd329",
+          "topic": "Media and graphics"
+        },
+        {
+          "kind": "New",
+          "text": "Apps can stretch or skew an entire group of elements at once.",
+          "sha": "61b3d7406bd1ce5735ee0a69bbeeb119de9b038c",
+          "topic": "Media and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Animated images respect the pause setting when frames are far apart.",
+          "sha": "b6ccba5a08a720b1cfd677664535bd1bcb696f8a",
+          "topic": "Media and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "The performance monitor now shows where memory is being used.",
+          "sha": "1cece493e2e589a61af615375999ade0acc59f3a",
+          "topic": "Media and graphics"
         }
       ]
     },
@@ -32,6 +80,18 @@
           "sha": "194c0fba615bd1619e5b4cf2591d3b5b74d7ac04"
         },
         {
+          "kind": "New",
+          "text": "Pin a group of threads or right-click it to open its menu.",
+          "sha": "076b92f616b10b8c551a6ce9640eb63b0e72ecc2",
+          "topic": "Threads and models"
+        },
+        {
+          "kind": "New",
+          "text": "An experimental option groups related threads across projects and machines.",
+          "sha": "60e30d5237a64cf8d95538e766b9174e7588d4a2",
+          "topic": "Threads and models"
+        },
+        {
           "kind": "Improved",
           "text": "Opening an Azure DevOps work item takes fewer requests.",
           "sha": "aa1e4041ce39c850a78a561cf04c5b2aa9091abb"
@@ -40,6 +100,54 @@
           "kind": "Fixed",
           "text": "Queued comments stay on the line you quoted after you refresh the page.",
           "sha": "10e01ce3deaae824beca2a3ea009826bee2837eb"
+        },
+        {
+          "kind": "New",
+          "text": "Add a provider directly from the model picker.",
+          "sha": "c91e94830d20c9b15a2765904053df1d46627071",
+          "topic": "Threads and models"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Undoing Settle returns a pinned thread to its previous position in Active.",
+          "sha": "c91eac11d49f3b60bd08eea203ba64245160f6f3",
+          "topic": "Threads and models"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Thread links in MCP apps open inside T3 on web and mobile.",
+          "sha": "58398cdd85a8c2d972b1e73d1d672ec01c367e98",
+          "topic": "Threads and models"
+        },
+        {
+          "kind": "New",
+          "text": "Direct pairing helps existing T3 Connect routes survive relay outages.",
+          "sha": "3520bf5c447f2be6cbf456d321dc3d3b8e6f7e4c",
+          "topic": "Tools and workflows"
+        },
+        {
+          "kind": "New",
+          "text": "Workflow history can now show more than 500 runs.",
+          "sha": "5c90723ab33635bfa948faf07b7a0da6d04922f9",
+          "topic": "Tools and workflows"
+        },
+        {
+          "kind": "New",
+          "text": "External MCP clients can stop a stuck run.",
+          "sha": "755b2db10ff22f897475f4a4c0e490d2ae418bc2",
+          "topic": "Tools and workflows"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Terminals open immediately while Commit & Push is running.",
+          "sha": "fd808ea0429d79cc1516ee23cf98abf1fc10ffac",
+          "topic": "Tools and workflows"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Branch search handles names typed with combining accents.",
+          "sha": "cf9720cd6e52277d3dad64136e097384e63792d7",
+          "topic": "Tools and workflows"
         }
       ]
     }
