@@ -47,8 +47,8 @@ const owner = ownerOf(entry.repo);
   description={entry.highlights[0].text}
   feedPath={projectRSS(entry.repo)}
   card={{
-    path: dayPath(entry.repo, date) + 'card.png',
-    alt: entry.name + ' changes on ' + dateLabel + '. ' + entry.highlights[0].text,
+    path: repoPath(entry.repo) + 'card.png',
+    alt: entry.name + ' changelog on Patchgeist. ' + entry.description,
   }}
 >
   <div class="wrap">
