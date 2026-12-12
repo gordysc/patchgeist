@@ -210,6 +210,30 @@
           "sha": "ea476de1e488979a3e9e5bf32e4d4f20e563144f"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The test runner exits with a non-zero code when a suite errors.",
+          "topic": "Highlights",
+          "sha": "f68824a6805a82bd017004443430cf40c3efaf19"
+        },
+        {
+          "kind": "Fixed",
+          "text": "pipeline now preserves the error instead of replacing it with AbortError.",
+          "topic": "Streams",
+          "sha": "4d2d6de1b6b9a50c19bee51715e4ee242d80ffd7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The sqlite module no longer has a dangling reference in filterFunc.",
+          "topic": "Other updates",
+          "sha": "40c625b0fd38c85081303c62cbb99a8a22ed633f"
+        }
+      ]
     }
   ]
 }

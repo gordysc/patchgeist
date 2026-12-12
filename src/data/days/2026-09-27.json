@@ -132,6 +132,30 @@
           "sha": "32dcd02906ef4b2d7fbc5479d57dfb90a2ccdea9"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Diagnostic reports skip unresponsive workers on process timeout.",
+          "topic": "Diagnostics",
+          "sha": "75e4bbe0a8ffbc6389982183955cdb756358423f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Watch mode detects a file that is replaced by deleting and recreating it.",
+          "topic": "File system",
+          "sha": "3641c36af1e99d47d0b90a9e86143153efdc54a8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "monitorEventLoopDelay() resolution is no longer truncated.",
+          "topic": "Performance",
+          "sha": "2ce7a73fec4478a340754ee81bc1fc66bef3e250"
+        }
+      ]
     }
   ]
 }

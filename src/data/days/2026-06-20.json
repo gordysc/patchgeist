@@ -117,6 +117,48 @@
           "sha": "979925c19452296b387c83272a941df84c5f3c0c"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The net module adds a synchronous BoundSocket for early TCP binding.",
+          "topic": "Highlights",
+          "sha": "e3cdb14678e690e1d7d697bea8a2233fac628c6e"
+        },
+        {
+          "kind": "New",
+          "text": "Web Crypto accepts lengths that are not whole bytes and supports cSHAKE.",
+          "topic": "Crypto",
+          "sha": "8ec37ebbd67155e9de87b5c52c0a69408397ce14"
+        },
+        {
+          "kind": "New",
+          "text": "QUIC certificates are exposed as X509Certificate objects.",
+          "topic": "Networking and HTTP",
+          "sha": "6d5a085079f9d96786c39ed9cecda7e886f2644a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "QUIC readers no longer deadlock on idle connections.",
+          "topic": "Networking and HTTP",
+          "sha": "83002d559f73a8824dac9f50508e08dd7dfc1681"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Utf8Stream no longer stalls after a full write of multi-byte data.",
+          "topic": "Streams",
+          "sha": "9fa6e8a51619e501dd88113eac151a825cb995e7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "inspector.close now behaves as its documentation describes.",
+          "topic": "Diagnostics",
+          "sha": "a17d2b8fe3efe6c6eade35782670f23020b50aa5"
+        }
+      ]
     }
   ]
 }

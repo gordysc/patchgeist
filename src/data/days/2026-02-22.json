@@ -78,6 +78,30 @@
           "sha": "7ba970938e34d214e5e804a6ab23aab2b43e160b"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The REPL keeps correct reference counts for process newListener listeners.",
+          "topic": "Highlights",
+          "sha": "5babc8d5c91914ce0fb708e647c144570c671c50"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled npm is upgraded to version 11.10.1.",
+          "topic": "Dependencies",
+          "sha": "10172e394bced788629b9e04acc803a960808d58"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stream reads of decoded data now check chunk boundaries correctly.",
+          "topic": "Streams",
+          "sha": "d10104bd944d256318bdd89ffeaf7b60afff6376"
+        }
+      ]
     }
   ]
 }

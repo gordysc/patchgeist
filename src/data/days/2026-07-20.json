@@ -183,6 +183,18 @@
           "sha": "b07985ef45efd64f8fca875921407c8db4e7b166"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "ffi now evaluates each function signature once.",
+          "topic": "Highlights",
+          "sha": "00917ba54c26ce02cb5bf869fd1d7affd8c19a54"
+        }
+      ]
     }
   ]
 }

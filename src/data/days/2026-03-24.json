@@ -189,6 +189,65 @@
           "sha": "3a4cc89c53bc0977a478b5ad26e5a9e72c475a04"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "releases": [
+        "v25.8.2",
+        "v24.14.1",
+        "v22.22.2",
+        "v20.20.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Errors thrown from the TLS SNICallback are now caught.",
+          "topic": "Security",
+          "tag": "v25.8.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "HTTP headersDistinct and trailersDistinct now use a null prototype.",
+          "topic": "Security",
+          "tag": "v25.8.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Web Crypto HMAC and KMAC now use a timing-safe comparison.",
+          "topic": "Security",
+          "tag": "v25.8.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pipe wrap now includes a permission check.",
+          "topic": "Security",
+          "tag": "v25.8.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 24 also gets the null prototype fix for headersDistinct and trailersDistinct.",
+          "topic": "Security",
+          "tag": "v24.14.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 24 also gets the fix that catches errors thrown from the TLS SNICallback.",
+          "topic": "Security",
+          "tag": "v24.14.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 22 also gets the timing-safe comparison fix for Web Crypto HMAC.",
+          "topic": "Security",
+          "tag": "v22.22.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 20 also gets the fix for array index hash collisions.",
+          "topic": "Security",
+          "tag": "v20.20.2"
+        }
+      ]
     }
   ]
 }

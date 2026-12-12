@@ -117,6 +117,42 @@
           "topic": "Google Chat"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "zlib adds ZipEntry, ZipFile, and ZipBuffer classes for working with ZIP archives.",
+          "topic": "Highlights",
+          "sha": "5ba72ae7bc42fb3f884c860e7a4f7800794984f8"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Instantiating http objects without new is now runtime deprecated.",
+          "topic": "Highlights",
+          "sha": "25c0c8e18a66b920393ec29e6aea74edf95d7930"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Argon2 now reports its validation errors correctly.",
+          "topic": "Crypto",
+          "sha": "f2c4ea373d8ff76b0b962369ad8731b64cc4cd99"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Diffie-Hellman operations now handle failures.",
+          "topic": "Crypto",
+          "sha": "a382db596dee29c403008d216779d268e363b799"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stream consumers now validate the encoding argument as a string.",
+          "topic": "Streams",
+          "sha": "8dce37c06f2de8a4cbdfcda97a915ffd674f374e"
+        }
+      ]
     }
   ]
 }

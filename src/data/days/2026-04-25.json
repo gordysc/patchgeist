@@ -126,6 +126,42 @@
           "sha": "70d1871db75f95b030a972dc51889842459ca823"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "ReadableStream.from now validates the iterator objects it receives.",
+          "topic": "Streams",
+          "sha": "42a154bad1b4ad0413045a796a730d8776cd9df1"
+        },
+        {
+          "kind": "Improved",
+          "text": "req.headers now has a null prototype, so it inherits no properties.",
+          "topic": "Networking and HTTP",
+          "sha": "21436f04057b62b4ad7b3704dad73898c681cd1e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The ffi module fixes its 32-bit and 64-bit float type constants.",
+          "topic": "Other updates",
+          "sha": "10ae641e6cdfcd0020e9595b82f1c4160b7b58de"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Crypto rejects duplicate key operations entries in ML-KEM JWK keys.",
+          "topic": "Crypto",
+          "sha": "8f348bc9680ee6c1c08ed9eee37498fe25e69b20"
+        },
+        {
+          "kind": "Improved",
+          "text": "CryptoKey usages are deduplicated and canonicalized.",
+          "topic": "Crypto",
+          "sha": "fe7ebccd0ce8883d5d44514d3c475036d963631e"
+        }
+      ]
     }
   ]
 }

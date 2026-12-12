@@ -206,6 +206,42 @@
           "sha": "257d540297e6d6a94822c2da2fba43819d5bb683"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "FFI gains an experimental fast call API on AArch64 and x86_64.",
+          "topic": "Highlights",
+          "sha": "3e55527eef27f4c16f3c4d9098b57869eec5ce6f"
+        },
+        {
+          "kind": "New",
+          "text": "Deferred import now works for static modules.",
+          "topic": "Modules and TypeScript",
+          "sha": "b09155d9751fd954de054b8600c45ddf67513474"
+        },
+        {
+          "kind": "Fixed",
+          "text": "node:sqlite no longer leaves a database open after a failed open.",
+          "topic": "Other updates",
+          "sha": "cf89b61932639c8625eef754e2fbe8a28c7bc3e7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Utf8Stream buffer mode no longer drops the first chunk.",
+          "topic": "Streams",
+          "sha": "6e8c1717e26e7a9e45c86e42560eaf5f9ea3bf5a"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled undici HTTP client is updated to version 8.5.0.",
+          "topic": "Networking and HTTP",
+          "sha": "80ea3786d0f8e8d05d7ed30c05372b0ca0b5c66f"
+        }
+      ]
     }
   ]
 }

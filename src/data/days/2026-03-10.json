@@ -178,6 +178,36 @@
           "sha": "309162f9a26a4516233f2f68e7a51365965ffea6"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Single executable applications can include a code cache for an ESM entrypoint.",
+          "topic": "Highlights",
+          "sha": "9ff27fdb014c21e869966ffcd053c8e2d872d8c3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "fs.cpSync now handles file names with non-ASCII characters.",
+          "topic": "File system",
+          "sha": "95ee87da538734a07adb5b00e0682884b731aac9"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled amaro package is updated to 1.1.8.",
+          "topic": "Modules and TypeScript",
+          "sha": "ae228c1ff5934b0fa032d6ef9385d46d9328ac01"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled SQLite is updated to 3.52.0.",
+          "topic": "Dependencies",
+          "sha": "3dff7eff141cc7534db2b83d3f79f69afb703607"
+        }
+      ]
     }
   ]
 }

@@ -199,6 +199,24 @@
           "sha": "1a9abb13bd3309de6c6b5b46bdf4ff01d6b8f39e"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The test runner’s module mocks accept a new exports option.",
+          "topic": "Highlights",
+          "sha": "7d1f1b4483cd6199fd08fb751f2607d29017b589"
+        },
+        {
+          "kind": "Improved",
+          "text": "Several Buffer operations have been optimized.",
+          "topic": "Performance",
+          "sha": "9e0dc8b4725e4052126edbc35bbc3be073bf5c01"
+        }
+      ]
     }
   ]
 }

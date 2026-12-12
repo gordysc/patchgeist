@@ -195,6 +195,30 @@
           "sha": "99e69e16b7b8822d332443c5a6b32eb394edca14"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Engine-based OpenSSL APIs are now runtime-deprecated as DEP0183.",
+          "topic": "Highlights",
+          "sha": "da516920fc3b091e54af21a86677574270803b81"
+        },
+        {
+          "kind": "New",
+          "text": "TLS accepts a new certificateCompression option.",
+          "topic": "Networking and HTTP",
+          "sha": "e52ec4422901e097fe3664f2bbdd62fd8fd83820"
+        },
+        {
+          "kind": "Improved",
+          "text": "HMAC uses the newer MAC interface on OpenSSL 3 and later.",
+          "topic": "Crypto",
+          "sha": "8fa5954569430e5230205390a25103d48ad3d061"
+        }
+      ]
     }
   ]
 }

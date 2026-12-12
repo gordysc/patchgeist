@@ -197,6 +197,30 @@
           "topic": "Telegram"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "--print output no longer truncates long strings.",
+          "topic": "Highlights",
+          "sha": "c1402c66449372e8e0d1e62d8d7487df52fd233c"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled undici is updated to version 7.19.1.",
+          "topic": "Dependencies",
+          "sha": "8117cb03f49e72fc24174f33471669225e3bbaa9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A failed ArrayBuffer allocation throws a RangeError.",
+          "topic": "Other updates",
+          "sha": "3fed9fbc0b8acd7d37f9079abe3df67d66aafa95"
+        }
+      ]
     }
   ]
 }

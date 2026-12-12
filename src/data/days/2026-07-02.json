@@ -159,6 +159,48 @@
           "topic": "Android"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The module system now supports importing native addons by default.",
+          "topic": "Highlights",
+          "sha": "5d8693e1244af6f4b37a7f81112d15163560f8ea"
+        },
+        {
+          "kind": "New",
+          "text": "The vfs module now accepts virtual file descriptors in writeFileSync.",
+          "topic": "File system",
+          "sha": "a6d3e9369f14d048c33d0e69d77c881a44e3394b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The drain event on http messages now fires correctly when writes are corked and uncorked.",
+          "topic": "Networking and HTTP",
+          "sha": "615749b9b5fa2b4c1c5ac672e8651ca44150d3b8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Child processes now propagate the permission model correctly when it is set through the node options environment variable.",
+          "topic": "Other updates",
+          "sha": "592219798f9c091cf45427a827e763d964c3c2f8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Loading native addons no longer drops permission model restrictions.",
+          "topic": "Other updates",
+          "sha": "b7e9a20bac3eeb83c0a4e96e6b95c90e796b3653"
+        },
+        {
+          "kind": "Improved",
+          "text": "The module loader now prints where top-level await is required without evaluating the module.",
+          "topic": "Modules and TypeScript",
+          "sha": "85c31dfae1f7f7839d956747da9b0ba174780951"
+        }
+      ]
     }
   ]
 }

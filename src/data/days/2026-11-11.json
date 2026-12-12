@@ -294,6 +294,95 @@
           "sha": "9cb2b235e8b77aaed9411073a3956353f885a45e"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 33,
+      "releases": [
+        "v26.13.1",
+        "v24.22.3",
+        "v22.23.5"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "A remotely reachable crash in TLS servers is fixed.",
+          "topic": "Security",
+          "tag": "v26.13.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "HTTP/2 releases stream headers when a stream is removed.",
+          "topic": "Security",
+          "tag": "v26.13.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "TLS session resumption and renegotiation can no longer change the SNI name.",
+          "topic": "Security",
+          "tag": "v26.13.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "TLS resumption is disabled for mTLS connections with no session id context.",
+          "topic": "Security",
+          "tag": "v26.13.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "HTTP/2 charges inbound DATA retained by streams to maxSessionMemory.",
+          "topic": "Security",
+          "tag": "v26.13.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 24 also gets the HTTP/2 and TLS security fixes.",
+          "topic": "Security",
+          "tag": "v24.22.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 24 also gets proxy credentials redacted from invalid proxy URL errors.",
+          "topic": "Security",
+          "tag": "v24.22.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 22 also gets the HTTP/2 and TLS security fixes.",
+          "topic": "Security",
+          "tag": "v22.23.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 22 also gets proxy credentials redacted from invalid proxy URL errors.",
+          "topic": "Security",
+          "tag": "v22.23.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Errors from fs/promises readFile and writeFile have their stack traces again.",
+          "topic": "File system",
+          "sha": "933cb117c91c961880d0b00fd9b6b75ff4580484"
+        },
+        {
+          "kind": "New",
+          "text": "The web worker API is enabled by default.",
+          "topic": "Other updates",
+          "sha": "77e63793adc78164cd3b5b5147d0c7ef02b543c2"
+        },
+        {
+          "kind": "New",
+          "text": "Crypto gains X.509 certificate generation with certificate signing request support.",
+          "topic": "Crypto",
+          "sha": "5498ee6eb57bf3576972b95a43522e08fde23708"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The inspector no longer reads out of bounds when decoding WebSocket frames.",
+          "topic": "Diagnostics",
+          "sha": "93df19518c97925d04bcdf18e810946a48cf1249"
+        }
+      ]
     }
   ]
 }

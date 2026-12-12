@@ -158,6 +158,48 @@
           "sha": "d0700b3bc26bc409e4d7aaaf38f7e1d71053b2f3"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 22,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "ESM data URL MIME parsing no longer uses a super-linear regex.",
+          "topic": "Highlights",
+          "sha": "3ff8c2dbded86222e3149f0ec6d55218af663bf2"
+        },
+        {
+          "kind": "New",
+          "text": "The dot reporter prints coverage and diagnostic info.",
+          "topic": "Test runner",
+          "sha": "2858f34652450bb8570d93fd7d0be7cf8cce5da5"
+        },
+        {
+          "kind": "Improved",
+          "text": "URLSearchParams now runs faster than before.",
+          "topic": "Networking and HTTP",
+          "sha": "4b3bba58dd64b1b6a3d23cc5690ae90f966a3085"
+        },
+        {
+          "kind": "Fixed",
+          "text": "fs cp passes the symlink type to its filter function.",
+          "topic": "File system",
+          "sha": "7d69ed11f7e1d7732ee3a6ef20f1e5152177927e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Transcoding odd-length UCS-2 no longer writes out of bounds.",
+          "topic": "Security",
+          "sha": "70c189bd9ddd3baf456cacbb287cb025b627d61c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bootstrapping without a snapshot loads fewer built-in modules.",
+          "topic": "Performance",
+          "sha": "e38eede0e502c98dc19a7ff5e12f85160ee292f7"
+        }
+      ]
     }
   ]
 }

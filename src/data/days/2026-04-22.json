@@ -214,6 +214,24 @@
           "sha": "2a15a3bb53f911c5ea77a8708a600fcfcc65b7dc"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The fs module can be patched again in the ESM loader.",
+          "topic": "File system",
+          "sha": "9531947fd6dd131cbabb1bed9b2327a098073e40"
+        },
+        {
+          "kind": "New",
+          "text": "Mock timers now support AbortSignal.timeout.",
+          "topic": "Test runner",
+          "sha": "d1ac02f84114078b4ca114da792278ad521af0ab"
+        }
+      ]
     }
   ]
 }

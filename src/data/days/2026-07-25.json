@@ -138,6 +138,36 @@
           "sha": "a9f1ed885bbfea3f63d2682bedbb1d6ce2a82af4"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Writing an odd-length hex string through writev no longer crashes Node.js.",
+          "topic": "Highlights",
+          "sha": "3e06d536a9c3425bc8691ad7bb30918b45e4ae75"
+        },
+        {
+          "kind": "New",
+          "text": "The GCProfiler reports minor mark-sweep garbage collections.",
+          "topic": "Diagnostics",
+          "sha": "0618e9f0fc7606f7a7981b6a0bf28ec1606ae2b3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Overlapping debugger CDP requests no longer lose their state.",
+          "topic": "Diagnostics",
+          "sha": "902411982c9802d9d7d51820a73cee3bd7e257c2"
+        },
+        {
+          "kind": "New",
+          "text": "TCP handle transfer is now supported on Windows.",
+          "topic": "Platforms",
+          "sha": "fdcb1de9fea0c11a7fb11c797c2a338edeeef7dd"
+        }
+      ]
     }
   ]
 }

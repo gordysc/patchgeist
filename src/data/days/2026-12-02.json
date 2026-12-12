@@ -323,6 +323,42 @@
           "sha": "e7327a17630ae3340a352857e5730e41a55d13fb"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 22,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "createHook() in the async hooks module now emits a runtime deprecation warning.",
+          "topic": "Highlights",
+          "sha": "62ebcbe29e4aec6e37022fdded34a7125f26f63b"
+        },
+        {
+          "kind": "New",
+          "text": "The net module now supports DTLS 1.3, the datagram version of TLS.",
+          "topic": "Networking and HTTP",
+          "sha": "7dcb25a528cf28e60d03c00167a34a86767e7a14"
+        },
+        {
+          "kind": "Improved",
+          "text": "DTLS 1.3 is now enabled by default in the net module.",
+          "topic": "Networking and HTTP",
+          "sha": "70317f71a0bf7ead66bed951cba881f87cb0a43e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "HTTPS session listeners no longer keep requests pinned in memory.",
+          "topic": "Networking and HTTP",
+          "sha": "edea6da44ff968827bc4b3a7e2f20a4b33d5e027"
+        },
+        {
+          "kind": "Fixed",
+          "text": "PSK callback errors raised before validation are now reported on the endpoint.",
+          "topic": "Networking and HTTP",
+          "sha": "2130f41710c2a284129e51e0c0f723e6fcc0db12"
+        }
+      ]
     }
   ]
 }

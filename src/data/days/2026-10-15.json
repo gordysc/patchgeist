@@ -366,6 +366,60 @@
           "sha": "653cabd98b88043c5be8209eb8075289c20a5859"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 29,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The bundled V8 JavaScript engine is updated to 15.6.75.13.",
+          "topic": "Highlights",
+          "sha": "826df076a318c4078f3943209d30b9f5f2d85dfa"
+        },
+        {
+          "kind": "New",
+          "text": "The vfs module is no longer behind a flag.",
+          "topic": "File system",
+          "sha": "49ad95045a0c10931b2c94995dee0b9f0e231379"
+        },
+        {
+          "kind": "Improved",
+          "text": "The native addon module version moves to 153.",
+          "topic": "Other updates",
+          "sha": "d9264eb6f24eeed901f806318bf4f1884b071e1d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "randomInt() no longer reuses bytes from its cache.",
+          "topic": "Crypto",
+          "sha": "38aa1f38819029593ea0c5e0fe6658f1dabd6683"
+        },
+        {
+          "kind": "Fixed",
+          "text": "fromWritable() no longer misses the drain event.",
+          "topic": "Streams",
+          "sha": "17e7b689961b6a8d90d6a54abc0728075ddd9ccc"
+        },
+        {
+          "kind": "Fixed",
+          "text": "X.509 curve name handling no longer crashes on non-NIST curves.",
+          "topic": "Crypto",
+          "sha": "f0f8115e10de3db6e6deb528d647b03b9b0a0c0c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Legacy internal HTTP modules are now deprecated.",
+          "topic": "Networking and HTTP",
+          "sha": "12ce81920a1f526e681153c0cb4b1456867c328d"
+        },
+        {
+          "kind": "Improved",
+          "text": "stream/iter writers avoid per-write allocations.",
+          "topic": "Performance",
+          "sha": "724190cfdccd3a4d2e2dca5b0c5de188d04e39db"
+        }
+      ]
     }
   ]
 }

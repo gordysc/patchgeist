@@ -169,6 +169,24 @@
           "sha": "f7b1148bed05c6cf325a4919ce1d738a4510a605"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "pipeTo no longer retries writes that were already accepted.",
+          "topic": "Highlights",
+          "sha": "8c6e39e459e9b4f9a30a7333bbf3f8d22b97a47d"
+        },
+        {
+          "kind": "Improved",
+          "text": "The broadcast writer validates the chunks it passes to writev.",
+          "topic": "Streams",
+          "sha": "a6696e280b54b60ccf1afc85e68c2285a3a96b87"
+        }
+      ]
     }
   ]
 }

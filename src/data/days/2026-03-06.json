@@ -255,6 +255,42 @@
           "topic": "Terminal interface"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The HTTP parser no longer hits a use-after-free when freeParser runs during a parse.",
+          "topic": "Highlights",
+          "sha": "a06e789625ecb46e3d6ef3e265ee15b37527c44a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SubtleCrypto importKey now checks its required argument count correctly.",
+          "topic": "Crypto",
+          "sha": "856231e8c40952df6e115d439b997e1cceecdb4f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Brotli errors in web compression streams are now handled correctly.",
+          "topic": "Streams",
+          "sha": "3725bd2145b1effcf49dd8a41ed7fadfd3cee1e6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Web compression streams follow the spec more closely.",
+          "topic": "Streams",
+          "sha": "7991cd2a711a0aa7d634f1ec90a00bafe00f0ac2"
+        },
+        {
+          "kind": "Improved",
+          "text": "The --use-system-ca option now applies per environment instead of per process.",
+          "topic": "Crypto",
+          "sha": "83f5cc74fcf63c90a06651616deb7a059c7a2870"
+        }
+      ]
     }
   ]
 }

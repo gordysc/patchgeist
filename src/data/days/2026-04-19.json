@@ -110,6 +110,18 @@
           "sha": "8fbf0972e745b83bbb6b12874f8059b3c78d9f1f"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "node inspect gains edit-free runtime expression probes.",
+          "topic": "Diagnostics",
+          "sha": "a79e224eb2bdf4c1baee96e8e5ac413c0880d0ef"
+        }
+      ]
     }
   ]
 }

@@ -238,6 +238,30 @@
           "sha": "1c17fd5edf796f08b2ff20a61c7c3b00dae56ce2"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "node.config.json now throws an error for unknown fields.",
+          "topic": "Other updates",
+          "sha": "5d578c5cfd7f4b10966d678c3d8f618889547432"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled nghttp2 HTTP/2 library is updated to 1.69.0.",
+          "topic": "Networking and HTTP",
+          "sha": "5320a1b96f4820e53c33dccb3019c14cf7260af3"
+        },
+        {
+          "kind": "New",
+          "text": "DynamicLibrary objects support Symbol.dispose.",
+          "topic": "Other updates",
+          "sha": "61db2609e3c45affbe6170b8b3b6014002c8fca1"
+        }
+      ]
     }
   ]
 }

@@ -177,6 +177,48 @@
           "sha": "d64f5b6a096088f1739ecd0e8c2f7182a0e90ce7"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "File streams now accept a windowsHandle option.",
+          "topic": "Highlights",
+          "sha": "d9d4446bec644d48c7d9c8fbc890f17cadb11d87"
+        },
+        {
+          "kind": "New",
+          "text": "sqlite adds a close method to StatementSync.",
+          "topic": "Other updates",
+          "sha": "51c0d9407211b433ded3dfb65061a6fa003d2dd7"
+        },
+        {
+          "kind": "New",
+          "text": "StatementSync supports Symbol.dispose in sqlite.",
+          "topic": "Other updates",
+          "sha": "04c104a725a254027d2c984fbb937425904f8d23"
+        },
+        {
+          "kind": "Improved",
+          "text": "The net.BlockList class has improved performance.",
+          "topic": "Networking and HTTP",
+          "sha": "27d6cfa9b2232df1482b8f2e281857530ff86d43"
+        },
+        {
+          "kind": "Fixed",
+          "text": "WritableStream abort handling is fixed for recursive aborts.",
+          "topic": "Streams",
+          "sha": "6c862f4c6f35821356bb237505a4fd076ba9968b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "zlib rejects ZIP archives with ambiguous ends.",
+          "topic": "Other updates",
+          "sha": "295e4cddebeaf32b3a6fb57bd5526227d24e32b0"
+        }
+      ]
     }
   ]
 }

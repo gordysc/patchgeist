@@ -232,6 +232,48 @@
           "sha": "0d7f1e2c84eca65df7dee890d9c30e2a841c030a"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 20,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The diagnostics channel module adds BoundedChannel and scopes.",
+          "topic": "Highlights",
+          "sha": "cb78a7f4840059e22452a79bebeda626b511bcaa"
+        },
+        {
+          "kind": "New",
+          "text": "The fs.statfs result now includes an frsize field.",
+          "topic": "File system",
+          "sha": "f8ee196c15784c372f30bfbb7d70956fc4d7eb63"
+        },
+        {
+          "kind": "New",
+          "text": "Ed25519 now supports a context parameter.",
+          "topic": "Crypto",
+          "sha": "9df9b66c187efb1d7c56ffe627f05f987228586d"
+        },
+        {
+          "kind": "New",
+          "text": "The inspector protocol adds a Target.getTargets method.",
+          "topic": "Diagnostics",
+          "sha": "bf452bb0af57b859f2f907329ef4c2a71f09b5e7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "QUIC fixes several bugs and adds some missing functionality.",
+          "topic": "Networking and HTTP",
+          "sha": "57186e58277b7b0235d5e439356c3e2ab811d3e0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled root certificates are updated to NSS 3.121.",
+          "topic": "Crypto",
+          "sha": "7e3c24480457bbe0883505f67535177548fe1b8e"
+        }
+      ]
     }
   ]
 }

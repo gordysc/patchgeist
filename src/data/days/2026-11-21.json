@@ -201,6 +201,36 @@
           "sha": "d9bbb1d595b8a1187cfa8953828b6e85fb2d652c"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Detached onread buffers are no longer reused.",
+          "topic": "Streams",
+          "sha": "08eff138e3f3a138a963a2998b68f832474cc8d0"
+        },
+        {
+          "kind": "New",
+          "text": "HTTP/2 now provides the setHeaders method that was missing.",
+          "topic": "Networking and HTTP",
+          "sha": "6d426a04946ad3a477e41a7e5555b04270e3ee0c"
+        },
+        {
+          "kind": "Improved",
+          "text": "ESM import() avoids dictionary-mode objects.",
+          "topic": "Modules and TypeScript",
+          "sha": "ce44266018462ef049446d9a343f0f83c7b8ec96"
+        },
+        {
+          "kind": "Improved",
+          "text": "The REPL redraws highlighted input once per chunk.",
+          "topic": "Other updates",
+          "sha": "a6dcfec1307c91a0a71b66612bed4eea5c283a50"
+        }
+      ]
     }
   ]
 }

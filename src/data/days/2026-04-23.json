@@ -358,6 +358,30 @@
           "sha": "012841816d1dedb07299d591fcf4b84318cde32d"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "HTTP proxy bypass matching handles leading-dot suffixes correctly.",
+          "topic": "Networking and HTTP",
+          "sha": "d44a71a25111dd0b73883fadb66cdef6b1414547"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The test runner fixes an edge case in suite reruns.",
+          "topic": "Test runner",
+          "sha": "633b9635b814e2fd5b98ad0e19473293614f3d24"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Crypto now rejects inherited key type names.",
+          "topic": "Crypto",
+          "sha": "800f5828dce64a16e2255315a0c29ea71c25d044"
+        }
+      ]
     }
   ]
 }

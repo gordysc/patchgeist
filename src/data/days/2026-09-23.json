@@ -290,6 +290,63 @@
           "sha": "90cb6a4bffc2ad3ac7a08fc0af9c086322c977d0"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 13,
+      "releases": [
+        "v22.23.3"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Node-API typed array creation now accepts SharedArrayBuffer.",
+          "topic": "Highlights",
+          "tag": "v22.23.3"
+        },
+        {
+          "kind": "New",
+          "text": "Node-API can create external SharedArrayBuffer values.",
+          "topic": "Other updates",
+          "tag": "v22.23.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled OpenSSL is updated to version 3.5.8 for this release.",
+          "topic": "Dependencies",
+          "tag": "v22.23.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled npm is upgraded to version 10.9.9 for this release.",
+          "topic": "Dependencies",
+          "tag": "v22.23.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Freeing one environment no longer breaks JavaScript in sibling environments.",
+          "topic": "Other updates",
+          "sha": "6dfe4eb0f075639cb285a10ef9b074e7a8483f4c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Crypto availability checks use the current FIPS state.",
+          "topic": "Crypto",
+          "sha": "18c2b337af78c15112ffd522088904a38bef76f6"
+        },
+        {
+          "kind": "New",
+          "text": "ZipProvider in the vfs module now supports recursive readdir.",
+          "topic": "File system",
+          "sha": "3d85c94cfaddf661b5fe7a859d4ee08a08797924"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The --vfs-mount flag is removed, and the load mount point is pinned.",
+          "topic": "File system",
+          "sha": "28994575bcd7a7f10d1c9ca1046c8391571f9448"
+        }
+      ]
     }
   ]
 }

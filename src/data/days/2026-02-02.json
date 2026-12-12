@@ -176,6 +176,36 @@
           "sha": "1a05ee941e7df648cd8349237cde824341a1bbdb"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Socket gains setTOS and getTOS methods for reading and setting the IP type of service.",
+          "topic": "Highlights",
+          "sha": "5212c07147ed98bb5eae94211b8c7fab3be9964a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Module resolve hooks no longer run twice for imported CommonJS modules.",
+          "topic": "Modules and TypeScript",
+          "sha": "f4646a7f4be0c9f650ad50ea02c705387300b912"
+        },
+        {
+          "kind": "Improved",
+          "text": "Streaming TextDecoder takes a faster path for UTF-8 input.",
+          "topic": "Performance",
+          "sha": "e43ac89fb72dfa16263eccdd823ffd145dfe45d5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Single executable applications print error details when filesystem operations fail.",
+          "topic": "Diagnostics",
+          "sha": "8e41b8d0c2d4e6312a6b8d2ebe17b7f211020532"
+        }
+      ]
     }
   ]
 }

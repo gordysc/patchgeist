@@ -355,6 +355,36 @@
           "sha": "c581fe06177aa8f2e6db5af0d9a1ef0755bfaeed"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Child processes now inherit a reassigned process.env.",
+          "topic": "Highlights",
+          "sha": "2aef805afe091f0c6e28b756cf85b97b8b6ab87f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "fs.readFile stays abortable when reading non-regular files.",
+          "topic": "File system",
+          "sha": "6c8a69762fea643c1f210e663d98aa360e9f2102"
+        },
+        {
+          "kind": "Fixed",
+          "text": "cpSync() no longer aborts when the destination is a dangling symlink.",
+          "topic": "File system",
+          "sha": "19f2d8e735c8c064ad70e0fbe395d7e25a37213e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "fs resolves symlinks before parent path components.",
+          "topic": "File system",
+          "sha": "40aad9ed15d3f67e10982e8c63c88fb92b7d01d2"
+        }
+      ]
     }
   ]
 }

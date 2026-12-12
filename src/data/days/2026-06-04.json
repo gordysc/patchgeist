@@ -260,6 +260,30 @@
           "sha": "3da05d01a7c702cd635da1680a38e8bb7034e6fb"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Watch mode cancels a pending restart when it shuts down.",
+          "topic": "Highlights",
+          "sha": "cb8eebf21868ee0b36a5366387edf9730679f08f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Type-stripped CommonJS files report a file URL as their source URL.",
+          "topic": "Modules and TypeScript",
+          "sha": "4219808375c022da1defb4e402fb785f91c6ed50"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stateless transform streams take a fast path when flushing results.",
+          "topic": "Streams",
+          "sha": "5f727fdc89c06782652bfbf6a4d05ade1db3d2c8"
+        }
+      ]
     }
   ]
 }

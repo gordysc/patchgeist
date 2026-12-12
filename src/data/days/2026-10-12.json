@@ -210,6 +210,30 @@
           "sha": "ea7604ac5f307a5513cef69cae2cc0edbac717a5"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The bundled SQLite is updated to version 3.54.0.",
+          "topic": "Highlights",
+          "sha": "cca493709358aaf9dbdd8fbeb7f677d362f5cadf"
+        },
+        {
+          "kind": "Improved",
+          "text": "HTTP makes fewer allocations for raw header names.",
+          "topic": "Networking and HTTP",
+          "sha": "e2bc15692e44687028cdc28f727e65083e3d058f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "AbortSignal.any() no longer leaks memory with nested composite signals.",
+          "topic": "Other updates",
+          "sha": "1d3b65d1014e61beef94f18e2dfe514e47c6f59d"
+        }
+      ]
     }
   ]
 }

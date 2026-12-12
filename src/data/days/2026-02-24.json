@@ -203,6 +203,76 @@
           "sha": "4d124e4a9b755d012eb81c9a44746eaaedacc9c1"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 11,
+      "releases": [
+        "v25.7.0",
+        "v24.14.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "http2 accepts an http1Options option for configuring HTTP/1 fallback.",
+          "topic": "Highlights",
+          "tag": "v25.7.0"
+        },
+        {
+          "kind": "New",
+          "text": "Single executable applications can use an ES module as their entry point.",
+          "topic": "Modules and TypeScript",
+          "tag": "v25.7.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The sqlite module is marked as a release candidate.",
+          "topic": "Other updates",
+          "tag": "v25.7.0"
+        },
+        {
+          "kind": "New",
+          "text": "Duplex.toWeb() takes a readableType option in place of the type option.",
+          "topic": "Streams",
+          "tag": "v25.7.0"
+        },
+        {
+          "kind": "New",
+          "text": "The test runner shows the interrupted test when it receives SIGINT.",
+          "topic": "Test runner",
+          "tag": "v25.7.0"
+        },
+        {
+          "kind": "New",
+          "text": "Node.js 24 adds an ignore option to fs.watch.",
+          "topic": "File system",
+          "tag": "v24.14.0"
+        },
+        {
+          "kind": "New",
+          "text": "Node.js 24 adds http.setGlobalProxyFromEnv() for global proxy setup.",
+          "topic": "Networking and HTTP",
+          "tag": "v24.14.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Node.js 24 enables defensive mode for sqlite by default.",
+          "topic": "Other updates",
+          "tag": "v24.14.0"
+        },
+        {
+          "kind": "New",
+          "text": "The test runner exposes a worker ID for concurrent test execution.",
+          "topic": "Test runner",
+          "sha": "2ebe49600efb1e1073a14207feb9272795fcbd76"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Crypto no longer dereferences a null pointer when creating an OpenSSL BIO method fails.",
+          "topic": "Crypto",
+          "sha": "84d1e6cb0d43a1f29bea4d28829d77a1de937634"
+        }
+      ]
     }
   ]
 }

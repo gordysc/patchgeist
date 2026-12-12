@@ -228,6 +228,24 @@
           "sha": "f640326e31c3b3b6ed7930e1361a36a16e5ae14d"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The repl module now supports customizable error handling.",
+          "topic": "Highlights",
+          "sha": "5e3951e0add844c3c4ef73c5b4456b162491ef60"
+        },
+        {
+          "kind": "Improved",
+          "text": "TypeScript typings for TypedArray types are streamlined.",
+          "topic": "Modules and TypeScript",
+          "sha": "5e417551e2dbfff0664c4783df16cc32fd8625e5"
+        }
+      ]
     }
   ]
 }

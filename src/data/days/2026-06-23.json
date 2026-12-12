@@ -210,6 +210,70 @@
           "sha": "02556f9caf068ecfe8cb18c494a0875c29ee93f2"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 15,
+      "releases": [
+        "v24.18.0",
+        "v22.23.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The Buffer.poolSize default increases to 64 KiB in this release.",
+          "topic": "Highlights",
+          "tag": "v24.18.0"
+        },
+        {
+          "kind": "New",
+          "text": "crypto.diffieHellman accepts key data directly.",
+          "topic": "Crypto",
+          "tag": "v24.18.0"
+        },
+        {
+          "kind": "New",
+          "text": "Web Cryptography adds TurboSHAKE and KangarooTwelve algorithms.",
+          "topic": "Crypto",
+          "tag": "v24.18.0"
+        },
+        {
+          "kind": "New",
+          "text": "HTTP adds writeInformation to send arbitrary 1xx status codes.",
+          "topic": "Networking and HTTP",
+          "tag": "v24.18.0"
+        },
+        {
+          "kind": "New",
+          "text": "The inspector exposes precise coverage start to the JavaScript runtime.",
+          "topic": "Diagnostics",
+          "tag": "v24.18.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 22.23.1 fixes an unexpected behavior from the 22.23.0 security release.",
+          "topic": "Other updates",
+          "tag": "v22.23.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Test runner coverage failures come with better diagnostics.",
+          "topic": "Test runner",
+          "sha": "266e1658b0c37df6fba3e4eda09bee3da35f2ed5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "EdDSA verification now rejects small-order points.",
+          "topic": "Crypto",
+          "sha": "29890721cda51eeb64f4079143d55b69333599c2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "util.inspect no longer runs out of memory in color stack formatting.",
+          "topic": "Other updates",
+          "sha": "ff58f43f453a90602ed2ab9ee357f370a29787d5"
+        }
+      ]
     }
   ]
 }

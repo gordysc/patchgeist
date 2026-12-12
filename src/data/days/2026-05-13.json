@@ -195,6 +195,27 @@
           "sha": "b7d3b74f1c16ff22cfa0f7f1ed4ce12f8521c053"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 8,
+      "releases": [
+        "v22.22.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Node.js 22.22.3 “Jod” (LTS) is released as a patch update to the Jod line.",
+          "topic": "Highlights",
+          "tag": "v22.22.3"
+        },
+        {
+          "kind": "New",
+          "text": "Node-API can create typed arrays over a SharedArrayBuffer.",
+          "topic": "Other updates",
+          "sha": "c24e552cc9b6aa02517feddbe6a785a04c8ad7f3"
+        }
+      ]
     }
   ]
 }

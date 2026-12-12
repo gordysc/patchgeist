@@ -265,6 +265,48 @@
           "sha": "9b16ed050a699cf51e4d85e600ffaeb265ee1a0d"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Synchronous random number generation in the crypto module is faster.",
+          "topic": "Highlights",
+          "sha": "52b68e01a0e49110811e42dc7f96ef3f76139952"
+        },
+        {
+          "kind": "Improved",
+          "text": "FFI 64-bit arguments now accept safe integer numbers.",
+          "topic": "Other updates",
+          "sha": "617e082ff20a486031df2ca117bb5f1cb226df32"
+        },
+        {
+          "kind": "Fixed",
+          "text": "util.inspect indents detached DataView output correctly.",
+          "topic": "Other updates",
+          "sha": "1ee5d29c7590e0d82d53a605687f13e0b6510355"
+        },
+        {
+          "kind": "Improved",
+          "text": "HTTP responses no longer use dictionary-mode objects internally.",
+          "topic": "Networking and HTTP",
+          "sha": "b933d20c3fea1b3e324ac0fefc2fa25aa8a0d81a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The --process-timeout message is corrected when process exit is waiting.",
+          "topic": "Other updates",
+          "sha": "e21f81228d9597d3592c34d3b21a5bd456a3e940"
+        },
+        {
+          "kind": "Improved",
+          "text": "The async hooks module no longer includes the legacy AsyncLocalStorage implementation.",
+          "topic": "Other updates",
+          "sha": "984aa0c25e1ad64f4e80bb76ad438cdf3330b834"
+        }
+      ]
     }
   ]
 }

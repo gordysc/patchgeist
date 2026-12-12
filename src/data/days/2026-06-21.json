@@ -117,6 +117,36 @@
           "sha": "5d1e649aeadff3fe03aae8b87af3f21a5eec1719"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Writable.toWeb reports the correct desiredSize for non-object-mode streams.",
+          "topic": "Highlights",
+          "sha": "ca406b2b9a2f15fb5c013ca2ac4342878dacbe64"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Windows, fs no longer treats EPERM as ENOTEMPTY.",
+          "topic": "File system",
+          "sha": "665daeb54cc7da48f398c74971f633144091bcb4"
+        },
+        {
+          "kind": "Improved",
+          "text": "The domain module is rebuilt on AsyncLocalStorage.",
+          "topic": "Other updates",
+          "sha": "2c4356cedfa2c0e3d44a9b32a28814f2cea16914"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Deprecation DEP0198 has been moved to End-of-Life.",
+          "topic": "Other updates",
+          "sha": "b116861e884f853cf9c47c7536aa44ae5cb265e0"
+        }
+      ]
     }
   ]
 }

@@ -584,6 +584,42 @@
       "releases": [
         "v2026.12.2"
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "http server.close() now accepts a timeout option.",
+          "topic": "Highlights",
+          "sha": "42a47bafb51ed21764cd8158cf2a740637713c4b"
+        },
+        {
+          "kind": "Breaking",
+          "text": "quic sendDatagram no longer takes a promise argument.",
+          "topic": "Networking and HTTP",
+          "sha": "95ae1c8d5014678da06300292e06c85dd7b18ea1"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled OpenSSL sources are upgraded to version 4.1.1.",
+          "topic": "Dependencies",
+          "sha": "e69bcd986aa2425b2281020572ff66694017fe25"
+        },
+        {
+          "kind": "Fixed",
+          "text": "TLS SNI matching now ignores a trailing dot in server names.",
+          "topic": "Networking and HTTP",
+          "sha": "2e869ea8d8a21c9eceaeb53d6de88c008c196741"
+        },
+        {
+          "kind": "Fixed",
+          "text": "zlib init() now throws when a write is still in progress.",
+          "topic": "Streams",
+          "sha": "9cf1a9c6c2182466554284ac47ff633377ba47c6"
+        }
+      ]
     }
   ]
 }

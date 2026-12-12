@@ -226,6 +226,18 @@
           "topic": "WhatsApp"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Port reuse between cluster workers is fixed.",
+          "topic": "Highlights",
+          "sha": "903f64796e65324db71ddedee5216a0704f42c1a"
+        }
+      ]
     }
   ]
 }

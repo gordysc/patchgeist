@@ -232,6 +232,60 @@
           "sha": "6688779d364b48a06563ae6824eff7e60f020140"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "QUIC supports negotiating among multiple ALPN protocols.",
+          "topic": "Highlights",
+          "sha": "90e12f247c449aefd12abfde285f8aa98ec1f847"
+        },
+        {
+          "kind": "New",
+          "text": "The v8 module now includes a heap profile API for taking heap profiles.",
+          "topic": "Highlights",
+          "sha": "f8b79a13bbc0b9b446e1f0f2ef93a97246db5c1b"
+        },
+        {
+          "kind": "New",
+          "text": "QUIC gains SNI support along with several TLS context improvements.",
+          "topic": "Networking and HTTP",
+          "sha": "6724cc65af11aa44cc4b0b6e6c3abac08d80b2e3"
+        },
+        {
+          "kind": "New",
+          "text": "fs.stat() accepts a signal option for aborting the call.",
+          "topic": "File system",
+          "sha": "7b6a07220fb6b16d977aa0e035cee34d69fc5e0b"
+        },
+        {
+          "kind": "New",
+          "text": "crypto.diffieHellman() now accepts key data as input.",
+          "topic": "Crypto",
+          "sha": "1b5dc9bbc5bef5536297a7361e7ebb342a2a29a8"
+        },
+        {
+          "kind": "New",
+          "text": "The util module can colorize text using hex color values.",
+          "topic": "Other updates",
+          "sha": "f01f79ea7c7f330a38ffe973c6a83ddfb058a6b5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stream duplexify is less susceptible to prototype pollution.",
+          "topic": "Streams",
+          "sha": "b52102f11db4bd312cde43387b4860af2b3ae5ef"
+        },
+        {
+          "kind": "Fixed",
+          "text": "assert and util fix stale memo entries for nested cycles.",
+          "topic": "Other updates",
+          "sha": "8db9d43c456bb4ef815b21f9337dcb55d6c91b13"
+        }
+      ]
     }
   ]
 }

@@ -663,6 +663,89 @@
         "v2026.12.7",
         "v2026.12.6"
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 30,
+      "releases": [
+        "v26.15.0",
+        "v24.24.0",
+        "v22.24.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "TLS sockets reset their authorized state when they renegotiate.",
+          "topic": "Security",
+          "tag": "v26.15.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Parsing public PEM no longer triggers prompts.",
+          "topic": "Security",
+          "tag": "v26.15.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "TLS server identity checks now handle bracketed IPv6 addresses.",
+          "topic": "Security",
+          "tag": "v26.15.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "HTTP/2 keeps FileHandle objects alive while reads are still in flight.",
+          "topic": "Security",
+          "tag": "v26.15.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 24 also gets the TLS renegotiation and bracketed IPv6 server identity fixes.",
+          "topic": "Security",
+          "tag": "v24.24.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 24 also gets the fix that keeps FileHandle objects alive during in-flight reads.",
+          "topic": "Security",
+          "tag": "v24.24.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 22 also gets the fix for prompts when parsing public PEM keys.",
+          "topic": "Security",
+          "tag": "v22.24.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js 22 also gets the TLS renegotiation fix that resets the authorized state.",
+          "topic": "Security",
+          "tag": "v22.24.0"
+        },
+        {
+          "kind": "New",
+          "text": "Node.js adds an experimental node:yaml module.",
+          "topic": "Modules and TypeScript",
+          "sha": "ba634119e7f8f0a6efcf93b98106f29270907d48"
+        },
+        {
+          "kind": "New",
+          "text": "The inspector and http modules now support HTTP request bodies.",
+          "topic": "Diagnostics",
+          "sha": "f6a2e39fceaa1cc23023c767fd9a19465ab0d3e9"
+        },
+        {
+          "kind": "New",
+          "text": "The net BoundSocket now accepts an abort signal.",
+          "topic": "Networking and HTTP",
+          "sha": "30718d411d52f37b9638be3ea29b9230b22f5dc4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "RSA-PSS is now preserved in legacy certificate public keys.",
+          "topic": "Crypto",
+          "sha": "450ecb27e682b9663770e4a936f9f0308fb6231d"
+        }
+      ]
     }
   ]
 }

@@ -158,6 +158,30 @@
           "sha": "5d01be10707f5f73342f75ff2e85e564ef5bf92c"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "node inspect now shows inspector failures while in probe mode.",
+          "topic": "Highlights",
+          "sha": "3553a34c2c596d9b1974e826b3a97bd25ec397d9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Writable.toWeb no longer hangs when drain happens synchronously.",
+          "topic": "Streams",
+          "sha": "7e7bde86b3c31c999c17e15352dc6ccc570fc3c1"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled npm package is upgraded to version 11.15.0.",
+          "topic": "Other updates",
+          "sha": "fa0aadc271e924914b548acde1950d636eca1e8e"
+        }
+      ]
     }
   ]
 }

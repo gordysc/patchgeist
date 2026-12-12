@@ -163,6 +163,18 @@
           "sha": "411d5fda587c5ae44735550f9a23fe224de5da9f"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "assert.deepEqual no longer fails when loosely comparing arrays that contain undefined and null.",
+          "topic": "Highlights",
+          "sha": "27a7bbc624e4751ca53cd8736336f1ed78cbd1ca"
+        }
+      ]
     }
   ]
 }

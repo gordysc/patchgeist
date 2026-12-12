@@ -351,6 +351,54 @@
           "sha": "872c9ba2bbd58321977fac595996dd0b633f8c11"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 30,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Recursive mkdir no longer retries ENOENT forever.",
+          "topic": "File system",
+          "sha": "69f3ae9e8a66e601acde539f7df8690f0d41653f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Spawning a child process builds its default environment block in one native pass.",
+          "topic": "Performance",
+          "sha": "bd83a5cd7a80c3b4b1378fd66c700bff9752847f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "ffi rejects unsafe integers used as a length or offset.",
+          "topic": "Other updates",
+          "sha": "b9bb1bd36c4fac33d986326edb8f1943168d205d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Digest output encodings are now validated in crypto.",
+          "topic": "Crypto",
+          "sha": "718f044f078fc3c79cd1701ff276f958a246bdb1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Cipher and Decipher update now validate their input encoding.",
+          "topic": "Crypto",
+          "sha": "127f79a9118548eb2a334131cf4cb3be24b09de8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Builds without SSL and SQLite compile again.",
+          "topic": "Platforms",
+          "sha": "fa3e4c9406a635d32599845ceacd16fd2614e2be"
+        },
+        {
+          "kind": "Fixed",
+          "text": "ffi no longer has a use-after-free when it prepares a function.",
+          "topic": "Other updates",
+          "sha": "f71d6441ced93dd6f5e4386c5fb4de0fe146768a"
+        }
+      ]
     }
   ]
 }

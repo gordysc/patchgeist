@@ -144,6 +144,24 @@
           "sha": "8fd7505a34f1592e0aa22ee2507283100ad5cfc5"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "require() of imports with a package map is fixed.",
+          "topic": "Highlights",
+          "sha": "6b07f2fb5d685c23f600049f5a44d0d5fd8ca657"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The diagnostics channel module uses the correct default callback context.",
+          "topic": "Diagnostics",
+          "sha": "cbac135e5aa56af5eb50793dff550d0b27d1fda8"
+        }
+      ]
     }
   ]
 }

@@ -258,6 +258,30 @@
           "sha": "098b72910dea29f47f150719bf2fcd713e670680"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "OutgoingMessage emits the drain event only after its buffers have drained.",
+          "topic": "Highlights",
+          "sha": "c21c6645587a652a52dc045aafe3e0c7169a9a96"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The Blob constructor now rejects SharedArrayBuffer input, as the specification requires.",
+          "topic": "Other updates",
+          "sha": "9390c810d1885aca677b1d0d2b661a77e787aa94"
+        },
+        {
+          "kind": "Improved",
+          "text": "http.ClientRequest now merges its options more defensively.",
+          "topic": "Networking and HTTP",
+          "sha": "e0200f2d73ae0f112c32ff55ae4ab8af18106b5f"
+        }
+      ]
     }
   ]
 }

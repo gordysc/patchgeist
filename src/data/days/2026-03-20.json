@@ -233,6 +233,24 @@
           "sha": "c6968c39d6c24b13d8a259ba5025ae20d3c21950"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The bundled ICU library is updated to version 78.3.",
+          "topic": "Highlights",
+          "sha": "7547e795ef700e1808702fc2851a0dcc3395a065"
+        },
+        {
+          "kind": "Improved",
+          "text": "SubtleCrypto.supports is now enumerable, so property listings include it.",
+          "topic": "Crypto",
+          "sha": "69fdff9d30f4794f503a1700d16b07d20455248f"
+        }
+      ]
     }
   ]
 }

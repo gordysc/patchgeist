@@ -132,6 +132,54 @@
           "sha": "9bb0e452d9bb6f55947bb984fa1125af6a04b785"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 33,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The permission model gains an --allow-env flag.",
+          "topic": "Highlights",
+          "sha": "f378cfcfbfcb673d942ec60d6fb75fbb2a125796"
+        },
+        {
+          "kind": "New",
+          "text": "Web Worker module entries now have TypeScript types stripped.",
+          "topic": "Modules and TypeScript",
+          "sha": "db1e36b8dd7e6ab9bd2ddbfd8d7a6bbc7bdce5f4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "events.addAbortListener now works with signals that are already aborted.",
+          "topic": "Other updates",
+          "sha": "261c8a196cea84c4ffcb119545520a11fc28318e"
+        },
+        {
+          "kind": "Improved",
+          "text": "querystring default parsing and unescaping are faster.",
+          "topic": "Performance",
+          "sha": "6a6e09e834433d7c8f75ba45ad79fea9e76473c6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "fs no longer crashes on a negative zero file descriptor.",
+          "topic": "File system",
+          "sha": "1e17275dea7a1af3b23681bfdf9393d9416dc9dc"
+        },
+        {
+          "kind": "Fixed",
+          "text": "zlib preserves Brotli parameters and dictionary across reset.",
+          "topic": "Other updates",
+          "sha": "1e0167d7d60b3b3de5be4a80d164fd4bf990acd3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "stream pipeline no longer deadlocks at its tail function.",
+          "topic": "Streams",
+          "sha": "31e841f05633513db165eeaa8f51986d6932f8ca"
+        }
+      ]
     }
   ]
 }

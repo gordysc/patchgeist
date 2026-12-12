@@ -186,6 +186,24 @@
           "sha": "57326f72e6118e120ebca53fd0406bc074424a6c"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "During connection setup, synchronous destroy calls on a socket are deferred.",
+          "topic": "Networking and HTTP",
+          "sha": "d8c00ad316e2ae25322b2f1c405a902384d2867d"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled undici HTTP client is updated to version 7.21.0.",
+          "topic": "Dependencies",
+          "sha": "9afa802892c134d32211000e60f69c8db82b5e5c"
+        }
+      ]
     }
   ]
 }

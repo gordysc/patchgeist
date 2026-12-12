@@ -153,6 +153,24 @@
           "topic": "Command line"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The permission model now supports v8.setHeapSnapshotNearHeapLimit.",
+          "topic": "Highlights",
+          "sha": "396aad0fc3d50ad97dcaf82c5448ea9b5761550a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "http server connection checks now guard against invalid timeout values.",
+          "topic": "Networking and HTTP",
+          "sha": "0012a77503d5116c03ae75e0dc92a36975e58b5a"
+        }
+      ]
     }
   ]
 }

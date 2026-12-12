@@ -71,6 +71,30 @@
           "sha": "129e0a8cf07cb158a09282c02612f96700fc4456"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Aborting a merged stream now works when some of its sources are still pending.",
+          "topic": "Highlights",
+          "sha": "b09d07df10ecd3fb67df349583de8435639c8fc4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stream iterator consumers now reject when the operation is aborted.",
+          "topic": "Streams",
+          "sha": "b59def5e8113382ac0ba1931c0168677bb2a1761"
+        },
+        {
+          "kind": "Improved",
+          "text": "WHATWG streams have less overhead per chunk.",
+          "topic": "Streams",
+          "sha": "cc05d1cf585cc40edbb953d7674a672dd706f2ad"
+        }
+      ]
     }
   ]
 }

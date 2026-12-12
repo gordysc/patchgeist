@@ -168,6 +168,18 @@
           "sha": "5fc9918a20d56a52b31040cefb321231072dba5c"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Long subpath imports no longer fail on Windows.",
+          "topic": "Modules and TypeScript",
+          "sha": "e419afd50c6bc8c6d41188f1affda3a3ef662267"
+        }
+      ]
     }
   ]
 }

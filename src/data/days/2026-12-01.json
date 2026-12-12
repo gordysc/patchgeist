@@ -288,6 +288,42 @@
           "sha": "042f57ab42d11171aa3ffdd987754403c8c10d54"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "node --run now forwards signals to the scripts it starts.",
+          "topic": "Highlights",
+          "sha": "020cb3ce4e10989b6a98c756993b1bb26ddf9e77"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The dotenv parser now handles empty values and indented comments correctly.",
+          "topic": "Other updates",
+          "sha": "0298e4580e8d929446760e65c9494b2130d17454"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Destroying an HTTP/2 compat request now also destroys its stream.",
+          "topic": "Networking and HTTP",
+          "sha": "408fdc5efbef29da2fece096638e3f12af43f66b"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled V8 engine is patched to version 15.8.62.81.",
+          "topic": "Dependencies",
+          "sha": "f2d935671c6b65337d66bb920384c15adabd5b4b"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled undici HTTP client is updated to version 8.14.0.",
+          "topic": "Dependencies",
+          "sha": "57b14a035afe546e47f7a8742c87d88caf46e345"
+        }
+      ]
     }
   ]
 }

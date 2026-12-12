@@ -138,6 +138,30 @@
           "sha": "5cc0bc936c4d6e2d9cf54ac81895a320e0cd0fbb"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The bundled ngtcp2 QUIC library is updated to 1.21.0.",
+          "topic": "Highlights",
+          "sha": "b4387bd540ef850ab25f9a5baf9efb33bd255d1a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Crypto key generation now recognizes raw key formats.",
+          "topic": "Crypto",
+          "sha": "c3042c605bed92aa357f6377441ecc3bd9fc8eb8"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled simdjson library is updated to 4.5.0.",
+          "topic": "Dependencies",
+          "sha": "bdd109985d7460c6af8b71602b05b8f673b08c81"
+        }
+      ]
     }
   ]
 }

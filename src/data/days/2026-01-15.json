@@ -221,6 +221,30 @@
           "sha": "5599603bdb18ba13ad51c8906a590abce1d23c44"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The test runner now supports expecting a test case to fail.",
+          "topic": "Highlights",
+          "sha": "538aebfa5d7b28c9f569c0ea52fca10d15c8aa3c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Watch mode now restarts after an ES module syntax error.",
+          "topic": "Modules and TypeScript",
+          "sha": "1654684633aff288d9214352fbd94de4d4cca58b"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled SQLite library is updated to version 3.51.2.",
+          "topic": "Dependencies",
+          "sha": "cab20f2396ed2c38b0001642c49d998354d70eb2"
+        }
+      ]
     }
   ]
 }

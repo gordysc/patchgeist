@@ -290,6 +290,48 @@
           "sha": "5a4b79d41945fdab19ad2fb58b35efa9e27b00fc"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The internal QUIC implementation is now complete.",
+          "topic": "Highlights",
+          "sha": "cf91d181fbd00899790852c510bcf4522e8084ea"
+        },
+        {
+          "kind": "Fixed",
+          "text": "node:sqlite now keeps the source database alive during a backup.",
+          "topic": "Highlights",
+          "sha": "b5da7515f9d9b8d3daf561b9b5beba78055db194"
+        },
+        {
+          "kind": "Fixed",
+          "text": "module.builtinModules omits node:ffi unless the experimental FFI API is enabled.",
+          "topic": "Modules and TypeScript",
+          "sha": "2f5d7e77def6f501cc230f40f993d4d3446f177e"
+        },
+        {
+          "kind": "Improved",
+          "text": "SubtleCrypto.supports is more accurate about which algorithms it reports as supported.",
+          "topic": "Crypto",
+          "sha": "0bd46c151be7cc50369180e70b0745755077ea03"
+        },
+        {
+          "kind": "Improved",
+          "text": "Web Crypto algorithm normalization runs faster on the SubtleCrypto call path.",
+          "topic": "Performance",
+          "sha": "e46e0d1679de2d527d949213c21c0dff749872bc"
+        },
+        {
+          "kind": "Improved",
+          "text": "Promise.race skips a JavaScript callback for losing promises that have already settled.",
+          "topic": "Performance",
+          "sha": "1aebbdef06065cef6566525ca4a042ffb8fb5308"
+        }
+      ]
     }
   ]
 }

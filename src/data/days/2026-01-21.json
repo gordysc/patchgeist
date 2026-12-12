@@ -245,6 +245,36 @@
           "sha": "fd918bf6bf6ecaf8c09c488969ec39e4402551b9"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Converting bytes to UTF-8 strings is faster.",
+          "topic": "Highlights",
+          "sha": "77e8d443acd9b31ea174a146ab4dd03bd30b50e6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Buffer methods now work on plain Uint8Array instances.",
+          "topic": "Other updates",
+          "sha": "dc04bf6761e3860d9000f4b5bb3bcd73afc5f5a2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Readable streams now read one buffer at a time.",
+          "topic": "Streams",
+          "sha": "fadb214d9574a4d77d9e2bccdbe8e7b86e53e52f"
+        },
+        {
+          "kind": "Improved",
+          "text": "QUIC is now built only behind a compile-time flag.",
+          "topic": "Other updates",
+          "sha": "853277a9e22a88307ca7b9fde0025635e368253c"
+        }
+      ]
     }
   ]
 }

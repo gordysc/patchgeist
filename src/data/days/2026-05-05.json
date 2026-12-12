@@ -235,6 +235,87 @@
           "sha": "9abf01faf01b1118b0456104d0814c601201b7ce"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 13,
+      "releases": [
+        "v26.0.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The Temporal API is now enabled by default in Node.js 26, as a modern alternative to the legacy Date object.",
+          "topic": "Highlights",
+          "tag": "v26.0.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled V8 engine is updated to 14.6.202.33, which is part of Chromium 134.",
+          "topic": "Other updates",
+          "tag": "v26.0.0"
+        },
+        {
+          "kind": "New",
+          "text": "Map and WeakMap gain getOrInsert and getOrInsertComputed methods from V8 14.6.",
+          "topic": "Other updates",
+          "tag": "v26.0.0"
+        },
+        {
+          "kind": "New",
+          "text": "Iterator.concat is now available to sequence several iterators one after another.",
+          "topic": "Other updates",
+          "tag": "v26.0.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled Undici HTTP client is updated to 8.0.2, bringing new features and improvements.",
+          "topic": "Networking and HTTP",
+          "tag": "v26.0.0"
+        },
+        {
+          "kind": "New",
+          "text": "Node.js 26 enters Long Term Support in October, after six months as the Current release.",
+          "topic": "Other updates",
+          "tag": "v26.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "http.Server.prototype.writeHeader is now fully removed, so writeHead is the replacement.",
+          "topic": "Networking and HTTP",
+          "tag": "v26.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The legacy stream wrap, readable, writable, duplex, transform and passthrough modules are now fully removed.",
+          "topic": "Streams",
+          "tag": "v26.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "module.register is runtime-deprecated and the --experimental-transform-types flag is removed.",
+          "topic": "Modules and TypeScript",
+          "tag": "v26.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Building Node.js now requires GCC 13.2 and no longer supports Python 3.9.",
+          "topic": "Platforms",
+          "tag": "v26.0.0"
+        },
+        {
+          "kind": "New",
+          "text": "The KeyObject APIs now accept raw key formats.",
+          "topic": "Crypto",
+          "tag": "v26.0.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Suite hooks no longer fail when their suite is marked todo.",
+          "topic": "Test runner",
+          "sha": "480ee085f28c5915c3fb3b4cea3a723d9cf2ea26"
+        }
+      ]
     }
   ]
 }

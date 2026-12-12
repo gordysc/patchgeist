@@ -95,6 +95,24 @@
           "sha": "b72634f56de85e297de7a2478c70ff1ae29b4032"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Errors from Hash stream transforms are handled instead of left unhandled.",
+          "topic": "Highlights",
+          "sha": "120c2a45586f1c7f46f299d9aa0a4d1da7fed71f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The quic module exports listEndpoints correctly again.",
+          "topic": "Other updates",
+          "sha": "2b750782ac54cfe6d5b2067102d215cf784858a2"
+        }
+      ]
     }
   ]
 }

@@ -215,6 +215,36 @@
           "sha": "bafd1d06c7b445af4d0d25fadea5bc02128e4e50"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The permission model keeps explicit fs grants when a covering directory is dropped.",
+          "topic": "Highlights",
+          "sha": "02bae370c1618609aa17bb8b29e0a749f8a042e5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Idle web streams skip their start and watcher work.",
+          "topic": "Streams",
+          "sha": "29bd7402f85f19bd7bbc064441661edd5de95752"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Single executable apps mount their vfs archive at layer 0 and in workers.",
+          "topic": "File system",
+          "sha": "ac9d85c4188369a866a02fbe896b56323510d657"
+        },
+        {
+          "kind": "Fixed",
+          "text": "querystring decodes values correctly after encoded keys.",
+          "topic": "Other updates",
+          "sha": "8cf60c5db126a3504b4abeb82143a4f0f1e11d88"
+        }
+      ]
     }
   ]
 }

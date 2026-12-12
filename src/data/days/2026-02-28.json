@@ -143,6 +143,18 @@
           "sha": "7ae683194f4645c1440a8bb9b6e67eb40689e3b7"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "TLS connections pass the keepAlive, keepAliveInitialDelay and noDelay options to the socket.",
+          "topic": "Highlights",
+          "sha": "6a3d358ca4111c8b43070d5e838d599bdff48d55"
+        }
+      ]
     }
   ]
 }

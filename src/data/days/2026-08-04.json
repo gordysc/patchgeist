@@ -237,6 +237,48 @@
           "sha": "1aedd8f37e0bd40e2a71f50824896e24f24b21d4"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 31,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "HTTP/2 default window sizes are increased.",
+          "topic": "Highlights",
+          "sha": "1576cb83b499e91cd0be24b759696490518f5672"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bundled npm is upgraded to version 11.19.0.",
+          "topic": "Dependencies",
+          "sha": "c8fa0b14665f3a8dfa530872b26ef5460311da2a"
+        },
+        {
+          "kind": "New",
+          "text": "FFI getRawPointer now accepts a SharedArrayBuffer.",
+          "topic": "Other updates",
+          "sha": "7cb4e7fc460b5f48d4dfc7e9120627f2563f95c8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A sqlite database can no longer be closed during callbacks.",
+          "topic": "Other updates",
+          "sha": "5cef7673ae3a98bca692bd449cb8afe49df4016a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The http writableFinished property and finish event are fixed after write errors.",
+          "topic": "Networking and HTTP",
+          "sha": "2ddade631a065b746035b5610be7e0302cfbf9f0"
+        },
+        {
+          "kind": "Improved",
+          "text": "pipeTo makes fewer allocations for each chunk.",
+          "topic": "Streams",
+          "sha": "3fc98b802ec22f86b0973e601f24a8cd1c354b63"
+        }
+      ]
     }
   ]
 }

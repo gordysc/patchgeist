@@ -142,6 +142,69 @@
           "sha": "61574eb50bd46e07057ffa430a2b8ba7cc699bd2"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 9,
+      "releases": [
+        "v26.3.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The permission module gains a new drop function, permission.drop.",
+          "topic": "Other updates",
+          "tag": "v26.3.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The default Buffer.poolSize increases to 64 KiB in this release.",
+          "topic": "Highlights",
+          "tag": "v26.3.0"
+        },
+        {
+          "kind": "New",
+          "text": "HTTP adds an httpValidation option to configure header value validation.",
+          "topic": "Networking and HTTP",
+          "tag": "v26.3.0"
+        },
+        {
+          "kind": "New",
+          "text": "The inspector exposes precise coverage start to the JavaScript runtime.",
+          "topic": "Diagnostics",
+          "tag": "v26.3.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bundled root certificates are updated to NSS 3.123.1.",
+          "topic": "Crypto",
+          "tag": "v26.3.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "HTTP/2 incomplete reads after a reset now report an error, and aborted is deprecated.",
+          "topic": "Networking and HTTP",
+          "sha": "5f9618049b27ecf6b6feae2580c916c5c5bf6fdc"
+        },
+        {
+          "kind": "Fixed",
+          "text": "pipeTo now handles writev completions that finish synchronously.",
+          "topic": "Streams",
+          "sha": "c126cbfd9b3fe39468531524afd8396b4d7528e2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Streams now handle falsy failure reasons from push writers.",
+          "topic": "Streams",
+          "sha": "37779fdf1cbe9c1d95828acb1ec6d6e30d4e38fe"
+        },
+        {
+          "kind": "Improved",
+          "text": "Converting Latin-1 strings to UTF-8 buffers takes a faster native path.",
+          "topic": "Performance",
+          "sha": "68130800586634f17812f3b0837d869a36725e98"
+        }
+      ]
     }
   ]
 }

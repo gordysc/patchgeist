@@ -99,6 +99,24 @@
           "topic": "Desktop"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Empty, foreign, or truncated --snapshot-blob files no longer crash Node.js.",
+          "topic": "Highlights",
+          "sha": "5f77f955d73a5eb139ac961f97fb094e7c7635c8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Two environments that share an IsolateData no longer abort the process.",
+          "topic": "Other updates",
+          "sha": "1105aec934b9a44d512e91d94157be0ef5a82568"
+        }
+      ]
     }
   ]
 }

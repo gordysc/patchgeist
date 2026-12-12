@@ -126,6 +126,18 @@
           "sha": "60661441b1c231115d090607dd18fedb87d9f8ac"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The bundled undici is updated to version 7.19.0.",
+          "topic": "Highlights",
+          "sha": "b7bf7fef2659feb42fae468565cdb164149ee1bb"
+        }
+      ]
     }
   ]
 }

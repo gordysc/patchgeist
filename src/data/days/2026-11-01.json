@@ -133,6 +133,18 @@
           "sha": "076b9257b799af025ccc8474e336caf53703dfc5"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Buffer UTF-8 fast calls now apply only to safe one-byte strings.",
+          "topic": "Highlights",
+          "sha": "bf246cf4b5b157c81a093f1feb9c9c814d030b2f"
+        }
+      ]
     }
   ]
 }

@@ -255,6 +255,42 @@
           "sha": "58ad617e6433a0e2cbce9a8bff61c24b3dfb864e"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Node.js adds a --max-heap-size command line option.",
+          "topic": "Highlights",
+          "sha": "ddecee7447ee75e11c0a6c9135978a53c281227b"
+        },
+        {
+          "kind": "Improved",
+          "text": "require.resolve now runs through hooks added with module.registerHooks().",
+          "topic": "Modules and TypeScript",
+          "sha": "dd400b9f12f9a20d9d153f74e9e33648ecba891d"
+        },
+        {
+          "kind": "Improved",
+          "text": "CompressionStream and DecompressionStream now accept ArrayBuffer input.",
+          "topic": "Streams",
+          "sha": "cb6ff03cc57507c2ee9daed49f4be0196c308292"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled undici HTTP client is updated to 7.22.0.",
+          "topic": "Networking and HTTP",
+          "sha": "a6e9e3217833a4d51b45bd1ea7c7b9f902b393c8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The sqlite module now handles statement invalidation.",
+          "topic": "Other updates",
+          "sha": "88be44db0e45f2565eb37049bfaed21ff78794f8"
+        }
+      ]
     }
   ]
 }

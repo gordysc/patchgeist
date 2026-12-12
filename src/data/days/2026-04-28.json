@@ -264,6 +264,54 @@
           "sha": "e2b825eba4e224ad694944be3e16581614734f14"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The bundled time zone data is updated to the 2026b release.",
+          "topic": "Dependencies",
+          "sha": "9f3eea81f2c1b4c247abc6379ea46b21919eba94"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled Corepack is updated to 0.34.7.",
+          "topic": "Dependencies",
+          "sha": "81732512c1dff743cb0cda2bb3b08f3c7e8e5a8d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node.js no longer crashes on invalid using syntax while reporting errors.",
+          "topic": "Diagnostics",
+          "sha": "4247cd305b4f6d79912caaaf105faad324d3bc83"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Crypto rejects unintended string input for raw key formats.",
+          "topic": "Crypto",
+          "sha": "3ee30d93ee3acf07399e3e6d49174502152262cd"
+        },
+        {
+          "kind": "New",
+          "text": "Watch mode now tracks worker entry files.",
+          "topic": "Other updates",
+          "sha": "746624951f48e2850f683642ba2f9b918cca4ab5"
+        },
+        {
+          "kind": "Improved",
+          "text": "FFI calls use a shared-buffer fast path for numeric and pointer signatures.",
+          "topic": "Other updates",
+          "sha": "1ad06ff9a7e38a93e91167f00761f056784cfa3c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The macOS build of Node.js with libffi is fixed.",
+          "topic": "Platforms",
+          "sha": "186995e81760874968c193fb793acd2edf2377b6"
+        }
+      ]
     }
   ]
 }

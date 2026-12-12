@@ -301,6 +301,42 @@
           "sha": "caaff17579aa55617ab207fb74ed1653dbe9c856"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Identical concurrent dns.lookup() calls now share one request.",
+          "topic": "Highlights",
+          "sha": "ec4d4c2950d7c582e05901ad75726952605acd94"
+        },
+        {
+          "kind": "Fixed",
+          "text": "pipeTo no longer asserts when the writer is released during a microtask.",
+          "topic": "Streams",
+          "sha": "9d8a9adfe837255ef9e69e19e672f7cce4391fdb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Crypto operations no longer report stale OpenSSL errors.",
+          "topic": "Crypto",
+          "sha": "be6f8f800aece9527bf296d0fb015b2b08179f11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Watch mode now tracks every dependency of an owner.",
+          "topic": "Other updates",
+          "sha": "280798a30d4c51494dcbc7f2f14bdabbf460509a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "FFI rejects signature conflicts from getFunctions getters.",
+          "topic": "Other updates",
+          "sha": "8e8b4f0a93e460826899fb0d75adc000336ea561"
+        }
+      ]
     }
   ]
 }

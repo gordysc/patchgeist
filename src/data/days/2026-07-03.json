@@ -146,6 +146,18 @@
           "sha": "d354e9eb2b4847bb2fbfd7939ac43989941460d6"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "http now handles the CONNECT method when it sets the default Host header for proxied requests.",
+          "topic": "Highlights",
+          "sha": "0e2126d8b1c0eb93b105ac53c0939908392cbb42"
+        }
+      ]
     }
   ]
 }

@@ -228,6 +228,36 @@
           "sha": "b2f7d9ebc8ddf9977fe895495dc0409e34d37438"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "dgram.Socket gains a synchronous connectSync method.",
+          "topic": "Highlights",
+          "sha": "eea8d7205231ff97188b49bb70c18aa7a826cabb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Web Crypto rejects resizable backing stores in buffer parameters.",
+          "topic": "Crypto",
+          "sha": "9d50432837fe50dcb3ffaeb8ffcc17f4004cd253"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Calling computeSecret on an uninitialized DH object now throws.",
+          "topic": "Crypto",
+          "sha": "63907e1018c08c661390e1c7748d00c002b05b63"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Deprecations DEP0203 and DEP0204 reach End-of-Life.",
+          "topic": "Crypto",
+          "sha": "4d09c04253d2c4c1e9f9635900f2fdc52bb3833e"
+        }
+      ]
     }
   ]
 }

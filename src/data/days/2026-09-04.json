@@ -306,6 +306,42 @@
           "sha": "191e3da816c6a088eb707b092776a7b3fc43391b"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Native addons can now be loaded from a mounted virtual file system.",
+          "topic": "File system",
+          "sha": "ee363534285292be50dcbffdeb9b85b6d4e2d6bb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "In audit mode the permission model no longer enforces file system and addon rules.",
+          "topic": "Other updates",
+          "sha": "f85bb5ed783a4b40f90d55a45099c8dbc853d47c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Worker threads now start from the built-in startup snapshot.",
+          "topic": "Performance",
+          "sha": "ddc0a0aa2848d19da7a893b17d5c424bf335c021"
+        },
+        {
+          "kind": "Improved",
+          "text": "Crypto caches ECDH key pairs after they pass validation.",
+          "topic": "Crypto",
+          "sha": "2384897f39144e50e840363bfcf22a6b79331d9f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Webstream adapters no longer allocate a promise for every chunk.",
+          "topic": "Streams",
+          "sha": "7551e1d90631e8b61e7b34861129f7195482b87c"
+        }
+      ]
     }
   ]
 }

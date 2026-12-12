@@ -308,6 +308,42 @@
           "sha": "00951dc9f95d3f4863402f399acfe0e484133bec"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "TurboSHAKE checks its arguments more strictly.",
+          "topic": "Crypto",
+          "sha": "320b450cd13db67ecedb49a3e23348a3b49105b3"
+        },
+        {
+          "kind": "New",
+          "text": "Node-API adds a function for creating external SharedArrayBuffer objects.",
+          "topic": "Other updates",
+          "sha": "c1d7150e5654f259d05a1fac35ba3950819b4131"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Node-API threadsafe function finalizers run after the queue drains when aborted.",
+          "topic": "Other updates",
+          "sha": "2503408b08eaeaab0733021511a6c570761f3813"
+        },
+        {
+          "kind": "Fixed",
+          "text": "URLPattern default argument handling now matches WebIDL.",
+          "topic": "Other updates",
+          "sha": "4e612c086583b16a87b23a4d7a8768d0f5148619"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Errors now propagate correctly through nested stream compose calls.",
+          "topic": "Streams",
+          "sha": "9a7e7b889bc2937427be749ee1ecceeea45097fa"
+        }
+      ]
     }
   ]
 }

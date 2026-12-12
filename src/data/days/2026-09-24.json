@@ -216,6 +216,42 @@
           "sha": "c35b657cf455aed5b34ccc75b168f6d38ab181ed"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 20,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "process.ref and process.unref are no longer experimental.",
+          "topic": "Highlights",
+          "sha": "f950eb827b74cfa5fee7357f82d0f53a5fd3a01a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "stream/iter toWritable now applies backpressure.",
+          "topic": "Streams",
+          "sha": "0d4a844d3b30cad73d8d9a72e0019e8711decc3e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Classic stream reads now wake when the consumer returns, throws, or aborts.",
+          "topic": "Streams",
+          "sha": "8fc983837203724c8e0f6caf67ee5a969d98a32c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bundled npm is upgraded to 12.1.0 on the development branch.",
+          "topic": "Dependencies",
+          "sha": "4eb3908d1f237e9dfdf09111540d2a7ede48f8c9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "ffi no longer calls memcpy with a null pointer.",
+          "topic": "Other updates",
+          "sha": "24b9ca9ecf2f2c04ddc01fca1ced53c369f71b9b"
+        }
+      ]
     }
   ]
 }

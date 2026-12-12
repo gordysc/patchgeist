@@ -190,6 +190,24 @@
           "sha": "fd2a2411b96a7d2452b4d7002f39331e1de982a7"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "stream.from() now rejects nested async streamables.",
+          "topic": "Highlights",
+          "sha": "4140d4c2c8edf6c773603663a3684efac486ce63"
+        },
+        {
+          "kind": "Improved",
+          "text": "OpenSSL assembly support is now enabled on riscv64.",
+          "topic": "Platforms",
+          "sha": "d6cd5c19cf22e6b2391aafa722f400677b68c7ad"
+        }
+      ]
     }
   ]
 }

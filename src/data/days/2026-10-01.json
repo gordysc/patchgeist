@@ -236,6 +236,36 @@
           "sha": "b5b1029990fdaae21c99fce2400dcfc9a5ddd2e1"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Node.js no longer aborts when a Worker stops while an FFI callback is running.",
+          "topic": "Highlights",
+          "sha": "cede7e674070b1a2d9f91802fa17d8721c597b93"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled OpenSSL library is updated to version 3.5.9.",
+          "topic": "Dependencies",
+          "sha": "5bfa4514382d09ea061290bfc92790aaa6b69230"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The test runner no longer crashes on test output that mimics a V8 stack frame.",
+          "topic": "Test runner",
+          "sha": "21090da0cf76b3c1a6eb32374cf547d9f60e0703"
+        },
+        {
+          "kind": "Fixed",
+          "text": "node:sqlite restores connection state when a database is reopened.",
+          "topic": "Other updates",
+          "sha": "5ebe0ebf65a195d4aaea9d4ef3f3a6b6c4bbb7a6"
+        }
+      ]
     }
   ]
 }

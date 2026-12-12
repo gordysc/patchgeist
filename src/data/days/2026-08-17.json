@@ -156,6 +156,42 @@
           "sha": "4b0d573437b6d763828e5f64ce7f7558ba58ae02"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "FileHandle streams no longer leak close listeners.",
+          "topic": "Highlights",
+          "sha": "8488e1324af0631105cfaf365e0e2673de295696"
+        },
+        {
+          "kind": "Fixed",
+          "text": "http keylog listeners now attach to existing agent sockets.",
+          "topic": "Networking and HTTP",
+          "sha": "45d6d31279be840e2f4184d72dbe0f369c481c29"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The debugger waits for the target to start up.",
+          "topic": "Diagnostics",
+          "sha": "2004fbd1642f19fab4ad569bfcef4180d9ff536a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stream consumers are no longer leaked when a signal fails.",
+          "topic": "Streams",
+          "sha": "977c20ed675e9c240e841ccf9edd06c5a4b239a4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "StatementSync run now validates integer arguments.",
+          "topic": "Other updates",
+          "sha": "3abf65fc3edef8f28f7fe85adf2c2f23882f9167"
+        }
+      ]
     }
   ]
 }

@@ -99,6 +99,30 @@
           "sha": "63a2f69601ea8eb2563ed74a0b55a9fdbd203414"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The test runner no longer buffers unordered events in process isolation mode.",
+          "topic": "Highlights",
+          "sha": "1ddb754d392da419f3c4a96a1520ee84e1019699"
+        },
+        {
+          "kind": "Fixed",
+          "text": "--test-rerun-failures no longer swallows failures on retry.",
+          "topic": "Test runner",
+          "sha": "74ccf384a9bd1cd1aba5e95fd829dca9356a2083"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The node:ffi function signature property aliases are removed.",
+          "topic": "Other updates",
+          "sha": "df09b2a48c2d7ec805edb24ddc71d444509a1fb9"
+        }
+      ]
     }
   ]
 }

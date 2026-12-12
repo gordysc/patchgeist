@@ -224,6 +224,69 @@
           "sha": "c9121962faf306cf6bc0c054f50870642bb9c245"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 10,
+      "releases": [
+        "v26.9.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "crypto gains a generic MAC API for message authentication codes.",
+          "topic": "Highlights",
+          "tag": "v26.9.0"
+        },
+        {
+          "kind": "New",
+          "text": "crypto can discover ciphers and hashes from OpenSSL providers.",
+          "topic": "Crypto",
+          "tag": "v26.9.0"
+        },
+        {
+          "kind": "New",
+          "text": "The ffi module is now enabled by default in this release.",
+          "topic": "Other updates",
+          "tag": "v26.9.0"
+        },
+        {
+          "kind": "New",
+          "text": "The release adds the node:bench module for benchmarking.",
+          "topic": "Other updates",
+          "tag": "v26.9.0"
+        },
+        {
+          "kind": "New",
+          "text": "Node.js now supports Web Workers in this release.",
+          "topic": "Other updates",
+          "tag": "v26.9.0"
+        },
+        {
+          "kind": "New",
+          "text": "The vfs module integrates with the CommonJS and ESM module loaders.",
+          "topic": "Modules and TypeScript",
+          "tag": "v26.9.0"
+        },
+        {
+          "kind": "New",
+          "text": "An experimental DTLS API is now available for secure datagram connections.",
+          "topic": "Networking and HTTP",
+          "tag": "v26.9.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "HTTP no longer destroys the socket after a request completes.",
+          "topic": "Networking and HTTP",
+          "sha": "67e66b8e054a842a68fa3d1ea71709953141172a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "AbortSignal.any() now propagates aborts correctly.",
+          "topic": "Other updates",
+          "sha": "de4041400bff607c7f61847bd6dd45a8feaa21ef"
+        }
+      ]
     }
   ]
 }

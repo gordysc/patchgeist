@@ -281,6 +281,30 @@
           "sha": "335c0ccf04e607452e41d1f947dbad3d2f4c4149"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "TextEncoder.encode is optimized for short strings.",
+          "topic": "Performance",
+          "sha": "6353f4026c392ea9896a4b6b9d668151b2e81a40"
+        },
+        {
+          "kind": "New",
+          "text": "The test runner gains an option to forbid exclusive tests.",
+          "topic": "Test runner",
+          "sha": "45b6626457e233fe0f907448ac21681a472b04f5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Builds that pass --shared-brotli are fixed.",
+          "topic": "Highlights",
+          "sha": "03cca65be3f502638e7a5fc564cde1a50ab2bcff"
+        }
+      ]
     }
   ]
 }

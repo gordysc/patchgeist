@@ -262,6 +262,24 @@
           "sha": "a40c29b11a0246271d49a33e142e742c7f0e23da"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The repl now handles exceptions thrown from async context after close.",
+          "topic": "Highlights",
+          "sha": "bd3cba5633e8a363407747bed4123a8c695076fa"
+        },
+        {
+          "kind": "Improved",
+          "text": "pipeTo for web streams has been optimized.",
+          "topic": "Streams",
+          "sha": "f82525e9c854f15fa4e1da3fe02ec711d3f2fd74"
+        }
+      ]
     }
   ]
 }

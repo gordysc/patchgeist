@@ -351,6 +351,36 @@
       "releases": [
         "v2026.10.35"
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The fs deprecation DEP0180 is now End-of-Life.",
+          "topic": "Highlights",
+          "sha": "609ac8044a951bec1ab99687dfaf018e3931f9d3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Buffer write() now throws when the buffer is immutable.",
+          "topic": "Other updates",
+          "sha": "3a234fe20cbecbb066e0f619fadda06290d477f7"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled undici HTTP client is updated to version 8.14.1.",
+          "topic": "Dependencies",
+          "sha": "61982a61c5b0e954db2d037ef65b60b642a51683"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Buffers stay in memory while writes to them are still pending.",
+          "topic": "Other updates",
+          "sha": "31e9dc0eb2526df195c1dd983810380d1df9b218"
+        }
+      ]
     }
   ]
 }

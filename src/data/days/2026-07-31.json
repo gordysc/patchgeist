@@ -150,6 +150,36 @@
           "sha": "4a8ce9c3365bef476a7c01b44a85b160bd6bcde9"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "QUIC no longer segfaults after a fragmented client hello.",
+          "topic": "Highlights",
+          "sha": "67af6d1d3917e5c46ee6197d5c621f651cdaf45f"
+        },
+        {
+          "kind": "New",
+          "text": "The test runner now accepts a --test-coverage-include-all flag.",
+          "topic": "Test runner",
+          "sha": "b7d29fee74fd380e9cfae3fd7a186f5c22439451"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pending BYOB pull-into descriptors now use a ring buffer.",
+          "topic": "Streams",
+          "sha": "c543cfb72b7d6591b9a469b57b7097b41ef732e0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "node:sqlite checks database state before calling SQLite.",
+          "topic": "Other updates",
+          "sha": "a58aad785b69725210068b43c9bacca7abe0399a"
+        }
+      ]
     }
   ]
 }

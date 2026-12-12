@@ -221,6 +221,32 @@
           "sha": "65030f31649b279401abc9950359ddecfb81cce2"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "releases": [
+        "v26.2.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The writeInformation method sends arbitrary 1xx informational status codes.",
+          "topic": "Highlights",
+          "tag": "v26.2.0"
+        },
+        {
+          "kind": "New",
+          "text": "fs.Stats and fs.BigIntStats gain Temporal.Instant support.",
+          "topic": "File system",
+          "tag": "v26.2.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "stream.compose is now marked stable in the documentation.",
+          "topic": "Streams",
+          "tag": "v26.2.0"
+        }
+      ]
     }
   ]
 }

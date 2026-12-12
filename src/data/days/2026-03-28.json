@@ -87,6 +87,42 @@
           "sha": "b12f3ce6e51c074e168e095488b5f0afaa89692a"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Node.js now includes an implementation of the stream/iter module.",
+          "topic": "Highlights",
+          "sha": "ae7c6a776784700aef6b1d3b77b49456cd49229d"
+        },
+        {
+          "kind": "New",
+          "text": "AsyncLocalStorage now supports using scopes.",
+          "topic": "Other updates",
+          "sha": "5b6091ce31068e1c86f863273cdd397ecb47e3b7"
+        },
+        {
+          "kind": "Breaking",
+          "text": "QUIC sessions no longer accept CryptoKey values in the session keys option.",
+          "topic": "Networking and HTTP",
+          "sha": "cf2b05cab867568f344ed58829f656162685454c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Async crypto job errors now include OpenSSL error details.",
+          "topic": "Crypto",
+          "sha": "74509b166ae999bd859c6eb2597ec61f227c5615"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled npm is upgraded to version 11.12.1.",
+          "topic": "Dependencies",
+          "sha": "e75ac3c91836a18c0dad826ed4fdca84696161c7"
+        }
+      ]
     }
   ]
 }

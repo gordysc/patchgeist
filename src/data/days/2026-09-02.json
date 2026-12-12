@@ -255,6 +255,42 @@
           "sha": "feff169c052cbb1ae330c5f35a788108a13fbfa6"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 32,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The vfs module adds a ZipProvider for serving files from a ZIP archive.",
+          "topic": "Highlights",
+          "sha": "2247054ddab0bd3d98d83fe3bc5207ecd2d95aaa"
+        },
+        {
+          "kind": "New",
+          "text": "The --force-fips flag now has a strict mode.",
+          "topic": "Crypto",
+          "sha": "1309975c653540aef0768e4c6ea7cad32d29bb84"
+        },
+        {
+          "kind": "New",
+          "text": "Crypto publishes FIPS indicator status on a diagnostics channel.",
+          "topic": "Diagnostics",
+          "sha": "d5d203a26952e58a49ad45d6b359a4ee68a604f0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bundled npm is upgraded to 11.19.1 on the development branch.",
+          "topic": "Dependencies",
+          "sha": "c90e4e73348ac587fde03b080e2ebc671a5a429f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "net.isLoopback now recognizes bare IPv6 loopback addresses.",
+          "topic": "Networking and HTTP",
+          "sha": "e06b0f13504286d559cf1cfb3b53d06f57e4afba"
+        }
+      ]
     }
   ]
 }

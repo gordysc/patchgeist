@@ -259,6 +259,48 @@
           "sha": "821b5cfe01943526d9606399178a49c95e190286"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 22,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Node.js warns when the heap would exceed the pointer compression limit.",
+          "topic": "Highlights",
+          "sha": "428dd8648909a321fa2c558bf01abebb17a74647"
+        },
+        {
+          "kind": "New",
+          "text": "Test suite context objects now include tags and a workerId.",
+          "topic": "Test runner",
+          "sha": "c48b26c95d965f996088df22807d3d60a667c061"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The JUnit reporter no longer writes a failure attribute.",
+          "topic": "Test runner",
+          "sha": "d3c4048962853bb12359682381001ab63dced4ce"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Buffer indexOf no longer clamps byteOffset to 32-bit integers.",
+          "topic": "Other updates",
+          "sha": "924250dfa885b910c34544d1d1b1e9f496886e30"
+        },
+        {
+          "kind": "Fixed",
+          "text": "QUIC fixes a leak of SSL resources that happened per session.",
+          "topic": "Networking and HTTP",
+          "sha": "ca54b1f8e01e774a4929aa5910b7b7447e35cb59"
+        },
+        {
+          "kind": "Fixed",
+          "text": "QUIC fixes edge cases where a stream FIN could be lost.",
+          "topic": "Networking and HTTP",
+          "sha": "f9c1859dc0b82223cf59a56a77c8d278e4d8d9ca"
+        }
+      ]
     }
   ]
 }

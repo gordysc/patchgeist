@@ -223,6 +223,42 @@
           "sha": "4ad7d51c01dc88da1bc82853a05b3c71ce508957"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The KeyObject APIs now accept raw key formats.",
+          "topic": "Highlights",
+          "sha": "d4fa60cf9fcdcd528aac441994e0863e0eacd45b"
+        },
+        {
+          "kind": "New",
+          "text": "Web Crypto adds the TurboSHAKE and KangarooTwelve algorithms.",
+          "topic": "Crypto",
+          "sha": "e0cab9dcf7514cfabcf6e5989e2bf29455bf5f50"
+        },
+        {
+          "kind": "Improved",
+          "text": "Node.js can now be compiled and linked against OpenSSL 4.0.",
+          "topic": "Crypto",
+          "sha": "38647b388bbf5d350f8febe77a6674ec0d0607c5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "zlib no longer hits a use-after-free when reset() is called during a write.",
+          "topic": "Other updates",
+          "sha": "53bcd114b10021c4a883b08df4d3c2ff6946b430"
+        },
+        {
+          "kind": "Fixed",
+          "text": "ESM source phase identity no longer breaks when loadCache evicts an entry.",
+          "topic": "Modules and TypeScript",
+          "sha": "dbc74059503b629202823b1bc0010f0d5624dff6"
+        }
+      ]
     }
   ]
 }

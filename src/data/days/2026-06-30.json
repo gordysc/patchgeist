@@ -212,6 +212,30 @@
           "topic": "Slack"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "dgram skips dns.lookup for literal IP addresses.",
+          "topic": "Highlights",
+          "sha": "1c12dd634794a9d9055a22bdc1c0b998593df5b5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Recursive vfs readdir no longer follows symlink cycles.",
+          "topic": "File system",
+          "sha": "ea60060617d89b0af5eea55b7eea74958846ea45"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bundled SQLite is updated to version 3.53.3.",
+          "topic": "Dependencies",
+          "sha": "e09891c9090ce08ee753223e13bb6fa31e1c8705"
+        }
+      ]
     }
   ]
 }

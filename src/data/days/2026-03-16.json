@@ -165,6 +165,36 @@
           "sha": "412811ec19c553a7c249f75d94a13a65b61ea2e6"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The bundled npm is upgraded to version 11.11.1.",
+          "topic": "Highlights",
+          "sha": "1e595994eb673d5d12e9ab3ba44383b28d693866"
+        },
+        {
+          "kind": "Fixed",
+          "text": "ESM module resolution now normalizes paths correctly.",
+          "topic": "Modules and TypeScript",
+          "sha": "e0928d6cc46adbc02ae15733d6fd62e6a524ffd6"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bundled undici HTTP client is updated to 7.24.4.",
+          "topic": "Networking and HTTP",
+          "sha": "eb92eac63c5914a0b1e078bb39289e884dc7ed0c"
+        },
+        {
+          "kind": "Improved",
+          "text": "CShakeParams and KmacParams now use outputLength instead of length.",
+          "topic": "Crypto",
+          "sha": "ab8dc2b84c2dff56dc666720c52080b3e809a8b8"
+        }
+      ]
     }
   ]
 }

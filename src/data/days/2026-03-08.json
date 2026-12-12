@@ -203,6 +203,18 @@
           "sha": "caf1b84822a01a4a008219ae415931e078a04ba4"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "url.format and url.resolve no longer print warnings for calls made inside installed packages.",
+          "topic": "Highlights",
+          "sha": "724ef8ef9ede4b468675c9ce4e32214d333d68f1"
+        }
+      ]
     }
   ]
 }

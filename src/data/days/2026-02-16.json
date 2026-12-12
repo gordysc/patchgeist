@@ -207,6 +207,24 @@
           "sha": "90774c098ade256999a012ca32e1f6d12db22514"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Extensionless entry files with type set to commonjs now load correctly.",
+          "topic": "Highlights",
+          "sha": "4f13746b6dea1331c84d0a47c6256c6fe578719a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "HTTP attaches the socket error handler synchronously when a socket is assigned.",
+          "topic": "Networking and HTTP",
+          "sha": "1523d66a695ad1d1743e84966ff11859cc3dfd54"
+        }
+      ]
     }
   ]
 }

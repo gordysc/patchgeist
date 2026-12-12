@@ -187,6 +187,24 @@
           "sha": "57949397fa181dc56fbfdb86fa1fa292bb25faea"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The test runner can randomize the order in which tests run.",
+          "topic": "Test runner",
+          "sha": "5ff1eab951cf9814e1706f2f179fd5a80bed4d0f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "WebAssembly no longer enables its trap handler when there is not enough virtual memory.",
+          "topic": "Platforms",
+          "sha": "b411f904135bee50ddd1658719ede70db991579f"
+        }
+      ]
     }
   ]
 }

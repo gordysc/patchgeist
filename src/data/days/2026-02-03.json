@@ -222,6 +222,50 @@
           "sha": "edd6289f26f19b4c03f0626b6295e934eca3ba95"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "releases": [
+        "v25.6.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "createHook() in the async hooks module accepts a trackPromises option.",
+          "topic": "Highlights",
+          "tag": "v25.6.0"
+        },
+        {
+          "kind": "New",
+          "text": "Socket gains setTOS and getTOS methods for reading and setting the IP type of service.",
+          "topic": "Networking and HTTP",
+          "tag": "v25.6.0"
+        },
+        {
+          "kind": "New",
+          "text": "The node:stream/consumers module gains a bytes() method.",
+          "topic": "Streams",
+          "tag": "v25.6.0"
+        },
+        {
+          "kind": "New",
+          "text": "The test runner run function accepts an env option.",
+          "topic": "Test runner",
+          "tag": "v25.6.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "TextEncoder encode runs faster by using the simdutf library.",
+          "topic": "Performance",
+          "tag": "v25.6.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "URL parsing supports Unicode 17 and uses the updated Ada library.",
+          "topic": "Other updates",
+          "tag": "v25.6.0"
+        }
+      ]
     }
   ]
 }

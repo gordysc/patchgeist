@@ -149,6 +149,18 @@
           "sha": "9312615878629151e5fe73bac494666c588bad8b"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "process.finalization registration returns an unregister function.",
+          "topic": "Highlights",
+          "sha": "9a9f7e87b8f63eac51604d04ce014531a693d7c0"
+        }
+      ]
     }
   ]
 }

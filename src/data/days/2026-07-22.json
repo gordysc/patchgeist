@@ -186,6 +186,18 @@
           "sha": "0226ad50fac70e3dd428ad3f674a12af539f92b0"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "ffi validates integer argument ranges on fast calls.",
+          "topic": "Highlights",
+          "sha": "fbab4586118ccd225d06706fe6502e063354b765"
+        }
+      ]
     }
   ]
 }

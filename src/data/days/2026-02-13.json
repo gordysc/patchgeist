@@ -259,6 +259,36 @@
           "sha": "c12f693c59ea0605054f10eeb4c291eff08bf799"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "zlib gains support for Brotli compression dictionaries.",
+          "topic": "Highlights",
+          "sha": "8f613eea130a9925d4a11310ff507d76ab9a7cd3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keep-alive sockets are no longer reused through a race when a request finishes.",
+          "topic": "Networking and HTTP",
+          "sha": "37ff1ea989af13e47052be2571c3781bc45977d4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "process.cwd() in worker threads no longer has a race condition.",
+          "topic": "Other updates",
+          "sha": "b92c9b5ff5032ba890cb53b8ae70f1eb0e0ca63a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Test suites now rerun correctly in the test runner.",
+          "topic": "Test runner",
+          "sha": "e68768045781b2ed2ab5255a97fb71d3fafe7b84"
+        }
+      ]
     }
   ]
 }

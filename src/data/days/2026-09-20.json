@@ -145,6 +145,42 @@
           "topic": "Android"
         }
       ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 22,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "structuredClone has a fast path for primitive values.",
+          "topic": "Highlights",
+          "sha": "bfb84d3eb1565879da5730f8fa3cbebe9ee1f84f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "PerformanceObserver no longer leaks observer counts.",
+          "topic": "Performance",
+          "sha": "4290a2d5b939c86fd3f8963efb51580f7af1d329"
+        },
+        {
+          "kind": "Improved",
+          "text": "Webstreams trim their per-stream overhead.",
+          "topic": "Streams",
+          "sha": "f466c0cdb59a15e3fa12c8a2237943382a7245bd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Proxied https requests now handle invalid TLS options correctly.",
+          "topic": "Networking and HTTP",
+          "sha": "ada8c5c9f82f620885820a2268e19dbf8a2228d5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Crypto decodes PKCS#1 keys through providers.",
+          "topic": "Crypto",
+          "sha": "2b68fcd21a6d55a00fbfcf970d6939ed62748373"
+        }
+      ]
     }
   ]
 }
