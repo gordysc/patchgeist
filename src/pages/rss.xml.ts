@@ -9,7 +9,7 @@ export function GET({ site }: APIContext) {
     site: new URL(base, site),
     items: feed.slice(0, 30).flatMap(day => day.entries.map(entry => ({
       title: entry.name + ' · ' + displayDate(day.date, 'medium'),
-      link: base + '#' + entry.anchor,
+      link: new URL(base + '#' + entry.anchor, site).href,
       pubDate: new Date(day.date + 'T23:59:59Z'),
       description: entry.highlights.map(item => item.text).join(' '),
     }))),
