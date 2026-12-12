@@ -85,7 +85,7 @@
           "sha": "e76b1a28535e1e1fa9a4776e6f1bd90ba3dcc470"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Updated Docker image digest to reflect.",
           "sha": "6cb2f02ef8b73aaaa8f01e6aad04f333ce6e2a9a"
         },
@@ -222,7 +222,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "Fixed RefCell borrow panic when callbacks register new callbacks.",
+          "text": "Fixed RefCell borrow panic when callbacks register new callbacks on Linux.",
           "sha": "533cdb899b90f0d0e7a59059ac7af9c0a70b8d13"
         }
       ]
@@ -276,13 +276,14 @@
         },
         {
           "kind": "New",
-          "text": "Added screen-tab canvas restore flow.",
+          "text": "Added screen-tab canvas restore flow on Android.",
           "sha": "1c0c58e30dadfe263350fe3029d178384e24be90"
         },
         {
           "kind": "New",
           "text": "Redesign voice mode layout for full-height conversation.",
-          "sha": "10a1593e0c61cfa3242c9205e098ec17c872fca2"
+          "sha": "10a1593e0c61cfa3242c9205e098ec17c872fca2",
+          "topic": "Android"
         }
       ]
     }

@@ -189,7 +189,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "Removed mic and screen foreground services.",
+          "text": "Removed mic and screen foreground services on Android.",
           "sha": "46145fde198835a960680ef62a1f687eb01ea854"
         },
         {

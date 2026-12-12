@@ -34,14 +34,15 @@
           "tag": "v0.0.37"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Updated tool summaries and chat transitions.",
           "tag": "v0.0.37"
         },
         {
           "kind": "New",
           "text": "Added expand/collapse all control to the files surface.",
-          "sha": "17f00f60248374aafa2efb9b54ff08ce52e60a0a"
+          "sha": "17f00f60248374aafa2efb9b54ff08ce52e60a0a",
+          "topic": "Web app"
         },
         {
           "kind": "New",
@@ -50,13 +51,14 @@
         },
         {
           "kind": "New",
-          "text": "Added native image and PDF previews.",
+          "text": "Added native image and PDF previews on mobile.",
           "sha": "f8e4accf27415eb9f7f4106087d2a1b0186d66b9"
         },
         {
           "kind": "Fixed",
           "text": "Made WSL settings searchable.",
-          "sha": "c50b0b4ef8d61ffe3de1cfa6249f906709f7da1f"
+          "sha": "c50b0b4ef8d61ffe3de1cfa6249f906709f7da1f",
+          "topic": "Web app"
         },
         {
           "kind": "New",

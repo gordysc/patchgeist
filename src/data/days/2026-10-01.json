@@ -7,7 +7,7 @@
       "highlights": [
         {
           "kind": "Fixed",
-          "text": "Agent clicks in the browser no longer pop Save dialogs.",
+          "text": "On desktop, agent clicks in the browser no longer pop Save dialogs.",
           "sha": "5cc99e1c23980d7995a13c47f969b47cb68ed1be"
         },
         {
@@ -34,7 +34,8 @@
         {
           "kind": "Fixed",
           "text": "Send available commands after the session response.",
-          "sha": "08c15ec1cd380fffca398784d62780f976285033"
+          "sha": "08c15ec1cd380fffca398784d62780f976285033",
+          "topic": "Agent Client Protocol"
         },
         {
           "kind": "New",

@@ -257,7 +257,7 @@
       "highlights": [
         {
           "kind": "New",
-          "text": "Added timeouts to file consent upload requests.",
+          "text": "Added timeouts to file consent upload requests in Microsoft Teams.",
           "sha": "0c8220ebf9aa8e788c9ada4fe04e7391739b6e7a"
         },
         {
@@ -267,7 +267,7 @@
         },
         {
           "kind": "New",
-          "text": "Added foreground Voice Wake.",
+          "text": "Added foreground Voice Wake on Android.",
           "sha": "4023eb92d2f78cbf7cf569f751ad266bf0589e2d"
         },
         {

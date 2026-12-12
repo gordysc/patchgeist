@@ -208,7 +208,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "Made bot menu retries explicit.",
+          "text": "Made bot menu retries explicit in Feishu.",
           "sha": "9c7cb6b67def4daa06fd43f0e7af3daaf3e1758e"
         },
         {

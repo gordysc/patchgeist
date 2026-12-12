@@ -8,7 +8,8 @@
         {
           "kind": "Improved",
           "text": "DOM changes no longer restyle the whole page.",
-          "sha": "39efcd855833a1486ff7662e2efcedeeee6be0cc"
+          "sha": "39efcd855833a1486ff7662e2efcedeeee6be0cc",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
@@ -18,7 +19,8 @@
         {
           "kind": "Fixed",
           "text": "Workspace card docks beside chat when the window is narrow.",
-          "sha": "429c625a8515f9c2e4af28c488fbf32ce7789645"
+          "sha": "429c625a8515f9c2e4af28c488fbf32ce7789645",
+          "topic": "Web app"
         }
       ]
     },
@@ -29,17 +31,20 @@
         {
           "kind": "Fixed",
           "text": "Restored Linux x64 musl PTY lock entry.",
-          "sha": "63b7de9434447dd34f799e506848b82f5241d60b"
+          "sha": "63b7de9434447dd34f799e506848b82f5241d60b",
+          "topic": "Command line"
         },
         {
           "kind": "Fixed",
           "text": "Keeps transcript rows stable when history is prepended.",
-          "sha": "40679546d4db07ba9dfb17160051c9a3109c438f"
+          "sha": "40679546d4db07ba9dfb17160051c9a3109c438f",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
           "text": "Run the curl installer with Git Bash on Windows.",
-          "sha": "e8c75c2de0239d5ab04119739a37bb0e063214c5"
+          "sha": "e8c75c2de0239d5ab04119739a37bb0e063214c5",
+          "topic": "Command line"
         },
         {
           "kind": "Fixed",
@@ -245,16 +250,18 @@
         {
           "kind": "Fixed",
           "text": "Unblock store screenshots after Settings redesign.",
-          "sha": "67ab6f3104fd5d5016c6fc8f6e1ff3edcb5e078f"
+          "sha": "67ab6f3104fd5d5016c6fc8f6e1ff3edcb5e078f",
+          "topic": "Android"
         },
         {
           "kind": "New",
           "text": "Selected, batch-edit, and drag sessions in the native sidebar.",
-          "sha": "be8190f2f8c4f63eb2a3831a32dfd3e127573fe7"
+          "sha": "be8190f2f8c4f63eb2a3831a32dfd3e127573fe7",
+          "topic": "macOS"
         },
         {
           "kind": "New",
-          "text": "Showed a web-style identity footer in the native sidebar.",
+          "text": "Showed a web-style identity footer in the native sidebar on macOS.",
           "sha": "9b16ed050a699cf51e4d85e600ffaeb265ee1a0d"
         }
       ]

@@ -8,7 +8,8 @@
         {
           "kind": "New",
           "text": "Accept file drops across the chat workspace.",
-          "sha": "a6ac27e7fd965f26ee0c61946e056f0fd889818c"
+          "sha": "a6ac27e7fd965f26ee0c61946e056f0fd889818c",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",
@@ -23,12 +24,14 @@
         {
           "kind": "New",
           "text": "Older chat timestamps show the date, not just the time.",
-          "sha": "48ddb3d469d245363dba723f774ba449e4d950c5"
+          "sha": "48ddb3d469d245363dba723f774ba449e4d950c5",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Aligned pull request action menu rows.",
-          "sha": "8c628f14993cb159d467e7a0f8c52578dde77005"
+          "sha": "8c628f14993cb159d467e7a0f8c52578dde77005",
+          "topic": "Web app"
         }
       ]
     },
@@ -44,7 +47,8 @@
         {
           "kind": "Fixed",
           "text": "Ignore stray releases on new session controls.",
-          "sha": "ab7a0bf65c40e30609f1fb11ceac5a7d63063571"
+          "sha": "ab7a0bf65c40e30609f1fb11ceac5a7d63063571",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -113,7 +117,8 @@
         {
           "kind": "Fixed",
           "text": "Report lazy voice bridge connect failure as a terminal error.",
-          "sha": "8f59226bc93afe0e203cfb260a68370847e98996"
+          "sha": "8f59226bc93afe0e203cfb260a68370847e98996",
+          "topic": "xAI"
         },
         {
           "kind": "Fixed",

@@ -48,7 +48,8 @@
         {
           "kind": "Fixed",
           "text": "Preserved Zed context on terminal focus.",
-          "sha": "45eac589f8f26fcaab8341382044684697278694"
+          "sha": "45eac589f8f26fcaab8341382044684697278694",
+          "topic": "Terminal interface"
         }
       ]
     },

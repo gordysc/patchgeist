@@ -122,7 +122,8 @@
         {
           "kind": "New",
           "text": "Codex adds /statusline command for interactive status line configuration.",
-          "sha": "b0e5a6305b83ff20779d4820353d36b80cbd5896"
+          "sha": "b0e5a6305b83ff20779d4820353d36b80cbd5896",
+          "topic": "Terminal interface"
         },
         {
           "kind": "New",
@@ -258,7 +259,7 @@
           "tag": "v0.52.0"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Updated default models to Opus 4.6 and GPT-5.3 Codex.",
           "sha": "028fff13abb9d33ed5a0f4b90f9e780b213cdac1"
         },

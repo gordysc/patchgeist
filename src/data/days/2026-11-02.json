@@ -19,7 +19,8 @@
         {
           "kind": "Improved",
           "text": "The pull request code tab derives its file model once per diff load.",
-          "sha": "30084f0018c5751a07291222e8d04e16d513700a"
+          "sha": "30084f0018c5751a07291222e8d04e16d513700a",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
@@ -34,7 +35,8 @@
         {
           "kind": "Fixed",
           "text": "Preserved scroll position when expanding work details.",
-          "sha": "ec3ebdbb67680845bbc596ec475649bcc3ae1fc5"
+          "sha": "ec3ebdbb67680845bbc596ec475649bcc3ae1fc5",
+          "topic": "Web app"
         }
       ]
     },
@@ -172,7 +174,8 @@
         {
           "kind": "Fixed",
           "text": "Report the screen recording duration and fps actually used.",
-          "sha": "9d149b2cec639504779b23b9bdc0341775670fc3"
+          "sha": "9d149b2cec639504779b23b9bdc0341775670fc3",
+          "topic": "macOS"
         },
         {
           "kind": "Fixed",

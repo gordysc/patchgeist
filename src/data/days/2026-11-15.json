@@ -34,7 +34,8 @@
         {
           "kind": "Fixed",
           "text": "Usage chart and share-bar figures reach screen readers.",
-          "sha": "16854a766c3733f4d1abc25316dda04e4d699314"
+          "sha": "16854a766c3733f4d1abc25316dda04e4d699314",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",

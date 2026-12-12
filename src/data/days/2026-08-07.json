@@ -41,12 +41,14 @@
         {
           "kind": "New",
           "text": "Made sidebar artwork theme-aware.",
-          "sha": "f0fb406acf419c1ab3d37d5f42093c07921484b2"
+          "sha": "f0fb406acf419c1ab3d37d5f42093c07921484b2",
+          "topic": "Web app"
         },
         {
           "kind": "New",
           "text": "Added modular theme library.",
-          "sha": "85b1734d4d4914e743044f0ea8cb38a796de7da5"
+          "sha": "85b1734d4d4914e743044f0ea8cb38a796de7da5",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
@@ -56,7 +58,8 @@
         {
           "kind": "New",
           "text": "Drag pinned threads into your own order.",
-          "sha": "5661c6116c9d6e9e93e59cf067fc02dd3303ceef"
+          "sha": "5661c6116c9d6e9e93e59cf067fc02dd3303ceef",
+          "topic": "Web app"
         }
       ]
     },
@@ -90,12 +93,14 @@
         {
           "kind": "Fixed",
           "text": "Keeps model selection session scoped.",
-          "sha": "1eb3a43add5224786ce02124ca9c7e4f41cfdba5"
+          "sha": "1eb3a43add5224786ce02124ca9c7e4f41cfdba5",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
           "text": "Order shared messages by creation time.",
-          "sha": "20750c332e75dd68a10e88f9a0c6b1ca9ac41213"
+          "sha": "20750c332e75dd68a10e88f9a0c6b1ca9ac41213",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
@@ -305,7 +310,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "Stopped dropping user text that collides with recent outbound sends.",
+          "text": "Stopped dropping user text that collides with recent outbound sends in iMessage.",
           "sha": "c25671cf275a4b5a339db182a5ba8bffc2e73c11"
         },
         {

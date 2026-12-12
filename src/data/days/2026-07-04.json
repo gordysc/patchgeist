@@ -62,7 +62,8 @@
         {
           "kind": "Fixed",
           "text": "Kept the terminal open preference across disconnects.",
-          "sha": "ad6d55159aad38497b8e276331d528b6552608d6"
+          "sha": "ad6d55159aad38497b8e276331d528b6552608d6",
+          "topic": "Control UI"
         },
         {
           "kind": "New",

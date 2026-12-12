@@ -24,22 +24,26 @@
         {
           "kind": "Fixed",
           "text": "An armed pull request confirm no longer outlives its button.",
-          "sha": "b424c6e429f189067897de45d7445d900feadc6a"
+          "sha": "b424c6e429f189067897de45d7445d900feadc6a",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Screen readers can wrap to the first and last message of a long thread.",
-          "sha": "6838e31b9c2942fa395fc05e27276776cd33dde5"
+          "sha": "6838e31b9c2942fa395fc05e27276776cd33dde5",
+          "topic": "Web app"
         },
         {
           "kind": "New",
           "text": "Thread rows drop the branch and lead with the title.",
-          "sha": "184d915d8774615a01ebae0350235a1039852e85"
+          "sha": "184d915d8774615a01ebae0350235a1039852e85",
+          "topic": "Mobile"
         },
         {
           "kind": "New",
           "text": "\"failed to start\" screen helps users recover and report the crash.",
-          "sha": "433837752cf0561e8bcab297d959380ba9f5a894"
+          "sha": "433837752cf0561e8bcab297d959380ba9f5a894",
+          "topic": "Web app"
         }
       ]
     },

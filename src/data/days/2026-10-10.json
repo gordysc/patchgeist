@@ -7,7 +7,7 @@
       "highlights": [
         {
           "kind": "New",
-          "text": "Users can now choose the microphone order for voice input.",
+          "text": "On mobile, users can now choose the microphone order for voice input.",
           "sha": "2a4ee339827e480da6ad0139585cf634a46ff73e"
         },
         {
@@ -18,12 +18,14 @@
         {
           "kind": "New",
           "text": "Added provider wizard no longer shifts sideways while it grows.",
-          "sha": "500cb4266f2bb290aba2c2038295500ff7b25188"
+          "sha": "500cb4266f2bb290aba2c2038295500ff7b25188",
+          "topic": "Web app"
         },
         {
           "kind": "New",
           "text": "Draft screen project picker is searchable.",
-          "sha": "b744bded016b15b9b5ade552a3e28270ac20176f"
+          "sha": "b744bded016b15b9b5ade552a3e28270ac20176f",
+          "topic": "Web app"
         }
       ]
     },
@@ -169,7 +171,8 @@
         {
           "kind": "Improved",
           "text": "Skipped the public-reader bounce on proxy chat reloads.",
-          "sha": "430f975aacee445525c4663aa88ed1590f2f08b1"
+          "sha": "430f975aacee445525c4663aa88ed1590f2f08b1",
+          "topic": "Control UI"
         },
         {
           "kind": "Fixed",

@@ -8,7 +8,8 @@
         {
           "kind": "Fixed",
           "text": "Links to issues no longer strand the pull request viewer.",
-          "sha": "7bc161f8692dfb969489f40bf3eb5bd27bc01f10"
+          "sha": "7bc161f8692dfb969489f40bf3eb5bd27bc01f10",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
@@ -18,7 +19,8 @@
         {
           "kind": "New",
           "text": "Full-screen simulator viewer with on-demand controls.",
-          "sha": "d60a71ef6e371d8b345ecb1f7575117d675187c7"
+          "sha": "d60a71ef6e371d8b345ecb1f7575117d675187c7",
+          "topic": "Mobile"
         },
         {
           "kind": "New",

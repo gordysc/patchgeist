@@ -23,7 +23,8 @@
         {
           "kind": "Fixed",
           "text": "Centered scrollers no longer shift when the scrollbar appears.",
-          "sha": "07a8b9ece40bc20a5f84ce78d12f621518065863"
+          "sha": "07a8b9ece40bc20a5f84ce78d12f621518065863",
+          "topic": "Web app"
         }
       ]
     },
@@ -240,13 +241,14 @@
         },
         {
           "kind": "Fixed",
-          "text": "Kept voice replies and locally held answers in place, and fold injected CLI context.",
+          "text": "Kept voice replies and locally held answers in place, and fold injected CLI context on iOS.",
           "sha": "85f4efc70fd1e778291167c872deb8ef09f27e33"
         },
         {
           "kind": "Improved",
           "text": "Native chat stalls less on each streaming event.",
-          "sha": "a07a06ec94d2eda4ba1a7cab869395d5222092bf"
+          "sha": "a07a06ec94d2eda4ba1a7cab869395d5222092bf",
+          "topic": "iOS"
         }
       ]
     }

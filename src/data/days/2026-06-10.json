@@ -190,7 +190,8 @@
         {
           "kind": "Fixed",
           "text": "Wrap CJK text at character boundaries in editor.",
-          "sha": "eb01f59dc9ce7bb773d872c7d01ec8d11a77d1b8"
+          "sha": "eb01f59dc9ce7bb773d872c7d01ec8d11a77d1b8",
+          "topic": "Terminal interface"
         }
       ]
     },

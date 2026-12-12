@@ -62,7 +62,8 @@
         {
           "kind": "Fixed",
           "text": "A long pull request search no longer shows a space before its ellipsis.",
-          "sha": "7a8f65a5ffdaf29e2aba0d2b102f5fc37ca60a3f"
+          "sha": "7a8f65a5ffdaf29e2aba0d2b102f5fc37ca60a3f",
+          "topic": "Web app"
         },
         {
           "kind": "New",
@@ -72,7 +73,8 @@
         {
           "kind": "New",
           "text": "Copy paths from the file sidebar.",
-          "sha": "65fc371bd85280b533b701e6d3efe0988438117d"
+          "sha": "65fc371bd85280b533b701e6d3efe0988438117d",
+          "topic": "Web app"
         },
         {
           "kind": "New",
@@ -275,7 +277,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "Kept your place in code when a chat reply finishes.",
+          "text": "Kept your place in code when a chat reply finishes on Android.",
           "sha": "d4ba7878aff6eef314eb924067f37079194717e4"
         }
       ]

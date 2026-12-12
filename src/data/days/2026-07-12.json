@@ -19,7 +19,8 @@
         {
           "kind": "Fixed",
           "text": "OpenCode shows when a background subagent finishes.",
-          "sha": "5414697bd14e43fe2aa86d93ad1c1f4cc87eb204"
+          "sha": "5414697bd14e43fe2aa86d93ad1c1f4cc87eb204",
+          "topic": "Terminal interface"
         }
       ]
     },

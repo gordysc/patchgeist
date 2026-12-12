@@ -8,7 +8,8 @@
         {
           "kind": "Fixed",
           "text": "Avoided duplicate mention text on paste.",
-          "sha": "2318e00270203780b72efbbcffce92e907312027"
+          "sha": "2318e00270203780b72efbbcffce92e907312027",
+          "topic": "Web app"
         },
         {
           "kind": "New",
@@ -150,18 +151,19 @@
       "highlights": [
         {
           "kind": "New",
-          "text": "Showed native notification permission in dashboard Notifications settings.",
+          "text": "Showed native notification permission in dashboard Notifications settings on macOS.",
           "sha": "42133d0c3c3ed95e4c791c4d2ecf461df2497f0a"
         },
         {
           "kind": "Fixed",
-          "text": "Kept fast progress out of chat.",
+          "text": "Kept fast progress out of chat in iMessage.",
           "sha": "8b720729d25e912880b8877a0549efef874faf8f"
         },
         {
           "kind": "New",
           "text": "Quick Chat agent switcher, avatars, per-agent routing, and configurable shortcut.",
-          "sha": "90b4a12ee9dc3248a8f1bdad097dda64f2b344e4"
+          "sha": "90b4a12ee9dc3248a8f1bdad097dda64f2b344e4",
+          "topic": "Linux"
         },
         {
           "kind": "New",

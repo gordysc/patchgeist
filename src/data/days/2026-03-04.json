@@ -94,7 +94,8 @@
         {
           "kind": "New",
           "text": "Codex adds a skills/changed v2 notification.",
-          "sha": "0fbd84081bf11065dfd0cd8d9f31faa6b599877a"
+          "sha": "0fbd84081bf11065dfd0cd8d9f31faa6b599877a",
+          "topic": "App server"
         }
       ]
     },

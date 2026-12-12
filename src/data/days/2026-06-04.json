@@ -55,9 +55,10 @@
           "sha": "76ee87ead84ab5c5583074a19ea0894c5e8e361a"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved experimental session switcher.",
-          "sha": "6d4f3b4ab26094f0a6f8b1678f2aada3e5a36c41"
+          "sha": "6d4f3b4ab26094f0a6f8b1678f2aada3e5a36c41",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -106,7 +107,8 @@
         {
           "kind": "Fixed",
           "text": "Apps can now access remote MCP servers in plugin read.",
-          "sha": "769c231aa1d69e2482fda2a51444d7f7a2158e3a"
+          "sha": "769c231aa1d69e2482fda2a51444d7f7a2158e3a",
+          "topic": "App server"
         },
         {
           "kind": "Improved",

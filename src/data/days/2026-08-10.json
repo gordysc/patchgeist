@@ -41,12 +41,14 @@
         {
           "kind": "New",
           "text": "Added duplicate action to the T3 Code default theme.",
-          "sha": "b91a000a17ddb4937397151a0a39a07990ad6473"
+          "sha": "b91a000a17ddb4937397151a0a39a07990ad6473",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Improved built-in theme contrast.",
-          "sha": "0a7c662d39329eeb3cffe00d66a31f1a8241b3d7"
+          "sha": "0a7c662d39329eeb3cffe00d66a31f1a8241b3d7",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
@@ -56,7 +58,8 @@
         {
           "kind": "Fixed",
           "text": "Account for Windows window controls in PR page header.",
-          "sha": "a7b0366cbe1e9eabc9e37eb079a38f6b6691f999"
+          "sha": "a7b0366cbe1e9eabc9e37eb079a38f6b6691f999",
+          "topic": "Web app"
         }
       ]
     },
@@ -85,12 +88,14 @@
         {
           "kind": "Fixed",
           "text": "Keeps model variant across new session.",
-          "sha": "eec55fa5f843f733760f05e7cd28d1623d6808e1"
+          "sha": "eec55fa5f843f733760f05e7cd28d1623d6808e1",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
           "text": "Restored web search failure details.",
-          "sha": "5e16a5dc6689d2fd89e17eecabb3c0798cbafe28"
+          "sha": "5e16a5dc6689d2fd89e17eecabb3c0798cbafe28",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -195,7 +200,7 @@
           "sha": "bad30d5a7419623500ac84fc1741db04b6b8b754"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Moved chat view toggles into a header session menu.",
           "sha": "9d77e5c3b75bf90f8a0e08a7495307d5491b7c65"
         }

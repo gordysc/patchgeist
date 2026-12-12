@@ -7,7 +7,7 @@
       "highlights": [
         {
           "kind": "New",
-          "text": "Added Copy Link action for chat links.",
+          "text": "Added Copy Link action for chat links on desktop.",
           "sha": "d9ded65dfef01156056d99dedfe2265d0cb5ea59"
         },
         {
@@ -63,7 +63,8 @@
         {
           "kind": "Fixed",
           "text": "Restored hidden session scrollbar default.",
-          "sha": "581a7692ffd1a8d675f6f34905db1f6935a2b8c3"
+          "sha": "581a7692ffd1a8d675f6f34905db1f6935a2b8c3",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",

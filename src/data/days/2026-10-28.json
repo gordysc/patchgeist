@@ -34,7 +34,8 @@
         {
           "kind": "New",
           "text": "Showed T3 Connect tunnel usage and push full accounts to T3 Chat.",
-          "sha": "9f33a1c8361e18f553b387cbb5d3c2c62d56f8ba"
+          "sha": "9f33a1c8361e18f553b387cbb5d3c2c62d56f8ba",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",
@@ -44,12 +45,14 @@
         {
           "kind": "New",
           "text": "Mark PR files viewed with shift-click.",
-          "sha": "ff424802edd1560fd99fe163e678b67ec09f69b3"
+          "sha": "ff424802edd1560fd99fe163e678b67ec09f69b3",
+          "topic": "Web app"
         },
         {
           "kind": "New",
           "text": "F6 moves between workspace areas, and the sidebar is keyboard navigable.",
-          "sha": "2525252c968317a80b2e8b9e774915918196aaeb"
+          "sha": "2525252c968317a80b2e8b9e774915918196aaeb",
+          "topic": "Web app"
         }
       ]
     },
@@ -176,7 +179,7 @@
       ],
       "highlights": [
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved ACP configuration defaults to apply only to new conversations, preserving session settings when reopening existing conversations.",
           "tag": "v1.26.2"
         },
@@ -186,22 +189,22 @@
           "tag": "v1.26.2"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved fuzzy searching in agent model and configuration option pickers for Zed Agent and third-party ACP agents, while keeping search preparation off the UI thread.",
           "tag": "v1.26.2"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved debugger hovers with an expandable, keyboard-accessible variable tree.",
           "tag": "v1.26.2"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved OpenCode compatibility when replaying DeepSeek reasoning and disabling thinking for Google models.",
           "tag": "v1.26.2"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved fuzzy search ranking in the File Finder.",
           "tag": "v1.26.2"
         },

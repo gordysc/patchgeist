@@ -8,12 +8,14 @@
         {
           "kind": "New",
           "text": "Added a file tree to the diff panel and pull request code tab.",
-          "sha": "1aa44a071f66bdfd9430356ab824b5a6985fb459"
+          "sha": "1aa44a071f66bdfd9430356ab824b5a6985fb459",
+          "topic": "Web app"
         },
         {
           "kind": "New",
           "text": "Users can now choose whether links open in the default browser or in T3 Code.",
-          "sha": "18062da9425909a0a92bce0b692c9de6fbba56ee"
+          "sha": "18062da9425909a0a92bce0b692c9de6fbba56ee",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
@@ -23,12 +25,14 @@
         {
           "kind": "New",
           "text": "Let users turn off composer collapse on blur and scroll.",
-          "sha": "03728361aa7beb9c13da320097450e6fe65aac3e"
+          "sha": "03728361aa7beb9c13da320097450e6fe65aac3e",
+          "topic": "Web app"
         },
         {
           "kind": "New",
           "text": "Mod+w closes the active right panel tab before the window.",
-          "sha": "d4bd8923ad8cab346a854967015b06d9e5cd77f7"
+          "sha": "d4bd8923ad8cab346a854967015b06d9e5cd77f7",
+          "topic": "Web app"
         }
       ]
     },
@@ -44,7 +48,8 @@
         {
           "kind": "Fixed",
           "text": "Shows execution failures in the viewed session.",
-          "sha": "0ae3bf743f1e32313cfa0e4c448a2473ac90515d"
+          "sha": "0ae3bf743f1e32313cfa0e4c448a2473ac90515d",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -192,7 +197,8 @@
         {
           "kind": "New",
           "text": "You can now search improvements.",
-          "sha": "7d399e7be83cb7ffb0236b2925ba21f2bc9efe18"
+          "sha": "7d399e7be83cb7ffb0236b2925ba21f2bc9efe18",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -260,7 +266,7 @@
           "tag": "v2026.9.1"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Moved dashboards into the chat side panel.",
           "sha": "f55c48f7f3c40f6a500239b21f5fb1ecdb99c7c9"
         },

@@ -8,7 +8,8 @@
         {
           "kind": "Fixed",
           "text": "Made thread archive button always visible on mobile.",
-          "sha": "532a1d891db03276764d2528b30a0e6f6c396b6a"
+          "sha": "532a1d891db03276764d2528b30a0e6f6c396b6a",
+          "topic": "Web app"
         },
         {
           "kind": "New",
@@ -18,7 +19,8 @@
         {
           "kind": "New",
           "text": "Allowed closing diff panel in non-git projects.",
-          "sha": "86c94b48522b279ca411067529dc89a9aca8ee7b"
+          "sha": "86c94b48522b279ca411067529dc89a9aca8ee7b",
+          "topic": "Web app"
         }
       ]
     },
@@ -207,7 +209,8 @@
         {
           "kind": "Fixed",
           "text": "Skipped empty-text messages with no media to prevent blank session turns.",
-          "sha": "38aac708302a54ab3aef1aed40198ac5e39216c2"
+          "sha": "38aac708302a54ab3aef1aed40198ac5e39216c2",
+          "topic": "Feishu"
         }
       ]
     }

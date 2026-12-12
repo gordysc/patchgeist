@@ -62,27 +62,32 @@
         {
           "kind": "Improved",
           "text": "Appearance settings no longer re-probe fonts on every open.",
-          "sha": "dca297cd1aefabb8258ad737a1dd0d91198a8179"
+          "sha": "dca297cd1aefabb8258ad737a1dd0d91198a8179",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",
           "text": "Switching threads no longer re-renders every sidebar row.",
-          "sha": "a0056dddb15fb6295dcbd2cbfd583c289e264c19"
+          "sha": "a0056dddb15fb6295dcbd2cbfd583c289e264c19",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",
           "text": "Changing file counts no longer re-render the chat view.",
-          "sha": "c1463af2055457c0d80978b6e32af2c9c84cf73d"
+          "sha": "c1463af2055457c0d80978b6e32af2c9c84cf73d",
+          "topic": "Web app"
         },
         {
           "kind": "New",
           "text": "Long-press an image to save it to Photos.",
-          "sha": "9028d760b49e523145ff5a7fe92592f2b47ecd96"
+          "sha": "9028d760b49e523145ff5a7fe92592f2b47ecd96",
+          "topic": "Mobile"
         },
         {
           "kind": "Fixed",
           "text": "Settings say custom instructions cover pull request descriptions.",
-          "sha": "8ab427c6077f1e8b75ea608a363006ccb697f5f6"
+          "sha": "8ab427c6077f1e8b75ea608a363006ccb697f5f6",
+          "topic": "Web app"
         }
       ]
     },
@@ -273,7 +278,8 @@
         {
           "kind": "Fixed",
           "text": "Name the composer microphone button for screen readers.",
-          "sha": "1a64776c41c98502bf8a56f1057f21d55ab6f712"
+          "sha": "1a64776c41c98502bf8a56f1057f21d55ab6f712",
+          "topic": "Android"
         },
         {
           "kind": "Fixed",

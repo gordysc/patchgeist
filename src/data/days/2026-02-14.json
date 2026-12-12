@@ -91,7 +91,8 @@
         {
           "kind": "New",
           "text": "Enabled VT input mode on Windows.",
-          "sha": "9e22d3913a0e2c4ab4770c059d1224666a69ca8c"
+          "sha": "9e22d3913a0e2c4ab4770c059d1224666a69ca8c",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -166,7 +167,8 @@
         {
           "kind": "Fixed",
           "text": "Download all files in multi-image messages.",
-          "sha": "c76288bdf13a50195504c4685c373e2c8766b61e"
+          "sha": "c76288bdf13a50195504c4685c373e2c8766b61e",
+          "topic": "Slack"
         }
       ]
     }

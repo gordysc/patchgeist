@@ -102,7 +102,8 @@
         {
           "kind": "Fixed",
           "text": "Guard messages.data in session.sync against undefined.",
-          "sha": "6c2dfd2f52099d952cfe78613d55370b9fb9fefd"
+          "sha": "6c2dfd2f52099d952cfe78613d55370b9fb9fefd",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -194,7 +195,7 @@
       "highlights": [
         {
           "kind": "New",
-          "text": "Added local chat context windows.",
+          "text": "Added local chat context windows in Telegram.",
           "sha": "4cdf19eabe612a37f410fb8d85a8b4c895667c3f"
         },
         {

@@ -12,13 +12,14 @@
         },
         {
           "kind": "New",
-          "text": "Added a T3 Connect page to the Clerk profile.",
+          "text": "Added a T3 Connect page to the Clerk profile on mobile.",
           "sha": "0f21fcbb6dbabb6d2185a73edf6b865fd64c6019"
         },
         {
           "kind": "New",
           "text": "Showed each worktree setup step and let users cancel it.",
-          "sha": "73b206f4bf99e7e98ae144a9d9edbf7cb2700fc1"
+          "sha": "73b206f4bf99e7e98ae144a9d9edbf7cb2700fc1",
+          "topic": "Web app"
         }
       ]
     },
@@ -144,7 +145,8 @@
         {
           "kind": "New",
           "text": "Collapse completed chat work above replies.",
-          "sha": "322e27210a4802fbc2f01010db367153754f1b21"
+          "sha": "322e27210a4802fbc2f01010db367153754f1b21",
+          "topic": "iOS"
         },
         {
           "kind": "Improved",
@@ -164,7 +166,8 @@
         {
           "kind": "New",
           "text": "Redesign Gateway manager around web login.",
-          "sha": "39342e7149ed88ab6a2b322f00996209e8904f13"
+          "sha": "39342e7149ed88ab6a2b322f00996209e8904f13",
+          "topic": "Desktop"
         }
       ]
     }

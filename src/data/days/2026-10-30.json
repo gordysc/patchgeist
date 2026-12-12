@@ -29,7 +29,8 @@
         {
           "kind": "Improved",
           "text": "The git actions panel no longer re-renders on every streamed update.",
-          "sha": "aaee7743f813984cdf2d266e99f22cea4f28ca6e"
+          "sha": "aaee7743f813984cdf2d266e99f22cea4f28ca6e",
+          "topic": "Web app"
         },
         {
           "kind": "New",
@@ -39,12 +40,14 @@
         {
           "kind": "Improved",
           "text": "Chat Markdown parses about twice as fast with the same output.",
-          "sha": "5b357b3b894e8255ebd3049c8ef826b93c20c9e4"
+          "sha": "5b357b3b894e8255ebd3049c8ef826b93c20c9e4",
+          "topic": "Web app"
         },
         {
           "kind": "New",
           "text": "Files sent without text show as file cards.",
-          "sha": "1da41f949950bda57f45dc73effb7543037c844f"
+          "sha": "1da41f949950bda57f45dc73effb7543037c844f",
+          "topic": "Web app"
         }
       ]
     },

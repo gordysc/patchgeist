@@ -8,22 +8,26 @@
         {
           "kind": "Fixed",
           "text": "Name the step that registers a mobile client.",
-          "sha": "c2fa9fc911daeac97df4760f95fc57dca42b84c8"
+          "sha": "c2fa9fc911daeac97df4760f95fc57dca42b84c8",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Stopped clipping the bottoms of diff file names.",
-          "sha": "c18e5ea6ed741443a8ec4a5d22d4b6939b0ecd21"
+          "sha": "c18e5ea6ed741443a8ec4a5d22d4b6939b0ecd21",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Let command menu descriptions use the full row width.",
-          "sha": "2a23c30ea60854cb17bec1a9d248032207c5d6b2"
+          "sha": "2a23c30ea60854cb17bec1a9d248032207c5d6b2",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Opened workspace root links in the file explorer.",
-          "sha": "55ec55b1fb2e65f2736ff8420ae0373210c1911e"
+          "sha": "55ec55b1fb2e65f2736ff8420ae0373210c1911e",
+          "topic": "Web app"
         }
       ]
     },
@@ -253,7 +257,7 @@
           "tag": "v1.22.0"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved performance when resolving OpenCode models.",
           "tag": "v1.22.0"
         },
@@ -323,7 +327,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "Native chat settings changes can overwrite a newer session or permission state.",
+          "text": "On macOS, changing native chat settings no longer overwrites newer session or permission changes.",
           "sha": "a98fb670d31cb26d8f3e8f9579cf067dbd69b8da"
         },
         {

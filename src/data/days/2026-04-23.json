@@ -96,7 +96,8 @@
         {
           "kind": "Fixed",
           "text": "Fail fast on invalid session startup.",
-          "sha": "6196b81e0afb33cdcfb4b44e82f18e857d6c4dc5"
+          "sha": "6196b81e0afb33cdcfb4b44e82f18e857d6c4dc5",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -309,7 +310,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "“Static” color theme from Dynamic + System mode always used the dark slot.",
+          "text": "Fixed the static color theme always using dark colors after switching from dynamic system mode.",
           "sha": "cb25ef95f5aec6c6ca64ace3ce33e57ccc374659"
         }
       ]

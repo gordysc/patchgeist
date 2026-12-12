@@ -19,7 +19,8 @@
         {
           "kind": "New",
           "text": "Syntax highlighting via syntect with theme picker.",
-          "sha": "c4f1af7a86a08d52a5bbbd27dcb5314c779827db"
+          "sha": "c4f1af7a86a08d52a5bbbd27dcb5314c779827db",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -53,7 +54,7 @@
       "highlights": [
         {
           "kind": "New",
-          "text": "Added SSRF protection to attachment downloads via redirect and DNS validation.",
+          "text": "Added SSRF protection to attachment downloads via redirect and DNS validation in Microsoft Teams.",
           "sha": "26644c4b897ceb1cb403b01f93637a0a7b347b6b"
         },
         {

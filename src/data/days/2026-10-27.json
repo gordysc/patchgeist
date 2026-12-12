@@ -77,11 +77,12 @@
         {
           "kind": "New",
           "text": "ACP session notices show as notices, not reply text.",
-          "sha": "323d9611ff49521357fdc205f667614602ec46b6"
+          "sha": "323d9611ff49521357fdc205f667614602ec46b6",
+          "topic": "Agent Client Protocol"
         },
         {
           "kind": "Fixed",
-          "text": "Dragging a microphone or environment route now saves its new place.",
+          "text": "On mobile, dragging a microphone or environment route now saves its new position.",
           "sha": "fe0e8d4ee12e4759ef1cc49155885afc1f5fce3c"
         }
       ]

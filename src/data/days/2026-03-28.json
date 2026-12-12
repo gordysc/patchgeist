@@ -23,7 +23,8 @@
         {
           "kind": "New",
           "text": "Added project path action to sidebar menu.",
-          "sha": "ce463a5360ab4a2426d9744d830266d3ef7f4410"
+          "sha": "ce463a5360ab4a2426d9744d830266d3ef7f4410",
+          "topic": "Web app"
         }
       ]
     },

@@ -289,7 +289,8 @@
         {
           "kind": "New",
           "text": "Added the Absolutely theme with self-hosted typography.",
-          "sha": "80ecc7c8b5ded3d05c4ecc9adce9ebbdfccab5a1"
+          "sha": "80ecc7c8b5ded3d05c4ecc9adce9ebbdfccab5a1",
+          "topic": "Control UI"
         },
         {
           "kind": "New",
@@ -299,7 +300,8 @@
         {
           "kind": "New",
           "text": "Native Adaptive Card approve/deny for exec and plugin approvals.",
-          "sha": "ea78c2488b052eb2324f9c63f7e4faf5f91c38a2"
+          "sha": "ea78c2488b052eb2324f9c63f7e4faf5f91c38a2",
+          "topic": "Microsoft Teams"
         }
       ]
     }

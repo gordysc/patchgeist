@@ -8,7 +8,8 @@
         {
           "kind": "Fixed",
           "text": "Polish theme library buttons, search, and import dialog.",
-          "sha": "f0fb83aff1be5d093225cda511df1216cef748d2"
+          "sha": "f0fb83aff1be5d093225cda511df1216cef748d2",
+          "topic": "Web app"
         }
       ]
     },
@@ -257,7 +258,8 @@
         {
           "kind": "Fixed",
           "text": "Queue distinct repeated submissions instead of dropping user actions.",
-          "sha": "adc608401ead6f43007ee7b9f16ced0f62d518c8"
+          "sha": "adc608401ead6f43007ee7b9f16ced0f62d518c8",
+          "topic": "Control UI"
         },
         {
           "kind": "Fixed",

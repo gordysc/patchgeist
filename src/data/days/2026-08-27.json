@@ -31,7 +31,8 @@
         {
           "kind": "New",
           "text": "Split provider settings into list and editor.",
-          "sha": "e2d4d12a81516b55abbecdc64794971f781cacd8"
+          "sha": "e2d4d12a81516b55abbecdc64794971f781cacd8",
+          "topic": "Web app"
         }
       ]
     },
@@ -47,7 +48,8 @@
         {
           "kind": "Fixed",
           "text": "Restored default Kitty keyboard reporting.",
-          "sha": "66f326ddeceadd2fbe92991b72ca1caa8ccec0cb"
+          "sha": "66f326ddeceadd2fbe92991b72ca1caa8ccec0cb",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -220,7 +222,8 @@
         {
           "kind": "Fixed",
           "text": "Detected screen recording permission after granting access.",
-          "sha": "789a346fa34ed407e86b2d66c85dbfc0eb9576fd"
+          "sha": "789a346fa34ed407e86b2d66c85dbfc0eb9576fd",
+          "topic": "macOS"
         }
       ]
     }

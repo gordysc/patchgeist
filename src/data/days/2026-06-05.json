@@ -83,7 +83,8 @@
         {
           "kind": "Fixed",
           "text": "Permission replies now go to the directory associated with the session.",
-          "sha": "3cf1cef7fed55a314b01635a9a2388ef9f257e5e"
+          "sha": "3cf1cef7fed55a314b01635a9a2388ef9f257e5e",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -94,7 +95,8 @@
         {
           "kind": "Fixed",
           "text": "Codex restores cancelled prompt cursor at end.",
-          "sha": "679a944dbcdd5de1e745172268eb9e050d0d6034"
+          "sha": "679a944dbcdd5de1e745172268eb9e050d0d6034",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Improved",
@@ -174,7 +176,7 @@
       "highlights": [
         {
           "kind": "Fixed",
-          "text": "The lower margin of the settings view now adapts to the layout.",
+          "text": "On iOS, the lower margin of the settings view now adapts to the layout.",
           "sha": "17ab517047ead979971779d176d74ebabdd5f218"
         }
       ]

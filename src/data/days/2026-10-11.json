@@ -13,22 +13,26 @@
         {
           "kind": "Fixed",
           "text": "Timeline keeps live-following after returning from Settings.",
-          "sha": "83fbbc18f8718b0254e696f02b8e381386fd6c7b"
+          "sha": "83fbbc18f8718b0254e696f02b8e381386fd6c7b",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",
           "text": "Panel toggles no longer re-render the timeline and composer.",
-          "sha": "f6fa4776e7d748b0af3fdf43bf3af095522a5bd3"
+          "sha": "f6fa4776e7d748b0af3fdf43bf3af095522a5bd3",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Updated toast download badge no longer hides behind the provider logo.",
-          "sha": "1d58b82eadd043f7f7034023d81661affcf94a90"
+          "sha": "1d58b82eadd043f7f7034023d81661affcf94a90",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Terminal selection drags scroll at the window edge.",
-          "sha": "9e8c7206c873fc2e4c042a442abce269c20b5cd8"
+          "sha": "9e8c7206c873fc2e4c042a442abce269c20b5cd8",
+          "topic": "Web app"
         }
       ]
     },
@@ -62,7 +66,8 @@
         {
           "kind": "Fixed",
           "text": "Resolved symlinked home path when detecting curl installs.",
-          "sha": "47e5e71599c1adf43119a125003c31c7b376675c"
+          "sha": "47e5e71599c1adf43119a125003c31c7b376675c",
+          "topic": "Command line"
         }
       ]
     },
@@ -94,7 +99,8 @@
         {
           "kind": "Fixed",
           "text": "Pi keeps delayed terminal replies out of keyboard input.",
-          "sha": "edb2eb966d7ed7238e70c2216adab6f69aabe8bb"
+          "sha": "edb2eb966d7ed7238e70c2216adab6f69aabe8bb",
+          "topic": "Terminal interface"
         },
         {
           "kind": "New",

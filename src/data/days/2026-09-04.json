@@ -13,17 +13,20 @@
         {
           "kind": "Fixed",
           "text": "Simplified changed files into a persistent folder tree.",
-          "sha": "dd7bc147f799f290eb58578a7f81643ecf9ad52e"
+          "sha": "dd7bc147f799f290eb58578a7f81643ecf9ad52e",
+          "topic": "Web app"
         },
         {
           "kind": "New",
           "text": "Unpin threads from the sidebar multi-select menu.",
-          "sha": "c7bf3115f2223ede5cb2316613dc7369155dbeb1"
+          "sha": "c7bf3115f2223ede5cb2316613dc7369155dbeb1",
+          "topic": "Web app"
         },
         {
           "kind": "New",
           "text": "Link pull request authors to profiles.",
-          "sha": "a76b898b3aa4fd4081104b06a3b2c942bd4fecb7"
+          "sha": "a76b898b3aa4fd4081104b06a3b2c942bd4fecb7",
+          "topic": "Web app"
         }
       ]
     },
@@ -58,7 +61,8 @@
         {
           "kind": "New",
           "text": "Added plugin-owned session panels.",
-          "sha": "6d791dfe675fde64eb1d052fcbaec0ac85651810"
+          "sha": "6d791dfe675fde64eb1d052fcbaec0ac85651810",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -233,7 +237,8 @@
         {
           "kind": "Fixed",
           "text": "Pi makes fullscreen transcript search scale linearly.",
-          "sha": "2d41163332c1a6d11c45911a92100fd2a55e4d1a"
+          "sha": "2d41163332c1a6d11c45911a92100fd2a55e4d1a",
+          "topic": "Terminal interface"
         }
       ]
     },

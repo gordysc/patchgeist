@@ -8,7 +8,8 @@
         {
           "kind": "Fixed",
           "text": "Fixed duplicate highlight in composer slash command menu.",
-          "sha": "63584449002d93aab65599ec34d2352663d5caf7"
+          "sha": "63584449002d93aab65599ec34d2352663d5caf7",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
@@ -23,7 +24,8 @@
         {
           "kind": "Fixed",
           "text": "Preserved scroll when collapsing large changed-files trees.",
-          "sha": "d41781987cea30ad3ff7d344292ecdfbf9325900"
+          "sha": "d41781987cea30ad3ff7d344292ecdfbf9325900",
+          "topic": "Web app"
         }
       ]
     },
@@ -127,7 +129,7 @@
       "highlights": [
         {
           "kind": "New",
-          "text": "Added group chat history context for agent triggers.",
+          "text": "Added group chat history context for agent triggers in Matrix.",
           "sha": "943163a419df5562019ebbc1bfde38345a878ab9"
         },
         {

@@ -40,7 +40,8 @@
         {
           "kind": "New",
           "text": "Codex adds reverse history search to composer.",
-          "sha": "0393a485ed0b0577938259de3e3e3a0f02b4dcda"
+          "sha": "0393a485ed0b0577938259de3e3e3a0f02b4dcda",
+          "topic": "Terminal interface"
         },
         {
           "kind": "New",
@@ -90,7 +91,8 @@
         {
           "kind": "Fixed",
           "text": "Channel file attachments broken by overly-broad HTML fallback.",
-          "sha": "2c211d171e88a8e6adee366d08404f7124764901"
+          "sha": "2c211d171e88a8e6adee366d08404f7124764901",
+          "topic": "Microsoft Teams"
         }
       ]
     }

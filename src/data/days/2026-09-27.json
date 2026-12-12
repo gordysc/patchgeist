@@ -8,7 +8,8 @@
         {
           "kind": "Fixed",
           "text": "Prevented usage summary shift for unpriced records.",
-          "sha": "d15210cd3da79f9a1a495a6309d912d76362a046"
+          "sha": "d15210cd3da79f9a1a495a6309d912d76362a046",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
@@ -29,7 +30,8 @@
         {
           "kind": "New",
           "text": "Added last turn source to diff viewer.",
-          "sha": "995f76cb6334d7fe2dd92ae0fa4037aa4da562ca"
+          "sha": "995f76cb6334d7fe2dd92ae0fa4037aa4da562ca",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -116,7 +118,8 @@
         {
           "kind": "New",
           "text": "Control the agent browser inside chat.",
-          "sha": "f651a47ed73dd83ee25c227a7ff4adbdecdc8743"
+          "sha": "f651a47ed73dd83ee25c227a7ff4adbdecdc8743",
+          "topic": "Android"
         },
         {
           "kind": "New",

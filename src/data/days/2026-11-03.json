@@ -60,7 +60,8 @@
         {
           "kind": "Fixed",
           "text": "Keeps focus on open dialogs when a question arrives.",
-          "sha": "1e322a3a0132b01200c824b609785ebe616fc35e"
+          "sha": "1e322a3a0132b01200c824b609785ebe616fc35e",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -198,7 +199,7 @@
           "tag": "v2026.10.10"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Moved conversation versions into the session menu.",
           "sha": "1104be46875438151ad2ab3db2894e806560e08f"
         },

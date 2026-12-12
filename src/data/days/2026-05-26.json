@@ -8,7 +8,8 @@
         {
           "kind": "New",
           "text": "Added acp-next session lifecycle.",
-          "sha": "15c5ec6d248c2d146ec7b6b9ce94b3aa66329ed3"
+          "sha": "15c5ec6d248c2d146ec7b6b9ce94b3aa66329ed3",
+          "topic": "Agent Client Protocol"
         },
         {
           "kind": "Fixed",
@@ -52,7 +53,8 @@
         {
           "kind": "Fixed",
           "text": "Codex keeps raw output above composer in zellij.",
-          "sha": "833c19ed53a8db3c0d1ceb6b174958e847e7c68c"
+          "sha": "833c19ed53a8db3c0d1ceb6b174958e847e7c68c",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Improved",
@@ -110,7 +112,8 @@
         {
           "kind": "New",
           "text": "Added Windows stack-size respawn.",
-          "sha": "5e8f4981a52275f862917bc6c0e4074a0cc8d750"
+          "sha": "5e8f4981a52275f862917bc6c0e4074a0cc8d750",
+          "topic": "Command line"
         }
       ]
     }

@@ -47,12 +47,14 @@
         {
           "kind": "New",
           "text": "Added message navigation shortcuts.",
-          "sha": "4f60bde50272da49822ac4fbac65a50cac74c4b3"
+          "sha": "4f60bde50272da49822ac4fbac65a50cac74c4b3",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
           "text": "Removed debug theme toggle.",
-          "sha": "91b4634363238a9b36fca24ce35cc2e7245f6749"
+          "sha": "91b4634363238a9b36fca24ce35cc2e7245f6749",
+          "topic": "Terminal interface"
         },
         {
           "kind": "New",
@@ -195,7 +197,8 @@
         {
           "kind": "New",
           "text": "Prefilled OAuth device link, SuperGrok login label, trimmed model list.",
-          "sha": "a01baaaea7a9e83b36da1f3e672768ab27bae7e9"
+          "sha": "a01baaaea7a9e83b36da1f3e672768ab27bae7e9",
+          "topic": "xAI"
         },
         {
           "kind": "Fixed",
@@ -267,7 +270,8 @@
         {
           "kind": "New",
           "text": "Menu-bar critter celebrates gateway recovery and finished work.",
-          "sha": "65bdd1bf08210c35e7ebf059355a9101a4b07bbd"
+          "sha": "65bdd1bf08210c35e7ebf059355a9101a4b07bbd",
+          "topic": "macOS"
         }
       ]
     }

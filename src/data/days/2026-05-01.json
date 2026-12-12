@@ -7,7 +7,7 @@
       "highlights": [
         {
           "kind": "Fixed",
-          "text": "Enabled touch scrolling in file picker modal.",
+          "text": "Enabled touch scrolling in file picker modal on mobile.",
           "sha": "4ef361da737175900b503cb457754e74111fe8a5"
         }
       ]
@@ -41,13 +41,14 @@
         },
         {
           "kind": "Fixed",
-          "text": "Prevented Model response Interruption when opening settings dialog.",
+          "text": "Prevented Model response Interruption when opening settings dialog on desktop.",
           "sha": "a9d399699eb6d3edae544b942a098bf0e5895aed"
         },
         {
           "kind": "Fixed",
           "text": "Scope Zed editor context to containing workspaces.",
-          "sha": "4c70ea28d2a44941ea65729863d0fa6e965321ce"
+          "sha": "4c70ea28d2a44941ea65729863d0fa6e965321ce",
+          "topic": "Terminal interface"
         }
       ]
     },

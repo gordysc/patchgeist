@@ -41,17 +41,20 @@
         {
           "kind": "Fixed",
           "text": "Adapt provider settings to available content width.",
-          "sha": "384de0858d1f59ca2ad7c660544a5290fd9138cb"
+          "sha": "384de0858d1f59ca2ad7c660544a5290fd9138cb",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Used native toolbar search for licenses.",
-          "sha": "f8500f11271622ed82df7f6c1d7f73eddb4f43e6"
+          "sha": "f8500f11271622ed82df7f6c1d7f73eddb4f43e6",
+          "topic": "Mobile"
         },
         {
           "kind": "Fixed",
           "text": "Showed private repository media in pull request tabs.",
-          "sha": "32e8b2584556c0c55ce0d1d8f72b506cb771d60d"
+          "sha": "32e8b2584556c0c55ce0d1d8f72b506cb771d60d",
+          "topic": "Web app"
         }
       ]
     },
@@ -62,7 +65,8 @@
         {
           "kind": "Fixed",
           "text": "Removed web search integration category.",
-          "sha": "796c423df50975fbc594fcacdd9d4d7872846c66"
+          "sha": "796c423df50975fbc594fcacdd9d4d7872846c66",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -169,12 +173,12 @@
           "tag": "v1.20.1"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved Git Graph commit details to show the same full commit timestamp as the Date column.",
           "tag": "v1.20.1"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved detection of worktree root path changes to use fewer file descriptors.",
           "tag": "v1.20.1"
         },

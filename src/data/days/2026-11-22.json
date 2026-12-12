@@ -29,11 +29,12 @@
         {
           "kind": "Fixed",
           "text": "Closing the last open pull request clears it from the list.",
-          "sha": "77d299cc1cf6f21cd9c027650eab4210a8b277b7"
+          "sha": "77d299cc1cf6f21cd9c027650eab4210a8b277b7",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
-          "text": "Showed ampersands in native context menu labels.",
+          "text": "Showed ampersands in native context menu labels on desktop.",
           "sha": "ba947e37e1f721fa0b89edc6347a3d8e61e09362"
         },
         {
@@ -44,7 +45,8 @@
         {
           "kind": "New",
           "text": "Sidebar folder button picks or adds a project.",
-          "sha": "dbb5bdb58242b46ade291879f8b54c45d5dfadea"
+          "sha": "dbb5bdb58242b46ade291879f8b54c45d5dfadea",
+          "topic": "Web app"
         }
       ]
     },

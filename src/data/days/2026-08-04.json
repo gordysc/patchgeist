@@ -8,12 +8,14 @@
         {
           "kind": "New",
           "text": "Configurable fonts and sizes under Settings → Appearance.",
-          "sha": "8eca20005b47e197b3610f7996f3fd02355c1891"
+          "sha": "8eca20005b47e197b3610f7996f3fd02355c1891",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Stopped the chat timeline reading through the provider status banner.",
-          "sha": "90e3778660690e4f00bdd4e237fc541725dc1427"
+          "sha": "90e3778660690e4f00bdd4e237fc541725dc1427",
+          "topic": "Web app"
         }
       ]
     },
@@ -174,7 +176,8 @@
         {
           "kind": "New",
           "text": "Pi adds editor viewport key aliases.",
-          "sha": "b0d382e25afd7bdf0bbce4300ec8b26ec78f4ca4"
+          "sha": "b0d382e25afd7bdf0bbce4300ec8b26ec78f4ca4",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -225,7 +228,8 @@
         {
           "kind": "Fixed",
           "text": "Kept whitespace-prefixed bang input in chat.",
-          "sha": "c1a2f4dde73f8010d15cdbc8b2f7600a0917da14"
+          "sha": "c1a2f4dde73f8010d15cdbc8b2f7600a0917da14",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",

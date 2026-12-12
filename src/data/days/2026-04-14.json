@@ -24,7 +24,8 @@
         {
           "kind": "Fixed",
           "text": "Stopped emitting user message chunk during session/prompt turn.",
-          "sha": "a8f9f6b7059bc9edf8184f8ebddf32dd1c6030e8"
+          "sha": "a8f9f6b7059bc9edf8184f8ebddf32dd1c6030e8",
+          "topic": "Agent Client Protocol"
         },
         {
           "kind": "New",

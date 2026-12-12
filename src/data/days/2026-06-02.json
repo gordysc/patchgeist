@@ -24,12 +24,14 @@
         {
           "kind": "Fixed",
           "text": "Preserved live parts during session hydration.",
-          "sha": "1cae8f89c519b7fc4b4677baec9d859285e9fef0"
+          "sha": "1cae8f89c519b7fc4b4677baec9d859285e9fef0",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
           "text": "Scope diff viewer to session directory.",
-          "sha": "c466d32bdb48822b7473ac7959afbc3db1a37fc1"
+          "sha": "c466d32bdb48822b7473ac7959afbc3db1a37fc1",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -166,7 +168,7 @@
         },
         {
           "kind": "New",
-          "text": "Added installed apps node command.",
+          "text": "Added installed apps node command on Android.",
           "sha": "3d1ec371295cc61103cc653158395266ef486acc"
         },
         {

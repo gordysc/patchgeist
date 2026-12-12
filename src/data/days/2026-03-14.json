@@ -8,12 +8,14 @@
         {
           "kind": "New",
           "text": "Added scroll to bottom pill in chat view.",
-          "sha": "2bb71f41c34ef1fc2444901a64242f84601075bc"
+          "sha": "2bb71f41c34ef1fc2444901a64242f84601075bc",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Unify focus ring styles across sidebar and app.",
-          "sha": "8b8e8b38e57ab782d085e5ecf2ae970f6e796a3f"
+          "sha": "8b8e8b38e57ab782d085e5ecf2ae970f6e796a3f",
+          "topic": "Web app"
         }
       ]
     },
@@ -158,7 +160,8 @@
         {
           "kind": "Fixed",
           "text": "Clear stale scrollback on session switch.",
-          "sha": "fa26f15e689bda17019f82236db7fe6e22e634ce"
+          "sha": "fa26f15e689bda17019f82236db7fe6e22e634ce",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -222,7 +225,7 @@
         },
         {
           "kind": "New",
-          "text": "Added reasoning stream support to streaming cards.",
+          "text": "Added reasoning stream support to streaming cards in Feishu.",
           "sha": "9e8df16732b1a8e3f4135d15567cd0ed1247b454"
         },
         {

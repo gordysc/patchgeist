@@ -51,9 +51,9 @@
           "tag": "v1.3.14"
         },
         {
-          "kind": "Improved",
-          "text": "Removed redundant Kimi skill section.",
-          "sha": "c08fa5675fd57daad60a6cf9bbb6f593e2c66f7a"
+          "kind": "Fixed",
+          "text": "Usage totals no longer count reasoning tokens twice.",
+          "sha": "280eb16e7704791b031481bc5415fbecfdec0319"
         }
       ]
     },

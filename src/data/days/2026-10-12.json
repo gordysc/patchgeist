@@ -8,7 +8,8 @@
         {
           "kind": "Fixed",
           "text": "Terminal colors no longer look washed out.",
-          "sha": "37e2acda5118d13c144efb009d4911ff8f65d6ed"
+          "sha": "37e2acda5118d13c144efb009d4911ff8f65d6ed",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",
@@ -18,11 +19,12 @@
         {
           "kind": "Fixed",
           "text": "Context meter no longer reads 1000k just under a million tokens.",
-          "sha": "58d253231d83f669a2cdfefa5fe479751d22c582"
+          "sha": "58d253231d83f669a2cdfefa5fe479751d22c582",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
-          "text": "Preserved theme contrast across surfaces and actions.",
+          "text": "Preserved theme contrast across surfaces and actions on mobile.",
           "sha": "679b03e1c680d983cf89f5162c545342d6036ad3"
         }
       ]
@@ -34,7 +36,8 @@
         {
           "kind": "Fixed",
           "text": "Install the native binary on Windows ARM64.",
-          "sha": "039eb85ba1df2dcb8c5d5c7e4856940105b10334"
+          "sha": "039eb85ba1df2dcb8c5d5c7e4856940105b10334",
+          "topic": "Command line"
         },
         {
           "kind": "Fixed",
@@ -44,7 +47,8 @@
         {
           "kind": "Fixed",
           "text": "Bundle arm64 binaries for windows arm.",
-          "sha": "854b3bb9d7d889f9c6e8c4627405b84d45bbc631"
+          "sha": "854b3bb9d7d889f9c6e8c4627405b84d45bbc631",
+          "topic": "Desktop"
         }
       ]
     },
@@ -197,7 +201,8 @@
         {
           "kind": "Improved",
           "text": "Kept worker assets out of chat boot preloads.",
-          "sha": "6b80e1ae347e862092e95435ae850182572eebc8"
+          "sha": "6b80e1ae347e862092e95435ae850182572eebc8",
+          "topic": "Control UI"
         },
         {
           "kind": "Improved",

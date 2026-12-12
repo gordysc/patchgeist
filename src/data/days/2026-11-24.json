@@ -24,7 +24,8 @@
         {
           "kind": "Fixed",
           "text": "IME keys no longer cancel or send a pull request review reply.",
-          "sha": "3dd4f1428044fc6ae80945b2869af6008a2ad417"
+          "sha": "3dd4f1428044fc6ae80945b2869af6008a2ad417",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",

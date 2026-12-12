@@ -8,7 +8,8 @@
         {
           "kind": "Fixed",
           "text": "Showed text input for adding projects on Linux desktop.",
-          "sha": "fb18b2de16195623427ec11b0c06e3245e7a8903"
+          "sha": "fb18b2de16195623427ec11b0c06e3245e7a8903",
+          "topic": "Web app"
         }
       ]
     },
@@ -63,7 +64,8 @@
         {
           "kind": "New",
           "text": "Codex adds mcpServer/startupStatus/updated notification.",
-          "sha": "9e695fe83083ba5201f9b53021a56fec183d32c6"
+          "sha": "9e695fe83083ba5201f9b53021a56fec183d32c6",
+          "topic": "App server"
         },
         {
           "kind": "Fixed",
@@ -78,7 +80,8 @@
         {
           "kind": "New",
           "text": "Codex adds /title terminal title configuration.",
-          "sha": "60cd0cf75eb29798c71bdfd80f1625e69a26d58d"
+          "sha": "60cd0cf75eb29798c71bdfd80f1625e69a26d58d",
+          "topic": "Terminal interface"
         },
         {
           "kind": "New",

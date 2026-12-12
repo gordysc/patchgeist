@@ -19,7 +19,8 @@
         {
           "kind": "Fixed",
           "text": "Fixed flicker by avoiding redundant workspace session sync.",
-          "sha": "e36bc20f844fe3aa1ee581502cc921ebba072d3d"
+          "sha": "e36bc20f844fe3aa1ee581502cc921ebba072d3d",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",

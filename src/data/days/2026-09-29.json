@@ -57,7 +57,8 @@
         {
           "kind": "Fixed",
           "text": "Pull request badge sits on the sidebar row's baseline.",
-          "sha": "d2c9281b8112dc3b2991642c4bdb985e4b08b9bb"
+          "sha": "d2c9281b8112dc3b2991642c4bdb985e4b08b9bb",
+          "topic": "Web app"
         }
       ]
     },

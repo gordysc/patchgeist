@@ -13,7 +13,8 @@
         {
           "kind": "New",
           "text": "Collapse large git diffs by default to make chat more readable.",
-          "sha": "51672b6ecb9d927d57d0b12dd071ca0d4a34ef36"
+          "sha": "51672b6ecb9d927d57d0b12dd071ca0d4a34ef36",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",
@@ -211,7 +212,7 @@
           "tag": "v0.82.0"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Updated generated image models.",
           "sha": "e8d97fee1a9cc583c60c77d52ecca0e755b274ec"
         },

@@ -143,7 +143,7 @@
       "commitCount": 145,
       "highlights": [
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Updated onboard ASCII art to seafood shack lobster theme.",
           "sha": "e8de7d083d2190a386a87bc69200220c9e6725e6"
         },
@@ -155,7 +155,8 @@
         {
           "kind": "New",
           "text": "Opened app when tapping foreground service notification.",
-          "sha": "7200dabfb24acee65386144f308c438c3e8da951"
+          "sha": "7200dabfb24acee65386144f308c438c3e8da951",
+          "topic": "Android"
         }
       ]
     }

@@ -24,7 +24,8 @@
         {
           "kind": "Fixed",
           "text": "Suppress browser API Sentry errors in prod.",
-          "sha": "7c8cf6ca5be788b65598d565acb0c6511e6f60d9"
+          "sha": "7c8cf6ca5be788b65598d565acb0c6511e6f60d9",
+          "topic": "Desktop"
         },
         {
           "kind": "Fixed",

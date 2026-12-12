@@ -198,7 +198,7 @@
           "tag": "v1.10.0"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved agent thread summary and title generation to respect compaction boundaries.",
           "tag": "v1.10.0"
         },

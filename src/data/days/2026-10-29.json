@@ -92,7 +92,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "Installing the t3 command no longer reports its own launcher as another t3.",
+          "text": "The desktop installer no longer mistakes its own launcher for a separate installation of the t3 command.",
           "sha": "b6fbd181cae49d38927360913851121cc35ec4ff"
         },
         {
@@ -200,7 +200,8 @@
         {
           "kind": "Fixed",
           "text": "Match the empty dialog search cursor to the highlighted row.",
-          "sha": "149767cafe836251914d1cb248960ce97721c268"
+          "sha": "149767cafe836251914d1cb248960ce97721c268",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -298,7 +299,8 @@
         {
           "kind": "Fixed",
           "text": "Detected Orca terminals as Kitty-image capable.",
-          "sha": "f09d01b85e0384647fcab6779d35ab9dabe04be3"
+          "sha": "f09d01b85e0384647fcab6779d35ab9dabe04be3",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",

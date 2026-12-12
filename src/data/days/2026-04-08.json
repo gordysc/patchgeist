@@ -158,7 +158,7 @@
           "tag": "v0.231.1"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Changed to prefer the currently used agent per-project when creating a new thread.",
           "tag": "v0.231.1"
         },

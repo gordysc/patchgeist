@@ -94,7 +94,8 @@
         {
           "kind": "Fixed",
           "text": "Codex now shows in-flight coalesced tool calls in transcript overlay.",
-          "sha": "12779c7c07f36578d25ef793fbb814a1b26c77f9"
+          "sha": "12779c7c07f36578d25ef793fbb814a1b26c77f9",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",

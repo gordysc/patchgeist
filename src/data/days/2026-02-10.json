@@ -53,11 +53,6 @@
         },
         {
           "kind": "Improved",
-          "text": "No changes in review pane.",
-          "tag": "v1.1.54"
-        },
-        {
-          "kind": "Improved",
           "text": "Publish session.error event for invalid model selection.",
           "tag": "v1.1.54"
         },
@@ -185,7 +180,7 @@
         },
         {
           "kind": "New",
-          "text": "Added thread session isolation.",
+          "text": "Added thread session isolation in Matrix.",
           "sha": "49c60e9065d98a6848e62c717315eb91eeaa6038"
         }
       ]

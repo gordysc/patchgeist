@@ -13,7 +13,8 @@
         {
           "kind": "New",
           "text": "Added debug info dialog with copy to clipboard.",
-          "sha": "3adfb970bf071419599ca016ebd2b08361fa28e9"
+          "sha": "3adfb970bf071419599ca016ebd2b08361fa28e9",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -23,7 +24,8 @@
         {
           "kind": "Fixed",
           "text": "Uses catalog display name in model switch notices.",
-          "sha": "33705e632a92a8961bdd3215b1bb159c1e0324f8"
+          "sha": "33705e632a92a8961bdd3215b1bb159c1e0324f8",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -153,7 +155,8 @@
         {
           "kind": "Fixed",
           "text": "Used Bluetooth microphones for voice capture.",
-          "sha": "af9ab9f193b682c289ad344529d9b5f2c88ada59"
+          "sha": "af9ab9f193b682c289ad344529d9b5f2c88ada59",
+          "topic": "Android"
         }
       ]
     }

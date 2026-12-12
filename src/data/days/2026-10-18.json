@@ -7,12 +7,12 @@
       "highlights": [
         {
           "kind": "New",
-          "text": "Pull request menu can copy or share the link.",
+          "text": "On mobile, you can copy or share a link from the pull request menu.",
           "sha": "2131698181bd48a1d227553b9aa9e9c9fc9dd5fa"
         },
         {
           "kind": "Improved",
-          "text": "Composer draft no longer re-renders the thread screen when typing.",
+          "text": "Typing a draft on mobile no longer redraws the entire thread.",
           "sha": "d30899cb503dc453d35167826193939d84548baa"
         },
         {

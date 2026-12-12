@@ -8,11 +8,12 @@
         {
           "kind": "New",
           "text": "Added project settings to legacy sidebar project menu.",
-          "sha": "fc7ad2edaeedabebcbe1ad6d2f1a4780f0516310"
+          "sha": "fc7ad2edaeedabebcbe1ad6d2f1a4780f0516310",
+          "topic": "Web app"
         },
         {
           "kind": "New",
-          "text": "Showed when an existing thread has a message waiting in the outbox.",
+          "text": "Showed when an existing thread has a message waiting in the outbox on mobile.",
           "sha": "d6aa179ad2afe0424e1410cbafbb119bbd5f7809"
         },
         {
@@ -33,7 +34,7 @@
         },
         {
           "kind": "New",
-          "text": "Added third-party web search consent.",
+          "text": "Added third-party web search consent on desktop.",
           "sha": "33ef66746b04246addf49e8b7548bfa3f0365c42"
         },
         {
@@ -119,7 +120,7 @@
         },
         {
           "kind": "New",
-          "text": "Showed live Gateway cards in the Gateways menu.",
+          "text": "Showed live Gateway cards in the Gateways menu on macOS.",
           "sha": "e5f86ed368392d21e49d06dbf069fa384e3d929d"
         }
       ]

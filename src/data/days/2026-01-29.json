@@ -83,7 +83,8 @@
         {
           "kind": "New",
           "text": "Codex now supports external auth mode.",
-          "sha": "81a17bb2c1041ad1d89527911318386ce036afa9"
+          "sha": "81a17bb2c1041ad1d89527911318386ce036afa9",
+          "topic": "App server"
         }
       ]
     },

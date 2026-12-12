@@ -58,7 +58,8 @@
         {
           "kind": "Fixed",
           "text": "Suppress taskkill output for MCP teardown on Windows.",
-          "sha": "e5d022297d8b085ba68cf54a6a1c5e7f4c049642"
+          "sha": "e5d022297d8b085ba68cf54a6a1c5e7f4c049642",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Improved",

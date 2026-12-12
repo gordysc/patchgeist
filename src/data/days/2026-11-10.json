@@ -29,7 +29,8 @@
         {
           "kind": "New",
           "text": "Pick a voice environment once, then its method.",
-          "sha": "17a6a01d84e3adf9f29df2639d6b6079a434e1b2"
+          "sha": "17a6a01d84e3adf9f29df2639d6b6079a434e1b2",
+          "topic": "Mobile"
         },
         {
           "kind": "Improved",
@@ -39,7 +40,8 @@
         {
           "kind": "Fixed",
           "text": "Screen readers hear the add-project submit shortcut.",
-          "sha": "7389423507aff8f931fdd41fd0b752589d2d810e"
+          "sha": "7389423507aff8f931fdd41fd0b752589d2d810e",
+          "topic": "Web app"
         }
       ]
     },
@@ -334,7 +336,8 @@
         {
           "kind": "Improved",
           "text": "Pause chat redraws while the sidebar covers it.",
-          "sha": "437b1571fd557c68bd3481b4fb6be205e98bd21b"
+          "sha": "437b1571fd557c68bd3481b4fb6be205e98bd21b",
+          "topic": "iOS"
         },
         {
           "kind": "Fixed",

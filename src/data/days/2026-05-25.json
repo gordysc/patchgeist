@@ -29,7 +29,8 @@
         {
           "kind": "Fixed",
           "text": "Prevented macOS stderr from corrupting composer.",
-          "sha": "599416d733378dff0557abb2c642ffb6af0670fd"
+          "sha": "599416d733378dff0557abb2c642ffb6af0670fd",
+          "topic": "Terminal interface"
         }
       ]
     },

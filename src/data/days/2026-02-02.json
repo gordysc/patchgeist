@@ -13,7 +13,8 @@
         {
           "kind": "Fixed",
           "text": "Respected terminal transparency in system theme.",
-          "sha": "965f32ad634d208bbb34c5a9bb12e501a009378b"
+          "sha": "965f32ad634d208bbb34c5a9bb12e501a009378b",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -81,7 +82,8 @@
         {
           "kind": "Fixed",
           "text": "Pause stdin before restoring raw mode to prevent SSH session close.",
-          "sha": "f431f626090371fbf2d1d323593bbb5e446da5a4"
+          "sha": "f431f626090371fbf2d1d323593bbb5e446da5a4",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",

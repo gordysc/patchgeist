@@ -8,7 +8,8 @@
         {
           "kind": "New",
           "text": "Made review verdicts legible in the pull request detail.",
-          "sha": "c7e6d711d3f2982e54854258987509e8f69b31cd"
+          "sha": "c7e6d711d3f2982e54854258987509e8f69b31cd",
+          "topic": "Web app"
         },
         {
           "kind": "New",
@@ -141,7 +142,8 @@
         {
           "kind": "New",
           "text": "Pin gateway-backed session search in the sidebar.",
-          "sha": "657b6e8f49a7f4e309dfd6ca1c90ad20503023ae"
+          "sha": "657b6e8f49a7f4e309dfd6ca1c90ad20503023ae",
+          "topic": "Android"
         },
         {
           "kind": "New",

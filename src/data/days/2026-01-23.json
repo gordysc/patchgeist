@@ -191,7 +191,7 @@
         },
         {
           "kind": "New",
-          "text": "Added user bin directories to systemd service PATH for skill installation.",
+          "text": "Added user bin directories to systemd service PATH for skill installation on Linux.",
           "sha": "3d958d54663d5256c3662a9bf671301825609b7e"
         },
         {

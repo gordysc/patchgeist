@@ -138,7 +138,8 @@
         {
           "kind": "Fixed",
           "text": "Pi stops chaining slash arg autocomplete after Tab.",
-          "sha": "21950c5ba434fcbd2f29f1264b329da0b130082d"
+          "sha": "21950c5ba434fcbd2f29f1264b329da0b130082d",
+          "topic": "Terminal interface"
         }
       ]
     },

@@ -8,7 +8,8 @@
         {
           "kind": "New",
           "text": "Added tooltip to composer file mention pill.",
-          "sha": "28cb9db20bc78fdb5a767ff9661e500076938fbe"
+          "sha": "28cb9db20bc78fdb5a767ff9661e500076938fbe",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",
@@ -94,7 +95,8 @@
         {
           "kind": "Fixed",
           "text": "Don't overwrite the agent that was specified on the command line.",
-          "sha": "a554fad2327c68b2dc562a19e62a96415028b6d8"
+          "sha": "a554fad2327c68b2dc562a19e62a96415028b6d8",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -104,7 +106,8 @@
         {
           "kind": "Fixed",
           "text": "Starts tauri shell commands from home directory.",
-          "sha": "1ca98046045d6c20481e1191927691961979c5c1"
+          "sha": "1ca98046045d6c20481e1191927691961979c5c1",
+          "topic": "Desktop"
         }
       ]
     },

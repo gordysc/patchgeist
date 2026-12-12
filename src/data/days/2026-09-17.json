@@ -8,7 +8,8 @@
         {
           "kind": "New",
           "text": "Pull request files can be marked as viewed.",
-          "sha": "03950089ffa5cecf0ce731227f58551f6437495f"
+          "sha": "03950089ffa5cecf0ce731227f58551f6437495f",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
@@ -23,12 +24,14 @@
         {
           "kind": "New",
           "text": "Command palette search matches thread IDs.",
-          "sha": "712f8cad32bf8961c3c4b53497dd65c32672d59d"
+          "sha": "712f8cad32bf8961c3c4b53497dd65c32672d59d",
+          "topic": "Web app"
         },
         {
           "kind": "New",
           "text": "Enabled rich text composer by default.",
-          "sha": "d359e94cabca4722029359c77d60cb6d13da1e59"
+          "sha": "d359e94cabca4722029359c77d60cb6d13da1e59",
+          "topic": "Web app"
         }
       ]
     },
@@ -39,12 +42,14 @@
         {
           "kind": "Fixed",
           "text": "Keeps upgrade as a search keyword.",
-          "sha": "a0571a8b141f3a886e80c46c0e13f61adf1466fc"
+          "sha": "a0571a8b141f3a886e80c46c0e13f61adf1466fc",
+          "topic": "Terminal interface"
         },
         {
           "kind": "New",
           "text": "Added reload command.",
-          "sha": "0018f08832c385e272e0dc48ec90cc3dbe2fa772"
+          "sha": "0018f08832c385e272e0dc48ec90cc3dbe2fa772",
+          "topic": "Command line"
         },
         {
           "kind": "Fixed",

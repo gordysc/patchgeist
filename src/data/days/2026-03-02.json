@@ -177,7 +177,8 @@
         {
           "kind": "Fixed",
           "text": "Fixed crash when resizing on firefox-linux.",
-          "sha": "0f8f71d7949b6f5fbb2eb9cca90639e70b129943"
+          "sha": "0f8f71d7949b6f5fbb2eb9cca90639e70b129943",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",

@@ -8,12 +8,14 @@
         {
           "kind": "New",
           "text": "Added parent thread breadcrumb navigation.",
-          "sha": "5722496b79079ac317a984f3baca8c88f41af070"
+          "sha": "5722496b79079ac317a984f3baca8c88f41af070",
+          "topic": "Web app"
         },
         {
           "kind": "New",
           "text": "Assign a thread details panel shortcut.",
-          "sha": "b1508672a63c4799fed6d9091001de00175d9316"
+          "sha": "b1508672a63c4799fed6d9091001de00175d9316",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
@@ -44,7 +46,8 @@
         {
           "kind": "Fixed",
           "text": "Retain unavailable saved session model selection.",
-          "sha": "893d0f2726bf38f68a48d5a88a6e13f4a50a38b3"
+          "sha": "893d0f2726bf38f68a48d5a88a6e13f4a50a38b3",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -193,7 +196,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "Kept pending questions when settings commands arrive.",
+          "text": "Kept pending questions when settings commands arrive in Telegram.",
           "sha": "427f926e7c2d763e362f59678c6486b6f2f4aec4"
         }
       ]

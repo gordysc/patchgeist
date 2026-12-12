@@ -19,7 +19,8 @@
         {
           "kind": "Fixed",
           "text": "The shortcut for background work now checks whether that feature is available.",
-          "sha": "2892e97c578183302fe0fbc200ab05c9684c821a"
+          "sha": "2892e97c578183302fe0fbc200ab05c9684c821a",
+          "topic": "Terminal interface"
         }
       ]
     },

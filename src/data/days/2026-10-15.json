@@ -46,7 +46,8 @@
         {
           "kind": "New",
           "text": "Map native hosts to the app theme.",
-          "sha": "df83cfa233a7d00a7525b364ea7ce0d641aa7ddd"
+          "sha": "df83cfa233a7d00a7525b364ea7ce0d641aa7ddd",
+          "topic": "Mobile"
         },
         {
           "kind": "Improved",
@@ -56,12 +57,14 @@
         {
           "kind": "New",
           "text": "Opened html render images in the image viewer.",
-          "sha": "17e1087d36aa2ed7b6ca6b1a3775a2fe2a9f15c6"
+          "sha": "17e1087d36aa2ed7b6ca6b1a3775a2fe2a9f15c6",
+          "topic": "Web app"
         },
         {
           "kind": "New",
           "text": "Setting to open pull request links on GitHub.",
-          "sha": "cd34df59a1ba7eb48318549d628b5ec7c9b759c5"
+          "sha": "cd34df59a1ba7eb48318549d628b5ec7c9b759c5",
+          "topic": "Web app"
         }
       ]
     },
@@ -339,7 +342,8 @@
         {
           "kind": "New",
           "text": "Showed plugin steering notes in chat.",
-          "sha": "aaed6bfc00cef3bea49ced310ff7fba8cf0114fd"
+          "sha": "aaed6bfc00cef3bea49ced310ff7fba8cf0114fd",
+          "topic": "Control UI"
         },
         {
           "kind": "Improved",

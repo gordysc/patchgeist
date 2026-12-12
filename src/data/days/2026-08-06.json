@@ -8,12 +8,14 @@
         {
           "kind": "Fixed",
           "text": "Aligned composer inline chips with prompt text.",
-          "sha": "aa16c180e5850ab94c022d3e41e18350c2117deb"
+          "sha": "aa16c180e5850ab94c022d3e41e18350c2117deb",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Cleared woke state on explicit thread actions.",
-          "sha": "4f5834ba72c5905a318c00456dd21271b2fa9d6f"
+          "sha": "4f5834ba72c5905a318c00456dd21271b2fa9d6f",
+          "topic": "Web app"
         }
       ]
     },
@@ -24,17 +26,20 @@
         {
           "kind": "New",
           "text": "Enabled cwd-scoped session tabs by default.",
-          "sha": "d35ca49c31710ed212286740f543222cacdb8d6f"
+          "sha": "d35ca49c31710ed212286740f543222cacdb8d6f",
+          "topic": "Terminal interface"
         },
         {
           "kind": "New",
           "text": "Added session import and export.",
-          "sha": "0cc507b8a93542a68ce632b17e933eb8e2e3c9db"
+          "sha": "0cc507b8a93542a68ce632b17e933eb8e2e3c9db",
+          "topic": "Command line"
         },
         {
           "kind": "New",
           "text": "Added debug config command.",
-          "sha": "939da6a5e70167dfdbf8593fdd68ce4c46474723"
+          "sha": "939da6a5e70167dfdbf8593fdd68ce4c46474723",
+          "topic": "Command line"
         }
       ]
     },

@@ -8,27 +8,32 @@
         {
           "kind": "New",
           "text": "Made context window indicator opt-in.",
-          "sha": "a19f01fc19d209d9962c4bb66372ed9e03e320a9"
+          "sha": "a19f01fc19d209d9962c4bb66372ed9e03e320a9",
+          "topic": "Web app"
         },
         {
           "kind": "New",
           "text": "Long-press file references for path and open actions.",
-          "sha": "9159b808d35a88e74fc91e11070f3270cdb321f9"
+          "sha": "9159b808d35a88e74fc91e11070f3270cdb321f9",
+          "topic": "Mobile"
         },
         {
           "kind": "Fixed",
           "text": "Showed scroll-to-end as soon as the last message slips under the composer.",
-          "sha": "c742edd46c5b6792ec8647f934a4703f9103aa82"
+          "sha": "c742edd46c5b6792ec8647f934a4703f9103aa82",
+          "topic": "Web app"
         },
         {
           "kind": "New",
           "text": "Render HTML and PDF files in the file viewer.",
-          "sha": "d937e30759ceae421bf3cc1b84414de4b67df76c"
+          "sha": "d937e30759ceae421bf3cc1b84414de4b67df76c",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Unify control sizing across settings pages.",
-          "sha": "b59b7d0af9536a2d61ddfcf8d33420b890b2faca"
+          "sha": "b59b7d0af9536a2d61ddfcf8d33420b890b2faca",
+          "topic": "Web app"
         }
       ]
     },
@@ -57,7 +62,8 @@
         {
           "kind": "Fixed",
           "text": "Keeps terminal panes off by default on Windows.",
-          "sha": "268ca2f63d98d90a70ab5a71223ef2ec63d176d5"
+          "sha": "268ca2f63d98d90a70ab5a71223ef2ec63d176d5",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -207,7 +213,7 @@
           "tag": "v1.18.0"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved memory usage during long agent sessions.",
           "tag": "v1.18.0"
         },
@@ -240,7 +246,8 @@
         {
           "kind": "New",
           "text": "Let chat composer grow to 6 visible lines.",
-          "sha": "6a802e9a3781b106c2e84c2975a9839c6fd46f9f"
+          "sha": "6a802e9a3781b106c2e84c2975a9839c6fd46f9f",
+          "topic": "Android"
         },
         {
           "kind": "Improved",

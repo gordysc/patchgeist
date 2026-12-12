@@ -79,7 +79,7 @@
           "tag": "v1.18.6"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved read model output.",
           "sha": "6da2f3c38fe7836c56cb4ea29b31ec22a6123737"
         }

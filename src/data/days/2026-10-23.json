@@ -39,7 +39,8 @@
         {
           "kind": "Improved",
           "text": "Reused a collator when sorting changed-file trees.",
-          "sha": "9828cad49f3e1ef4f9e037b3baaca19f4e4928fc"
+          "sha": "9828cad49f3e1ef4f9e037b3baaca19f4e4928fc",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
@@ -211,7 +212,8 @@
         {
           "kind": "Fixed",
           "text": "Bound image line search by tallest registered image.",
-          "sha": "1c8cb1781785f3baf66f3ba1edf8eb239fe35ba2"
+          "sha": "1c8cb1781785f3baf66f3ba1edf8eb239fe35ba2",
+          "topic": "Terminal interface"
         },
         {
           "kind": "New",

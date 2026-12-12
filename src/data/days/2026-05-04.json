@@ -73,7 +73,8 @@
         {
           "kind": "Fixed",
           "text": "Codex now uses shared paste burst interval on Windows.",
-          "sha": "36912ce3de1c039f7faaddd509d0465ff644e6c1"
+          "sha": "36912ce3de1c039f7faaddd509d0465ff644e6c1",
+          "topic": "Terminal interface"
         },
         {
           "kind": "New",

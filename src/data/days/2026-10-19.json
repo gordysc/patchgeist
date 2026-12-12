@@ -8,12 +8,14 @@
         {
           "kind": "New",
           "text": "Users can now choose the in-app browser's search engine.",
-          "sha": "1451e7cb23034d29774338608368a15d8845df36"
+          "sha": "1451e7cb23034d29774338608368a15d8845df36",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Long pull request lists no longer hide thread details controls.",
-          "sha": "3dd9706af0b36786c4c3a194495cbbaab61707f4"
+          "sha": "3dd9706af0b36786c4c3a194495cbbaab61707f4",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
@@ -22,12 +24,12 @@
         },
         {
           "kind": "Fixed",
-          "text": "Built-in browser sites can no longer post notifications without permission.",
+          "text": "Sites in the desktop app’s built-in browser now need permission to post notifications.",
           "sha": "30448e37e98344764d4e81a7efc843c2c02cf247"
         },
         {
           "kind": "Fixed",
-          "text": "Restored missing Start Menu shortcut.",
+          "text": "Restored missing Start Menu shortcut on desktop.",
           "sha": "5cf38542aff1d92b5ffc97b8345ef99ac55906d6"
         }
       ]
@@ -43,7 +45,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "Disabled animated wheel scrolling on linux.",
+          "text": "Disabled animated wheel scrolling on linux on desktop.",
           "sha": "161cbad85b5c404212dc66aa539bca14c16c3306"
         },
         {
@@ -134,7 +136,8 @@
         {
           "kind": "New",
           "text": "Detected Rex terminal for OSC 8 hyperlinks.",
-          "sha": "0ed1b0431444f1e9321c5cf3a9e0acd04da11f89"
+          "sha": "0ed1b0431444f1e9321c5cf3a9e0acd04da11f89",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",

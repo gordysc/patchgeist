@@ -24,7 +24,8 @@
         {
           "kind": "Fixed",
           "text": "Removed redundant top spacer in session history.",
-          "sha": "4741e3ee6b7f6fa096e3a8e1b80c341784d315d0"
+          "sha": "4741e3ee6b7f6fa096e3a8e1b80c341784d315d0",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -111,7 +112,8 @@
         {
           "kind": "New",
           "text": "Route OAuth login through device-code flow.",
-          "sha": "84bcd500c974ec0eeaa23a678b946638108f8208"
+          "sha": "84bcd500c974ec0eeaa23a678b946638108f8208",
+          "topic": "xAI"
         }
       ]
     }

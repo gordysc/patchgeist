@@ -39,7 +39,8 @@
         {
           "kind": "Fixed",
           "text": "Scope unread updates to focused terminal.",
-          "sha": "82b96eb495890158ac884849c0a1322527106bd7"
+          "sha": "82b96eb495890158ac884849c0a1322527106bd7",
+          "topic": "Terminal interface"
         }
       ]
     },

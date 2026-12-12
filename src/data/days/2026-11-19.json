@@ -8,7 +8,8 @@
         {
           "kind": "Fixed",
           "text": "The WebGL fallback now renders correctly and recovers after browser graphics resets.",
-          "sha": "b6f5d00259b24c631ed9e2c8f26a47595b89b183"
+          "sha": "b6f5d00259b24c631ed9e2c8f26a47595b89b183",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",
@@ -34,12 +35,14 @@
         {
           "kind": "New",
           "text": "Pull request files follow the same review order as web.",
-          "sha": "210996207d3c9327c1dcbb12cd958abdfa72e5ae"
+          "sha": "210996207d3c9327c1dcbb12cd958abdfa72e5ae",
+          "topic": "Mobile"
         },
         {
           "kind": "Fixed",
           "text": "Middle-click paste ignores the GNOME key outside GNOME.",
-          "sha": "5db8cca50a03e23dcc1cabb869962db7228652e3"
+          "sha": "5db8cca50a03e23dcc1cabb869962db7228652e3",
+          "topic": "Desktop"
         }
       ]
     },
@@ -240,7 +243,8 @@
         {
           "kind": "Fixed",
           "text": "Pi keeps the SIGTSTP listener tied to terminal ownership.",
-          "sha": "3107a58d2e9a1b426a94bf877bd58dd1282cd1ae"
+          "sha": "3107a58d2e9a1b426a94bf877bd58dd1282cd1ae",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",

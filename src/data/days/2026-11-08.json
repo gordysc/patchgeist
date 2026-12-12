@@ -34,15 +34,17 @@
         {
           "kind": "Fixed",
           "text": "Boring sidebar threads drag onto the composer again.",
-          "sha": "3fa57b92a238cdd8e079af925b673b2f99618b98"
+          "sha": "3fa57b92a238cdd8e079af925b673b2f99618b98",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "File chip tooltips show the whole path.",
-          "sha": "78756043c21003262e184b3c166e93505320ac32"
+          "sha": "78756043c21003262e184b3c166e93505320ac32",
+          "topic": "Web app"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Moved a scheduled task to another thread.",
           "sha": "8e6a7323050ea8d2891f745f7e624e84f9fd8d9a"
         }
@@ -55,7 +57,8 @@
         {
           "kind": "Fixed",
           "text": "Shows an error when opening a path in the default app fails.",
-          "sha": "088682cb1e83af3e251dcc07f31194ab92c3153d"
+          "sha": "088682cb1e83af3e251dcc07f31194ab92c3153d",
+          "topic": "Desktop"
         }
       ]
     },

@@ -7,7 +7,7 @@
       "highlights": [
         {
           "kind": "New",
-          "text": "Users can now choose external project icons.",
+          "text": "On desktop, users can now choose external project icons.",
           "sha": "44e4a7071d84c95f4d273cc3c6c9682166502745"
         },
         {
@@ -18,17 +18,20 @@
         {
           "kind": "New",
           "text": "Double-click chat header title to rename thread.",
-          "sha": "837f6b871a88db0986c98a5a5ebc6bd80b4f2546"
+          "sha": "837f6b871a88db0986c98a5a5ebc6bd80b4f2546",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Launcher shortcuts no longer hijack the empty composer.",
-          "sha": "b381fdb12cb7cb241e2b8aca84941375f3fb43f4"
+          "sha": "b381fdb12cb7cb241e2b8aca84941375f3fb43f4",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Showed the full path in file link tooltips.",
-          "sha": "6d3bf01b4f021eb3fbd2feaf07fcacaa4f55881d"
+          "sha": "6d3bf01b4f021eb3fbd2feaf07fcacaa4f55881d",
+          "topic": "Web app"
         }
       ]
     },
@@ -73,7 +76,8 @@
         {
           "kind": "Fixed",
           "text": "Preserved model label during location boot.",
-          "sha": "1864bc41617c3cc158c51203746b81f2e31f58de"
+          "sha": "1864bc41617c3cc158c51203746b81f2e31f58de",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",

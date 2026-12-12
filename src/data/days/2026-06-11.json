@@ -24,7 +24,8 @@
         {
           "kind": "Fixed",
           "text": "Shows terminal tool failure labels.",
-          "sha": "a150424c16c5cdf58669ec4f70db3e1b7b6e8c9b"
+          "sha": "a150424c16c5cdf58669ec4f70db3e1b7b6e8c9b",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",

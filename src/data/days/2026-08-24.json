@@ -8,7 +8,8 @@
         {
           "kind": "Fixed",
           "text": "Made Windows file links clickable in chat.",
-          "sha": "a09f92171186677796ccdc28148406c7491601ce"
+          "sha": "a09f92171186677796ccdc28148406c7491601ce",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
@@ -18,7 +19,8 @@
         {
           "kind": "New",
           "text": "Image attachments upload before messages are sent.",
-          "sha": "e9f50c3efcb02a199042364ead292e164274e716"
+          "sha": "e9f50c3efcb02a199042364ead292e164274e716",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
@@ -56,7 +58,7 @@
         },
         {
           "kind": "New",
-          "text": "Added home session actions.",
+          "text": "Added home session actions on desktop.",
           "sha": "3f807d88361ba791370dfdf912e9d367c0a96e1d"
         }
       ]

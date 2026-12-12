@@ -61,7 +61,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "Disabled T3 Connect server menu no longer opens during deregistration.",
+          "text": "Disabled T3 Connect server menu no longer opens during deregistration on mobile.",
           "sha": "a1acd7aa12b3ee501b11fc0b359cd93f77639dca"
         },
         {
@@ -72,12 +72,14 @@
         {
           "kind": "Fixed",
           "text": "Ignore superseded microphone refreshes in voice setup.",
-          "sha": "22936ae66966252861a94c64d081c75f80feb2bd"
+          "sha": "22936ae66966252861a94c64d081c75f80feb2bd",
+          "topic": "Web app"
         },
         {
           "kind": "New",
           "text": "Reference a side chat from its main thread with Add to chat and @.",
-          "sha": "bb1a66a3a45f258da139a2a68f074b9fbc0f4b24"
+          "sha": "bb1a66a3a45f258da139a2a68f074b9fbc0f4b24",
+          "topic": "Web app"
         }
       ]
     },

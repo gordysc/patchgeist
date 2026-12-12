@@ -18,12 +18,14 @@
         {
           "kind": "New",
           "text": "Pasting a huge screenshot now compresses it instead of erroring.",
-          "sha": "cbe8052020aa0c02c63fbe090e7f1f25603622d1"
+          "sha": "cbe8052020aa0c02c63fbe090e7f1f25603622d1",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Settle button now works on hover, not just right-click.",
-          "sha": "2d9066e089c241c3befd7a4632efe493fabd70d9"
+          "sha": "2d9066e089c241c3befd7a4632efe493fabd70d9",
+          "topic": "Web app"
         }
       ]
     },
@@ -94,7 +96,8 @@
         {
           "kind": "Fixed",
           "text": "Aligned grapheme widths with terminal cells.",
-          "sha": "dfe47d3fbd8bf27841becaf8ec042dc0e73804a6"
+          "sha": "dfe47d3fbd8bf27841becaf8ec042dc0e73804a6",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -146,7 +149,8 @@
         {
           "kind": "New",
           "text": "Added OpenClaw automations alias and reword cron display prose.",
-          "sha": "b82a59a7987bdb71ebb13960171cc4f177e62082"
+          "sha": "b82a59a7987bdb71ebb13960171cc4f177e62082",
+          "topic": "Command line"
         }
       ]
     }

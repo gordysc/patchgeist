@@ -8,17 +8,20 @@
         {
           "kind": "Fixed",
           "text": "Removed extra padding between search and results in dialog-select.",
-          "sha": "94baf1f721a3be3c42ebfa08902ebec897e732cb"
+          "sha": "94baf1f721a3be3c42ebfa08902ebec897e732cb",
+          "topic": "Terminal interface"
         },
         {
           "kind": "New",
           "text": "Added UI for skill tool in session view.",
-          "sha": "9b8b9e28e26598102f29220060892aeb657882af"
+          "sha": "9b8b9e28e26598102f29220060892aeb657882af",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
           "text": "Removed outer backtick wrapper in session transcript tool formatting.",
-          "sha": "cc1d3732bc610b7dcd9a16ef98be1bd7738b3811"
+          "sha": "cc1d3732bc610b7dcd9a16ef98be1bd7738b3811",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -140,7 +143,7 @@
       "commitCount": 94,
       "highlights": [
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Updated chat layout and session management.",
           "sha": "f8575c401cc0577f905b9efa320bbd50fff1ac2e"
         },

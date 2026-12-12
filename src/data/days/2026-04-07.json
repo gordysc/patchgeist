@@ -8,7 +8,8 @@
         {
           "kind": "Fixed",
           "text": "The submit button now uses the correct singular or plural form for pending actions.",
-          "sha": "28e481eb24dc7e790b6d1ea963f20024b6a2bbc4"
+          "sha": "28e481eb24dc7e790b6d1ea963f20024b6a2bbc4",
+          "topic": "Web app"
         }
       ]
     },
@@ -29,12 +30,14 @@
         {
           "kind": "New",
           "text": "Allowed variant list keybind for the \"Switch model variant\" command.",
-          "sha": "e945436b6f71afa4860e68558de17c6fba88a1f7"
+          "sha": "e945436b6f71afa4860e68558de17c6fba88a1f7",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
           "text": "Uses sentence case for theme mode command palette items.",
-          "sha": "2549a38a71d1cd01a70427221a9de988d1b3a62b"
+          "sha": "2549a38a71d1cd01a70427221a9de988d1b3a62b",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -150,7 +153,7 @@
         },
         {
           "kind": "New",
-          "text": "Added voice listener compat shim.",
+          "text": "Added voice listener compat shim in Discord.",
           "sha": "5a1cf20aeea75eb92088c0efd392a1ba2b37ada1"
         },
         {

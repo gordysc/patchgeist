@@ -183,7 +183,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "Prevented duplicate text when stream exceeds 4000 char limit.",
+          "text": "Prevented duplicate text when stream exceeds 4000 char limit in Microsoft Teams.",
           "sha": "57949397fa181dc56fbfdb86fa1fa292bb25faea"
         }
       ]

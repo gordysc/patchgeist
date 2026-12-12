@@ -41,7 +41,8 @@
         {
           "kind": "Fixed",
           "text": "Restored attach session lookup behavior.",
-          "sha": "dee022674190c172b82825879d52e8ad359802b7"
+          "sha": "dee022674190c172b82825879d52e8ad359802b7",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",

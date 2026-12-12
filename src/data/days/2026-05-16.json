@@ -58,7 +58,8 @@
         {
           "kind": "Fixed",
           "text": "Shows config error details on startup.",
-          "sha": "5911bd532d7c80e8426783e5151dd00f92dd1e76"
+          "sha": "5911bd532d7c80e8426783e5151dd00f92dd1e76",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -154,12 +155,12 @@
         },
         {
           "kind": "New",
-          "text": "Added assistant thread lifecycle.",
+          "text": "Added assistant thread lifecycle in Slack.",
           "sha": "80eeb688c1c26a840e0f1c8359cb5c7a8d45b6c8"
         },
         {
           "kind": "Fixed",
-          "text": "Made chat links tappable.",
+          "text": "Made chat links tappable on Android.",
           "sha": "07d2043081e3595a332f9c8fbec7c00986414707"
         },
         {

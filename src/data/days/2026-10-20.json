@@ -23,12 +23,14 @@
         {
           "kind": "Improved",
           "text": "Long composer code blocks no longer re-highlight on every keystroke.",
-          "sha": "09792213363d173480546cb012a9738ce9ef2b70"
+          "sha": "09792213363d173480546cb012a9738ce9ef2b70",
+          "topic": "Web app"
         },
         {
           "kind": "New",
           "text": "Set up EAS Simulator hosts in Settings.",
-          "sha": "d18352e378c530dc41f3dfa2ffc3f2b263e38914"
+          "sha": "d18352e378c530dc41f3dfa2ffc3f2b263e38914",
+          "topic": "Web app"
         }
       ]
     },
@@ -39,7 +41,8 @@
         {
           "kind": "New",
           "text": "Added free model picker under new designs.",
-          "sha": "19b12707cf8dda9b419566eab8d05f6ce03a41e3"
+          "sha": "19b12707cf8dda9b419566eab8d05f6ce03a41e3",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -54,7 +57,8 @@
         {
           "kind": "Fixed",
           "text": "Uses base color for typed search text in list dialogs.",
-          "sha": "2b3fc3145118107d1f27372eb273c15973bab4a4"
+          "sha": "2b3fc3145118107d1f27372eb273c15973bab4a4",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -232,7 +236,8 @@
         {
           "kind": "Fixed",
           "text": "Opened and share chat file attachments.",
-          "sha": "2007b0accbcd443647ae6e9d29e7f2b3ef868d3d"
+          "sha": "2007b0accbcd443647ae6e9d29e7f2b3ef868d3d",
+          "topic": "Android"
         }
       ]
     }

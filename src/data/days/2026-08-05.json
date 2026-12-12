@@ -18,7 +18,8 @@
         {
           "kind": "Fixed",
           "text": "Kept the composer command menu anchored to the composer.",
-          "sha": "9235c83eb7f16c321ad02aa4cc502fbe0be252c1"
+          "sha": "9235c83eb7f16c321ad02aa4cc502fbe0be252c1",
+          "topic": "Web app"
         }
       ]
     },
@@ -47,7 +48,8 @@
         {
           "kind": "Fixed",
           "text": "Keeps model search order stable.",
-          "sha": "56c33e84a350bf2acd1ce2fb20504b97c8c3412b"
+          "sha": "56c33e84a350bf2acd1ce2fb20504b97c8c3412b",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -107,7 +109,8 @@
         {
           "kind": "New",
           "text": "Pi adds configurable prompt history actions.",
-          "sha": "16ad96ae89c028f9058c8de2fad0ab45c20ce233"
+          "sha": "16ad96ae89c028f9058c8de2fad0ab45c20ce233",
+          "topic": "Terminal interface"
         }
       ]
     },

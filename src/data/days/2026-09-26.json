@@ -18,7 +18,8 @@
         {
           "kind": "New",
           "text": "Added chat width setting for wide screens.",
-          "sha": "04c15f34b756aadbff4c93ff07a217fa2398e5d5"
+          "sha": "04c15f34b756aadbff4c93ff07a217fa2398e5d5",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",
@@ -28,7 +29,8 @@
         {
           "kind": "New",
           "text": "Added keyboard navigation for usage.",
-          "sha": "daafcc4a972b25eb762962cb72575b1a2e583d61"
+          "sha": "daafcc4a972b25eb762962cb72575b1a2e583d61",
+          "topic": "Web app"
         }
       ]
     },
@@ -39,7 +41,8 @@
         {
           "kind": "Fixed",
           "text": "Skipped model selection after MCP connection.",
-          "sha": "37049a5a1343b0411d2990e6671cf4059c7ff415"
+          "sha": "37049a5a1343b0411d2990e6671cf4059c7ff415",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -125,7 +128,7 @@
         },
         {
           "kind": "New",
-          "text": "Allowed collapsing chat link preview without opening url.",
+          "text": "Allowed collapsing chat link preview without opening url on Android.",
           "sha": "9bb0e452d9bb6f55947bb984fa1125af6a04b785"
         }
       ]

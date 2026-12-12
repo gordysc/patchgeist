@@ -236,7 +236,8 @@
         {
           "kind": "Fixed",
           "text": "Evaluate chat composer sections in their own bodies.",
-          "sha": "04fdb5425a2fdadcd92fc5ce173b1638c51fd9c6"
+          "sha": "04fdb5425a2fdadcd92fc5ce173b1638c51fd9c6",
+          "topic": "iOS"
         }
       ]
     }

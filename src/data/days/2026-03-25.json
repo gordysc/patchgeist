@@ -12,13 +12,14 @@
         },
         {
           "kind": "Fixed",
-          "text": "Prevented git actions and terminal toggle from overlapping.",
+          "text": "Prevented git actions and terminal toggle from overlapping on desktop.",
           "sha": "2aa11ae076e9fc8251756431e5a4bf940054d0ef"
         },
         {
           "kind": "Fixed",
           "text": "Prevented provider model submenu overlap.",
-          "sha": "3289a25e57fe398176bfc85bd6849711ffa40352"
+          "sha": "3289a25e57fe398176bfc85bd6849711ffa40352",
+          "topic": "Web app"
         }
       ]
     },

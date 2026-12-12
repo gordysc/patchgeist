@@ -12,13 +12,14 @@
         },
         {
           "kind": "Fixed",
-          "text": "Zoom shortcuts no longer die when the preview browser has focus.",
+          "text": "Desktop zoom shortcuts now work when the preview browser has focus.",
           "sha": "06404107261cae24394d6abe39984fb445c5aff5"
         },
         {
           "kind": "New",
           "text": "One sheet for model and thread settings.",
-          "sha": "30164cb1ba8ea05fdd6be69215dba2cc2f0e2aa8"
+          "sha": "30164cb1ba8ea05fdd6be69215dba2cc2f0e2aa8",
+          "topic": "Mobile"
         }
       ]
     },
@@ -29,7 +30,8 @@
         {
           "kind": "Fixed",
           "text": "Shows external worktree session labels.",
-          "sha": "79a493e7f58989c474634fd8a7fe66946d9f4951"
+          "sha": "79a493e7f58989c474634fd8a7fe66946d9f4951",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -105,7 +107,8 @@
         {
           "kind": "Fixed",
           "text": "Pi stops recompositing full-width rows in the alt-screen painter.",
-          "sha": "18dee5f0a89f41466e876cbbbfe77635cd250882"
+          "sha": "18dee5f0a89f41466e876cbbbfe77635cd250882",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -195,7 +198,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "Kept voice turns working after malformed terminal output.",
+          "text": "Kept voice turns working after malformed terminal output in xAI.",
           "sha": "f7d31bdc56699f9faf056a2dc254b0fec6b9ce3e"
         }
       ]

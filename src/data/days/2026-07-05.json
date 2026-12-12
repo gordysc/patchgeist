@@ -56,13 +56,14 @@
       "highlights": [
         {
           "kind": "New",
-          "text": "Added Apple Watch voice turns.",
+          "text": "Added Apple Watch voice turns on iOS.",
           "sha": "245092dc3ae1d9b8be78ca8bcc928900b096467e"
         },
         {
           "kind": "New",
           "text": "Export chat transcripts as Markdown via the share sheet.",
-          "sha": "8c19dbfb627cebc5edb613407246db643e9f5d68"
+          "sha": "8c19dbfb627cebc5edb613407246db643e9f5d68",
+          "topic": "iOS"
         },
         {
           "kind": "Improved",

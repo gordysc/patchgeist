@@ -8,22 +8,26 @@
         {
           "kind": "Fixed",
           "text": "Cancelling a new citation no longer leaves a stray space.",
-          "sha": "3143335fc3a568cbbb5174764961889272135cb9"
+          "sha": "3143335fc3a568cbbb5174764961889272135cb9",
+          "topic": "Web app"
         },
         {
           "kind": "New",
           "text": "Install the t3 command from Settings.",
-          "sha": "0678e4e23d8675ef88f9ac08e1ae90cfe7d6ef2e"
+          "sha": "0678e4e23d8675ef88f9ac08e1ae90cfe7d6ef2e",
+          "topic": "Desktop"
         },
         {
           "kind": "New",
           "text": "Opened right panel tab menu with Mod+T.",
-          "sha": "7202ba666080cfca1351c080d7aaa2d81bfa9a66"
+          "sha": "7202ba666080cfca1351c080d7aaa2d81bfa9a66",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "C#, Java, PHP and 11 other languages get file icons.",
-          "sha": "abbf5d5bcd045cdb6baf16128ef54d4df3a7f3fd"
+          "sha": "abbf5d5bcd045cdb6baf16128ef54d4df3a7f3fd",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
@@ -230,7 +234,7 @@
           "tag": "v1.23.2"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved Google AI error messages and added automatic retries when a model was overloaded.",
           "tag": "v1.23.2"
         },
@@ -240,7 +244,7 @@
           "tag": "v1.23.2"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved the Agent Panel error shown when a Zed sign-in expired.",
           "tag": "v1.23.2"
         },
@@ -250,7 +254,7 @@
           "tag": "v1.23.2"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved visibility of keyboard-selected agent conversations in the Threads Sidebar.",
           "tag": "v1.23.2"
         },
@@ -283,7 +287,8 @@
         {
           "kind": "Fixed",
           "text": "Restored operator chat deep links.",
-          "sha": "a1ca0cd615f4ce9c5b486829e1ecadad5493e8c5"
+          "sha": "a1ca0cd615f4ce9c5b486829e1ecadad5493e8c5",
+          "topic": "Control UI"
         },
         {
           "kind": "Improved",

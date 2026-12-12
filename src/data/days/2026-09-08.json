@@ -40,23 +40,26 @@
         },
         {
           "kind": "New",
-          "text": "Added cross-platform window capture.",
+          "text": "Added cross-platform window capture on desktop.",
           "sha": "299404a754f52c02c69634528d8856b3c93b378c"
         },
         {
           "kind": "Fixed",
           "text": "Opened pull request markdown links in the panel.",
-          "sha": "d081ab7abc16a21570d3d96948acb6c1f8d847a4"
+          "sha": "d081ab7abc16a21570d3d96948acb6c1f8d847a4",
+          "topic": "Web app"
         },
         {
           "kind": "New",
           "text": "Accept file drops into sidebar threads.",
-          "sha": "b5d89038ae72142038dfa8cf69d49b7a607fe98e"
+          "sha": "b5d89038ae72142038dfa8cf69d49b7a607fe98e",
+          "topic": "Web app"
         },
         {
           "kind": "New",
           "text": "Showed project favicon in new-thread project picker.",
-          "sha": "12391bd0d38eef6655b7a9f8945d0cb5febadc2b"
+          "sha": "12391bd0d38eef6655b7a9f8945d0cb5febadc2b",
+          "topic": "Web app"
         }
       ]
     },
@@ -211,7 +214,7 @@
           "sha": "513544465da34f7a73e091ed0fccdfcf1ffb57b8"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Replaced chat timeline with compact left rail.",
           "sha": "1f4517ae9b79d1596fdfe36207f4f004cef405f8"
         }

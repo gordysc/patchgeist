@@ -79,7 +79,7 @@
           "tag": "rust-v0.106.0"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved memory behavior with diff-based forgetting and usage-aware memory selection.",
           "tag": "rust-v0.106.0"
         },

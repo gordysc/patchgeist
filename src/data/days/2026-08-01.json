@@ -37,12 +37,14 @@
         {
           "kind": "New",
           "text": "Added vertical session tabs.",
-          "sha": "0e3da4b4f1951d58b166a362065f43a7ec2464ac"
+          "sha": "0e3da4b4f1951d58b166a362065f43a7ec2464ac",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
           "text": "Persist tab reorder once per drag.",
-          "sha": "6a543791b62d154de50666ec512e4756fcf050d7"
+          "sha": "6a543791b62d154de50666ec512e4756fcf050d7",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -99,11 +101,6 @@
           "sha": "a624ba7b96aa8b15d4a859e69853f9842906212d"
         },
         {
-          "kind": "Improved",
-          "text": "Refresh voice-call replay bounds onto main.",
-          "sha": "b7521fe7a5c906498a43965b1a146bd19d00620a"
-        },
-        {
           "kind": "Fixed",
           "text": "Honor configured user timezone in summarization history.",
           "sha": "8d7b85868518a67416e3c666f93fdc8dd3560e48"
@@ -116,7 +113,8 @@
         {
           "kind": "Fixed",
           "text": "Dropped invalid thread resource names before send.",
-          "sha": "7563e40e47b737c355c48441a6909456f115a72d"
+          "sha": "7563e40e47b737c355c48441a6909456f115a72d",
+          "topic": "Google Chat"
         }
       ]
     }

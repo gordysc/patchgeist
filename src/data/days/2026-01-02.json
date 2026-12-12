@@ -28,7 +28,8 @@
         {
           "kind": "Fixed",
           "text": "Properly decode session id for permission context.",
-          "sha": "fbd9677932d2cf0fd7ff541f8548d443817db1d2"
+          "sha": "fbd9677932d2cf0fd7ff541f8548d443817db1d2",
+          "topic": "Desktop"
         }
       ]
     },
@@ -136,11 +137,6 @@
           "kind": "Fixed",
           "text": "Fixed rshtml injection inside Leptos view! macros.",
           "sha": "e1a09e290c48fc02d07aaf2150856d77996414df"
-        },
-        {
-          "kind": "New",
-          "text": "Added missing option for show whitespaces setting.",
-          "sha": "665ee3e6a751761c31764a5170413262ca2cdfc4"
         }
       ]
     },
@@ -160,7 +156,7 @@
         },
         {
           "kind": "New",
-          "text": "Added session previews in menu.",
+          "text": "The macOS menu now shows session previews.",
           "sha": "3ed01adabc68665f74c0750340e7813f424876d1"
         }
       ]

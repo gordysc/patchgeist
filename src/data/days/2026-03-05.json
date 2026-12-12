@@ -256,7 +256,7 @@
       "highlights": [
         {
           "kind": "New",
-          "text": "Added HTTP timeout to prevent per-chat queue deadlocks.",
+          "text": "Added HTTP timeout to prevent per-chat queue deadlocks in Feishu.",
           "sha": "ba223c776634963d5226c1f901487685e93859f7"
         },
         {

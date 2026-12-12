@@ -115,7 +115,7 @@
       "commitCount": 10,
       "highlights": [
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Moved facet services into Chord.",
           "sha": "34dc9d055aba8313a06521a9c34821a44486d44b"
         }
@@ -153,7 +153,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "Preserved newer chat after delayed archive completion.",
+          "text": "Preserved newer chat after delayed archive completion on Android.",
           "sha": "cf873021404d4d5872b970622142387876d497ac"
         },
         {

@@ -13,7 +13,8 @@
         {
           "kind": "Fixed",
           "text": "Fixed sidebar project drag clipping with variable-height items.",
-          "sha": "9ee8c4f5430a221d6569ba9c2f984d8501ec4fe5"
+          "sha": "9ee8c4f5430a221d6569ba9c2f984d8501ec4fe5",
+          "topic": "Web app"
         },
         {
           "kind": "New",

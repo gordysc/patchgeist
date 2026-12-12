@@ -90,7 +90,8 @@
         {
           "kind": "New",
           "text": "Enabled pinned session switching.",
-          "sha": "f33b4455a189bf0f60c8bae329ddf12892895a73"
+          "sha": "f33b4455a189bf0f60c8bae329ddf12892895a73",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -104,9 +105,10 @@
           "sha": "68ccfdc9056f7305b96a9c33a953bc9177c47a08"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Updated remote control APIs for better UX.",
-          "sha": "6a331a66eb1d526f9b647b07fadf0c2e2833a3d2"
+          "sha": "6a331a66eb1d526f9b647b07fadf0c2e2833a3d2",
+          "topic": "App server"
         },
         {
           "kind": "Improved",

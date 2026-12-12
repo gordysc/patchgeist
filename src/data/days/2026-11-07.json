@@ -24,7 +24,8 @@
         {
           "kind": "New",
           "text": "Added installable icons for Firefox on Android.",
-          "sha": "b19c9f038a27b1bad79dfc2f8941e904605f34ea"
+          "sha": "b19c9f038a27b1bad79dfc2f8941e904605f34ea",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",
@@ -60,7 +61,8 @@
         {
           "kind": "Fixed",
           "text": "List a child session when its exact ID is typed in the open menu.",
-          "sha": "4094ce182d2bb7c507ba9953430431cfe874df24"
+          "sha": "4094ce182d2bb7c507ba9953430431cfe874df24",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -70,7 +72,8 @@
         {
           "kind": "Fixed",
           "text": "Saved session exports to the working directory.",
-          "sha": "cdd413cd203aa1af2307c990519796cac602fba4"
+          "sha": "cdd413cd203aa1af2307c990519796cac602fba4",
+          "topic": "Terminal interface"
         }
       ]
     },

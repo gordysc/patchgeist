@@ -176,7 +176,8 @@
         {
           "kind": "Fixed",
           "text": "Time out stalled external file uploads.",
-          "sha": "babc287afe566db59fa49533f3bbcb823f900b4b"
+          "sha": "babc287afe566db59fa49533f3bbcb823f900b4b",
+          "topic": "Slack"
         },
         {
           "kind": "New",

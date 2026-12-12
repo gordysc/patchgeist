@@ -50,9 +50,10 @@
           "tag": "v1.17.14"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved session fork handling.",
-          "sha": "96717c1a8c25ae69a9e276a4b897defbe51e8bba"
+          "sha": "96717c1a8c25ae69a9e276a4b897defbe51e8bba",
+          "topic": "Terminal interface"
         }
       ]
     },

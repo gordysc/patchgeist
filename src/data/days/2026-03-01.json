@@ -37,9 +37,10 @@
           "sha": "6b7e6bde4d88b97ca99525f1bc40c33e48ba97b4"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved task tool display with subagent keybind hints and spinner animations.",
-          "sha": "90270c615d47c3c6b47c3ef0f551e9e57664f2c4"
+          "sha": "90270c615d47c3c6b47c3ef0f551e9e57664f2c4",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -81,7 +82,7 @@
       "highlights": [
         {
           "kind": "New",
-          "text": "Added download-file action for on-demand file attachment access.",
+          "text": "Added download-file action for on-demand file attachment access in Slack.",
           "sha": "2c5b898eea9f8c7af5db3e9062185af5a0745d1b"
         },
         {
@@ -92,7 +93,8 @@
         {
           "kind": "Fixed",
           "text": "Extract attachment text for bot messages with empty text.",
-          "sha": "43ddb4135490503e3732da566f9fd5eacae68d75"
+          "sha": "43ddb4135490503e3732da566f9fd5eacae68d75",
+          "topic": "Slack"
         },
         {
           "kind": "New",

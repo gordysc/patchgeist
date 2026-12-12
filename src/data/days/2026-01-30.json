@@ -155,12 +155,14 @@
         {
           "kind": "Fixed",
           "text": "IsImageLine should detect image escape sequences anywhere in line.",
-          "sha": "283ad4d3708c6e34f59734f4614906e4b26bf882"
+          "sha": "283ad4d3708c6e34f59734f4614906e4b26bf882",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Improved",
           "text": "Pi now uses startsWith short-circuit in isImageLine.",
-          "sha": "abd0c47b03214c65c23e5fad8329dcd388cd1b84"
+          "sha": "abd0c47b03214c65c23e5fad8329dcd388cd1b84",
+          "topic": "Terminal interface"
         },
         {
           "kind": "New",

@@ -8,17 +8,19 @@
         {
           "kind": "New",
           "text": "Users can now choose the default diff file state.",
-          "sha": "36caf200c2b24c12838570966f5c85786a1fc1f8"
+          "sha": "36caf200c2b24c12838570966f5c85786a1fc1f8",
+          "topic": "Web app"
         },
         {
           "kind": "New",
-          "text": "Showed startup crashes in Settings → Diagnostics.",
+          "text": "Showed startup crashes in Settings → Diagnostics on mobile.",
           "sha": "0a91b9a116117dd5df619fb7c1248cba9cf6f43c"
         },
         {
           "kind": "New",
           "text": "Exposed each chat message as a heading for screen readers.",
-          "sha": "6cdbf76fa4b0509913046abe6105037ded9e52bb"
+          "sha": "6cdbf76fa4b0509913046abe6105037ded9e52bb",
+          "topic": "Web app"
         },
         {
           "kind": "New",
@@ -64,7 +66,7 @@
       "commitCount": 6,
       "highlights": [
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Updated Pico to follow the second version of its interface contract.",
           "sha": "51f3090790c152530dbf591fab40fc84c8f196d0"
         }
@@ -87,12 +89,14 @@
         {
           "kind": "New",
           "text": "Clarify agent activity in native chat.",
-          "sha": "43f081aa440edc7a2bd5b79526399f88ddad3849"
+          "sha": "43f081aa440edc7a2bd5b79526399f88ddad3849",
+          "topic": "macOS"
         },
         {
           "kind": "New",
           "text": "Unify Tauri title bar and window controls.",
-          "sha": "74d9b1d0991ead8acd02b57f774b5a57fa196f77"
+          "sha": "74d9b1d0991ead8acd02b57f774b5a57fa196f77",
+          "topic": "Desktop"
         }
       ]
     }

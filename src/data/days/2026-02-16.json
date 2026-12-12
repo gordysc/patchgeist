@@ -57,12 +57,14 @@
         {
           "kind": "Fixed",
           "text": "Made use of server dir path for file references in prompts.",
-          "sha": "16332a858396c23c1bf6fa673964ae306d5414ab"
+          "sha": "16332a858396c23c1bf6fa673964ae306d5414ab",
+          "topic": "Terminal interface"
         },
         {
           "kind": "New",
           "text": "Added session delete command.",
-          "sha": "b0afdf6ea4c016c46762b649adc30c0456814a43"
+          "sha": "b0afdf6ea4c016c46762b649adc30c0456814a43",
+          "topic": "Command line"
         },
         {
           "kind": "Fixed",

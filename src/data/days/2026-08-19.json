@@ -13,12 +13,14 @@
         {
           "kind": "Fixed",
           "text": "Refresh open file with the file tree.",
-          "sha": "4347f14b89ed66777ae16def278fd44575ab499b"
+          "sha": "4347f14b89ed66777ae16def278fd44575ab499b",
+          "topic": "Web app"
         },
         {
           "kind": "New",
           "text": "Npx t3 triage hands broken installs to your own coding agent.",
-          "sha": "324ddda3146d54cc7195a67ef5506e93674085ba"
+          "sha": "324ddda3146d54cc7195a67ef5506e93674085ba",
+          "topic": "Command line"
         }
       ]
     },

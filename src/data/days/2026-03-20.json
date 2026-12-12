@@ -47,7 +47,8 @@
         {
           "kind": "New",
           "text": "Added pointer cursor to add project button.",
-          "sha": "8f11ea44a75ba1a350d888daa8f773ad716c5cd7"
+          "sha": "8f11ea44a75ba1a350d888daa8f773ad716c5cd7",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",
@@ -72,7 +73,7 @@
       "commitCount": 29,
       "highlights": [
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Changed multi-agent to use path-like system instead of uuids.",
           "sha": "79ad7b247bb6805853b00f55d2e992810ce949ea"
         },
@@ -140,7 +141,7 @@
       ],
       "highlights": [
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Updated default models for zai, cerebras, minimax, and minimax-cn, and aligned MiniMax catalog coverage and limits with the current provider lineup.",
           "tag": "v0.61.1"
         },
@@ -218,7 +219,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "Resolved Graph API chat ID for DM file uploads.",
+          "text": "Resolved Graph API chat ID for DM file uploads in Microsoft Teams.",
           "sha": "06845a1974a33b2f55af71366d819af246432e7f"
         },
         {

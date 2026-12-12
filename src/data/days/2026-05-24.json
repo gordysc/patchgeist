@@ -35,7 +35,8 @@
         {
           "kind": "New",
           "text": "Enabled OSC 8 for Windows Terminal.",
-          "sha": "3eb002766fff93e2b374132272b2a892d43c7ef3"
+          "sha": "3eb002766fff93e2b374132272b2a892d43c7ef3",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -94,7 +95,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "Prevented stale chat during session switches.",
+          "text": "Prevented stale chat during session switches on Android.",
           "sha": "63a2f69601ea8eb2563ed74a0b55a9fdbd203414"
         }
       ]

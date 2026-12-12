@@ -36,7 +36,8 @@
         {
           "kind": "Fixed",
           "text": "Updated toast duration handling to use default value.",
-          "sha": "c68907ece239819a6fdd31f6b2463fb69fbc5b37"
+          "sha": "c68907ece239819a6fdd31f6b2463fb69fbc5b37",
+          "topic": "Terminal interface"
         }
       ]
     },

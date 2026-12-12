@@ -42,7 +42,8 @@
         {
           "kind": "Fixed",
           "text": "Shows shell command in ACP tool calls.",
-          "sha": "51461429f4eebf2d8f0a02f2fce8f25a54668585"
+          "sha": "51461429f4eebf2d8f0a02f2fce8f25a54668585",
+          "topic": "Agent Client Protocol"
         }
       ]
     },

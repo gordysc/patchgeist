@@ -92,7 +92,8 @@
         {
           "kind": "New",
           "text": "Pi now supports emacs-style kill ring for Editor.",
-          "sha": "9fb7434a062eb7a479a5349b5b02c423a594ce1f"
+          "sha": "9fb7434a062eb7a479a5349b5b02c423a594ce1f",
+          "topic": "Terminal interface"
         }
       ]
     },

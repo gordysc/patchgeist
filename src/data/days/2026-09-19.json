@@ -13,7 +13,8 @@
         {
           "kind": "Fixed",
           "text": "Restored providers settings heading.",
-          "sha": "8dd02470b1e7603b8d36a21ae27c510480351f18"
+          "sha": "8dd02470b1e7603b8d36a21ae27c510480351f18",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
@@ -170,7 +171,7 @@
         },
         {
           "kind": "New",
-          "text": "Added support for the \"...\" entry in hidden files.",
+          "text": "Hidden file patterns can now include inherited entries using an ellipsis.",
           "sha": "916fc2b8cb3a815cbef4a3b40e13081be72036b6"
         }
       ]
@@ -214,7 +215,7 @@
         },
         {
           "kind": "New",
-          "text": "Users can now choose a device-local text size.",
+          "text": "On Android, users can now choose a device-local text size.",
           "sha": "2b341cd3cef75ce4b728d0587d95c9b98fd75c6a"
         },
         {
@@ -224,7 +225,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "Showed About in native connection settings.",
+          "text": "Showed About in native connection settings on macOS.",
           "sha": "0a3302711b257a4f3eda4b8e77a601500567bb61"
         },
         {

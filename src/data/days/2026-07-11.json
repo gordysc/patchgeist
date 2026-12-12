@@ -8,7 +8,8 @@
         {
           "kind": "New",
           "text": "Added plugin route api.",
-          "sha": "ec07ee56f43535dcebae366da3d19d40d847bafc"
+          "sha": "ec07ee56f43535dcebae366da3d19d40d847bafc",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",

@@ -76,7 +76,8 @@
         {
           "kind": "New",
           "text": "Quick Chat power features — voice dictation, paste-to-app, model/reasoning control.",
-          "sha": "45f6543c9ace017a7eb9ec2292a7bd2afd666095"
+          "sha": "45f6543c9ace017a7eb9ec2292a7bd2afd666095",
+          "topic": "macOS"
         },
         {
           "kind": "Fixed",

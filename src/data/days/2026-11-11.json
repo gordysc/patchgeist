@@ -57,7 +57,8 @@
         {
           "kind": "New",
           "text": "Screen readers can hear the agent's messages and steps during a turn.",
-          "sha": "40c3682543fdcb9f8b7d4106ed2ab970c25b7dc5"
+          "sha": "40c3682543fdcb9f8b7d4106ed2ab970c25b7dc5",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",
@@ -106,7 +107,8 @@
         {
           "kind": "Fixed",
           "text": "Only re-highlight blocks whose session link changed.",
-          "sha": "39457ccfb377ac39e9965f60a54e9cf4a17cbd90"
+          "sha": "39457ccfb377ac39e9965f60a54e9cf4a17cbd90",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -226,7 +228,7 @@
       ],
       "highlights": [
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved compatibility with the latest Agent Client Protocol.",
           "tag": "v1.28.1"
         },
@@ -236,7 +238,7 @@
           "tag": "v1.28.1"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved window startup time on Linux with NVIDIA GPUs.",
           "tag": "v1.28.1"
         },
@@ -246,7 +248,7 @@
           "tag": "v1.28.1"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved responsiveness when navigating code, loading completion details, and comparing files.",
           "tag": "v1.28.1"
         },

@@ -8,27 +8,32 @@
         {
           "kind": "Improved",
           "text": "The open thread's chat chrome no longer re-renders on every streaming tick.",
-          "sha": "4b1024dafe4766ea7c59546936c21ce0fab8acb3"
+          "sha": "4b1024dafe4766ea7c59546936c21ce0fab8acb3",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",
           "text": "A provider status push no longer re-renders every provider card and model row.",
-          "sha": "db5919d87daffd2d2db16e72602a586feb002adb"
+          "sha": "db5919d87daffd2d2db16e72602a586feb002adb",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",
           "text": "Opening an image preview no longer re-renders the chat view.",
-          "sha": "2fae0f9841448e6edb93d0ebe4cbaf2d546bb38c"
+          "sha": "2fae0f9841448e6edb93d0ebe4cbaf2d546bb38c",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",
           "text": "Toggling a client setting no longer re-renders every settings row.",
-          "sha": "da0792efb1974df29b0949abb0b7e6479210a9c1"
+          "sha": "da0792efb1974df29b0949abb0b7e6479210a9c1",
+          "topic": "Web app"
         },
         {
           "kind": "New",
           "text": "Step reasoning effort from the keyboard.",
-          "sha": "2993dfc069115ed590d00741dd58013889387793"
+          "sha": "2993dfc069115ed590d00741dd58013889387793",
+          "topic": "Web app"
         }
       ]
     },
@@ -97,7 +102,7 @@
       "commitCount": 9,
       "highlights": [
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Moved Durable’s SQLite drivers into Chord.",
           "sha": "c268154ca1171c2f9eefe75d3d7372a68aada2d5"
         }
@@ -126,7 +131,8 @@
         {
           "kind": "Improved",
           "text": "Mount model picker choices on first open.",
-          "sha": "10991181a07a316294214a16a2cbf40a1e587c98"
+          "sha": "10991181a07a316294214a16a2cbf40a1e587c98",
+          "topic": "Control UI"
         },
         {
           "kind": "Fixed",

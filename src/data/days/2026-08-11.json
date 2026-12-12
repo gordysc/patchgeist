@@ -8,17 +8,20 @@
         {
           "kind": "New",
           "text": "Added back buttons for the pull requests and usage pages in the sidebar footer.",
-          "sha": "44621c345fe7ce7cfa5d8e5286290d9c8dc20ce5"
+          "sha": "44621c345fe7ce7cfa5d8e5286290d9c8dc20ce5",
+          "topic": "Web app"
         },
         {
           "kind": "New",
           "text": "Made environment artwork theme aware.",
-          "sha": "b30a9bc4143910f12d9c990c221fb9bc20cbc293"
+          "sha": "b30a9bc4143910f12d9c990c221fb9bc20cbc293",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",
           "text": "Skipped base64 for oversized image candidates.",
-          "sha": "f9730979c1046e3e69ac89aa86882ebf8b2be9a6"
+          "sha": "f9730979c1046e3e69ac89aa86882ebf8b2be9a6",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
@@ -34,7 +37,8 @@
         {
           "kind": "Fixed",
           "text": "Avoided implicit model variant.",
-          "sha": "315bc6ac2e7b4f2d4f731756064ba413bb6b3621"
+          "sha": "315bc6ac2e7b4f2d4f731756064ba413bb6b3621",
+          "topic": "Agent Client Protocol"
         },
         {
           "kind": "Fixed",

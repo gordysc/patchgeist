@@ -123,12 +123,14 @@
         {
           "kind": "Fixed",
           "text": "Wait for model store before auto-submitting --prompt.",
-          "sha": "b312928e9f9149aaacf1cbb9af96399c1672c334"
+          "sha": "b312928e9f9149aaacf1cbb9af96399c1672c334",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
           "text": "Handled error when creating a session.",
-          "sha": "f20ee2fad2b7e67568e08c51ab476aee3a31d089"
+          "sha": "f20ee2fad2b7e67568e08c51ab476aee3a31d089",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -165,12 +167,14 @@
         {
           "kind": "Fixed",
           "text": "Pi stops wide input slice overflow.",
-          "sha": "15e0957b045d9e0d49253b2285cb585cf3a75c55"
+          "sha": "15e0957b045d9e0d49253b2285cb585cf3a75c55",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
           "text": "Normalize tab characters in Input paste to spaces.",
-          "sha": "78bf0262e50b1503384e280d7b4d9afb70aaae5f"
+          "sha": "78bf0262e50b1503384e280d7b4d9afb70aaae5f",
+          "topic": "Terminal interface"
         }
       ]
     },

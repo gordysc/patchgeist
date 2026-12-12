@@ -93,7 +93,8 @@
         {
           "kind": "Fixed",
           "text": "Updated agent create target path from \"/agent\" to \"/agents\".",
-          "sha": "8a797ed9a1f7cbeea2c69e5ce7ab7894430e1c64"
+          "sha": "8a797ed9a1f7cbeea2c69e5ce7ab7894430e1c64",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -124,7 +125,8 @@
         {
           "kind": "Fixed",
           "text": "External editor expansion for same-size large pastes.",
-          "sha": "a3a09dfc9b90b0a37e175b3c8e6f14336adeec8c"
+          "sha": "a3a09dfc9b90b0a37e175b3c8e6f14336adeec8c",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -218,7 +220,7 @@
           "tag": "v2026.5.4"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved realtime Meet voice agent.",
           "sha": "79dd65e208894f2bc8bef8fc627aa43e2bd04488"
         },

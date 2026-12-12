@@ -39,12 +39,14 @@
         {
           "kind": "Fixed",
           "text": "Pull request list search finds titles with combining marks.",
-          "sha": "2a82bd3ec8f21694847bbbcaad4e2c44a0bc18b3"
+          "sha": "2a82bd3ec8f21694847bbbcaad4e2c44a0bc18b3",
+          "topic": "Mobile"
         },
         {
           "kind": "Fixed",
           "text": "Keyboard-opened Cut/Copy/Paste menu focuses its first item.",
-          "sha": "3ab57d0b99a116a82714c34b3d2d998743f2aee3"
+          "sha": "3ab57d0b99a116a82714c34b3d2d998743f2aee3",
+          "topic": "Desktop"
         }
       ]
     },
@@ -196,7 +198,7 @@
         },
         {
           "kind": "New",
-          "text": "Showed build details at the bottom of Settings.",
+          "text": "Showed build details at the bottom of Settings on iOS.",
           "sha": "85c13390626e882bb55d5533a2dad0dfe1fe9c93"
         }
       ]

@@ -208,7 +208,8 @@
         {
           "kind": "New",
           "text": "Pi now uses OSC 8 hyperlinks in Markdown when terminal supports them.",
-          "sha": "e8743e870b9456f13e5873c8b308c2999b9059ee"
+          "sha": "e8743e870b9456f13e5873c8b308c2999b9059ee",
+          "topic": "Terminal interface"
         }
       ]
     },

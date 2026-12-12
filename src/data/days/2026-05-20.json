@@ -46,7 +46,8 @@
         {
           "kind": "Fixed",
           "text": "Gate Zed context on terminal env.",
-          "sha": "43c24d8d0f42f22c8ceba19e75ccadc6fc66c301"
+          "sha": "43c24d8d0f42f22c8ceba19e75ccadc6fc66c301",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -211,7 +212,7 @@
         },
         {
           "kind": "New",
-          "text": "Added realtime voice bootstrap context.",
+          "text": "Added realtime voice bootstrap context in Discord.",
           "sha": "48a14e41e233657639a777554ce4671a46cd2ba3"
         },
         {

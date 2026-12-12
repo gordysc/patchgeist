@@ -161,7 +161,7 @@
       "highlights": [
         {
           "kind": "Fixed",
-          "text": "Showed voice message duration via upload duration.",
+          "text": "Showed voice message duration via upload duration in Feishu.",
           "sha": "bfbf25e234ea6d553a3c19cd1831af639dce2f55"
         }
       ]

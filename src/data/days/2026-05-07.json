@@ -8,7 +8,8 @@
         {
           "kind": "New",
           "text": "Render skill calls as inline chips.",
-          "sha": "11f40556de8a37c7f16486c23fb6bce058275557"
+          "sha": "11f40556de8a37c7f16486c23fb6bce058275557",
+          "topic": "Web app"
         }
       ]
     },
@@ -72,7 +73,7 @@
         },
         {
           "kind": "New",
-          "text": "Allowed silent install and only user-wide scope.",
+          "text": "Allowed silent install and only user-wide scope on desktop.",
           "sha": "b8799be3c802693e431e7c48737d481290d7d385"
         }
       ]

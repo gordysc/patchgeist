@@ -46,7 +46,8 @@
         {
           "kind": "Fixed",
           "text": "Optimize alternate-screen image and layout redraws.",
-          "sha": "73414d08b94d7db46d3fa66582c8fe3b02dabf72"
+          "sha": "73414d08b94d7db46d3fa66582c8fe3b02dabf72",
+          "topic": "Terminal interface"
         }
       ]
     },

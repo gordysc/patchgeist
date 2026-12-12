@@ -8,7 +8,8 @@
         {
           "kind": "New",
           "text": "Configurable browser defaults in Settings → Integrations.",
-          "sha": "949feb61e4bfd96669ba0e8cf3dca7c6d7f885b3"
+          "sha": "949feb61e4bfd96669ba0e8cf3dca7c6d7f885b3",
+          "topic": "Web app"
         }
       ]
     },
@@ -88,12 +89,14 @@
         {
           "kind": "Improved",
           "text": "Render cached model catalog while the chat pane refreshes.",
-          "sha": "800a0bb52a9792ba88751acbdf3dd551ae84ce5d"
+          "sha": "800a0bb52a9792ba88751acbdf3dd551ae84ce5d",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",
           "text": "Reused the chat metadata catalog across pages.",
-          "sha": "a94841914187620d2a577b294e5cc4f02dfcc528"
+          "sha": "a94841914187620d2a577b294e5cc4f02dfcc528",
+          "topic": "Web app"
         }
       ]
     }

@@ -28,7 +28,8 @@
         {
           "kind": "New",
           "text": "View visual replies full screen with zoom.",
-          "sha": "aba3a6ddc0d2625739cb65c333f6052a4a35bc71"
+          "sha": "aba3a6ddc0d2625739cb65c333f6052a4a35bc71",
+          "topic": "Web app"
         }
       ]
     },
@@ -49,7 +50,8 @@
         {
           "kind": "Fixed",
           "text": "Default the Windows service to port 45278.",
-          "sha": "3943b84ef00e83dbc3c48e6a92b02f0d88fb35f9"
+          "sha": "3943b84ef00e83dbc3c48e6a92b02f0d88fb35f9",
+          "topic": "Command line"
         },
         {
           "kind": "Fixed",
@@ -220,7 +222,7 @@
       ],
       "highlights": [
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved Agent Panel terminal support by allowing Terminal tabs to be dragged into it.",
           "tag": "v1.24.2"
         },
@@ -230,12 +232,12 @@
           "tag": "v1.24.2"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved memory and CPU usage while the agent responds in long threads.",
           "tag": "v1.24.2"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved custom Amazon Bedrock model support with configurable tool use, images, and thinking.",
           "tag": "v1.24.2"
         },
@@ -245,7 +247,7 @@
           "tag": "v1.24.2"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved Git Panel file actions for multiple selected files.",
           "tag": "v1.24.2"
         },

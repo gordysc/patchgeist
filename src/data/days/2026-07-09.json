@@ -84,7 +84,8 @@
         {
           "kind": "Fixed",
           "text": "Handled session search fetch failures without crashing.",
-          "sha": "9ff7ef3fb0364e597084a8cd91f2ff1adb276346"
+          "sha": "9ff7ef3fb0364e597084a8cd91f2ff1adb276346",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -223,7 +224,7 @@
         },
         {
           "kind": "New",
-          "text": "Added timeouts to voice upload requests.",
+          "text": "Added timeouts to voice upload requests in Discord.",
           "sha": "f8efe1463930412dfbc78810775fc476b580de10"
         },
         {
@@ -239,7 +240,8 @@
         {
           "kind": "New",
           "text": "Opened dashboard links in a sidebar browser.",
-          "sha": "d8d369b06581ad34a766381bbae2b2d9db4d9d04"
+          "sha": "d8d369b06581ad34a766381bbae2b2d9db4d9d04",
+          "topic": "macOS"
         }
       ]
     }

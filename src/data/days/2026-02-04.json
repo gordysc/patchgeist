@@ -190,7 +190,8 @@
         {
           "kind": "New",
           "text": "Pi allows slash command menu on first line with existing text.",
-          "sha": "9920d899b5783918cc05d85524de631fcde651e2"
+          "sha": "9920d899b5783918cc05d85524de631fcde651e2",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -303,7 +304,8 @@
         {
           "kind": "Fixed",
           "text": "Detected self-chat echoes to prevent infinite loops.",
-          "sha": "18652d181b47732c7389391da56e7536656e5cf4"
+          "sha": "18652d181b47732c7389391da56e7536656e5cf4",
+          "topic": "iMessage"
         }
       ]
     }

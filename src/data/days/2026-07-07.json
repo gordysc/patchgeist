@@ -132,7 +132,8 @@
         {
           "kind": "Fixed",
           "text": "Decrement paste counter on paste marker delete and terminal clear.",
-          "sha": "8a2ce5a54024be2eb2b879288212141741afa65e"
+          "sha": "8a2ce5a54024be2eb2b879288212141741afa65e",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -174,7 +175,8 @@
         {
           "kind": "New",
           "text": "Drag sessions into split view with animated drop preview.",
-          "sha": "6a5726b808852dbdbd0465b05802899b5418034a"
+          "sha": "6a5726b808852dbdbd0465b05802899b5418034a",
+          "topic": "Control UI"
         }
       ]
     }

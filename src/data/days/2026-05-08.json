@@ -8,7 +8,8 @@
         {
           "kind": "New",
           "text": "Added configurable sidebar thread preview count.",
-          "sha": "466d8ee5b0a003b3f735dd25e21273539b515316"
+          "sha": "466d8ee5b0a003b3f735dd25e21273539b515316",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",
@@ -56,7 +57,7 @@
           "tag": "rust-v0.130.0"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Updated plugin share settings with discoverability.",
           "sha": "ae15343243eecf363757ba9d8117e824ab718927"
         },
@@ -186,7 +187,7 @@
         },
         {
           "kind": "New",
-          "text": "Added realtime voice modes.",
+          "text": "Added realtime voice modes in Discord.",
           "sha": "5457462e62670839b1b7d793e22f7f38a76b8b0c"
         },
         {

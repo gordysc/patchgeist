@@ -29,17 +29,20 @@
         {
           "kind": "Fixed",
           "text": "Thread details rows no longer show stray scrollbars on touch screens.",
-          "sha": "3088d266654acbce33ea42a894b48f76aea264bd"
+          "sha": "3088d266654acbce33ea42a894b48f76aea264bd",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Paste as Text pastes text when the clipboard also holds an image.",
-          "sha": "01cfac429d9854bb6a37a96735b5b2d9baf23b81"
+          "sha": "01cfac429d9854bb6a37a96735b5b2d9baf23b81",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Screen readers read a pull request's number once in thread details.",
-          "sha": "42763ff8b12bfb534363df4dd5f8f5f759f54990"
+          "sha": "42763ff8b12bfb534363df4dd5f8f5f759f54990",
+          "topic": "Web app"
         }
       ]
     },
@@ -225,7 +228,7 @@
           "tag": "v1.29.1"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved the copy button on agent responses to briefly show a checkmark confirming the copy.",
           "tag": "v1.29.1"
         },
@@ -240,17 +243,17 @@
           "tag": "v1.29.1"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved Git status refresh performance in very large repositories when many files change at once.",
           "tag": "v1.29.1"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved the ordering of ACP agent config options in the message editor so the first option the agent provides appears next to the send button.",
           "tag": "v1.29.1"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved the Git Panel's repository selector to distinguish repositories that share the same directory name.",
           "tag": "v1.29.1"
         },

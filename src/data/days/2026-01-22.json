@@ -57,7 +57,8 @@
         {
           "kind": "Fixed",
           "text": "Added weight to fuzzy search to maintain title priority.",
-          "sha": "510f595e25ae4a1d9873bca73fddfd45e0337002"
+          "sha": "510f595e25ae4a1d9873bca73fddfd45e0337002",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",

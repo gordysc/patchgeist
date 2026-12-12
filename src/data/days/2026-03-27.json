@@ -13,7 +13,8 @@
         {
           "kind": "Fixed",
           "text": "Improved chat header badge and title flex distribution.",
-          "sha": "02989fe600c2aff728b09c5600f75a3a073b3468"
+          "sha": "02989fe600c2aff728b09c5600f75a3a073b3468",
+          "topic": "Web app"
         }
       ]
     },

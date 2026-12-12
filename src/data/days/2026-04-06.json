@@ -58,7 +58,8 @@
         {
           "kind": "Fixed",
           "text": "Default Ctrl+Z to undo on Windows.",
-          "sha": "77a462c93022b0545a952d903d52f74feaa7105d"
+          "sha": "77a462c93022b0545a952d903d52f74feaa7105d",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -98,7 +99,8 @@
         {
           "kind": "Fixed",
           "text": "Limited terminal redraws while streaming large amounts of output.",
-          "sha": "6f5f37f85a520cf5a5ceb2185822024673cb34a2"
+          "sha": "6f5f37f85a520cf5a5ceb2185822024673cb34a2",
+          "topic": "Terminal interface"
         }
       ]
     },

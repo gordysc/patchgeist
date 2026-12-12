@@ -41,12 +41,14 @@
         {
           "kind": "New",
           "text": "Added workspace management dialog.",
-          "sha": "28a06e52fcfaea87a749e4e4c9a74d90b3195fb0"
+          "sha": "28a06e52fcfaea87a749e4e4c9a74d90b3195fb0",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
           "text": "Handled non-git project paths when opening editor.",
-          "sha": "aa9956d46d136789aff9de39cbbe754e62015340"
+          "sha": "aa9956d46d136789aff9de39cbbe754e62015340",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -57,7 +59,8 @@
         {
           "kind": "New",
           "text": "Rich text in the terminal now supports clickable web links.",
-          "sha": "7a26497836be29ec77fb8007347b33cad952b497"
+          "sha": "7a26497836be29ec77fb8007347b33cad952b497",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -139,7 +142,8 @@
         {
           "kind": "Fixed",
           "text": "Aligned input word segmentation with editor.",
-          "sha": "701801dec2a8f9912de2d822e81232ef95a071e1"
+          "sha": "701801dec2a8f9912de2d822e81232ef95a071e1",
+          "topic": "Terminal interface"
         },
         {
           "kind": "New",
@@ -171,12 +175,12 @@
           "tag": "v1.4.2"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved the display of user avatars in Git-related surfaces.",
           "tag": "v1.4.2"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved the first mouse-driven text copy action on Wayland.",
           "tag": "v1.4.2"
         },

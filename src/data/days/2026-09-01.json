@@ -40,13 +40,14 @@
         },
         {
           "kind": "New",
-          "text": "Added configurable quit shortcut confirmation.",
+          "text": "Added configurable quit shortcut confirmation on desktop.",
           "sha": "9d1879b142a2f5d01383357646a4679d1a2bd202"
         },
         {
           "kind": "Improved",
           "text": "Defer pull request line stats until visible.",
-          "sha": "3c73fa7ce02b7ee6b2904ec58e47c06262aebf5d"
+          "sha": "3c73fa7ce02b7ee6b2904ec58e47c06262aebf5d",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
@@ -56,7 +57,8 @@
         {
           "kind": "Fixed",
           "text": "Preserved theme when toggling advanced colors.",
-          "sha": "0222aa255d11babd242dbe5ed0947e5fc5eaefee"
+          "sha": "0222aa255d11babd242dbe5ed0947e5fc5eaefee",
+          "topic": "Web app"
         }
       ]
     },

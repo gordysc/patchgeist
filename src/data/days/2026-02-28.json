@@ -40,11 +40,6 @@
           "kind": "Fixed",
           "text": "Shows skill name in skill tool call.",
           "sha": "2a2082233d9e8bda4674ce596f04b61b3b32522d"
-        },
-        {
-          "kind": "Improved",
-          "text": "Updated OpenCode Go subscription and usage details.",
-          "sha": "0b8c1f1f7d0a4047f3d62d3b8971f48157f9c366"
         }
       ]
     },
@@ -122,13 +117,8 @@
           "sha": "92c99c6bfd9791381c0a11a9dba69d6bc2fe3d75"
         },
         {
-          "kind": "New",
-          "text": "Added PR 50413 to.git-blame-ignore-revs.",
-          "sha": "30844b906383b07e01ec81baae118e2be52c5bf5"
-        },
-        {
           "kind": "Fixed",
-          "text": "Fixed a bunch of inlay hint bugs.",
+          "text": "Fixed several issues with inlay hints.",
           "sha": "5a40e687e57ace3fe29c1d0917b072de73603552"
         }
       ]
@@ -139,7 +129,7 @@
       "highlights": [
         {
           "kind": "New",
-          "text": "Added chat info/member tool.",
+          "text": "Added chat info/member tool in Feishu.",
           "sha": "5209c4892331a8955acb35a9b2b27edec10c55e5"
         },
         {

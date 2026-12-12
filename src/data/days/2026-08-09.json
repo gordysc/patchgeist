@@ -23,12 +23,14 @@
         {
           "kind": "Fixed",
           "text": "Match settings search shortcut styling to command palette's.",
-          "sha": "83d769f02dc874e8d3112b5eeef2ac6e5420eaac"
+          "sha": "83d769f02dc874e8d3112b5eeef2ac6e5420eaac",
+          "topic": "Web app"
         },
         {
           "kind": "New",
           "text": "Overhaul project settings into a real settings page.",
-          "sha": "288d8e3457f0466da2cbef2eab648331c969b8a7"
+          "sha": "288d8e3457f0466da2cbef2eab648331c969b8a7",
+          "topic": "Web app"
         }
       ]
     },

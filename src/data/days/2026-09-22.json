@@ -18,12 +18,14 @@
         {
           "kind": "New",
           "text": "Showed settings scope as a sentence at the top of the page.",
-          "sha": "242816af805b048aec653d6cc359ecc784ef98c5"
+          "sha": "242816af805b048aec653d6cc359ecc784ef98c5",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Read panel animation settings in the composer.",
-          "sha": "7c2702d68ae2e10fa9d3a08c996ed47c393dcffd"
+          "sha": "7c2702d68ae2e10fa9d3a08c996ed47c393dcffd",
+          "topic": "Web app"
         }
       ]
     },

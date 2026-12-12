@@ -41,27 +41,31 @@
         {
           "kind": "Fixed",
           "text": "Made settings project scopes searchable and scrollable.",
-          "sha": "c8ec7df12415140c6413372f53e3be4fe2e959f8"
+          "sha": "c8ec7df12415140c6413372f53e3be4fe2e959f8",
+          "topic": "Web app"
         },
         {
           "kind": "New",
-          "text": "Opened the thread screen as soon as a new task is submitted.",
+          "text": "On mobile, the thread opens as soon as you submit a new task.",
           "sha": "5b68b2c8e1e971e4ee6956157a1698646ef52a55"
         },
         {
           "kind": "Improved",
           "text": "Kept the sidebar responsive during bulk thread updates.",
-          "sha": "252df7742047af8a1b859dc652b2f40b639d16b3"
+          "sha": "252df7742047af8a1b859dc652b2f40b639d16b3",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Kept sidebar drag dividers clear and gestures smooth.",
-          "sha": "4e969f3731aaa590889d74274b3b6dced6d86291"
+          "sha": "4e969f3731aaa590889d74274b3b6dced6d86291",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Onboarding wizard now supports light mode.",
-          "sha": "ec36176e4f25fac7e3c380f6a4b646116e4ccf3d"
+          "sha": "ec36176e4f25fac7e3c380f6a4b646116e4ccf3d",
+          "topic": "Web app"
         }
       ]
     },
@@ -72,7 +76,8 @@
         {
           "kind": "New",
           "text": "Added session list and delete commands.",
-          "sha": "596dca4deec5002746d31b428d09ce35e54ff4f9"
+          "sha": "596dca4deec5002746d31b428d09ce35e54ff4f9",
+          "topic": "Command line"
         },
         {
           "kind": "Fixed",

@@ -192,12 +192,14 @@
         {
           "kind": "Fixed",
           "text": "Avoided inserting spaces into long CJK text.",
-          "sha": "c082a3b7405ab05596d2b291cdf82c603e2a569f"
+          "sha": "c082a3b7405ab05596d2b291cdf82c603e2a569f",
+          "topic": "Terminal interface"
         },
         {
           "kind": "New",
           "text": "Sent rich messages as rich html.",
-          "sha": "da92615816b66e56bc46f92f16da144d5510ec48"
+          "sha": "da92615816b66e56bc46f92f16da144d5510ec48",
+          "topic": "Telegram"
         }
       ]
     }

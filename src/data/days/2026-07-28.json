@@ -8,17 +8,20 @@
         {
           "kind": "New",
           "text": "Added appearance settings category.",
-          "sha": "4f584da0f84666bda0cd399721115b0001cc0308"
+          "sha": "4f584da0f84666bda0cd399721115b0001cc0308",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Prevented diff panel scroll jumping.",
-          "sha": "3c50a6488503f3ca73e0abe6e50ebdf5cb1a8167"
+          "sha": "3c50a6488503f3ca73e0abe6e50ebdf5cb1a8167",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Stashed prompts now survive switching providers.",
-          "sha": "f2d2fb2f2444bcabc31bf906b5b334aee0d9d79c"
+          "sha": "f2d2fb2f2444bcabc31bf906b5b334aee0d9d79c",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",
@@ -78,7 +81,8 @@
         {
           "kind": "New",
           "text": "Added adaptive session tabs.",
-          "sha": "37a1b80d5a14711bc240df0e7d73fbfb915980cf"
+          "sha": "37a1b80d5a14711bc240df0e7d73fbfb915980cf",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -189,7 +193,7 @@
         },
         {
           "kind": "New",
-          "text": "Enabled Computer Control by default and diagnose stale Accessibility grants.",
+          "text": "Enabled Computer Control by default and diagnose stale Accessibility grants on macOS.",
           "sha": "5c6bccff4a1016a7f64cb768df917fc900d443c8"
         },
         {

@@ -62,12 +62,14 @@
         {
           "kind": "Fixed",
           "text": "Uses prompt async endpoint to avoid timeout over VPN/tunnel.",
-          "sha": "e242fe19e48f6aa70e5c3f7d54f34d688181edb2"
+          "sha": "e242fe19e48f6aa70e5c3f7d54f34d688181edb2",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Performance optimization for showing large diff & files.",
-          "sha": "ebb907d646022d2e7bb8effc164e1f09943d64a9"
+          "sha": "ebb907d646022d2e7bb8effc164e1f09943d64a9",
+          "topic": "Desktop"
         }
       ]
     },
@@ -78,7 +80,8 @@
         {
           "kind": "Fixed",
           "text": "Prevented macOS idle sleep while turns run.",
-          "sha": "32da5eb3584b757cdc2745f35dec2e0fb9ecdc8d"
+          "sha": "32da5eb3584b757cdc2745f35dec2e0fb9ecdc8d",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Improved",
@@ -231,13 +234,14 @@
         },
         {
           "kind": "New",
-          "text": "Added silent support for voice messages.",
+          "text": "Added silent support for voice messages in Discord.",
           "sha": "b4359c84f799178f10acfd8dce6f5977f48031e6"
         },
         {
           "kind": "Fixed",
           "text": "Auto-wrap.md file references in backticks to prevent URL previews.",
-          "sha": "1055e71c4b3bc0fda10f1f8ccda25eba2d8f6917"
+          "sha": "1055e71c4b3bc0fda10f1f8ccda25eba2d8f6917",
+          "topic": "Telegram"
         },
         {
           "kind": "New",

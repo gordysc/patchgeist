@@ -208,7 +208,8 @@
         {
           "kind": "Fixed",
           "text": "Preferred current thread session for inherited outbound replies.",
-          "sha": "5e572dcf781a03376ddb587828a1d711c420e1f8"
+          "sha": "5e572dcf781a03376ddb587828a1d711c420e1f8",
+          "topic": "Slack"
         }
       ]
     }

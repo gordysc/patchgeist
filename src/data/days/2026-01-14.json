@@ -140,7 +140,7 @@
           "sha": "5279bb92da2b5b86177ca6d7faa725b1a183b0dd"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved session picker search.",
           "sha": "537bdb69728ed777111967fc54c080d5ab259c15"
         },
@@ -222,7 +222,8 @@
         {
           "kind": "Fixed",
           "text": "Normalize user JIDs for group allowlists.",
-          "sha": "57b4865ab31c2ca79370d6b98840915be397c41e"
+          "sha": "57b4865ab31c2ca79370d6b98840915be397c41e",
+          "topic": "WhatsApp"
         }
       ]
     }

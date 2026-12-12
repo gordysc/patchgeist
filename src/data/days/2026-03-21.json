@@ -67,7 +67,8 @@
         {
           "kind": "New",
           "text": "Auto-rename DM topics on first message.",
-          "sha": "466debb75c0b5b8819dfbe52977e67741cb023e7"
+          "sha": "466debb75c0b5b8819dfbe52977e67741cb023e7",
+          "topic": "Telegram"
         }
       ]
     }

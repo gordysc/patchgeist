@@ -13,7 +13,8 @@
         {
           "kind": "New",
           "text": "Drag a linked pull request into the composer as a context chip.",
-          "sha": "b67ac65b74feae961f5bdb39e65027bebb99f0cf"
+          "sha": "b67ac65b74feae961f5bdb39e65027bebb99f0cf",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",
@@ -78,7 +79,8 @@
         {
           "kind": "Fixed",
           "text": "Don't crash auth login when no browser opener is available.",
-          "sha": "c3a73eca343b1868b0b5706771bbd7b26f6d4fab"
+          "sha": "c3a73eca343b1868b0b5706771bbd7b26f6d4fab",
+          "topic": "Command line"
         }
       ]
     },

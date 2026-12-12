@@ -8,12 +8,14 @@
         {
           "kind": "Fixed",
           "text": "Resolved logical-to-physical key mismatch in project drag reorder.",
-          "sha": "97880e88705fb74648677a850aadc7b6aeac5253"
+          "sha": "97880e88705fb74648677a850aadc7b6aeac5253",
+          "topic": "Web app"
         },
         {
           "kind": "New",
           "text": "Added extensible command palette.",
-          "sha": "934037cb66d6c4874e1a47c374569c110e71d669"
+          "sha": "934037cb66d6c4874e1a47c374569c110e71d669",
+          "topic": "Web app"
         },
         {
           "kind": "New",
@@ -142,7 +144,7 @@
         },
         {
           "kind": "New",
-          "text": "Added federated credential support (certificate + managed identity).",
+          "text": "Added federated credential support (certificate + managed identity) in Microsoft Teams.",
           "sha": "26f633b604fd59b8a76a15808c68cec2d58f849a"
         }
       ]

@@ -77,7 +77,8 @@
         {
           "kind": "Fixed",
           "text": "MCP app full screen header clears the native window controls.",
-          "sha": "2df750e0c94559c9e917d68826f642499e9c9a1c"
+          "sha": "2df750e0c94559c9e917d68826f642499e9c9a1c",
+          "topic": "Web app"
         }
       ]
     },

@@ -18,7 +18,8 @@
         {
           "kind": "Fixed",
           "text": "Preserved file attachment metadata during session replay.",
-          "sha": "095a64291d8713f7a9b6b2931d28911dc5df9059"
+          "sha": "095a64291d8713f7a9b6b2931d28911dc5df9059",
+          "topic": "Agent Client Protocol"
         },
         {
           "kind": "Fixed",
@@ -73,12 +74,14 @@
         {
           "kind": "New",
           "text": "Pi adds legacy terminal support for Ctrl+symbol keys.",
-          "sha": "fb1242829d2e41f6077226b28d5a0fa3d26932c7"
+          "sha": "fb1242829d2e41f6077226b28d5a0fa3d26932c7",
+          "topic": "Terminal interface"
         },
         {
           "kind": "New",
           "text": "Pi adds undo support to Editor with the Ctrl+- hotkey.",
-          "sha": "bacf334bc4152ba8c6c7ff883a9333fce6b7d3f6"
+          "sha": "bacf334bc4152ba8c6c7ff883a9333fce6b7d3f6",
+          "topic": "Terminal interface"
         },
         {
           "kind": "New",
@@ -110,7 +113,8 @@
         {
           "kind": "New",
           "text": "Added fuzzy search to model picker.",
-          "sha": "de44e0ad336201ce75a9bd1828f0533203ab339c"
+          "sha": "de44e0ad336201ce75a9bd1828f0533203ab339c",
+          "topic": "Terminal interface"
         },
         {
           "kind": "New",

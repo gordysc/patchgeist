@@ -8,11 +8,12 @@
         {
           "kind": "New",
           "text": "Added settings sidebar search.",
-          "sha": "e5c75470678e33ca2bd1001d9d93493fe437972a"
+          "sha": "e5c75470678e33ca2bd1001d9d93493fe437972a",
+          "topic": "Web app"
         },
         {
           "kind": "New",
-          "text": "Added thread snoozing.",
+          "text": "Added thread snoozing on mobile.",
           "sha": "a041981276b4c789fed8132e3b8a320749bf25e8"
         },
         {

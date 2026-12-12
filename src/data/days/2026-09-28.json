@@ -52,7 +52,8 @@
         {
           "kind": "Fixed",
           "text": "Wait for agent and model before auto-submitting --prompt.",
-          "sha": "8c1ce954d0171860a2c64f96d7ec5ec40c5e8f54"
+          "sha": "8c1ce954d0171860a2c64f96d7ec5ec40c5e8f54",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -186,7 +187,7 @@
       "highlights": [
         {
           "kind": "New",
-          "text": "Showed the web conversation in native chat windows.",
+          "text": "Showed the web conversation in native chat windows on macOS.",
           "sha": "f319fd36a3c8820ca7031512dfb31d434065bd7d"
         },
         {

@@ -24,7 +24,8 @@
         {
           "kind": "Fixed",
           "text": "Made move session command bindable.",
-          "sha": "3cdd431794f540a87864361f5f8656b38d050834"
+          "sha": "3cdd431794f540a87864361f5f8656b38d050834",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -195,7 +196,7 @@
       "highlights": [
         {
           "kind": "New",
-          "text": "Added settings detail panels.",
+          "text": "Added settings detail panels on Android.",
           "sha": "ea56b135c830a57c1d56fb53ebbabb800603b59a"
         },
         {

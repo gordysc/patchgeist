@@ -29,7 +29,8 @@
         {
           "kind": "New",
           "text": "Files can now be downloaded from the Files panel and chat links.",
-          "sha": "15c42f7a67273fccff1f664fd022bba6bb3bc4a2"
+          "sha": "15c42f7a67273fccff1f664fd022bba6bb3bc4a2",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",
@@ -197,7 +198,8 @@
         {
           "kind": "New",
           "text": "A reply's actions move into its long-press menu, with one reactions pill.",
-          "sha": "c9761f6adc490afce1e6010580e068c13929f72b"
+          "sha": "c9761f6adc490afce1e6010580e068c13929f72b",
+          "topic": "iOS"
         },
         {
           "kind": "Fixed",

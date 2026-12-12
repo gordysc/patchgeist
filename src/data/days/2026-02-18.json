@@ -39,7 +39,8 @@
         {
           "kind": "Fixed",
           "text": "Session list --max-count not honored, shows too few sessions.",
-          "sha": "d27dbfe062b18f832acf958357e175ed18ab98d9"
+          "sha": "d27dbfe062b18f832acf958357e175ed18ab98d9",
+          "topic": "Command line"
         }
       ]
     },
@@ -245,7 +246,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "Corrected onboarding import for chat lookup helper.",
+          "text": "Corrected onboarding import for chat lookup helper in Telegram.",
           "sha": "95aa5480a0ef4a6ad43266f93eceba745f15ced8"
         }
       ]

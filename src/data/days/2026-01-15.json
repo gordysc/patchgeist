@@ -62,7 +62,8 @@
         {
           "kind": "Fixed",
           "text": "Center the initially selected session in the session list.",
-          "sha": "08ca1237cc25634e2af97a62d036a48a80dc8d6e"
+          "sha": "08ca1237cc25634e2af97a62d036a48a80dc8d6e",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",

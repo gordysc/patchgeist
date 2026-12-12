@@ -13,7 +13,8 @@
         {
           "kind": "New",
           "text": "Opened diff files from a right-click context menu.",
-          "sha": "9051ed9c3923b7b5fb88d99fe9267380d69baa51"
+          "sha": "9051ed9c3923b7b5fb88d99fe9267380d69baa51",
+          "topic": "Web app"
         }
       ]
     },

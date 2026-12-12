@@ -7,7 +7,7 @@
       "highlights": [
         {
           "kind": "Fixed",
-          "text": "Paste as text no longer doubles the pasted text.",
+          "text": "The desktop app no longer inserts text twice when you choose Paste as Text.",
           "sha": "96bddf81258090690bfcf4e6a6414aa0dcf1910a"
         },
         {
@@ -18,7 +18,8 @@
         {
           "kind": "New",
           "text": "Queue messages sent client-side while the agent is working.",
-          "sha": "cc839c42b1adfddd059142bb6d7151719080c4ea"
+          "sha": "cc839c42b1adfddd059142bb6d7151719080c4ea",
+          "topic": "Web app"
         }
       ]
     },
@@ -153,7 +154,7 @@
         },
         {
           "kind": "New",
-          "text": "Added support for the \"...\" entry in read only files.",
+          "text": "Read-only file patterns can now include inherited entries using an ellipsis.",
           "sha": "169a2b11ab17407c987aa78187c91a7c665fb2d5"
         },
         {

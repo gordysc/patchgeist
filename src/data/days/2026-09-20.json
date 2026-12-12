@@ -8,22 +8,26 @@
         {
           "kind": "Fixed",
           "text": "Honor whitespace settings in pull request diffs.",
-          "sha": "4a560b4e4ebb37efb7f57805ba79e37f5500bdca"
+          "sha": "4a560b4e4ebb37efb7f57805ba79e37f5500bdca",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "The Run on / Workspace menu closes after a pick.",
-          "sha": "7ade2d2c6b37df6f1bc879bfcbf64658b7af2554"
+          "sha": "7ade2d2c6b37df6f1bc879bfcbf64658b7af2554",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Kept narrow chat headers readable and aligned.",
-          "sha": "c14f6015bfe479d313355cb234af1a5c16dbb15f"
+          "sha": "c14f6015bfe479d313355cb234af1a5c16dbb15f",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Aligned menu item icons in pull request detail panel.",
-          "sha": "7445aa733ada33e45289e5aa5055f79142556513"
+          "sha": "7445aa733ada33e45289e5aa5055f79142556513",
+          "topic": "Web app"
         }
       ]
     },
@@ -34,7 +38,8 @@
         {
           "kind": "Fixed",
           "text": "Polish browser panel states and navigation.",
-          "sha": "1f73b4806b47d9277029c592d004b9180d2fd0ef"
+          "sha": "1f73b4806b47d9277029c592d004b9180d2fd0ef",
+          "topic": "Desktop"
         }
       ]
     },
@@ -136,7 +141,8 @@
         {
           "kind": "New",
           "text": "Simplified chat input and unify attachment selection.",
-          "sha": "4a39ca6539cc5cb7555ec5652be106faf93fd1e7"
+          "sha": "4a39ca6539cc5cb7555ec5652be106faf93fd1e7",
+          "topic": "Android"
         }
       ]
     }

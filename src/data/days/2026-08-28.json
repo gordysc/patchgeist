@@ -8,12 +8,14 @@
         {
           "kind": "New",
           "text": "Added back button to project settings.",
-          "sha": "9257bd860a44ce2a324c917ca66a1a81e73607bd"
+          "sha": "9257bd860a44ce2a324c917ca66a1a81e73607bd",
+          "topic": "Web app"
         },
         {
           "kind": "New",
           "text": "Toggle thread pin from the keyboard.",
-          "sha": "4c51b4c9b6a85d96a22e0df41d5cfd2d8fc9901d"
+          "sha": "4c51b4c9b6a85d96a22e0df41d5cfd2d8fc9901d",
+          "topic": "Web app"
         },
         {
           "kind": "New",
@@ -53,7 +55,8 @@
         {
           "kind": "Fixed",
           "text": "Stopped flashing when jumping to session start.",
-          "sha": "1ce3c7e580077d1dadc37a46c7421c5837f70616"
+          "sha": "1ce3c7e580077d1dadc37a46c7421c5837f70616",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -214,7 +217,8 @@
         {
           "kind": "New",
           "text": "Bring native chat layout and controls closer to web.",
-          "sha": "95f9d86444eae745c0dfbf5240cd339a3bb497b5"
+          "sha": "95f9d86444eae745c0dfbf5240cd339a3bb497b5",
+          "topic": "macOS"
         },
         {
           "kind": "Improved",

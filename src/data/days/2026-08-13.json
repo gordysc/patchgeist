@@ -18,7 +18,8 @@
         {
           "kind": "Fixed",
           "text": "Kept diff file lists scrollable past expanded files.",
-          "sha": "6bc6cb6be4ebecd5bd7a3b7b88f07cb61815ded5"
+          "sha": "6bc6cb6be4ebecd5bd7a3b7b88f07cb61815ded5",
+          "topic": "Web app"
         },
         {
           "kind": "New",

@@ -251,7 +251,8 @@
         {
           "kind": "Fixed",
           "text": "Accept canonical session-key aliases in chat event routing.",
-          "sha": "726ef48c2ac8db3c7484e2a9219b0e072fd5a55a"
+          "sha": "726ef48c2ac8db3c7484e2a9219b0e072fd5a55a",
+          "topic": "Terminal interface"
         }
       ]
     }

@@ -34,7 +34,8 @@
         {
           "kind": "Fixed",
           "text": "Queued-message edit shortcut unreachable in some terminals.",
-          "sha": "a5d0757ed15b4b53c216510c5bcfa4ecf3ca196e"
+          "sha": "a5d0757ed15b4b53c216510c5bcfa4ecf3ca196e",
+          "topic": "Terminal interface"
         },
         {
           "kind": "New",

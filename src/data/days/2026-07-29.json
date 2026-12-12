@@ -83,17 +83,20 @@
         {
           "kind": "Fixed",
           "text": "Removed invalid model toasts.",
-          "sha": "5438dfb751c3c5c1d7ff66ef9c1c33e149056275"
+          "sha": "5438dfb751c3c5c1d7ff66ef9c1c33e149056275",
+          "topic": "Terminal interface"
         },
         {
           "kind": "New",
           "text": "Added session tab playground.",
-          "sha": "5504245f7b3a7dbdf6528721d0dbd8e7397f0961"
+          "sha": "5504245f7b3a7dbdf6528721d0dbd8e7397f0961",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
           "text": "Adds support for cd before session creation.",
-          "sha": "4f871906bc7084716c950b59f71f69a8125d3848"
+          "sha": "4f871906bc7084716c950b59f71f69a8125d3848",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -218,7 +221,7 @@
           "tag": "v1.13.1"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved performance in agent threads with many file changes.",
           "tag": "v1.13.1"
         },
@@ -281,7 +284,8 @@
         {
           "kind": "New",
           "text": "Hand off gateway-owned settings panes to the dashboard.",
-          "sha": "777cfed85aa4ae152758d7cd63415523cb5f2888"
+          "sha": "777cfed85aa4ae152758d7cd63415523cb5f2888",
+          "topic": "macOS"
         },
         {
           "kind": "New",

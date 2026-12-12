@@ -55,7 +55,8 @@
         {
           "kind": "Fixed",
           "text": "Promote windows terminal diff ansi16 to truecolor.",
-          "sha": "3b5996f988c35ef282e04df7b7f311a83b562363"
+          "sha": "3b5996f988c35ef282e04df7b7f311a83b562363",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Improved",
@@ -165,11 +166,6 @@
           "sha": "7e582468db720adda54b46e11164edbe69b87142"
         },
         {
-          "kind": "New",
-          "text": "Added PR 50138 to.git-blame-ignore-revs.",
-          "sha": "88df73c8b5babc36e6c580a11343aaaff691a09b"
-        },
-        {
           "kind": "Improved",
           "text": "Allowed jumping from diff to actual file.",
           "sha": "6796539d20bfd34e30639e67d51ff7cc9f447ab7"
@@ -221,7 +217,8 @@
         {
           "kind": "Fixed",
           "text": "Included replied media files in reply context.",
-          "sha": "aae90cb0364e04d3620f64e91877012d4f29f23d"
+          "sha": "aae90cb0364e04d3620f64e91877012d4f29f23d",
+          "topic": "Telegram"
         },
         {
           "kind": "New",

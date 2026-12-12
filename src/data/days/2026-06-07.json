@@ -7,7 +7,7 @@
       "highlights": [
         {
           "kind": "Fixed",
-          "text": "Updated the scrollbar for sessions on the home screen.",
+          "text": "Updated the scrollbar for sessions on the home screen on desktop.",
           "sha": "2006259a02a87edf9e37f253cbddf3188309026b"
         }
       ]
@@ -30,7 +30,8 @@
         {
           "kind": "Fixed",
           "text": "Position cursor for prompt history navigation.",
-          "sha": "59d70256684fd3d15c66e84587315e8a2b81245f"
+          "sha": "59d70256684fd3d15c66e84587315e8a2b81245f",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -61,7 +62,7 @@
         },
         {
           "kind": "New",
-          "text": "Added theme mode selection.",
+          "text": "Added theme mode selection on Android.",
           "sha": "3c73ff7689f046c07547c5d1f26975825ebc2dd0"
         }
       ]

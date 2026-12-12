@@ -57,7 +57,8 @@
         {
           "kind": "New",
           "text": "Added mouse hover and click support to questions tool.",
-          "sha": "82b432349e4063f612f54758ba78999b75cf13fb"
+          "sha": "82b432349e4063f612f54758ba78999b75cf13fb",
+          "topic": "Terminal interface"
         }
       ]
     },

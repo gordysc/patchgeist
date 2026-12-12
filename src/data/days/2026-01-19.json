@@ -138,7 +138,8 @@
         {
           "kind": "New",
           "text": "Added fuzzy search to session and agent pickers.",
-          "sha": "dd18765b508d2d01f3f701fe4afb81ba984437a4"
+          "sha": "dd18765b508d2d01f3f701fe4afb81ba984437a4",
+          "topic": "Terminal interface"
         },
         {
           "kind": "New",

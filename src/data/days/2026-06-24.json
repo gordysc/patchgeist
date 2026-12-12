@@ -57,7 +57,8 @@
         {
           "kind": "New",
           "text": "Added API request command.",
-          "sha": "784eea3911dbb51d307ed7c1c82b4c583ad66504"
+          "sha": "784eea3911dbb51d307ed7c1c82b4c583ad66504",
+          "topic": "Command line"
         }
       ]
     },
@@ -214,7 +215,7 @@
           "tag": "v1.8.2"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved performance of git HEAD state resolution.",
           "tag": "v1.8.2"
         },

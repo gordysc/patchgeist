@@ -19,10 +19,11 @@
         {
           "kind": "New",
           "text": "Added session switcher plugin.",
-          "sha": "8f8b161cae248687810e80477ef3baa561e099bb"
+          "sha": "8f8b161cae248687810e80477ef3baa561e099bb",
+          "topic": "Terminal interface"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved mobile leaderboard layout.",
           "sha": "e9966b651f46abf1322b1eabe860dfccd5f804de"
         },
@@ -133,7 +134,8 @@
         {
           "kind": "Fixed",
           "text": "Pi keeps hardware cursor marker during slash-command autocomplete.",
-          "sha": "c8df99a795e9d8d5d030d6b7f0327f3ed7193f5d"
+          "sha": "c8df99a795e9d8d5d030d6b7f0327f3ed7193f5d",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Improved",
@@ -194,7 +196,7 @@
         },
         {
           "kind": "New",
-          "text": "Added talk tab realtime playback.",
+          "text": "Added talk tab realtime playback on iOS.",
           "sha": "6897711d1991921837b788be13827a33cfcc07a5"
         },
         {

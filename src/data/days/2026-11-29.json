@@ -12,7 +12,7 @@
         },
         {
           "kind": "New",
-          "text": "Rune now reports the top inset reserved by the menu bar in full-screen mode.",
+          "text": "On macOS, Rune now reports the top inset reserved by the menu bar in full-screen mode.",
           "sha": "02f9bd758ecef63e0c79f4724e0f6aa2db0b45dd"
         }
       ]
@@ -34,12 +34,14 @@
         {
           "kind": "Fixed",
           "text": "A slow microphone refresh no longer revives an unplugged microphone.",
-          "sha": "cb5f0743144965905b00baeee55308b1b1e037c6"
+          "sha": "cb5f0743144965905b00baeee55308b1b1e037c6",
+          "topic": "Web app"
         },
         {
           "kind": "New",
           "text": "Dismiss the overload notice from the sidebar pill.",
-          "sha": "531c977e5478af59418e4557ad99d2c11dc4465a"
+          "sha": "531c977e5478af59418e4557ad99d2c11dc4465a",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",

@@ -13,17 +13,20 @@
         {
           "kind": "Improved",
           "text": "Diff panel no longer re-renders every file header each time a patch arrives.",
-          "sha": "f21d6da51c9aa78ea12e7f13a378f55f1e63cb38"
+          "sha": "f21d6da51c9aa78ea12e7f13a378f55f1e63cb38",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Opened pull request row actions on right-click.",
-          "sha": "d8d037eae1b77a77f372fd1afd2662a31ebe37c8"
+          "sha": "d8d037eae1b77a77f372fd1afd2662a31ebe37c8",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Showed attempted paths in file preview errors.",
-          "sha": "876f8656e310f365eab98678e68bcc45615fec7f"
+          "sha": "876f8656e310f365eab98678e68bcc45615fec7f",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
@@ -57,7 +60,8 @@
         {
           "kind": "Fixed",
           "text": "Tighten cwd, cancel, delete, and terminal auth handling.",
-          "sha": "f17b15eaa52ab97db1fead6b4f27d38cdced7403"
+          "sha": "f17b15eaa52ab97db1fead6b4f27d38cdced7403",
+          "topic": "Agent Client Protocol"
         }
       ]
     },

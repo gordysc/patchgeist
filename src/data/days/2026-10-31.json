@@ -57,7 +57,8 @@
         {
           "kind": "Fixed",
           "text": "Long titles no longer overflow the pull request list tooltip.",
-          "sha": "793bbf47b3b319e22a774f37f6b19d43fbc453a6"
+          "sha": "793bbf47b3b319e22a774f37f6b19d43fbc453a6",
+          "topic": "Web app"
         },
         {
           "kind": "New",
@@ -67,12 +68,14 @@
         {
           "kind": "New",
           "text": "Copy the app version from General settings.",
-          "sha": "bfb44fbe6c1336825f3c0724e1f0f64ffcd1d4da"
+          "sha": "bfb44fbe6c1336825f3c0724e1f0f64ffcd1d4da",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",
           "text": "MCP calls over ACP no longer wait behind a long call.",
-          "sha": "f1e2e5d65d4d7eddc52187da97846b1ac5d3ef11"
+          "sha": "f1e2e5d65d4d7eddc52187da97846b1ac5d3ef11",
+          "topic": "Agent Client Protocol"
         },
         {
           "kind": "Fixed",
@@ -98,7 +101,8 @@
         {
           "kind": "Fixed",
           "text": "Hid terminal cursor behind toast notifications.",
-          "sha": "b5f856e1e2212a3d9daa2bdbba7fa24351f1f55e"
+          "sha": "b5f856e1e2212a3d9daa2bdbba7fa24351f1f55e",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -180,7 +184,8 @@
         {
           "kind": "New",
           "text": "Read bounded model prompts from files.",
-          "sha": "a5d66ef1fb014262198ae6c2d3f5ec6638532ece"
+          "sha": "a5d66ef1fb014262198ae6c2d3f5ec6638532ece",
+          "topic": "Command line"
         },
         {
           "kind": "Improved",

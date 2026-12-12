@@ -51,13 +51,14 @@
         },
         {
           "kind": "New",
-          "text": "Added \"Copy Image\" to right-click context menu.",
+          "text": "Added \"Copy Image\" to right-click context menu on desktop.",
           "sha": "12c3af7821b487878fad67a10b6e7ea980efb214"
         },
         {
           "kind": "Fixed",
           "text": "Harmonize typography in chat messages and code blocks.",
-          "sha": "7c0849fe2e449c25ff43a1d5993f6f75b2be3a59"
+          "sha": "7c0849fe2e449c25ff43a1d5993f6f75b2be3a59",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",
@@ -244,7 +245,8 @@
         {
           "kind": "New",
           "text": "Auto-inject parent message context for thread replies.",
-          "sha": "01ea7e49212a244afd35a1dfd2ef8569731dad4f"
+          "sha": "01ea7e49212a244afd35a1dfd2ef8569731dad4f",
+          "topic": "Microsoft Teams"
         }
       ]
     }

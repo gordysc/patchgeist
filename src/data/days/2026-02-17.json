@@ -201,7 +201,7 @@
       "highlights": [
         {
           "kind": "New",
-          "text": "Added initial message debounce for better push notifications.",
+          "text": "Added initial message debounce for better push notifications in Telegram.",
           "sha": "7ffc8f9f7ccf0fa80d9708102344932a9a62b93d"
         },
         {

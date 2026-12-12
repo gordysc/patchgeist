@@ -48,7 +48,7 @@
           "tag": "v0.58.3"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved settings, theme, thinking, and show-images selector layouts by using configurable select-list primary column sizing.",
           "tag": "v0.58.2"
         },

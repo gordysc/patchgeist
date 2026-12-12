@@ -34,11 +34,12 @@
         {
           "kind": "Improved",
           "text": "Chat view redraws no longer re-render the composer or side chat timeline.",
-          "sha": "bcc6c08d751dec337f41c8684939776b60b3528f"
+          "sha": "bcc6c08d751dec337f41c8684939776b60b3528f",
+          "topic": "Web app"
         },
         {
           "kind": "New",
-          "text": "Allowed pointer lock in the built-in browser.",
+          "text": "Allowed pointer lock in the built-in browser on desktop.",
           "sha": "a48a0766d66312c8848c4df31dc499bf6fbf2e60"
         },
         {

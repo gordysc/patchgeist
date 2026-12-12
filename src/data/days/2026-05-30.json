@@ -77,7 +77,8 @@
         {
           "kind": "Fixed",
           "text": "Pi keeps focused overlays interactive after UI.",
-          "sha": "5d9b28ee437fd300cf688bca27fb848b78022f62"
+          "sha": "5d9b28ee437fd300cf688bca27fb848b78022f62",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -137,7 +138,8 @@
         {
           "kind": "New",
           "text": "Added sessions tail progress view.",
-          "sha": "c80ec433258016ee50583e97bd019245c36e0bea"
+          "sha": "c80ec433258016ee50583e97bd019245c36e0bea",
+          "topic": "Command line"
         },
         {
           "kind": "Fixed",

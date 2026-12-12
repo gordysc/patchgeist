@@ -62,7 +62,8 @@
         {
           "kind": "Fixed",
           "text": "Added tab navigation in questions.",
-          "sha": "07e7ebdb8e50dc4f9a75b53983d08c20f28ba6cc"
+          "sha": "07e7ebdb8e50dc4f9a75b53983d08c20f28ba6cc",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",

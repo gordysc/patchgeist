@@ -57,7 +57,8 @@
         {
           "kind": "Fixed",
           "text": "Panel resize handle no longer covers the chat scrollbar on touch devices.",
-          "sha": "aacdaba15c98743bd7b4ed1c7c1522aa49db0326"
+          "sha": "aacdaba15c98743bd7b4ed1c7c1522aa49db0326",
+          "topic": "Web app"
         },
         {
           "kind": "New",
@@ -67,17 +68,20 @@
         {
           "kind": "Improved",
           "text": "Panel thread switches lay out the chat once before paint.",
-          "sha": "150a3c96996d64dcef3f6f680b607498c887b18f"
+          "sha": "150a3c96996d64dcef3f6f680b607498c887b18f",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",
           "text": "Files panel Refresh reads only the folders on screen.",
-          "sha": "9de5a941eaa42914da08984220daaccb2d971ad2"
+          "sha": "9de5a941eaa42914da08984220daaccb2d971ad2",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Pressing Escape while editing an issue title keeps the right panel sheet open.",
-          "sha": "44b787b5a020328381c34bf51d2773531d9c4e66"
+          "sha": "44b787b5a020328381c34bf51d2773531d9c4e66",
+          "topic": "Web app"
         }
       ]
     },
@@ -103,7 +107,8 @@
         {
           "kind": "Fixed",
           "text": "Checks connected providers in the session location.",
-          "sha": "1765c26657f88201dfb2ae4e9bc63976778f5c36"
+          "sha": "1765c26657f88201dfb2ae4e9bc63976778f5c36",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -296,12 +301,12 @@
           "tag": "v1.30.2"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved memory usage when saving long agent threads.",
           "tag": "v1.30.2"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Updated the Git version bundled with Zed on macOS to 2.56.1.",
           "tag": "v1.30.2"
         },
@@ -423,7 +428,8 @@
         {
           "kind": "New",
           "text": "Used the signed-in person's saved session pins.",
-          "sha": "6a864bcc96274e2e55be25f8df59dcbf19559c96"
+          "sha": "6a864bcc96274e2e55be25f8df59dcbf19559c96",
+          "topic": "Android"
         },
         {
           "kind": "Fixed",

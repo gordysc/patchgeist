@@ -24,7 +24,8 @@
         {
           "kind": "Fixed",
           "text": "Route question responses by session directory.",
-          "sha": "f4851e3bd9982be95bd1fb4b69514b4ef5a9e239"
+          "sha": "f4851e3bd9982be95bd1fb4b69514b4ef5a9e239",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -144,7 +145,7 @@
           "tag": "v1.5.3"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved Git Graph commit tooltips.",
           "tag": "v1.5.3"
         },

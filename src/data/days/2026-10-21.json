@@ -41,17 +41,19 @@
         {
           "kind": "Fixed",
           "text": "A Usage toggle shortcut now goes back instead of staying on Usage.",
-          "sha": "bee9ce829bb72503e3eaebeeb7397ba96b9762d0"
+          "sha": "bee9ce829bb72503e3eaebeeb7397ba96b9762d0",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
-          "text": "Opening a pull request no longer crashes with \"Maximum update depth exceeded\".",
+          "text": "On mobile, opening a pull request no longer crashes with \"Maximum update depth exceeded\".",
           "sha": "d0c5d7c4ed90c9018e41853cde4f10043c72b12a"
         },
         {
           "kind": "Improved",
           "text": "Typing no longer re-renders the traits picker or attach button.",
-          "sha": "c19d9977d483f8c661c9ad6bede0f1d8da517d31"
+          "sha": "c19d9977d483f8c661c9ad6bede0f1d8da517d31",
+          "topic": "Web app"
         }
       ]
     },
@@ -256,7 +258,7 @@
           "tag": "v1.25.2"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved startup time when restoring hundreds of editor selections.",
           "tag": "v1.25.2"
         },
@@ -266,7 +268,7 @@
           "tag": "v1.25.2"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Reduced Zed's binary size by about 33% on macOS, 28% on Windows, and 7% on Linux.",
           "tag": "v1.25.2"
         },
@@ -302,13 +304,13 @@
           "sha": "c5cdf8a805359702243b85f10286dc8ae7022dbc"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Updated a guest's original pull request.",
           "sha": "b0e4320bc0408259418cd04a2651294b5607dcf7"
         },
         {
           "kind": "Fixed",
-          "text": "Prevented onboarding text overlap at accessibility sizes.",
+          "text": "Prevented onboarding text overlap at accessibility sizes on iOS.",
           "sha": "1c5fcc06fef2c7a5ac2b9b3f19ac455af1084cda"
         },
         {

@@ -15,7 +15,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "Fix(marketing) : marketing showing wrong icons on linux.",
+          "text": "Fixed incorrect icons on the website when viewed on Linux.",
           "tag": "v0.0.28"
         },
         {
@@ -182,7 +182,8 @@
         {
           "kind": "New",
           "text": "Added right-click Reply in Dashboard webchat.",
-          "sha": "05cf49776766d43491b47c8300b7052c33d48151"
+          "sha": "05cf49776766d43491b47c8300b7052c33d48151",
+          "topic": "Control UI"
         },
         {
           "kind": "Improved",
@@ -191,7 +192,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "/pair qr fails to show QR code in chat surfaces.",
+          "text": "The /pair qr command now displays a QR code in chat.",
           "sha": "052dc59526a2dfdab64b3b16d8fe31650d902856"
         }
       ]

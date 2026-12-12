@@ -39,12 +39,14 @@
         {
           "kind": "Fixed",
           "text": "Shows providers in Mini model search.",
-          "sha": "4204b9d087b681d93072535144102b0b64111e47"
+          "sha": "4204b9d087b681d93072535144102b0b64111e47",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
           "text": "Set mini terminal title on Linux.",
-          "sha": "0e08b7330f4ec82b80c00eacda3fd08478eab04b"
+          "sha": "0e08b7330f4ec82b80c00eacda3fd08478eab04b",
+          "topic": "Terminal interface"
         }
       ]
     },

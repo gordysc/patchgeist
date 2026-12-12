@@ -8,7 +8,8 @@
         {
           "kind": "New",
           "text": "Drag files from the explorer into the chat composer.",
-          "sha": "8ca4eec9ca46e1dd2f2427ae2405f5f417e8f95d"
+          "sha": "8ca4eec9ca46e1dd2f2427ae2405f5f417e8f95d",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",

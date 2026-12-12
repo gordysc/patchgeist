@@ -24,7 +24,8 @@
         {
           "kind": "Fixed",
           "text": "Screen readers no longer read out a secret typed into the request card.",
-          "sha": "c0cb75e815a00672f5f01fd07a53fb5efe41e433"
+          "sha": "c0cb75e815a00672f5f01fd07a53fb5efe41e433",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",
@@ -34,7 +35,8 @@
         {
           "kind": "Fixed",
           "text": "Kept message navigation visible on touch when there is room.",
-          "sha": "c1f91b5be101820daa7006336f1d143528f5028f"
+          "sha": "c1f91b5be101820daa7006336f1d143528f5028f",
+          "topic": "Web app"
         }
       ]
     },
@@ -63,7 +65,8 @@
         {
           "kind": "Fixed",
           "text": "Model migration poll, picked files, plugin host follow and zoom as state machines.",
-          "sha": "0d18f558b034cc9c7e23c521762b80e096866da9"
+          "sha": "0d18f558b034cc9c7e23c521762b80e096866da9",
+          "topic": "Desktop"
         },
         {
           "kind": "Fixed",

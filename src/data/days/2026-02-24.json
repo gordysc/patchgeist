@@ -194,7 +194,7 @@
         },
         {
           "kind": "New",
-          "text": "Added connect tab screen with setup and manual modes.",
+          "text": "Added connect tab screen with setup and manual modes on Android.",
           "sha": "c015382a77e707ab577e79fcddf5c7d1d053466d"
         },
         {

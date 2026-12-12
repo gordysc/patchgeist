@@ -13,12 +13,14 @@
         {
           "kind": "Fixed",
           "text": "Prevented changed files header overlap.",
-          "sha": "e321667b100a18d5306f845c655dce6f20525776"
+          "sha": "e321667b100a18d5306f845c655dce6f20525776",
+          "topic": "Web app"
         },
         {
           "kind": "New",
           "text": "Reset sidebar width on double click.",
-          "sha": "b73232bdd31e83914a8a943960c7dc4b6390b39b"
+          "sha": "b73232bdd31e83914a8a943960c7dc4b6390b39b",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
@@ -57,12 +59,14 @@
         {
           "kind": "New",
           "text": "Added plus button to session tab bar.",
-          "sha": "99166f7c1741377533761df3cee2d5126d148f84"
+          "sha": "99166f7c1741377533761df3cee2d5126d148f84",
+          "topic": "Terminal interface"
         },
         {
           "kind": "New",
           "text": "Added session tab context menu.",
-          "sha": "10ebf70a075d14c4bcae414e403a236917411db5"
+          "sha": "10ebf70a075d14c4bcae414e403a236917411db5",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -217,7 +221,8 @@
         {
           "kind": "New",
           "text": "Auto-request notification permission on first chat send.",
-          "sha": "87ecc4085d4323c168986a469336b2c42a434463"
+          "sha": "87ecc4085d4323c168986a469336b2c42a434463",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",

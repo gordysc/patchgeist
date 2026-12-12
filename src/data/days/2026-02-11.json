@@ -89,7 +89,8 @@
         {
           "kind": "Fixed",
           "text": "Prevented language select label truncation.",
-          "sha": "dd1862cc2b8f90453a2c3a644b6ebb7fc2629896"
+          "sha": "dd1862cc2b8f90453a2c3a644b6ebb7fc2629896",
+          "topic": "Web app"
         }
       ]
     },

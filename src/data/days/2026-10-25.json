@@ -34,12 +34,14 @@
         {
           "kind": "New",
           "text": "Play audio inline and open any file the agent shares in the viewer.",
-          "sha": "34e9c56b9b548ccf5f145bbe1d049eecbb55f329"
+          "sha": "34e9c56b9b548ccf5f145bbe1d049eecbb55f329",
+          "topic": "Web app"
         },
         {
           "kind": "New",
           "text": "Closed the keyboard from the Duo's side bar.",
-          "sha": "f694a19a9927d35e4c814a8743e3c1507a89c69b"
+          "sha": "f694a19a9927d35e4c814a8743e3c1507a89c69b",
+          "topic": "Mobile"
         }
       ]
     },

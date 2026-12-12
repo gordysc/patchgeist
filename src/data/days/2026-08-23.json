@@ -8,12 +8,14 @@
         {
           "kind": "New",
           "text": "Redesign skills in $ menu and in / menu.",
-          "sha": "9da0fab08e0ee444affdfb4916e294c579158bb6"
+          "sha": "9da0fab08e0ee444affdfb4916e294c579158bb6",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Give sidebar project menu rows the same side padding as other menus.",
-          "sha": "fdd1572b69537c95e31b45fdfafe88bbe964807a"
+          "sha": "fdd1572b69537c95e31b45fdfafe88bbe964807a",
+          "topic": "Web app"
         }
       ]
     },

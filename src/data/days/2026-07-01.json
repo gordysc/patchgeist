@@ -40,14 +40,15 @@
           "tag": "v1.17.13"
         },
         {
-          "kind": "New",
-          "text": "Improved markdown heading spacing in session timeline.",
+          "kind": "Improved",
+          "text": "Improved markdown heading spacing in session timeline on desktop.",
           "sha": "3136b1ba9779c91f74cd8ceabc8574d84880a0c9"
         },
         {
           "kind": "New",
           "text": "Added session resume flags.",
-          "sha": "2324a63fc65a29f34fc7472ce867d4ee859919ee"
+          "sha": "2324a63fc65a29f34fc7472ce867d4ee859919ee",
+          "topic": "Command line"
         }
       ]
     },
@@ -180,7 +181,7 @@
           "tag": "v1.9.0"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved saved thread model selection for cloud-based providers.",
           "tag": "v1.9.0"
         },
@@ -190,7 +191,7 @@
           "tag": "v1.9.0"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved OpenAI-compatible provider setup for reasoning models.",
           "tag": "v1.9.0"
         },

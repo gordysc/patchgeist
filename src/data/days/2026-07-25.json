@@ -8,7 +8,8 @@
         {
           "kind": "New",
           "text": "A lightning bolt now identifies fast mode.",
-          "sha": "5719e8ac4020dda0e375ef61d044b61f55a0df8a"
+          "sha": "5719e8ac4020dda0e375ef61d044b61f55a0df8a",
+          "topic": "Web app"
         }
       ]
     },

@@ -60,7 +60,8 @@
         {
           "kind": "Fixed",
           "text": "Sort skill mentions by display name first.",
-          "sha": "3d8cdac7978d6414a6164399d7b0d6c9f44c8b33"
+          "sha": "3d8cdac7978d6414a6164399d7b0d6c9f44c8b33",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -153,7 +154,7 @@
       "highlights": [
         {
           "kind": "New",
-          "text": "Added advisory file locking to IDB crypto persistence.",
+          "text": "Added advisory file locking to IDB crypto persistence in Matrix.",
           "sha": "3a91a4f8d40351eb0643c51968a793dfda50d665"
         },
         {

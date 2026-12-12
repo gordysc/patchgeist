@@ -18,13 +18,8 @@
       "highlights": [
         {
           "kind": "Improved",
-          "text": "Migrate MessageV2 internal Cursor to Effect Schema.",
-          "sha": "1593c3ed16369001f24252d0091092da8db26bf3"
-        },
-        {
-          "kind": "Improved",
-          "text": "Migrate MessageV2 message DTOs (User/Assistant/Part/Info/WithParts) to Effect Schema.",
-          "sha": "e89543811ca02067732b9ae6637bc1c1572dc7c1"
+          "text": "OpenCode Zen now handles Alibaba’s data format.",
+          "sha": "628102ad04f8acfadd93e112ca6592e2f7a3d697"
         }
       ]
     },

@@ -57,7 +57,8 @@
         {
           "kind": "Fixed",
           "text": "Codex now handles approval events in review mode correctly.",
-          "sha": "d9ad5c3c4959d2cabd57f9aaed75e96bb2c07c91"
+          "sha": "d9ad5c3c4959d2cabd57f9aaed75e96bb2c07c91",
+          "topic": "App server"
         },
         {
           "kind": "Improved",

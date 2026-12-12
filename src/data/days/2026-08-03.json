@@ -8,7 +8,8 @@
         {
           "kind": "Fixed",
           "text": "Match loading screen to dark theme.",
-          "sha": "a261a6440ae7c1a063ff23591f43960c7d2b06e5"
+          "sha": "a261a6440ae7c1a063ff23591f43960c7d2b06e5",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",

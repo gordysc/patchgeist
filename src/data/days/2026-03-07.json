@@ -201,7 +201,8 @@
         {
           "kind": "Fixed",
           "text": "Autocomplete highlight follows first prefix match as user types.",
-          "sha": "e3decbcdd6ab265405cb203401400e7417380795"
+          "sha": "e3decbcdd6ab265405cb203401400e7417380795",
+          "topic": "Terminal interface"
         }
       ]
     },

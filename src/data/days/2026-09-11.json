@@ -18,11 +18,12 @@
         {
           "kind": "New",
           "text": "Opened Usage on the Limits tab by default.",
-          "sha": "05d404210058d714cfef902517fc20ad66b82339"
+          "sha": "05d404210058d714cfef902517fc20ad66b82339",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
-          "text": "Hold-to-quit no longer strands the quit.",
+          "text": "Fixed the desktop app getting stuck when you hold the shortcut to quit.",
           "sha": "095d57552c4579ce33a6560a76b7c643b92f00f9"
         }
       ]
@@ -34,7 +35,8 @@
         {
           "kind": "Fixed",
           "text": "Restored session options and reasoning boundaries.",
-          "sha": "95daf90670b7c039c436c85537da5fbfe2205b41"
+          "sha": "95daf90670b7c039c436c85537da5fbfe2205b41",
+          "topic": "Agent Client Protocol"
         },
         {
           "kind": "Fixed",

@@ -13,7 +13,8 @@
         {
           "kind": "New",
           "text": "Development reloads now preserve app state.",
-          "sha": "2f975a3946a738d598a538ef7aca3d2dfc4daeb5"
+          "sha": "2f975a3946a738d598a538ef7aca3d2dfc4daeb5",
+          "topic": "Web app"
         }
       ]
     },
@@ -34,7 +35,8 @@
         {
           "kind": "Fixed",
           "text": "Chat terminal toggle shortcut ignores presses while a menu or dialog is open.",
-          "sha": "c9cfe9e2c458577f9d3dcb5d619ca4013086d168"
+          "sha": "c9cfe9e2c458577f9d3dcb5d619ca4013086d168",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",

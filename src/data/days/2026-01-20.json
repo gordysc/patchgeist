@@ -98,7 +98,8 @@
         {
           "kind": "Fixed",
           "text": "Fix(tui) fix user message light mode background.",
-          "sha": "3078eedb24897837770661595bca2e09a0f36dd2"
+          "sha": "3078eedb24897837770661595bca2e09a0f36dd2",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -147,7 +148,8 @@
         {
           "kind": "Fixed",
           "text": "Pi now handles viewport tracking and cursor positioning for overlays and content shrink correctly.",
-          "sha": "565488fde66da1391d54ff20aeb175916ea9dd83"
+          "sha": "565488fde66da1391d54ff20aeb175916ea9dd83",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",

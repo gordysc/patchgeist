@@ -8,7 +8,8 @@
         {
           "kind": "Fixed",
           "text": "Remote projects always show which environment they use.",
-          "sha": "c0bb2373450231e3931937d2f703e35ce906ed85"
+          "sha": "c0bb2373450231e3931937d2f703e35ce906ed85",
+          "topic": "Web app"
         }
       ]
     },
@@ -19,7 +20,8 @@
         {
           "kind": "Fixed",
           "text": "Prevented autocomplete search flicker.",
-          "sha": "3304e7982762dcafe228ff6db67c3710c248537a"
+          "sha": "3304e7982762dcafe228ff6db67c3710c248537a",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -197,7 +199,7 @@
           "tag": "v0.81.0"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Updated generated image models.",
           "sha": "c23b58a6d899799beba1eb4f6a291241ad92cb17"
         }
@@ -231,12 +233,14 @@
         {
           "kind": "New",
           "text": "Chat rewind/fork actions and branch switcher with branch-safe outbox.",
-          "sha": "b36342ee6fae06bd43197ced62231e74e3fd2048"
+          "sha": "b36342ee6fae06bd43197ced62231e74e3fd2048",
+          "topic": "Android"
         },
         {
           "kind": "Fixed",
           "text": "Clarify oversized config mutation file errors.",
-          "sha": "f0793b7e60103d408e6e9bd1a6034a03168f6cd7"
+          "sha": "f0793b7e60103d408e6e9bd1a6034a03168f6cd7",
+          "topic": "Command line"
         },
         {
           "kind": "New",

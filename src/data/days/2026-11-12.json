@@ -34,7 +34,8 @@
         {
           "kind": "New",
           "text": "Screen reader window title leads with the thread's status and name.",
-          "sha": "1d218d1525bd051f61d0b2400508c8eff96fc811"
+          "sha": "1d218d1525bd051f61d0b2400508c8eff96fc811",
+          "topic": "Web app"
         }
       ]
     },
@@ -45,7 +46,8 @@
         {
           "kind": "Fixed",
           "text": "Keeps the Mini draft caret when closing the command palette.",
-          "sha": "32a00c976db4548d7baa5d015f5e9bbec72518dd"
+          "sha": "32a00c976db4548d7baa5d015f5e9bbec72518dd",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -60,12 +62,14 @@
         {
           "kind": "Fixed",
           "text": "Opened session list at the top instead of the current session.",
-          "sha": "f5ca39a97d5118c2d8af676fdfed93951ba3375c"
+          "sha": "f5ca39a97d5118c2d8af676fdfed93951ba3375c",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
           "text": "Copy the paste inside the prompt selection.",
-          "sha": "28f74f8591350881ff06ef3758fa29f04eacea0a"
+          "sha": "28f74f8591350881ff06ef3758fa29f04eacea0a",
+          "topic": "Terminal interface"
         }
       ]
     },

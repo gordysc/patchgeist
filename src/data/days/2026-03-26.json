@@ -86,7 +86,8 @@
         {
           "kind": "New",
           "text": "Codex adds terminal title support to tui app server.",
-          "sha": "2c54d4b1608d6305362dd2c776ee6ac83a37852a"
+          "sha": "2c54d4b1608d6305362dd2c776ee6ac83a37852a",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -171,7 +172,8 @@
         {
           "kind": "Fixed",
           "text": "Pi keeps @ autocomplete responsive in large trees.",
-          "sha": "0406b41a46ef33242f087627b4d4118c50a3e67a"
+          "sha": "0406b41a46ef33242f087627b4d4118c50a3e67a",
+          "topic": "Terminal interface"
         }
       ]
     },

@@ -29,7 +29,8 @@
         {
           "kind": "Fixed",
           "text": "Keeps session running until execution settles.",
-          "sha": "8d790a9ed556623ac08319adb998eab3e95c30ec"
+          "sha": "8d790a9ed556623ac08319adb998eab3e95c30ec",
+          "topic": "Terminal interface"
         },
         {
           "kind": "New",
@@ -126,7 +127,7 @@
       "highlights": [
         {
           "kind": "New",
-          "text": "Added chat command controls.",
+          "text": "Added chat command controls on Android.",
           "sha": "c680312ef6f3e572169e6713ba55473e97de99d6"
         },
         {

@@ -18,7 +18,8 @@
         {
           "kind": "Fixed",
           "text": "New worktree threads no longer say \"checkout\" during setup.",
-          "sha": "13d6b30515e9d44bb4cc2d223b8b3179c2ba4c79"
+          "sha": "13d6b30515e9d44bb4cc2d223b8b3179c2ba4c79",
+          "topic": "Web app"
         }
       ]
     },
@@ -34,7 +35,8 @@
         {
           "kind": "Fixed",
           "text": "Don't crash when fs.watch throws (e.g. ENOSPC).",
-          "sha": "e8b3e19e85e11a31c2168db8756d4bc72bff0989"
+          "sha": "e8b3e19e85e11a31c2168db8756d4bc72bff0989",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -202,7 +204,8 @@
         {
           "kind": "Improved",
           "text": "Streamline the chat composer and attachment menu.",
-          "sha": "84e57221b7bd1dde476d89ffd885684fb23c384e"
+          "sha": "84e57221b7bd1dde476d89ffd885684fb23c384e",
+          "topic": "Android"
         }
       ]
     }

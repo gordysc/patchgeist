@@ -53,7 +53,8 @@
         {
           "kind": "New",
           "text": "Codex now shows context used in plan implementation prompt.",
-          "sha": "241136b0e9cd5d787d74a905af315252930c886b"
+          "sha": "241136b0e9cd5d787d74a905af315252930c886b",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",

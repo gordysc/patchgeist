@@ -72,7 +72,8 @@
         {
           "kind": "Fixed",
           "text": "Fixed the size of the mobile sidebar in workflows mode.",
-          "sha": "13402529ce1ffb8aabcd4843d76dae41ba8855d4"
+          "sha": "13402529ce1ffb8aabcd4843d76dae41ba8855d4",
+          "topic": "Web app"
         }
       ]
     },
@@ -132,12 +133,14 @@
         {
           "kind": "Fixed",
           "text": "Normalize tabs in editor setText and input paths.",
-          "sha": "b6b7fafddb6f0a608aa2b25b842585b16ba21d2a"
+          "sha": "b6b7fafddb6f0a608aa2b25b842585b16ba21d2a",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
           "text": "Pi restores shift+tab in xterm modifyOtherKeys mode.",
-          "sha": "baeccade5424e0a2e33c382a6c4918df9151df34"
+          "sha": "baeccade5424e0a2e33c382a6c4918df9151df34",
+          "topic": "Terminal interface"
         }
       ]
     },

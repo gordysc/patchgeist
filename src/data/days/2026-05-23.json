@@ -15,7 +15,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "Avoided white flash when restoring window.",
+          "text": "Avoided white flash when restoring window on desktop.",
           "sha": "0cf9a5d20b817596b04ad6c6b3290f9ca8b317ab"
         }
       ]
@@ -120,7 +120,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "Kept forced voice consult diagnostics private.",
+          "text": "Kept forced voice consult diagnostics private in Discord.",
           "sha": "f603fa58fec7f4b0cd4d50255d34d759a8e39861"
         }
       ]

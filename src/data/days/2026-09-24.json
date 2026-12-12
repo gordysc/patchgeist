@@ -13,12 +13,14 @@
         {
           "kind": "New",
           "text": "Ran shell commands from chat in the thread terminal.",
-          "sha": "66129c6fd518aa01d873ebb47060b41c17312d60"
+          "sha": "66129c6fd518aa01d873ebb47060b41c17312d60",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Switches announce their real state to screen readers.",
-          "sha": "21e2b7de0062a3c1dca7209ca48b736dd9a36c84"
+          "sha": "21e2b7de0062a3c1dca7209ca48b736dd9a36c84",
+          "topic": "Web app"
         }
       ]
     },
@@ -39,7 +41,8 @@
         {
           "kind": "Fixed",
           "text": "Moved session when recovering missing directory.",
-          "sha": "efb8e23dcc8afca0a9a1bb5535266999d832f37d"
+          "sha": "efb8e23dcc8afca0a9a1bb5535266999d832f37d",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -152,7 +155,8 @@
         {
           "kind": "Fixed",
           "text": "Choose Kitty image dimensions by aspect distortion.",
-          "sha": "7cf037c218be969425c01c24568ddd7d4bc6ee2b"
+          "sha": "7cf037c218be969425c01c24568ddd7d4bc6ee2b",
+          "topic": "Terminal interface"
         },
         {
           "kind": "New",

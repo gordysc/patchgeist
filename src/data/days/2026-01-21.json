@@ -127,12 +127,14 @@
         {
           "kind": "New",
           "text": "Don't add space after directory completion for @ file attachments.",
-          "sha": "b7cef51f3f5068f61f144bd5c5130a295a3e0c16"
+          "sha": "b7cef51f3f5068f61f144bd5c5130a295a3e0c16",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
           "text": "Prevented duplicate URL display for autolinked emails.",
-          "sha": "620239bd3fd37437189ee76a6fcde71eb99c9691"
+          "sha": "620239bd3fd37437189ee76a6fcde71eb99c9691",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -169,7 +171,7 @@
           "tag": "v0.220.2"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved performance of project search in remote projects.",
           "tag": "v0.220.2"
         },

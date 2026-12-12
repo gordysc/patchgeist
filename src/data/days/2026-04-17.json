@@ -159,7 +159,8 @@
         {
           "kind": "Fixed",
           "text": "Codex now uses BEL for terminal title updates.",
-          "sha": "2dd6734dd34661235289d55a21d188f8d65aea02"
+          "sha": "2dd6734dd34661235289d55a21d188f8d65aea02",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Improved",
@@ -293,7 +294,7 @@
       "highlights": [
         {
           "kind": "Fixed",
-          "text": "Resolved card-action chat type before dispatch.",
+          "text": "Resolved card-action chat type before dispatch in Feishu.",
           "sha": "90979d7c3ef7ec30b9f8aa6963a5e38d2f17d166"
         },
         {
@@ -303,7 +304,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "Enabled undo/redo in webchat composer text input.",
+          "text": "Enabled undo/redo in webchat composer text input on macOS.",
           "sha": "00951dc9f95d3f4863402f399acfe0e484133bec"
         }
       ]

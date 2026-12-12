@@ -24,7 +24,8 @@
         {
           "kind": "Fixed",
           "text": "Preserved first message in new sessions.",
-          "sha": "18fccac6ff8b6e27786869f2d03d86e1b6b1ac1a"
+          "sha": "18fccac6ff8b6e27786869f2d03d86e1b6b1ac1a",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",

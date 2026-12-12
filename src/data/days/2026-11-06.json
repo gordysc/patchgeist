@@ -39,7 +39,8 @@
         {
           "kind": "New",
           "text": "A Labs setting hides tool calls so threads read like a chat.",
-          "sha": "3d78e915e3998eed664469486527b596af8f2f3e"
+          "sha": "3d78e915e3998eed664469486527b596af8f2f3e",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",
@@ -93,7 +94,8 @@
         {
           "kind": "Fixed",
           "text": "Uses the terminal's light or dark mode over a cached palette.",
-          "sha": "0ce87485e81705c65c1d62cc06fd82429ab73e81"
+          "sha": "0ce87485e81705c65c1d62cc06fd82429ab73e81",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -280,7 +282,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "Showed accurate errors when workspace files cannot be read.",
+          "text": "Showed accurate errors when workspace files cannot be read on iOS.",
           "sha": "b666abcaf646f07b0b4de884b526340c679e200d"
         },
         {

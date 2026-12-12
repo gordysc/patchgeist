@@ -45,13 +45,14 @@
         },
         {
           "kind": "Fixed",
-          "text": "Markdown no longer loads invisible in new dark-mode browser tabs.",
+          "text": "Markdown is now visible when you open a new browser tab in dark mode on desktop.",
           "sha": "7ff2eabf56d30af15a8ac86b0eb46013a9e910ee"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Updated providers on every machine with one click.",
-          "sha": "0a04cc50def48121b9ece038c7df8b7fa789074b"
+          "sha": "0a04cc50def48121b9ece038c7df8b7fa789074b",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
@@ -72,7 +73,8 @@
         {
           "kind": "Fixed",
           "text": "Let the model continue when a question can't be shown.",
-          "sha": "e2a700dc9012f4c8bec8c97c11067af7d5436709"
+          "sha": "e2a700dc9012f4c8bec8c97c11067af7d5436709",
+          "topic": "Agent Client Protocol"
         },
         {
           "kind": "Fixed",
@@ -316,7 +318,8 @@
         {
           "kind": "Fixed",
           "text": "Paste clipboard images into the chat composer.",
-          "sha": "6b1cdc4785e336d2e64bd7d51f12bfb4808c9d0f"
+          "sha": "6b1cdc4785e336d2e64bd7d51f12bfb4808c9d0f",
+          "topic": "iOS"
         },
         {
           "kind": "New",
@@ -326,7 +329,8 @@
         {
           "kind": "New",
           "text": "Page, search, and scope the native sidebar roster.",
-          "sha": "feb5cbd10c05c593a65339f3426a3d75de54137e"
+          "sha": "feb5cbd10c05c593a65339f3426a3d75de54137e",
+          "topic": "macOS"
         }
       ]
     }

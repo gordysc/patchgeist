@@ -121,7 +121,8 @@
         {
           "kind": "New",
           "text": "Added toggle to hide session header.",
-          "sha": "135f8ffb2a0b6759a5bf8e03b2869d4258d5013b"
+          "sha": "135f8ffb2a0b6759a5bf8e03b2869d4258d5013b",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -230,7 +231,8 @@
         {
           "kind": "Fixed",
           "text": "Scope @ fuzzy search to path prefixes\\n\\ncloses.",
-          "sha": "31f765ff1ba1fb797aa29f075324cfded11e406e"
+          "sha": "31f765ff1ba1fb797aa29f075324cfded11e406e",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -280,7 +282,7 @@
           "sha": "afbce7357086de644a48b08e0289576bb19be930"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Updated models from M2.1 to M2.5.",
           "sha": "cb0350230c34a3f15c492856b3d3885f2138b737"
         },

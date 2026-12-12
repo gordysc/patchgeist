@@ -24,11 +24,12 @@
         {
           "kind": "New",
           "text": "Dictation keeps recording into its thread when you switch away.",
-          "sha": "c24255826be5aabb0f32ee18f6ac7dec0b3f1347"
+          "sha": "c24255826be5aabb0f32ee18f6ac7dec0b3f1347",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
-          "text": "One Working row after worktree setup, and follow-ups no longer drop a short thread.",
+          "text": "The mobile app now shows a single working indicator after worktree setup.",
           "sha": "e8e7fb7e9a6770706d54986fcf3ca9a2d0fe3a3e"
         },
         {
@@ -63,7 +64,8 @@
         {
           "kind": "Fixed",
           "text": "Keeps drafts storage out of the CLI database.",
-          "sha": "4c3e17b9d860e9e4fcccd8b45210126177f0aaf1"
+          "sha": "4c3e17b9d860e9e4fcccd8b45210126177f0aaf1",
+          "topic": "Desktop"
         }
       ]
     },
@@ -243,7 +245,8 @@
         {
           "kind": "Improved",
           "text": "Catch blank chat transcripts in the simulator behavior harness.",
-          "sha": "4232bd419e7c44af271d9edc650844e799213462"
+          "sha": "4232bd419e7c44af271d9edc650844e799213462",
+          "topic": "iOS"
         },
         {
           "kind": "Fixed",

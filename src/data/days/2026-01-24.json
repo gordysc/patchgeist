@@ -117,7 +117,7 @@
         },
         {
           "kind": "New",
-          "text": "Added support for Google Workspace Add-on event format.",
+          "text": "Added support for Google Workspace Add-on event format in Google Chat.",
           "sha": "5991bed32e67f57c8dfcfb71d5371262ce27f1eb"
         },
         {

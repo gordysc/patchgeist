@@ -8,12 +8,14 @@
         {
           "kind": "Fixed",
           "text": "Web accessibility now exposes values and combobox roles to screen readers.",
-          "sha": "8a9e2d97dc5752ce56c5ef188c3c6563dd507ab6"
+          "sha": "8a9e2d97dc5752ce56c5ef188c3c6563dd507ab6",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Text fields now pass non-browser function keys to the app.",
-          "sha": "e0222c7b598d2e77dbb089d87351f6998b6835da"
+          "sha": "e0222c7b598d2e77dbb089d87351f6998b6835da",
+          "topic": "Web app"
         }
       ]
     },
@@ -367,7 +369,8 @@
         {
           "kind": "Fixed",
           "text": "Wait for the page to see a theme change before reading tab favicons.",
-          "sha": "59b0aec099f5751ab221d724e339402eb111e828"
+          "sha": "59b0aec099f5751ab221d724e339402eb111e828",
+          "topic": "macOS"
         }
       ]
     }

@@ -8,17 +8,20 @@
         {
           "kind": "New",
           "text": "Pick, share, and receive files in threads.",
-          "sha": "86c9a9288b5704e79bbe68fb0834d56036456f3e"
+          "sha": "86c9a9288b5704e79bbe68fb0834d56036456f3e",
+          "topic": "Mobile"
         },
         {
           "kind": "Fixed",
           "text": "Opened agent images in expanded preview.",
-          "sha": "8f525af5afa93dff58775030d9b503d3bda36b7b"
+          "sha": "8f525af5afa93dff58775030d9b503d3bda36b7b",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Reduced title bar scroll fade height.",
-          "sha": "6e324b9bbfc72e694c3c16abeb59716c37fc02d5"
+          "sha": "6e324b9bbfc72e694c3c16abeb59716c37fc02d5",
+          "topic": "Web app"
         }
       ]
     },

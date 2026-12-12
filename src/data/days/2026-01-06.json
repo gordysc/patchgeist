@@ -173,7 +173,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "Handled voice messages with empty content.",
+          "text": "Handled voice messages with empty content in Discord.",
           "sha": "ff200e39938eb76cd112955bcf9e1017addbf168"
         }
       ]

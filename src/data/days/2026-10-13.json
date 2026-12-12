@@ -13,7 +13,8 @@
         {
           "kind": "Fixed",
           "text": "Scheduled task model picker no longer shifts the dialog.",
-          "sha": "e82a1ce3f369f113b0b33dff8249569c345e30e8"
+          "sha": "e82a1ce3f369f113b0b33dff8249569c345e30e8",
+          "topic": "Web app"
         },
         {
           "kind": "New",
@@ -27,7 +28,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "Attachment images no longer re-download on every reconnect.",
+          "text": "The mobile app no longer downloads attached images again every time it reconnects.",
           "sha": "1af138668b8bcf5c289382dde1ccaecdd79614b8"
         }
       ]
@@ -54,7 +55,8 @@
         {
           "kind": "Fixed",
           "text": "Report x64 emulation on Windows ARM64.",
-          "sha": "bd23808adfdbd7f0fe693b8f0d3afd59ee214e81"
+          "sha": "bd23808adfdbd7f0fe693b8f0d3afd59ee214e81",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -204,7 +206,8 @@
         {
           "kind": "New",
           "text": "Guide missing native permissions in chat.",
-          "sha": "c0888b457b524d863d79035102e7f9516617caad"
+          "sha": "c0888b457b524d863d79035102e7f9516617caad",
+          "topic": "macOS"
         },
         {
           "kind": "Improved",

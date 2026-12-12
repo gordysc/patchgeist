@@ -240,7 +240,8 @@
         {
           "kind": "New",
           "text": "Added support for image files in model probes.",
-          "sha": "53d34e7cde7f28ce90625236c8f3b1643465b439"
+          "sha": "53d34e7cde7f28ce90625236c8f3b1643465b439",
+          "topic": "Command line"
         },
         {
           "kind": "Improved",

@@ -8,7 +8,8 @@
         {
           "kind": "Fixed",
           "text": "Thread jump hints no longer stick after a dictation paste.",
-          "sha": "5d7665396083d285132d67038813862a93337ca5"
+          "sha": "5d7665396083d285132d67038813862a93337ca5",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",
@@ -18,7 +19,8 @@
         {
           "kind": "New",
           "text": "Reveal chat file chips in the system file manager.",
-          "sha": "082e6ea521861fff37b90fcd789b5eaa5ef5d6a6"
+          "sha": "082e6ea521861fff37b90fcd789b5eaa5ef5d6a6",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
@@ -52,7 +54,8 @@
         {
           "kind": "Fixed",
           "text": "Adds support for inline session rename and title regeneration.",
-          "sha": "1f45962c8434a518a9d7e88c2fdc57e9e62136e0"
+          "sha": "1f45962c8434a518a9d7e88c2fdc57e9e62136e0",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -188,7 +191,8 @@
         {
           "kind": "Fixed",
           "text": "Chat Markdown preview renders RTL documents left-to-right.",
-          "sha": "a74080d5d5b682b13d21feb83b22745467201865"
+          "sha": "a74080d5d5b682b13d21feb83b22745467201865",
+          "topic": "Control UI"
         }
       ]
     }

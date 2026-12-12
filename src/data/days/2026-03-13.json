@@ -46,11 +46,12 @@
         {
           "kind": "New",
           "text": "Added default thread env mode setting.",
-          "sha": "d0ae0adc9923e51f7027ee16afedb14b3ae7779c"
+          "sha": "d0ae0adc9923e51f7027ee16afedb14b3ae7779c",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
-          "text": "Showed dialog after \"Check for Updates\" menu action.",
+          "text": "Showed dialog after \"Check for Updates\" menu action on desktop.",
           "sha": "dfd62cfb868935787560b88b0c399f0ce9081a9f"
         }
       ]
@@ -150,7 +151,8 @@
         {
           "kind": "New",
           "text": "Treat paste markers as atomic segments in editor.",
-          "sha": "bd2c3ab67ee08b8febd573cfe2ebc7bcfa5ea0be"
+          "sha": "bd2c3ab67ee08b8febd573cfe2ebc7bcfa5ea0be",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -219,13 +221,14 @@
         },
         {
           "kind": "New",
-          "text": "Added speaker label and status pill to Voice tab.",
+          "text": "Added speaker label and status pill to Voice tab on Android.",
           "sha": "720b9d2c45609a166e0533627497a5ab0e7ccc71"
         },
         {
           "kind": "New",
           "text": "Consolidate Settings into grouped card sections.",
-          "sha": "c04544891d280ae9de13a6be569e65a2c9ddb622"
+          "sha": "c04544891d280ae9de13a6be569e65a2c9ddb622",
+          "topic": "Android"
         },
         {
           "kind": "New",

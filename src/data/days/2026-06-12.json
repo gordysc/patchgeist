@@ -42,7 +42,8 @@
         {
           "kind": "Fixed",
           "text": "Shortened the description of the move session action.",
-          "sha": "03a2504d3d7c5b07b75b187ff6274176a1d21a26"
+          "sha": "03a2504d3d7c5b07b75b187ff6274176a1d21a26",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -210,7 +211,8 @@
         {
           "kind": "New",
           "text": "Pi now supports slash-separated fuzzy filter tokens.",
-          "sha": "0caca6cf3fe28693b2152b9af31ac3cdb8168f3e"
+          "sha": "0caca6cf3fe28693b2152b9af31ac3cdb8168f3e",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -220,7 +222,8 @@
         {
           "kind": "Fixed",
           "text": "Pi preserves unordered user list markers.",
-          "sha": "17721d5e0153ad761fa6155eb90d62b9a5ee3283"
+          "sha": "17721d5e0153ad761fa6155eb90d62b9a5ee3283",
+          "topic": "Terminal interface"
         }
       ]
     },

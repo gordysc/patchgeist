@@ -36,22 +36,25 @@
         {
           "kind": "New",
           "text": "Image Preview support for Image Attachments.",
-          "sha": "025ed04da0aed68a17c47f7a814068c97767a361"
+          "sha": "025ed04da0aed68a17c47f7a814068c97767a361",
+          "topic": "Desktop"
         },
         {
           "kind": "Fixed",
           "text": "Slash command autocomplete highlighted row jumping.",
-          "sha": "43c2da24d01bcda5d2452f1ec90af0b0980f630a"
+          "sha": "43c2da24d01bcda5d2452f1ec90af0b0980f630a",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
-          "text": "Command palette mouse hover highlights wrong item.",
+          "text": "Moving the mouse over the command palette now highlights the correct item.",
           "sha": "a457828a67548288276f120de2fd5bf4e60baed9"
         },
         {
           "kind": "New",
           "text": "Added mouse hover and click support to autocomplete.",
-          "sha": "a803cf8aee73bac2209e00ea3c3a9aac655e7fb8"
+          "sha": "a803cf8aee73bac2209e00ea3c3a9aac655e7fb8",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -93,7 +96,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "TUI renders with wrong dimensions after suspend/resume if terminal was resized while suspended.",
+          "text": "The interface now uses the correct dimensions after you resize a suspended terminal and resume it.",
           "tag": "v0.42.5"
         },
         {

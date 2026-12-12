@@ -19,7 +19,8 @@
         {
           "kind": "Fixed",
           "text": "Shows shell working directory in prompt.",
-          "sha": "2ddc91a0e8d3550bb3ab134c724391b44ee54943"
+          "sha": "2ddc91a0e8d3550bb3ab134c724391b44ee54943",
+          "topic": "Terminal interface"
         },
         {
           "kind": "New",
@@ -111,7 +112,8 @@
         {
           "kind": "New",
           "text": "Gateway menu-bar surfaces and Gateways main menu.",
-          "sha": "f0b7542a2209b77d31cc4361d30443c5291c4d57"
+          "sha": "f0b7542a2209b77d31cc4361d30443c5291c4d57",
+          "topic": "macOS"
         },
         {
           "kind": "Improved",

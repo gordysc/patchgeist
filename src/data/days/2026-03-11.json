@@ -84,7 +84,7 @@
           "tag": "rust-v0.114.0"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved the $ mention picker by clearly labeling Skills, Apps, and Plugins, and by surfacing plugins first.",
           "tag": "rust-v0.114.0"
         },

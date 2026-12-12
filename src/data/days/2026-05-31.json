@@ -18,7 +18,8 @@
         {
           "kind": "Fixed",
           "text": "Remount session view on session switch.",
-          "sha": "abaabdcb738652e83526af08a6d805f1d5fd5afc"
+          "sha": "abaabdcb738652e83526af08a6d805f1d5fd5afc",
+          "topic": "Terminal interface"
         }
       ]
     },

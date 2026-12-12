@@ -133,7 +133,8 @@
         {
           "kind": "Fixed",
           "text": "Widening the terminal no longer causes overlays to inflate the scrollback history.",
-          "sha": "af12464217555fa36d372e6ff1c6203720bf6e93"
+          "sha": "af12464217555fa36d372e6ff1c6203720bf6e93",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -246,7 +247,8 @@
         {
           "kind": "Fixed",
           "text": "Sanitize error messages sent to users.",
-          "sha": "e881e96bd0b017d22666129b58095b84c3a298ee"
+          "sha": "e881e96bd0b017d22666129b58095b84c3a298ee",
+          "topic": "Microsoft Teams"
         }
       ]
     }

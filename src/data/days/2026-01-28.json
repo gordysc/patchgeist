@@ -83,7 +83,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "Enabled ctrl+n and ctrl+p for popover navigation.",
+          "text": "Enabled ctrl+n and ctrl+p for popover navigation on desktop.",
           "sha": "57ad1814e3f4c37b6f588b79a9b0fc32f7aeb365"
         }
       ]
@@ -145,12 +145,14 @@
         {
           "kind": "Improved",
           "text": "Scan only bottom terminal height lines in extractCursorPosition.",
-          "sha": "fb693fbc903b48569eadf35e5327f62faac5c2cc"
+          "sha": "fb693fbc903b48569eadf35e5327f62faac5c2cc",
+          "topic": "Terminal interface"
         },
         {
           "kind": "New",
           "text": "Auto-apply single suggestion in force file autocomplete.",
-          "sha": "1224b3113507ea334c878b0e3c010e7c43e7873c"
+          "sha": "1224b3113507ea334c878b0e3c010e7c43e7873c",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",

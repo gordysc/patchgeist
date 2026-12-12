@@ -34,7 +34,8 @@
         {
           "kind": "New",
           "text": "Added arrows and text to image annotations.",
-          "sha": "cd9cda589be5e096c71dd2259259c43fd42e1f32"
+          "sha": "cd9cda589be5e096c71dd2259259c43fd42e1f32",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
@@ -49,7 +50,8 @@
         {
           "kind": "Fixed",
           "text": "A pull request line link opens its line after a failed file load.",
-          "sha": "93f2c5190dfaf92733697f0ab375e2aa57b84c58"
+          "sha": "93f2c5190dfaf92733697f0ab375e2aa57b84c58",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
@@ -295,18 +297,20 @@
         },
         {
           "kind": "New",
-          "text": "The chat header now lets you share chats and invite people.",
+          "text": "On iOS, the chat header now lets you share chats and invite people.",
           "sha": "b0f5aa3f0ade65ffc72b69f2434ba7212a7388cd"
         },
         {
           "kind": "Fixed",
           "text": "Restored earlier chat when reopening an attached session.",
-          "sha": "165bce4dcdd0feb561c9b31b76e7787bd3486175"
+          "sha": "165bce4dcdd0feb561c9b31b76e7787bd3486175",
+          "topic": "Agent Client Protocol"
         },
         {
           "kind": "Improved",
           "text": "Reused the session index for message search results.",
-          "sha": "92d4cb9e377686662f07fb52828a80231f7b43f5"
+          "sha": "92d4cb9e377686662f07fb52828a80231f7b43f5",
+          "topic": "iOS"
         },
         {
           "kind": "Improved",

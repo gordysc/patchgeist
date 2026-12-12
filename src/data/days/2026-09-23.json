@@ -8,12 +8,14 @@
         {
           "kind": "New",
           "text": "Capture Live Activities and agent notifications in showcase screenshots.",
-          "sha": "11e91f126405883c0194da5b1e3ad39d81c48966"
+          "sha": "11e91f126405883c0194da5b1e3ad39d81c48966",
+          "topic": "Mobile"
         },
         {
           "kind": "Fixed",
           "text": "Preserved nested scroll behavior in chat timeline.",
-          "sha": "68607c5a99147710b92228e0642f6c0a642e32a6"
+          "sha": "68607c5a99147710b92228e0642f6c0a642e32a6",
+          "topic": "Web app"
         }
       ]
     },
@@ -24,12 +26,14 @@
         {
           "kind": "Fixed",
           "text": "Shows API error messages in toasts.",
-          "sha": "2e4abeb25dab5cacbae659387b4f632b8a84e586"
+          "sha": "2e4abeb25dab5cacbae659387b4f632b8a84e586",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
           "text": "Keeps Windows upgrades and uninstalls from fighting the running binary.",
-          "sha": "8ce629be225b551416d3009e87f02031824c5747"
+          "sha": "8ce629be225b551416d3009e87f02031824c5747",
+          "topic": "Command line"
         },
         {
           "kind": "Fixed",

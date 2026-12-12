@@ -62,7 +62,8 @@
         {
           "kind": "Fixed",
           "text": "Added & fix the download button.",
-          "sha": "e491f5cc16ae536fa2ab87ec38d9201ae25012b3"
+          "sha": "e491f5cc16ae536fa2ab87ec38d9201ae25012b3",
+          "topic": "Web app"
         }
       ]
     },
@@ -192,7 +193,8 @@
         {
           "kind": "Fixed",
           "text": "Fall back to text when voice messages forbidden.",
-          "sha": "9bd5def32c730c0b7724ab30ac87d04d368fe7b3"
+          "sha": "9bd5def32c730c0b7724ab30ac87d04d368fe7b3",
+          "topic": "Telegram"
         }
       ]
     }

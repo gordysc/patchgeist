@@ -62,12 +62,14 @@
         {
           "kind": "Improved",
           "text": "Visit marks during a reply no longer re-render ChatView.",
-          "sha": "ee33c4c65dfde09564c2c9f9da4ffdf53828cb15"
+          "sha": "ee33c4c65dfde09564c2c9f9da4ffdf53828cb15",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Provider updates no longer pop toasts on launch.",
-          "sha": "b9aaff46e0e2dd495cdd6513b49bced5587bf6f3"
+          "sha": "b9aaff46e0e2dd495cdd6513b49bced5587bf6f3",
+          "topic": "Web app"
         }
       ]
     },
@@ -86,7 +88,8 @@
         {
           "kind": "New",
           "text": "Added debug heap-dump command.",
-          "sha": "6102079a0eb21247a23e05222c97aa64468b01b8"
+          "sha": "6102079a0eb21247a23e05222c97aa64468b01b8",
+          "topic": "Command line"
         },
         {
           "kind": "Fixed",

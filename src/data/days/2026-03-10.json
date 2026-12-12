@@ -8,7 +8,8 @@
         {
           "kind": "New",
           "text": "Added shift-click multi-select for sidebar threads.",
-          "sha": "afb6e89bfdd9164c142162597bb865540b1909d2"
+          "sha": "afb6e89bfdd9164c142162597bb865540b1909d2",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",

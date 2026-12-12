@@ -23,7 +23,7 @@
       "highlights": [
         {
           "kind": "Fixed",
-          "text": "Terminal interface starting in wrong CWD.",
+          "text": "Fixed the terminal interface starting in the wrong working directory.",
           "sha": "27c4c67b15935ba76234f64aa9b0c8252a6207c1"
         },
         {
@@ -179,11 +179,12 @@
         {
           "kind": "Fixed",
           "text": "Preserved first line of channels logs at window boundary.",
-          "sha": "b7ba7c3f2a1e0c8bfead084596911aa7a0ef9852"
+          "sha": "b7ba7c3f2a1e0c8bfead084596911aa7a0ef9852",
+          "topic": "Command line"
         },
         {
           "kind": "Fixed",
-          "text": "Removed photo library access from play build.",
+          "text": "Removed photo library access from play build on Android.",
           "sha": "ac077018331088b97c27f5924ff1f264053da8d8"
         }
       ]

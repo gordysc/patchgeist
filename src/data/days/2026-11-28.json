@@ -24,12 +24,14 @@
         {
           "kind": "New",
           "text": "Hid viewed files in pull request file views.",
-          "sha": "ddcd0486decaa1e97adedede3a73043fd7467b35"
+          "sha": "ddcd0486decaa1e97adedede3a73043fd7467b35",
+          "topic": "Mobile"
         },
         {
           "kind": "New",
           "text": "Saved files from chat and the file panel to your machine.",
-          "sha": "685b40de126f3c1ef4d12a03cf3720b9007538ff"
+          "sha": "685b40de126f3c1ef4d12a03cf3720b9007538ff",
+          "topic": "Web app"
         }
       ]
     },
@@ -115,7 +117,8 @@
         {
           "kind": "Fixed",
           "text": "Pi uses 256 colors in GNU Screen even when the terminal reports a conflicting color mode.",
-          "sha": "d87e3273f1e81f6cfff9042a4093266f03c43a5d"
+          "sha": "d87e3273f1e81f6cfff9042a4093266f03c43a5d",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -142,7 +145,8 @@
         {
           "kind": "New",
           "text": "Settings pages for tools, chat display, your profile and notifications.",
-          "sha": "72e0a8208762e898a036b99f9afa8b0f5bf355d4"
+          "sha": "72e0a8208762e898a036b99f9afa8b0f5bf355d4",
+          "topic": "iOS"
         },
         {
           "kind": "Fixed",
@@ -152,7 +156,8 @@
         {
           "kind": "New",
           "text": "Chat details as a session profile with media, files and automations.",
-          "sha": "b3ba96f88c9a777800a15324f99410c9d32977e5"
+          "sha": "b3ba96f88c9a777800a15324f99410c9d32977e5",
+          "topic": "iOS"
         },
         {
           "kind": "Fixed",

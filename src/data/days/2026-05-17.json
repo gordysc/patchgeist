@@ -102,7 +102,7 @@
       "highlights": [
         {
           "kind": "Fixed",
-          "text": "Dashboard errors now stay in the same window.",
+          "text": "On macOS, dashboard errors now stay in the same window.",
           "sha": "bef33563756f4de2c93d21d800cd4eb5825adb9c"
         }
       ]

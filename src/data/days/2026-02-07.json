@@ -13,7 +13,8 @@
         {
           "kind": "Fixed",
           "text": "Keeps /share available to copy existing link.",
-          "sha": "0e1f5436465b17eed0ca1a4b11e63c549f691ecd"
+          "sha": "0e1f5436465b17eed0ca1a4b11e63c549f691ecd",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",

@@ -13,7 +13,8 @@
         {
           "kind": "New",
           "text": "Added session rename.",
-          "sha": "f4720be08eacba5ba3f02f9b41a3b02d837652ec"
+          "sha": "f4720be08eacba5ba3f02f9b41a3b02d837652ec",
+          "topic": "Terminal interface"
         },
         {
           "kind": "New",

@@ -57,7 +57,8 @@
         {
           "kind": "Fixed",
           "text": "Loaded selected diff metadata before file patches.",
-          "sha": "8b44f42b14c8e273156474a924ccf29680dd7857"
+          "sha": "8b44f42b14c8e273156474a924ccf29680dd7857",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
@@ -233,7 +234,7 @@
           "tag": "v1.27.0"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved Agent Panel memory usage by loading tool-call diffs and parsing thread message Markdown only when first viewed, instead of when loading a thread.",
           "tag": "v1.27.0"
         },
@@ -243,12 +244,12 @@
           "tag": "v1.27.0"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved CPU usage and disk reads while the agent was working, especially with a long thread history.",
           "tag": "v1.27.0"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved Git Graph rendering performance.",
           "tag": "v1.27.0"
         },
@@ -285,7 +286,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "Showed Quick Chat connection status before model errors.",
+          "text": "Showed Quick Chat connection status before model errors on macOS.",
           "sha": "844d0222bd65e979eea562a3973ee8f83e90e26e"
         }
       ]

@@ -18,7 +18,8 @@
         {
           "kind": "Fixed",
           "text": "Tighten sidebar search and footer spacing.",
-          "sha": "b0c6c3b2fd6079bd56ea8a101f1a3be244864bde"
+          "sha": "b0c6c3b2fd6079bd56ea8a101f1a3be244864bde",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
@@ -43,7 +44,7 @@
         },
         {
           "kind": "Fixed",
-          "text": "Preserved keyboard focus during browser navigation.",
+          "text": "Preserved keyboard focus during browser navigation on desktop.",
           "sha": "60fb97d59e8fc55cdb6fa3f5dac0d0739ca5fb0e"
         }
       ]

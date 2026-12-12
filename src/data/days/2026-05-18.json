@@ -35,7 +35,7 @@
         },
         {
           "kind": "New",
-          "text": "Added notification permission for renderer.",
+          "text": "Added notification permission for renderer on desktop.",
           "sha": "418c0ea04aece3a341c90be1a87f823380aaf994"
         },
         {
@@ -134,7 +134,7 @@
           "sha": "64150668b882f50bf2dc73557e154847f1f9d11f"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved terminal theme detection.",
           "sha": "f10cf57e96addf6ba8e2ed3e859e68a911923756"
         },
@@ -215,7 +215,7 @@
         },
         {
           "kind": "New",
-          "text": "Added Dock menu shortcuts.",
+          "text": "Added Dock menu shortcuts on macOS.",
           "sha": "bd69510662c2e02897ff4ee562dd90610d7259b3"
         },
         {

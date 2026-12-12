@@ -23,7 +23,8 @@
         {
           "kind": "New",
           "text": "Restored footer to session view.",
-          "sha": "449c5b44b7732f79573c6641fb6950feebfd6a0f"
+          "sha": "449c5b44b7732f79573c6641fb6950feebfd6a0f",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",
@@ -170,7 +171,7 @@
       "commitCount": 65,
       "highlights": [
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Updated default model to Claude Opus 4.6.",
           "sha": "48b0fd8d88823b712a2ea49930bc25862875de66"
         },

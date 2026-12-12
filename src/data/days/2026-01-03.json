@@ -18,7 +18,8 @@
         {
           "kind": "Fixed",
           "text": "Made mcp status icon muted when no mcp servers are enabled.",
-          "sha": "12eea69f2e4430bb69f83a5d7851e64b2f84e78f"
+          "sha": "12eea69f2e4430bb69f83a5d7851e64b2f84e78f",
+          "topic": "Terminal interface"
         },
         {
           "kind": "Fixed",

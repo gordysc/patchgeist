@@ -13,7 +13,8 @@
         {
           "kind": "New",
           "text": "Used a compact right-panel surface menu.",
-          "sha": "dfa345b3697a9117364cc6730a1598d6c27096f2"
+          "sha": "dfa345b3697a9117364cc6730a1598d6c27096f2",
+          "topic": "Web app"
         },
         {
           "kind": "New",
@@ -23,7 +24,8 @@
         {
           "kind": "Fixed",
           "text": "Fit provider update text inside sidebar notices.",
-          "sha": "21d744039bf76c072c875886ee497e391a0dd430"
+          "sha": "21d744039bf76c072c875886ee497e391a0dd430",
+          "topic": "Web app"
         }
       ]
     },

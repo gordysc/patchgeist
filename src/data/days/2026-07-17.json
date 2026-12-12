@@ -18,7 +18,8 @@
         {
           "kind": "Fixed",
           "text": "Inset Windows desktop scrollbars from resize edge.",
-          "sha": "7b8d12618b3d857874a1cc709d11c5df087b6390"
+          "sha": "7b8d12618b3d857874a1cc709d11c5df087b6390",
+          "topic": "Web app"
         }
       ]
     },
@@ -29,7 +30,8 @@
         {
           "kind": "Fixed",
           "text": "Derive session surface colors from hues.",
-          "sha": "f76e18201adfd8bc44e53b900b26ed88bbe9f1bf"
+          "sha": "f76e18201adfd8bc44e53b900b26ed88bbe9f1bf",
+          "topic": "Terminal interface"
         }
       ]
     },
@@ -151,7 +153,8 @@
         {
           "kind": "New",
           "text": "Quick Chat — global-shortcut floating composer for the main session.",
-          "sha": "1859cdb23138f6ef4896c4812f7cb3efc8e830ac"
+          "sha": "1859cdb23138f6ef4896c4812f7cb3efc8e830ac",
+          "topic": "macOS"
         },
         {
           "kind": "New",

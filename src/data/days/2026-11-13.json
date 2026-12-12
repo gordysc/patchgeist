@@ -29,7 +29,8 @@
         {
           "kind": "New",
           "text": "Added to another machine can find ignored files past the first 200.",
-          "sha": "f62fa296f065b6399fb68edf1863e6f4c831641b"
+          "sha": "f62fa296f065b6399fb68edf1863e6f4c831641b",
+          "topic": "Web app"
         },
         {
           "kind": "Improved",
@@ -44,12 +45,14 @@
         {
           "kind": "Fixed",
           "text": "Closing Settings no longer leaves it as a back/forward stop.",
-          "sha": "ab9e6a2792c5e65d3ef75d29327e0c4f7288adc4"
+          "sha": "ab9e6a2792c5e65d3ef75d29327e0c4f7288adc4",
+          "topic": "Web app"
         },
         {
           "kind": "Fixed",
           "text": "Middle-clicking empty chat space on Linux no longer pastes into the composer.",
-          "sha": "3c1be119b9c55e0c9d7406cf1601573bf8200c0f"
+          "sha": "3c1be119b9c55e0c9d7406cf1601573bf8200c0f",
+          "topic": "Web app"
         }
       ]
     },
@@ -322,7 +325,8 @@
         {
           "kind": "Fixed",
           "text": "Refresh voice wake after microphone permission changes.",
-          "sha": "a48a3175600e3cad5554128a4cf0012c4e65d9ad"
+          "sha": "a48a3175600e3cad5554128a4cf0012c4e65d9ad",
+          "topic": "Android"
         },
         {
           "kind": "New",

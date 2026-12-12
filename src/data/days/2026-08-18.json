@@ -7,13 +7,14 @@
       "highlights": [
         {
           "kind": "Fixed",
-          "text": "Prevented quit shortcut spillover.",
+          "text": "Prevented quit shortcut spillover on desktop.",
           "sha": "f3cb7f509595d304c6e2ccc7afe05c95ec45a7d8"
         },
         {
           "kind": "New",
           "text": "Showed project location in new thread picker.",
-          "sha": "fda740ad7b28334a6c579d801db22ad8f5914b5f"
+          "sha": "fda740ad7b28334a6c579d801db22ad8f5914b5f",
+          "topic": "Web app"
         }
       ]
     },
@@ -27,9 +28,10 @@
           "sha": "0033bb35599a359def31b53d73e885eb4c44d815"
         },
         {
-          "kind": "New",
+          "kind": "Improved",
           "text": "Improved session export flow.",
-          "sha": "47af7462ea7224911e364cd38fc20e4041c08e13"
+          "sha": "47af7462ea7224911e364cd38fc20e4041c08e13",
+          "topic": "Command line"
         }
       ]
     },
@@ -198,7 +200,7 @@
         },
         {
           "kind": "New",
-          "text": "Added support for the \"...\" entry in file scan exclusions.",
+          "text": "File scan exclusions can now include inherited patterns using an ellipsis.",
           "sha": "cf08569e82b052853927cc7bb00fcbc89c3480e1"
         },
         {
@@ -220,7 +222,8 @@
         {
           "kind": "New",
           "text": "Simplified settings experience for non-admin operators.",
-          "sha": "f8ba65636c23923ed4296fa76b7b4955c570d1d2"
+          "sha": "f8ba65636c23923ed4296fa76b7b4955c570d1d2",
+          "topic": "Control UI"
         },
         {
           "kind": "Improved",
@@ -235,7 +238,8 @@
         {
           "kind": "New",
           "text": "Render durable progress card in chat.",
-          "sha": "af599f2cf757286398f60a88861b90435a77554b"
+          "sha": "af599f2cf757286398f60a88861b90435a77554b",
+          "topic": "Android"
         },
         {
           "kind": "Fixed",

@@ -13,7 +13,8 @@
         {
           "kind": "Fixed",
           "text": "Honor session/cancel by aborting the running turn.",
-          "sha": "50b4ad89b3aa2b940ab29e3cd7a7deefcc2c2644"
+          "sha": "50b4ad89b3aa2b940ab29e3cd7a7deefcc2c2644",
+          "topic": "Agent Client Protocol"
         }
       ]
     },
@@ -132,7 +133,7 @@
       "highlights": [
         {
           "kind": "New",
-          "text": "Added notification app picker.",
+          "text": "Added notification app picker on Android.",
           "sha": "785849d395bdfcce27a9cc508cf40d6c683bd8e9"
         },
         {
