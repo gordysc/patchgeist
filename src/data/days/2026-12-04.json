@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-04",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 119,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Users can opt-in for larger source limits and scaled file loaders.",
+          "sha": "f43095acd1bc6c95d45a967858644a6d75861a31"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 294,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "You can load twice as many earlier turns in the history.",
+          "sha": "0f624e48ad6fc04770bc947205fc88bf2c8c3ffa"
+        },
+        {
+          "kind": "Improved",
+          "text": "The server no longer stalls when many agents read thread history at once.",
+          "sha": "f3e5eaed8c8c7bee90bbb2bfc48721d0c050cda4"
+        }
+      ]
+    }
+  ]
+}
