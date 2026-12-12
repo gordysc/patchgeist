@@ -421,6 +421,24 @@
           "sha": "3ece3fdb438928d74e97aaa09a488f51e77eaf8d"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "SvelteKit now supports .wasm imports during development and build.",
+          "topic": "Highlights",
+          "sha": "5b6b0cd2cc7380f9c8282b10a1036b6976835314"
+        },
+        {
+          "kind": "New",
+          "text": "adapter-netlify can now configure the Node runtime.",
+          "topic": "Adapters and deployment",
+          "sha": "c89472f991b9afcbab284f23f1b0779845655277"
+        }
+      ]
     }
   ]
 }

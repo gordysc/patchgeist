@@ -282,6 +282,18 @@
           "sha": "e0200f2d73ae0f112c32ff55ae4ab8af18106b5f"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "User files on Windows now resolve correctly when their paths include a drive letter.",
+          "topic": "Highlights",
+          "sha": "e547ec1177e377385de6e97368476134e8c98b02"
+        }
+      ]
     }
   ]
 }

@@ -280,6 +280,24 @@
           "sha": "859332bf76a0f56953105b0e3822663b39b41132"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Script CSP nonces are now emitted when unsafe-inline and strict-dynamic are both present.",
+          "topic": "Highlights",
+          "sha": "2e644884d95be3166e3daa7b55e6b0f31ce8d897"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rest params with matchers now match only when the matcher matches.",
+          "topic": "Routing and navigation",
+          "sha": "2164e2089e4a6421a2d0a1ec78e008b6d131b108"
+        }
+      ]
     }
   ]
 }

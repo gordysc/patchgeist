@@ -242,6 +242,36 @@
           "sha": "cb9bb66780936138b360e61d50133fdf080998e3"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The #lib definition is removed from paths.",
+          "topic": "Highlights",
+          "sha": "13e7b186a94b5b8317771d2b1e795b432dcd6faf"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Hooks-related types moved to @sveltejs/kit/hooks.",
+          "topic": "Types",
+          "sha": "529346d96369f92cdd804be9c4313c598efe34b8"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Remote function types moved to $app/server.",
+          "topic": "Types",
+          "sha": "1742811562358caf6042bed33c60ce6427a3e831"
+        },
+        {
+          "kind": "New",
+          "text": "Response logging is now quieter, especially when prerendering many pages.",
+          "topic": "Build and tooling",
+          "sha": "1611c617a1ec1b32e10627c2815fb7e6673f3157"
+        }
+      ]
     }
   ]
 }

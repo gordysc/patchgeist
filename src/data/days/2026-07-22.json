@@ -198,6 +198,30 @@
           "sha": "fbab4586118ccd225d06706fe6502e063354b765"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Accessing event.url, event.params or event.route inside queries now throws an error.",
+          "topic": "Highlights",
+          "sha": "c6fa43157ae0dbaa9fc61b7e8d2db673e1f9f893"
+        },
+        {
+          "kind": "Fixed",
+          "text": "query.refresh is now lazy, and its results are inlined during render.",
+          "topic": "Forms and remote functions",
+          "sha": "4b4cc60990fa940236639a6cecb6c8efe4287bfa"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Route-tracking server data is now refetched when navigating away from an error page.",
+          "topic": "Data loading",
+          "sha": "fe1d4a4d68d1d7a3925004fe804209ff54091e34"
+        }
+      ]
     }
   ]
 }

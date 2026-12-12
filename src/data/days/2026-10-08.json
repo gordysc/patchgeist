@@ -275,6 +275,24 @@
           "sha": "f9defa61fa95bcce4fa2e04b1204ca703d6604a2"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The svelte2tsx shims are now chosen from the installed Svelte version.",
+          "topic": "Highlights",
+          "sha": "5e93bbc44f819756175ff77eee87d6561bb18ca3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Modules are no longer all treated as server-only when the project is inside a server directory.",
+          "topic": "Build and tooling",
+          "sha": "59441bc7f152ba6245945048d7e59059da66020f"
+        }
+      ]
     }
   ]
 }

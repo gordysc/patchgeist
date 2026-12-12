@@ -294,6 +294,24 @@
           "sha": "4096767d365e4296c36fbc52aa5e568d948141d6"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The dev server now restarts when the Wrangler config file changes.",
+          "topic": "Highlights",
+          "sha": "bfdace0d2db92e274fc6f5fa138eabd58eb3a255"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Function snapshots are now restored on reload when SSR is disabled.",
+          "topic": "Routing and navigation",
+          "sha": "0e03c67645d24f2df9d600ff1d86225ecb256948"
+        }
+      ]
     }
   ]
 }

@@ -232,6 +232,42 @@
           "sha": "b2a024b1ad3373d405ca55af23f59dd4cd696c2f"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "adapter-static now includes adapter-vercel’s prerendered redirect fixes.",
+          "topic": "Highlights",
+          "sha": "b38665315a89ab57149808949924ff92d59d04a2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Development now errors when an instrumentation file exists but the adapter doesn’t support instrumentation.",
+          "topic": "Adapters and deployment",
+          "sha": "9c8c60c26c44e0705091de30a9a485b39d593def"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A null accept-language header is no longer forwarded to sub-requests.",
+          "topic": "Server and hooks",
+          "sha": "15dc603f5027ee21b261c0c93f7decbf8f9498d8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prerendered remote functions are now treeshaken in the right chunks.",
+          "topic": "Forms and remote functions",
+          "sha": "665d46720d26f545cf5ff52c86e44c9b2aa2521b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The Vite config override warning now ignores path casing differences.",
+          "topic": "Build and tooling",
+          "sha": "0f26c133d3c5c19ed375f097b1eb27f6ce1928cd"
+        }
+      ]
     }
   ]
 }

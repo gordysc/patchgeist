@@ -604,6 +604,24 @@
           "sha": "8af90d18693d2b9ba684b584ff0ccb34a915c1e5"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The --mode option is now respected during sync, analysis and prerendering.",
+          "topic": "Highlights",
+          "sha": "511d63f7b944d0af73de2cd1567385c4a683d960"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Compiled params are now validated during builds.",
+          "topic": "Build and tooling",
+          "sha": "e87580147c8ae76451e36c25acd4c33d064c1590"
+        }
+      ]
     }
   ]
 }

@@ -218,6 +218,30 @@
           "sha": "01f381e47c66129c406c692f6e0dc537ef7a1c47"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Remote form schemas now accept the literal value true.",
+          "topic": "Highlights",
+          "sha": "78ec819d7b5ea9ff849dfaa091efc284d5b63332"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Shallow routing updates are now preserved when the page refreshes.",
+          "topic": "Routing and navigation",
+          "sha": "19c45af88895a4d67eb50a1f88817a42952ff1f2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Remote metadata is now deduplicated across transforms.",
+          "topic": "Forms and remote functions",
+          "sha": "accf16ca32fb042222a0a922c554ee8563038e3d"
+        }
+      ]
     }
   ]
 }

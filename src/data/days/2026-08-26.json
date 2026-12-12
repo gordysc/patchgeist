@@ -405,6 +405,30 @@
           "sha": "37887a3f0ebbed947e7fc0fc5c2c56eeb3db2a57"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Remote functions now error when a client-requested single-flight mutation isn’t respected by the server, and servers can explicitly ignore refreshes.",
+          "topic": "Highlights",
+          "sha": "65673a4dd35054c16f8555eb896dfb773d86a556"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Remote form field types have been widened.",
+          "topic": "Types",
+          "sha": "9a2b9bacbb2de0533966bb029ef526b357aac086"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Dynamic image sources are now evaluated only once.",
+          "topic": "Images and assets",
+          "sha": "d8ed432e924b725dab597a36df5ddfebf6080e18"
+        }
+      ]
     }
   ]
 }

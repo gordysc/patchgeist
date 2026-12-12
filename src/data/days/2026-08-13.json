@@ -215,6 +215,42 @@
           "sha": "525e8f43e08aeaca491f409de19a5dc685438711"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "More types have moved as part of the ongoing type reorganization.",
+          "topic": "Highlights",
+          "sha": "54d7aff6d72778a62f02c97e4816bc1290156296"
+        },
+        {
+          "kind": "Breaking",
+          "text": "RequestEvent and Cookies stay in @sveltejs/kit, reverting their earlier move to $app/server.",
+          "topic": "Types",
+          "sha": "6f14f6f647297a769ef3e4fec42f91edb9e18cac"
+        },
+        {
+          "kind": "New",
+          "text": "The QUERY HTTP method is now supported in +server.js.",
+          "topic": "Server and hooks",
+          "sha": "a6106186090e72d2b6d11fae4004b95c7579e75d"
+        },
+        {
+          "kind": "New",
+          "text": "request.signal now aborts when the response closes prematurely.",
+          "topic": "Server and hooks",
+          "sha": "562ae237e887133196b095775428164bb1ba9c8e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Zero-length files at the end of a binary form payload are now read correctly.",
+          "topic": "Forms and remote functions",
+          "sha": "7f1db0430b2ad771fff965990ec42d0fccf9528a"
+        }
+      ]
     }
   ]
 }

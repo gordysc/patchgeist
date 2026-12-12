@@ -200,6 +200,30 @@
           "sha": "e5778f78c51e03bc582719ce9f935057b55be8da"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Route metadata is now replaced atomically during sync.",
+          "topic": "Highlights",
+          "sha": "f8258ee5e042d48d198cca3f35982e90db0077cb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit now ignores Vitest browser loader HTML transforms.",
+          "topic": "Build and tooling",
+          "sha": "9f3342fb9305d1fd731a49497bec894469073fd0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The tsconfig warning now recommends safe include patterns.",
+          "topic": "Build and tooling",
+          "sha": "fbbb4c7d3c4ff3a3792a58db26c6be77996a392d"
+        }
+      ]
     }
   ]
 }

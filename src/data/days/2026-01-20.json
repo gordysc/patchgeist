@@ -262,6 +262,24 @@
           "sha": "91a99786ae70bc1b16bb95f6035edfdd903513d5"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "hooks.server and hooks.universal are now build entrypoints, giving them stable manifest identifiers.",
+          "topic": "Highlights",
+          "sha": "46c1ebd9f662f0de499e921bfee2661316449e9d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The Vary: Accept-Encoding header is no longer sent when precompress is false.",
+          "topic": "Server and hooks",
+          "sha": "ed82a9f30c3d58aa2af97133a9e1059c49ecf01e"
+        }
+      ]
     }
   ]
 }

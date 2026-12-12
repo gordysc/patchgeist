@@ -262,6 +262,24 @@
           "sha": "f2051778427047ae7bef80de0f08ae400f8eb47f"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The focus starting point can now be set without a fragment navigation.",
+          "topic": "Highlights",
+          "sha": "30d06f5698528cf540899900366fc0cfeb3dc7f6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-node and adapter-bun now bundle dev dependencies.",
+          "topic": "Adapters and deployment",
+          "sha": "dca76306f3c31bbe72d602d7f991e31110b77bc0"
+        }
+      ]
     }
   ]
 }

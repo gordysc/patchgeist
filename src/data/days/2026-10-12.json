@@ -234,6 +234,30 @@
           "sha": "1d3b65d1014e61beef94f18e2dfe514e47c6f59d"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Prerendered MIME types are now inferred from generated files.",
+          "topic": "Highlights",
+          "sha": "230d00c3e991b690224516037cf8c2d5e25cad08"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-cloudflare now starts the dev server on runtimes where caches is a getter-only global.",
+          "topic": "Adapters and deployment",
+          "sha": "497887fc8762fbceb32e117ff3c8f9f770ae1437"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-vercel now keeps the detected Bun minor version in its runtime.",
+          "topic": "Adapters and deployment",
+          "sha": "70636540c53231a959d24f16b794ff0b124ad648"
+        }
+      ]
     }
   ]
 }

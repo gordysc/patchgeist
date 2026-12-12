@@ -168,6 +168,18 @@
           "sha": "c8da4ec206ede4c5bc4e4cde027e4261532343cb"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "$app/tsconfig can now be generated without TypeScript installed.",
+          "topic": "Highlights",
+          "sha": "3416dccdceddf70ad229b5a1963d0735a7146c01"
+        }
+      ]
     }
   ]
 }

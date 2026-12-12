@@ -170,6 +170,36 @@
           "sha": "5551dfc299f6e5daeef6ea41e65a22b4560e3496"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The base, assets and resolveRoute exports are removed.",
+          "topic": "Highlights",
+          "sha": "a9629f136d3256b14a8b3c10114c99832b977f6c"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Support for svelte.config.js is removed.",
+          "topic": "Build and tooling",
+          "sha": "ab12cb6a07269e2a18c0a3867e608e9838c592f3"
+        },
+        {
+          "kind": "Breaking",
+          "text": "goto now rejects invalid relative routes.",
+          "topic": "Routing and navigation",
+          "sha": "f0eab522bdea2d2a00f9b5473cd917d678b20daa"
+        },
+        {
+          "kind": "Improved",
+          "text": "Service worker registrations now use type module.",
+          "topic": "Other updates",
+          "sha": "3726a7a67c949a160283df7db6033b440e229171"
+        }
+      ]
     }
   ]
 }

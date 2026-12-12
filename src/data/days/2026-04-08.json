@@ -280,6 +280,50 @@
           "sha": "586403f0c4420d9961bbdd50ac2cd8798f2767ac"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "releases": [
+        "@sveltejs/kit@2.57.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enhanced form remote functions now return a boolean from submit to indicate submission validity.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/kit@2.57.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The CSP trusted-types directive now requires svelte-trusted-html, plus sveltekit-trusted-url when a service worker is auto-registered.",
+          "topic": "Security",
+          "tag": "@sveltejs/kit@2.57.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Non-dynamic prerendered remote functions are treeshaken again.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.57.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Select fields that accept multiple values now use an array type.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@2.57.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Chrome DevTools workspaces requests now silently return a 404 in dev and preview.",
+          "topic": "Server and hooks",
+          "tag": "@sveltejs/kit@2.57.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The inlineDynamicImports ignored with codeSplitting warning no longer appears when using Vite 8.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.57.0"
+        }
+      ]
     }
   ]
 }

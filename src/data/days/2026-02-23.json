@@ -136,6 +136,18 @@
           "sha": "2247b8121910e757432c57bf1d80d6e49e6d3692"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The inlineDynamicImports warning no longer appears when using Vite 8.",
+          "topic": "Highlights",
+          "sha": "a1b7154039ac540b5d6fea712cfdd34b9e049e0a"
+        }
+      ]
     }
   ]
 }

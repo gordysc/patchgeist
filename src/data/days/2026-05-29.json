@@ -235,6 +235,18 @@
           "sha": "30a7e289b607fd91cfbc6e7bef961a0f1f85f1cc"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "A possible streaming error is now caught on the client.",
+          "topic": "Highlights",
+          "sha": "b684e88f8bc2a11b511d57330468f8eaceb7d359"
+        }
+      ]
     }
   ]
 }

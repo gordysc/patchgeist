@@ -232,6 +232,36 @@
           "sha": "c2f20136b1d3c7a57357820e6dffecf5db8d30fb"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Remote function responses are now marked as non-cacheable.",
+          "topic": "Highlights",
+          "sha": "5ced880ac9fc151aaa376e3ef2cdcfcac4120e7b"
+        },
+        {
+          "kind": "New",
+          "text": "preloadCode can now be called during the initial page load.",
+          "topic": "Routing and navigation",
+          "sha": "f3f0c9428be70ea26621f4045cc9676d2819e34b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Base64-serialized fetch bodies are now decoded before being cached for client-side replay.",
+          "topic": "Data loading",
+          "sha": "cc68acb816e5a6da9e171d0469e3aa37ae70e182"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Types no longer collide with a user-defined platform env property.",
+          "topic": "Types",
+          "sha": "2b6dc0af0f0157b6b8a2e406e2be2b199bf596d5"
+        }
+      ]
     }
   ]
 }

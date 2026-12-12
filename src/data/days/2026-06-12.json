@@ -314,6 +314,30 @@
           "sha": "4383f67279f2e35fd5fc5590fa34c66c183de26c"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Vite can now serve hoisted packages during development.",
+          "topic": "Highlights",
+          "sha": "78e71372ca284160df0aefe407999d46795a1299"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Assets now load correctly again for apps configured with absolute paths.",
+          "topic": "Build and tooling",
+          "sha": "1f9bc79962be1221ed7a282046b6981d14a7352e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Unused bundle and stylesheet files are no longer emitted when bundleStrategy is inline.",
+          "topic": "Build and tooling",
+          "sha": "b82ba8167c6014f1ec2e003d7d31a2bd62d737d1"
+        }
+      ]
     }
   ]
 }

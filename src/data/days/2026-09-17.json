@@ -315,6 +315,18 @@
           "sha": "fa95cd5be1af505337dac9f4205d279a8a0b9a31"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Request body size limits are now enforced when Content-Type is absent.",
+          "topic": "Highlights",
+          "sha": "8614b016e3be4247cb1aae615870f4c23a0622b3"
+        }
+      ]
     }
   ]
 }

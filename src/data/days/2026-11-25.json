@@ -479,6 +479,151 @@
           "sha": "b4e974cc3aafae2714dd94b3efce10f4a9a0d2cb"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "releases": [
+        "@sveltejs/adapter-node@6.0.6",
+        "@sveltejs/adapter-bun@1.0.3",
+        "@sveltejs/kit@3.4.1",
+        "@sveltejs/adapter-server@0.2.0",
+        "@sveltejs/adapter-netlify@7.1.0",
+        "@sveltejs/adapter-cloudflare@9.0.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Origin checks now apply to more content types that browsers generate in requests.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/kit@3.4.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Arrays submitted to remote forms are now limited to 1,000 missing indexes, and RemoteFormInput arrays allow undefined.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@3.4.1"
+        },
+        {
+          "kind": "New",
+          "text": "adapter-netlify now accepts an optional nodeVersion option to set the Node.js runtime version.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-netlify@7.1.0"
+        },
+        {
+          "kind": "New",
+          "text": "adapter-server’s runtime now exports trailingSlashLocation.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-server@0.2.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Remote form schemas now accept the literal value true.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@3.4.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Nested queries in a live query function now re-run on each iteration instead of returning the first iteration’s value.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@3.4.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Unchanged remote form issues are no longer processed repeatedly.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@3.4.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Per-request live query iterators are now keyed by function.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@3.4.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Responses from routes with both a page and an endpoint now always include Vary: Accept.",
+          "topic": "Server and hooks",
+          "tag": "@sveltejs/kit@3.4.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Responses are now copied before SvelteKit adds internal headers.",
+          "topic": "Server and hooks",
+          "tag": "@sveltejs/kit@3.4.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The dev server now returns a 400 response for malformed request paths.",
+          "topic": "Server and hooks",
+          "tag": "@sveltejs/kit@3.4.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Matching routes with multiple params in one segment is now faster.",
+          "topic": "Performance",
+          "tag": "@sveltejs/kit@3.4.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Syncing now leaves unchanged route types in place.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@3.4.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-node now responds with a 500 instead of crashing when serving a static or prerendered file fails unexpectedly.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-node@6.0.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-node now percent-encodes the location header of trailing-slash redirects for prerendered pages.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-node@6.0.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-server now percent-encodes the location header of trailing-slash redirects for prerendered pages.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-server@0.2.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-node now only uses the port header setting when the forwarded host has no port.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-node@6.0.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-bun now only uses the port header setting when the forwarded host has no port.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-bun@1.0.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-bun now uses a relative Location when redirecting to a prerendered page’s trailing-slash form, like adapter-node.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-bun@1.0.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-cloudflare no longer lets text in server code cause files on the build machine to be published.",
+          "topic": "Security",
+          "tag": "@sveltejs/adapter-cloudflare@9.0.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-cloudflare now builds apps that import a .txt file.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@9.0.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-cloudflare now supports .wasm imports during development and build.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@9.0.1"
+        }
+      ]
     }
   ]
 }

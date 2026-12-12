@@ -264,6 +264,45 @@
           "sha": "ce6e451c2a2c3f22fa37742aa309fe546aec4cbe"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 8,
+      "releases": [
+        "@sveltejs/kit@2.54.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Error boundaries can now catch errors on the server.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/kit@2.54.0"
+        },
+        {
+          "kind": "New",
+          "text": "Page param types are now narrowed using matchers in $app/types.",
+          "topic": "Types",
+          "sha": "0f321aaf1c380a9226951038995ce6aab263e63f"
+        },
+        {
+          "kind": "New",
+          "text": "The resolve function now accepts pathnames with a search string and/or hash.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@2.54.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Remote functions that aren’t awaited in the template are no longer waited on.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.54.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Remote form redirects now handle the form’s target attribute.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.54.0"
+        }
+      ]
     }
   ]
 }

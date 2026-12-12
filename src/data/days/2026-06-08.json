@@ -235,6 +235,64 @@
           "sha": "45c7071b4a0db38903f46b2ea0ce2122e5e3a577"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 12,
+      "releases": [
+        "@sveltejs/kit@2.64.0",
+        "@sveltejs/kit@2.63.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Commands can now receive File objects.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/kit@2.64.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Live queries now use server-sent events.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.63.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server components are no longer bundled when SSR is turned off for a route.",
+          "topic": "Performance",
+          "tag": "@sveltejs/kit@2.64.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The client build is now skipped when all routes have CSR disabled.",
+          "topic": "Performance",
+          "sha": "3968fb9cb3749a49cee82edaf0733f692197d43f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "$app/environment is allowed with a warning when explicitEnvironmentVariables is enabled.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.63.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The version is now defined when importing from $app/env with explicit environment variables.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.63.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The generated env.d.ts import path now uses forward slashes on Windows.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@2.63.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Vite is no longer imported while validating explicit environment variables.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.63.1"
+        }
+      ]
     }
   ]
 }

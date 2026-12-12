@@ -171,6 +171,42 @@
           "sha": "0012a77503d5116c03ae75e0dc92a36975e58b5a"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 20,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Clicking a link to the current URL now refreshes all load functions and queries.",
+          "topic": "Highlights",
+          "sha": "b655dc7cf043ff01d53e494e9744e548bb3ad9fd"
+        },
+        {
+          "kind": "Breaking",
+          "text": "RouteId now excludes directories without a +page or +server file.",
+          "topic": "Types",
+          "sha": "d8617b3f2f08144f6acfc7c636b89d62b982a33d"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The deprecated run method is removed from live queries.",
+          "topic": "Forms and remote functions",
+          "sha": "40092f34aa063d033fc7a4d1d6fb1c10abd8cbf6"
+        },
+        {
+          "kind": "New",
+          "text": "Routes can now contain [ and ] using the [x+5b] and [x+5d] escapes.",
+          "topic": "Routing and navigation",
+          "sha": "089628b0d9637578085ad61b5786cd1c4476e399"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Static files are now served with the Content-Type recorded in the manifest.",
+          "topic": "Server and hooks",
+          "sha": "08d7e2a1b327d4e68c217f6e7d6b305732c82b1b"
+        }
+      ]
     }
   ]
 }

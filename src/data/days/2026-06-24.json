@@ -335,6 +335,36 @@
           "sha": "c5635b82c95bf9229017fe1cb2538d12949e6bcb"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Responses with the text/event-stream content type now include an X-Accel-Buffering: no header.",
+          "topic": "Highlights",
+          "sha": "2633f6a2a6bce3fb5719b3981822e308dc20ef00"
+        },
+        {
+          "kind": "New",
+          "text": "The value of submit fields is now set when a form is submitted.",
+          "topic": "Forms and remote functions",
+          "sha": "e82a0a8dd19defbe4ad11e36543c17a025004280"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Form fields are now snapshotted when read.",
+          "topic": "Forms and remote functions",
+          "sha": "6bde3b697778ef7f8ea4a1293ce3cbe3b8316dda"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The field prefix is now stripped before erroring on duplicate fields.",
+          "topic": "Forms and remote functions",
+          "sha": "9161740c0e4dc61e29d40ca95235639a0ce759c4"
+        }
+      ]
     }
   ]
 }

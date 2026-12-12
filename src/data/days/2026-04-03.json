@@ -180,6 +180,94 @@
           "sha": "e419afd50c6bc8c6d41188f1affda3a3ef662267"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 12,
+      "releases": [
+        "@sveltejs/kit@2.56.1",
+        "@sveltejs/kit@2.56.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Client-driven refreshes have been reworked.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/kit@2.56.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Remote function caching is now stabilized by sorting object keys.",
+          "topic": "Performance",
+          "tag": "@sveltejs/kit@2.56.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Queries gain a run method, and awaiting queries outside render is no longer allowed.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.56.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Query refresh failures triggered by a command are now isolated per query.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.56.0"
+        },
+        {
+          "kind": "New",
+          "text": "SvelteKit now supports TypeScript 6.0.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@2.56.0"
+        },
+        {
+          "kind": "New",
+          "text": "Form fields can now specify a default value with field.as(type, value).",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.56.0"
+        },
+        {
+          "kind": "New",
+          "text": "Remote functions now use hydratable for transport.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.56.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Multiple remote functions can now be used within one async derived.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.56.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Calling refresh on a query with no cache entry no longer requests new data.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.56.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Queries are now managed in their own effect root.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.56.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Obsolete forks are now discarded before navigation finishes.",
+          "topic": "Routing and navigation",
+          "sha": "b790c32555c3beb80a9a54a2a3b47a589238ee18"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The false-positive overridden Vite base warning no longer appears when setting paths.base in the Svelte config.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.56.0"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "topic": "Other updates",
+          "tag": "@sveltejs/kit@2.56.1"
+        }
+      ]
     }
   ]
 }

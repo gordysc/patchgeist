@@ -210,6 +210,24 @@
           "sha": "d3a822a947d67324aaf16f04146ea40d4950bfcd"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Live queries now use server-sent events to avoid quirks with normally streamed responses.",
+          "topic": "Highlights",
+          "sha": "b4942b43ca7c02c7667c7160d026972c76bad104"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The $app/environment module is back as an alias for $app/env, in case dependencies import it.",
+          "topic": "Build and tooling",
+          "sha": "8497697df335376007de1db282516235a2088675"
+        }
+      ]
     }
   ]
 }

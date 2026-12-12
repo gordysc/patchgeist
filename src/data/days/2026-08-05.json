@@ -255,6 +255,36 @@
           "sha": "6bab948d3425cec5aac793dbd953746f52be5bfa"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Custom values in page.state are now supported through the transport hook.",
+          "topic": "Highlights",
+          "sha": "f36b3a4cd307bd8c89e03fa191becc175e7b3077"
+        },
+        {
+          "kind": "New",
+          "text": "SvelteKit now warns when tsconfig doesn’t exclude the service worker.",
+          "topic": "Build and tooling",
+          "sha": "6044d055031bc17deedc069dc4016565364bd4f4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Global app state now persists across module graph reloads.",
+          "topic": "Build and tooling",
+          "sha": "bbd1e2fcc9af58edb9846393b081be61df4789d5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The type of the match parameter is updated.",
+          "topic": "Types",
+          "sha": "7dc23798cde97b5616049ba8d443a07e8c558bdc"
+        }
+      ]
     }
   ]
 }

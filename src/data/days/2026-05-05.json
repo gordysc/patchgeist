@@ -316,6 +316,20 @@
           "sha": "480ee085f28c5915c3fb3b4cea3a723d9cf2ea26"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "releases": [
+        "@sveltejs/kit@2.59.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Paths to route files on Windows now resolve correctly when they include a drive letter.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/kit@2.59.1"
+        }
+      ]
     }
   ]
 }

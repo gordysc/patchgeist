@@ -364,6 +364,134 @@
           "sha": "3e797cbda2d80e88255d9a0b69d4c415dfe7617a"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "releases": [
+        "@sveltejs/adapter-node@6.0.5",
+        "@sveltejs/adapter-bun@1.0.2",
+        "@sveltejs/kit@3.4.0",
+        "@sveltejs/adapter-vercel@7.0.5",
+        "@sveltejs/adapter-server@0.1.0",
+        "@sveltejs/adapter-cloudflare@9.0.0",
+        "@sveltejs/adapter-auto@9.0.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "adapter-cloudflare now uses its worker option to control whether a Worker is built.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/adapter-cloudflare@9.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "adapter-cloudflare now sets the Wrangler config main setting automatically.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@9.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "adapter-cloudflare now rejects paths.assets, which can’t be served when previewing in workerd.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@9.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "adapter-cloudflare no longer supports Cloudflare Pages.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@9.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "adapter-cloudflare removes its fallback option in favour of Wrangler’s not-found handling setting for assets.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@9.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "adapter-auto now builds for Cloudflare Workers rather than Cloudflare Pages.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-auto@9.0.0"
+        },
+        {
+          "kind": "New",
+          "text": "adapter-cloudflare now supports unbundled deployments.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@9.0.0"
+        },
+        {
+          "kind": "New",
+          "text": "Adapters can turn off SvelteKit’s Node preview server by setting vite.customPreview to true when they provide their own preview.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/kit@3.4.0"
+        },
+        {
+          "kind": "New",
+          "text": "The new adapter-server package provides the building blocks shared by adapters that generate a standalone server.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-server@0.1.0"
+        },
+        {
+          "kind": "New",
+          "text": "Remote function tracing spans now include a sveltekit.remote.call.file attribute.",
+          "topic": "Server and hooks",
+          "tag": "@sveltejs/kit@3.4.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Remote function requests that use the wrong HTTP method are now rejected.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@3.4.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resolving routes with search parameters or fragments now strips trailing route groups.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@3.4.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-cloudflare now uses the Wrangler environment resolved from CLOUDFLARE_ENV in env files for platform bindings during development.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@9.0.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-bun now honours q-values in Accept-Encoding and serves dotfiles below .well-known, matching adapter-node.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-bun@1.0.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Plain text error messages with non-ASCII characters now display correctly during development.",
+          "topic": "Server and hooks",
+          "tag": "@sveltejs/kit@3.4.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit now explains that the TypeScript compiler API is missing instead of crashing with TypeScript 7.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@3.4.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Forked build processes now respect the NO_COLOR setting and explicit FORCE_COLOR settings.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@3.4.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-vercel no longer prints build warnings for missing optional peer dependencies.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-vercel@7.0.5"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "topic": "Other updates",
+          "tag": "@sveltejs/adapter-node@6.0.5"
+        }
+      ]
     }
   ]
 }

@@ -229,6 +229,42 @@
           "sha": "d512d2dec9862b32dcd780397127e44ac4b3860f"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "All errors now pass through handleError, and its function contract is updated.",
+          "topic": "Highlights",
+          "sha": "031ac69d0d8c7d66c9e61aa43a8c447877eb87ff"
+        },
+        {
+          "kind": "Breaking",
+          "text": "handleValidationError is removed, and validation errors are passed to handleError.",
+          "topic": "Server and hooks",
+          "sha": "0b3e2b386896cf868328138a66670f19931ebea5"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Navigation, form and page types now live in their $app modules.",
+          "topic": "Types",
+          "sha": "dc7442cc622c257e89a7acc9253795a449d51df7"
+        },
+        {
+          "kind": "Breaking",
+          "text": "defineParams and its associated types moved to @sveltejs/kit/params.",
+          "topic": "Types",
+          "sha": "a115a7beb9b34d1e43609e96100de48010afc3be"
+        },
+        {
+          "kind": "New",
+          "text": "Files with a + prefix are now ignored if they contain test, spec or stories.",
+          "topic": "Routing and navigation",
+          "sha": "04f9ab4f64a25c2fecac65ccd97cf4663eb9c1fa"
+        }
+      ]
     }
   ]
 }

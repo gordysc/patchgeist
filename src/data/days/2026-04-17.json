@@ -344,6 +344,18 @@
           "sha": "9a7e7b889bc2937427be749ee1ecceeea45097fa"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Query current and other data properties now work in non-reactive contexts.",
+          "topic": "Highlights",
+          "sha": "b77f00dbdb1a37ba611e153f1cce2e898fb83d63"
+        }
+      ]
     }
   ]
 }

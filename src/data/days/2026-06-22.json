@@ -195,6 +195,51 @@
           "sha": "ac6ee057fbd783bb9a1b1a9155ad72ae64da7fe1"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "releases": [
+        "@sveltejs/kit@2.67.0",
+        "@sveltejs/adapter-node@5.5.6"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The new prerender.handleInvalidUrl option controls what happens with invalid URLs discovered while crawling.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/kit@2.67.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Optional form schema fields now support exactOptionalPropertyTypes.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@2.67.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit no longer unnecessarily overrides a user’s Vite 8 codeSplitting setting.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.67.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-node no longer crashes on start from a circular dependency between server initialisation and hook retrieval.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-node@5.5.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-node now resolves the server root directory correctly.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-node@5.5.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-node now makes sure its environment variable prefix is defined.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-node@5.5.6"
+        }
+      ]
     }
   ]
 }

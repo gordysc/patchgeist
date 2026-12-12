@@ -227,6 +227,36 @@
           "sha": "d3be8ab51570bf0e8f19f05646e53df9a53c2273"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The stores are removed.",
+          "topic": "Highlights",
+          "sha": "0ff547fe596a00b1d67f3b68d57f18a4a8f003da"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Remote function files ending in .remote.ts or .remote.js are now disallowed unless experimental.remoteFunctions is enabled.",
+          "topic": "Forms and remote functions",
+          "sha": "3d4ff91cb7c948270ddc3e206413dd6d2da93b16"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Tracing moves out of the experimental namespace, and the instrumentation flag is removed.",
+          "topic": "Build and tooling",
+          "sha": "309bfb4da61b0d97623e17d4e5fdd70dbd4f970e"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The form.error type changes from any to unknown.",
+          "topic": "Types",
+          "sha": "dec671f6634570053a1439a62440f2edb3044aeb"
+        }
+      ]
     }
   ]
 }

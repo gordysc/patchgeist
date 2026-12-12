@@ -144,6 +144,24 @@
           "sha": "c9acf345922bd758fbb3f16ee6256aa165260219"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "SvelteKit now requires newer versions of Svelte and Vite.",
+          "topic": "Highlights",
+          "sha": "e2f3075ef299b91175fae116e6a76269002029cf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A catch-all function is now created when an app uses split functions.",
+          "topic": "Adapters and deployment",
+          "sha": "9f7eb7ec71626b83306f59391b548109578c46ac"
+        }
+      ]
     }
   ]
 }

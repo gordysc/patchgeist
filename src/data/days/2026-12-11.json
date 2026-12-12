@@ -907,6 +907,30 @@
           "sha": "1e66640cf0607719cf8003f724731ef4b5df4351"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Hydrating or navigating no longer waits for the error page component to load.",
+          "topic": "Highlights",
+          "sha": "664ff38bbabf43b4d56ac85b4d37148ccd608b11"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A root passed to vite build is now respected during analysis and prerendering.",
+          "topic": "Build and tooling",
+          "sha": "c6136f22e421c7d04dfb9d1c540f53b0c3e7fc9e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Root chunk failures are now handled during client startup.",
+          "topic": "Routing and navigation",
+          "sha": "ba8c2bf6a260d73d511c8e55a937960956f092c6"
+        }
+      ]
     }
   ]
 }

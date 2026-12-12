@@ -245,6 +245,36 @@
           "sha": "fd3419178e40efbb38e934dcaf543486df79b14e"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "External redirects are now forbidden by default.",
+          "topic": "Highlights",
+          "sha": "61cf188e38725b041d0411c6074ad2649a7c42b4"
+        },
+        {
+          "kind": "Breaking",
+          "text": "fail now uses the status code you pass it, and a missing response now returns 204.",
+          "topic": "Forms and remote functions",
+          "sha": "a9284e8e627b1b0a8d3772c53310c41056e556b1"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Calling invalidate or invalidateAll during navigation no longer aborts the navigation.",
+          "topic": "Routing and navigation",
+          "sha": "178eac007e648f3235bc45d926cfc029ddf8de07"
+        },
+        {
+          "kind": "Breaking",
+          "text": "handleError can now influence the response status code.",
+          "topic": "Server and hooks",
+          "sha": "c6562a92cb908058cab3fabad075a94ad9cc6e39"
+        }
+      ]
     }
   ]
 }

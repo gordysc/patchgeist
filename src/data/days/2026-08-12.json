@@ -266,6 +266,30 @@
           "sha": "2fbd056876d5cca78114ea823c05997406e930ea"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The Config type has moved.",
+          "topic": "Highlights",
+          "sha": "2c4e73deeb2910113c444dff71fc224e2fa7efce"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Remote function types and isValidationError moved to @sveltejs/kit/remote.",
+          "topic": "Types",
+          "sha": "af3042002cfd71343933e16e19b6e84284663264"
+        },
+        {
+          "kind": "Breaking",
+          "text": "RequestEvent and Cookies moved to $app/server.",
+          "topic": "Types",
+          "sha": "d7c613ae749cfebc805d9c1565bf4b16d1631340"
+        }
+      ]
     }
   ]
 }

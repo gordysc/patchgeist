@@ -265,6 +265,24 @@
           "sha": "54ac460a6bd7d901a11b61338c654f63a3433868"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Remote form submissions now wait for the redirect navigation before resolving.",
+          "topic": "Highlights",
+          "sha": "97ad63a45c65614081de72ac089e92e8d572bfa2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Client manifest imports now resolve against the Vite root.",
+          "topic": "Build and tooling",
+          "sha": "fb0e21cf32a5b8546ee97ddf18a24a900bb71509"
+        }
+      ]
     }
   ]
 }

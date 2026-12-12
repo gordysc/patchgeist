@@ -208,6 +208,24 @@
           "sha": "3dff7eff141cc7534db2b83d3f79f69afb703607"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Navigations other than popstate no longer include delta.",
+          "topic": "Highlights",
+          "sha": "096962c47b0b0f63acd0d539d3973797e4867487"
+        },
+        {
+          "kind": "New",
+          "text": "Error boundaries can now catch errors on the server.",
+          "topic": "Server and hooks",
+          "sha": "a85396c7f06fbe3bc4b63ede9625417bda196605"
+        }
+      ]
     }
   ]
 }

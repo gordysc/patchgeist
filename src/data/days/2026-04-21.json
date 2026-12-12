@@ -182,6 +182,18 @@
           "sha": "dd852934fcdb8084e916cdc6951e0607607e10a8"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The resolve function now throws on external links.",
+          "topic": "Highlights",
+          "sha": "ee8047b443598d337f9b0a0098389fa8df001b87"
+        }
+      ]
     }
   ]
 }

@@ -390,6 +390,18 @@
           "sha": "eda8de765bcc738142677553613ac908a41b69e0"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The dev server now returns a 400 response for malformed request paths.",
+          "topic": "Highlights",
+          "sha": "5c189fefa5073082252c46f22234c229bf6b4b79"
+        }
+      ]
     }
   ]
 }

@@ -312,6 +312,30 @@
           "sha": "186995e81760874968c193fb793acd2edf2377b6"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Remote functions gain an experimental query.live function.",
+          "topic": "Highlights",
+          "sha": "055ac24d9dcbcda762bc35405eb1815fada98db7"
+        },
+        {
+          "kind": "New",
+          "text": "Remote functions can now use query.batch inside requested.",
+          "topic": "Forms and remote functions",
+          "sha": "5b28e23e304587b3974fd36fc0d3781330a9fe67"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Remote form fields created with the checkbox type and a value now work.",
+          "topic": "Forms and remote functions",
+          "sha": "a074dc1fc46ff4b24a6d2bc0f3532260b44a3305"
+        }
+      ]
     }
   ]
 }

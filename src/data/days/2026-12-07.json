@@ -443,6 +443,34 @@
           "sha": "89c19a33129ad453408dca056f77e6f313038be0"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "releases": [
+        "@sveltejs/kit@3.5.1",
+        "@sveltejs/adapter-node@6.0.7",
+        "@sveltejs/adapter-cloudflare@9.1.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "adapter-cloudflare now runs vite preview in workerd with the Cloudflare Vite plugin.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/adapter-cloudflare@9.1.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "adapter-node now serves static files of up to 64 KiB without a stream.",
+          "topic": "Performance",
+          "tag": "@sveltejs/adapter-node@6.0.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Assets read with read in dev now get the correct Content-Type, or none when the type is unknown.",
+          "topic": "Server and hooks",
+          "tag": "@sveltejs/kit@3.5.1"
+        }
+      ]
     }
   ]
 }

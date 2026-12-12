@@ -326,6 +326,24 @@
           "sha": "3b209b2cd7f43a23f45fde746ce01215e82a3d75"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "adapter-node and adapter-bun now support the ORIGIN environment variable.",
+          "topic": "Highlights",
+          "sha": "2fc8601433cf82a862134568a2adc6fb05371e4c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Data requests now resolve relative paths against the page URL.",
+          "topic": "Data loading",
+          "sha": "decaf66ff3198b70a4fafa0242f60c6a07481ee3"
+        }
+      ]
     }
   ]
 }

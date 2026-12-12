@@ -60,5 +60,11 @@
     "name": "Node.js",
     "repo": "nodejs/node",
     "description": "The JavaScript runtime for building servers, command-line tools and scripts."
+  },
+  {
+    "id": "sveltekit",
+    "name": "SvelteKit",
+    "repo": "sveltejs/kit",
+    "description": "The Svelte framework for building web apps, with routing, server rendering and adapters for any host."
   }
 ]

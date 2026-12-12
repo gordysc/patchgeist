@@ -200,6 +200,36 @@
           "sha": "fb5d01f2d1aa9ba9cf67ab6a4100a813c98fba14"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The universal node config now takes precedence over the server one.",
+          "topic": "Highlights",
+          "sha": "428ee1ae27543caa483c9532457b1855dbc10683"
+        },
+        {
+          "kind": "New",
+          "text": "Environment variables can now be validated with function validators.",
+          "topic": "Server and hooks",
+          "sha": "09774a27004853ecb5140fde9f40356b9bffb077"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Empty environment variables are no longer reported as missing.",
+          "topic": "Server and hooks",
+          "sha": "58f178999e172820bcb278be0c61e7f97b0396ac"
+        },
+        {
+          "kind": "Improved",
+          "text": "HTML escaping now matches only unpaired surrogates.",
+          "topic": "Security",
+          "sha": "6446f64b755ce6489f66c71961e43ad0d89e84eb"
+        }
+      ]
     }
   ]
 }

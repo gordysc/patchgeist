@@ -323,6 +323,18 @@
           "sha": "8ec2665e6eef09736008f6f76309196880e6f3ff"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Awaiting a remote function no longer triggers a false window.fetch warning in Firefox.",
+          "topic": "Highlights",
+          "sha": "cc9f767c505d50609bc40fd8c4a09795d5111a01"
+        }
+      ]
     }
   ]
 }

@@ -307,6 +307,36 @@
           "sha": "ec7a28f2e074f0ea16ecd4d2a3511b334fa4b0de"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "adapter-vercel now escapes prerendered paths used in Vercel route patterns.",
+          "topic": "Highlights",
+          "sha": "8a81718cd8b306dbe830210ada7249d8e2ae9e7b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-cloudflare now keeps prerendered paths with wildcards out of its routes file.",
+          "topic": "Adapters and deployment",
+          "sha": "afa2b1cd1382a728f72e1fe95b80a737ce124209"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Service worker sourcemaps are now preserved when env values are injected.",
+          "topic": "Build and tooling",
+          "sha": "6199ae1b22004fd2d384a3de34102a0cf70574a9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Errors for remote modules placed in server-only locations are now clearer.",
+          "topic": "Forms and remote functions",
+          "sha": "d695947d0f2b4654be07e2b54ff819fff99057c6"
+        }
+      ]
     }
   ]
 }

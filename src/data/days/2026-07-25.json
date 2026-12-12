@@ -168,6 +168,30 @@
           "sha": "fdcb1de9fea0c11a7fb11c797c2a338edeeef7dd"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Support for edge and Node 20 runtimes is removed.",
+          "topic": "Highlights",
+          "sha": "9a95ecd107e235c6861772716c89ec6f1a864f40"
+        },
+        {
+          "kind": "New",
+          "text": "goto now handles shallow routing, and pushState and replaceState are deprecated.",
+          "topic": "Routing and navigation",
+          "sha": "7a7833af90c0fa70c926cc84d61ca03f9db97bd2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fragment link validation now uses a Set to look up element ids.",
+          "topic": "Performance",
+          "sha": "6850fa56841afc8b1178fe16b6e61ffdfc854ab2"
+        }
+      ]
     }
   ]
 }

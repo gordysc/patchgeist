@@ -189,6 +189,18 @@
           "sha": "644ba1f7e6cc67d9b68083897abd7b602a3c548f"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit now re-exports browser and dev from esm-env.",
+          "topic": "Highlights",
+          "sha": "77213e72aa179427d3855ba14c20d6cb20032916"
+        }
+      ]
     }
   ]
 }

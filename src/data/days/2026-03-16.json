@@ -195,6 +195,18 @@
           "sha": "ab8dc2b84c2dff56dc666720c52080b3e809a8b8"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The deprecated inlineDynamicImports option warning no longer appears when using Vite 8.",
+          "topic": "Highlights",
+          "sha": "5e34a8c7fc8238af36486ce4c9a81aa0b3bb4ec1"
+        }
+      ]
     }
   ]
 }

@@ -202,6 +202,30 @@
           "sha": "241fb9a8f1b43277e24ae4f7171060b78975e0e5"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Remote forms now validate that all fields were created with form.fields.foo.as(...).",
+          "topic": "Highlights",
+          "sha": "7390dbe6ef8dff0a1cd923f96daef462a3ce68f2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Infinite refresh loops are now prevented.",
+          "topic": "Data loading",
+          "sha": "9d761c64e02c2dbcecd4f817740c8bd6ff29f270"
+        },
+        {
+          "kind": "Improved",
+          "text": "SvelteKit now checks the spelling of hook files.",
+          "topic": "Server and hooks",
+          "sha": "781205c41cc5696eb862e5c13356c301a0368983"
+        }
+      ]
     }
   ]
 }

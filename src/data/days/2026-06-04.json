@@ -284,6 +284,38 @@
           "sha": "5f727fdc89c06782652bfbf6a4d05ade1db3d2c8"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "releases": [
+        "@sveltejs/kit@2.63.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "SvelteKit now supports explicit environment variables.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/kit@2.63.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The $app/env/public module can now be used in service workers.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.63.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Sync no longer checks for svelte.config.js before running.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.63.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit now generates a placeholder tsconfig.json to silence warnings during sync.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@2.63.0"
+        }
+      ]
     }
   ]
 }

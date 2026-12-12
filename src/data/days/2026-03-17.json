@@ -260,6 +260,18 @@
           "sha": "f08e2e06eb382de9f4a7bc0578de6fdea5db47a4"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Remote functions now use hydratable and follow a more consistent model.",
+          "topic": "Highlights",
+          "sha": "03670ad1a5a54cc9813147b07233e1e76d1f938d"
+        }
+      ]
     }
   ]
 }

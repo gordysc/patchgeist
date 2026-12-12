@@ -140,6 +140,18 @@
           "sha": "47d2d620290f2301fe34ecf4190fb8a6f1cbfb1f"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Existing _headers rules are no longer overridden.",
+          "topic": "Highlights",
+          "sha": "821b5101b3c7f9731e4af92932736f564c7e9ab0"
+        }
+      ]
     }
   ]
 }

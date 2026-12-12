@@ -301,6 +301,18 @@
           "sha": "64820738972c21354c6c6abd96144d449054ac7d"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The adapter option moves into vite.config.ts.",
+          "topic": "Highlights",
+          "sha": "f09f84e7d3159ff5ba8bfdf24e8ad32bd313bcb0"
+        }
+      ]
     }
   ]
 }

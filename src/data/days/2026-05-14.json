@@ -205,6 +205,45 @@
           "sha": "b79c41d25220fdd87d296743fd4ad9b6499cb9f5"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "releases": [
+        "@sveltejs/kit@2.60.1",
+        "@sveltejs/kit@2.60.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Submit and hidden form fields now accept numbers and booleans.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/kit@2.60.0"
+        },
+        {
+          "kind": "New",
+          "text": "SvelteKit now warns about unread validation issues in form remote functions.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.60.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Concurrent query.batch calls no longer interfere with each other.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.60.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Navigation is now aborted after async rendering if it has become obsolete.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@2.60.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Queries are no longer refreshed on form submissions that cause a full-page reload.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.60.0"
+        }
+      ]
     }
   ]
 }

@@ -280,6 +280,18 @@
           "sha": "afc30b71a8f032ae02307d609d1e9a975a96748a"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The resolve function now accepts pathnames with query strings and hash fragments.",
+          "topic": "Highlights",
+          "sha": "5c79eb400a20f756e49773a28eb53fa4d29c0b94"
+        }
+      ]
     }
   ]
 }

@@ -327,6 +327,18 @@
           "sha": "df918c4de530f3880b1169b33f70d79167c7b8cf"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Forms no longer crash on nullish nested values.",
+          "topic": "Highlights",
+          "sha": "2a5ad53cb887dc9016a4866a37b51f2fb8a37c2d"
+        }
+      ]
     }
   ]
 }

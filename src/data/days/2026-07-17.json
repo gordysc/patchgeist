@@ -192,6 +192,51 @@
           "sha": "b8f81e9760ed97ab70c12b780ad2de08ba2326ea"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 19,
+      "releases": [
+        "@sveltejs/kit@2.70.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "defineEnvVars now lives in @sveltejs/kit/env.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/kit@2.70.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The $lib alias is removed in favor of #lib.",
+          "topic": "Build and tooling",
+          "sha": "5ca990646d886d184216995b01d10f5cc649ceed"
+        },
+        {
+          "kind": "Fixed",
+          "text": "CSRF protection is now enabled in builds with a non-production Node environment value.",
+          "topic": "Security",
+          "tag": "@sveltejs/kit@2.70.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The URL scheme check is now complete and covers data URLs.",
+          "topic": "Security",
+          "sha": "6ef811de9301decfcc961a3e3f73c077a50021c9"
+        },
+        {
+          "kind": "Improved",
+          "text": "A plugin is now skipped completely in the server environment, where it isn’t needed.",
+          "topic": "Performance",
+          "sha": "27780a8f97cafcecf76be2403d1c4e93af036866"
+        },
+        {
+          "kind": "Improved",
+          "text": "Import graph collection is now skipped outside client environments.",
+          "topic": "Performance",
+          "sha": "c026206eb1fa783c53e453ba32521e47bd33479d"
+        }
+      ]
     }
   ]
 }

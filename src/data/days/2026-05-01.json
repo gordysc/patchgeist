@@ -205,6 +205,62 @@
           "sha": "637a98adff0f39be2af62b9ced5f47316ee3b5ef"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "releases": [
+        "@sveltejs/kit@2.59.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "On the server, the promise returned from refresh now resolves once the refresh is added to the map, not when the remote function finishes running.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/kit@2.59.0"
+        },
+        {
+          "kind": "New",
+          "text": "Remote functions can now use query.batch inside requested.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.59.0"
+        },
+        {
+          "kind": "New",
+          "text": "Remote functions gain an experimental query.live function.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.59.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Calling updates with no arguments on a command or form invocation now means nothing gets updated.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.59.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Remote form fields created with the checkbox type and a default value now work.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.59.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Remote forms with defaults set through field.as with a text default now reset to those defaults after submission.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.59.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Queries now always get started correctly.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.59.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The output type of remote commands now unwraps the Promise.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@2.59.0"
+        }
+      ]
     }
   ]
 }

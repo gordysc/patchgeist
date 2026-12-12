@@ -333,6 +333,18 @@
           "sha": "4e207b1c3446ecbb722231d0736304ca88df6a2e"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "adapter-netlify split mode now supports optional params.",
+          "topic": "Highlights",
+          "sha": "f0678384edee7dafa542e13613e36f2cda0f3f63"
+        }
+      ]
     }
   ]
 }

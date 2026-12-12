@@ -201,6 +201,36 @@
           "sha": "85c31dfae1f7f7839d956747da9b0ba174780951"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The new paths.origin option is added and prerender.origin is removed.",
+          "topic": "Highlights",
+          "sha": "3b907d449a42f9d763cf8eaa6ac5a88975137011"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Server-only modules now include nested server directories under lib, not only the top-level lib server directory.",
+          "topic": "Security",
+          "sha": "7c040ba28e98ecbf38acbbf93653fc6c33a506ba"
+        },
+        {
+          "kind": "New",
+          "text": "Adapters can now pass in Vite plugins.",
+          "topic": "Build and tooling",
+          "sha": "97eb3247fc17a8ec6d2acfe854397eb6fe667617"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Deleting file inputs no longer allows prototype pollution.",
+          "topic": "Security",
+          "sha": "df32f6fe86cdd0b68b650e3e4631e5896453dcd3"
+        }
+      ]
     }
   ]
 }

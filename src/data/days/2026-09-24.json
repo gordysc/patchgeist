@@ -252,6 +252,18 @@
           "sha": "24b9ca9ecf2f2c04ddc01fca1ced53c369f71b9b"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The cookie options argument is now optional.",
+          "topic": "Highlights",
+          "sha": "5e119589bb8784cb43fd631afaa81b78b3ff6f36"
+        }
+      ]
     }
   ]
 }

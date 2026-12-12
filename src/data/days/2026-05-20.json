@@ -247,6 +247,18 @@
           "tag": "v26.2.0"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Remote queries now use an isomorphic cache.",
+          "topic": "Highlights",
+          "sha": "04171deeaf2864b8ce9525306b12b89b65e189a3"
+        }
+      ]
     }
   ]
 }

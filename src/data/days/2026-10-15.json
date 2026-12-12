@@ -420,6 +420,18 @@
           "sha": "724190cfdccd3a4d2e2dca5b0c5de188d04e39db"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Empty type output directories are now removed for removed routes.",
+          "topic": "Highlights",
+          "sha": "ff563253d3fea13e6985de5b88cdade70720ee61"
+        }
+      ]
     }
   ]
 }

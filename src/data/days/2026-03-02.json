@@ -291,6 +291,18 @@
           "sha": "88be44db0e45f2565eb37049bfaed21ff78794f8"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Remote functions that aren’t awaited in the template are no longer waited on.",
+          "topic": "Highlights",
+          "sha": "44503b45df4ff6d9a07980c89bf440d24bf13da6"
+        }
+      ]
     }
   ]
 }

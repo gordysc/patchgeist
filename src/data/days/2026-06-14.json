@@ -113,6 +113,38 @@
           "sha": "2b750782ac54cfe6d5b2067102d215cf784858a2"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "releases": [
+        "@sveltejs/kit@2.65.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The Vite development client code is no longer imported into builds that use a non-standard Node environment mode.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/kit@2.65.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Unused bundle and stylesheet files are no longer emitted when bundleStrategy is inline.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.65.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Queries are now reset before navigating when invalidateAll is set.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@2.65.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Assets now load correctly again for apps that use absolute paths.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.65.1"
+        }
+      ]
     }
   ]
 }

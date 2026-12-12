@@ -221,6 +221,18 @@
           "sha": "f8ab6107a45c9f0a7a859ab36dbf2ab00cd61122"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "optimizeDeps.entries is now posixified so Vite can scan routes on Windows.",
+          "topic": "Highlights",
+          "sha": "ccd3474411a179abac03c1b8310e8c25f7a3b1ae"
+        }
+      ]
     }
   ]
 }

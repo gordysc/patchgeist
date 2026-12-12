@@ -209,6 +209,126 @@
           "sha": "0c138da549b88ad828200be8bc23973180bc82ec"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 11,
+      "releases": [
+        "@sveltejs/kit@2.69.1",
+        "@sveltejs/kit@2.69.0",
+        "@sveltejs/adapter-node@5.5.7",
+        "@sveltejs/kit@2.68.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Param matcher files in a folder are removed in favor of a single params.js or params.ts file.",
+          "topic": "Highlights",
+          "sha": "7daf44551b6540244900a281a7bddd31241d65f3"
+        },
+        {
+          "kind": "New",
+          "text": "Remote forms now expose a submitted property.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.69.0"
+        },
+        {
+          "kind": "New",
+          "text": "The value of submit fields is now set when a form is submitted.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.68.0"
+        },
+        {
+          "kind": "New",
+          "text": "The RemoteFormEnhanceInstance and RemoteFormEnhanceCallback types are now exported.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@2.68.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Deleting file inputs no longer allows prototype pollution.",
+          "topic": "Security",
+          "tag": "@sveltejs/kit@2.69.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-node now adds an X-Accel-Buffering: no header to text/event-stream responses, so reverse proxies such as nginx don’t buffer streamed responses.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-node@5.5.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-node now deletes an existing socket file on startup.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-node@5.5.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resetting a form now clears its issues and touched states.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.69.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "fields.branch.issues() now returns undefined when only fields.branch.leaf has issues.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.69.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Native navigation is now skipped when __data.json returns a 404 on a static fallback page.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@2.68.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The pushState and replaceState warning now ignores third-party monkeypatches.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@2.68.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Form fields are now snapshotted when read.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.68.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The field prefix is now stripped before erroring on duplicate fields.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.68.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The form reset function is now called via the prototype.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.68.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The .ico files are now served with the image/x-icon Content-Type.",
+          "topic": "Adapters and deployment",
+          "sha": "82f38673765e5b561da70fca25e7a4e9e5fec33b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Config paths are now resolved only after the root is known.",
+          "topic": "Build and tooling",
+          "sha": "a248c9b6bd0593d0d28b7193fc14071944214dc3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Define values are now set on globalThis when running Vitest.",
+          "topic": "Build and tooling",
+          "sha": "a5bd7e22e94def2061f3dff9f7ff41f445cdb7a6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "An unhandled promise rejection is now prevented.",
+          "topic": "Other updates",
+          "tag": "@sveltejs/kit@2.69.1"
+        }
+      ]
     }
   ]
 }

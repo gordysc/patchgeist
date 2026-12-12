@@ -236,6 +236,18 @@
           "sha": "e09891c9090ce08ee753223e13bb6fa31e1c8705"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "fields.branch.issues() now returns undefined when only fields.branch.leaf has issues.",
+          "topic": "Highlights",
+          "sha": "fd628a57348d25fb433f63778e0239892ebb1da2"
+        }
+      ]
     }
   ]
 }

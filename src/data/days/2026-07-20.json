@@ -195,6 +195,42 @@
           "sha": "00917ba54c26ce02cb5bf869fd1d7affd8c19a54"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 19,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Special filename patterns for server-only and remote modules are now consistent.",
+          "topic": "Highlights",
+          "sha": "fefb3ae495cc1ec10e35be988b2878bfd880a62e"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The leading slash is removed from the AssetPath and Path types.",
+          "topic": "Types",
+          "sha": "2e713407deb22965777afb01cb8215013ef8bfd3"
+        },
+        {
+          "kind": "New",
+          "text": "A new $app/manifest module is available.",
+          "topic": "Routing and navigation",
+          "sha": "adc4c5be542ecf7da93ee8d0e90e9d13b952998b"
+        },
+        {
+          "kind": "New",
+          "text": "$app/paths can now be imported in service workers.",
+          "topic": "Routing and navigation",
+          "sha": "df7dc7219451bcc86a93e93188d78d664973d9ae"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Sourcemaps are now generated for remote modules.",
+          "topic": "Forms and remote functions",
+          "sha": "af15c6cab2fbfe6bae51dc1fa77a9271df996a47"
+        }
+      ]
     }
   ]
 }

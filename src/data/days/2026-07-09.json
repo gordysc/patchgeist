@@ -256,6 +256,30 @@
           "sha": "243905ae417a1aca330f9796f7173e92b520b1b6"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "page.url is now immutable at the type level.",
+          "topic": "Highlights",
+          "sha": "e1938c62348b8ccc83e186b1acad76a0a10cc9ea"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Deleted cookies are now excluded from cookies.getAll.",
+          "topic": "Server and hooks",
+          "sha": "0702baa58b2a4600e83b55ef4a85e9cbe3391a4f"
+        },
+        {
+          "kind": "New",
+          "text": "A missing file is now included in the package files list.",
+          "topic": "Packaging",
+          "sha": "9029942873483df5b4ce561553d0a7d26ff879f1"
+        }
+      ]
     }
   ]
 }

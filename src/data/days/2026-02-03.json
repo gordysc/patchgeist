@@ -266,6 +266,30 @@
           "tag": "v25.6.0"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The script injected by hydratable now works with CSP.",
+          "topic": "Highlights",
+          "sha": "0f38f498e0e7052db7b8cfe9ea892e7882a67b66"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit now navigates to hash links when a base element is present.",
+          "topic": "Routing and navigation",
+          "sha": "b1fc95966e0aeee689fdae71fa488c34b4806303"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The ordering of head elements is improved.",
+          "topic": "Other updates",
+          "sha": "37293a5c913b014e823bc823f2c8c6da38b88d6e"
+        }
+      ]
     }
   ]
 }

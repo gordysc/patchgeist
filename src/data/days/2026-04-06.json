@@ -236,6 +236,30 @@
           "sha": "4f08c6478d6ecd073c03536b8a6c473232e16c37"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Non-dynamic prerendered remote functions are treeshaken again.",
+          "topic": "Highlights",
+          "sha": "9766d28fb23140397958e0d8ac57704290bda2c6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Chrome DevTools workspaces requests now silently return a 404 in dev and preview.",
+          "topic": "Server and hooks",
+          "sha": "1527cf75d00bfd26c42de82c01e8c62cf2054724"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The inlineDynamicImports ignored with codeSplitting warning no longer appears when using Vite 8.",
+          "topic": "Build and tooling",
+          "sha": "c5f40c2e0aa3da2979a7cda60f1b573752d60075"
+        }
+      ]
     }
   ]
 }

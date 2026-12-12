@@ -343,6 +343,30 @@
           "sha": "8fc73417fbb685a7adc8ce12161b48f97072356b"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Cross-page form submissions now navigate.",
+          "topic": "Highlights",
+          "sha": "c66e589d9ba2dba7577c2c4857c8989dd65c066d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Split serverless functions each get a distinct name again after a regression.",
+          "topic": "Adapters and deployment",
+          "sha": "789d06d5fd9f4c675166b33cc1a631c28617bbfc"
+        },
+        {
+          "kind": "Fixed",
+          "text": "__route.js files are now generated as siblings of .html pages.",
+          "topic": "Build and tooling",
+          "sha": "10b2c6419378b0340728f66d60c3fd824ae64c56"
+        }
+      ]
     }
   ]
 }

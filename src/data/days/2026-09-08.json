@@ -288,6 +288,30 @@
           "sha": "51cb9f46a5308a26aad70dc8af117da34a14eba4"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "adapter-netlify can now split edge functions.",
+          "topic": "Highlights",
+          "sha": "4bbd0c48e69624e2026301076031a3fc84511d14"
+        },
+        {
+          "kind": "Fixed",
+          "text": "All client paths are now resolved through a single base and assets rule.",
+          "topic": "Build and tooling",
+          "sha": "4c812c808c6b62c78b89fb0021dcfe45e06afcc7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rendered client paths are now relative during development.",
+          "topic": "Build and tooling",
+          "sha": "9a4b343bd8ab0060dc624fbdd139155fc4a0a1dc"
+        }
+      ]
     }
   ]
 }

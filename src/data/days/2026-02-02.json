@@ -206,6 +206,63 @@
           "sha": "8e41b8d0c2d4e6312a6b8d2ebe17b7f211020532"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "releases": [
+        "@sveltejs/kit@2.50.2",
+        "@sveltejs/enhanced-img@0.10.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "enhanced-img now re-exports the Picture type from vite-imagetools.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/enhanced-img@0.10.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Inlined CSS now follows the paths.assets and paths.relative settings.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.50.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Script CSP nonces are now emitted when unsafe-inline is present and strict-dynamic is also present.",
+          "topic": "Security",
+          "tag": "@sveltejs/kit@2.50.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Batch resolvers now use validated arguments in both csr and ssr.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.50.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "CSS inlining now includes components that are conditionally rendered.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.50.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rest params with matchers now match only when the matcher matches.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@2.50.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Percent-encoded anchors are now handled properly during prerendering.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.50.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit now re-exports browser and dev from esm-env.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.50.2"
+        }
+      ]
     }
   ]
 }

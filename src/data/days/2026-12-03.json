@@ -620,6 +620,18 @@
           "sha": "9cf1a9c6c2182466554284ac47ff633377ba47c6"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "SvelteKit now supports TypeScript 7.1 and later for type generation and config validation.",
+          "topic": "Highlights",
+          "sha": "fc8b9cee843228a20ad4778472ded3a785f69ece"
+        }
+      ]
     }
   ]
 }

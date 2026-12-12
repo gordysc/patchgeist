@@ -284,6 +284,39 @@
           "sha": "cffbe79077c6c862375c0ad4d5b653bf99114150"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "releases": [
+        "@sveltejs/adapter-vercel@6.3.0",
+        "@sveltejs/kit@2.49.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit no longer shows a false overridden Vite config warning with Vitest 4.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/kit@2.49.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit now lists typescript as an optional peer dependency.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.49.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Deep-setting object properties now uses a hasOwn check.",
+          "topic": "Other updates",
+          "tag": "@sveltejs/kit@2.49.3"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "topic": "Other updates",
+          "tag": "@sveltejs/adapter-vercel@6.3.0"
+        }
+      ]
     }
   ]
 }

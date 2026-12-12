@@ -601,6 +601,71 @@
           "sha": "234efd70702e889cf3ad30be34ad0417afca8bdd"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 6,
+      "releases": [
+        "@sveltejs/kit@3.5.2",
+        "@sveltejs/adapter-cloudflare@10.0.0",
+        "@sveltejs/adapter-auto@10.0.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "adapter-cloudflare now configures Cloudflare Workers deployments with cloudflare.config.ts instead of a Wrangler configuration file.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/adapter-cloudflare@10.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "adapter-cloudflare replaces the platformProxy option with persistState and remoteBindings.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@10.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "adapter-cloudflare removes the config option and reads cloudflare.config.ts from the root of your Vite project.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@10.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "adapter-cloudflare now stores local bindings data in a v3 directory during vite dev, the same as vite preview.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@10.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "adapter-cloudflare now requires SvelteKit 3.4.0 or later.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@10.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "adapter-auto now requires SvelteKit 3.4.0 or later.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-auto@10.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "adapter-cloudflare now uses version 2 of the Cloudflare Vite plugin.",
+          "topic": "Adapters and deployment",
+          "sha": "ae12ffa7c113a7ebd7b704c5b2dcba0b91fc45db"
+        },
+        {
+          "kind": "New",
+          "text": "adapter-auto now uses adapter-cloudflare version 10.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-auto@10.0.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Early rejections of streamed data are now handled during hydration, client navigation and preloading.",
+          "topic": "Data loading",
+          "tag": "@sveltejs/kit@3.5.2"
+        }
+      ]
     }
   ]
 }

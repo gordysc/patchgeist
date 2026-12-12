@@ -289,6 +289,24 @@
           "sha": "fa703276104faa049acc4fa0944bcf8679dc34b6"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "ISR routes no longer handle remote function calls.",
+          "topic": "Highlights",
+          "sha": "3fdb3ad75e65ddea585f65dcd65830b838022fa7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The fields type is improved for generic components.",
+          "topic": "Types",
+          "sha": "2dd74c8c86ae4855c3e9d74d8cf241e86dcd5b36"
+        }
+      ]
     }
   ]
 }

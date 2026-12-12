@@ -123,6 +123,20 @@
           "sha": "df09b2a48c2d7ec805edb24ddc71d444509a1fb9"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "releases": [
+        "@sveltejs/kit@2.61.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Routes that both start and end with a route group are now matched correctly again.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/kit@2.61.1"
+        }
+      ]
     }
   ]
 }

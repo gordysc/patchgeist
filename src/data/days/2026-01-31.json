@@ -207,6 +207,24 @@
           "sha": "f6464c57f6d36894506ac92ef3e6951c999b5ed2"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "enhanced-img now exports the Picture type.",
+          "topic": "Highlights",
+          "sha": "1d90dc0fdb8da8f701222fe2896c45e29e658094"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Percent-encoded anchors are now handled properly during prerendering.",
+          "topic": "Build and tooling",
+          "sha": "dc629d5ceb7f87118d93a4d1d1fae79a0f2e7eee"
+        }
+      ]
     }
   ]
 }

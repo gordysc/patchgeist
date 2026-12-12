@@ -274,6 +274,30 @@
           "sha": "ff58f43f453a90602ed2ab9ee357f370a29787d5"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 22,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Pages now render instead of sibling endpoints that have no GET handler.",
+          "topic": "Highlights",
+          "sha": "53aa049a06ce7b053bdbe6484f05eecdb09d874e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Form actions and remote functions named after an Object.prototype member now return a 404.",
+          "topic": "Security",
+          "sha": "dba62390e96f9f40c55ddc203744138664742026"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The form reset function is now called via the prototype.",
+          "topic": "Forms and remote functions",
+          "sha": "21849601f5b3b552ee0c5628a5d39625c44ba7b9"
+        }
+      ]
     }
   ]
 }

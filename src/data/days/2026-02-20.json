@@ -187,6 +187,53 @@
           "sha": "ae4907ce6e3d7163d5611107d6dbbef17d9923f3"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 14,
+      "releases": [
+        "@sveltejs/adapter-netlify@6.0.3",
+        "@sveltejs/kit@2.53.0",
+        "@sveltejs/enhanced-img@0.10.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "adapter-netlify now writes output that conforms to the Netlify Frameworks API.",
+          "topic": "Highlights",
+          "sha": "0a194a04e7ee0e3d329dae8fd5bd4700ed6dcbd5"
+        },
+        {
+          "kind": "New",
+          "text": "SvelteKit now supports Vite 8.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.53.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-netlify now routes requests to server load functions correctly when configured to use split functions.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-netlify@6.0.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Queries refreshed in a form remote function are now applied when a redirect is thrown.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.53.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Form attachments now remove their event listeners on cleanup.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.53.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "enhanced-img now uses jpg as the fallback format when the source doesn’t have an alpha channel.",
+          "topic": "Images and assets",
+          "tag": "@sveltejs/enhanced-img@0.10.3"
+        }
+      ]
     }
   ]
 }

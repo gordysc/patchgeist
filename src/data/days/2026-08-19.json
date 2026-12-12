@@ -253,6 +253,36 @@
           "sha": "c79868f1020c0020ca0db328b90e267ba003c91c"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The preload filter for fonts now receives the source file name.",
+          "topic": "Highlights",
+          "sha": "bd36e0049ced1c47ec3be0754894af0aeeecf1bf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Load functions now rerun when the number of values of a tracked search parameter changes.",
+          "topic": "Data loading",
+          "sha": "a7f32aafa90d6ba3ad16565b6296995544d5a347"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Remote form validate() no longer throws if the form unmounts.",
+          "topic": "Forms and remote functions",
+          "sha": "2c179e9b19e1f0c23c1374cea404363a7c12acf3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Large streamed frames are now parsed in linear time.",
+          "topic": "Performance",
+          "sha": "289afbf3314f50d6160ca75bdf99ed8fbf88cc47"
+        }
+      ]
     }
   ]
 }

@@ -339,6 +339,24 @@
           "sha": "dfcfe251f869150dd655141e343a05d153e83e59"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "adapter-netlify no longer reads netlify.toml.",
+          "topic": "Highlights",
+          "sha": "8928077d0ccae08c548c6cefba41d8e0386d2b54"
+        },
+        {
+          "kind": "Fixed",
+          "text": "@opentelemetry/api is now externalised during build.",
+          "topic": "Build and tooling",
+          "sha": "7bf4fee6cb41f663429b447a491c361a846837fd"
+        }
+      ]
     }
   ]
 }

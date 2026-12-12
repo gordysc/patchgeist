@@ -277,6 +277,18 @@
           "sha": "a73cda9f232d7bc8301ad715a3b66c28ebe6234b"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Form attachments now remove their event listeners when they are cleaned up.",
+          "topic": "Highlights",
+          "sha": "6df9d332fd9647cfba92a677ad5e1bd87438937f"
+        }
+      ]
     }
   ]
 }

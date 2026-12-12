@@ -224,6 +224,59 @@
           "sha": "b0ae89c6c553e9c4f41f1c9e34c6e07b7253c956"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "releases": [
+        "@sveltejs/kit@2.50.1",
+        "@sveltejs/adapter-cloudflare@7.2.6",
+        "@sveltejs/adapter-node@5.5.2",
+        "@sveltejs/adapter-vercel@6.3.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "adapter-vercel now shows remote function calls under the /_app/remote route in observability.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/adapter-vercel@6.3.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-vercel ISR routes no longer handle remote function calls.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-vercel@6.3.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Assets imported by hooks.server and hooks.universal are now discovered correctly during the build.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.50.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The fields type is improved for generic components.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@2.50.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Links are now preloaded when their href changes.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@2.50.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-cloudflare now makes manifest paths relative when building the worker.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@7.2.6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-node now disables gzip and brotli when precompress is false.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-node@5.5.2"
+        }
+      ]
     }
   ]
 }

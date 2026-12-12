@@ -282,6 +282,24 @@
           "sha": "85df70eecc2b7a4c611608f3ffc371e3882ad1a4"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "adapter-netlify edge functions now support bare Node built-ins and .wasm and font files.",
+          "topic": "Highlights",
+          "sha": "13f6c912a159dec5e441627857655ce0305d8b34"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Relative imports in generated types now work with nodenext.",
+          "topic": "Types",
+          "sha": "4902434ca5c0da7930ac9fc09f9cb85cab674563"
+        }
+      ]
     }
   ]
 }

@@ -219,6 +219,132 @@
           "sha": "f6156ce0046ae78e6c10a8e1d72a420f1d65e16e"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 19,
+      "releases": [
+        "@sveltejs/kit@2.66.0",
+        "@sveltejs/adapter-vercel@6.3.4",
+        "@sveltejs/enhanced-img@0.11.0",
+        "@sveltejs/adapter-node@5.5.5"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "enhanced-img now exports the EnhancedImgAttributes type.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/enhanced-img@0.11.0"
+        },
+        {
+          "kind": "New",
+          "text": "enhanced-img now supports configurable image defaults and imagetools options.",
+          "topic": "Images and assets",
+          "sha": "f38da40339837fcfb10b6f6eb403b9919a3dfadc"
+        },
+        {
+          "kind": "New",
+          "text": "Prerendered .md and .mdx files are now precompressed.",
+          "topic": "Performance",
+          "tag": "@sveltejs/kit@2.66.0"
+        },
+        {
+          "kind": "New",
+          "text": "SvelteKit now warns when boolean inputs in form schemas aren’t made optional.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.66.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-vercel no longer lets missing immutable assets be cached as 404s for a year.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-vercel@6.3.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The active element is now blurred before the component updates during navigation, so blur and focusout handlers fire while the old component data is still valid.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@2.66.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Snapshots are now restored after afterNavigate callbacks.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@2.66.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Active for await consumers are now preserved across query.live reconnects.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.66.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A query.live reconnect no longer deadlocks invalidateAll() when a live query is offline or interrupted.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.66.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "query.live now keeps its last value when a stream completes without yielding on reconnect.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.66.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prerendering now prefers pages over endpoints.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.66.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The build now fails early if a route with both +page and +server is marked as prerenderable.",
+          "topic": "Build and tooling",
+          "sha": "4eabadca61440dfda690cdd4e8eeb0723fb94258"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preflight schemas now apply correctly when chained before for.",
+          "topic": "Forms and remote functions",
+          "sha": "276744da6585d743d720e8cbaa476bd67ac0fb48"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The base export from the service-worker module is now available during development.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.66.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The error page for a missing __data.json request now uses correct relative asset paths.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@2.66.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The generated tsconfig no longer sets types to node, avoiding errors when @types/node isn’t installed.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@2.66.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "enhanced-img now excludes imports containing a question mark from transformation.",
+          "topic": "Images and assets",
+          "tag": "@sveltejs/enhanced-img@0.11.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-node now bundles entrypoints alongside app code.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-node@5.5.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-node now logs the address it is actually listening on.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-node@5.5.5"
+        }
+      ]
     }
   ]
 }

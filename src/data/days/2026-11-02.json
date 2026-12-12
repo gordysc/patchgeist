@@ -224,6 +224,24 @@
           "sha": "12065411c9a4b0c8a8674d749ed940e3203d3a77"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Remote functions from packages now reuse their SSR results on hydration in dev.",
+          "topic": "Highlights",
+          "sha": "a03429c652cf1ff7bed98983769bd6fe589755de"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Range headers on static HEAD requests are now ignored.",
+          "topic": "Server and hooks",
+          "sha": "9d89a527371006066a31e91ccd540426e145b686"
+        }
+      ]
     }
   ]
 }

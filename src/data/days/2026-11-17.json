@@ -383,6 +383,130 @@
           "sha": "6a536f95f706d222883e0134472449162e93c8e8"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 16,
+      "releases": [
+        "@sveltejs/kit@3.3.1",
+        "@sveltejs/adapter-cloudflare@8.0.3",
+        "@sveltejs/kit@3.3.0",
+        "@sveltejs/adapter-node@6.0.4",
+        "@sveltejs/package@3.0.3",
+        "@sveltejs/kit@3.2.1",
+        "@sveltejs/adapter-vercel@7.0.4",
+        "@sveltejs/adapter-node@6.0.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Support for Cloudflare Pages has been removed.",
+          "topic": "Highlights",
+          "sha": "ff5fdddfc71d332a79beb86b96ea653fbd69a389"
+        },
+        {
+          "kind": "New",
+          "text": "SvelteKit now supports the Vite DevTools dock in dev.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@3.3.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Results of remote functions awaited in server load functions are no longer serialized into the page.",
+          "topic": "Data loading",
+          "tag": "@sveltejs/kit@3.3.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The return value of async load functions is now checked against App.PageData.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@3.2.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Valid types are now generated for route params whose names start with a digit, such as [2nd].",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@3.2.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Environment variables for route analysis and prerendering are now read after all adapter Vite config hooks have run.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@3.3.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit now respects a user-set build.cssMinify.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@3.3.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Routes are now scanned correctly on Windows when optimising dependencies.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@3.2.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The prerender crawler now finds links located after a quoted attribute value ending with a backslash.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@3.2.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "nopush is now omitted from preload Link headers so Chromium can use CDN Early Hints.",
+          "topic": "Server and hooks",
+          "tag": "@sveltejs/kit@3.2.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-cloudflare now applies the environment config from @cloudflare/vite-plugin during dev and build, so Node builtin CommonJS require calls work.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@8.0.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-cloudflare now populates process.env with Wrangler vars and local .dev.vars secrets during vite dev and vite build.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@8.0.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-node now replaces the port in the forwarded host with PORT_HEADER instead of appending a second one.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-node@6.0.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-vercel now supports all bundle strategies with Vercel Skew Protection.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-vercel@7.0.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-node now sets X-Accel-Buffering to no on text/event-stream responses whose content type has parameters, such as charset=utf-8.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-node@6.0.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "svelte-package now removes transformed output files when sources are deleted in watch mode.",
+          "topic": "Packaging",
+          "tag": "@sveltejs/package@3.0.3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pages now hash their encoded bytes for the ETag and send those same bytes as the body, skipping the hash when setHeaders sets an etag or the response is no-store.",
+          "topic": "Performance",
+          "tag": "@sveltejs/kit@3.2.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "SvelteKit now skips the ETag hash for a page that contains a CSP nonce.",
+          "topic": "Performance",
+          "tag": "@sveltejs/kit@3.2.1"
+        }
+      ]
     }
   ]
 }

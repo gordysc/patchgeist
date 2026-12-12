@@ -295,6 +295,39 @@
           "sha": "3e8aa7de27a16f315c5ee76bda9924a66e7514c1"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 10,
+      "releases": [
+        "@sveltejs/kit@2.69.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The experimental.handleRenderingErrors flag is removed.",
+          "topic": "Highlights",
+          "sha": "fa78efb626031497eecc3a88fa7b6f6da36eca0f"
+        },
+        {
+          "kind": "Breaking",
+          "text": "getRequest and setResponse are now synchronous.",
+          "topic": "Server and hooks",
+          "sha": "07c207ed919570d4ed4954f751056b4f838abdea"
+        },
+        {
+          "kind": "New",
+          "text": "Prerelease versions of kit-related packages can now be installed together.",
+          "topic": "Build and tooling",
+          "sha": "8d481fd7226048ca3241327cd37c9d1aeae911d2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Define values are now set on globalThis when running Vitest.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.69.2"
+        }
+      ]
     }
   ]
 }

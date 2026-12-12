@@ -304,6 +304,141 @@
           "sha": "4a13a62cf4e9fe9d961c8fd3d2df4994e37471e7"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 12,
+      "releases": [
+        "@sveltejs/adapter-auto@7.0.1",
+        "@sveltejs/enhanced-img@0.10.2",
+        "@sveltejs/adapter-netlify@6.0.0",
+        "@sveltejs/adapter-cloudflare@7.2.7",
+        "@sveltejs/enhanced-img@0.10.1",
+        "@sveltejs/kit@2.51.0",
+        "@sveltejs/adapter-node@5.5.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "In adapter-netlify 6, platform.context is now the modern Netlify Functions context.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/adapter-netlify@6.0.0"
+        },
+        {
+          "kind": "New",
+          "text": "adapter-netlify now uses the modern Netlify Functions API.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-netlify@6.0.0"
+        },
+        {
+          "kind": "New",
+          "text": "NavigationTarget in navigation callbacks now has a scroll property.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@2.51.0"
+        },
+        {
+          "kind": "New",
+          "text": "The script injected by hydratable now works with CSP.",
+          "topic": "Security",
+          "tag": "@sveltejs/kit@2.51.0"
+        },
+        {
+          "kind": "New",
+          "text": "adapter-netlify now allows configuring redirects in netlify.toml.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-netlify@6.0.0"
+        },
+        {
+          "kind": "New",
+          "text": "adapter-auto now uses adapter-netlify version 6.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-auto@7.0.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-netlify now populates App.Platform with the context property.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-netlify@6.0.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "from.scroll gives the scroll position at the moment navigation was triggered.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@2.51.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "to.scroll gives the scroll position that will be restored on back and forward navigations, and the final position after navigation in afterNavigate.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@2.51.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Redirecting in a remote function no longer triggers handleError.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.51.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "fetch now works when the URL is on the same host but differs from paths.base.",
+          "topic": "Data loading",
+          "tag": "@sveltejs/kit@2.51.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit now navigates to hash links when a base element is present.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@2.51.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The inner content warning is no longer shown when the children prop is forwarded.",
+          "topic": "Other updates",
+          "tag": "@sveltejs/kit@2.51.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preloads now come before styles.",
+          "topic": "Performance",
+          "tag": "@sveltejs/kit@2.51.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-node now validates the ORIGIN environment variable at startup.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-node@5.5.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-cloudflare now errors if _routes.json is in the static public directory.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@7.2.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-cloudflare now handles pathnames in the _redirects file correctly.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@7.2.7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "enhanced-img now uses vite-imagetools 9.0.3 to fix a caching bug.",
+          "topic": "Images and assets",
+          "tag": "@sveltejs/enhanced-img@0.10.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "enhanced-img generated code now uses import.meta.env.DEV instead of the erroneous import.meta.DEV.",
+          "topic": "Images and assets",
+          "tag": "@sveltejs/enhanced-img@0.10.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit now uses kit.files.src when generating tsconfig.json.",
+          "topic": "Types",
+          "sha": "ace2116d95e13293dbc1e26b5b7d780202fd02dd"
+        }
+      ]
     }
   ]
 }

@@ -266,6 +266,713 @@
           "sha": "5ebe0ebf65a195d4aaea9d4ef3f3a6b6c4bbb7a6"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "releases": [
+        "@sveltejs/package@3.0.0",
+        "@sveltejs/kit@3.0.0",
+        "@sveltejs/enhanced-img@1.0.0",
+        "@sveltejs/adapter-vercel@7.0.0",
+        "@sveltejs/adapter-static@4.0.0",
+        "@sveltejs/adapter-node@6.0.0",
+        "@sveltejs/adapter-netlify@7.0.0",
+        "@sveltejs/adapter-cloudflare@8.0.0",
+        "@sveltejs/adapter-bun@1.0.0",
+        "@sveltejs/adapter-auto@8.0.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "SvelteKit 3 requires Node 22.17 or newer.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "SvelteKit 3 requires Vite 8, which brings faster builds with Vite hook filters and more powerful adapters through the Vite environment API.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "SvelteKit now needs Vite 8.0.12 or newer, the first Vite 8 release bundling stable rolldown 1.0.0.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "SvelteKit 3 requires Svelte 5.56.4 or newer.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "TypeScript 6 is now the minimum supported version.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "SvelteKit 3 requires vite-plugin-svelte 7.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Svelte compiler options must now be passed through the Vite plugin.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The $lib alias is replaced by #lib, and the files.lib config option is removed.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The #lib definition is removed from paths, so module imports now need explicit file extensions.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The $app/stores module is removed; use $app/state instead.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "base, assets and resolveRoute are removed from $app/paths.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "A new kit.paths.origin option is added, while kit.prerender.origin and the adapter-node ORIGIN environment variable are removed.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Redirects to external URLs are now forbidden by default.",
+          "topic": "Security",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The deprecated CSRF checkOrigin option is removed; use trustedOrigins instead.",
+          "topic": "Security",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Cross-origin form submissions without a Content-Type header are now disallowed.",
+          "topic": "Security",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Query parameters beginning with x-sveltekit- are now rejected.",
+          "topic": "Security",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "SvelteKit now uses cookie v2, so cookie names must contain only ASCII characters.",
+          "topic": "Server and hooks",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The cookie path option now defaults to the root path.",
+          "topic": "Server and hooks",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Form action responses now use the HTTP status code returned from fail.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Enhanced cross-page form actions now navigate to the action page on success and failure, matching native form behavior.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "All errors now run through the handleError hook.",
+          "topic": "Server and hooks",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The handleError hook can now influence the response status code.",
+          "topic": "Server and hooks",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "handleValidationError is removed; remote function validation errors now go to handleError with kind set to validation.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Clicking a link to the current URL now refreshes all load functions and queries.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "SvelteKit now detects new deployments on data, remote and form action responses, tab focus and visibility changes, and version.pollInterval defaults to 1 hour.",
+          "topic": "Data loading",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "refreshAll is added and invalidateAll is deprecated.",
+          "topic": "Data loading",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Calling invalidate or invalidateAll during a navigation no longer aborts that navigation.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The noScroll and keepFocus options of goto are replaced by a single reset option, and the matching data attributes by data-sveltekit-reset.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "goto now rejects when given a URL that doesn’t resolve to a route in the app, as it already does for external URLs.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "preloadCode now takes a route ID instead of a pathname, and route IDs aren’t prefixed with paths.base.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "preloadData now has an error result type.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The delta property now exists only on popstate navigation events.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The $service-worker module is deleted.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Server-only directories (those with /server/ in the path) are now server-only everywhere in the project except src/routes and the assets directory.",
+          "topic": "Server and hooks",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Config exported from a universal route file now takes precedence over config from a server one.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The data-sveltekit- option value off is removed; use false instead.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Tracing moves out of the experimental namespace and the instrumentation flag is removed.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The preloadStrategy option is removed, and modulepreload is always used.",
+          "topic": "Performance",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "A new config.kit.output.linkHeaderPreload option preloads using the Link header.",
+          "topic": "Performance",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The @sveltejs/kit/node/polyfills export is removed.",
+          "topic": "Server and hooks",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "getRequest and setResponse are now synchronous.",
+          "topic": "Server and hooks",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The experimental.handleRenderingErrors flag is removed.",
+          "topic": "Server and hooks",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Remote function types move to $app/server.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Accessing event.url, event.params or event.route inside queries now throws an error.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Remote function files ending in .remote.ts or .remote.js are disallowed unless experimental.remoteFunctions is enabled.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The deprecated run method on live queries is removed.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The includeUntouched option of the experimental remote form validate method is renamed to all.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Env vars are now populated before instrumentation.server.js is evaluated, and the adapter instrumentation API is updated.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "createEntries is removed from the Builder object passed to adapter functions.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "builder.generateManifest is replaced by builder.generateServerInstance and builder.manifest.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Adapter Vite plugins are now separated into pre and post plugins.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "In development, CORS handling for static directory requests is delegated to Vite.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The generated tsconfig is now written to node_modules/$app/tsconfig.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Param matcher files in a params folder are removed in favor of a single params.js or params.ts file.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Special filename patterns are now handled consistently.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "RouteId now includes only routes that have a +page or +server file.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "defineParams and its associated types move to @sveltejs/kit/params.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "defineEnvVars moves to @sveltejs/kit/env.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Env-related types move to @sveltejs/kit/env.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Hooks-related types move to @sveltejs/kit/hooks.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Page, ReadonlyURL and ReadonlyURLSearchParams move from @sveltejs/kit to $app/state.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Navigation types such as BeforeNavigate, AfterNavigate, Navigation and GotoOptions move from @sveltejs/kit to $app/navigation.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "ActionResult and SubmitFunction move from @sveltejs/kit to $app/forms.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The Pathname type is renamed to Path and Asset to AssetPath.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The resolve function passed to handle is now typed to always return a Promise.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The Server constructor and SSRManifest are removed from the public types.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "page.url is now immutable at the type level.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The form.error type changes from any to App.Error or undefined.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "error(status, {...}) is deprecated in favor of error(status, message, {...}).",
+          "topic": "Server and hooks",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "204 responses now return no content.",
+          "topic": "Server and hooks",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The deprecated pragma header is removed from version polling for improved CORS support.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@3.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The official adapters now require SvelteKit 3.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-static@4.0.0"
+        },
+        {
+          "kind": "New",
+          "text": "adapter-bun is now a Bun-native adapter with static file serving and single-executable support.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-bun@1.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "adapter-bun requires Bun 1.4, which routes HEAD to GET handlers and settles stop() after a force close.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-bun@1.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "adapter-bun now builds the server with Vite and keeps production dependencies external, and buildOptions applies only to executables.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-bun@1.0.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-bun now builds apps that use server instrumentation.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-bun@1.0.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-bun now always bundles dev dependencies.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-bun@1.0.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-bun now bundles Svelte libraries listed in dependencies instead of externalising them.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-bun@1.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "adapter-vercel removes support for edge and Node 20 runtimes.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-vercel@7.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The edge function build target for adapter-vercel is now es2022.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-vercel@7.0.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-vercel omits ISR data endpoints for server-only routes.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-vercel@7.0.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-vercel now applies reroute results correctly for apps with split serverless functions.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-vercel@7.0.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-vercel passes the requested pathname, including any trailing slash, to ISR functions.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-vercel@7.0.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-vercel now awaits init on every request to prevent a race condition.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-vercel@7.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "adapter-cloudflare requires Wrangler 4.118.0 or newer.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@8.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "adapter-cloudflare removes platform.context in favour of platform.ctx.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@8.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "adapter-cloudflare removes the cloudflare platform object and emulates the cloudflare:workers module instead.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@8.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "adapter-cloudflare no longer uses the Workers Cache API and relies on Workers Caching instead.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@8.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "adapter-cloudflare upgrades @cloudflare/workers-types to 4.20260219.0.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@8.0.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-cloudflare now disposes the platform proxy when the Vite dev or preview server closes.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@8.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "adapter-netlify now writes output that conforms to the stable Netlify Frameworks API.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-netlify@7.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "adapter-netlify writes static files based on the publish adapter option instead of reading netlify.toml.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-netlify@7.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The edge function build target for adapter-netlify is now es2022.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-netlify@7.0.0"
+        },
+        {
+          "kind": "New",
+          "text": "adapter-netlify now supports the split and edge options together.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-netlify@7.0.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-netlify now applies reroute results correctly for apps with split serverless functions.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-netlify@7.0.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-netlify types for platform.context now work.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-netlify@7.0.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-netlify now includes utils.js in the published package files.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-netlify@7.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "adapter-node records its static assets at build time, so files added to the output afterwards aren’t served.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-node@6.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "adapter-node validates static assets with content-hash ETags and no longer sends Last-Modified.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-node@6.0.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "adapter-node serves static assets only to GET and HEAD requests.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-node@6.0.0"
+        },
+        {
+          "kind": "New",
+          "text": "adapter-node serves static assets from tables recorded at adapt time instead of using sirv.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-node@6.0.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-node prevents scheme-like path segments from causing off-site trailing-slash redirects.",
+          "topic": "Security",
+          "tag": "@sveltejs/adapter-node@6.0.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-node serves static files with the Content-Type recorded in the manifest.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-node@6.0.0"
+        },
+        {
+          "kind": "New",
+          "text": "adapter-node has better error logging.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-node@6.0.0"
+        },
+        {
+          "kind": "New",
+          "text": "adapter-auto adds zero-config deployment support for Render.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-auto@8.0.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-auto converts the resolved adapter path to a file URL before importing, so builds work on Windows.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-auto@8.0.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-static avoids caching immutable asset 404s when configured for Vercel.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-static@4.0.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-static now matches adapter-vercel’s prerendered redirect handling when deploying to Vercel.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-static@4.0.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "enhanced-img now evaluates dynamic image source expressions once.",
+          "topic": "Images and assets",
+          "tag": "@sveltejs/enhanced-img@1.0.0"
+        },
+        {
+          "kind": "New",
+          "text": "svelte-package now transforms import aliases into relative imports in files.",
+          "topic": "Packaging",
+          "tag": "@sveltejs/package@3.0.0"
+        },
+        {
+          "kind": "New",
+          "text": "svelte-package warns when a .server. file or a file in a server directory is used without importing a server-only module.",
+          "topic": "Packaging",
+          "tag": "@sveltejs/package@3.0.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "svelte-package rewrites .ts extensions in import.meta.glob patterns when rewriteRelativeImportExtensions is enabled.",
+          "topic": "Packaging",
+          "tag": "@sveltejs/package@3.0.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "svelte-package emits declarations when the tsconfig lives above the package root.",
+          "topic": "Packaging",
+          "tag": "@sveltejs/package@3.0.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "svelte-package imports resolved peer dependencies as file URLs so project-relative resolution works on Windows.",
+          "topic": "Packaging",
+          "tag": "@sveltejs/package@3.0.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "svelte-package declares typescript as an optional peer dependency so it works under strict node-linkers.",
+          "topic": "Packaging",
+          "tag": "@sveltejs/package@3.0.0"
+        }
+      ]
     }
   ]
 }

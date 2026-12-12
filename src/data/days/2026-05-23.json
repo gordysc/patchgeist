@@ -166,6 +166,18 @@
           "sha": "c9dbb866838f7f175ee42aaa38f72af436859475"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Routes that both start and end with a route group are now found again.",
+          "topic": "Highlights",
+          "sha": "131fdc7f86fa8e6c65eacde3d9092321154a9d85"
+        }
+      ]
     }
   ]
 }

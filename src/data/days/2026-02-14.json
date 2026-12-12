@@ -195,6 +195,24 @@
           "sha": "7215ea428cfa2e21817126cdb5437640805a1e64"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new match function maps a path back to a route, the opposite of resolve.",
+          "topic": "Highlights",
+          "sha": "e7cbc785ce625c8b7cc2485573aa110798918f8a"
+        },
+        {
+          "kind": "New",
+          "text": "resolve is now typed with the correct trailing slash option.",
+          "topic": "Types",
+          "sha": "0e3e4f637195cea3ef473b5aa91e14d3b50fa39d"
+        }
+      ]
     }
   ]
 }

@@ -232,6 +232,24 @@
           "sha": "4d7996fb5629e79d8183e4db015cc2b35d65cfdd"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The $app/env/public module can now be used in service workers.",
+          "topic": "Highlights",
+          "sha": "00d81fab618435bac95b1bacb5e9734b61ba1af6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A loophole in how $app/env/public could be imported is now closed.",
+          "topic": "Build and tooling",
+          "sha": "9cdca56634c24c56e5bca25d26b03d46b3ef8e9c"
+        }
+      ]
     }
   ]
 }

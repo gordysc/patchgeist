@@ -145,6 +145,36 @@
           "sha": "bf246cf4b5b157c81a093f1feb9c9c814d030b2f"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Remote function invocations in dev server logs are now clickable links.",
+          "topic": "Highlights",
+          "sha": "9c1eda464162fb9103dbdaf31b2ec9fe7c83fdf6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-vercel now serves prerendered pages when paths.base is set.",
+          "topic": "Adapters and deployment",
+          "sha": "80332ba7cd9c674138de9fc5a6a7a737131caa18"
+        },
+        {
+          "kind": "Fixed",
+          "text": "navigation.from is now null at start when SSR is disabled.",
+          "topic": "Routing and navigation",
+          "sha": "2dce9ca44d234a47962712e4eca73edaca40bd99"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Inline assets are now read using their UTF-8 byte length.",
+          "topic": "Build and tooling",
+          "sha": "695392cdd184ad172b72bc0f96a89665532cc174"
+        }
+      ]
     }
   ]
 }

@@ -347,6 +347,30 @@
           "sha": "28994575bcd7a7f10d1c9ca1046c8391571f9448"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "SvelteKit now rejects query parameters beginning with x-sveltekit-.",
+          "topic": "Highlights",
+          "sha": "8efeeb3dea17c6dd3a1cdf55fc25ba0a53e6ee4c"
+        },
+        {
+          "kind": "New",
+          "text": "Form fields named after Object prototype properties are now supported.",
+          "topic": "Forms and remote functions",
+          "sha": "09b8de849561b5c81112dbe029e9279e8184903c"
+        },
+        {
+          "kind": "New",
+          "text": "Static assets are now served from the build manifest.",
+          "topic": "Server and hooks",
+          "sha": "68791be662e01afd7235e1eb6a2b6b7acf332b17"
+        }
+      ]
     }
   ]
 }

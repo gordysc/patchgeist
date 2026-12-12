@@ -316,6 +316,18 @@
           "sha": "f344e7f552e3656bd37517151c5dc87d22b33771"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The server now responds with a 500 on unexpected request errors.",
+          "topic": "Highlights",
+          "sha": "bd4731f4a3f2d02f7c5353086717840ae84f5c60"
+        }
+      ]
     }
   ]
 }

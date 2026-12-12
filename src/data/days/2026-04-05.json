@@ -116,6 +116,30 @@
           "sha": "dec597354bd5e6cee40d71bd64e15bdb8de62cf6"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "SvelteKit now supports the trusted types CSP.",
+          "topic": "Highlights",
+          "sha": "aa466ec8de3a6481c20bed250b9e958e8d69985c"
+        },
+        {
+          "kind": "New",
+          "text": "The submit function now returns a boolean indicating whether the submission was valid.",
+          "topic": "Forms and remote functions",
+          "sha": "3290a0ce0c6d85d1c581b7305543f021e1ddf6e2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Form value types now handle select fields that allow multiple values.",
+          "topic": "Types",
+          "sha": "180b6e812f68a66a369e664c2f135864b70c2ed6"
+        }
+      ]
     }
   ]
 }

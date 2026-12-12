@@ -283,6 +283,40 @@
           "sha": "01008ba75dc0f9da3a4cab4a25ca5422af68c887"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 4,
+      "releases": [
+        "@sveltejs/kit@3.0.1",
+        "@sveltejs/adapter-netlify@7.0.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "SvelteKit now emits a span for +server handlers when tracing is enabled.",
+          "topic": "Highlights",
+          "sha": "51a4e0ba90fa0e5f42e2c7b116bf7e421714c36f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-netlify now supports bare Node built-in imports and .wasm and font files in edge functions.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-netlify@7.0.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Relative imports in generated types now work with nodenext module resolution.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@3.0.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Unchanged generated files are now left alone, and changed ones are replaced atomically.",
+          "topic": "Build and tooling",
+          "sha": "9b5654340f3bb25f0093ab222e00f3d2b93f7799"
+        }
+      ]
     }
   ]
 }

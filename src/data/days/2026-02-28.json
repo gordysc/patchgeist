@@ -155,6 +155,20 @@
           "sha": "6a3d358ca4111c8b43070d5e838d599bdff48d55"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "releases": [
+        "@sveltejs/kit@2.53.4"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit no longer triggers a Vite warning about the unknown codeSplitting option.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/kit@2.53.4"
+        }
+      ]
     }
   ]
 }

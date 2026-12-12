@@ -286,6 +286,38 @@
           "sha": "8db9d43c456bb4ef815b21f9337dcb55d6c91b13"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "releases": [
+        "@sveltejs/kit@2.57.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The body size limit is now enforced on chunked requests.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/kit@2.57.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Redirect inputs are now validated more thoroughly.",
+          "topic": "Security",
+          "tag": "@sveltejs/kit@2.57.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Form default values are now used as fallbacks.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.57.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Form typings are now relaxed for union types.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@2.57.1"
+        }
+      ]
     }
   ]
 }

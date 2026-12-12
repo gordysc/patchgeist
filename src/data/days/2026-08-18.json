@@ -265,6 +265,39 @@
           "sha": "cf30b2e2c710a75c625dd82f8e575a9e39d7b1c8"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 9,
+      "releases": [
+        "@sveltejs/kit@2.70.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Data requests to non-existent routes now return the root layout’s server data for the error page.",
+          "topic": "Highlights",
+          "sha": "6bfccdedeefc3df216b050001ae118cd2dbfdcc2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit no longer eagerly reads $app/state dependencies during module initialization.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@2.70.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Vite preview now preserves paths.base when redirecting a prerendered page to the correct trailing slash.",
+          "topic": "Build and tooling",
+          "sha": "9a910f3f5297123b2808b74579d558376b78cf86"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Route filename suggestions now only recommend a + prefix when it’s valid for the file’s extension.",
+          "topic": "Routing and navigation",
+          "sha": "17123bfac392e8941ece37278ee35ba347fe9219"
+        }
+      ]
     }
   ]
 }

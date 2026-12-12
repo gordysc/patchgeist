@@ -192,6 +192,24 @@
           "sha": "3abf65fc3edef8f28f7fe85adf2c2f23882f9167"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "adapter-vercel now ignores EEXIST errors when symlinking traced files.",
+          "topic": "Highlights",
+          "sha": "b817dc05a01a48cf220c72d827c9eb5c9e196df0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Cached fetch responses are now reused when a cross-origin URL isn’t in canonical form.",
+          "topic": "Server and hooks",
+          "sha": "d8efec6d33c4a84bf9d2caade5896bf175a2f83a"
+        }
+      ]
     }
   ]
 }

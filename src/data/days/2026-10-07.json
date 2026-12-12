@@ -402,6 +402,18 @@
           "sha": "a7e9f3b3aeb1331774c3595369e7eda201135932"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit no longer warns about Storybook’s Vite plugins that use transformIndexHtml.",
+          "topic": "Highlights",
+          "sha": "3bc9234a3a556c85eb0ccd4947a4340046d29e15"
+        }
+      ]
     }
   ]
 }

@@ -161,6 +161,18 @@
           "sha": "9a9f7e87b8f63eac51604d04ce014531a693d7c0"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Schema validation failure logs now include the remote function name and its declaration file.",
+          "topic": "Highlights",
+          "sha": "caebdb0da1b82f13fe1787c1311c4e112e61cb71"
+        }
+      ]
     }
   ]
 }

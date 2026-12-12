@@ -182,6 +182,81 @@
           "sha": "fa0aadc271e924914b548acde1950d636eca1e8e"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 9,
+      "releases": [
+        "@sveltejs/kit@2.61.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The run method is removed from remote queries on both client and server; await the query directly instead, which now works everywhere.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/kit@2.61.0"
+        },
+        {
+          "kind": "New",
+          "text": "Remote queries can now be awaited in any context, including event handlers, module scope and async callbacks, and share one cache with reactive subscribers.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.61.0"
+        },
+        {
+          "kind": "New",
+          "text": "Form remote function instances now have a programmatic submit method.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.61.0"
+        },
+        {
+          "kind": "New",
+          "text": "Form remote function instances are now passed into the enhance callback.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.61.0"
+        },
+        {
+          "kind": "New",
+          "text": "Live query instances are now async-iterable.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.61.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Submit and hidden form fields now send a true value to the server correctly.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.61.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Optional route params now support exactOptionalPropertyTypes.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@2.61.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Binary form deserialization no longer depends on the Content-Length header.",
+          "topic": "Forms and remote functions",
+          "sha": "95ca921c82837bb55373f91b9a90d76854c90e89"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit now prefers the default error page when it fails to decode the URL pathname.",
+          "topic": "Server and hooks",
+          "tag": "@sveltejs/kit@2.61.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Builds no longer warn about undefined universal hooks.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.61.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The app payload is now resolved without checking the Node environment mode.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.61.0"
+        }
+      ]
     }
   ]
 }

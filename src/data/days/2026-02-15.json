@@ -163,6 +163,39 @@
           "sha": "eafda6f52671197b7b03a3a457f61c7c4c517926"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 2,
+      "releases": [
+        "@sveltejs/kit@2.52.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The new match function maps a path back to a route id and its params.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/kit@2.52.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Navigating to a URL-supplied anchor now respects scroll-margin.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@2.52.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "resolve now narrows types to follow trailing slash page settings.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@2.52.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "precompress now includes .txt files.",
+          "topic": "Adapters and deployment",
+          "sha": "1bae374e2e106eb82502afd1ddf0167d66f224a1"
+        }
+      ]
     }
   ]
 }

@@ -367,6 +367,30 @@
           "sha": "cefd87f3557ce7bee0550050f39349ebe5c8bd10"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "NavigationTarget now has a scroll property.",
+          "topic": "Highlights",
+          "sha": "c690579620e131cd077ded0bc8e55090d3681d35"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-node now validates the ORIGIN environment variable at startup.",
+          "topic": "Adapters and deployment",
+          "sha": "80f5bbc00b49ee141143ae033c2aa576431807b8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pathnames in the _redirects file are now handled correctly.",
+          "topic": "Adapters and deployment",
+          "sha": "b9da77cc805eed0a32bb02915dd757ab9b0006a8"
+        }
+      ]
     }
   ]
 }

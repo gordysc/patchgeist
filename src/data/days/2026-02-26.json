@@ -278,6 +278,46 @@
           "sha": "2e1265a4443ef00dad08f0da96b9e10874b14d86"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 22,
+      "releases": [
+        "@sveltejs/kit@2.53.3",
+        "@sveltejs/adapter-node@5.5.4"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The deprecated CSRF config option has been removed.",
+          "topic": "Highlights",
+          "sha": "87603d13d009cada171c9b5d5daad5adad4f72de"
+        },
+        {
+          "kind": "Breaking",
+          "text": "SvelteKit no longer provides Node polyfills.",
+          "topic": "Server and hooks",
+          "sha": "ba36148577ed0bc2675034a3d57001d71d328cd1"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The deprecated pragma header has been removed.",
+          "topic": "Server and hooks",
+          "sha": "d54597018308068aea5268e6c45b26398cd57607"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Overlapping file metadata is now prevented in remote function forms.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.53.3"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "topic": "Other updates",
+          "tag": "@sveltejs/adapter-node@5.5.4"
+        }
+      ]
     }
   ]
 }

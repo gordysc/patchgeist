@@ -225,6 +225,30 @@
           "sha": "0f5cb92cf35297d40d9d13b1982f920c3ba31ac8"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "adapter-netlify now names serverless function files by index, so routes that differ only by punctuation no longer override each other.",
+          "topic": "Highlights",
+          "sha": "1c8b0348c33a137ceb9cdf514f0fd2b98b80fc60"
+        },
+        {
+          "kind": "Fixed",
+          "text": "HEAD requests are now answered without a body.",
+          "topic": "Server and hooks",
+          "sha": "c9f54b5d66acd9443d36b0ae9aa0a656809bd7f9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-netlify now copies _redirects when deploying edge functions.",
+          "topic": "Adapters and deployment",
+          "sha": "cf71080d10dd5c86fe27d6f3f6bff2b35718ddb9"
+        }
+      ]
     }
   ]
 }

@@ -375,6 +375,36 @@
           "sha": "726d4d4b00edc261b75fcf25842c120f1dc09339"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "adapter-node now sets X-Accel-Buffering on text/event-stream responses that have content type parameters.",
+          "topic": "Highlights",
+          "sha": "c2ebcf56449db63498fbf1c91822f199baea4a07"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Route params whose names aren’t valid identifiers are now quoted.",
+          "topic": "Types",
+          "sha": "089db3f6e460dbe16a1f32caa181ef6b2fa374b7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The prerender crawler no longer treats backslashes as escapes in attribute values.",
+          "topic": "Build and tooling",
+          "sha": "b7e552b70a39787bf32a63f7d42d07afbf154b92"
+        },
+        {
+          "kind": "Improved",
+          "text": "SvelteKit now skips the page ETag hash when the page contains a CSP nonce.",
+          "topic": "Performance",
+          "sha": "674a5d1e0b716a7ff177abb8d6261791f672d285"
+        }
+      ]
     }
   ]
 }

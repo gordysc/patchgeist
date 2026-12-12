@@ -291,6 +291,18 @@
           "sha": "83f5cc74fcf63c90a06651616deb7a059c7a2870"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Remote form redirects now handle the form’s target attribute.",
+          "topic": "Highlights",
+          "sha": "56fa4fa31d5a11278d1f6f5291d0c9e8e39a9e0a"
+        }
+      ]
     }
   ]
 }

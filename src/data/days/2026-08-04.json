@@ -279,6 +279,36 @@
           "sha": "3fc98b802ec22f86b0973e601f24a8cd1c354b63"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The Cloudflare adapter’s automatic worktop caching is removed.",
+          "topic": "Highlights",
+          "sha": "698c4a72ef53551026f3db108aa7423b343f4abc"
+        },
+        {
+          "kind": "Breaking",
+          "text": "preloadCode now takes a route ID instead of a pathname, and match pre-resolves loaders.",
+          "topic": "Routing and navigation",
+          "sha": "f70f679143d4330b6d3b7d0e690145b5487df97f"
+        },
+        {
+          "kind": "New",
+          "text": "SvelteKit now warns when naively proxying requests whose responses have a content-encoding header.",
+          "topic": "Server and hooks",
+          "sha": "9f06b3ac78be30d27b07fc00ea40bda493c573aa"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-auto now works on Windows by importing the detected adapter via a file URL.",
+          "topic": "Adapters and deployment",
+          "sha": "60057c1d2a1e6429e5f315d587ebc01baef6dc94"
+        }
+      ]
     }
   ]
 }

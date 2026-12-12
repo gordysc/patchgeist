@@ -225,6 +225,36 @@
           "sha": "a9377589276f8bc4a927db7105cc87db8c1aa152"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 12,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "SvelteKit now requires Node 22.17.",
+          "topic": "Highlights",
+          "sha": "c7369a148169dfd51af150c461ff266977b6befd"
+        },
+        {
+          "kind": "New",
+          "text": "$app/manifest routes now carry page and endpoint flags, and new PageRouteId and EndpointRouteId types improve route typings.",
+          "topic": "Routing and navigation",
+          "sha": "0624b2678efd41223f70972f7bff2d81d4a5c7f9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Object.prototype members are no longer treated as param matchers.",
+          "topic": "Routing and navigation",
+          "sha": "58f47eb94016c5405829667bbc873e027c7b363c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Unicode escape sequences above ffff are now decoded correctly.",
+          "topic": "Other updates",
+          "sha": "a70cc4f2ca24e7099c898456085ffe18d191657e"
+        }
+      ]
     }
   ]
 }

@@ -291,6 +291,18 @@
           "sha": "e06b0f13504286d559cf1cfb3b53d06f57e4afba"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Directories are now walked and copied without a stat call per file.",
+          "topic": "Highlights",
+          "sha": "0876d633145088c7a5213e9f530cf2fed96ce35d"
+        }
+      ]
     }
   ]
 }

@@ -284,6 +284,39 @@
           "sha": "506a5656958935ef1f88d1d83cadfc88d6a2c476"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 13,
+      "releases": [
+        "@sveltejs/adapter-cloudflare@8.0.4"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Text in server code can no longer cause local files to be published.",
+          "topic": "Highlights",
+          "sha": "6654b76b6d03e9d04bdfdb443ae03c632e166e98"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-cloudflare now supports .wasm imports during development and build.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@8.0.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-bun now uses a relative Location header when redirecting prerendered pages to their trailing-slash form.",
+          "topic": "Adapters and deployment",
+          "sha": "efced484bbbd3fbbf0419b9117fef3474118d241"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-node now only uses the port header setting when the forwarded host has no port.",
+          "topic": "Adapters and deployment",
+          "sha": "76a87145fa6af3dcebc30687151cbd5ea90cf619"
+        }
+      ]
     }
   ]
 }

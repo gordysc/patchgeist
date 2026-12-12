@@ -208,6 +208,30 @@
           "sha": "d6cd5c19cf22e6b2391aafa722f400677b68c7ad"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "invalidate and invalidateAll are now deprecated.",
+          "topic": "Highlights",
+          "sha": "8293144b6fbfff9f97cdb1d2224a5eaa04c84fc4"
+        },
+        {
+          "kind": "New",
+          "text": "SvelteKit now warns when a .server. file or a file in a server directory doesn’t import a server-only module.",
+          "topic": "Server and hooks",
+          "sha": "065ce4a4dca81cbaaa1b9e133714052e18854ea2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "CSS URL references now stay absolute when paths.relative is false.",
+          "topic": "Build and tooling",
+          "sha": "5c38e515db7fbb92e5ae01db84b4f0040a02f187"
+        }
+      ]
     }
   ]
 }

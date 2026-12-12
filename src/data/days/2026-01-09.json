@@ -239,6 +239,45 @@
           "sha": "8ae0429162d7984b3328eacbebf3a5ff96693a44"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 7,
+      "releases": [
+        "@sveltejs/kit@2.49.4"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Experimental remote form functions no longer have buttonProps.",
+          "topic": "Highlights",
+          "sha": "4f9870dd9d8bca40352f647863b9a79e2488295e"
+        },
+        {
+          "kind": "New",
+          "text": "adapter-node can now set keepAliveTimeout and headersTimeout through environment variables.",
+          "topic": "Adapters and deployment",
+          "sha": "7a65b7a7326722cb236efcee81b43aecc28d24e0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Forking preloads now sits behind the experimental.forkPreloads option.",
+          "topic": "Performance",
+          "tag": "@sveltejs/kit@2.49.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Instrumentation is now supported when running vite preview.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.49.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "URLSearchParams now supports the has(name, value) overload.",
+          "topic": "Other updates",
+          "tag": "@sveltejs/kit@2.49.4"
+        }
+      ]
     }
   ]
 }

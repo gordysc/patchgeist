@@ -177,6 +177,24 @@
           "sha": "ff200e39938eb76cd112955bcf9e1017addbf168"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Instrumentation is now supported when running vite preview.",
+          "topic": "Highlights",
+          "sha": "7237e8d26fbaa659559183d0a8735c1d8614f620"
+        },
+        {
+          "kind": "New",
+          "text": "URLSearchParams now supports the has(name, value) overload.",
+          "topic": "Other updates",
+          "sha": "0c0a906dd44efc0b12636936d6fdb8b424f0c65f"
+        }
+      ]
     }
   ]
 }

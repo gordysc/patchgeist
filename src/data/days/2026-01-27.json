@@ -170,6 +170,24 @@
           "sha": "e15541524280039c6f325093630d75baeb55e3d3"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Batch resolvers now use validated arguments.",
+          "topic": "Highlights",
+          "sha": "43bfc6f07e7094354b11789f4259f8630189ab2d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "CSS URLs are now correct when client stylesheets are inlined.",
+          "topic": "Build and tooling",
+          "sha": "52965cfb59dabd54a86e270cead5e090f469f2be"
+        }
+      ]
     }
   ]
 }

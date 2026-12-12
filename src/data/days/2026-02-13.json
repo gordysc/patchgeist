@@ -289,6 +289,36 @@
           "sha": "e68768045781b2ed2ab5255a97fb71d3fafe7b84"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "SvelteKit now requires Node 22.",
+          "topic": "Highlights",
+          "sha": "caf3a18de6581ab7d454d6fa8ad37ebdbdef95e6"
+        },
+        {
+          "kind": "Breaking",
+          "text": "SvelteKit now uses cookie v1.",
+          "topic": "Other updates",
+          "sha": "cb9d416d05266b6237f2856fb94df5b8a9b04279"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The preloadStrategy option has been removed.",
+          "topic": "Build and tooling",
+          "sha": "4777827246727045cf0209399751377564e7951d"
+        },
+        {
+          "kind": "New",
+          "text": "svelte.config.js is now included in the generated tsconfig.json.",
+          "topic": "Types",
+          "sha": "71e82053ace295607290b5c719f57b6f17ef9bd8"
+        }
+      ]
     }
   ]
 }

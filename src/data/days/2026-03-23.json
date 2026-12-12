@@ -185,6 +185,18 @@
           "sha": "2263b4d6f1dbb8c9355184899e4970359aa8ab13"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Form fields of every type now accept a second value.",
+          "topic": "Highlights",
+          "sha": "00369db2f3e89d459dac95be7eba2b2c4da081df"
+        }
+      ]
     }
   ]
 }

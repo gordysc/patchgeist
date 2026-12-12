@@ -413,6 +413,36 @@
           "sha": "0f2a5394a505f0751283490f50ec65a49158b39a"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Server-side route resolution no longer loads code from another origin.",
+          "topic": "Highlights",
+          "sha": "dd63fd1a2e52221e2024e3c59d6d15f7f0afca64"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The server no longer crashes when a text/event-stream response has immutable headers.",
+          "topic": "Server and hooks",
+          "sha": "9435bad75a19248877f63908a3e8e1f2a7603277"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A reroute that rewrites a malformed pathname now returns a 400 response instead of throwing.",
+          "topic": "Server and hooks",
+          "sha": "1d21a3b0beca23f044f02789926e011a904f8959"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Separate non-exported query.batch functions no longer share a batch.",
+          "topic": "Forms and remote functions",
+          "sha": "352981356b22f775b0fbe6475fd19c7680ab5c9a"
+        }
+      ]
     }
   ]
 }

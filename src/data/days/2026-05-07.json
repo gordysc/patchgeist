@@ -333,6 +333,24 @@
           "sha": "4f44c6f5fe03a174cbb4b5fbbbbe30ab9b29086f"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "SvelteKit now warns when form validation issues are never read.",
+          "topic": "Highlights",
+          "sha": "a45e7209fa255f7b09df83a4f8ed06f823530408"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Navigation is now aborted after async rendering if it has become obsolete.",
+          "topic": "Routing and navigation",
+          "sha": "ea0b9a7ff85de5d83e113a09f4463b6a06826f97"
+        }
+      ]
     }
   ]
 }

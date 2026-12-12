@@ -206,6 +206,82 @@
           "sha": "75b16f1f4ed2984b304c015ca39f5533d8473336"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 20,
+      "releases": [
+        "@sveltejs/kit@2.62.0",
+        "@sveltejs/package@2.5.8"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "SvelteKit now requires TypeScript 6 or newer.",
+          "topic": "Highlights",
+          "sha": "3031d89087d49297e89b6566108a1a1105c38475"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Link header preloading is now controlled by a config option.",
+          "topic": "Server and hooks",
+          "sha": "48e8710889b348a039322e05f3d2672327d56184"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The data-sveltekit link options now use false instead of the string off.",
+          "topic": "Routing and navigation",
+          "sha": "5c4d130ea2953464d8b4b462eb5aa4641aa78da1"
+        },
+        {
+          "kind": "New",
+          "text": "Svelte and SvelteKit config can now be passed through the Vite plugin.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.62.0"
+        },
+        {
+          "kind": "New",
+          "text": "SvelteKit now supports explicit environment variables.",
+          "topic": "Build and tooling",
+          "sha": "0dc0548307a439b6a6f24b14405366ced213f828"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Multiple Set-Cookie headers are now preserved on 304 responses.",
+          "topic": "Server and hooks",
+          "tag": "@sveltejs/kit@2.62.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Preloading now works for anchor elements that were previously preloaded.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@2.62.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Streaming errors from load functions are now caught on the client.",
+          "topic": "Data loading",
+          "tag": "@sveltejs/kit@2.62.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The app env module is no longer generated when the app doesn’t use public dynamic environment variables.",
+          "topic": "Performance",
+          "tag": "@sveltejs/kit@2.62.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit now generates a placeholder tsconfig.json to silence warnings during sync.",
+          "topic": "Types",
+          "sha": "3f11f35125c5b3625891f0d00d9c7c826e6eaea2"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "topic": "Other updates",
+          "tag": "@sveltejs/package@2.5.8"
+        }
+      ]
     }
   ]
 }

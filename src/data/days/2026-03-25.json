@@ -246,6 +246,24 @@
           "sha": "0bdb8ac7adc81c1e8abb6f3987a9b576aa456df0"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "A form’s pending count now decrements when its callback doesn’t call submit.",
+          "topic": "Highlights",
+          "sha": "2fb13344074a4c8171033c68c2ea3ed9e61043a8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Backticks are now escaped correctly when precomputing CSS to inline.",
+          "topic": "Build and tooling",
+          "sha": "bdbbe07e41622745d3b924bcfef43ccf2fcd7d8f"
+        }
+      ]
     }
   ]
 }

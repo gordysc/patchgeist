@@ -251,6 +251,18 @@
           "sha": "6d3ce088da933f7aef88b5cf57a8351ecd1b1fbb"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "A form’s result is now reset on redirect.",
+          "topic": "Highlights",
+          "sha": "b34cc27732a6409c323d2eb723405a95642ea0ba"
+        }
+      ]
     }
   ]
 }

@@ -240,6 +240,30 @@
           "sha": "74567b2115663d245ac3e202169cb1b3ea03d59a"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Remote forms now expose a submitted property.",
+          "topic": "Highlights",
+          "sha": "4f6bcbbbb6e104238c41172ce7dbdaba486bbf43"
+        },
+        {
+          "kind": "New",
+          "text": "preloadData results now include an error result type.",
+          "topic": "Routing and navigation",
+          "sha": "9ed38a886be8c247c42c887c15d53b405693e1a9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resetting a form now clears its issues and touched states.",
+          "topic": "Forms and remote functions",
+          "sha": "53d37f93cf1f46995264398d4e54bb27bd1e75dd"
+        }
+      ]
     }
   ]
 }

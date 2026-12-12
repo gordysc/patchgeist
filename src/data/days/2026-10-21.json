@@ -390,6 +390,36 @@
           "sha": "697ecce05e7d72cf9278cae15278f51016d6e3b2"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Assets imported through dynamic imports, remote functions and param matchers are now included in server assets.",
+          "topic": "Highlights",
+          "sha": "3c1d3b2baf5bee735b4e3f4f29d8c327c32d390f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Using read on imported assets during dev now ignores query strings.",
+          "topic": "Build and tooling",
+          "sha": "3bd956e494fde6ca437d3083d2f4942e1e6ec56a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Query strings that Vite keeps on built asset URLs are now stripped too.",
+          "topic": "Build and tooling",
+          "sha": "b7b3f6dd9c6a27b0c36d251c782dd8cce55bff46"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit no longer watches the file system while loading src/env.",
+          "topic": "Build and tooling",
+          "sha": "547977b64021b5c6003c1ee569ced648e04d6868"
+        }
+      ]
     }
   ]
 }

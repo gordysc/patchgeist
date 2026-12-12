@@ -304,6 +304,51 @@
           "sha": "488a854cf5fcc014934361f87f48bf401da5ae4b"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 26,
+      "releases": [
+        "@sveltejs/kit@2.53.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The cookie path option now defaults to “/”.",
+          "topic": "Highlights",
+          "sha": "a2792e2cdc2dee91c20c7bfd921a104b539abae5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Commands are now allowed in more places.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.53.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Remote query, command and prerender functions now allow optional types.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.53.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Remote functions now receive correct URL information.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.53.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Nested form value sets are now rendered on the server.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.53.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Form remote functions now use deep partial types for value and set.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@2.53.2"
+        }
+      ]
     }
   ]
 }

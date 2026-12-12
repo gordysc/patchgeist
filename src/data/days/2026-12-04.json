@@ -517,6 +517,39 @@
           "sha": "0c5be9dfd6cd508222ff33b27a7b5ab892a70379"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "releases": [
+        "@sveltejs/kit@3.5.0",
+        "@sveltejs/adapter-netlify@7.1.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "SvelteKit now supports TypeScript 7.1 and later and tsrs for generating types and validating tsconfig.json.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/kit@3.5.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A page’s preloads now include a statically imported chunk and its CSS even when another import reaches it dynamically first.",
+          "topic": "Performance",
+          "tag": "@sveltejs/kit@3.5.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Awaiting a remote function in load no longer triggers a false window.fetch warning in Firefox.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@3.5.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-netlify now writes its internal server files to .netlify/v1/sveltekit so they can’t clash with Netlify Frameworks API paths.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-netlify@7.1.1"
+        }
+      ]
     }
   ]
 }

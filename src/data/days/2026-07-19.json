@@ -114,6 +114,39 @@
           "sha": "d25cde436d82b9dcb3b7e6877bdf4f84f625afe9"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 10,
+      "releases": [
+        "@sveltejs/kit@2.70.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Production builds now have sourcemaps, with locations traced back to source on a best-effort basis.",
+          "topic": "Highlights",
+          "sha": "5220191a3bac885fb1474718afee03dafa6b0ce7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prerendering no longer logs each response twice.",
+          "topic": "Build and tooling",
+          "sha": "b3c2d805c80aa846b1a3bc864be4a5bd414da758"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Malformed streamed data encoding is now rejected.",
+          "topic": "Data loading",
+          "sha": "b88c7a7ba07c0a9309598aebcb86709f8a09c443"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "topic": "Other updates",
+          "tag": "@sveltejs/kit@2.70.1"
+        }
+      ]
     }
   ]
 }

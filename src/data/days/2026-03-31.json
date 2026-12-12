@@ -274,6 +274,18 @@
           "sha": "7e3c24480457bbe0883505f67535177548fe1b8e"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Remote function caching is improved by sorting object keys.",
+          "topic": "Highlights",
+          "sha": "2aa92aff03298a4acedb3575efb6a29f13a303bd"
+        }
+      ]
     }
   ]
 }

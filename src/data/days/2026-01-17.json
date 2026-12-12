@@ -197,6 +197,27 @@
           "sha": "955d34788415738a0bdc7c91e61384bbf30fa5ac"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "releases": [
+        "@sveltejs/enhanced-img@0.9.3",
+        "@sveltejs/kit@2.50.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Experimental remote form functions no longer have buttonProps; spread the form’s submit field onto the button instead.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/kit@2.50.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "enhanced-img is now compatible with vite-plugin-svelte 7.",
+          "topic": "Images and assets",
+          "tag": "@sveltejs/enhanced-img@0.9.3"
+        }
+      ]
     }
   ]
 }

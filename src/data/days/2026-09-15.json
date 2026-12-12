@@ -226,6 +226,30 @@
           "sha": "e13c138a2c4c60da78769c77cd29defa4b29c2c9"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Enhanced form submissions now follow HTTP redirects.",
+          "topic": "Highlights",
+          "sha": "147f09ab7397727f17b5f35ff7535eb1a089180f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The hash router’s resolve now preserves the document path.",
+          "topic": "Routing and navigation",
+          "sha": "377fc5dd93054ba01ec0e9623036735ff7aadfb5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stack traces are now adjusted for errors that happen while generating prerender inputs.",
+          "topic": "Build and tooling",
+          "sha": "509dd146696b2c77ae3ac8ac2435773864520016"
+        }
+      ]
     }
   ]
 }

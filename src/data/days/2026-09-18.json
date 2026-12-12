@@ -239,6 +239,42 @@
           "sha": "795585e87e1ad20720ac2ccf610a1f4de73ac504"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "adapter-bun now bundles its server with the app’s Vite build.",
+          "topic": "Highlights",
+          "sha": "f02d14396490b681434eb233757416ec20f433cf"
+        },
+        {
+          "kind": "New",
+          "text": "Server-side route resolution now supports bigint params.",
+          "topic": "Routing and navigation",
+          "sha": "abf47df887f914f09c39a7f771d32cdd55fb346d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Invalid binary form file metadata is now rejected.",
+          "topic": "Security",
+          "sha": "3a7d3290e28dffa730d0c71699906dbc6d2fd584"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The prerender crawler no longer hangs on unterminated unquoted attributes.",
+          "topic": "Build and tooling",
+          "sha": "b21766f362e39f51cb4ae8f894ea5aca40cf305e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Memory usage now stays flat when precompressing many files.",
+          "topic": "Performance",
+          "sha": "5d8722c60977efb6e4606fefd9750c2349af410a"
+        }
+      ]
     }
   ]
 }

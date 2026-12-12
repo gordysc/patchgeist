@@ -746,6 +746,30 @@
           "sha": "450ecb27e682b9663770e4a936f9f0308fb6231d"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Matching scopes no longer trigger false cookie path warnings.",
+          "topic": "Highlights",
+          "sha": "d49f2fcf28fa8c22e0f2b8f737435f3bcd149963"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Missing history records are now initialized during traversal.",
+          "topic": "Routing and navigation",
+          "sha": "6834b8acfba4820104f93423c97f21788a0837f4"
+        },
+        {
+          "kind": "Improved",
+          "text": "adapter-cloudflare now defers its Wrangler imports.",
+          "topic": "Adapters and deployment",
+          "sha": "d98e8e63e15086d860e99a91b7275f7c677b7f9a"
+        }
+      ]
     }
   ]
 }

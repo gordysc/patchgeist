@@ -382,6 +382,68 @@
           "sha": "800f5828dce64a16e2255315a0c29ea71c25d044"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "releases": [
+        "@sveltejs/kit@2.58.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The requested function now requires a limit, as originally intended.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/kit@2.58.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The requested function now yields arg and query entries instead of the validated argument.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.58.0"
+        },
+        {
+          "kind": "New",
+          "text": "RemoteQueryFunction gains an optional third generic parameter, Validated, for the argument type after schema validation.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@2.58.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Query current, error, loading and ready now work in non-reactive contexts.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.58.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The resolve function now throws an error when called with an external URL.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@2.58.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "RemoteFormFields typing is restored for nullable array fields, so as checkbox and similar work again.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@2.58.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Forms no longer crash on nullish nested values.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.58.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit no longer warns about removed SSI comments in transformPageChunk.",
+          "topic": "Server and hooks",
+          "tag": "@sveltejs/kit@2.58.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The enhance function return type changed from void to MaybePromise of void.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@2.58.0"
+        }
+      ]
     }
   ]
 }

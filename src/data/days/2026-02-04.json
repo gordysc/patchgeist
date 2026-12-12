@@ -326,6 +326,18 @@
           "sha": "5e818c974b772df811ee24ec9a1a4d30696a46ba"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "SvelteKit no longer makes an unnecessary location.replace call.",
+          "topic": "Highlights",
+          "sha": "2ca047d370b78ffe0f4506246e819ef5f7760331"
+        }
+      ]
     }
   ]
 }

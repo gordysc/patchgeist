@@ -262,6 +262,24 @@
           "sha": "61db2609e3c45affbe6170b8b3b6014002c8fca1"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Remote forms with defaults set through field.as with a text default now reset to those defaults after submission.",
+          "topic": "Highlights",
+          "sha": "1c8e5736b70ec20a9322a888666e108ed9577c0d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The output type of remote commands now unwraps the Promise.",
+          "topic": "Types",
+          "sha": "af248a71f66b48165beae770f6dabd12f39bf2a7"
+        }
+      ]
     }
   ]
 }

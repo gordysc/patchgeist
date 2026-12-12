@@ -184,6 +184,18 @@
           "sha": "a4c868738f7af30585f975af297d1b97ef340f32"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The docs now describe getClientAddress in server load events.",
+          "topic": "Highlights",
+          "sha": "7b4bb3c46cf9a2c21f3dd64bf5c356b5e4527a0b"
+        }
+      ]
     }
   ]
 }

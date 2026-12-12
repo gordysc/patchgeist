@@ -252,7 +252,8 @@ function similar(a, b) {
 export function shortlist(commits) {
   const pool = [];
   for (const [sha, title] of commits) {
-    if (/^(merge |revert|chore|ci|build|test|docs|style|refactor|deps|bump )/i.test(title)) continue;
+    if (/^(merge |revert|chore|ci|build|test|docs|style|refactor|deps|bump |version packages\b)/i.test(title))
+      continue;
     const [, type, scope, raw] = title.match(/^(\w+)(?:\(([^)]*)\))?!?:\s*(.+)/) || [];
     const text = (raw ?? title).replace(/(?:\s*\((?:(?:closes )?#\d+|[A-Z]+-\d+)\))+\s*$/i, '').trim();
     if (text.length < 12 || text.length > 380 || /https?:|[<>]|^\[bot\]/i.test(text)) continue;

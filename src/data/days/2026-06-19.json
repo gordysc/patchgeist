@@ -219,6 +219,18 @@
           "sha": "8fa5954569430e5230205390a25103d48ad3d061"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "enhanced-img no longer always emits basePixels in the pixel-density case when an explicit width is supplied.",
+          "topic": "Highlights",
+          "sha": "5a9b7f38a0c8a71aafb46c4b09a17eb337c7831b"
+        }
+      ]
     }
   ]
 }

@@ -192,6 +192,24 @@
           "sha": "0a60e9013bb975ec7c3ea12a324962fd62df7eaa"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Submit and hidden form fields now accept numbers and booleans.",
+          "topic": "Highlights",
+          "sha": "2549a44e139e0fb3c34bbfd63236e4cf59245cbe"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Queries are no longer refreshed on form submissions that cause a full-page reload.",
+          "topic": "Forms and remote functions",
+          "sha": "d3b525703c9b3c871a3c6bf79359d010a85c87cd"
+        }
+      ]
     }
   ]
 }

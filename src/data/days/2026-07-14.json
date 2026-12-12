@@ -293,6 +293,36 @@
           "sha": "ed6c3ac32bbf6c723670630490aa326a99451c7e"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Omitting the Content-Type header is now disallowed.",
+          "topic": "Highlights",
+          "sha": "b148d31398f6c0219d553a172d8cf46223d5db53"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A race condition involving rejected streamed data is now handled.",
+          "topic": "Data loading",
+          "sha": "9f3d9bbb0c63e7197c23f7529565542c2d77e592"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Link preloading now uses mouseover and mousemove events, reducing the number of events.",
+          "topic": "Routing and navigation",
+          "sha": "4a513e27ab2ad44dae0c6a4a6c8deda840008530"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Shared client chunk hashes are now preserved when the app version changes.",
+          "topic": "Build and tooling",
+          "sha": "ab5c253efb2546ead74db4c8c9b4c7639d97e0ed"
+        }
+      ]
     }
   ]
 }

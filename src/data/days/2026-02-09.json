@@ -179,6 +179,18 @@
           "sha": "287eb492a6c83f6d3d4dfc74a6e4cd18072bf581"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "enhanced-img generated code now uses import.meta.env.DEV instead of the erroneous import.meta.DEV.",
+          "topic": "Highlights",
+          "sha": "e83246ea9e0498cc3ca10417de66622d544eefde"
+        }
+      ]
     }
   ]
 }

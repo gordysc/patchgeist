@@ -275,6 +275,18 @@
           "sha": "b805fb5158a33f6dc0c213165edddc35045f4eb3"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Sourcemaps are now rebased when files are copied.",
+          "topic": "Highlights",
+          "sha": "4da6320db8d70b73b93e142e4bb6ba9173be3b97"
+        }
+      ]
     }
   ]
 }

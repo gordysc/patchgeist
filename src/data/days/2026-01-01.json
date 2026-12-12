@@ -109,6 +109,18 @@
           "sha": "9180cbe821b8016cfcfc909820b78407ae02686b"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "waitUntil is now also exposed in serverless runtimes, and the docs describe it.",
+          "topic": "Highlights",
+          "sha": "0280f4b03bfb48899d9eee212b21499d746c73b9"
+        }
+      ]
     }
   ]
 }

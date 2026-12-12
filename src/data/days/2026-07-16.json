@@ -310,6 +310,36 @@
           "sha": "608112affae2cf44d2f8a0a6bfe7967193b459c8"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "During development, CORS handling for static assets is now delegated to Vite.",
+          "topic": "Highlights",
+          "sha": "7bfd922b367571426dcc5c573317bab8beac35f6"
+        },
+        {
+          "kind": "Breaking",
+          "text": "SvelteKit’s async APIs were reviewed and changed in a breaking update.",
+          "topic": "Other updates",
+          "sha": "1a1b3ea53bdff1d83c4f22e934e825810a088688"
+        },
+        {
+          "kind": "New",
+          "text": "$app/environment and the $env modules are reinstated for backwards compatibility.",
+          "topic": "Other updates",
+          "sha": "6d1f4f0cea991c532cfad49eec8662dac31dfe2b"
+        },
+        {
+          "kind": "Improved",
+          "text": "cookies.get now caches the default cookie header parse and avoids allocations.",
+          "topic": "Performance",
+          "sha": "c1ee7829b0c7ec9a874c86d7fd1e952f875f5bed"
+        }
+      ]
     }
   ]
 }

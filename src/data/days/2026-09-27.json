@@ -156,6 +156,24 @@
           "sha": "2ce7a73fec4478a340754ee81bc1fc66bef3e250"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The platform proxy is now disposed when the Vite dev or preview server closes.",
+          "topic": "Highlights",
+          "sha": "5af55ed7694ecbe9015b0fb23f865d072f306cc7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server adapters now respect runtime export conditions.",
+          "topic": "Adapters and deployment",
+          "sha": "cded491689ff39201db1f2cea34e1498a6830a86"
+        }
+      ]
     }
   ]
 }

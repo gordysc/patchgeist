@@ -274,6 +274,18 @@
           "sha": "31c40f00731bde3286285b27a92e4f695ffcf509"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Using several data-sveltekit-preload options on the same link works correctly again.",
+          "topic": "Highlights",
+          "sha": "879037610a4b11e15b97657366e91957384428a5"
+        }
+      ]
     }
   ]
 }

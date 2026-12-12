@@ -247,6 +247,30 @@
           "sha": "debe2ed2efd377d301282e4c64489ca2a9d7b028"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Forms can now be submitted programmatically.",
+          "topic": "Highlights",
+          "sha": "f294e9628ba9ced27846a8e47101d4bf21543ad9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Routes ending with optional parameters no longer conflict with other routes.",
+          "topic": "Routing and navigation",
+          "sha": "844f17d31ae21e9da2739925c0fca4705cd89a97"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hidden form fields set with a boolean value now round-trip correctly.",
+          "topic": "Forms and remote functions",
+          "sha": "eea300773e8b5bbcc418ecc26b024cdfdc3c334c"
+        }
+      ]
     }
   ]
 }

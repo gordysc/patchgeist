@@ -275,6 +275,24 @@
           "sha": "853277a9e22a88307ca7b9fde0025635e368253c"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Injected paths are now always prefixed with ./.",
+          "topic": "Highlights",
+          "sha": "4fc325710fadc9f3d3c61cb07fcc3b49647ebf08"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Links are now preloaded when their href changes.",
+          "topic": "Routing and navigation",
+          "sha": "8871b5444413d0c7d7ef4d260996c3b5c359d0b8"
+        }
+      ]
     }
   ]
 }

@@ -362,6 +362,18 @@
           "sha": "2071c446309ed28a1f1ad17eef155342b23b17fd"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Stylesheets and fonts are now linked in the head even when SSR is disabled.",
+          "topic": "Highlights",
+          "sha": "50cc685cfa75219d3d18603e40e11da147d76928"
+        }
+      ]
     }
   ]
 }

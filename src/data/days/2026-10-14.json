@@ -351,6 +351,95 @@
           "sha": "a0ce8f152bb1536b2c06dcfcc69db080bcdb6cd5"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "releases": [
+        "@sveltejs/package@3.0.1",
+        "@sveltejs/kit@3.1.0",
+        "@sveltejs/adapter-vercel@7.0.1",
+        "@sveltejs/adapter-cloudflare@8.0.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "SvelteKit now supports the report-sha256, report-sha384 and report-sha512 CSP hash-reporting keywords.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/kit@3.1.0"
+        },
+        {
+          "kind": "New",
+          "text": "SvelteKit now emits a sveltekit.endpoint span for +server handlers when server tracing is enabled.",
+          "topic": "Server and hooks",
+          "tag": "@sveltejs/kit@3.1.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "svelte-package now emits component types for the installed Svelte version rather than the oldest one the svelte dependency range allows.",
+          "topic": "Packaging",
+          "tag": "@sveltejs/package@3.0.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Modules are no longer all treated as server-only when the project is inside a server directory.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@3.1.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Deployment recovery now continues when service worker updates fail.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@3.1.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prerendered MIME types are now inferred from generated files.",
+          "topic": "Server and hooks",
+          "tag": "@sveltejs/kit@3.1.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Generated files are now left alone when their contents are unchanged.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@3.1.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Focus now stays in the parent page when an app in an unfocused iframe starts or navigates.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@3.1.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit no longer warns about Storybook’s Vite plugins that use transformIndexHtml.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@3.1.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-vercel now keeps the detected Bun minor version in the resolved runtime.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-vercel@7.0.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-cloudflare now starts the dev server on runtimes such as Deno that define caches as a getter-only global.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@8.0.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-cloudflare now starts one platform proxy for concurrent Vite servers and keeps it alive until the last one closes.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@8.0.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-cloudflare now supports Span setStatus and updateName on local emulation of Cloudflare tracing.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@8.0.1"
+        }
+      ]
     }
   ]
 }

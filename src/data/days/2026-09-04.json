@@ -342,6 +342,18 @@
           "sha": "7551e1d90631e8b61e7b34861129f7195482b87c"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Circular imports from src/env are now identified.",
+          "topic": "Highlights",
+          "sha": "ee2f55b1e3338d2fa92a25fe53d095129edf1002"
+        }
+      ]
     }
   ]
 }

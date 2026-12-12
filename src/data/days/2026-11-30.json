@@ -278,6 +278,18 @@
           "sha": "1611823f4628f8b449755eda43bbeacdf8dff204"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "A page’s preloads now include a statically imported chunk and its CSS even when another import reaches it dynamically first.",
+          "topic": "Highlights",
+          "sha": "ceaa5b7667f383c9f623856f02cd8e2ac081a536"
+        }
+      ]
     }
   ]
 }

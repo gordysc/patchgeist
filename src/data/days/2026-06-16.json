@@ -242,6 +242,100 @@
           "sha": "80ea3786d0f8e8d05d7ed30c05372b0ca0b5c66f"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 22,
+      "releases": [
+        "@sveltejs/adapter-cloudflare@7.2.9",
+        "@sveltejs/kit@2.65.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Remote function responses now send cache-control: private, no-store, so personalized query results can’t be cached by shared caches.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/kit@2.65.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A failed remote function request now keeps its HTTP status and error body, such as a 401 or 403 from a handle hook, instead of reporting a generic 500.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.65.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prerendering a root +server.js that returns a non-HTML response now throws an error.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.65.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Explicit dynamic public environment variables are now accessible from prerendered pages and service workers.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.65.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Base64-serialized fetch bodies are now decoded before being cached for client-side replay.",
+          "topic": "Data loading",
+          "tag": "@sveltejs/kit@2.65.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "preloadCode can now be called during the initial page load.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@2.65.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Build analysis no longer loads universal nodes when the app uses a hash router.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.65.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The client entry is now served correctly in development when using the pnpm global virtual store.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.65.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Config comparison now normalizes path separators.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.65.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-cloudflare no longer causes a type collision with a user-defined App.Platform env property.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@7.2.9"
+        },
+        {
+          "kind": "New",
+          "text": "Prerendered .md and .mdx files are now precompressed.",
+          "topic": "Performance",
+          "sha": "03e9f660edf026654d65b257d509d4ab190e6f7e"
+        },
+        {
+          "kind": "New",
+          "text": "query.live now sends periodic keep-alive SSE comments.",
+          "topic": "Forms and remote functions",
+          "sha": "cd884c1ffa6f96e08c70486c52fcca20501d5cef"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Empty file inputs are now omitted from remote form data.",
+          "topic": "Forms and remote functions",
+          "sha": "57b7b7b4f79283b36832450d8476a83cff007526"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The base export from the service-worker module is now available during development.",
+          "topic": "Build and tooling",
+          "sha": "1dbff3fec2a335242af8b556c36513dbf9602ea5"
+        }
+      ]
     }
   ]
 }

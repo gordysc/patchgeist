@@ -245,6 +245,30 @@
           "sha": "8cf60c5db126a3504b4abeb82143a4f0f1e11d88"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Content Security Policy config now supports the report-sha256, report-sha384 and report-sha512 keywords.",
+          "topic": "Highlights",
+          "sha": "35835f269fc63142a9f1ac4b428812e84fc91d8e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Focus now stays in the parent page from an unfocused iframe.",
+          "topic": "Routing and navigation",
+          "sha": "c7e59b34d19380afe54fb6fbed90ea7367099170"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Local Cloudflare emulation now treats Span setStatus and updateName as no-ops.",
+          "topic": "Adapters and deployment",
+          "sha": "76e5cea3a87b3b405a4833a6a43f6c4209167bc2"
+        }
+      ]
     }
   ]
 }

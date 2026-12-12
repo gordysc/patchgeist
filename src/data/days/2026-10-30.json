@@ -353,6 +353,24 @@
           "sha": "250037174eebbd78461154858b3dd46494c491aa"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 20,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "A binary remote form with an empty file-offset table is now rejected as a 400 Bad Request.",
+          "topic": "Highlights",
+          "sha": "7aa45ab1ccd2a87f964cbe5e9e0f73bc2e2b6a0a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-vercel now accepts every Node.js version from 26 onward.",
+          "topic": "Adapters and deployment",
+          "sha": "f4dc5d63f94fb2d3094f73dd972c9591d23dd6aa"
+        }
+      ]
     }
   ]
 }

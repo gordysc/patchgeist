@@ -286,6 +286,30 @@
           "sha": "4241d0d9686c53a19e4abd7ebee701ecdbaf4f05"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Public directory assets are now copied when the client build is skipped.",
+          "topic": "Highlights",
+          "sha": "607713e8eb5503543e82a91a1d2fc32887e6f230"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prerendered remote functions are now tree-shaken correctly with Rolldown.",
+          "topic": "Build and tooling",
+          "sha": "ba614e64ffb63de75302ffd505c0d3a87855ff52"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit now configures the Vite public directory.",
+          "topic": "Build and tooling",
+          "sha": "71c2f6bfca6cab72b7b9105f4154e2cfe830bf4b"
+        }
+      ]
     }
   ]
 }

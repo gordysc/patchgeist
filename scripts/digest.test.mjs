@@ -109,6 +109,7 @@ test('busy days have more coverage, and generated text cannot supply source IDs'
   const selected = shortlist(new Map(rows));
   assert.ok(selected.length > 3);
   assert.equal(shortlist(new Map([['0', 'chore: release notes']])).length, 0);
+  assert.equal(shortlist(new Map([['0', 'Version Packages (#17963)']])).length, 0);
   assert.deepEqual(
     validate({ change0: 'Open https://example.org', change999: 'This should never appear.' }, selected),
     [],

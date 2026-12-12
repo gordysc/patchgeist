@@ -273,6 +273,34 @@
           "sha": "84d1e6cb0d43a1f29bea4d28829d77a1de937634"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "releases": [
+        "@sveltejs/adapter-netlify@6.0.4",
+        "@sveltejs/adapter-vercel@6.3.3",
+        "@sveltejs/kit@2.53.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "adapter-netlify now generates a catch-all function for remote function requests and unknown routes when using split functions.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/adapter-netlify@6.0.4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-vercel builds no longer copy Vercel build environment system files.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-vercel@6.3.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The inlineDynamicImports warning no longer appears when using Vite 8.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.53.1"
+        }
+      ]
     }
   ]
 }

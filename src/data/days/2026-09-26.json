@@ -180,6 +180,24 @@
           "sha": "31e841f05633513db165eeaa8f51986d6932f8ca"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "A form.for instance now stays registered across derived reconnection.",
+          "topic": "Highlights",
+          "sha": "0107721dbdde1310d4c5427f7ad33a2ee5593d3e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A never Path type is now generated when there are no routes.",
+          "topic": "Types",
+          "sha": "f8a90be73c61dee7d586b26d19dad59637de63b0"
+        }
+      ]
     }
   ]
 }

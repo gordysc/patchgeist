@@ -245,6 +245,46 @@
           "sha": "cab20f2396ed2c38b0001642c49d998354d70eb2"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "releases": [
+        "@sveltejs/adapter-node@5.5.1",
+        "@sveltejs/kit@2.49.5",
+        "@sveltejs/adapter-cloudflare@7.2.5"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "adapter-node now validates protocol, host and port header values.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/adapter-node@5.5.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "URL-decoded pathnames are no longer mistaken for rerouted requests.",
+          "topic": "Security",
+          "tag": "@sveltejs/kit@2.49.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Remote forms now have length checks.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.49.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-cloudflare now awaits initialization on every request to prevent a race condition.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@7.2.5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit no longer overrides the Vite default base when running Vitest 4.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.49.5"
+        }
+      ]
     }
   ]
 }

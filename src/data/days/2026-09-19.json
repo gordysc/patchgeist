@@ -276,6 +276,18 @@
           "sha": "4d1ab3ed8d353c01e186fb3559852f634b933f0f"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Types are now generated on dev server startup.",
+          "topic": "Highlights",
+          "sha": "df3f0034b541701bd3319225f4e6003579d4ebd6"
+        }
+      ]
     }
   ]
 }

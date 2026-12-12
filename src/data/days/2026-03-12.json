@@ -246,6 +246,34 @@
           "sha": "5e417551e2dbfff0664c4783df16cc32fd8625e5"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 7,
+      "releases": [
+        "@sveltejs/enhanced-img@0.10.4",
+        "@sveltejs/kit@2.55.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Page and layout params with matchers are now type narrowed in $app/types, $app/state and hooks.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/kit@2.55.0"
+        },
+        {
+          "kind": "New",
+          "text": "SvelteKit now uses the buildApp hook instead of invoking the Vite build twice.",
+          "topic": "Build and tooling",
+          "sha": "8ab200c2b9c561c204ebe6c9ed4602c1f8b62ea0"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "topic": "Other updates",
+          "tag": "@sveltejs/enhanced-img@0.10.4"
+        }
+      ]
     }
   ]
 }

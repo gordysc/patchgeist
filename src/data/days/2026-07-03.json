@@ -158,6 +158,30 @@
           "sha": "0e2126d8b1c0eb93b105ac53c0939908392cbb42"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The $app/env module is now populated immediately in development.",
+          "topic": "Highlights",
+          "sha": "7596981950f534c61a0d23e73ec5dd8d5679d95c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Refresh is now deferred until after a command finishes.",
+          "topic": "Forms and remote functions",
+          "sha": "ba78a0bcc4ada3c649cb5d077d0a94c78045b389"
+        },
+        {
+          "kind": "Improved",
+          "text": "The adapter-node docs were updated.",
+          "topic": "Adapters and deployment",
+          "sha": "45c8642a3a40255aff32b0adfa32e0040d108db2"
+        }
+      ]
     }
   ]
 }

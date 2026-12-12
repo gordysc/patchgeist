@@ -249,6 +249,30 @@
           "sha": "967734924033a1c2626cc7bf8cec2657ccce18e8"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new Bun adapter is available.",
+          "topic": "Highlights",
+          "sha": "863a66311be783f7c931ea54aebd94a506acccd1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Tearing down a live query stream is now safe.",
+          "topic": "Forms and remote functions",
+          "sha": "494012bd9bef6b06bd0709fb53018084308fb333"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The server-only import guard now keeps its manifest current.",
+          "topic": "Build and tooling",
+          "sha": "7cc11118379ad523e49548bf1b08cbaa82f8e08a"
+        }
+      ]
     }
   ]
 }

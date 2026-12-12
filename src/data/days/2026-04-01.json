@@ -326,6 +326,24 @@
           "sha": "c5a83ab77c2e79d2e48070a6b20237079c3ff973"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "TypeScript 6.0 is now supported.",
+          "topic": "Highlights",
+          "sha": "c2e8f046d6ff81db69a11f89556dc11822e5022f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The false-positive overridden base warning no longer appears when setting paths.base.",
+          "topic": "Build and tooling",
+          "sha": "56c921de9da0af062fe831676629a6041e7fccb8"
+        }
+      ]
     }
   ]
 }

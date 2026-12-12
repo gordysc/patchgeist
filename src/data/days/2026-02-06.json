@@ -204,6 +204,18 @@
           "sha": "9afa802892c134d32211000e60f69c8db82b5e5c"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The inner content warning is no longer shown when the children prop is forwarded.",
+          "topic": "Highlights",
+          "sha": "5d05ca6f606cf68417e4ed1ccb68cd77383f1f0f"
+        }
+      ]
     }
   ]
 }

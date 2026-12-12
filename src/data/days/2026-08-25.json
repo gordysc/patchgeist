@@ -237,6 +237,36 @@
           "sha": "a0abb4764b22d0e29d642b96ec9b179005383e82"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The Bun adapter now requires Bun 1.4.",
+          "topic": "Highlights",
+          "sha": "9a73d3beed2c7f5a63541425e74ec2d586ed2dbb"
+        },
+        {
+          "kind": "New",
+          "text": "Workers are now output to client assets.",
+          "topic": "Build and tooling",
+          "sha": "c66a6ed5bb6ba4594b0a952744a1d9c7e457b001"
+        },
+        {
+          "kind": "New",
+          "text": "The as method for radio and checkbox form fields now accepts the checked state as a third argument.",
+          "topic": "Forms and remote functions",
+          "sha": "e92c8f4765351a849ac8fd4b68f23b73e767d33f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit now respects a user’s Vite CORS config.",
+          "topic": "Build and tooling",
+          "sha": "84411cc4c2f892a072694d0ac8a35464ca14b292"
+        }
+      ]
     }
   ]
 }

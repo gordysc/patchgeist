@@ -317,6 +317,30 @@
           "sha": "e383a1da48e821d7284ffca7b2bbb366412acd11"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The $service-worker module is deleted.",
+          "topic": "Highlights",
+          "sha": "5ae11a119667c1b24e3b6d17f4b538032ddf1ab1"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The generated tsconfig has been overhauled.",
+          "topic": "Types",
+          "sha": "c87bc3ac7830f8ee4e76254c9315adcc79ff6a99"
+        },
+        {
+          "kind": "New",
+          "text": "Version checks now happen more frequently, including when the page regains focus.",
+          "topic": "Routing and navigation",
+          "sha": "a1bfeb9de906ae140b9cdc7d7eeaf0ee652a7bcc"
+        }
+      ]
     }
   ]
 }

@@ -385,6 +385,146 @@
           "sha": "40aad9ed15d3f67e10982e8c63c88fb92b7d01d2"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 4,
+      "releases": [
+        "@sveltejs/kit@3.2.0",
+        "@sveltejs/enhanced-img@1.0.1",
+        "@sveltejs/adapter-vercel@7.0.3",
+        "@sveltejs/adapter-node@6.0.2",
+        "@sveltejs/adapter-bun@1.0.1",
+        "@sveltejs/adapter-auto@8.0.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Remote function invocations in dev server logs are now clickable links.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/kit@3.2.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "resolve now rejects URL inputs.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@3.2.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Binary remote forms referencing files with an empty file-offset table are now rejected as a 400 Bad Request.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@3.2.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Schema validation failure logs now include the remote function name and its declaration file.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@3.2.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Remote functions from packages now reuse their SSR results during hydration in dev.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@3.2.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A data request to a missing route now gets a JSON response instead of the rendered error page.",
+          "topic": "Data loading",
+          "tag": "@sveltejs/kit@3.2.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Data requests now resolve relative paths against the page URL when paths.relative is true.",
+          "topic": "Data loading",
+          "tag": "@sveltejs/kit@3.2.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "afterNavigate now gets the correct route and params during hydration.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@3.2.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "navigation.from in afterNavigate is now null at start when SSR is disabled.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@3.2.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Assets imported through dynamic imports, remote functions and param matchers are now found by builder.findServerAssets, so read can find them.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@3.2.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "enhanced-img now computes a missing width or height at runtime for images imported in the script, instead of outputting NaN.",
+          "topic": "Images and assets",
+          "tag": "@sveltejs/enhanced-img@1.0.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-vercel now accepts every Node.js version from 26 onward, not only even ones.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-vercel@7.0.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-vercel now serves prerendered pages when paths.base is set.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-vercel@7.0.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-node now responds with a 500 instead of crashing the server when a request fails unexpectedly.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-node@6.0.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-node now supports the ORIGIN environment variable when paths.origin is not set.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-node@6.0.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-bun now supports the ORIGIN environment variable when paths.origin is not set.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-bun@1.0.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-bun now serves client and prerendered files however the request path is percent-encoded.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-bun@1.0.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-node now ignores Range headers on HEAD requests for static assets.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-node@6.0.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-auto now applies the Vite config and plugins of the detected adapter.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-auto@8.0.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "adapter-bun now lets Bun serve immutable files without calling into JavaScript.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-bun@1.0.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pages now hash their encoded bytes for the ETag and send those same bytes as the body.",
+          "topic": "Performance",
+          "sha": "014dfec3df98be8edf6e217e98309c12ba51b4cf"
+        }
+      ]
     }
   ]
 }

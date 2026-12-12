@@ -350,6 +350,24 @@
           "sha": "dcaf43a167f14bd8209361ec7f2179f0ac71e7a9"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Nested queries inside a live query function now re-run on each iteration.",
+          "topic": "Highlights",
+          "sha": "d3fc5172f11aad5cf3a33c6b3412c351fb59a5b7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Client bundles no longer include reroute code when the app has no reroute hook.",
+          "topic": "Performance",
+          "sha": "e62065c2ef514e3643827392730a3b2045ef07fb"
+        }
+      ]
     }
   ]
 }

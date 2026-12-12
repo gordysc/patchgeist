@@ -313,6 +313,36 @@
           "sha": "1eacebb1430892ae0328b94bc1e025000986e1e9"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Live queries now request event streams.",
+          "topic": "Highlights",
+          "sha": "99492ac605a74e066623d8934fa9f662d4350c99"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Untouched selects are now preserved during remote form validation.",
+          "topic": "Forms and remote functions",
+          "sha": "8c9abce6982842a8706b49c1785f26946229c351"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Failed production link preloads are now handled.",
+          "topic": "Routing and navigation",
+          "sha": "224e791cb05f95a5c2d881e5a7d5341352f3c052"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Errors with read-only stacks are now preserved.",
+          "topic": "Server and hooks",
+          "sha": "755024a1af3ffcb80cdf939b2cf50ada3a2cb684"
+        }
+      ]
     }
   ]
 }

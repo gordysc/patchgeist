@@ -248,6 +248,18 @@
           "sha": "fccdbc8b99c4579636f4b7e980731f79cbc64231"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "svelte-package now exits after preprocessing completes.",
+          "topic": "Highlights",
+          "sha": "c7476484fa0bb7be0447f9b8c985e17db24f7072"
+        }
+      ]
     }
   ]
 }

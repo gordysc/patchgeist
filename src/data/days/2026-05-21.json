@@ -338,6 +338,18 @@
           "sha": "4eae6f10af51d824160542d7574eb72367ac2c33"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit now prefers the default error page when it fails to decode the URL pathname.",
+          "topic": "Highlights",
+          "sha": "69b5787a41b2c60bab944430c43484cf3375459e"
+        }
+      ]
     }
   ]
 }

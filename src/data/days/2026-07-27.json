@@ -208,6 +208,36 @@
           "sha": "58795e9733c33f7155ed11804658d1c3f0479e63"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Calling error with a status and an object is deprecated; pass the message as the second argument instead.",
+          "topic": "Highlights",
+          "sha": "9efb8f2440328a536ebbb70a9e36ce4e30815e8a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Remote form actions now preserve search parameters.",
+          "topic": "Forms and remote functions",
+          "sha": "110a3dbdba5f668d3e51b5e9f0d64be5a9ae5b39"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Remote modules are no longer duplicated in the generated manifest.",
+          "topic": "Forms and remote functions",
+          "sha": "629b45d9e68846d862c10006fdabcc1526849811"
+        },
+        {
+          "kind": "Fixed",
+          "text": "version.json checks are now skipped when updated.current is already true.",
+          "topic": "Routing and navigation",
+          "sha": "6a670dc778561e1fc504c2ccce864a46c2027dcf"
+        }
+      ]
     }
   ]
 }

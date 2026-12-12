@@ -237,6 +237,18 @@
           "sha": "70074c6f988328425cbed56dc47214eaa89cff75"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "resolve now rejects URL inputs.",
+          "topic": "Highlights",
+          "sha": "fe4deb1b76d876bdca56db489388c98ed74973f5"
+        }
+      ]
     }
   ]
 }

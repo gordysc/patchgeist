@@ -215,6 +215,24 @@
           "sha": "c26cf6aa830c739e009e93d6b44162407ea1fb25"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Backticks and dollar signs are now escaped before an interpolated string is created.",
+          "topic": "Highlights",
+          "sha": "20dfadfbef312b4e750318aa871aebbfcb4396a4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "form.pending now increments before preflight validation.",
+          "topic": "Forms and remote functions",
+          "sha": "8c2384a346825d54eb4281f9da854388fb4d81b3"
+        }
+      ]
     }
   ]
 }

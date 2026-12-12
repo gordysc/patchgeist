@@ -296,6 +296,20 @@
           "sha": "0b2b8c7c522820c03f6a3199f09a536373fc51a5"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "releases": [
+        "@sveltejs/adapter-node@5.5.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "adapter-node can now configure keepAliveTimeout and headersTimeout through environment variables.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/adapter-node@5.5.0"
+        }
+      ]
     }
   ]
 }

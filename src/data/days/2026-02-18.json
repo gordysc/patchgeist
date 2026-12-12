@@ -268,6 +268,60 @@
           "sha": "128d2a6f2bb0b61643bc7b047df7ae09d015fce8"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 12,
+      "releases": [
+        "@sveltejs/adapter-vercel@6.3.2",
+        "@sveltejs/kit@2.52.2",
+        "@sveltejs/adapter-cloudflare@7.2.8",
+        "@sveltejs/adapter-netlify@6.0.2"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "SvelteKit now supports Vite 8.",
+          "topic": "Highlights",
+          "sha": "800d904f1ba3cc0637165ee9899e6bbab842d506"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Form file information is now validated to prevent amplification attacks.",
+          "topic": "Security",
+          "tag": "@sveltejs/kit@2.52.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The file offset table is now parsed more strictly.",
+          "topic": "Security",
+          "tag": "@sveltejs/kit@2.52.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-vercel now returns 404 for immutable assets that don’t match static files.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-vercel@6.3.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-cloudflare now skips comment lines in the _redirects file.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@7.2.8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-netlify now prefixes param matchers with alphabetical characters so they work with URLPattern matching.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-netlify@6.0.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-netlify now exports its config separately from the serverless function.",
+          "topic": "Adapters and deployment",
+          "sha": "47ebf9311512c3cac576b7e30fb0192856cf8cdc"
+        }
+      ]
     }
   ]
 }

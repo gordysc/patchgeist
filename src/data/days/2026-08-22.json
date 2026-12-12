@@ -200,6 +200,18 @@
           "sha": "e38eede0e502c98dc19a7ff5e12f85160ee292f7"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "A query that fails before resolving with a value for the first time now rejects all of its pending promises.",
+          "topic": "Highlights",
+          "sha": "428e5efeedba49ccd42d43f85e53707f6704931c"
+        }
+      ]
     }
   ]
 }

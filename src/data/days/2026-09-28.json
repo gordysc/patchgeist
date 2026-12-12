@@ -241,6 +241,18 @@
           "sha": "191a3b2db41fe1fe39ee2f88dab0aabf0792a390"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit no longer resets scrollRestoration to auto on leave.",
+          "topic": "Highlights",
+          "sha": "ee3332fe58292be9fcfabaef65dc39e61ab6d1f8"
+        }
+      ]
     }
   ]
 }

@@ -232,6 +232,18 @@
           "sha": "d1ac02f84114078b4ca114da792278ad521af0ab"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit no longer warns about removed SSI comments in transformPageChunk.",
+          "topic": "Highlights",
+          "sha": "8cc203abe729c004d6e15fc31d553286f9b06cea"
+        }
+      ]
     }
   ]
 }

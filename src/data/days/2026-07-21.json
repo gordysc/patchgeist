@@ -296,6 +296,24 @@
           "sha": "607190701a29b84e1a9f093247068bce33becab8"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Cookies now default to secure false during development.",
+          "topic": "Highlights",
+          "sha": "25510fc79484363277d062e01f2b872f17a473f5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Subresource requests now get a lightweight 404 instead of a rendered error page.",
+          "topic": "Server and hooks",
+          "sha": "c99a6cfb7fec133aa85a6de59b43fc442aedc41a"
+        }
+      ]
     }
   ]
 }

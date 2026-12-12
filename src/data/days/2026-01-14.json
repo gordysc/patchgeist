@@ -238,6 +238,24 @@
           "sha": "903f64796e65324db71ddedee5216a0704f42c1a"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Initialization is now awaited on every request, preventing a race condition.",
+          "topic": "Highlights",
+          "sha": "ce2aeb83aa43caeeaa23adf2c0ee24377e6c9d98"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit no longer overrides the Vite default base when running Vitest 4.",
+          "topic": "Build and tooling",
+          "sha": "81cd545dd78b60ee994a04d8abacb58bf63584d7"
+        }
+      ]
     }
   ]
 }

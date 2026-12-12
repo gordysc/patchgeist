@@ -309,6 +309,36 @@
           "sha": "fd5b13557f1f2b6f4be7dd6a954a65f9d68a5294"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new applyReroute helper supports catch-all serverless functions.",
+          "topic": "Highlights",
+          "sha": "4f63c799ab8dd9ae01eb301d7a9f5d712b724d23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "ISR data endpoints are now omitted for server-only routes.",
+          "topic": "Adapters and deployment",
+          "sha": "8493df43f0959a656c1f78e2a5cedb77f03ab575"
+        },
+        {
+          "kind": "Improved",
+          "text": "Response logging for remote function requests has been adjusted.",
+          "topic": "Forms and remote functions",
+          "sha": "385d378dd1281e1b69417bf4980a169d67a49314"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Dev-server response logging now goes through Vite’s logger.",
+          "topic": "Build and tooling",
+          "sha": "d0d3a33535cd2f3db1ed09680ccb34624b3abb77"
+        }
+      ]
     }
   ]
 }

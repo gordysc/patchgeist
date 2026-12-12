@@ -248,6 +248,18 @@
           "tag": "v20.20.2"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Multiple remote functions can now be used within one async derived.",
+          "topic": "Highlights",
+          "sha": "a0fbe2a3e985bc5cf5c14774ae7a231fd243d918"
+        }
+      ]
     }
   ]
 }

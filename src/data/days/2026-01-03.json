@@ -207,6 +207,18 @@
           "sha": "95852d71568af81ff740c226635ea1b5aafb70a1"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit no longer shows a false overridden Vite config warning with Vitest 4.",
+          "topic": "Highlights",
+          "sha": "e67613cf0dde5b7b22e7ef2e2fa2d9171505c784"
+        }
+      ]
     }
   ]
 }

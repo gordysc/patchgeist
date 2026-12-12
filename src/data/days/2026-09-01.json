@@ -345,6 +345,24 @@
           "sha": "46c8af48eceaed4744c06d5791435190d656c1fd"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Adapters can now pass a function for the Vite config.",
+          "topic": "Highlights",
+          "sha": "03f1687fe612ce3d2d9131139b5b188d9cf90c64"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Dynamic env vars are now eagerly initialised from process.env at module evaluation time.",
+          "topic": "Server and hooks",
+          "sha": "1b79845e117f417b63fa399149816d73882c27ea"
+        }
+      ]
     }
   ]
 }

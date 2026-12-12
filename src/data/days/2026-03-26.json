@@ -259,6 +259,18 @@
           "sha": "dbc74059503b629202823b1bc0010f0d5624dff6"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "SvelteKit now requires Svelte 5.48.0 or newer.",
+          "topic": "Highlights",
+          "sha": "cbcbdaa917de8cd4e550e2be60369862e1f6ca27"
+        }
+      ]
     }
   ]
 }

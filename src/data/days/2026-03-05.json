@@ -309,6 +309,18 @@
           "sha": "8edeff9aa715bbc23f22a68bd864eba1854a9513"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit now uses the Vite root config setting instead of the current working directory.",
+          "topic": "Highlights",
+          "sha": "8af47eb06f9a1a883058de059ccf81aab4e85627"
+        }
+      ]
     }
   ]
 }

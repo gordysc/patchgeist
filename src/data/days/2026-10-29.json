@@ -461,6 +461,109 @@
           "sha": "c1cbf1f7780cca3c5dfebdd4b0b5a414134817d4"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "releases": [
+        "@sveltejs/package@3.0.2",
+        "@sveltejs/kit@3.1.1",
+        "@sveltejs/adapter-vercel@7.0.2",
+        "@sveltejs/adapter-static@4.0.1",
+        "@sveltejs/adapter-node@6.0.1",
+        "@sveltejs/adapter-cloudflare@8.0.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Server-side route resolution no longer loads code from another origin for pathnames starting with //.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/kit@3.1.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server-only modules can no longer be imported into browser code via src/params.js.",
+          "topic": "Security",
+          "tag": "@sveltejs/kit@3.1.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Remote form submissions are now parsed in linear time.",
+          "topic": "Performance",
+          "tag": "@sveltejs/kit@3.1.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A reroute that rewrites a malformed pathname now returns a 400 response instead of throwing.",
+          "topic": "Server and hooks",
+          "tag": "@sveltejs/kit@3.1.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Function snapshots are now restored on reload when SSR is disabled.",
+          "topic": "Routing and navigation",
+          "tag": "@sveltejs/kit@3.1.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Separate non-exported query.batch functions no longer share a batch.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@3.1.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SvelteKit no longer adds a file watcher while loading src/env.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@3.1.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Service worker sourcemaps are now preserved when env values are injected.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@3.1.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The original fetch is now reused across dev server reloads.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@3.1.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-node no longer crashes the server when a text/event-stream response has immutable headers.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-node@6.0.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-cloudflare no longer lets prerendered paths create unintended rules in its redirects and routes files.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-cloudflare@8.0.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-vercel and adapter-static now escape prerendered paths used in Vercel route patterns.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-vercel@7.0.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "adapter-vercel now supports Node.js 26 and future even Node.js versions.",
+          "topic": "Adapters and deployment",
+          "tag": "@sveltejs/adapter-vercel@7.0.2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "svelte-package now exits after packaging when preprocessors leave resources running.",
+          "topic": "Packaging",
+          "tag": "@sveltejs/package@3.0.2"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "topic": "Other updates",
+          "tag": "@sveltejs/adapter-static@4.0.1"
+        }
+      ]
     }
   ]
 }

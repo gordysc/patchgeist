@@ -364,6 +364,45 @@
           "sha": "6d0db4a556b6a60aa69286c4d80f3a60c05d65bd"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 12,
+      "releases": [
+        "@sveltejs/kit@2.70.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The noScroll and keepFocus navigation options are replaced by reset.",
+          "topic": "Highlights",
+          "sha": "40efca1b4afd6f0b6329bed652025b99edc8978c"
+        },
+        {
+          "kind": "New",
+          "text": "Custom server entry points are now supported during development.",
+          "topic": "Build and tooling",
+          "sha": "036ccab4b57e7a33f50efd7fef59fbd5c886f531"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Accept header content negotiation no longer suffers from quadratic backtracking.",
+          "topic": "Performance",
+          "tag": "@sveltejs/kit@2.70.2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Merging remote form issues no longer scales quadratically.",
+          "topic": "Performance",
+          "sha": "b196a3965dd892a612cc6eae4868e450cc325736"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The base path is no longer prefixed twice when checking for prerendered paths in server fetch.",
+          "topic": "Server and hooks",
+          "sha": "a4f15213c46f34aac88d05eb9af0905a5f776353"
+        }
+      ]
     }
   ]
 }

@@ -238,6 +238,18 @@
           "sha": "c3de450f263ecb1d4ddb02bb67d781bf43b9fe2b"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new snapshot helper is available in $app/navigation.",
+          "topic": "Highlights",
+          "sha": "9703b94b51d71ffd5ebbce8229d35695db790f15"
+        }
+      ]
     }
   ]
 }

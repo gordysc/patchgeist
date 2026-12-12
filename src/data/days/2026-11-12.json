@@ -259,6 +259,18 @@
           "sha": "6728a1cfe024be07f560f09ffa73f394704b5442"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "adapter-vercel now supports all bundle strategies with Vercel Skew Protection.",
+          "topic": "Highlights",
+          "sha": "415f856fb61bc28f99981a98b89f6c9399720d92"
+        }
+      ]
     }
   ]
 }

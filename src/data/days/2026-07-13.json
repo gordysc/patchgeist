@@ -259,6 +259,39 @@
           "sha": "ace91de608624432632f3b052022aadf8bf8a35d"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 9,
+      "releases": [
+        "@sveltejs/kit@2.69.3"
+      ],
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "EnvVarConfig.static is replaced by EnvVarConfig.availability.",
+          "topic": "Highlights",
+          "sha": "d5ffa2d16bae492c49cef826caf24da5c62b17a4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Type generation now detects load and actions exports that are destructured.",
+          "topic": "Types",
+          "tag": "@sveltejs/kit@2.69.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "CSS URL references are now absolute when paths.relative is false.",
+          "topic": "Build and tooling",
+          "tag": "@sveltejs/kit@2.69.3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The maximum cookie size now aligns with RFC 6265bis.",
+          "topic": "Server and hooks",
+          "tag": "@sveltejs/kit@2.69.3"
+        }
+      ]
     }
   ]
 }

@@ -280,6 +280,18 @@
           "sha": "f82525e9c854f15fa4e1da3fe02ec711d3f2fd74"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The builder.createEntries method has been removed.",
+          "topic": "Highlights",
+          "sha": "047d6a0f1c3fd1bc6f90a81177a2834b023a64b3"
+        }
+      ]
     }
   ]
 }

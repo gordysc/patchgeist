@@ -217,6 +217,18 @@
           "tag": "v24.13.1"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Redirects in remote queries are now handled.",
+          "topic": "Highlights",
+          "sha": "159aece0654db020f95bc414f6a21f25fbc5f22f"
+        }
+      ]
     }
   ]
 }

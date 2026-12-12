@@ -153,6 +153,39 @@
           "sha": "0a58d4461d9c31e42744a9c975f58d4c816337b5"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 10,
+      "releases": [
+        "@sveltejs/kit@2.65.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Queries can now refresh other queries.",
+          "topic": "Highlights",
+          "tag": "@sveltejs/kit@2.65.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The client build is now skipped when all routes have CSR disabled.",
+          "topic": "Performance",
+          "tag": "@sveltejs/kit@2.65.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Remote data is now deduplicated.",
+          "topic": "Forms and remote functions",
+          "tag": "@sveltejs/kit@2.65.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Queries are now reset before navigating when invalidateAll is set.",
+          "topic": "Routing and navigation",
+          "sha": "9d963e437f68946d8202cb045486a16c3465e0da"
+        }
+      ]
     }
   ]
 }

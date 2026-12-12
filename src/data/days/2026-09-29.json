@@ -382,6 +382,30 @@
           "sha": "914c1c8a6f0765eb0b0f030e52234d69a220bc2e"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Scroll position is now restored after BFCache returns.",
+          "topic": "Highlights",
+          "sha": "846f3d42a2cfe60f0501fc80a7ceeaa604324c30"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The navigating state is now cleared when a shallow popstate aborts an in-flight navigation.",
+          "topic": "Routing and navigation",
+          "sha": "72832f9f85d94e569b4b4f27799dc6a01564fd01"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Generated rootDirs are now resolved from the Vite root.",
+          "topic": "Build and tooling",
+          "sha": "12ae0b9f7b1b92a0356dadcd87d47f8a1707bf3e"
+        }
+      ]
     }
   ]
 }

@@ -78,6 +78,24 @@
           "sha": "822ef3afb64cf649ba8d263c61f14d6f06d62529"
         }
       ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The generated env.d.ts import path now uses forward slashes on Windows.",
+          "topic": "Highlights",
+          "sha": "f57a4bc7c0e7aa9b913a792070bf6575178b6bfa"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The version is now defined when using $app/env with explicit environment variables.",
+          "topic": "Build and tooling",
+          "sha": "17fadaa0ccc6ae11948c0f909d6a87077fd100a7"
+        }
+      ]
     }
   ]
 }
