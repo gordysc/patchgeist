@@ -374,6 +374,36 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 92,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Trait references and associated type paths now properly induce trait object lifetime defaults.",
+          "topic": "Language",
+          "sha": "d56483a91d6cf5041351a3208b8d08f98f0c8b56"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Marker trait winnowing no longer depends on the order of impls.",
+          "topic": "Language",
+          "sha": "0be51f4fe6aa491d0640a19b1194cb38adee77c1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Literal byte character value now works for byte literals as well.",
+          "topic": "Standard library",
+          "sha": "46ce37e2f6ee38c489031c604fa12c3ebbfe50c0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Async drop glue now reaches the destructor of the value inside a Box.",
+          "topic": "Language",
+          "sha": "9c291fb36be46b746ddf44ea17e8abfab888a3c2"
+        }
+      ]
     }
   ]
 }

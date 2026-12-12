@@ -298,6 +298,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 78,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Hexagon now passes small aggregates in register-sized chunks, fixing ABI mismatches.",
+          "topic": "Platforms",
+          "sha": "1af198e67c0e13513d87fb5687bfc399ab35d8eb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The compiler no longer suggests specifying generic arguments on a method call that already has a turbofish.",
+          "topic": "Compiler errors and lints",
+          "sha": "e52df2950c98810a8f0655ac7387f03652d67aca"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Using target-cpu native on macOS no longer adds an empty target features string, which caused a verifier error on LLVM 22.",
+          "topic": "Platforms",
+          "sha": "0102e918fdb5100e04ecdca3b4004365d371a42f"
+        }
+      ]
     }
   ]
 }

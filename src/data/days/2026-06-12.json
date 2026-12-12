@@ -356,6 +356,54 @@
           "topic": "Code review and Git"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 137,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The repr transparent non-zero-sized fields lint is now a hard error.",
+          "topic": "Compiler errors and lints",
+          "sha": "42be10670674d015bbfce08886b8374d61d866de"
+        },
+        {
+          "kind": "New",
+          "text": "A new powerpc64 Linux GNU target uses the ELFv2 ABI.",
+          "topic": "Platforms",
+          "sha": "17d39004fe2fc61c46bc5ea2141bceedfc854f0f"
+        },
+        {
+          "kind": "New",
+          "text": "Inline assembly support is added for the amdgpu backend.",
+          "topic": "Platforms",
+          "sha": "dde9a66ebbb3ef32efe362aba33db5a696f9ddc7"
+        },
+        {
+          "kind": "Improved",
+          "text": "The aarch64 FreeBSD target description now reflects its promotion to Tier 2.",
+          "topic": "Platforms",
+          "sha": "9c50ee02da964ff42b8e4a3661e1d28304b478a7"
+        },
+        {
+          "kind": "New",
+          "text": "AddressSanitizer is now supported on the riscv64gc Fuchsia target.",
+          "topic": "Platforms",
+          "sha": "69d54656e523844aaca2bb6d7be19424f2622a8a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Cycle errors are less verbose when the notes point at the same place.",
+          "topic": "Compiler errors and lints",
+          "sha": "a3f61b5382d343fbdc78172d75360677e0c12d78"
+        },
+        {
+          "kind": "Improved",
+          "text": "Macro-expanded items with missing types now keep a generic suggestion.",
+          "topic": "Compiler errors and lints",
+          "sha": "fa96d9ad8881e0258074a4c659d9ec0d1d7e71eb"
+        }
+      ]
     }
   ]
 }

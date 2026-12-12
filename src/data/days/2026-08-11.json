@@ -284,6 +284,36 @@
           "topic": "Layout and graphics"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 129,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds built-in derives for the experimental Reborrow and CoerceShared traits behind the reborrow feature.",
+          "topic": "Language",
+          "sha": "8cd8b73209c8afbedb64f7f01a1796d941e5c2a3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A performance regression when reading to the end of a stream with short reads is fixed.",
+          "topic": "Performance",
+          "sha": "50e8d7e09e52e06a7259ae79118593641d1ab8a7"
+        },
+        {
+          "kind": "Improved",
+          "text": "E0271 errors now point at the closure return expression when a closure is passed that fails a projection.",
+          "topic": "Compiler errors and lints",
+          "sha": "46541dc18b23cb93ed122ece61dd8b9120eee6a5"
+        },
+        {
+          "kind": "New",
+          "text": "OnceCell and OnceLock gain a new init constructor.",
+          "topic": "Standard library",
+          "sha": "80fdf73bad6588d5a1a20d6e83ce6d702273a27f"
+        }
+      ]
     }
   ]
 }

@@ -313,6 +313,18 @@
           "sha": "e0619bb7e39092f191685f156449f8783fe712f7"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 108,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust updates to LLVM 23.1.4.",
+          "topic": "Other updates",
+          "sha": "7189d39d9ce936881b8132c6addeaf3e295cd455"
+        }
+      ]
     }
   ]
 }

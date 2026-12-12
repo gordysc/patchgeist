@@ -342,6 +342,24 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 99,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Nightly Rust deprecates Eq assert receiver is total eq and warns on manual implementations through a future-compatibility lint.",
+          "topic": "Compiler errors and lints",
+          "sha": "7a883469fdb398128f377f7254c64ecd8295763a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Duplicating expect attributes in derived code is reverted because it did not work.",
+          "topic": "Compiler errors and lints",
+          "sha": "fd2950b691ea371cf00b678f49f0b746d57d7950"
+        }
+      ]
     }
   ]
 }

@@ -155,6 +155,54 @@
           "sha": "de67c5ca63e27b7ba4e6d710f03961f8ca23f5ca"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 119,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds a standard library API for the XDG base directories.",
+          "topic": "Standard library",
+          "sha": "ac8006482d2fceed2530e529e6db42096420d4aa"
+        },
+        {
+          "kind": "Improved",
+          "text": "Errors for an invalid target feature now note which target it belongs to.",
+          "topic": "Compiler errors and lints",
+          "sha": "85bbfba826d328596f2f52970197f52989b5ccf7"
+        },
+        {
+          "kind": "Improved",
+          "text": "The error for an invalid cfg predicate is improved.",
+          "topic": "Compiler errors and lints",
+          "sha": "d1a204655903899a87a6fa75bbdcc05c1fd58eef"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pointer formatting generates much less LLVM IR through better polymorphization.",
+          "topic": "Performance",
+          "sha": "7b303c65870d2743e8178625a8074e5cb6083812"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc reports doctest warnings at the right span for a trailing semicolon after an item.",
+          "topic": "Rustdoc",
+          "sha": "862f780953cbc04e43ec7709d34cd26866ee2685"
+        },
+        {
+          "kind": "Improved",
+          "text": "The dead code lint no longer warns about a PhantomPinned field.",
+          "topic": "Compiler errors and lints",
+          "sha": "1a9ff0cba86f9355ce93e1baf5953c501dec7ec0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "An internal compiler error is avoided in the unconstrained generic parameter suggestion for enums.",
+          "topic": "Compiler errors and lints",
+          "sha": "7cf580c15326c94bd6cf3ee9dc8bd28cc0aeff96"
+        }
+      ]
     }
   ]
 }

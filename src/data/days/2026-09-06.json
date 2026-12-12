@@ -160,6 +160,30 @@
           "sha": "7b61c62a3f741b1ba4ae7abafcafec692c812a04"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 71,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Signed integer division and remainder methods now report the caller’s location on panic, like the unsigned ones.",
+          "topic": "Standard library",
+          "sha": "34606c697fec376d06cde6f6b9abcc2f53ea299a"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler suggests extra borrows for nested reference arguments.",
+          "topic": "Compiler errors and lints",
+          "sha": "397c478963ca2e40a485c5e50d016118f29de1f6"
+        },
+        {
+          "kind": "Improved",
+          "text": "LLDB visualizers now show u8 and i8 values as numbers.",
+          "topic": "Other updates",
+          "sha": "45adcade816abdd27c09604b45496ac2e59f1ebe"
+        }
+      ]
     }
   ]
 }

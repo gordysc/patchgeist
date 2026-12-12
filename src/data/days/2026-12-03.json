@@ -656,6 +656,66 @@
           "topic": "Code review and Git"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 120,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Rust adds the arm64ec-pc-windows-gnullvm target.",
+          "topic": "Platforms",
+          "sha": "b2588a255a12626bf46fed6a6493373a41400d27"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler recovers shorthand struct literals written in if conditions and reports a clearer error.",
+          "topic": "Compiler errors and lints",
+          "sha": "6b9ff7cfeb263e91a8f44912bc245f177b54da6d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Errors are clearer when a block is parsed as a statement but was meant as an expression.",
+          "topic": "Compiler errors and lints",
+          "sha": "17adcda94471eabbf31810e96ea3499755901d2d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Calling clamp on bool with min greater than max now panics at the caller’s location and reports the values.",
+          "topic": "Standard library",
+          "sha": "b774d099298279d2bafe273d62336c08cf606bf1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Cycle size hint no longer assumes clones yield the same items as the original iterator.",
+          "topic": "Standard library",
+          "sha": "d505d8f8d83639c3155382e75a8590743e174882"
+        },
+        {
+          "kind": "New",
+          "text": "File locking methods such as lock and try lock now work on DragonFly BSD.",
+          "topic": "Platforms",
+          "sha": "9e18ba4ea60ab038b4035309858897a59eaf5c6e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Linking on LoongArch Linux retries without a rosegment flag when older linkers reject it.",
+          "topic": "Platforms",
+          "sha": "8c70562fd423094776ce0c4421631b4fd15dda0e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc keeps correct line offsets when it assembles doctests.",
+          "topic": "Rustdoc",
+          "sha": "4d2b66adb67c5490d48a180cf820a59ebc261d8c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "An ICE is fixed when link dead code is used and intrinsics without a fallback body are collected.",
+          "topic": "Compiler errors and lints",
+          "sha": "029efb8debf48861c746adf3d8a0a1961419441f"
+        }
+      ]
     }
   ]
 }

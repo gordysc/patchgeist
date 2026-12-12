@@ -102,6 +102,24 @@
           "sha": "d10104bd944d256318bdd89ffeaf7b60afff6376"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 83,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust reduces the number of panics from TokenStream and Literal from str calls with invalid input.",
+          "topic": "Standard library",
+          "sha": "66cccfde990790a2b8cb5a1550814c1bb5dda210"
+        },
+        {
+          "kind": "Fixed",
+          "text": "ByteStr now pads correctly in its Display output when no specific alignment is given.",
+          "topic": "Standard library",
+          "sha": "3ed70babac07db2ad4c2762e6668d829dd4802f6"
+        }
+      ]
     }
   ]
 }

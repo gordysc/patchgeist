@@ -383,6 +383,42 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 119,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Outline atomics are enabled by default again on more AArch64 platforms.",
+          "topic": "Platforms",
+          "sha": "175954002b8e20a7034b3e0ead666464f688a5dc"
+        },
+        {
+          "kind": "Improved",
+          "text": "UEFI targets are now lowered through LLVM’s UEFI target triple.",
+          "topic": "Platforms",
+          "sha": "715514d5a8c1af64b9aed6a5eacb03d2ccf990c0"
+        },
+        {
+          "kind": "New",
+          "text": "BTreeMap and BTreeSet gain an allocator method, matching Vec, VecDeque and BinaryHeap.",
+          "topic": "Standard library",
+          "sha": "e8290ff2479d758b11e4cd614fbe6dc45305d31f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A further unsoundness is fixed when compiling array repeat expressions with a diverging constant and an inferred length.",
+          "topic": "Language",
+          "sha": "f3f187e8d9e62da0309ddcb524b76413ea7fdfee"
+        },
+        {
+          "kind": "Improved",
+          "text": "The wrong generic argument count error now shows context for the associated item that was found.",
+          "topic": "Compiler errors and lints",
+          "sha": "47471972cedb617c314b11717eb250c5bddf34ef"
+        }
+      ]
     }
   ]
 }

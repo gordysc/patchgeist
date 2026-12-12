@@ -285,6 +285,54 @@
           "sha": "4dc18ef29d2a5670729e43206eae1dbc2975bdd8"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 104,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds an on unknown diagnostic attribute that lets crate authors customize errors for unresolved imports.",
+          "topic": "Highlights",
+          "sha": "dbf9492774b3eb1088de7f034fa700a5b5297e8d"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler suggests removing to owned when it is called on a Cow that is being borrowed.",
+          "topic": "Compiler errors and lints",
+          "sha": "32213c6635ffb2b7a2f30895a7eccacab9b5c292"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Nightly Rust now rejects a thread local attribute on a static that is also a global allocator.",
+          "topic": "Language",
+          "sha": "c305a1a5e9ed79a580390dc468cbcce47c9a6a52"
+        },
+        {
+          "kind": "Improved",
+          "text": "Trailing outer attributes in where clauses are now rejected with an error.",
+          "topic": "Compiler errors and lints",
+          "sha": "c729f33e465dbe1f4296d4f5eb0ad658e46b8f12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The compiler now checks lifetimes of the main function return type early and reports a clean error instead of a linker error.",
+          "topic": "Compiler errors and lints",
+          "sha": "d831599f3a2681571e77bc77b6d3417afd836322"
+        },
+        {
+          "kind": "Improved",
+          "text": "HWAddressSanitizer builds now automatically enable the tagged globals target feature.",
+          "topic": "Platforms",
+          "sha": "5a6abf34253bbcbbe551fcd431b452e1ca9bf386"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Fuchsia RISC-V target now uses the documented minimum ABI of RVA22 plus vector.",
+          "topic": "Platforms",
+          "sha": "4f606c806eac9ad2e1c2e7b8f512e2fb4a0ed068"
+        }
+      ]
     }
   ]
 }

@@ -336,6 +336,42 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 129,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds an unstable Thread os id method that returns the OS-level thread id.",
+          "topic": "Standard library",
+          "sha": "815492b62ec0f18641859eed6bf2b05ad3fae28f"
+        },
+        {
+          "kind": "Improved",
+          "text": "On windows-gnullvm, libunwind is now always linked statically so programs load without libunwind.dll on the PATH.",
+          "topic": "Platforms",
+          "sha": "37719fa2b61719c163067edbdf32da0742307e65"
+        },
+        {
+          "kind": "Fixed",
+          "text": "VecDeque from an iterator over a Vec no longer has an unsoundness bug.",
+          "topic": "Standard library",
+          "sha": "29b15e6871d7ecc0ea514f1ba39e1319fa2e3759"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A soundness bug in the next trait solver with dyn const generics placeholders, which could lead to a segmentation fault, is fixed.",
+          "topic": "Language",
+          "sha": "faf7381fdd22c6bdffc03f5a4d379696bc57aff0"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds delegation support for inherent impl functions.",
+          "topic": "Language",
+          "sha": "78280f762a9c2dab561787b0582978c54bb5f416"
+        }
+      ]
     }
   ]
 }

@@ -116,6 +116,24 @@
           "sha": "b9203ee79fbf6d8800e968ce095c8431619779f4"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 68,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The bool to result API is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "c854ac880bf68671f56e6a28e4ff5cb7e92da62c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Strict provenance lints no longer give garbled suggestions when the cast sits inside a macro.",
+          "topic": "Compiler errors and lints",
+          "sha": "783eb8c8682ddde0807c60ed8293670ef523794f"
+        }
+      ]
     }
   ]
 }

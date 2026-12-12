@@ -362,6 +362,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 56,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The rustdoc remap-path-prefix flag is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Rustdoc",
+          "sha": "4d276d7fdba2a24c73dbca3027461bb202e83436"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Nightly Rust removes the unsound target feature inline always feature.",
+          "topic": "Language",
+          "sha": "8162cf582b4161cfaecbfd32b228697f198fd661"
+        },
+        {
+          "kind": "Improved",
+          "text": "Help text for a malformed attribute now keeps the unsafe qualifier you wrote instead of suggesting its removal.",
+          "topic": "Compiler errors and lints",
+          "sha": "f84347a07ebcc12ca87451acc2421a276b14d356"
+        }
+      ]
     }
   ]
 }

@@ -210,6 +210,42 @@
           "sha": "d8efec6d33c4a84bf9d2caade5896bf175a2f83a"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 180,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Sample profile-guided optimization is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "7ca25f1de518f33b79535a0fc0ce3f5fd1685ed7"
+        },
+        {
+          "kind": "New",
+          "text": "IpAddr and SocketAddr gain an unspecified from constructor.",
+          "topic": "Standard library",
+          "sha": "32880c0626928775a80c0a09f207656b19bfab86"
+        },
+        {
+          "kind": "Improved",
+          "text": "Searching strings for a single ASCII character now uses a fast memchr-based searcher.",
+          "topic": "Performance",
+          "sha": "e702ecae8a3e3756e8a499f8592be1e3efac0e8f"
+        },
+        {
+          "kind": "New",
+          "text": "The rust-lldb wrapper gains nightly-only support for the file Cargo produces to un-remap paths with trim-paths.",
+          "topic": "Cargo and tools",
+          "sha": "e4e92b296994443dba505826be4c42ab3b8bfbc7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Target modifier errors no longer point at the first non-empty line of a file.",
+          "topic": "Compiler errors and lints",
+          "sha": "cd98562a9dc15adf47ef18b43cbcad3f07baf932"
+        }
+      ]
     }
   ]
 }

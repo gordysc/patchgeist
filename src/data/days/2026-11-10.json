@@ -537,6 +537,60 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 122,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Alignment in core mem is partially stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "ea20e9c746f98a1084e247f38c20faa6a704209a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bundled musl is upgraded to 1.2.6, including patches for three musl CVEs.",
+          "topic": "Platforms",
+          "sha": "7177d8bddceb2a87218534a9a6fc7fb78f2e3800"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds an unstable feature gate for a Move trait to allow experimentation.",
+          "topic": "Language",
+          "sha": "acee7d06bd226f41fc868672fe83296e0a4d0658"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds an x87 80-bit float type to the core arch modules for x86 and x86-64.",
+          "topic": "Standard library",
+          "sha": "d2a9552d60b7a69a835284ef7cc1008a4d927421"
+        },
+        {
+          "kind": "Improved",
+          "text": "Errors that point at an FnMut bound now always show the enclosing function and its trait or impl.",
+          "topic": "Compiler errors and lints",
+          "sha": "f7549e42047208e92fd7a4b565e6128a66d4ea8f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Duplicate built-in attributes now get clearer diagnostics.",
+          "topic": "Compiler errors and lints",
+          "sha": "96a3a004615fa5fe7452f6b28cab32e7c25d5853"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc now clears the search state when a sidebar link is clicked.",
+          "topic": "Rustdoc",
+          "sha": "a47e91d9a0b339912ab2968f7d5d962eafd79400"
+        },
+        {
+          "kind": "Improved",
+          "text": "The BPF target now sets the maximum and minimum atomic width according to the CPU version.",
+          "topic": "Platforms",
+          "sha": "16d437019d1c15ebe16ca4d5eeddbba674654064"
+        }
+      ]
     }
   ]
 }

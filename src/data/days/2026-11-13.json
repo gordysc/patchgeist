@@ -405,6 +405,48 @@
           "sha": "674a5d1e0b716a7ff177abb8d6261791f672d285"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 114,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Nightly and dev builds of rustc now use 2 parallel frontend threads by default.",
+          "topic": "Performance",
+          "sha": "6ca2b34602bf2f3591ffa7359c166b6409a44b0a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Windows x64 compiler builds re-enable profile-guided optimization with statically linked LLVM, measured at about 14% faster compiles on one project.",
+          "topic": "Performance",
+          "sha": "75bb7a374ff3f5363432a17e8000b50a60a4530c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A miscompilation is fixed where an optimization could hoist a read onto a path where its operand is uninitialized.",
+          "topic": "Compiler errors and lints",
+          "sha": "9c4122425e680b510907d1ca643ee9b0815052fb"
+        },
+        {
+          "kind": "Improved",
+          "text": "Compiler messages now highlight associated types and some symbols in bright cyan instead of magenta.",
+          "topic": "Compiler errors and lints",
+          "sha": "a00477cae4fc217bb63003a9df01f2ddda242604"
+        },
+        {
+          "kind": "Improved",
+          "text": "Crate import errors have clearer wording and are now fatal, which reduces the amount of compiler output.",
+          "topic": "Compiler errors and lints",
+          "sha": "4110514d09c5b254cad73cf65b684deb9a248929"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly rustc adds an unstable flag to opt into the TPDE LLVM codegen backend.",
+          "topic": "Other updates",
+          "sha": "2d1164a6cd98a9afb85a6da72676aef9449fe064"
+        }
+      ]
     }
   ]
 }

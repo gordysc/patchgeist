@@ -270,6 +270,63 @@
           "sha": "2fdac690b4707ba223e44829f5f9b5c5fd3e16f6"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 124,
+      "releases": [
+        "1.100.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Rust 1.100.1 fixes a regression where some types were not inferred as having Iterator impls.",
+          "topic": "Highlights",
+          "tag": "1.100.1"
+        },
+        {
+          "kind": "New",
+          "text": "The remap path scope option in rustdoc and its documentation scope are stabilized for a coming Rust release.",
+          "topic": "Rustdoc",
+          "sha": "ae6aedcbc82f563c40a379466d07492e1252189e"
+        },
+        {
+          "kind": "New",
+          "text": "Debuggers can now load files for trim paths unremapping, which is stabilized for a coming Rust release.",
+          "topic": "Cargo and tools",
+          "sha": "ec35e683429c13bd37f062c12da23d6d7499e8a8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Builds with debuginfo and LTO compile faster by using an LLVM option that skips debug info auto upgrade.",
+          "topic": "Performance",
+          "sha": "6cf8e67fd844497e5692928179a962ce96a0afca"
+        },
+        {
+          "kind": "Fixed",
+          "text": "ABI compatibility is fixed for nested repr transparent and repr C types on mips64.",
+          "topic": "Platforms",
+          "sha": "aa4dcdaf0d8781c7874e567fa153b7102af02e86"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The Fn trait mismatch note no longer reverses the expected and given argument counts.",
+          "topic": "Compiler errors and lints",
+          "sha": "5993bf2671ceaf3af2cac1a8921e38ef05a6eb5d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Installing rust-src no longer changes a crate’s strict version hash.",
+          "topic": "Other updates",
+          "sha": "7ff62293da62abe2cb9cd07bdd3f7c3fa9b15114"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The suggestion to remove an ampersand from a parenthesized pattern now keeps the opening parenthesis.",
+          "topic": "Compiler errors and lints",
+          "sha": "4afdad18cc992dd202f59aedcfcb6fac364e3ec4"
+        }
+      ]
     }
   ]
 }

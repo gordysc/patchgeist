@@ -457,6 +457,51 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 120,
+      "releases": [
+        "1.93.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Rust 1.93.1 fixes an ICE that especially affected rustfmt and file descriptor leaks on the wasm32-wasip2 target.",
+          "topic": "Highlights",
+          "tag": "1.93.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rust 1.93.1 also fixes a Clippy false positive in panicking unwrap on field access with implicit deref.",
+          "topic": "Cargo and tools",
+          "tag": "1.93.1"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds a deny-by-default future-compatibility lint for derive helper attributes that conflict with built-in attributes.",
+          "topic": "Compiler errors and lints",
+          "sha": "2dba56033eac7a0634571903fec56da784abc116"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds a BinaryHeap from raw vec function that builds a heap without rearranging the vector.",
+          "topic": "Standard library",
+          "sha": "faac3c579f507a03c8266e2bad84f5072c054971"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Nightly Rust fixes passing and returning structs with the 64-bit SPARC ABI.",
+          "topic": "Platforms",
+          "sha": "b1b6533077b1e3de9044b3685bbafdbf6d387f69"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc source highlighting no longer treats every identifier followed by an exclamation mark as a macro call.",
+          "topic": "Rustdoc",
+          "sha": "4bc90240e18a16179d41cc3ec49b7bb042e38bc3"
+        }
+      ]
     }
   ]
 }

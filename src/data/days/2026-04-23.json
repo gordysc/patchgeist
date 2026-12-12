@@ -456,6 +456,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 105,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Casing lints now account for titlecase characters and fix casing of the Greek final sigma.",
+          "topic": "Compiler errors and lints",
+          "sha": "4f4c1d553eedd1ad4ee20890eb7028a2f9195758"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The E0191 suggestion is fixed for empty dyn trait arguments.",
+          "topic": "Compiler errors and lints",
+          "sha": "8a4df7744f1fc692266b391d622d525a6d3fd723"
+        },
+        {
+          "kind": "Improved",
+          "text": "Type suggestions now use singular wording when a single placeholder is involved.",
+          "topic": "Compiler errors and lints",
+          "sha": "8c3864b6cc2ccc7a70b29779d2998c87fc219222"
+        }
+      ]
     }
   ]
 }

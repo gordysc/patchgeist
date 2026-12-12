@@ -157,6 +157,42 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 65,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The extra Layout APIs are stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "99b29620ca04d547e249de9a6e911f63152ea866"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds saturating add and subtract methods for SystemTime.",
+          "topic": "Standard library",
+          "sha": "9ba278e1b042941a83514806b4585eae934ebf22"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler now accepts several help options at once, printing each help message once in the order given.",
+          "topic": "Other updates",
+          "sha": "05d494faafe4691be5cc61374852b17d4bbb110f"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler suppresses some lookup errors when a module contains a compile error macro call, so the real message stands out.",
+          "topic": "Compiler errors and lints",
+          "sha": "2b112efcccf831c0e0fbaa6470047c7067f12801"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Thread creation on the wasm32-wasip1-threads target is fixed after breaking in a recent nightly.",
+          "topic": "Platforms",
+          "sha": "3222939950e8bfdc2bd06e5d401b12e1e9d211d2"
+        }
+      ]
     }
   ]
 }

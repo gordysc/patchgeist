@@ -180,6 +180,24 @@
           "sha": "78efdf7ea56cde1e69af8da3adffc256c40fee1a"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 111,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Searching for the double equals operator in rustdoc now returns results.",
+          "topic": "Rustdoc",
+          "sha": "a5ff88b439b221cddcce60df46e505b56de2eb58"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Compiler builtins now export the inverse hyperbolic trigonometric functions.",
+          "topic": "Standard library",
+          "sha": "a96fa87ee438837c805070fc1c49f288cf5997d0"
+        }
+      ]
     }
   ]
 }

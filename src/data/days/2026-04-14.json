@@ -264,6 +264,42 @@
           "topic": "Layout and graphics"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 114,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly rustc adds an unstable option to allow partial mitigations, starting with control flow guard and stack protector.",
+          "topic": "Other updates",
+          "sha": "7d1b042d4501d667c6563b1cd3b98d1a20fd6da1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Trait aliases now also imply default trait bounds on type parameters other than Self.",
+          "topic": "Language",
+          "sha": "7e40efc366a44b5f502179f0c46d7e4115c977c9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc now produces dependency info for standalone markdown inputs.",
+          "topic": "Rustdoc",
+          "sha": "4691e61f79515e86090abc1b15a79791173aecf1"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds the fma4 x86 target feature.",
+          "topic": "Platforms",
+          "sha": "b7286260c8b7934ecdd45a1b8f111fee02dc8833"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rust now passes SIMD element type information to LLVM for better optimization of AArch64 vector types.",
+          "topic": "Performance",
+          "sha": "2980d50dc4a355116fc1cc81ed2342a1b16e150f"
+        }
+      ]
     }
   ]
 }

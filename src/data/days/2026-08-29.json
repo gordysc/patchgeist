@@ -185,6 +185,66 @@
           "sha": "7b0de5e9e6a66dfb6b1d4f705aa193067228ae3b"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 114,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Inline assembly on MIPS now supports MSA vector registers and the f16 type.",
+          "topic": "Platforms",
+          "sha": "c56a5663dce99bb810ffe4fe780f72b09cb1b471"
+        },
+        {
+          "kind": "New",
+          "text": "Loongarch inline assembly now supports passing u128 and i128.",
+          "topic": "Platforms",
+          "sha": "2178e3f529f271526d5e48c1c7d48683421c462c"
+        },
+        {
+          "kind": "New",
+          "text": "Byte slices gain a split ASCII whitespace method.",
+          "topic": "Standard library",
+          "sha": "dc859fc4ab4e849632bc3a546cb4862056ee8fa5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Unpin can now be implemented for a local extern type.",
+          "topic": "Language",
+          "sha": "eedfdc148e48932cf04ab0ec4af362887ec875d0"
+        },
+        {
+          "kind": "New",
+          "text": "The safestack sanitizer can now be toggled per function with the sanitize attribute.",
+          "topic": "Other updates",
+          "sha": "36a684fdecfbfb372b1a3aa063b3b4b0f13b05e1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc now takes edition information into account for keyword highlighting.",
+          "topic": "Rustdoc",
+          "sha": "b41b7bbd9a2290003887599eb5cf52f3c59b4bd3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Formatting IO errors is optimized to avoid temporary allocations and copying.",
+          "topic": "Performance",
+          "sha": "af9450380a542b3a5b9c4daeb0d9f30f2cbee697"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Contract attributes without arguments are now rejected with a proper error.",
+          "topic": "Standard library",
+          "sha": "e6c5ef0332d8bb6975b782ae0fce2acc58df2960"
+        },
+        {
+          "kind": "Improved",
+          "text": "The aarch64 Fuchsia target now enables the Cortex-A53 835769 fix by default.",
+          "topic": "Platforms",
+          "sha": "711bd1a052735ae4166227c8fc363d73b7c99f5d"
+        }
+      ]
     }
   ]
 }

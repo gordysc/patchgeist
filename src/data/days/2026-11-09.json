@@ -352,6 +352,54 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 104,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Rustdoc now renders Deref methods on aliased items, matching the alias’s generics.",
+          "topic": "Rustdoc",
+          "sha": "6c0fa267c307fa607910386782ea05247cd18097"
+        },
+        {
+          "kind": "New",
+          "text": "LinkedList gains an allocator method, like Vec, VecDeque, BinaryHeap, BTreeMap and BTreeSet.",
+          "topic": "Standard library",
+          "sha": "d25092bbcde704d2e8c0594968e496a25b129a5c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc now suggests reference definitions for unresolved intra-doc links.",
+          "topic": "Rustdoc",
+          "sha": "2e506a1d0c9bc5503717e04008238a6e4072ec64"
+        },
+        {
+          "kind": "Improved",
+          "text": "The macro use attribute on a declarative macro is now a hard error instead of a lint.",
+          "topic": "Language",
+          "sha": "e22155c2e99e153e4634c8925626db38b28fea74"
+        },
+        {
+          "kind": "Improved",
+          "text": "The noop method call lint no longer suggests deriving Clone on types from other crates.",
+          "topic": "Compiler errors and lints",
+          "sha": "660490022090c836d7501442d6b844fe1c769129"
+        },
+        {
+          "kind": "Improved",
+          "text": "Const argument type errors now point at the array length instead of the whole array type.",
+          "topic": "Compiler errors and lints",
+          "sha": "972028e9c69cd5eedceeca70bb64f6dd846dedf7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Command status is now platform specific, since some platforms such as UEFI have no real sub-processes.",
+          "topic": "Platforms",
+          "sha": "17d8004bc02746d3ab32aa21eb454f5d0d1a31d4"
+        }
+      ]
     }
   ]
 }

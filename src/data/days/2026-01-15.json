@@ -309,6 +309,18 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 54,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The ambiguous glob imports lint is downgraded to warn by default, though it is still reported in dependencies.",
+          "topic": "Compiler errors and lints",
+          "sha": "256722639d16cd65d5c813b5c083e9bb5063e0ad"
+        }
+      ]
     }
   ]
 }

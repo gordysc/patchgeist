@@ -282,6 +282,36 @@
           "tag": "@sveltejs/package@2.5.8"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 109,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Compiler errors for possibly uninitialized values now explain branch conditions more clearly.",
+          "topic": "Compiler errors and lints",
+          "sha": "b1e7469619abea53108f74630f4dce6566f6e000"
+        },
+        {
+          "kind": "Improved",
+          "text": "The unreachable code lint no longer fires on required return values after a call that never returns.",
+          "topic": "Compiler errors and lints",
+          "sha": "9d2e3ffd797592a56fb1989e0727bcdae26ed1ae"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc now lists trait implementations in the same order in the sidebar and the main section.",
+          "topic": "Rustdoc",
+          "sha": "181ccb1c9860fdd82956af9615a7a969fb1ea6f0"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly rustdoc renders impl restrictions on traits.",
+          "topic": "Rustdoc",
+          "sha": "c93a807f08fe713e3e9fb1b61b4b752a7a81c589"
+        }
+      ]
     }
   ]
 }

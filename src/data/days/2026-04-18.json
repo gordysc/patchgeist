@@ -142,6 +142,48 @@
           "sha": "394470c21b4453b146dcb996bbd29cfc33a09d77"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 75,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "RepeatN gains a Default impl that produces an empty iterator.",
+          "topic": "Standard library",
+          "sha": "221dab89b47bd547ff959f02c6d01c00f52705df"
+        },
+        {
+          "kind": "Improved",
+          "text": "Naked functions now respect the function sections option.",
+          "topic": "Platforms",
+          "sha": "baf4388b8fed36d798017005366a567c52cc702e"
+        },
+        {
+          "kind": "Improved",
+          "text": "File is now Send on UEFI, which has no threads.",
+          "topic": "Platforms",
+          "sha": "f7668674ccd4d49aec58d18317adf2458118e321"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A misleading borrowed data escapes outside of function diagnostic is replaced by a general error in cases where that framing was wrong.",
+          "topic": "Compiler errors and lints",
+          "sha": "eb52efbbd2045c8a6287ae354ef5d7f425cf3a4e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "An internal compiler error is fixed in the borrowck mutability suggestion for references with multi-byte sigils.",
+          "topic": "Compiler errors and lints",
+          "sha": "e3676b5ab9124f7903cd72319dac1186d0f3af23"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The redundant explicit links lint in rustdoc no longer fires, or fails to fire, incorrectly in certain scenarios.",
+          "topic": "Rustdoc",
+          "sha": "afb3f3d243d840e7d432c8e4904151064b856ed9"
+        }
+      ]
     }
   ]
 }

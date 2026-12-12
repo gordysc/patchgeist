@@ -217,6 +217,36 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 75,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust exports the derive macro at the crate root of core and std.",
+          "topic": "Standard library",
+          "sha": "f0ce20c438cdb2f7213e5ca6f8482d1be8c35a38"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc’s sidebar now separates methods from associated functions.",
+          "topic": "Rustdoc",
+          "sha": "878c36b3e9cc8ca106f43c6160ec8806a44c5d50"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust emits pre-expansion feature gate warnings for negative impls and specialization.",
+          "topic": "Compiler errors and lints",
+          "sha": "4b2aa6d93b683b86073d2d6ddbdcf3f19a2d2dd8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust renames the opaque generic const args feature to generic const args.",
+          "topic": "Language",
+          "sha": "483dc59aa23f57a4fda0c596d3fcf2539ad65fc5"
+        }
+      ]
     }
   ]
 }

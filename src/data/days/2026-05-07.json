@@ -363,6 +363,36 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 150,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust supports panic=unwind on WASI targets, though they still default to panic=abort.",
+          "topic": "Platforms",
+          "sha": "71597bc71c76d65510290f3c55f91a9a97ebe8e9"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds keepalive and set keepalive methods to TcpStream.",
+          "topic": "Standard library",
+          "sha": "b1a9484b1eade4f82f478ac10237fec1ef49c1ca"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds a PathBuf method that converts it into a String.",
+          "topic": "Standard library",
+          "sha": "9d7dfa825456303b4867d818058a2e5958d5a3cf"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust gains experimental Reborrow and CoerceShared traits, with some limitations.",
+          "topic": "Language",
+          "sha": "96e4153100ca8a3dce7576d1128537ef8e9f946a"
+        }
+      ]
     }
   ]
 }

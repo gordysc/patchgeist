@@ -186,6 +186,24 @@
           "sha": "4e75b714df611f0721b19f4d9dcdf85e694cf5a2"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 78,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "TCP and UDP sockets gain methods to modify the hop limit.",
+          "topic": "Standard library",
+          "sha": "37a7c5691decd5aa8bdc01404bbacd2044101d22"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rmeta link metadata is now read correctly on AIX.",
+          "topic": "Platforms",
+          "sha": "2834d57549e77dbd7e9fa42f51aa349f8a00368b"
+        }
+      ]
     }
   ]
 }

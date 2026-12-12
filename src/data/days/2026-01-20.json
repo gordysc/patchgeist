@@ -310,6 +310,48 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 99,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The remap path scope option is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "1832bdfe6422f10668290a57f611902e11a9da1f"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds a future-incompatibility lint for using a trait that is ambiguously glob imported.",
+          "topic": "Compiler errors and lints",
+          "sha": "b5fa7495fe03b9152ecd23cb910ea8e5ccf87f26"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds an x86_64-unknown-linux-gnuasan target that enables AddressSanitizer by default.",
+          "topic": "Platforms",
+          "sha": "91ac25459b42f7f361b5fcbed466c2c7eac5045e"
+        },
+        {
+          "kind": "New",
+          "text": "Rustdoc adds a setting to hide deprecated items.",
+          "topic": "Rustdoc",
+          "sha": "88df8fd3ef94f17cc90199e9d2d848b0f7e2844f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc popover menus are now scrollable on mobile devices.",
+          "topic": "Rustdoc",
+          "sha": "e965bcaf8b7b73141f42a6528dac08a941a3c723"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc fixes a crash when a deprecated note is not resolved on the correct definition.",
+          "topic": "Rustdoc",
+          "sha": "0a5d1e8059768084ab1c47d33ba13b42ff8802ed"
+        }
+      ]
     }
   ]
 }

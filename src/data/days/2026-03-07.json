@@ -252,6 +252,18 @@
           "sha": "6017b738b1ab87cee16192e99cb597e2fc095da0"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 54,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The reexport test harness main crate attribute is now properly feature-gated, which can break code that used it without a gate.",
+          "topic": "Language",
+          "sha": "0da3785222c8126a2b589fe44e444aa1cac78467"
+        }
+      ]
     }
   ]
 }

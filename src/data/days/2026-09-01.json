@@ -387,6 +387,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 128,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Rustdoc gains a print option, matching the one already available in rustc.",
+          "topic": "Rustdoc",
+          "sha": "549f475a136dfb22dcc76566f05db6bd57beb39c"
+        },
+        {
+          "kind": "New",
+          "text": "Smart pointer map functions are stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "dcb658289ce1bb394820519ae76ac1e1140d84fb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A compiler crash when getting the item name of a return-position impl Trait in trait projection is fixed.",
+          "topic": "Compiler errors and lints",
+          "sha": "80c5ce687ba4ba4df405bcd7d3c3730ce2e7350b"
+        }
+      ]
     }
   ]
 }

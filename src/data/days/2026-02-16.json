@@ -249,6 +249,18 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 90,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Nightly Rust no longer flags assignments to captured variables as unused when a closure unwinds and the panic is caught.",
+          "topic": "Compiler errors and lints",
+          "sha": "c9a7f8afa9ff15aba1b508b0560c3913aecf0c6b"
+        }
+      ]
     }
   ]
 }

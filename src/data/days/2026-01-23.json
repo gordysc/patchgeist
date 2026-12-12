@@ -313,6 +313,18 @@
           "topic": "Agents and automation"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 61,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly rustc adds a flag that sets the size threshold for placing static data in large data sections.",
+          "topic": "Other updates",
+          "sha": "dec8d6ebcf81c19666a3c0162a1f92ecd414c4ed"
+        }
+      ]
     }
   ]
 }

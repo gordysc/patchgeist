@@ -249,6 +249,54 @@
           "sha": "fe4deb1b76d876bdca56db489388c98ed74973f5"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 107,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Inline attributes on an async function or async closure now apply to the generated poll function.",
+          "topic": "Language",
+          "sha": "77f64e52e024c10f21c5bbfab286b50efdaf09e1"
+        },
+        {
+          "kind": "New",
+          "text": "A new deny-by-default lint warns about discarding a DropGuard with let underscore.",
+          "topic": "Compiler errors and lints",
+          "sha": "0b7c871d42affa8ac96bf0608661f72aa2c2eb2b"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds a lint tool namespace for lint helper attributes.",
+          "topic": "Language",
+          "sha": "ace00faca2030022aff8dadbced20f2dc8d44c6c"
+        },
+        {
+          "kind": "Improved",
+          "text": "The no implicit prelude attribute no longer suppresses tool attributes.",
+          "topic": "Language",
+          "sha": "dc538a0cfaf0903653244eac2790083cea571751"
+        },
+        {
+          "kind": "Fixed",
+          "text": "An unsoundness is fixed when compiling a zero-length array repeat expression with a diverging constant.",
+          "topic": "Language",
+          "sha": "dc625738a805ddb5cfccb75503d5eec9fadf83f1"
+        },
+        {
+          "kind": "Improved",
+          "text": "On OpenBSD, current exe now uses the getexecpath call to get the canonical executable path directly.",
+          "topic": "Platforms",
+          "sha": "40ac06e9fb7e5c6f2dbc55c366698ffadbcf5a2d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc no longer mishandles paths that end with self.",
+          "topic": "Rustdoc",
+          "sha": "05f8a75f64a65e51a2f9fef13a9167e0602bb6b5"
+        }
+      ]
     }
   ]
 }

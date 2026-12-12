@@ -178,6 +178,18 @@
           "sha": "3518af036c7446e91a34f89811a3f4b7199bb5ba"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 112,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The compiler no longer suggests removing a method call when that would change the receiver type.",
+          "topic": "Compiler errors and lints",
+          "sha": "ce43d6cd013f5a82ef424fb5b743fd22d106d44b"
+        }
+      ]
     }
   ]
 }

@@ -212,6 +212,24 @@
           "topic": "Code review and Git"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 133,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new deny-by-default lint flags invalid definitions of runtime symbols that core and the compiler rely on.",
+          "topic": "Compiler errors and lints",
+          "sha": "ce9954c0cfc4bf26b82aef16e6fd8b020c237992"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Thread names are now truncated on NetBSD to fit its length limits.",
+          "topic": "Platforms",
+          "sha": "f95bd0c412e022d6ea0e4ab93b224a4f7de7c031"
+        }
+      ]
     }
   ]
 }

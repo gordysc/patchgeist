@@ -204,6 +204,24 @@
           "sha": "9eaca28ef715a3546da393b19053250ee8ff5aff"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 71,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The must use lint now treats Result or ControlFlow with an uninhabited error type as equivalent to the success type.",
+          "topic": "Compiler errors and lints",
+          "sha": "ce89c898570852a1bb441d77570596e50bf362c2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A transmute size check on deeply recursive types now reports a normal error instead of overflowing the compiler stack.",
+          "topic": "Compiler errors and lints",
+          "sha": "80263e17a395185f60dcbe7d0d80717a0ffe4124"
+        }
+      ]
     }
   ]
 }

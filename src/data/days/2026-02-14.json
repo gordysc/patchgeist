@@ -213,6 +213,30 @@
           "sha": "0e3e4f637195cea3ef473b5aa91e14d3b50fa39d"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 86,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Rustdoc now sorts stable items before unstable ones.",
+          "topic": "Rustdoc",
+          "sha": "9b4219baad3e2a5a2df7530f757ac43957fbee88"
+        },
+        {
+          "kind": "Improved",
+          "text": "Indexing slices and strs with inclusive ranges is optimized.",
+          "topic": "Performance",
+          "sha": "6d625cc074f23563d9b08a7bfe67b2fb4a8311e7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust improves associated type suggestions derived from bounds.",
+          "topic": "Compiler errors and lints",
+          "sha": "b80512462f659abcfd23456221982efa99329e73"
+        }
+      ]
     }
   ]
 }

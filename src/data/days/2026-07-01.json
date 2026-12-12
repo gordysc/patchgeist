@@ -299,6 +299,36 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 109,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds an iterator method that takes a fixed-size chunk of items from the back of a double-ended iterator.",
+          "topic": "Standard library",
+          "sha": "666e69ea0ed29970638f11b387d6b29cb465b0cb"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds LoongArch LSX and LASX vector registers to inline assembly, behind a feature gate.",
+          "topic": "Platforms",
+          "sha": "382936a91c8c1e0a1a51f44c3a90da3c9f897ac3"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The QNX targets aarch64-unknown-nto-qnx800 and x86_64-pc-nto-qnx800 are renamed to aarch64-unknown-qnx and x86_64-pc-qnx.",
+          "topic": "Platforms",
+          "sha": "e601172b0b9bbad3d406d9fb01609e453964bb15"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc now shows use-site paths for unevaluated constant array lengths instead of inlining the full constant definition.",
+          "topic": "Rustdoc",
+          "sha": "9fa34499e35bfdae975433925b2baa792a5451c9"
+        }
+      ]
     }
   ]
 }

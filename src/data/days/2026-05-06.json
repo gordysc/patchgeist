@@ -367,6 +367,24 @@
           "topic": "Performance"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 130,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Casting an enum to an integer now gives a more descriptive error message.",
+          "topic": "Compiler errors and lints",
+          "sha": "2717d989c9c91bf86321025a8925d96ee43bfe73"
+        },
+        {
+          "kind": "Improved",
+          "text": "The wasm32-unknown-unknown and wasm32v1-none targets no longer implicitly export the heap base and data end globals.",
+          "topic": "Platforms",
+          "sha": "b594ef31e97ee9797bbb7cbac8e6f078ba886126"
+        }
+      ]
     }
   ]
 }

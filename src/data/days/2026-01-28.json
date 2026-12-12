@@ -328,6 +328,42 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 71,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust updates to LLVM 22.",
+          "topic": "Other updates",
+          "sha": "466ea4e6c39f8a43727edcc726ca86b499e14d83"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler no longer suggests a derive when the type already has an impl.",
+          "topic": "Compiler errors and lints",
+          "sha": "3787595751828faf947099aff31cffa57ab56f69"
+        },
+        {
+          "kind": "Improved",
+          "text": "The parser gives a clearer error for a missing let in a let chain.",
+          "topic": "Compiler errors and lints",
+          "sha": "41caa6e22df8e65dbb6edbf5e2ef4b28d3c9437b"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Emscripten linker now sets the output kind so that cdylibs build into working dynamic libraries without extra RUSTFLAGS.",
+          "topic": "Platforms",
+          "sha": "b84cf6f7907b8064c6aa58d92e7a7c537563ad04"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Undefined behavior in VecDeque splice is fixed.",
+          "topic": "Standard library",
+          "sha": "3ffbf6e6920c49c5992ba48ff89d84e759c0bd27"
+        }
+      ]
     }
   ]
 }

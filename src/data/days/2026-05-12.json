@@ -166,6 +166,30 @@
           "sha": "c363bec2f0df8b6654e6d14dae577d9aea2d98c0"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 74,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The Enzyme autodiff component is added to rustup as a nightly-only preview component.",
+          "topic": "Cargo and tools",
+          "sha": "f244bd79d68abb59ffda57d5940f88058f9dbd66"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Elided lifetime resolution and trait object lifetime defaulting now work correctly for enum variant paths.",
+          "topic": "Language",
+          "sha": "e383845f33a05224a7b812898c3b70e1ac2c9980"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A false positive cannot reexport error for ambiguous glob sets is fixed.",
+          "topic": "Compiler errors and lints",
+          "sha": "63322d00e99b9288789cf49adc195cebe22d6eb1"
+        }
+      ]
     }
   ]
 }

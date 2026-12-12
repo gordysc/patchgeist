@@ -118,6 +118,36 @@
           "sha": "e7a63704f7128c19aa1d7698702031adbcb3859b"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 66,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "String escape debug now always escapes grapheme extenders, matching the Debug implementation for str.",
+          "topic": "Standard library",
+          "sha": "d3786851631f9b4786d0b1df00d7dfa7e04995f9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The exception handling personality function now handles multiple action records.",
+          "topic": "Platforms",
+          "sha": "e750bc2031eb878b8772f90c279a00a53b1f0068"
+        },
+        {
+          "kind": "Improved",
+          "text": "Diagnostics for the Rust 2021 prefixes incompatible syntax lint are fixed and improved.",
+          "topic": "Compiler errors and lints",
+          "sha": "dd9c3292072d16a57dd6b1fd6aa550678f3e5272"
+        },
+        {
+          "kind": "Improved",
+          "text": "The E0277 imperfect derives suggestion now targets the exact place that causes the problem.",
+          "topic": "Compiler errors and lints",
+          "sha": "d0ea9cd00084a023259154a8631075bdbc1713ea"
+        }
+      ]
     }
   ]
 }

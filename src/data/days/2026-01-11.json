@@ -207,6 +207,42 @@
           "sha": "1bd7f62d139ceb5c60ba9b198c25434deb7106e7"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 89,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The Peekable method that maps and conditionally consumes the next item is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "30f9939a0c31ebfdd181b9afb1e431e9d05149ba"
+        },
+        {
+          "kind": "Improved",
+          "text": "The create directory all function now works iteratively instead of recursively, avoiding stack overflows on very deep paths.",
+          "topic": "Standard library",
+          "sha": "dda4963edb5b16ebaa983dd73c716754281779f1"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds two OpenOptionsExt methods on Windows that keep a file’s last access and last write times unchanged.",
+          "topic": "Standard library",
+          "sha": "e1c13ff160d793c0267424064e99088c40c014ab"
+        },
+        {
+          "kind": "Improved",
+          "text": "Python-style invisible character errors now come with a more helpful hint about zero width characters.",
+          "topic": "Compiler errors and lints",
+          "sha": "66d18446fc220feb314cfbec8ff50de34c614fab"
+        },
+        {
+          "kind": "Improved",
+          "text": "Linking a staticlib on BPF now reports an error instead of panicking.",
+          "topic": "Platforms",
+          "sha": "5b685d7b030f9361f34f2b356497576c9e36792c"
+        }
+      ]
     }
   ]
 }

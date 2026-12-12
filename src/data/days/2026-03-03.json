@@ -322,6 +322,42 @@
           "topic": "Layout and graphics"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 73,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The ControlFlow ok method is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "f4810cb4a31d568a759c9a6c813a814c425ad17a"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust can now parse impl restrictions such as pub impl(crate) trait, the first step of RFC 3323.",
+          "topic": "Language",
+          "sha": "2e044a781adddaad3b6e0dd9ba8677ed7a671498"
+        },
+        {
+          "kind": "Improved",
+          "text": "Trivial bound errors no longer show an unhelpful hint pointing to a tracking issue.",
+          "topic": "Compiler errors and lints",
+          "sha": "87bd51770710a56932f7ee842fd6cd14350dfc0a"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler no longer reports a missing field in a struct literal that already has a syntax error.",
+          "topic": "Compiler errors and lints",
+          "sha": "433a0a1218ee8f1947eb559a39caf5636d890e8d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc emit and out-dir options now behave like their rustc counterparts.",
+          "topic": "Rustdoc",
+          "sha": "f9d22c04a50a539fa3cbf71229ecb95da26d3907"
+        }
+      ]
     }
   ]
 }

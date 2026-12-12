@@ -169,6 +169,60 @@
           "sha": "346ad95c3cdf32891727b9fd81fd7a2bf9a30a69"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 108,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Atomic try update is stabilized and will reach stable Rust in a coming release, with fetch update being deprecated.",
+          "topic": "Highlights",
+          "sha": "6fe0999ad609ddc7b1a88743661b0f8c81e563d0"
+        },
+        {
+          "kind": "New",
+          "text": "The new inclusive range type and its iterator are stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "29079e41a7a220bf58afd63b02dcf8afa94812e2"
+        },
+        {
+          "kind": "New",
+          "text": "The cold path hint is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "27d6b3c9b76ef4e7ba56a117a1775f94e9dc6b78"
+        },
+        {
+          "kind": "New",
+          "text": "Const ControlFlow predicates are stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "56aaf58ec02b6ac974e8364269fbb33a8a806e28"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds from ascii and from ascii radix methods to NonZero.",
+          "topic": "Standard library",
+          "sha": "0a5d0e9aa22242c889e1a5eac52f6199d35dd1ec"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds a lint for branches of cfg select that are statically known to be unreachable.",
+          "topic": "Compiler errors and lints",
+          "sha": "972a53167cdd9fdad2ce9f02094ffac5cca64fb9"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds unstable AVR target features, which matter for inline assembly on AVR.",
+          "topic": "Platforms",
+          "sha": "d7c812cb5751c8a8f0f64eb8f46e8fc0e6f21a8e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Nightly Rust also duplicates expect attributes in derived code, as it already does for other lint attributes.",
+          "topic": "Compiler errors and lints",
+          "sha": "fced23053c7bc9ecebb60461e2e894de136d32e3"
+        }
+      ]
     }
   ]
 }

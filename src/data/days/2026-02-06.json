@@ -240,6 +240,24 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 80,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds a from str radix method to NonZero that parses a non-zero integer in a given radix.",
+          "topic": "Standard library",
+          "sha": "f509250718ceabbcf46463c88234f7b44ec6e6a5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust gives more context when trait bounds are unmet because of an imperfect derive.",
+          "topic": "Compiler errors and lints",
+          "sha": "7b821d1752bd9f8d29ef3ca0c4b684d64e1ba4e3"
+        }
+      ]
     }
   ]
 }

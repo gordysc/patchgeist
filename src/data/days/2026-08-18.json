@@ -298,6 +298,54 @@
           "sha": "17123bfac392e8941ece37278ee35ba347fe9219"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 128,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Diagnostics are improved for ambiguous binary operations that use as underscore casts.",
+          "topic": "Compiler errors and lints",
+          "sha": "23a5aec9e4a4e88edb387fafc01c1b5c73be27b8"
+        },
+        {
+          "kind": "Improved",
+          "text": "ENOTSUP is now mapped to the Unsupported error kind.",
+          "topic": "Standard library",
+          "sha": "cdde1d2c1da9ce78319ea8e05905d80c3a4d86b9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Mutually cyclic glob imports no longer overflow the compiler stack.",
+          "topic": "Language",
+          "sha": "5868ef53d2b9686d07820e656728b89aa91b9c8b"
+        },
+        {
+          "kind": "Improved",
+          "text": "The BPF ABI is updated to match Clang 23.",
+          "topic": "Platforms",
+          "sha": "c020bbb36e97b539739df92df31aacf7f6f131e7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A compiler crash on impl Trait inside invalid parenthesized generic arguments is fixed.",
+          "topic": "Compiler errors and lints",
+          "sha": "e0de3aecd55b5a233fee2387674e78324faa7a88"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The repr transparent wrapper types now work with Complex.",
+          "topic": "Language",
+          "sha": "435796a9bfef2ecbc41dc2864b9a93cab72be6b5"
+        },
+        {
+          "kind": "New",
+          "text": "The f16, f32, f64 and f128 types gain a nan to method that replaces NaN values with a chosen value.",
+          "topic": "Standard library",
+          "sha": "4ef3577b3405fdc0b35c4f64a527d5fdab0ea815"
+        }
+      ]
     }
   ]
 }

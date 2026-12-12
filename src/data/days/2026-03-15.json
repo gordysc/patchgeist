@@ -120,6 +120,30 @@
           "sha": "82409af5a27f5af6c30e5b2752100bbcbcb97165"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 57,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Float min and max now use an LLVM lowering that matches the documented behavior when an input is a signaling NaN.",
+          "topic": "Standard library",
+          "sha": "f125037ccddbeb162bce09213548314988da97a6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Type errors in const and static items now point at the type and explain more about the expected const parameter or array length.",
+          "topic": "Compiler errors and lints",
+          "sha": "81549a3cc10a042569e654a385624b74c5913c68"
+        },
+        {
+          "kind": "Improved",
+          "text": "Use-after-move errors now offer a structured suggestion to call as ref or as mut on an Option.",
+          "topic": "Compiler errors and lints",
+          "sha": "6da1cc247ce8a7991f335100d359effaa4695650"
+        }
+      ]
     }
   ]
 }

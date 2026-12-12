@@ -339,6 +339,105 @@
           "sha": "d0d3a33535cd2f3db1ed09680ccb34624b3abb77"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 124,
+      "releases": [
+        "1.98.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Rust 1.98.0 is out with new runtime symbol lints, more Tier 2 targets and many newly stable APIs.",
+          "topic": "Highlights",
+          "tag": "1.98.0"
+        },
+        {
+          "kind": "New",
+          "text": "Rust 1.98.0 allows shortening the lifetime of a mutable reference during unsize coercion, even in an invariant position.",
+          "topic": "Language",
+          "tag": "1.98.0"
+        },
+        {
+          "kind": "New",
+          "text": "Rust 1.98.0 adds a deny-by-default lint for invalid runtime symbol definitions and a warn-by-default lint for suspicious ones.",
+          "topic": "Compiler errors and lints",
+          "tag": "1.98.0"
+        },
+        {
+          "kind": "New",
+          "text": "Rust 1.98.0 adds a warn-by-default lint that flags c void as a function return type.",
+          "topic": "Compiler errors and lints",
+          "tag": "1.98.0"
+        },
+        {
+          "kind": "New",
+          "text": "Rust 1.98.0 promotes the thumbv7a, thumbv7r and thumbv8r none targets to Tier 2.",
+          "topic": "Platforms",
+          "tag": "1.98.0"
+        },
+        {
+          "kind": "New",
+          "text": "Rust 1.98.0 stabilizes String constructors for UTF-16 little-endian and big-endian data, including lossy variants.",
+          "topic": "Standard library",
+          "tag": "1.98.0"
+        },
+        {
+          "kind": "New",
+          "text": "Rust 1.98.0 stabilizes algebraic add, sub, mul, div and rem operations on floating-point types.",
+          "topic": "Standard library",
+          "tag": "1.98.0"
+        },
+        {
+          "kind": "New",
+          "text": "Rust 1.98.0 stabilizes ok or and ok or else on bool, and map or default on Option and Result.",
+          "topic": "Standard library",
+          "tag": "1.98.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Rust 1.98.0 makes repr transparent stricter: repr C types, types with private fields and non-exhaustive types are no longer treated as trivial.",
+          "topic": "Language",
+          "tag": "1.98.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Rust 1.98.0 turns some cases of the ambiguous glob imports lint into a hard error and errors in more cases of ambiguous imports.",
+          "topic": "Language",
+          "tag": "1.98.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Rust 1.98.0 makes deriving PartialOrd take a fast path when deriving Ord, which can break crates whose PartialOrd and Ord impls disagreed.",
+          "topic": "Language",
+          "tag": "1.98.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "On Emscripten, Rust 1.98.0 always uses the WASM exception handling ABI and removes the flag to switch back to JS exceptions.",
+          "topic": "Platforms",
+          "tag": "1.98.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc now generates search elements only when search is actually needed.",
+          "topic": "Rustdoc",
+          "sha": "2b8522373533d6d1870a60e3f247556b4779817e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The ARM homogeneous aggregate ABI is fixed to match clang and gcc.",
+          "topic": "Platforms",
+          "sha": "141ccbc3a38f9a484f0cd78ad212e5fd72d81046"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A crash in async drop and async generators is fixed.",
+          "topic": "Compiler errors and lints",
+          "sha": "a964053c0d226f9633f789cec2a9564f0710f8f5"
+        }
+      ]
     }
   ]
 }

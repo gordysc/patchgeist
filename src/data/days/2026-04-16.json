@@ -404,6 +404,111 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 92,
+      "releases": [
+        "1.95.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Rust 1.95.0 is out with if let guards on match arms, new atomic update methods and Tier 2 Apple tvOS, watchOS and visionOS targets.",
+          "topic": "Highlights",
+          "tag": "1.95.0"
+        },
+        {
+          "kind": "New",
+          "text": "If let guards on match arms are stabilized, so a match arm can pattern match inside its guard.",
+          "topic": "Language",
+          "tag": "1.95.0"
+        },
+        {
+          "kind": "New",
+          "text": "Inline assembly is stabilized for PowerPC and PowerPC64.",
+          "topic": "Language",
+          "tag": "1.95.0"
+        },
+        {
+          "kind": "New",
+          "text": "The aarch64 Apple tvOS, watchOS and visionOS targets, including their simulators, are promoted to Tier 2.",
+          "topic": "Platforms",
+          "tag": "1.95.0"
+        },
+        {
+          "kind": "New",
+          "text": "The powerpc64 musl Linux target is promoted to Tier 2 with host tools.",
+          "topic": "Platforms",
+          "tag": "1.95.0"
+        },
+        {
+          "kind": "New",
+          "text": "The remap path scope flag is stabilized for controlling how paths get remapped in the resulting binary.",
+          "topic": "Other updates",
+          "tag": "1.95.0"
+        },
+        {
+          "kind": "New",
+          "text": "Vec, VecDeque and LinkedList gain push mut and insert mut methods for adding an element and getting a mutable reference to it.",
+          "topic": "Standard library",
+          "tag": "1.95.0"
+        },
+        {
+          "kind": "New",
+          "text": "AtomicBool, AtomicPtr and the integer atomics gain update and try update methods, and the cfg select macro is stable.",
+          "topic": "Standard library",
+          "tag": "1.95.0"
+        },
+        {
+          "kind": "New",
+          "text": "The core range module with a new RangeInclusive type is stable, along with the cold path hint and new Layout methods.",
+          "topic": "Standard library",
+          "tag": "1.95.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc search now ranks unstable items lower, and a new setting hides deprecated items.",
+          "topic": "Rustdoc",
+          "tag": "1.95.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rust 1.95.0 speeds up str contains on aarch64 targets that enable the neon target feature by default.",
+          "topic": "Performance",
+          "tag": "1.95.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "JSON target specs are destabilized and now require the unstable options flag to use.",
+          "topic": "Compiler errors and lints",
+          "tag": "1.95.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Matching on a non-exhaustive enum now reads the discriminant, which can make closures capture values they did not capture before.",
+          "topic": "Language",
+          "tag": "1.95.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The varargs without pattern lint is now reported in dependencies.",
+          "topic": "Compiler errors and lints",
+          "sha": "0238243b5fdab39045e549f42987e015d865a600"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds an abort immediate function to core.",
+          "topic": "Standard library",
+          "sha": "2beaa602c49b162a0653a105e3224a8796c39514"
+        },
+        {
+          "kind": "New",
+          "text": "Rustdoc gains an unstable remap path scope flag matching the one in rustc.",
+          "topic": "Rustdoc",
+          "sha": "a25356babb3ce382504927812976a514fd317013"
+        }
+      ]
     }
   ]
 }

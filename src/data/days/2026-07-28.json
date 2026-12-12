@@ -286,6 +286,60 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 152,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The unconditional panic lint now also catches iterator methods such as chunks and windows called with a size of zero.",
+          "topic": "Compiler errors and lints",
+          "sha": "f8ee207a5124e3a8d4d0039d31bd329d0e25a2ca"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust splits register tool into separate attribute tool and lint tool registrations, as part of RFC 3808.",
+          "topic": "Language",
+          "sha": "bca856424e00269ab614dcc75d5c5d5c00ae2161"
+        },
+        {
+          "kind": "Improved",
+          "text": "The invalid reference casting lint no longer flags accessing UnsafeCell contents without going through get.",
+          "topic": "Compiler errors and lints",
+          "sha": "1b03eec78cd0445313cc84ddd60d24897dd4e24c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust cuts excessive memcpy calls in the new trait solver.",
+          "topic": "Performance",
+          "sha": "e19d321c06479c6fd77533582b0d5a86651f1be3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc avoids computing an expensive parameter environment for every external impl when deciding impl inlining.",
+          "topic": "Performance",
+          "sha": "701a6513a48eac30d49110ba06187648b7553622"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The associated function suggestion is fixed for generic ADTs.",
+          "topic": "Compiler errors and lints",
+          "sha": "e5209b88af6e0560ee8a91201289819b65e0ee39"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Closure recovery state no longer leaks from one statement into the next while parsing.",
+          "topic": "Compiler errors and lints",
+          "sha": "9e4d2e62c717699b8a410052e4e3ab0a9b135207"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Dumping the dep graph with the parallel frontend no longer causes an ICE.",
+          "topic": "Compiler errors and lints",
+          "sha": "cffcbceaa4fc284e97256d525df334aecd865ae5"
+        }
+      ]
     }
   ]
 }

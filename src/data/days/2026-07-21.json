@@ -361,6 +361,60 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 98,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds the unstable macroless generic const args feature.",
+          "topic": "Language",
+          "sha": "fd4b1d563d9c52038edc9019872294f436f25b81"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust implements Rng for references to random number generators.",
+          "topic": "Standard library",
+          "sha": "4430314b2c6a82d3390e0e49ce443cdf7e5b065c"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust makes the Global and System allocators unstably implement const Clone and const Default.",
+          "topic": "Standard library",
+          "sha": "66dc1b304222db0bf43794f8227195e50f6a1d1e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust gives TryFromIntError more specific Display messages based on the underlying integer error kind.",
+          "topic": "Standard library",
+          "sha": "8b7e46a045b28f4a8566e05e5f8d1c2f55c35cd0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Names found in another namespace now use the ordinary missing-name error with a note identifying the item that was found.",
+          "topic": "Compiler errors and lints",
+          "sha": "e1d8ba6e3b1c4951b90def49e4dcc45e8889ca73"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler now suggests close matches for misspelled compiler options.",
+          "topic": "Compiler errors and lints",
+          "sha": "c39092414a9504d5d4448282d7951b60f6ba8731"
+        },
+        {
+          "kind": "Improved",
+          "text": "Cargo is now built with profile-guided optimization.",
+          "topic": "Performance",
+          "sha": "5a8cd237d4fad99d862aed51fab8cb5345c97013"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The rustdoc bare urls lint now strips trailing periods from the URL.",
+          "topic": "Rustdoc",
+          "sha": "652b5ed66796bc5a3f7de9a1602ce86d9cae67e2"
+        }
+      ]
     }
   ]
 }

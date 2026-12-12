@@ -212,6 +212,48 @@
           "sha": "c0daf393e412aa98cf88793f0470bfaf250a7778"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 103,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "New suggestions for incorrect address-of mutability when a function expects a different kind of reference argument.",
+          "topic": "Compiler errors and lints",
+          "sha": "05b6c8e92bbf98357ec56d590d057c19aa209d77"
+        },
+        {
+          "kind": "Improved",
+          "text": "When a closure does not implement a trait, the error now points at the closure.",
+          "topic": "Compiler errors and lints",
+          "sha": "c8b148f0d507a8695d51132b00c59b841a6a0040"
+        },
+        {
+          "kind": "Improved",
+          "text": "Leading parenthesized precise capturing lists in bare trait object types are now rejected syntactically.",
+          "topic": "Language",
+          "sha": "79c674c8d78174b788ce2ec591a272442c7ac913"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Doctests now pass the unremapped path to rustc, fixing partial remap-path-scope support.",
+          "topic": "Rustdoc",
+          "sha": "a2170e93515f9d7596307eedb33644cfc589c65e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc prefers local paths over remote ones when a foreign item is locally reexported, fixing broken links.",
+          "topic": "Rustdoc",
+          "sha": "c7293f9573b4579e570b8e7b1be7b9e0f8086098"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc now checks the reexport chain for inlined items before treating them as hidden.",
+          "topic": "Rustdoc",
+          "sha": "53be4e9bef8e1787f474c2b2711ca5ebde9b401a"
+        }
+      ]
     }
   ]
 }

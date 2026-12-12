@@ -414,6 +414,24 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 89,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The missing method diagnostic now points at a trait that is implemented but private.",
+          "topic": "Compiler errors and lints",
+          "sha": "172aab027d5e77f84c2824de6ac8a9153b1a025a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "An ICE is fixed when method lookup picks a method with an invalid dyn receiver.",
+          "topic": "Compiler errors and lints",
+          "sha": "208d6dbedeab30a38bee9fc1923b7fdf5ce792b1"
+        }
+      ]
     }
   ]
 }

@@ -268,6 +268,48 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 114,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Five Thumb-mode bare-metal Arm targets are promoted to Tier 2.",
+          "topic": "Platforms",
+          "sha": "bc3903eeb95630d2d8a13b8ac52965810929e945"
+        },
+        {
+          "kind": "Improved",
+          "text": "Thread local destructors on Windows now use Fiber Local Storage.",
+          "topic": "Platforms",
+          "sha": "9c963eecaaa5e9ef270e235a8b35f05e33b597ed"
+        },
+        {
+          "kind": "New",
+          "text": "PowerPC targets now warn about incorrect values for ABI-relevant target features.",
+          "topic": "Compiler errors and lints",
+          "sha": "ca881ba1cc30f2e818171b5693698ee2a4305506"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The unused parens lint now handles pinned reference patterns correctly.",
+          "topic": "Compiler errors and lints",
+          "sha": "4014db771159d0e497a0cb71141cd1d7fab4ab6c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc fixes a link border issue in Firefox high contrast mode.",
+          "topic": "Rustdoc",
+          "sha": "9e9fd1b08602102c49ed134b531437fdf66bfa55"
+        },
+        {
+          "kind": "Improved",
+          "text": "Instant now on Windows skips division-by-zero checks, which helps LLVM generate leaner code.",
+          "topic": "Performance",
+          "sha": "6b61655598791c0ba4e403da330145a9cbc8aa4d"
+        }
+      ]
     }
   ]
 }

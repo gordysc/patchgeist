@@ -229,6 +229,36 @@
           "sha": "2d2250529d88060464f90e552b7939d6d318b079"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 68,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The wasm32-wasip3 target is promoted to tier 2, so precompiled binaries become available through rustup.",
+          "topic": "Highlights",
+          "sha": "eaa6c852f52368168aeca8211fffc1cac7b456d5"
+        },
+        {
+          "kind": "New",
+          "text": "Inline assembly gains support for AArch64 SVE.",
+          "topic": "Platforms",
+          "sha": "f6f7d615de7608c112c3b62d9af9162d84ea89d0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Closures, coroutines and similar types now act like MaybeDangling, so the aliasing model ignores references and boxes they capture.",
+          "topic": "Language",
+          "sha": "015777700540b3876f2b5b513b9e79160f83f4dd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Incremental compilation no longer ignores the end column when hashing spans.",
+          "topic": "Other updates",
+          "sha": "c5fd862f9f084a2e256c65e519a278ec7f81d115"
+        }
+      ]
     }
   ]
 }

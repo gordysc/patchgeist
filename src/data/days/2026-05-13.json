@@ -228,6 +228,36 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 90,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds an unstable Swift function call ABI, limited to Darwin-like targets, behind the abi swift feature gate.",
+          "topic": "Language",
+          "sha": "6d648f30e6f8c4645e363a4cbb6de6ee9dd2977a"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds a ChildExt method that kills a child process group.",
+          "topic": "Standard library",
+          "sha": "6ed876094cf787a800a35bb59ef6c90f4d6ef420"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc link-to-definition now resolves method calls and other type-dependent paths more correctly and faster.",
+          "topic": "Rustdoc",
+          "sha": "0f950ce670fb3a780190644fe891a0251f9c3eeb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The unused assignments lint is fixed for assignments in diverging branches.",
+          "topic": "Compiler errors and lints",
+          "sha": "aeae08587ca5feee8576b66fb784e8cc66110e07"
+        }
+      ]
     }
   ]
 }

@@ -215,6 +215,24 @@
           "sha": "724ef8ef9ede4b468675c9ce4e32214d333d68f1"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 50,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Panic backtraces on Arm64 Windows are no longer truncated.",
+          "topic": "Platforms",
+          "sha": "4400f2f8357d4c879f35d72881baa310ceac55c5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Running out of memory during compile-time evaluation is now reported as an out-of-memory error instead of an ICE.",
+          "topic": "Other updates",
+          "sha": "f0defb0de16fd92f35482c480f3f21109c9bdc3e"
+        }
+      ]
     }
   ]
 }

@@ -244,6 +244,36 @@
           "topic": "Editing and input"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 133,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Anonymous lifetimes in associated consts are now inferred as static, completing a change that had been a future-compatibility warning for almost a year.",
+          "topic": "Language",
+          "sha": "fa275b1a3a1d13bb1405e835c7f588ee2b39234f"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust supports u128 and i128 as C-variadic arguments.",
+          "topic": "Language",
+          "sha": "6f5d00a9acb4e66d927edb39199edd5f510b4b51"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds a char method that returns the underlying u32 value of a char.",
+          "topic": "Standard library",
+          "sha": "372c7a705b83938343e32dea7295d4813a6a82d8"
+        },
+        {
+          "kind": "Improved",
+          "text": "ChunkBy gets a dedicated count implementation that is noticeably faster than the default.",
+          "topic": "Performance",
+          "sha": "5d9e984267ef3c5126cb83f9f1560c70e9760a77"
+        }
+      ]
     }
   ]
 }

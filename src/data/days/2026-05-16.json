@@ -187,6 +187,18 @@
           "sha": "a6696e280b54b60ccf1afc85e68c2285a3a96b87"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 52,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Rustdoc now properly supports macros that exist in multiple kinds.",
+          "topic": "Rustdoc",
+          "sha": "d3cd04068e406dd961c2fd666c049c3e38930e0a"
+        }
+      ]
     }
   ]
 }

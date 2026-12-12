@@ -175,6 +175,30 @@
           "sha": "27a7bbc624e4751ca53cd8736336f1ed78cbd1ca"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 89,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust implements TryFrom for converting integers to bool.",
+          "topic": "Standard library",
+          "sha": "e6e2d391367cb19ceb7eceb4559470a01beb177a"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds methods to proc macro Literal that return the unescaped byte or char value.",
+          "topic": "Standard library",
+          "sha": "8340622e14324d0090a6edf42fce44fea3d7824f"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds UnixStream and UnixListener support on Windows.",
+          "topic": "Standard library",
+          "sha": "92ea9b29d1d0d124df37e3392bbbe9898ca7dd96"
+        }
+      ]
     }
   ]
 }

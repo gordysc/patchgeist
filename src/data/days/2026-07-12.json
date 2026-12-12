@@ -124,6 +124,30 @@
           "sha": "14166a59ccde5751cb8bfe301b50d3d3ff2b6176"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 90,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Statically linked FreeBSD binaries no longer segfault when accessing environment variables.",
+          "topic": "Platforms",
+          "sha": "21e2e77bf2ce2d695c18dfe5ad2e63b74887ce90"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Windows, vectored reads from stdin no longer panic when a surrogate is pending.",
+          "topic": "Platforms",
+          "sha": "2dcf77dcd84ebd18020bfdda149219f18ea7d8bf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "C-variadic support for 128-bit integers no longer breaks the build on AArch64 ILP32 targets.",
+          "topic": "Platforms",
+          "sha": "21252704802a32b6a48154ffd1b6755579a928b6"
+        }
+      ]
     }
   ]
 }

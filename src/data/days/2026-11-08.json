@@ -170,6 +170,42 @@
           "sha": "b48b454e037643e1e2eb51a2dc26f5b45b4700a4"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 90,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Rustdoc search now accepts a dot in paths in the same way as a double colon.",
+          "topic": "Rustdoc",
+          "sha": "db6d5305fa4fd6f889d2aebf45550b9271cc8e1f"
+        },
+        {
+          "kind": "Improved",
+          "text": "String retain is faster during compaction because it only converts the untouched UTF-8 tail.",
+          "topic": "Performance",
+          "sha": "36860469bd38adc65e328b37d01b346d2342214e"
+        },
+        {
+          "kind": "Improved",
+          "text": "The E0271 error on a return type now points at the returned expressions and each step of a method chain.",
+          "topic": "Compiler errors and lints",
+          "sha": "44245f01a42820876f7056ef82448f0a0f8284c7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The improper ctypes lint now accepts the ppcf128 type.",
+          "topic": "Compiler errors and lints",
+          "sha": "67ee6730392cd1552b7be65bd36373d9f64c8db8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Errors for an incorrect default attribute show more code context and clearer wording.",
+          "topic": "Compiler errors and lints",
+          "sha": "f94378ab5e4eec10cd0152fa46272c395a937688"
+        }
+      ]
     }
   ]
 }

@@ -303,6 +303,24 @@
           "sha": "44503b45df4ff6d9a07980c89bf440d24bf13da6"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 94,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The new RangeToInclusive type in core range is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "44c70812bc51d77bdf1824c4ca54bea5e4e03474"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The unused results lint no longer fires for tuples made only of trivial types such as unit.",
+          "topic": "Compiler errors and lints",
+          "sha": "2fe8b0146139e6b9aaaee3117d214e8af4ff27a4"
+        }
+      ]
     }
   ]
 }

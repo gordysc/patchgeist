@@ -370,6 +370,33 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 122,
+      "releases": [
+        "1.97.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Rust 1.97.1 fixes a miscompilation in LLVM optimization.",
+          "topic": "Highlights",
+          "tag": "1.97.1"
+        },
+        {
+          "kind": "Improved",
+          "text": "rustc now gives better diagnostics when opening a file fails.",
+          "topic": "Compiler errors and lints",
+          "sha": "2d0faf8fea942ce3ad9fdb0fb3c7a22af190e1f6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Type diagnostics now shorten more when the interesting part is only the lifetimes.",
+          "topic": "Compiler errors and lints",
+          "sha": "c5e1ca83ef33741b842eeee5edb8ae637240f1ae"
+        }
+      ]
     }
   ]
 }

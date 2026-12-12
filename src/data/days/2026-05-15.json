@@ -313,6 +313,30 @@
           "sha": "f09f84e7d3159ff5ba8bfdf24e8ad32bd313bcb0"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 83,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds pinned drop sugar, so fn drop with a pin mut self receiver implements the pinned drop method.",
+          "topic": "Language",
+          "sha": "a29e5e14c924426db075adb5eb00d842ccd843c4"
+        },
+        {
+          "kind": "Improved",
+          "text": "User-provided LLVM arguments now override arguments set by the target specification.",
+          "topic": "Other updates",
+          "sha": "11af4fc1675a4df976cb97073c16516bf8b17db2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc macro expansion now correctly handles associated items.",
+          "topic": "Rustdoc",
+          "sha": "6708081d6ba5c5e8c3b7a3333c22fdb1e3631d2e"
+        }
+      ]
     }
   ]
 }

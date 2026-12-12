@@ -507,6 +507,42 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 91,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "LLD is now the default linker on loongarch64-unknown-linux-gnu on all channels, with options to opt out.",
+          "topic": "Platforms",
+          "sha": "aa6a620bbccda622499d61b23d87f085a0e5e02d"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Privacy is now checked in anonymous const bodies such as array lengths, so some code may stop compiling.",
+          "topic": "Language",
+          "sha": "e42d996ef4ee8f5bd33340b2716046d32ff09e7c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The x86 ABI for small integer arguments is fixed to match the platform ABI instead of assuming extension.",
+          "topic": "Platforms",
+          "sha": "b2cf604b90cdf6f7cc0af96fc820f30e7ae9aae3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Intrinsics are only suggested when the core intrinsics feature is enabled.",
+          "topic": "Compiler errors and lints",
+          "sha": "d2a2636eddb656dd3e97ffa27cb50c3446ef0639"
+        },
+        {
+          "kind": "Improved",
+          "text": "A multi-character char literal error now suggests a space was probably expected, with a hint to use double quotes.",
+          "topic": "Compiler errors and lints",
+          "sha": "fc02f141b4b59c4337a3325827ea00817fd78300"
+        }
+      ]
     }
   ]
 }

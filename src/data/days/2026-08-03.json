@@ -279,6 +279,18 @@
           "topic": "Files and search"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 114,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Checking for ASCII and ignoring ASCII case in comparisons gets NEON-accelerated implementations on aarch64.",
+          "topic": "Performance",
+          "sha": "f173ba251d05c08e5c5be57bc0f87b7026d15b86"
+        }
+      ]
     }
   ]
 }

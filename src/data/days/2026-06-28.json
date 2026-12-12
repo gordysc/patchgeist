@@ -76,6 +76,54 @@
           "sha": "07b934901a3247c504775f88eb958b628864889a"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 85,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Type-level path resolution now prefers subtrait items over supertrait items.",
+          "topic": "Language",
+          "sha": "f477b567e5ef98f3e17b08b5bd345b349eb50f76"
+        },
+        {
+          "kind": "Improved",
+          "text": "Panic info and panic hook info now give the location a static lifetime.",
+          "topic": "Standard library",
+          "sha": "6b1bbf97e8781080c7e6780899a1d98b5d3affb2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc shows more impls for foreign traits on a local type’s documentation page.",
+          "topic": "Rustdoc",
+          "sha": "a1fbf7b8ea3317252b0cb5270f60f878a46a344f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust merges and reframes the strict provenance lints.",
+          "topic": "Compiler errors and lints",
+          "sha": "b4486cacf58926f02e451d96e71e20882faf5453"
+        },
+        {
+          "kind": "Fixed",
+          "text": "IPv6 DNS results are now parsed correctly on Xous.",
+          "topic": "Platforms",
+          "sha": "11823209557bba4f6acb520109c63aa78c041683"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The pidfd support probe now treats ENFILE as transient.",
+          "topic": "Standard library",
+          "sha": "0cc2ff89ab5a7924a57530176388fdc06e2007b2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Error E0277 no longer mixes up the articles a and an.",
+          "topic": "Compiler errors and lints",
+          "sha": "5a890e91317bc0e24dd0734efa7aaf995c491873"
+        }
+      ]
     }
   ]
 }

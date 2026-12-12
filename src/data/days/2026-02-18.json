@@ -346,6 +346,48 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 134,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "If let guards are stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "e0cb264b814526acb82def4b5810e394a2ed294f"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust supports passing 128-bit integers to inline assembly on x86 under an experimental feature.",
+          "topic": "Language",
+          "sha": "1607bc128857043c17a307cb355671f87e9a5f02"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly rustc adds an opt-bisect-limit option for MIR to bisect optimization passes.",
+          "topic": "Other updates",
+          "sha": "544462ad8b16806b0bcaeaf0132b01fc3b17e983"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust unifies the wording of resolve errors to the cannot find form.",
+          "topic": "Compiler errors and lints",
+          "sha": "efbc8957a68d1295412bbfe210e6dd1be4a255ee"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust suggests local variables for captured format arguments.",
+          "topic": "Compiler errors and lints",
+          "sha": "57178ef5d2692d2a8423f8321a45842bd200c7e1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Nightly Rust fixes an invalid mut suggestion for mutable references in missing lifetime errors.",
+          "topic": "Compiler errors and lints",
+          "sha": "a544b5df982e7fa42378dccc80ff11ad4e45248b"
+        }
+      ]
     }
   ]
 }

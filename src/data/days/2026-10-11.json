@@ -162,6 +162,30 @@
           "sha": "cbac135e5aa56af5eb50793dff550d0b27d1fda8"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 86,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Return type mismatch diagnostics are clearer and no longer misleading in some cases.",
+          "topic": "Compiler errors and lints",
+          "sha": "65fb697bff8aca4d5d90f19f3035ee4f6d6da2bd"
+        },
+        {
+          "kind": "Improved",
+          "text": "Errors for an associated item with a similar name now show the trait span.",
+          "topic": "Compiler errors and lints",
+          "sha": "20324de8e1f966ad6feee6a6f7c88bbfcf65b069"
+        },
+        {
+          "kind": "Improved",
+          "text": "BTreeMap iteration gets a fast path when the next entry is in the same node.",
+          "topic": "Performance",
+          "sha": "0e75b0b0e6fe097f388bc49c80cf7fb2b7aa9f1a"
+        }
+      ]
     }
   ]
 }

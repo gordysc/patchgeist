@@ -129,6 +129,36 @@
           "sha": "ab9afa9267ab90fd852031d12f10586d873c865e"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 75,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Naked functions can define C-variadic functions; the ability is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "df04ad29b7e2e247be1b21597d6dce4c6a6b2e11"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds an initial, incomplete implementation of named parameters in Fn trait bounds.",
+          "topic": "Language",
+          "sha": "3820cc943dcb4de39eda75c8544dd884d62ff873"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The compiler now checks that an array const argument has the expected length when lowering it.",
+          "topic": "Language",
+          "sha": "fec8cd51b7edc5dd9207f2e855c9108e5f25bbd4"
+        },
+        {
+          "kind": "Improved",
+          "text": "The f128 type is supported on arm64ec since LLVM 23.",
+          "topic": "Platforms",
+          "sha": "6b00b67b44bfc8e37df565fb86f2df36225d4eee"
+        }
+      ]
     }
   ]
 }

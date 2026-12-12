@@ -181,6 +181,60 @@
           "sha": "2b68fcd21a6d55a00fbfcf970d6939ed62748373"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 118,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The compiler suggests a fully qualified path when a method name collides between a trait and an inherent impl.",
+          "topic": "Compiler errors and lints",
+          "sha": "fdd54bd90d5aa0ba7a80785e70b05904ac7c65fd"
+        },
+        {
+          "kind": "Improved",
+          "text": "The const item mutation lint now also fires when a field inside the type has a Drop impl.",
+          "topic": "Compiler errors and lints",
+          "sha": "d0f47c836dedc710c61870254ed5dbe41f91fe56"
+        },
+        {
+          "kind": "Improved",
+          "text": "The parser now recovers true and false written in type position as bool.",
+          "topic": "Compiler errors and lints",
+          "sha": "955bef3c61332e351698643c3622f5d38e91d7eb"
+        },
+        {
+          "kind": "New",
+          "text": "On Windows, FileExt gains seek read exact and seek write all, ports of the Unix exact read and write at offset methods.",
+          "topic": "Standard library",
+          "sha": "797bcafb6c1a837178426c49dcc9d48a1dbc884e"
+        },
+        {
+          "kind": "New",
+          "text": "The FromStr implementation for NonZero is now const.",
+          "topic": "Standard library",
+          "sha": "fe2cec8d1b06852b382ca3a75b7a73b72c85461f"
+        },
+        {
+          "kind": "New",
+          "text": "Dir gains a try clone method.",
+          "topic": "Standard library",
+          "sha": "55518efa02d2dcb8c18fb17a85d5568f95778c37"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Unix socket address no longer panics when the path fills the whole socket path buffer.",
+          "topic": "Standard library",
+          "sha": "e4575e6f76da853e441f1c646390e8931cc9914c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc jump to definition now links dyn trait methods correctly.",
+          "topic": "Rustdoc",
+          "sha": "74cd936f478bbca8e41d86009ce434597c0d9891"
+        }
+      ]
     }
   ]
 }

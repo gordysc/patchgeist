@@ -576,6 +576,30 @@
           "topic": "Workspace"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 88,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "C-variadics are now syntactically allowed in parenthesized argument lists.",
+          "topic": "Language",
+          "sha": "c4cf438120196c8afcf995cb5abafc65fd69519f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The z inline asm template modifier is gated again, undoing an unexpected side effect of an earlier change.",
+          "topic": "Language",
+          "sha": "ee5a328198e255972db3fff8b46bf01789199315"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds an unstable edition migration lint for unchecked type aliases.",
+          "topic": "Compiler errors and lints",
+          "sha": "117bec94684b41b0880bcde1b637a8bf0673cc7f"
+        }
+      ]
     }
   ]
 }

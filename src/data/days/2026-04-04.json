@@ -190,6 +190,60 @@
           "sha": "bf1aebcc37d97ed7073cf1e4aaf313568128aa0b"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 66,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust implements Step for unsigned NonZero integer types.",
+          "topic": "Standard library",
+          "sha": "e923bacc082ee07e08de1a8ff04b2ae6fd986300"
+        },
+        {
+          "kind": "Improved",
+          "text": "WebAssembly targets no longer pass the allow-undefined flag to the linker.",
+          "topic": "Platforms",
+          "sha": "bbe1afafb4661cc4ad44a836b4d33ec1ae5ee767"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust now uses libm for acosh and asinh on floats.",
+          "topic": "Standard library",
+          "sha": "69751ec861a44a1656b3651144aae49173a521fa"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Formatting a float in exponential notation no longer panics at the maximum precision.",
+          "topic": "Standard library",
+          "sha": "f523f841db73a5f648e75f9d916db7d250eaf9c8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Connecting a TcpStream on the Fortanix SGX target works again after a regression with delayed host lookup.",
+          "topic": "Platforms",
+          "sha": "a5d2326d6e7ab1e54da357b6d67dde79676836e0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "An internal compiler error is fixed for enums with non-contiguous discriminants.",
+          "topic": "Compiler errors and lints",
+          "sha": "7f18b253f8d0d3ff468ae16ed7d6f7a4847d6680"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc search now matches path components on whole words.",
+          "topic": "Rustdoc",
+          "sha": "42108257e6d02616cc6015ccc5f1c86f7a9ccbdf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Lifetime suggestions for types with empty angle brackets no longer add a stray trailing comma.",
+          "topic": "Compiler errors and lints",
+          "sha": "66457ac1dbe3f6fb682b4166b48a007b00df6a01"
+        }
+      ]
     }
   ]
 }

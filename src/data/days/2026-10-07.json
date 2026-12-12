@@ -450,6 +450,24 @@
           "topic": "Performance"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 134,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The optimize attribute is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Language",
+          "sha": "9301b02b09b646420d7ab04b54cc41c0da86f516"
+        },
+        {
+          "kind": "New",
+          "text": "The oneshot Receiver gains an is ready method.",
+          "topic": "Standard library",
+          "sha": "ea5a1cb6310e66453c1d1b76f6aa271e088f0579"
+        }
+      ]
     }
   ]
 }

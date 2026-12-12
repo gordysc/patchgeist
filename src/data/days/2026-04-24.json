@@ -251,6 +251,60 @@
           "sha": "2bae6acd770e410f467b29822b78c43bc6c28e9c"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 124,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The ELF flag value is now defined for sparc-unknown-linux-gnu, fixing a link error with the Debian and Ubuntu multilib toolchain.",
+          "topic": "Platforms",
+          "sha": "08571af24d1f8012f4334ad95d18dfae98b5c32f"
+        },
+        {
+          "kind": "New",
+          "text": "AddressSanitizer is now supported on arm-unknown-linux-gnueabihf and armv7-unknown-linux-gnueabihf.",
+          "topic": "Platforms",
+          "sha": "396f99fcee3466cc92fdc90a986be4b3c263ed1b"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler no longer suggests borrowing enclosing calls for nested where-clause obligations.",
+          "topic": "Compiler errors and lints",
+          "sha": "a51a163574fd1cd33a480c9a935d7a93e65f3696"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Tuple index shorthands in struct patterns are now rejected at parse time to fix a correctness regression.",
+          "topic": "Language",
+          "sha": "1230f74ad5bb6386547010b28c12afbcd67ecd2f"
+        },
+        {
+          "kind": "New",
+          "text": "Diagnostic attribute format strings now accept a This placeholder.",
+          "topic": "Compiler errors and lints",
+          "sha": "80729d7ce0ec05aef7a33d9892484cfd5cf34675"
+        },
+        {
+          "kind": "New",
+          "text": "The IO traits are now implemented for Arc of any type whose shared reference implements them.",
+          "topic": "Standard library",
+          "sha": "e002c6c7264e63d717612ccac85c20cc1702a170"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Five Thumb-mode bare-metal ARM targets now declare the correct tier in their target specs.",
+          "topic": "Platforms",
+          "sha": "75234e5d66eb3f1cc70b838c9a0140843e6c6cc2"
+        },
+        {
+          "kind": "Improved",
+          "text": "The core ffi va list module is now private, with its types exported from core ffi itself.",
+          "topic": "Standard library",
+          "sha": "6d6b99eab27419b91bf2babcf65395381279454a"
+        }
+      ]
     }
   ]
 }

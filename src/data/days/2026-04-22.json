@@ -256,6 +256,18 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 136,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc now respects the emit option in a few more places where it was ignored.",
+          "topic": "Rustdoc",
+          "sha": "dcde11261613335312b9f68e0f2be2ed9de6e949"
+        }
+      ]
     }
   ]
 }

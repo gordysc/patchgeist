@@ -259,6 +259,18 @@
           "sha": "04171deeaf2864b8ce9525306b12b89b65e189a3"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 60,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc jump-to-definition links no longer break on turbofish syntax.",
+          "topic": "Rustdoc",
+          "sha": "1f8e04d34ab0c1fd9574840aa6db670e41593bfb"
+        }
+      ]
     }
   ]
 }

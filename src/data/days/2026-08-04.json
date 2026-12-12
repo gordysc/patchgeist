@@ -309,6 +309,60 @@
           "sha": "60057c1d2a1e6429e5f315d587ebc01baef6dc94"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 145,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The legacy integer modules such as std u8, and the constants in std f32 and std f64, are now fully deprecated.",
+          "topic": "Standard library",
+          "sha": "1bc997d24b6c7a8fe58a143cf40f4c6defdda773"
+        },
+        {
+          "kind": "Improved",
+          "text": "Random generation in std uses little-endian byte order so results are reproducible.",
+          "topic": "Standard library",
+          "sha": "79346a1f0770e2fc56dd43e631a55345886337bb"
+        },
+        {
+          "kind": "Improved",
+          "text": "Slice contains is optimized for all bytewise-comparable one-byte types, not just u8.",
+          "topic": "Performance",
+          "sha": "01296edd3b3122c598bcf12b5ec539c1ae20892e"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust promotes the loongarch32 unknown none targets to Tier 2.",
+          "topic": "Platforms",
+          "sha": "39f4e422a5f4d9803ac04be9da16ff84523c0ad6"
+        },
+        {
+          "kind": "Breaking",
+          "text": "A bare ... parameter without a pattern is now rejected after macro expansion, following an existing future-compatibility warning.",
+          "topic": "Language",
+          "sha": "cf0abb9b493544cba2516d233050427fb4da94aa"
+        },
+        {
+          "kind": "Improved",
+          "text": "Trait bound errors now point out an ownership mismatch on an argument, such as one that needs a borrow.",
+          "topic": "Compiler errors and lints",
+          "sha": "a6b1489b4fd5f1ee029aa6a6310415bbda2168db"
+        },
+        {
+          "kind": "Improved",
+          "text": "Method name suggestions now prefer exact doc aliases over merely similar names.",
+          "topic": "Compiler errors and lints",
+          "sha": "45b9518bd07ff8933bae170097225c5e9e1ce994"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A compiler crash on direct inline const generic defaults is fixed.",
+          "topic": "Compiler errors and lints",
+          "sha": "2bee438f0a08154087c007e00515cb2eb1c2b6ed"
+        }
+      ]
     }
   ]
 }

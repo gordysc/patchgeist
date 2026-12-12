@@ -315,6 +315,24 @@
           "topic": "Layout and graphics"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 64,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Miri now reports undefined behavior when an enum discriminant is read with a tag outside its valid range.",
+          "topic": "Cargo and tools",
+          "sha": "5999ec3328aa7fa90bff2fda65cd4c9e4b166d4a"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler now detects when a trait method shadows an inherent method reached through deref and explains the resulting error.",
+          "topic": "Compiler errors and lints",
+          "sha": "3679ba7fb0379afbeeae1a79a8333d6deb0cb6b1"
+        }
+      ]
     }
   ]
 }

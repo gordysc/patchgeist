@@ -290,6 +290,42 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 107,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Wrapper types such as AssertUnwindSafe, LazyCell and LazyLock gain From impls for their inner value.",
+          "topic": "Standard library",
+          "sha": "6bdc342ddb05b520a1f741aabf002319b44d2475"
+        },
+        {
+          "kind": "Improved",
+          "text": "OsString truncate is now a no-op when the length exceeds the current length, matching String truncate instead of panicking.",
+          "topic": "Standard library",
+          "sha": "b1050a74ccc80e025e65485954fe35dbcf1abf04"
+        },
+        {
+          "kind": "Improved",
+          "text": "An invalid target feature name now produces suggestions for valid feature names.",
+          "topic": "Compiler errors and lints",
+          "sha": "f08ebf36358101c93ec0a6c332ec552d30dcdd90"
+        },
+        {
+          "kind": "Improved",
+          "text": "Inference errors on a turbofish now point at the specific generic argument that could not be inferred.",
+          "topic": "Compiler errors and lints",
+          "sha": "6f13b5244c9a823a4acbe1cc422ce8cab08f92dc"
+        },
+        {
+          "kind": "Improved",
+          "text": "Inference errors now say a type must implement a trait instead of saying the compiler cannot satisfy an underscore bound.",
+          "topic": "Compiler errors and lints",
+          "sha": "888990ba1374371b6155be49416bc02124609f85"
+        }
+      ]
     }
   ]
 }

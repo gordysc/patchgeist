@@ -292,6 +292,42 @@
           "sha": "047d6a0f1c3fd1bc6f90a81177a2834b023a64b3"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 98,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Rustfmt now supports formatting use closures.",
+          "topic": "Cargo and tools",
+          "sha": "9c09ff3dcda0a4de3591e75420f3ef29fd14fddb"
+        },
+        {
+          "kind": "Improved",
+          "text": "Tuple elements are now always a coercion site, even when there is no expected type.",
+          "topic": "Language",
+          "sha": "3f1ddd5788731322786a39176293087253b5a291"
+        },
+        {
+          "kind": "Fixed",
+          "text": "ByteStr Display now respects the precision parameter by truncating the output.",
+          "topic": "Standard library",
+          "sha": "98e7077b903559d7a4fafb775cd5292cc9427b67"
+        },
+        {
+          "kind": "Improved",
+          "text": "The deref patterns feature no longer triggers the incomplete feature warning on nightly.",
+          "topic": "Language",
+          "sha": "8120cc4c49501e0b6005a9b127181393779fc507"
+        },
+        {
+          "kind": "Improved",
+          "text": "LoongArch Linux targets now enable link relaxation, a link-time optimization for the final binary.",
+          "topic": "Platforms",
+          "sha": "655a7d20fefe23757ca9ecbbea01e4fe80208aaf"
+        }
+      ]
     }
   ]
 }

@@ -264,6 +264,42 @@
           "sha": "5e119589bb8784cb43fd631afaa81b78b3ff6f36"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 116,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Lint fix suggestions no longer use standard library paths in no-std crates, where those paths do not exist.",
+          "topic": "Compiler errors and lints",
+          "sha": "8915d07dbea84a8196211dd4ffbce0d1b4398d6b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The suggestion for the old await macro no longer leaves a stray closing parenthesis.",
+          "topic": "Compiler errors and lints",
+          "sha": "8b09cf2a93334d895b3e7a936c3f70152d03e178"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc no longer gives duplicate sidebar links quadratic naming.",
+          "topic": "Rustdoc",
+          "sha": "b255ecd17116141aafd4a6c789541e15211427f4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The compiler no longer accesses uninferred closure upvars in diagnostics, avoiding a crash.",
+          "topic": "Compiler errors and lints",
+          "sha": "be3bb9f0455d469a5234bcd03d25970f9ec44481"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Exported symbols are now checked correctly with Arm64EC name mangling.",
+          "topic": "Platforms",
+          "sha": "c2b722880b26c1e45783e0b06912ae9fad3d5d63"
+        }
+      ]
     }
   ]
 }

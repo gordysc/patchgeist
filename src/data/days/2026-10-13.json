@@ -281,6 +281,30 @@
           "topic": "Agents and automation"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 130,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Errors about associated items now include a context span pointing at the trait or item.",
+          "topic": "Compiler errors and lints",
+          "sha": "5b7eab5b9ee3d56e527c7ecec04bdd447cb1280c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The previous derive Default behavior for fieldless types is restored.",
+          "topic": "Language",
+          "sha": "845602d6623de8f6805b513aef1fb1381d0a005e"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds initial support for const generics in argument position behind a feature gate.",
+          "topic": "Language",
+          "sha": "a7af37d3c19627b0157355d858c774fe4c4449b0"
+        }
+      ]
     }
   ]
 }

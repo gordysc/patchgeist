@@ -325,6 +325,111 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 78,
+      "releases": [
+        "1.93.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Rust 1.93.0 is out with C-style variadics for the system ABI, new slice and collection APIs, and two new warn-by-default lints.",
+          "topic": "Highlights",
+          "tag": "1.93.0"
+        },
+        {
+          "kind": "New",
+          "text": "Rust 1.93.0 stabilizes cfg support in inline assembly.",
+          "topic": "Language",
+          "tag": "1.93.0"
+        },
+        {
+          "kind": "New",
+          "text": "Rust 1.93.0 stabilizes declaring C-style variadic functions for the system ABI.",
+          "topic": "Language",
+          "tag": "1.93.0"
+        },
+        {
+          "kind": "New",
+          "text": "Rust 1.93.0 adds warn-by-default lints against mutating interior-mutable const items and against casting functions to integers.",
+          "topic": "Compiler errors and lints",
+          "tag": "1.93.0"
+        },
+        {
+          "kind": "New",
+          "text": "Rust 1.93.0 stabilizes new MaybeUninit slice methods to access, drop and write initialized elements.",
+          "topic": "Standard library",
+          "tag": "1.93.0"
+        },
+        {
+          "kind": "New",
+          "text": "Rust 1.93.0 stabilizes conditional pop methods at both ends of VecDeque.",
+          "topic": "Standard library",
+          "tag": "1.93.0"
+        },
+        {
+          "kind": "New",
+          "text": "Rust 1.93.0 stabilizes the fmt FromFn type and its constructor function.",
+          "topic": "Standard library",
+          "tag": "1.93.0"
+        },
+        {
+          "kind": "New",
+          "text": "Cargo in Rust 1.93.0 adds a workspace flag to cargo clean and long-form format variables to cargo tree.",
+          "topic": "Cargo and tools",
+          "tag": "1.93.0"
+        },
+        {
+          "kind": "New",
+          "text": "riscv64a23-unknown-linux-gnu is promoted to Tier 2 without host tools in Rust 1.93.0.",
+          "topic": "Platforms",
+          "tag": "1.93.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc search filters in Rust 1.93.0 now include attribute and derive macros under macros and extern crates under import.",
+          "topic": "Rustdoc",
+          "tag": "1.93.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "In Rust 1.93.0 the test attribute is no longer ignored in places where it has no meaning and now results in an error.",
+          "topic": "Language",
+          "tag": "1.93.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The deref nullptr lint is upgraded from warn-by-default to deny-by-default in Rust 1.93.0.",
+          "topic": "Compiler errors and lints",
+          "tag": "1.93.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc now renders doc hidden as a code attribute, matching other attributes in style and placement.",
+          "topic": "Rustdoc",
+          "sha": "83ffa35979d5fe4ff8e2a3a1accb34c13d04ad7e"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler now suggests deriving Default for enums.",
+          "topic": "Compiler errors and lints",
+          "sha": "a2c53d6e4b510b861206b2acd9fe057394d9038d"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler no longer suggests importing unstable items on the stable channel.",
+          "topic": "Compiler errors and lints",
+          "sha": "39052daf937d46373ac29778e1b8853c52c0cc25"
+        },
+        {
+          "kind": "Fixed",
+          "text": "An internal compiler error from a zero-length SIMD type in an extern static is fixed.",
+          "topic": "Compiler errors and lints",
+          "sha": "cbab2f0237cea5f42da4d1cc7e187d081d467378"
+        }
+      ]
     }
   ]
 }

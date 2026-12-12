@@ -294,6 +294,54 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 93,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Resume unwind now aborts when called inside the panic hook.",
+          "topic": "Standard library",
+          "sha": "6f9fb4fe62915dcaf5cf80c26d148344dbad4ac6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc’s go to only result search setting now works as expected.",
+          "topic": "Rustdoc",
+          "sha": "0b5b960e017048b1753c52183ee429765b38ded3"
+        },
+        {
+          "kind": "New",
+          "text": "Rustdoc JSON now includes const stability information for items.",
+          "topic": "Rustdoc",
+          "sha": "914c18ef2ea37888daaa0ca0d9eee84b2b3f1e00"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The invalid E0609 raw pointer deref suggestion is no longer given inside macros.",
+          "topic": "Compiler errors and lints",
+          "sha": "21c60a8c4684ea40549a9cd08ae60c68af79cf8d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Tail calling extern rust-call functions is now disallowed.",
+          "topic": "Language",
+          "sha": "005f9892aeefece394667b5d79a418487aea49b3"
+        },
+        {
+          "kind": "New",
+          "text": "The compiler flag for mcount instrumentation now accepts fentry.",
+          "topic": "Other updates",
+          "sha": "a82172d9caf4396bbe0c7377bb3a0dd5971bb3b9"
+        },
+        {
+          "kind": "New",
+          "text": "Export symbols now support macOS and Windows in addition to Linux.",
+          "topic": "Platforms",
+          "sha": "749740f89bb364e3682653ed835dae140bfa5234"
+        }
+      ]
     }
   ]
 }

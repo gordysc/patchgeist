@@ -159,6 +159,30 @@
           "sha": "a17d2b8fe3efe6c6eade35782670f23020b50aa5"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 81,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The type const suggestion now keeps visibility first, so pub const becomes pub type const.",
+          "topic": "Compiler errors and lints",
+          "sha": "66ad9542bf86cf0e81b139f18d9c22ca01a0c9c0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc source pages now copy only the visible content to the clipboard.",
+          "topic": "Rustdoc",
+          "sha": "f58d3e29ebdacec42af772e13ba4051ad59f1979"
+        },
+        {
+          "kind": "Improved",
+          "text": "On AArch64, the SVE feature now implies the FP16 feature, matching LLVM.",
+          "topic": "Platforms",
+          "sha": "f39b7175cf68c90d6e7e42370a6502091a24a182"
+        }
+      ]
     }
   ]
 }

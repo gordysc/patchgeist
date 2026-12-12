@@ -261,6 +261,48 @@
           "topic": "Agents and automation"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 130,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Closure trait errors now point at the captured value that fails the bound instead of the whole closure.",
+          "topic": "Compiler errors and lints",
+          "sha": "d6fc3375c814f5d53e12cd0aecacbf841c4a3e6f"
+        },
+        {
+          "kind": "Improved",
+          "text": "The limit error message now hints that nolimit can be used to get around it.",
+          "topic": "Compiler errors and lints",
+          "sha": "d757a5534c4e4724d8f5333dfd7ae69165e45b04"
+        },
+        {
+          "kind": "Improved",
+          "text": "A spurious duplicate lifetime diagnostic in async generic code is no longer emitted.",
+          "topic": "Compiler errors and lints",
+          "sha": "89309f2d5db8eca8397a32747be32ac545da34f9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Complex is now ABI-compatible with C on sparc64 and powerpc64.",
+          "topic": "Platforms",
+          "sha": "4e27adb2249cb4c9e322436299e84647bb51f8e0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Output is no longer nondeterministic with the parallel frontend when bitcode is emitted or LTO is used for inline assembly.",
+          "topic": "Compiler errors and lints",
+          "sha": "0e0cd87b64e9dfb8c2df581468d896d2b65f0291"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Setting permissions without following symlinks now works on espidf and horizon instead of failing with EINVAL.",
+          "topic": "Platforms",
+          "sha": "746c7796526141a7cf18df52e09d5eab2338d46f"
+        }
+      ]
     }
   ]
 }

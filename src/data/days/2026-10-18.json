@@ -173,6 +173,36 @@
           "sha": "caebdb0da1b82f13fe1787c1311c4e112e61cb71"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 78,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Core gains a resumable breakpoint function in the process module as an alternative to the architecture breakpoint.",
+          "topic": "Standard library",
+          "sha": "1585d412c9846d4f3ad5ef51c7f25f44f74ee479"
+        },
+        {
+          "kind": "Improved",
+          "text": "The diagnostic for literals in lint attributes, like allow with a string, is clearer.",
+          "topic": "Compiler errors and lints",
+          "sha": "62d48adc39e457de1e1148b757046a6a530b5d41"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc generates redirect pages for hidden modules, fixing intra-doc links that used the private path.",
+          "topic": "Rustdoc",
+          "sha": "0e08d1b4790dfc77281206e29f62947bfc3d0683"
+        },
+        {
+          "kind": "Improved",
+          "text": "Standard library docs gain more syscall doc aliases, so searching a syscall name finds the matching function.",
+          "topic": "Standard library",
+          "sha": "6e2bfbf8776749612b42f970c8bb36b09ab91b10"
+        }
+      ]
     }
   ]
 }

@@ -282,6 +282,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 59,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Privacy lints now apply to return-position impl Trait in traits, reporting private interfaces and private bounds.",
+          "topic": "Compiler errors and lints",
+          "sha": "ef2657cbaf6885b71e5ffd277ffe72a2616c0a7c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A false positive in the unused parentheses lint caused by break is fixed.",
+          "topic": "Compiler errors and lints",
+          "sha": "45009749b51260687f53bef4c9cb4270261601d2"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust makes more of the Iterator trait usable in const contexts.",
+          "topic": "Standard library",
+          "sha": "58f03f5fe592471c422c7534ec411071ce477fe8"
+        }
+      ]
     }
   ]
 }

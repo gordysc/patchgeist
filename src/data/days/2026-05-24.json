@@ -137,6 +137,60 @@
           "tag": "@sveltejs/kit@2.61.1"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 89,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds an unstable Share trait for types where clone acts as an alias, part of the ergonomic ref-counting goal.",
+          "topic": "Standard library",
+          "sha": "eb68b36521e5af6252355fc14f13df9af86618d7"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust now parses mut restrictions, the first step toward restricting where fields can be mutated.",
+          "topic": "Language",
+          "sha": "15831138c75b4a6a12975d13a780420043b261cf"
+        },
+        {
+          "kind": "Improved",
+          "text": "Deriving PartialOrd alongside Ord now uses a faster generated implementation.",
+          "topic": "Performance",
+          "sha": "dd8b2d6162c5616d7030238c29f892a431093cdd"
+        },
+        {
+          "kind": "Improved",
+          "text": "Searching the docs for phi now finds the GOLDEN RATIO float constants through a doc alias.",
+          "topic": "Standard library",
+          "sha": "e8d2321b41f580391f4b20fe072ef09bd9b2069c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The single use lifetimes lint now accounts for bounds on lifetime parameters.",
+          "topic": "Compiler errors and lints",
+          "sha": "a06c1ca53a775af31bcbdaeed995c2f224b34d06"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The impl trait redundant captures suggestion now removes the adjacent plus sign, so applying it yields compilable code.",
+          "topic": "Compiler errors and lints",
+          "sha": "794b44de5566bc4fe2cfda443c88ab63cf7b85f0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The unused variable suggestion no longer breaks for raw identifiers in struct patterns.",
+          "topic": "Compiler errors and lints",
+          "sha": "8a34a4e505542d3e72907fd9cf990bb31edb91e8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc jump-to-definition links now work for methods on primitive types.",
+          "topic": "Rustdoc",
+          "sha": "e1ff77d89857bfbf7ce8eefe09b450a7ed5c67ca"
+        }
+      ]
     }
   ]
 }

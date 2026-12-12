@@ -312,6 +312,63 @@
           "sha": "0e03c67645d24f2df9d600ff1d86225ecb256948"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 66,
+      "releases": [
+        "1.99.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Rust 1.99.1 fixes a missing wcslen symbol on UEFI, a miscompilation of FFI bool returns and a missing libLLVM rpath on macOS.",
+          "topic": "Highlights",
+          "tag": "1.99.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixes the missing wcslen symbol on UEFI and embedded targets.",
+          "topic": "Platforms",
+          "tag": "1.99.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixes a miscompilation of FFI bool return values on 64-bit x86.",
+          "topic": "Compiler errors and lints",
+          "tag": "1.99.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Restores compilation for all Windows 7 targets, which a recent change had broken.",
+          "topic": "Platforms",
+          "sha": "7947dc7f194db58bf62276530994b454253638ba"
+        },
+        {
+          "kind": "New",
+          "text": "Rustdoc adds tabs to the settings popover.",
+          "topic": "Rustdoc",
+          "sha": "554cfada5a1edb9a9674c16a32667f052704cba3"
+        },
+        {
+          "kind": "Improved",
+          "text": "The rustdoc sidebar now disambiguates identically named methods and associated functions.",
+          "topic": "Rustdoc",
+          "sha": "3235e547eb241beb7fc3621aa2caebd89248d6b6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixes a compiler stack overflow when a return-position impl Trait in a trait refers to its own return type notation projection.",
+          "topic": "Compiler errors and lints",
+          "sha": "6b688f0d7494bb7671d54fcaf8a98b862f58bd00"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixes an ICE when implementing a const generic method with a return-position impl Trait from another crate.",
+          "topic": "Compiler errors and lints",
+          "sha": "8aed807aa0a25e7737ac0d92b9625c25ccd98ae7"
+        }
+      ]
     }
   ]
 }

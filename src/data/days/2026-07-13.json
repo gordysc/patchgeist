@@ -292,6 +292,48 @@
           "tag": "@sveltejs/kit@2.69.3"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 171,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust supports track caller on externally implementable item declarations.",
+          "topic": "Language",
+          "sha": "153165d0472dbd99f2af80165d3ce31f83595cdb"
+        },
+        {
+          "kind": "Improved",
+          "text": "Type mismatch errors now use only the type name instead of the full path when the expected and found types are the same.",
+          "topic": "Compiler errors and lints",
+          "sha": "5503df87342a73d0c29126a7e08dc9c1255c46ad"
+        },
+        {
+          "kind": "Improved",
+          "text": "The do not recommend attribute now also applies to method call errors with the current trait solver.",
+          "topic": "Compiler errors and lints",
+          "sha": "9b48049485b0eaf96cd76cb4b35059f8b428a3e9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The import directly help in private import errors no longer suggests a relative path that is wrong from the suggested location.",
+          "topic": "Compiler errors and lints",
+          "sha": "c8ac079895a3d384c1c06fb7566c83bb50bc3d3a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Unused variable warnings are fixed for diverging expressions.",
+          "topic": "Compiler errors and lints",
+          "sha": "a1855a20c7f7747447f6a575c20e0a842e61d668"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Nightly Rust fixes an unsound saved local remapping in coroutine MIR.",
+          "topic": "Other updates",
+          "sha": "e945ea4ca25e166744bfc2dd47dc3db116b2ad2c"
+        }
+      ]
     }
   ]
 }

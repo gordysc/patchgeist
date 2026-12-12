@@ -175,6 +175,54 @@
           "sha": "695392cdd184ad172b72bc0f96a89665532cc174"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 139,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Rustdoc gains an unstable option to add a subheading to the sidebar Crates list.",
+          "topic": "Rustdoc",
+          "sha": "6c20cfb1c748ffff983d9a41fd2c21f0c331b3da"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust implements the Fn traits for safe functions of any callable ABI.",
+          "topic": "Language",
+          "sha": "dd9fc7462e25795eca9c28197a8b8ffe97c82fa7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The compiler no longer ignores LLVM diagnostics it does not recognize, which could silently hide errors.",
+          "topic": "Compiler errors and lints",
+          "sha": "f90a2d27c2a1e18f10f4fd84c0dcd02710c37de8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Errors now give more context when an expected type was a type parameter, especially one with a default.",
+          "topic": "Compiler errors and lints",
+          "sha": "c1afed8adb2afbd853e8e411939536b3881b46f8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Inline assembly ABI clobbering is fixed on RISC-V when extra target features are enabled.",
+          "topic": "Platforms",
+          "sha": "4cf06e05c4c443e1fa8700cb50e73bac201177c0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The explain flag now respects color never when printing an error explanation directly to the terminal.",
+          "topic": "Other updates",
+          "sha": "5a1e12b807bcb5f8a9e1d4931daff83d470e3971"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc improves the notable trait badge and popover.",
+          "topic": "Rustdoc",
+          "sha": "95e103a7bd78953a1b831e9e25c4ca9207bedbc9"
+        }
+      ]
     }
   ]
 }

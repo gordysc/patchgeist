@@ -304,6 +304,24 @@
           "sha": "d5863ab26c50f3b119002d5c6a2cfb8e69fc2f4c"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 87,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "With the next solver, yielding from an impl Iterator without an explicit Item bound no longer crashes borrowck.",
+          "topic": "Compiler errors and lints",
+          "sha": "04eae11c06cbc10f6b766d2b5ccd8fe1a774648d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Vec retain mut gets an SVE-accelerated path on aarch64.",
+          "topic": "Performance",
+          "sha": "97a7674c408a39f830f05904fb8a182b3240f340"
+        }
+      ]
     }
   ]
 }

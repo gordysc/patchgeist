@@ -166,6 +166,36 @@
           "sha": "ef8f8f886c880c26baddd17d917f69b09f024b0a"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 69,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds semantic checks for impl restrictions proposed in the Restrictions RFC.",
+          "topic": "Language",
+          "sha": "fb16ce72549bd90df2343918d13eb39f2269b64f"
+        },
+        {
+          "kind": "New",
+          "text": "Integer methods for isolating the most and least significant one bit are stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "73a3824826540e5ce7a3cbb59356d1e4e44fb3fe"
+        },
+        {
+          "kind": "Improved",
+          "text": "An unrecognized target now gets a suggestion for the closest matching built-in target.",
+          "topic": "Compiler errors and lints",
+          "sha": "9237f1428277448b30a7f8b6b7cbd201d6061058"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Box, Rc and Arc methods that convert to arrays now work with custom allocators.",
+          "topic": "Standard library",
+          "sha": "9a24dbf885dec59f0e9610599c678e9ce5ea4181"
+        }
+      ]
     }
   ]
 }

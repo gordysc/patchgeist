@@ -123,6 +123,36 @@
           "sha": "e75ac3c91836a18c0dad826ed4fdca84696161c7"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 115,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The new RangeFrom type and iterator in core range are stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "aad3710227faa1d7c103c2a1b64b89614bb73b4f"
+        },
+        {
+          "kind": "Improved",
+          "text": "The incremental compilation finalizing message is now a note rather than a confusing warning that starts with error.",
+          "topic": "Compiler errors and lints",
+          "sha": "ee64422ffaaeb17c8b03bd3e145adbb748d8e43f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc no longer hits an ICE on private reexports.",
+          "topic": "Rustdoc",
+          "sha": "0ba684b705563086795ddc0baa69859c02505023"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler now emits a pre-expansion feature gate warning for box patterns in struct field patterns.",
+          "topic": "Language",
+          "sha": "7ee19eb038aae9dfd56e490b4e8ec23c6af17e6c"
+        }
+      ]
     }
   ]
 }

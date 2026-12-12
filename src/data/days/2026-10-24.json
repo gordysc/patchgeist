@@ -254,6 +254,30 @@
           "sha": "1eb734d568c9db7278c37a37e89d44a3356cdb63"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 91,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "When several traits apply to a method call, the main error message no longer specializes to the first one that applied.",
+          "topic": "Compiler errors and lints",
+          "sha": "e73872885f90399fd63a9dca01f7d140e64995c5"
+        },
+        {
+          "kind": "Improved",
+          "text": "The improper ctypes lint now allows simd types.",
+          "topic": "Compiler errors and lints",
+          "sha": "4b59a8364ca6a829bb04203373f755266f58381f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Mangling of the exception-handling personality symbol is turned off again for now, since some no-std projects define it themselves.",
+          "topic": "Platforms",
+          "sha": "96191736bfcaaeba1f2d1eec5c82c5f2462e005e"
+        }
+      ]
     }
   ]
 }

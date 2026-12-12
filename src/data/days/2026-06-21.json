@@ -147,6 +147,36 @@
           "sha": "b116861e884f853cf9c47c7536aa44ae5cb265e0"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 76,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Suggestions for error E0637 on associated type bindings are improved.",
+          "topic": "Compiler errors and lints",
+          "sha": "2447fc70adc09935661f63f01d0e20ce8f4b35ed"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The optimizer no longer assumes that nested shared references are read-only.",
+          "topic": "Performance",
+          "sha": "91fe22da8084a1c9e993d78d4a56f22ab8396236"
+        },
+        {
+          "kind": "Improved",
+          "text": "Tail expression drop order diagnostics no longer use desugared local names.",
+          "topic": "Compiler errors and lints",
+          "sha": "c1c88641d4a42f9c5488efacf1ea67ebf613e561"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The backtrace library picks up fixes for AIX.",
+          "topic": "Platforms",
+          "sha": "d5744379987562a1b8a17cb4b787061d742e640a"
+        }
+      ]
     }
   ]
 }

@@ -170,6 +170,54 @@
           "sha": "60e6c84f4e353c8a1444c3982365af41e0d1e9ec"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 175,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Rc and Arc is unique are stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "eb25b8cd3874e9ec761c981452c795de4af076ab"
+        },
+        {
+          "kind": "New",
+          "text": "String into chars is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "a30d8c21b62e6b7ff1c094afbfcfc4c6677cddcd"
+        },
+        {
+          "kind": "New",
+          "text": "The allocator parameter on Vec IntoIter is stabilized along with its allocator method.",
+          "topic": "Standard library",
+          "sha": "16b7dbf2d7a4b149157ff2739657d853b2dfb185"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Debug output for ExitStatus on Unix is improved beyond printing only the raw value.",
+          "topic": "Standard library",
+          "sha": "be63de11996f22b2c5199127523e2938a8c9b0fc"
+        },
+        {
+          "kind": "Fixed",
+          "text": "TcpStream connect timeout now checks the socket error after poll returns.",
+          "topic": "Standard library",
+          "sha": "ecedd45a734fd0d2a467e537944661d272495378"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc now handles private reexports correctly when document-private-items is used.",
+          "topic": "Rustdoc",
+          "sha": "86e741764129dcc1b039c0f2880c63e20b743223"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc no longer panics on a nested use group with no path prefix.",
+          "topic": "Rustdoc",
+          "sha": "0fa6184869648c3d3b596f3e15c6530129bff6f8"
+        }
+      ]
     }
   ]
 }

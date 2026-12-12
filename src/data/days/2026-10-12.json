@@ -282,6 +282,60 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 137,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The oneshot Sender gains an is closed method.",
+          "topic": "Standard library",
+          "sha": "d9f802f12cc1c7004e16bff6e27f001612485e90"
+        },
+        {
+          "kind": "New",
+          "text": "A new lint flags default field values in types with type or const parameters, since they are not evaluated before monomorphization.",
+          "topic": "Compiler errors and lints",
+          "sha": "03cbd412d98691c83227b65eddadb7b01db4a190"
+        },
+        {
+          "kind": "Improved",
+          "text": "Type inference now lets the operand types of unary Not and Neg operators stay unresolved until later.",
+          "topic": "Language",
+          "sha": "cf33c38536453be54e5a6517ce1e72f085917e16"
+        },
+        {
+          "kind": "New",
+          "text": "Haiku gains file lock support in the standard library.",
+          "topic": "Platforms",
+          "sha": "443d6582c141f7228739032c9924ab2a3fd2731d"
+        },
+        {
+          "kind": "Improved",
+          "text": "The pre-scan in Vec dedup is now vectorized.",
+          "topic": "Performance",
+          "sha": "b35d551fd6f6910608c009fd888f2f9500b996aa"
+        },
+        {
+          "kind": "Improved",
+          "text": "Dropping a BTreeMap now deallocates nodes directly instead of traversing every element.",
+          "topic": "Performance",
+          "sha": "0f547a9061f55d03bff12ca1c6c565ccd40b7909"
+        },
+        {
+          "kind": "Improved",
+          "text": "The unused macro lint now mentions when the enclosing module lacks the macro use attribute.",
+          "topic": "Compiler errors and lints",
+          "sha": "29a229cf461887f8bea74456875746e411b1ec2f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Expected and found signature errors no longer wrongly say a closure was expected when any Fn-conforming type was.",
+          "topic": "Compiler errors and lints",
+          "sha": "881bfb672ccf27fda25d30c65b93db43acbc7383"
+        }
+      ]
     }
   ]
 }

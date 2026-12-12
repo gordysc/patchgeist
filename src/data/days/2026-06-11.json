@@ -210,6 +210,48 @@
           "topic": "Workspace"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 119,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The core range legacy module, RangeFull and RangeTo are stabilized for a coming Rust release.",
+          "topic": "Standard library",
+          "sha": "00c9f842c104df6beaf40166a30921b7fdefdbd8"
+        },
+        {
+          "kind": "New",
+          "text": "HashMap and BTreeMap Entry gain fallible or try variants.",
+          "topic": "Standard library",
+          "sha": "4c788041399411b0a38eb88cf63737fca3c046e4"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler no longer suggests a wrong unwrap or expect in some cases.",
+          "topic": "Compiler errors and lints",
+          "sha": "30c9c473c0ba7b2b663056a39c45bcde517a89b5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reborrow suggestions for moved values now appear only where the reborrow is valid.",
+          "topic": "Compiler errors and lints",
+          "sha": "1138418083e345de698e811ee31d0f15110d870e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Parser error recovery no longer treats dyn as a strict keyword in Rust 2015 when used in dyn plus dyn.",
+          "topic": "Language",
+          "sha": "0bd32c0e9606f47e3bf06784dbd82cbbcce217aa"
+        },
+        {
+          "kind": "Fixed",
+          "text": "An internal compiler error is fixed when borrowck describes fields on generic parameters.",
+          "topic": "Compiler errors and lints",
+          "sha": "37ef6c0c422101d2d54250f5d3ef1471270b56c0"
+        }
+      ]
     }
   ]
 }

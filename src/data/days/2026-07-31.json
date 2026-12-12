@@ -204,6 +204,54 @@
           "topic": "Performance"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 104,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Rustc adds jobs options to limit parallelism, with separate frontend, backend and linker limits plus an overall jobs limit.",
+          "topic": "Highlights",
+          "sha": "2eb8d7053c2c520db3cbe0d16cd5b1d3626273c1"
+        },
+        {
+          "kind": "New",
+          "text": "Rustfmt can now format cfg select.",
+          "topic": "Cargo and tools",
+          "sha": "5ba50325f65f8781c0c2b40c042ed5ee9d55ea4f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustc flattens all library search paths into a single list of files, an optimization aimed at the new Cargo build dir layout.",
+          "topic": "Performance",
+          "sha": "6c04025a8a1d2b4b25283bb56b6c6450e3d38ba7"
+        },
+        {
+          "kind": "Improved",
+          "text": "The invalid reference casting lint now checks for interior mutability more accurately.",
+          "topic": "Compiler errors and lints",
+          "sha": "c70f022125e0e6438eb8604c46a7866feeead878"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The compiler again suggests a Vec instead of a slice where appropriate, fixing a regression.",
+          "topic": "Compiler errors and lints",
+          "sha": "57f2f41d8002557d747f3da3c1b641af97ce760e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The unused mut lint no longer fires on a pinned mutable reference to self.",
+          "topic": "Compiler errors and lints",
+          "sha": "718c55f23442dc616f02f93b4bbabfa275640222"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc no longer crashes when listing attributes on an opaque type.",
+          "topic": "Rustdoc",
+          "sha": "ff169708bc42e4b9fea485c0e12b1960ff2b6e2b"
+        }
+      ]
     }
   ]
 }

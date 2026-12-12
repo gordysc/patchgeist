@@ -361,6 +361,42 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 53,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds an optimized BTreeMap merge.",
+          "topic": "Standard library",
+          "sha": "5c47d0bef9eec4ef53efe8fcb15974630989bb5b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust no longer treats ptr replace on a null pointer to a zero-sized type as undefined behavior.",
+          "topic": "Standard library",
+          "sha": "651db87e107c03610ee2578a7f56dc7e36765f7d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust updates to LLVM 22.1.0.",
+          "topic": "Other updates",
+          "sha": "1ed488274bec5bf5cfe6bf7a1cc089abcc4ebd68"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc now handles relative paths passed to the extern HTML root URL option correctly.",
+          "topic": "Rustdoc",
+          "sha": "10edd16dcb2640a1a72adff06fcf0d424e44049d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Nightly Rust updates the documentation link used in the suggestion for pinning self.",
+          "topic": "Compiler errors and lints",
+          "sha": "5d3f80aa2062cd43b102813b23c109775983fba6"
+        }
+      ]
     }
   ]
 }

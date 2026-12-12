@@ -135,6 +135,24 @@
           "topic": "Layout and graphics"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 71,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "DropGuard in core mem is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "69fdca8af6f038ed92b966d48075f8f9e7a249f8"
+        },
+        {
+          "kind": "New",
+          "text": "The RISC-V d and f target features are stabilized again after an earlier revert.",
+          "topic": "Platforms",
+          "sha": "430e887aaeeffb6a33e6f3fe699aed7c6a7f1fef"
+        }
+      ]
     }
   ]
 }

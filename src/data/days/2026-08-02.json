@@ -141,6 +141,30 @@
           "sha": "93b1088401399ac4c975ccc93944674b388ba80d"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 91,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Passing 128-bit integers through vector registers in inline assembly on x86 and x86-64 is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "d0c52fbd554fa97558791e90e96eb1e6167a5b49"
+        },
+        {
+          "kind": "New",
+          "text": "The Read trait can now be implemented by providing only the read buf method, without read.",
+          "topic": "Standard library",
+          "sha": "a1eaf4e5a3afee0dc5f4df670ec3dd20780570bf"
+        },
+        {
+          "kind": "Improved",
+          "text": "Derived Debug for fieldless enums now uses an optimized expansion.",
+          "topic": "Performance",
+          "sha": "22057b88b091743bc0fd8d592a9264f0a6951403"
+        }
+      ]
     }
   ]
 }

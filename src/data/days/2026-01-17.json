@@ -236,6 +236,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 32,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds const Default impls for HashSet and HashMap with custom hashers.",
+          "topic": "Standard library",
+          "sha": "cd7ad97987010603f0007288547927e648e9a369"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc no longer unconditionally evaluates the initializer of associated consts.",
+          "topic": "Rustdoc",
+          "sha": "fe98ddcfcfb6f185dbf4adeaf439d8a756da0273"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc now resolves intra-doc links in deprecated attributes correctly on reexported items.",
+          "topic": "Rustdoc",
+          "sha": "176bf87df0cc1f916711823a2abf9d6415306cdb"
+        }
+      ]
     }
   ]
 }

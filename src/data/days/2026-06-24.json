@@ -383,6 +383,60 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 70,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust gives assert eq and assert ne a temporary scope.",
+          "topic": "Standard library",
+          "sha": "a214ed16273fa9db03b8384e6dcd7a74d46ca36a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Type inference errors for index expressions are no longer blamed on the wrong expression.",
+          "topic": "Compiler errors and lints",
+          "sha": "f7ba1148957476cafbe9d134cfa9a3bba0ef31ad"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust makes the char private use and assigned checks unstably public.",
+          "topic": "Standard library",
+          "sha": "ffd595ed070a650c39255f614d3269736d3727b9"
+        },
+        {
+          "kind": "Improved",
+          "text": "The extern tail calling convention no longer requires matching signatures.",
+          "topic": "Language",
+          "sha": "20dc5b411471fd55a57be1a46aa8470ad30f246c"
+        },
+        {
+          "kind": "Improved",
+          "text": "The network address parser is faster.",
+          "topic": "Performance",
+          "sha": "5b9961def44b2a03c4174366670005bd1ec588fa"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Println newlines no longer cause false foreign format hints for a trailing percent sign.",
+          "topic": "Compiler errors and lints",
+          "sha": "6ea9fecb4869adcf8af297c9a68980cc3f7360ff"
+        },
+        {
+          "kind": "Improved",
+          "text": "The unknown crate type error now offers better suggestions.",
+          "topic": "Compiler errors and lints",
+          "sha": "c41da7482bd67c3b10529e2409eff76502824e13"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds an unstable TooManyOpenFiles error kind to io.",
+          "topic": "Standard library",
+          "sha": "81526af38549605c9656264e012af035d7fd60aa"
+        }
+      ]
     }
   ]
 }

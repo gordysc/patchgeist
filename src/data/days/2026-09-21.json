@@ -242,6 +242,54 @@
           "sha": "513981d1d5fa705ec6a0d2b98ef8313a8c02d234"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 171,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds f16b, a 16-bit Brain Float type, to the standard library.",
+          "topic": "Highlights",
+          "sha": "e1b8be29ff953b5fbb83ab81fdd24dbca0d2e41e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Case mapping for Latin-1 text gets fast paths in the standard library.",
+          "topic": "Performance",
+          "sha": "622b557d3273eb97380904cfe4313060debd1afc"
+        },
+        {
+          "kind": "Improved",
+          "text": "Errors that come from a local macro now include the macro definition span.",
+          "topic": "Compiler errors and lints",
+          "sha": "36d6cf4d76e152bbb4d671475e39b8835537ed29"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler stops after name resolution when it finds duplicated items, cutting confusing follow-up errors and some crashes.",
+          "topic": "Compiler errors and lints",
+          "sha": "faec9763953b8dc94e9fadcbc13cf4a0f0234198"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Windows, setting access mode on OpenOptions no longer produces an error.",
+          "topic": "Standard library",
+          "sha": "042e9bc467b1b4d09ff28e263ca5aa2f714f365b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The rustdoc bare URLs lint now handles nested parentheses and underscores correctly.",
+          "topic": "Rustdoc",
+          "sha": "ff6bd7bedb52e87c7506f45d00b3783cb431dc77"
+        },
+        {
+          "kind": "Fixed",
+          "text": "LoongArch targets now emit the target ABI module flag, so LTO picks up the right ABI.",
+          "topic": "Platforms",
+          "sha": "7c0c8e0c4d299d3c2fb26fa297b962e2783fddcb"
+        }
+      ]
     }
   ]
 }

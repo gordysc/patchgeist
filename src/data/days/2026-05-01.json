@@ -261,6 +261,36 @@
           "tag": "@sveltejs/kit@2.59.0"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 96,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The linker messages lint is warn by default again, and it is no longer turned into an error by deny warnings.",
+          "topic": "Compiler errors and lints",
+          "sha": "67bcaa9c4b1b1015efae3d591155c79760b1e0a5"
+        },
+        {
+          "kind": "Improved",
+          "text": "When an import path fails because it passes through a private module, the compiler now suggests a public re-export of the item.",
+          "topic": "Compiler errors and lints",
+          "sha": "654c350837b119f22247d73acb0164431a6eb08b"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler now suggests a fix for error E0401 when an inner const item uses outer generics.",
+          "topic": "Compiler errors and lints",
+          "sha": "248756dc408636332429af471b43f92d21597586"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc now keeps the parent doc cfg on macro export macros.",
+          "topic": "Rustdoc",
+          "sha": "0a05ddf92baa0b7d3011bbdcdfc993aa64395753"
+        }
+      ]
     }
   ]
 }

@@ -264,6 +264,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 79,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Rustdoc JSON now includes stability information for items.",
+          "topic": "Rustdoc",
+          "sha": "818d29d02798f5e48d28c868e4034294a7a38597"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc no longer crashes on unevaluated type const projections in array lengths.",
+          "topic": "Rustdoc",
+          "sha": "5d9537acfcab5adb15ca4fd4bb7725e644665141"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Linking is fixed for wasm when crate metadata is included.",
+          "topic": "Platforms",
+          "sha": "ff81679e63f44591b3c45b8455d265bf0ddf9f73"
+        }
+      ]
     }
   ]
 }

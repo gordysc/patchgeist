@@ -287,6 +287,42 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 107,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust exposes volatile atomic operations in core.",
+          "topic": "Standard library",
+          "sha": "84eb2cf29b4891230b4d6faffa4225600f81b584"
+        },
+        {
+          "kind": "New",
+          "text": "The llvm-tools component now includes llubi, a tool that reports undefined behavior while interpreting LLVM IR, like Miri.",
+          "topic": "Cargo and tools",
+          "sha": "5e8508c0f02f55084f7d616a90b5d2fee42933bf"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The experimental --env-set option is removed.",
+          "topic": "Other updates",
+          "sha": "4a1c2491ff2853a51d7b6aef065fcf7426086d83"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A compile error on the Tier 3 ESP-IDF target is fixed.",
+          "topic": "Platforms",
+          "sha": "9cec5632ee68bbd0e569003f420f7c28bb621c04"
+        },
+        {
+          "kind": "Improved",
+          "text": "An LLVM version mismatch is now reported as a fatal error instead of an internal compiler error.",
+          "topic": "Other updates",
+          "sha": "51f306c0e5fcb3a08a97592b1dcab49cf4b64c81"
+        }
+      ]
     }
   ]
 }

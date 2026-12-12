@@ -153,6 +153,54 @@
           "sha": "8dce37c06f2de8a4cbdfcda97a915ffd674f374e"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 146,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Raw-pointer variants of the size and alignment of a value functions, including one on Layout, are stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "6149c627916ecbbc410e0acfcef4b9aa1b77f537"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Building an oversized Rc or Arc slice now reports a capacity overflow instead of panicking on an unwrap of a layout error.",
+          "topic": "Standard library",
+          "sha": "95bb796b329ba57fece0aef8e55a540564da4fef"
+        },
+        {
+          "kind": "Fixed",
+          "text": "An edge case with StepBy nth on non-fused iterators is fixed.",
+          "topic": "Standard library",
+          "sha": "2825c037bc313eac06ddf2ccf505a127f9615f4a"
+        },
+        {
+          "kind": "New",
+          "text": "Atomic operations become const functions so code can be shared between compile time and run time.",
+          "topic": "Standard library",
+          "sha": "f5811a13ed4ba62f0c919eed1410bda1d4b7be11"
+        },
+        {
+          "kind": "Improved",
+          "text": "Suggestions for missing trait items now label unstable items so they are less confusing.",
+          "topic": "Compiler errors and lints",
+          "sha": "971bbe8d3ef766bcf97fa766367c2504c41819b5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Suggestions are improved when multiple tuples implement the same trait.",
+          "topic": "Compiler errors and lints",
+          "sha": "3ae0608b7a55539b743bbdb8ea646f5954cc6c4f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Box is now fundamental only in its first type argument, not in its allocator parameter.",
+          "topic": "Language",
+          "sha": "bf97201f3444f4b2c4fd2124a55e0cc9af9eb192"
+        }
+      ]
     }
   ]
 }

@@ -204,6 +204,24 @@
           "sha": "dc3b46f749d2d9b1f3284f3d4011da3d1ff89509"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 75,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Vec from fn is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "f91d429cea0a6dfa7d4bfa8a09cb9cea1545d2fc"
+        },
+        {
+          "kind": "Improved",
+          "text": "Error code E0747 gets an explanation for the type and const argument mismatch case.",
+          "topic": "Compiler errors and lints",
+          "sha": "d6570b42813448bb5a7f3817789068bc2e0729b2"
+        }
+      ]
     }
   ]
 }

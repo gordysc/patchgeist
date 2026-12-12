@@ -317,6 +317,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 107,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "OsStr display now honors formatting parameters such as padding, alignment and fill.",
+          "topic": "Standard library",
+          "sha": "76baf2c803ce068882de4c11fca4ff35a5d0850d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "An internal compiler error when using a function pointer as a const generic parameter is fixed.",
+          "topic": "Compiler errors and lints",
+          "sha": "afc18426cb38f659c0844dc6120f9e37db67f534"
+        },
+        {
+          "kind": "New",
+          "text": "The GCC codegen backend and the GCC component it depends on are added to the release manifest and rustup.",
+          "topic": "Other updates",
+          "sha": "d6c786165b8e287f42fdd50b59962a88c200866b"
+        }
+      ]
     }
   ]
 }

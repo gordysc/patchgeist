@@ -399,6 +399,18 @@
           "sha": "f71d6441ced93dd6f5e4386c5fb4de0fe146768a"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 156,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds unstable home and media directory types to std fs for finding common per-user directories.",
+          "topic": "Standard library",
+          "sha": "4592a842b4c6455b3ab9f5afe20377719daf6537"
+        }
+      ]
     }
   ]
 }

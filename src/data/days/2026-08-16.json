@@ -99,6 +99,36 @@
           "topic": "Web app"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 87,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Child wait and try wait now retry waitid on EINTR in the pidfd path instead of returning an error.",
+          "topic": "Standard library",
+          "sha": "5b52f7ddb32683dd955f46b19e26e747dbfa1472"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Unix socket addresses are no longer truncated when the trailing NUL is not counted, as on FreeBSD, NetBSD and QNX.",
+          "topic": "Standard library",
+          "sha": "71b938ce4e29ea63b8fd49624564639545c24e88"
+        },
+        {
+          "kind": "Improved",
+          "text": "Errors for unstable closure for binders now suggest a function binding type.",
+          "topic": "Compiler errors and lints",
+          "sha": "75b25343be57d5b338a95efa527d4487542a058a"
+        },
+        {
+          "kind": "Improved",
+          "text": "BPF targets, though Tier 3, now have documentation describing how they work.",
+          "topic": "Platforms",
+          "sha": "754159a986a9662f4b19134f79e7a0052962e530"
+        }
+      ]
     }
   ]
 }

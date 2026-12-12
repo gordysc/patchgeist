@@ -231,6 +231,48 @@
           "sha": "5a9b7f38a0c8a71aafb46c4b09a17eb337c7831b"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 90,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Substr range and subslice range are stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "22a52cd8c07a764729fb42122cfb9de21e3aa7e9"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust lets modules customize the error shown for an unresolved item with on unknown.",
+          "topic": "Compiler errors and lints",
+          "sha": "fae68846a79ab71738472b0d58cabb8f26e43c17"
+        },
+        {
+          "kind": "Improved",
+          "text": "Instability errors now point to the unstable segment of an import path.",
+          "topic": "Compiler errors and lints",
+          "sha": "d7e8f9fc7af4aa4cd65140afaebe48dd1e90e708"
+        },
+        {
+          "kind": "New",
+          "text": "BTreeMap now implements const Default in nightly Rust.",
+          "topic": "Standard library",
+          "sha": "aa7323d0f7386e533c5ae49fb54cb39be8217c92"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Windows standard I/O now uses the correct low surrogate range.",
+          "topic": "Platforms",
+          "sha": "b10255ada4a0c2c427b6ad5cd6ce39d80ab1842a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "File size is now reported correctly on UWP.",
+          "topic": "Platforms",
+          "sha": "0c1cae825f66d0b1a8540883baf098c5a6df24be"
+        }
+      ]
     }
   ]
 }

@@ -372,6 +372,66 @@
           "topic": "Agents and automation"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 131,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Rust adds Sony PlayStation 3 support with a new tier 3 target for the PowerPC 64 PPU processor.",
+          "topic": "Highlights",
+          "sha": "1a6452f3542a28ff3dcdf14bb51301bb0f14b23a"
+        },
+        {
+          "kind": "New",
+          "text": "The compiler supports a sanitizer ignorelist, a central file that lists functions and files to leave unsanitized.",
+          "topic": "Other updates",
+          "sha": "f0fd2caeeb8b1d7d71201ba3d7ede5f13be45fa2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Errors for references to closures that fail an Fn bound now give clearer diagnostics.",
+          "topic": "Compiler errors and lints",
+          "sha": "9da14bbef2136f4d9f83fce30110399f0392cc52"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler suggests mutable references when an FnMut closure is passed as an argument.",
+          "topic": "Compiler errors and lints",
+          "sha": "57855e66941ddff7968225be2af001844bc13287"
+        },
+        {
+          "kind": "Improved",
+          "text": "Array length constants now get a usize type suggestion instead of a placeholder type.",
+          "topic": "Compiler errors and lints",
+          "sha": "a108d58ff7152ce92e84c9eb0d874654e047f044"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sanitizers that are incompatible with the requested ones are now disabled implicitly, matching clang’s behavior.",
+          "topic": "Other updates",
+          "sha": "5c953a1d7c0066fa8a717ad0f177f72e70eccd1c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Warnings for unknown target features are now explicitly future-compatibility warnings.",
+          "topic": "Compiler errors and lints",
+          "sha": "cd1a1881ac7c2e2d3bb54ae5571a1dd10100a1cd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Box map and try map no longer deallocate the previous box incorrectly, which was unsound with custom allocators.",
+          "topic": "Standard library",
+          "sha": "2e0b41bd13eaf981dcfd9a90902712e939266106"
+        },
+        {
+          "kind": "Fixed",
+          "text": "String no longer risks exposing invalid contents when a splice unwinds.",
+          "topic": "Standard library",
+          "sha": "b48235859e608f0f6f65a2a4b755df23fb0e17fd"
+        }
+      ]
     }
   ]
 }

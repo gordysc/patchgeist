@@ -421,6 +421,66 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 136,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Parts of the box vec non null API, including Box from non null and into non null, are stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "c5ea97ed500193876c8c5716e9f526e3e911208e"
+        },
+        {
+          "kind": "New",
+          "text": "Rustdoc adds label badges for notable traits.",
+          "topic": "Rustdoc",
+          "sha": "ee17d0d02fc168af8c384791da7f7be11ea75d18"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds implementations of set permissions nofollow for all primary platforms, including Windows.",
+          "topic": "Standard library",
+          "sha": "04e2f01a99a977e6c36b9d3916867de9486e092c"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust implements Distribution for RangeInclusive, allowing random sampling from within a range.",
+          "topic": "Standard library",
+          "sha": "1a833e16546c2eb012758ddd499964fd8afee29e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Control flow integrity now supports the adt const params feature.",
+          "topic": "Other updates",
+          "sha": "1a9b3a77051d51cd0dcb9c986cdfb73c0e628d09"
+        },
+        {
+          "kind": "Improved",
+          "text": "On macOS, ld64.lld version mismatch warnings are now routed to linker info.",
+          "topic": "Platforms",
+          "sha": "05cfae5147e2d41c889319b8bf2224c75f44ec16"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Rustdoc JSON Stability is now compatible with non-self-describing serde formats, which is a breaking change to the format.",
+          "topic": "Rustdoc",
+          "sha": "e983685e4b1e1b25d501771e5f3385ed7eaa915c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The explicit outlives requirements lint no longer fires on Sized-relaxed type parameters.",
+          "topic": "Compiler errors and lints",
+          "sha": "cc89039c4ad82d600a99a27181bbeb46efe11c36"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc toolbar height is fixed when the title is taller than one line.",
+          "topic": "Rustdoc",
+          "sha": "dccf2ca6a0e45d8fdd2af769435cbeca777c91ac"
+        }
+      ]
     }
   ]
 }

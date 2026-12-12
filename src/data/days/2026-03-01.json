@@ -107,6 +107,18 @@
           "sha": "7ced38b5ef2a41b0b2357d34be2de1234d78ecc8"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 60,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The compiler now suggests an async block instead of an async closure when that would work.",
+          "topic": "Compiler errors and lints",
+          "sha": "c3969a7b741822614652b9c965918dbab12608e9"
+        }
+      ]
     }
   ]
 }

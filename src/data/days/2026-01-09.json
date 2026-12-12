@@ -278,6 +278,36 @@
           "tag": "@sveltejs/kit@2.49.4"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 115,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds an unstable partial sort method for slices.",
+          "topic": "Standard library",
+          "sha": "65c0847f2d157263c8c18af7476f6ff3d4a9e2f3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc fixes the trait method anchor disappearing before it can be clicked.",
+          "topic": "Rustdoc",
+          "sha": "fe307c5452ac6fd2f87334a5ea4c71beeb4c4525"
+        },
+        {
+          "kind": "Fixed",
+          "text": "std fs copy on WASI is fixed by setting proper open options flags.",
+          "topic": "Standard library",
+          "sha": "c2f0209c3c6d279afb221513a293c5fc77b5829f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "An internal compiler error in the inline always warning is fixed when the warning is allowed.",
+          "topic": "Compiler errors and lints",
+          "sha": "3bb7de6408fb8399102c43a105d54b221308e211"
+        }
+      ]
     }
   ]
 }

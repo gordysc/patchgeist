@@ -371,6 +371,60 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 121,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Inline assembly vector registers for s390x are stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "3e027ff0f09bfe4a4b53d4eb8e9edff8cad7b962"
+        },
+        {
+          "kind": "New",
+          "text": "Hexagon inline assembly gains the reg pair, vreg, vreg pair and qreg register classes.",
+          "topic": "Platforms",
+          "sha": "8d47a1a2cbc5219d35374d20c3c6189e86182e57"
+        },
+        {
+          "kind": "Improved",
+          "text": "The on const diagnostic attribute now takes effect on impls in the local crate, not only foreign ones.",
+          "topic": "Compiler errors and lints",
+          "sha": "a1f95873a848df4bf907667a45be355cc2c047d1"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust makes DoubleEndedIterator methods usable in const contexts where possible.",
+          "topic": "Standard library",
+          "sha": "c8b04b6468bbf22a8c443cc980ed0fae59f98f5d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Private field diagnostics are improved with clearer error messages.",
+          "topic": "Compiler errors and lints",
+          "sha": "7300b254cdde38c239f99670e429b36818e0435d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc now keeps inline attributes when a declarative macro is re-exported by name through intermediate re-exports.",
+          "topic": "Rustdoc",
+          "sha": "084a82eec748f9391c94cc2f8f9fdc8e8d88f15d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The unreachable code lint no longer fires inside derived PartialEq and Clone implementations.",
+          "topic": "Compiler errors and lints",
+          "sha": "839aaee4c383f9db8c59564afdbcbfd90a53590b"
+        },
+        {
+          "kind": "Improved",
+          "text": "The note that guarded match arms do not count towards exhaustiveness now appears only when the guards alone cause the error.",
+          "topic": "Compiler errors and lints",
+          "sha": "6b8320f4b70fd48a40ba42173ec9bc5c46f5b30e"
+        }
+      ]
     }
   ]
 }

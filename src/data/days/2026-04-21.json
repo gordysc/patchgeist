@@ -206,6 +206,66 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 130,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The compiler no longer gives a wrong suggestion when returning an async closure.",
+          "topic": "Compiler errors and lints",
+          "sha": "545e7dc06c594ea6c606c704fe5d933216b39887"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The compiler no longer wrongly suggests turning let into const for pattern bindings used inside a const block.",
+          "topic": "Compiler errors and lints",
+          "sha": "65fcd87abde29e606aa57883ac240fd83e6e6377"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Dead code liveness propagation is fixed for items marked with allow or expect dead code.",
+          "topic": "Compiler errors and lints",
+          "sha": "3b4c17915e69da2b558e7d0066be5019df6e1b4a"
+        },
+        {
+          "kind": "Improved",
+          "text": "Awaiting a reference to a future now suggests removing the ampersand instead of removing await.",
+          "topic": "Compiler errors and lints",
+          "sha": "03dc6a3a28e217ac3d2c80ece05d21b137cb693e"
+        },
+        {
+          "kind": "Improved",
+          "text": "The E0284 error now makes its generic argument suggestions more explicit.",
+          "topic": "Compiler errors and lints",
+          "sha": "a8e1664fd84a2e397e21d640975bb1906b8f0784"
+        },
+        {
+          "kind": "Improved",
+          "text": "The E0308 error for impl Trait return mismatches no longer suggests the return type is the first concrete type.",
+          "topic": "Compiler errors and lints",
+          "sha": "5abe5ea630c7ff14cc8df8de76ca9e8ba89198d6"
+        },
+        {
+          "kind": "Improved",
+          "text": "The error for importing inherent associated items is clearer when the import trait associated functions feature is enabled.",
+          "topic": "Compiler errors and lints",
+          "sha": "04dfc2b595004f2d5d9280618e905b5f4a179829"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds a const Default impl for the CStr reference.",
+          "topic": "Standard library",
+          "sha": "53b9b9a108ffefea499f7872d92f794b30cc9591"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust makes Vec comparisons usable in const contexts.",
+          "topic": "Standard library",
+          "sha": "b4bab32075c8bb7cc8f060750343bdc900901e6c"
+        }
+      ]
     }
   ]
 }

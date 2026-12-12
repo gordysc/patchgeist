@@ -330,6 +330,30 @@
           "tag": "@sveltejs/kit@2.59.1"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 96,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Rust can now expose some target features through cfg only, before they are stable for use with the target feature attribute.",
+          "topic": "Language",
+          "sha": "8bf58ee5d4a153b3d0d473e3efe0ad92e2deb9e4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Type mismatch diagnostics now print higher-ranked binders before function qualifiers.",
+          "topic": "Compiler errors and lints",
+          "sha": "73e5912d1ea513b180773e683b05cf973d404da6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The suggestion for explicit Drop drop calls now correctly proposes drop with the value instead of drop with no argument.",
+          "topic": "Compiler errors and lints",
+          "sha": "20a4529124c7398735310f683dc20a74885055fb"
+        }
+      ]
     }
   ]
 }

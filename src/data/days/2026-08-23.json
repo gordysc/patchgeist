@@ -181,6 +181,30 @@
           "topic": "Code review and Git"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 79,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Writing element types inside a tuple pattern now gives an error that explains the problem.",
+          "topic": "Compiler errors and lints",
+          "sha": "4e637b3c68e27460c02d297c6b8bab76fe5918af"
+        },
+        {
+          "kind": "Improved",
+          "text": "Enabling avx2 or sse together with the soft-float ABI is now rejected, since LLVM can crash on it.",
+          "topic": "Platforms",
+          "sha": "fb6531d550e0075b9eb9a51464f404805eec87d9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On UEFI, TcpStream nodelay now works and zero timeouts are rejected.",
+          "topic": "Platforms",
+          "sha": "e7e5017256eb6307ea0fa82292bf9079f1054f6a"
+        }
+      ]
     }
   ]
 }

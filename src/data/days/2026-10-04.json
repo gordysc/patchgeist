@@ -196,6 +196,42 @@
           "sha": "7b4bb3c46cf9a2c21f3dd64bf5c356b5e4527a0b"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 105,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "CStr display is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "c0403d4d8ed876d0d6798c1a26d509053bed2964"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly rustc now emits a message when compiling without a specified edition.",
+          "topic": "Other updates",
+          "sha": "36dede8f327ca505da914e74787609e14af2355e"
+        },
+        {
+          "kind": "New",
+          "text": "A future-compatibility warning now flags the panic handler attribute on an unsafe function.",
+          "topic": "Compiler errors and lints",
+          "sha": "dff61b88c9ccb5cb68738c4037eb046bda613d75"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rc strong and weak count methods are now marked must use, matching Arc.",
+          "topic": "Standard library",
+          "sha": "1459305684496da6e5fda33542544b0bc76b6e7b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc jump to definition now links correctly to imported enum variants.",
+          "topic": "Rustdoc",
+          "sha": "969f99c739ec69c0785fdaa075f2f63846996a87"
+        }
+      ]
     }
   ]
 }

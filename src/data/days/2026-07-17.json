@@ -237,6 +237,54 @@
           "sha": "c026206eb1fa783c53e453ba32521e47bd33479d"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 100,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust improves the suggestion shown when matching struct variants with a tuple pattern.",
+          "topic": "Compiler errors and lints",
+          "sha": "2f253fb01abd2989c655a97a0d8fb84dfd425789"
+        },
+        {
+          "kind": "Improved",
+          "text": "Mismatches on a return-position impl Iterator now point at the method call in the returned chain where the item type changed.",
+          "topic": "Compiler errors and lints",
+          "sha": "666a5eae521ec230fe5ba61dc68b30bbfb6cd4ba"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc is now built with profile-guided optimization trained on doc benchmarks.",
+          "topic": "Performance",
+          "sha": "b6839f4d0e2bd63b960bbff8619c6fdea27d81e5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The compiler now reports a normal error instead of an ICE when the sdylib interface file cannot be written.",
+          "topic": "Compiler errors and lints",
+          "sha": "151c662284b04a7bfdd1c447f39627127d3f03c6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The non snake case lint now honors field-level lint attributes such as expect.",
+          "topic": "Compiler errors and lints",
+          "sha": "e5ec4d7aff4ae74a9d12e8cfc695a4cd48db731c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Oversized C-variadic arguments are now passed indirectly on Arm64EC, following the MS x64 ABI.",
+          "topic": "Platforms",
+          "sha": "3a1f42a32c9f0a913c8a0027d97523560548725b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The interpreter now detects immediate UB when a reference to a reference to the never type is transmuted into existence.",
+          "topic": "Other updates",
+          "sha": "4a9d5368df6450bbd2fc8dde4508c3e5d83bb19d"
+        }
+      ]
     }
   ]
 }

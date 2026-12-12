@@ -335,6 +335,54 @@
           "sha": "cc9f767c505d50609bc40fd8c4a09795d5111a01"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 71,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "OpenOptions gains an unstable nofollow option.",
+          "topic": "Standard library",
+          "sha": "d92ce207b5445d9456c826b8ac5704624d70c822"
+        },
+        {
+          "kind": "New",
+          "text": "Result gains unstable is ok or and is err or methods.",
+          "topic": "Standard library",
+          "sha": "def266937c818bfbfbd2302a03bca571c20836c5"
+        },
+        {
+          "kind": "New",
+          "text": "LinkedList IntoIter gains an allocator method, matching Vec, VecDeque and BinaryHeap.",
+          "topic": "Standard library",
+          "sha": "08e04693de18609e8fad8355b012aa6ad791b0ec"
+        },
+        {
+          "kind": "Improved",
+          "text": "The unstable copy from str method is now const, like copy from slice.",
+          "topic": "Standard library",
+          "sha": "b047af78c2aef46e5d41c53aaa20d71be5b0620a"
+        },
+        {
+          "kind": "Improved",
+          "text": "The next trait solver now suggests a type annotation for closure parameters on a higher-ranked FnOnce mismatch.",
+          "topic": "Compiler errors and lints",
+          "sha": "e768f0b023ca4ba99703971c8f52c798b541ad82"
+        },
+        {
+          "kind": "Fixed",
+          "text": "An ICE is fixed in the explicit outlives requirements lint on late-bound type parameters.",
+          "topic": "Compiler errors and lints",
+          "sha": "f9a759370539315c3332ca088c2f9ae5f81667bf"
+        },
+        {
+          "kind": "Improved",
+          "text": "Collecting chars into a String no longer makes an unnecessary allocation.",
+          "topic": "Performance",
+          "sha": "7f04ca52bddaf079d06bb4b9c8088089117ed8af"
+        }
+      ]
     }
   ]
 }

@@ -217,6 +217,66 @@
           "topic": "Agents and automation"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 153,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds a bool toggle method.",
+          "topic": "Standard library",
+          "sha": "3e648f7c46356ad132869670a4615abe585f725e"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds an unstable VecDeque method that truncates the deque to a given range.",
+          "topic": "Standard library",
+          "sha": "319376c7e5de67cdeca590e5f9602b528cfdabe4"
+        },
+        {
+          "kind": "New",
+          "text": "The invalid and suspicious runtime symbol definition lints now also cover POSIX symbols such as open, read, write, malloc and free.",
+          "topic": "Compiler errors and lints",
+          "sha": "8365df9f23957ea50909611d52514c10588130c5"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds a diagnostic opaque attribute that hides macro backtraces.",
+          "topic": "Compiler errors and lints",
+          "sha": "2d4ae662dfcab96be861f76f9d6e5acd16ef1335"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds a unified pointer authentication option for configuring AArch64 pointer authentication.",
+          "topic": "Platforms",
+          "sha": "7347c6d3d451c11ba63359bf44fdd5c175287c6b"
+        },
+        {
+          "kind": "Improved",
+          "text": "The lint for semicolons in expressions from macros now also fires for non-local macros, ahead of becoming a hard error.",
+          "topic": "Compiler errors and lints",
+          "sha": "ac05d382c9d50eaf9d243d55b7f8b654fd6227ed"
+        },
+        {
+          "kind": "Improved",
+          "text": "Lifetime errors now point at the return type correctly for async closures.",
+          "topic": "Compiler errors and lints",
+          "sha": "c20383d9c2df4e01c6f5a322c383ecf403ce3a72"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The overflowing literals lint is fixed for repeated negation.",
+          "topic": "Compiler errors and lints",
+          "sha": "ca36249e499aa30c33ec340523a4cf5c10ebf1a1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The static mut refs lint no longer suggests an interior mutable type when the referenced type is already interior mutable.",
+          "topic": "Compiler errors and lints",
+          "sha": "c0a4d3f08ee4bb592fc5bf1a4a53670645af5c2c"
+        }
+      ]
     }
   ]
 }

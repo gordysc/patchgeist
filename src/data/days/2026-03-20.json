@@ -263,6 +263,42 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 99,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust allows an expr macro metavariable to be used as a cfg or cfg attr predicate.",
+          "topic": "Language",
+          "sha": "b9f8e25f6e405b87ec56aba082eb75d70836c243"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust introduces the diagnostic on move attribute for customizing the message shown on use of a moved value.",
+          "topic": "Language",
+          "sha": "734cca00531f4708df631b85acefbd694390a129"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The Csoft-float codegen flag is removed.",
+          "topic": "Compiler errors and lints",
+          "sha": "fcc1604111aca1fdf4fa536e9659a122e847070a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The rustdoc missing doc code examples lint is no longer emitted on impl items.",
+          "topic": "Rustdoc",
+          "sha": "319df85a096743de4f9855240db9c7b7bdf7cbe6"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler no longer suggests deriving traits that cannot be derived for unions, only Copy and Clone.",
+          "topic": "Compiler errors and lints",
+          "sha": "70d1c586ce828135f13f9ff9d6cce842a13f8b4c"
+        }
+      ]
     }
   ]
 }
