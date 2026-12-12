@@ -5,32 +5,6 @@ import { base } from '../catalog';
 <div class="spirit" aria-hidden="true">
   <svg class="courier" viewBox="0 0 36 36" shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg">
     <image href={base + 'courier.svg'} width="36" height="36" />
-    <g class="hat winter">
-      <path fill="#392366" d="M5 9V5h2V2h2V0h4v-2h10v2h4v2h2v3h2v4z" />
-      <path fill="#da365a" d="M7 6V4h2V2h3V0h12v2h3v2h2v2z" />
-      <path fill="#ff7887" d="M10 4V2h3V0h5v2h-3v2z" />
-      <path fill="#392366" d="M14 0v-5h2v-2h4v2h2v5zM4 5h28v5H4z" />
-      <path fill="#fff7df" d="M15 0v-4h2v-2h2v2h2v4zM5 6h26v3H5z" />
-      <path fill="#dcc6ff" d="M5 8h26v1H5z" />
-    </g>
-    <g class="hat spring">
-      <path fill="#256753" d="M23 6V3h-3V0h4v2h2v3h2V2h3V0h3v4h-3v2z" />
-      <path fill="#a53571" d="M23 5V4h-2V0h2v-2h4v2h2v4h-2v2h-4z" />
-      <path fill="#ff91c3" d="M24 5V3h-2V1h2v-2h2v2h2v2h-2v2z" />
-      <path fill="#ffed8e" d="M24 1h2v2h-2z" />
-    </g>
-    <g class="hat summer">
-      <path fill="#392366" d="M2 9V6h5V3h3V0h3v-2h10v2h3v3h3v3h5v3z" />
-      <path fill="#ffcd64" d="M3 8V7h5V4h3V1h3v-2h8v2h3v3h3v3h5v1z" />
-      <path fill="#bc4a39" d="M8 4h20v2H8z" />
-      <path fill="#ffeeb3" d="M11 3V1h3v-2h3v2h-2v2z" />
-    </g>
-    <g class="hat autumn">
-      <path fill="#402263" d="M5 9V6h3V3h2V0h3v-3h4v-3h8v2h3v3h-4v-1h-2v4h2v2h2v2h4v3z" />
-      <path fill="#8053cd" d="M11 5V3h2V1h2v-3h3v-2h6v1h-4v5h2v3z" />
-      <path fill="#ff885c" d="M10 5h15v2H10z" />
-      <path fill="#ffea8d" d="M15 4h4v4h-4z" />
-    </g>
     <g class="shades">
       <path fill="#1a1435" d="M5 10h26v2h-2v3h-2v1h-6v-1h-1v-3h-4v3h-1v1H9v-1H7v-3H5z" />
       <path fill="#7454bc" d="M8 11h7v2H8zm13 0h7v2h-7z" />
@@ -49,16 +23,18 @@ import { base } from '../catalog';
     width: 100%;
     overflow: visible;
   }
-  .hat,
   .protest,
   :global([data-theme='dark']) .shades {
     display: none;
   }
-  :global([data-season='winter']) .winter,
-  :global([data-season='spring']) .spring,
-  :global([data-season='summer']) .summer,
-  :global([data-season='autumn']) .autumn {
-    display: inline;
+  :global([data-season='winter']) .spirit i:nth-child(even) {
+    background: #dbf2ff;
+  }
+  :global([data-season='spring']) .spirit i:nth-child(even) {
+    background: #ffdaf0;
+  }
+  :global([data-season='autumn']) .spirit i:nth-child(even) {
+    background: #ffce8c;
   }
   .protest {
     position: absolute;
