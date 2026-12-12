@@ -461,6 +461,54 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 150,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The cfg attribute is now rejected on expressions that cannot be safely removed, such as an operand after a plus sign.",
+          "topic": "Language",
+          "sha": "6b810959d74d48eddcecc034f08d79b1a2610dda"
+        },
+        {
+          "kind": "Breaking",
+          "text": "An ambiguity error is now raised for an attribute macro that could also be a tool attribute.",
+          "topic": "Language",
+          "sha": "b4cf5bfd5dfcc1719819301e7ecc09c111009499"
+        },
+        {
+          "kind": "New",
+          "text": "A future-compatibility warning is added for the no link attribute, which was accidentally stabilized.",
+          "topic": "Compiler errors and lints",
+          "sha": "99373c379c9417ece8740794f5b6bf2062866d50"
+        },
+        {
+          "kind": "Improved",
+          "text": "The generate link to definition option is enabled for the standard library docs.",
+          "topic": "Rustdoc",
+          "sha": "027d15fddfa5b00b8866284c6347c5152fe7777d"
+        },
+        {
+          "kind": "New",
+          "text": "NonZero gains strict arithmetic methods, matching those on regular integers.",
+          "topic": "Standard library",
+          "sha": "777cb3d869cd795cab4e34ac15f34a57a28f9cbc"
+        },
+        {
+          "kind": "Improved",
+          "text": "Errors now suggest adding a lifetime for dyn Trait in a return type.",
+          "topic": "Compiler errors and lints",
+          "sha": "40026d2af8600e288c3c0bb4dbaeb59d1dabc453"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc search now ranks reexports lower.",
+          "topic": "Rustdoc",
+          "sha": "5cbac0b132c3331f00b31ce911d1346f05abc457"
+        }
+      ]
     }
   ]
 }

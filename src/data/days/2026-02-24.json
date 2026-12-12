@@ -337,6 +337,30 @@
           "topic": "Code review and Git"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 167,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust speeds up str contains on Neon with a SIMD-friendly fast path.",
+          "topic": "Performance",
+          "sha": "9f242b19f98324c77f85db6cb02b3f9c056a63ec"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust improves the unused must use lint.",
+          "topic": "Compiler errors and lints",
+          "sha": "0fc8bb5beb6d5508e8515f2d76bbda925971f49f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly rustc gives a clearer error when a C flag is missing its value.",
+          "topic": "Compiler errors and lints",
+          "sha": "7ed4e63062deff7ac7ce994116c31ac6c46e5a4c"
+        }
+      ]
     }
   ]
 }

@@ -207,6 +207,24 @@
           "sha": "5e34a8c7fc8238af36486ce4c9a81aa0b3bb4ec1"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 66,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Closure upvar diagnostics now show the named lifetime from the parent function.",
+          "topic": "Compiler errors and lints",
+          "sha": "3e1052c6d587ceecde287146383f89106f1a33d9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Inference errors on collect followed by the question mark operator now suggest collecting into a Result of the enclosing function.",
+          "topic": "Compiler errors and lints",
+          "sha": "7514258efdf2e493183ab58c2c55e5bb5fc1e07e"
+        }
+      ]
     }
   ]
 }

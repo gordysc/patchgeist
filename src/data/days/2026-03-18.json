@@ -246,6 +246,18 @@
           "topic": "Layout and graphics"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 52,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The raw-dylib feature now handles statics and thread-local variables on ELF targets.",
+          "topic": "Platforms",
+          "sha": "c0172a38cdb3cd7a2c108d1a4165b4298297a26d"
+        }
+      ]
     }
   ]
 }

@@ -344,6 +344,36 @@
           "sha": "decaf66ff3198b70a4fafa0242f60c6a07481ee3"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 96,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The Cortex-A53 erratum 843419 mitigation is now applied more consistently across AArch64 targets.",
+          "topic": "Platforms",
+          "sha": "bf27f460af8e28567d43d965bff76402455a8718"
+        },
+        {
+          "kind": "Improved",
+          "text": "The future-compatibility warning for lint attributes on macro calls is reverted.",
+          "topic": "Compiler errors and lints",
+          "sha": "9682e3b0e3abe13732037c99ffdc08d94c4e2840"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds an unstable feature gate for a Forget trait to allow experimentation.",
+          "topic": "Language",
+          "sha": "894876f5e7f3df5b883e66288842a6ca52962d00"
+        },
+        {
+          "kind": "New",
+          "text": "Discriminant gains an unstable ord method that returns a type suitable for key comparison.",
+          "topic": "Standard library",
+          "sha": "b5419bb63d25f8cba414b843cd2b54457dd98a35"
+        }
+      ]
     }
   ]
 }

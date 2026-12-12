@@ -273,6 +273,60 @@
           "sha": "7cc11118379ad523e49548bf1b08cbaa82f8e08a"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 157,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust now uses the next trait solver globally by default.",
+          "topic": "Highlights",
+          "sha": "526c36b4c477994b7905ec6a084d6150e49076f5"
+        },
+        {
+          "kind": "New",
+          "text": "Bool toggle is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "8d3d60a5a1ff97f24a658131f8fed7458e0fe902"
+        },
+        {
+          "kind": "New",
+          "text": "Thread sleep until is now implemented on Fuchsia.",
+          "topic": "Platforms",
+          "sha": "81d5d74813345b2448ce991a4d1f0ccc8869ddc7"
+        },
+        {
+          "kind": "New",
+          "text": "The Windows CommandExt gains a desktop method that sets the lpDesktop field of STARTUPINFO.",
+          "topic": "Standard library",
+          "sha": "117977d14e7c336192a4977d811b754f739fb2e7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Clippy is now built with profile-guided optimization.",
+          "topic": "Performance",
+          "sha": "0cfa1c40c6a6165adbcdb2bc5f973a9d7389186e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Thread sleep until no longer panics on deadlines far in the past.",
+          "topic": "Standard library",
+          "sha": "b7dba0eb2ad58ca0b6ea2aa826ab61df8c3e2743"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc now enables scrolling only on tables and code blocks, fixing truncated digits in ordered lists.",
+          "topic": "Rustdoc",
+          "sha": "b320300197aa4cc3c37245e63c98228dd1de5cbb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A rustfmt crash that broke multiple crates is fixed.",
+          "topic": "Cargo and tools",
+          "sha": "bfff8718f1c58b80ed518bcbb44f10cf5e17122c"
+        }
+      ]
     }
   ]
 }

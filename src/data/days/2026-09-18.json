@@ -287,6 +287,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 134,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The standard library updates its Unicode data to Unicode version 18.0.0.",
+          "topic": "Standard library",
+          "sha": "44a88baf48cfe261ee220145267a7bf38565625c"
+        },
+        {
+          "kind": "Improved",
+          "text": "The sparc ABI is made consistent with clang, fixing three ABI bugs specific to the Rust implementation.",
+          "topic": "Platforms",
+          "sha": "73cf3019a83292f82c49dd12c81a9ce39635563e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Nested dead code in an expected-dead item now correctly fulfills its own lint expectation.",
+          "topic": "Compiler errors and lints",
+          "sha": "e4c2a93294d19f3f47198e10353be04be976c7d2"
+        }
+      ]
     }
   ]
 }

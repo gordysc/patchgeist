@@ -359,6 +359,60 @@
           "topic": "Files and search"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 115,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The update method on thread-local Cell keys is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "04b47ed9a339ba7e3b6bfc1f34879a95d709d166"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust gives a clearer error when a bare type is written in an impl parameter list.",
+          "topic": "Compiler errors and lints",
+          "sha": "baf02d271c44f90fab03656011195cebfacc07e2"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler now suggests casting the never type to a concrete type when it fails an impl Trait bound.",
+          "topic": "Compiler errors and lints",
+          "sha": "1c30ae0e19533fa8af57ff635b824cc615163f3a"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler now emits a diagnostic when targeting AVR without a target CPU.",
+          "topic": "Compiler errors and lints",
+          "sha": "6fe47a6d6cda4b274386c533af88e58ca6691861"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds unstable ARMv8-M target features, including v8m and acquire-release, to the ARM target feature gate.",
+          "topic": "Platforms",
+          "sha": "a6356ed835b7766c3474d2d729d5b19fd46bb3c8"
+        },
+        {
+          "kind": "Improved",
+          "text": "A reordering in the inhabitedness check speeds up a reported compile-time regression roughly 7-8x in local testing.",
+          "topic": "Performance",
+          "sha": "8c8f363e0cb3c0931d45a8c46927907dee17dee1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc no longer hits an ICE on a malformed non-identifier path in doc auto cfg values.",
+          "topic": "Rustdoc",
+          "sha": "2cabed241e7478910a484c62f667384da2575c5e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc no longer hits an ICE on a deprecated note in an inlined re-export chain.",
+          "topic": "Rustdoc",
+          "sha": "68dfc1d61f551e2aa49e18f911545d5e4c38544f"
+        }
+      ]
     }
   ]
 }

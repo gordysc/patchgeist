@@ -531,6 +531,60 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 160,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new Tier 3 target, i686-unknown-none, is added for bare-metal 32-bit x86.",
+          "topic": "Platforms",
+          "sha": "481d04fec0c4fe2341706ab486591d44337e9986"
+        },
+        {
+          "kind": "New",
+          "text": "A new Tier 3 target, wasm64-unknown-emscripten, uses 64-bit WebAssembly memories with Emscripten.",
+          "topic": "Platforms",
+          "sha": "ffd423a292c2632781868106f4b83cfb17e1261d"
+        },
+        {
+          "kind": "New",
+          "text": "SerenityOS gets new Tier 3 targets, x86_64-unknown-serenity and aarch64-unknown-serenity.",
+          "topic": "Platforms",
+          "sha": "b4b3518e536989e3fc4d46dc21c3392980aa6b93"
+        },
+        {
+          "kind": "Improved",
+          "text": "All arm-none targets now skip frame pointers in leaf functions.",
+          "topic": "Platforms",
+          "sha": "e007d08f2fc141eadff911bb11f0ef9fc263ff58"
+        },
+        {
+          "kind": "Improved",
+          "text": "The lexer is updated to Unicode 18.",
+          "topic": "Language",
+          "sha": "84ab72930e2a75c0a334ae04af6745731cd5c494"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The raw borrows via references lint no longer drops type-changing casts when rewriting to a raw borrow.",
+          "topic": "Compiler errors and lints",
+          "sha": "db368cfa0bb9011b269c13cf2ce0c310aef70af0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc now correctly filters Deref impls on type aliases.",
+          "topic": "Rustdoc",
+          "sha": "29a7e96648887b0b39d35185f785731ee7660920"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Deref suggestions no longer insert a second pair of brackets.",
+          "topic": "Compiler errors and lints",
+          "sha": "023e87181e28bb5d87aa5ad1b092c9c501039a8f"
+        }
+      ]
     }
   ]
 }

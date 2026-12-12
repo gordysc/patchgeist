@@ -278,6 +278,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 116,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc now handles doc cfg correctly on trait impls.",
+          "topic": "Rustdoc",
+          "sha": "8a2bd0fe2ff9849a1ed5996dbb86a292f57e1c59"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Scraped code examples in rustdoc no longer highlight the same call location twice.",
+          "topic": "Rustdoc",
+          "sha": "429c8d4ffb5cf2232b3c77fd163f8576494fb28c"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds unchecked funnel shift left and right methods on integers.",
+          "topic": "Standard library",
+          "sha": "04f63328d604b3422910e44dd148d5515cac0e19"
+        }
+      ]
     }
   ]
 }

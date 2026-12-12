@@ -371,6 +371,54 @@
           "sha": "68791be662e01afd7235e1eb6a2b6b7acf332b17"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 136,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The Allocator trait is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "22a763a0fa5e35d352088c7c3c771329c0895d0c"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds unchecked get methods to OnceLock and LazyLock.",
+          "topic": "Standard library",
+          "sha": "684d17f558de137285d192f2a45ab9eabde8934d"
+        },
+        {
+          "kind": "New",
+          "text": "The gpu-kernel ABI now properly supports passing structs, arrays and vectors to amdgpu kernels.",
+          "topic": "Platforms",
+          "sha": "076eb5d9fe3059facf83d614b5458dff438d1242"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fields written inside a trait body now get a clearer, targeted parser diagnostic.",
+          "topic": "Compiler errors and lints",
+          "sha": "11682a450fbdff37668f27cb6685f050a11bd06d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Lifetime errors now point at static obligations from the function being called.",
+          "topic": "Compiler errors and lints",
+          "sha": "f5fdadd53e32494757257728041189ffd0ccc02d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Mutable closure suggestions now use as mut when as ref does not fit.",
+          "topic": "Compiler errors and lints",
+          "sha": "d5151b7a8da438679d908d6cbeb09fa2a78ad20e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Compiler crashes when recovering from malformed function parameters are avoided.",
+          "topic": "Compiler errors and lints",
+          "sha": "547f9aaa7806d85a77370e3b31dfecdc027d7804"
+        }
+      ]
     }
   ]
 }

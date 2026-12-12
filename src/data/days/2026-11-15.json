@@ -200,6 +200,60 @@
           "sha": "13475276bc4fc589718c593bbb089284f3b42ea3"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 133,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Parsing integers from ASCII bytes is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "93d20a71cf8238e793dee3bf7b06edd202408960"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Floats are now returned losslessly by the C ABI on 32-bit x86.",
+          "topic": "Platforms",
+          "sha": "6f920e9858824e801ca551047a7a4752aff16805"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Create dir all now handles trailing current directory components correctly on certain platforms.",
+          "topic": "Standard library",
+          "sha": "d55fb5f553b9cc5e17efbceab4abe183af4ba12e"
+        },
+        {
+          "kind": "New",
+          "text": "Vec gains unstable repeat and repeat in methods.",
+          "topic": "Standard library",
+          "sha": "a66d730df8a0c4988bd18e06afa4d5c1fadc626a"
+        },
+        {
+          "kind": "New",
+          "text": "With the unstable guard patterns feature, parenthesized guarded patterns are now allowed in match arms.",
+          "topic": "Language",
+          "sha": "c697e908ef078f9e163b4a39a8537e1a66756aca"
+        },
+        {
+          "kind": "Improved",
+          "text": "The unreachable patterns lint now notes when non exhaustive applies within the defining crate.",
+          "topic": "Compiler errors and lints",
+          "sha": "9ba430596f481b24d21c7b783de48ea84b09ba55"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A borrow checker ICE is fixed when a borrow outlives a local in a const block.",
+          "topic": "Compiler errors and lints",
+          "sha": "1cc4e4eb7a74203a02d3bad2f424785289447d2a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The as str suggestion is no longer shown for a string literal nested inside a subpattern.",
+          "topic": "Compiler errors and lints",
+          "sha": "979a0240e9d6f85634d7a5b2ddbd8b0aeef64399"
+        }
+      ]
     }
   ]
 }

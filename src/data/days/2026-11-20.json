@@ -392,6 +392,48 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 102,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Rustdoc search results now show emoji icons for unstable and deprecated items.",
+          "topic": "Rustdoc",
+          "sha": "c1622ae8ac2b941bc14babade32d644027c52fa1"
+        },
+        {
+          "kind": "Improved",
+          "text": "The relax target feature is now enabled by default for all RISC-V targets, allowing the linker to relax.",
+          "topic": "Platforms",
+          "sha": "95b9b6a8ad34a7a2083841023c82989493f6a986"
+        },
+        {
+          "kind": "Improved",
+          "text": "Errors are clearer when a reference to an FnOnce is provided where an FnOnce was expected.",
+          "topic": "Compiler errors and lints",
+          "sha": "b64bd036de7934fe461eb028f73b0920f9cef8fa"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Unix, stack overflow handling changes make programs built with immediate-abort panics smaller.",
+          "topic": "Performance",
+          "sha": "b808784a6497065bc184fa3b9dc87c1c712d5392"
+        },
+        {
+          "kind": "New",
+          "text": "Process abort is unstably made const.",
+          "topic": "Standard library",
+          "sha": "690500ad15501a17e9b55993ca6b5a2f8dc73d39"
+        },
+        {
+          "kind": "Fixed",
+          "text": "An ICE is fixed when a reserved keyword follows a parameter pattern.",
+          "topic": "Compiler errors and lints",
+          "sha": "944870b43ce0a95bdab3bf83a6bda742676da188"
+        }
+      ]
     }
   ]
 }

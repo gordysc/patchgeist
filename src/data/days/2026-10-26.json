@@ -247,6 +247,42 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 181,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "TryFromIntError kind now returns IntErrorKind by value instead of by reference.",
+          "topic": "Standard library",
+          "sha": "11aef6e313fb035352b555f65802696ce1031874"
+        },
+        {
+          "kind": "Improved",
+          "text": "Type mismatch errors now point at the impl that provides an associated function.",
+          "topic": "Compiler errors and lints",
+          "sha": "1b12e8bcae236754c36f3aad07f072818569d315"
+        },
+        {
+          "kind": "Improved",
+          "text": "Errors now point at the dyn Trait in a field type when a trait object with an implicit static lifetime is returned.",
+          "topic": "Compiler errors and lints",
+          "sha": "eb3b00a9c672fc0d8c4fb897adc0114e2f534ed0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "UEFI locate handles now uses the updated buffer length.",
+          "topic": "Platforms",
+          "sha": "493f33629a56e306ef0eafb8ce3e94f19d147f74"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On UEFI, environment changes are rolled back when start image fails.",
+          "topic": "Platforms",
+          "sha": "88a5415f822bc1437b513c8d0d90b5dbee356d70"
+        }
+      ]
     }
   ]
 }

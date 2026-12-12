@@ -101,6 +101,48 @@
           "sha": "c20269679eef1923fa308215bdf55c0c12b8fd5c"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 91,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds PermissionsExt for Windows, along with file attribute methods on file permissions.",
+          "topic": "Standard library",
+          "sha": "7c71f48c5d5e37f6d670fab928a55eb9046628f4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The pin macro no longer applies deref coercions to its argument.",
+          "topic": "Standard library",
+          "sha": "691ab1b39634ad23754daaf48c9041110d8a06b7"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler suggests enclosing a format string in quotes in a few special cases.",
+          "topic": "Compiler errors and lints",
+          "sha": "fa16f8102e67f9246bb2b456baed3a0e8f0181f5"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler suggests calling iter for shared projections.",
+          "topic": "Compiler errors and lints",
+          "sha": "59ca5ae02c2d9e94d045ef6c0a4ef06d5f7b1095"
+        },
+        {
+          "kind": "Improved",
+          "text": "Errors for invalid identifiers in the metavariable expression concat feature now explain why they are invalid.",
+          "topic": "Compiler errors and lints",
+          "sha": "382ec81061052d09b36c9407b3207e08b262da7f"
+        },
+        {
+          "kind": "New",
+          "text": "Impl restrictions are no longer marked as an incomplete feature on nightly.",
+          "topic": "Language",
+          "sha": "b227d459bee5eb5e49f6860d009d7c03fcefc644"
+        }
+      ]
     }
   ]
 }

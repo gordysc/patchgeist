@@ -221,6 +221,36 @@
           "sha": "3fed9fbc0b8acd7d37f9079abe3df67d66aafa95"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 53,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds a rust-preserve-none calling convention, the conceptual opposite of rust-cold.",
+          "topic": "Language",
+          "sha": "156bce9ca3d344eea5805b583ae70db80603931d"
+        },
+        {
+          "kind": "Improved",
+          "text": "dbg prints no longer tear when several threads print at once.",
+          "topic": "Standard library",
+          "sha": "ed1d154b7df7b7a52ee60bb54c1a0a820b2aa169"
+        },
+        {
+          "kind": "Improved",
+          "text": "Extending a Vec from a slice copy is optimized.",
+          "topic": "Performance",
+          "sha": "873d4682c7d285540b8f28bfe637006cef8918a6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "An unused assignment to an unused variable now triggers only the unused variables lint and not the unused assignments lint.",
+          "topic": "Compiler errors and lints",
+          "sha": "9415853279dda1394c1f7d4114e1fe1e3ced76ec"
+        }
+      ]
     }
   ]
 }

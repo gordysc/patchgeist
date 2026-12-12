@@ -263,6 +263,78 @@
           "topic": "Editing and input"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 183,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds an experimental Complex type in core num that is meant to match the ABI of C complex numbers.",
+          "topic": "Highlights",
+          "sha": "9e0b9bc6cdcbf1f8fc5968bf2dbf798c2769ab53"
+        },
+        {
+          "kind": "New",
+          "text": "Rustdoc adds a lint for unused footnote definitions.",
+          "topic": "Rustdoc",
+          "sha": "42ef497d00932fa7b695d861a00c10d1c1ba97af"
+        },
+        {
+          "kind": "Improved",
+          "text": "The f128 type is enabled on x86-64 Windows when using LLVM 23 or newer.",
+          "topic": "Platforms",
+          "sha": "ce7c52a2070e45d8ac71dbee3be40212f0f4dd55"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust experiments with variadic alternatives to min and max in core cmp, called smallest and largest.",
+          "topic": "Standard library",
+          "sha": "41c33508fcb32caabd6133141862a707ed80880d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Layout errors from the size and alignment of val functions now include a source span.",
+          "topic": "Compiler errors and lints",
+          "sha": "6bd52be2ecb4b3a186450ee882fb54ca3a9b46ab"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Windows, a negative seek position now maps to the InvalidInput error kind.",
+          "topic": "Standard library",
+          "sha": "a4ce93b2174bac0ccb93826e16b63c5b4e08f5ee"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixes asimd and neon feature detection on aarch64 macOS.",
+          "topic": "Platforms",
+          "sha": "972a3656b6f9694aaa424bdb0c7d14e43d2a1bd3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustfmt now restricts formatting of the cfg select macro to the nightly channel.",
+          "topic": "Cargo and tools",
+          "sha": "4cc00d495cc9437bbcd66fed805825f5957cb2ab"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds an offload component that rustup can install.",
+          "topic": "Cargo and tools",
+          "sha": "dfa52494e11991efeb2dfd1ab11dbea5cc621b8d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Disallowing the cold attribute on extern custom functions is now enforced.",
+          "topic": "Compiler errors and lints",
+          "sha": "ca05145f35810e6e0bfc48a586f414258c02c4ff"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bounds checks on the CStr backing slice are optimized by hinting that the slice is never empty.",
+          "topic": "Performance",
+          "sha": "8d82dada194f2c060597f5fbde102c343ac6aea8"
+        }
+      ]
     }
   ]
 }

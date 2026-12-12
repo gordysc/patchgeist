@@ -337,6 +337,36 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 123,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust accepts 2048-bit HvxVectorPair types in Hexagon SIMD ABI checks.",
+          "topic": "Platforms",
+          "sha": "b9ce1e0369f44e5f771624d38c409772e734b831"
+        },
+        {
+          "kind": "Improved",
+          "text": "FileTimes is now marked must use in the standard library.",
+          "topic": "Standard library",
+          "sha": "eaa676679391c3f25c571cb2b5675463720faa4d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust improves the code suggestion for incorrect macro rules usage.",
+          "topic": "Compiler errors and lints",
+          "sha": "6c2700b2566327f36833a6727d6b1a1a09c4be1b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Nightly Rust fixes a misleading error for tuple constructors.",
+          "topic": "Compiler errors and lints",
+          "sha": "d93a38a488c062d9234bc8cd9eb1b5f4f979e8f7"
+        }
+      ]
     }
   ]
 }

@@ -72,5 +72,11 @@
     "name": "React",
     "repo": "facebook/react",
     "description": "The JavaScript library for building user interfaces for the web and native apps."
+  },
+  {
+    "id": "rust",
+    "name": "Rust",
+    "repo": "rust-lang/rust",
+    "description": "The Rust programming language’s compiler, standard library and documentation tools."
   }
 ]

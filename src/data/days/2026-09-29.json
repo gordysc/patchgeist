@@ -418,6 +418,60 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 117,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Funnel shifts, including the const versions, are stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "475b967fed6cbb63839adeb454b1a1c843c7c90a"
+        },
+        {
+          "kind": "New",
+          "text": "Result into ok and into err are stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "3ba0ea9684c8dcc4cdd5163819a6e402beef3f7f"
+        },
+        {
+          "kind": "New",
+          "text": "Vec try remove is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "a8ead4a352111871e4bec7633cbaa9d3943ef5a4"
+        },
+        {
+          "kind": "New",
+          "text": "The compiler gains a CFI minimal runtime sanitizer option that links only the small ubsan runtime for production use.",
+          "topic": "Other updates",
+          "sha": "538a927606760caf1be3376b0a60852769c96565"
+        },
+        {
+          "kind": "New",
+          "text": "Complex gains Mul and Div implementations for float components.",
+          "topic": "Standard library",
+          "sha": "f6566963727c9d5cd438e1c5e093c70abab7a798"
+        },
+        {
+          "kind": "New",
+          "text": "Dir gains methods to query file metadata relative to a directory, including a version that does not follow symlinks.",
+          "topic": "Standard library",
+          "sha": "78f75179852719a6f3e88a1a1ec7e380c65e0294"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Nightly Rust no longer warns that using an unstable target feature will become a hard error.",
+          "topic": "Compiler errors and lints",
+          "sha": "5365b214a6112e7ff723990efcd4404d5b8ad5a9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The E0700 suggestion no longer proposes capturing an anonymous lifetime twice in a use bound.",
+          "topic": "Compiler errors and lints",
+          "sha": "2444fac8664ea2c0a1fa2671449c03e5cccfa939"
+        }
+      ]
     }
   ]
 }

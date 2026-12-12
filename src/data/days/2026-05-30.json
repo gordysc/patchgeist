@@ -189,6 +189,54 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 106,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc now propagates cfgs correctly for glob re-exports, so the required feature combination is shown properly.",
+          "topic": "Rustdoc",
+          "sha": "377d5bad230f4beacb3a17e534a8328e56a154fd"
+        },
+        {
+          "kind": "Improved",
+          "text": "Type errors for a while let loop used where a value is expected now note when the irrefutable pattern always matches.",
+          "topic": "Compiler errors and lints",
+          "sha": "14510992f6102d07bc96572090a3966e8f36f7c4"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler no longer adds a redundant note about adding derive Debug when a derive suggestion is already shown.",
+          "topic": "Compiler errors and lints",
+          "sha": "a8d7877d23f9f8a12b866473c574d1ffd156c656"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Suggestions for adding mut to deref patterns no longer propose incorrect fixes in more bindings.",
+          "topic": "Compiler errors and lints",
+          "sha": "6717454420fc89cc8d4c7bcaf46a6cd6afcb070e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The AsyncFn argument mismatch diagnostic now shows the correct tupled closure signature.",
+          "topic": "Compiler errors and lints",
+          "sha": "0bd5f41dd9b7b30858cbc8aabbdd15e967b80bc1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The cold path hint is now marked cold itself, so it still works when the MIR inliner cannot inline it.",
+          "topic": "Standard library",
+          "sha": "213551d7e21f841359afc56d920904f434484862"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On UEFI, converting stdout, stderr or a file into Stdio no longer panics.",
+          "topic": "Platforms",
+          "sha": "753a452940fbdf6ab45da0a925402bff8a356d58"
+        }
+      ]
     }
   ]
 }

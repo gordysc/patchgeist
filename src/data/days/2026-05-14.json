@@ -262,6 +262,18 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 58,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The rustdoc emit flag is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Rustdoc",
+          "sha": "6f222b3f90a03ecf07a1b2e7dff1c85c3ab1546f"
+        }
+      ]
     }
   ]
 }

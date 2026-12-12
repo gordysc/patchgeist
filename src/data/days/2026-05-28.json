@@ -344,6 +344,117 @@
           "topic": "Code review and Git"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 115,
+      "releases": [
+        "1.96.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Rust 1.96.0 is out with stabilized assert matches macros, new range types, NonZero range iteration and Cargo updates.",
+          "topic": "Highlights",
+          "tag": "1.96.0"
+        },
+        {
+          "kind": "New",
+          "text": "The assert matches and debug assert matches macros are now stable.",
+          "topic": "Standard library",
+          "tag": "1.96.0"
+        },
+        {
+          "kind": "New",
+          "text": "The new Range, RangeFrom and RangeToInclusive types and their iterators are now stable in the core range module.",
+          "topic": "Standard library",
+          "tag": "1.96.0"
+        },
+        {
+          "kind": "New",
+          "text": "LazyCell, LazyLock and AssertUnwindSafe can now be created from a plain value using From.",
+          "topic": "Standard library",
+          "tag": "1.96.0"
+        },
+        {
+          "kind": "New",
+          "text": "Ranges of NonZero integers can now be iterated over.",
+          "topic": "Standard library",
+          "tag": "1.96.0"
+        },
+        {
+          "kind": "New",
+          "text": "Macros can now pass an expr metavariable to cfg.",
+          "topic": "Language",
+          "tag": "1.96.0"
+        },
+        {
+          "kind": "New",
+          "text": "Cargo now lets a dependency specify both a git repository and an alternate registry, using git locally and the registry once published.",
+          "topic": "Cargo and tools",
+          "tag": "1.96.0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Cargo fixes two security vulnerabilities, CVE-2026-5222 and CVE-2026-5223.",
+          "topic": "Cargo and tools",
+          "tag": "1.96.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc now renders deprecation notes like other documentation, so some multi-line notes now appear on a single line.",
+          "topic": "Rustdoc",
+          "tag": "1.96.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Importing a struct through a braced self import is no longer permitted, because self imports require a module parent.",
+          "topic": "Language",
+          "tag": "1.96.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The uninhabited static lint is now deny by default and is also reported in dependencies.",
+          "topic": "Compiler errors and lints",
+          "tag": "1.96.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "On avr targets, c double is now f32 to match C’s 32-bit double, which is a breaking change.",
+          "topic": "Platforms",
+          "tag": "1.96.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc now sorts target-exclusive doc cfg badges deterministically, so popular targets are no longer buried behind niche ones.",
+          "topic": "Rustdoc",
+          "sha": "b0d9ae60e19220a8061ae63a87826cb7cb020af5"
+        },
+        {
+          "kind": "Improved",
+          "text": "When an attribute value needs a literal but gets an identifier, the compiler now suggests adding quotation marks.",
+          "topic": "Compiler errors and lints",
+          "sha": "c67006e1395de362e56bb20659c19c7122daed96"
+        },
+        {
+          "kind": "Improved",
+          "text": "The misplaced crate-level attribute error now shows where the crate root actually is.",
+          "topic": "Compiler errors and lints",
+          "sha": "89777addb4f81d52c354c1c33958376c61889ab3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Constructor suggestions for function-local types no longer include the enclosing function path.",
+          "topic": "Compiler errors and lints",
+          "sha": "5bc1fd171cff4d4d66f1ef0cd081b155965e8596"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds TypeId methods for the number of variants, the number of fields, and a single field, as part of type info.",
+          "topic": "Standard library",
+          "sha": "ac7ba99209532063243a5ff70ecafd15975e6cd8"
+        }
+      ]
     }
   ]
 }

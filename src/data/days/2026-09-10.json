@@ -305,6 +305,24 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 88,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc search now finds PathBuf in standard library results, which were missing it due to a crate merge bug.",
+          "topic": "Rustdoc",
+          "sha": "19f7664b1ca05d3f313fa83264695f10fa66f843"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Index suggestions no longer include expression references.",
+          "topic": "Compiler errors and lints",
+          "sha": "f9e8678047395f86bc4901237e239d8439281d72"
+        }
+      ]
     }
   ]
 }

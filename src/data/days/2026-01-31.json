@@ -225,6 +225,42 @@
           "sha": "dc629d5ceb7f87118d93a4d1d1fae79a0f2e7eee"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 83,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds a BinaryHeap method that pops the top element only when a condition holds.",
+          "topic": "Standard library",
+          "sha": "f4c28167eb50ac9e5f6f03351ef50dbc012c72bc"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds shift left and shift right methods on slices.",
+          "topic": "Standard library",
+          "sha": "4e21b69e5ad5f2a657162bedda0715da74b7c940"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds an Option method that inserts a value computed by a fallible closure.",
+          "topic": "Standard library",
+          "sha": "e1424588bd6c0865d1b3425e8f67c93554733d4e"
+        },
+        {
+          "kind": "Improved",
+          "text": "The mut ref pattern in struct pattern field shorthand is now behind a feature gate.",
+          "topic": "Language",
+          "sha": "70f1120363af5c04fd2e3e60be1f208f9c62db26"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The unused allocation lint is skipped when a method takes a reference to a Box of Self.",
+          "topic": "Compiler errors and lints",
+          "sha": "1c6f67f65900ee4d9fc95df102c207cfb56033bf"
+        }
+      ]
     }
   ]
 }

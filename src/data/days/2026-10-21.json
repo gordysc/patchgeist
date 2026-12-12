@@ -432,6 +432,60 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 135,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Slice split once is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "0fb516ae696b5c86285937c1a356895bfde6eafd"
+        },
+        {
+          "kind": "New",
+          "text": "ExitCodeExt for Windows is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "675823f65f63222d47d4e69ab730dad44927800f"
+        },
+        {
+          "kind": "New",
+          "text": "Attributes are now allowed on function trait parameters, both named and unnamed.",
+          "topic": "Language",
+          "sha": "414d99043098c4d25111cf9648cba54e48a53b81"
+        },
+        {
+          "kind": "New",
+          "text": "The never type now implements AsMut and AsRef, so a slice of never values can satisfy an AsRef bound.",
+          "topic": "Standard library",
+          "sha": "59d9a8fffb2cd39a58449033defa0f48528026f7"
+        },
+        {
+          "kind": "Improved",
+          "text": "The invalid NaN comparisons lint now suggests is nan for unsuffixed NaN comparisons.",
+          "topic": "Compiler errors and lints",
+          "sha": "ddb54cc708b492d52dfdb06c40707ec426c87f1d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc now handles an inner deprecated attribute on modules correctly.",
+          "topic": "Rustdoc",
+          "sha": "7c88399346c1f6c296e1110e6404bc32003900a3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Avoids an incorrect lifetime suggestion involving anonymous lifetimes.",
+          "topic": "Compiler errors and lints",
+          "sha": "14ff725fcc4d5320f27ee15ce484b665a82ed909"
+        },
+        {
+          "kind": "Improved",
+          "text": "The missing fields error now uses proper grammar for the list of field names.",
+          "topic": "Compiler errors and lints",
+          "sha": "c31a60a4509d1d395ff999ac3560a139d868b8da"
+        }
+      ]
     }
   ]
 }

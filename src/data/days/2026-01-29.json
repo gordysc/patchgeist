@@ -262,6 +262,48 @@
           "topic": "Performance"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 106,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Vec push and insert methods that return a mutable reference to the new element are stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "70e5959e48009ff044bf993b4f3f1604a24c502e"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds a cast slice method for raw pointers.",
+          "topic": "Standard library",
+          "sha": "034b53c8635275be654f9683d77b9a82f331c8bd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Array coercion no longer accidentally infers the element type from the first element when the expectation is a type variable.",
+          "topic": "Language",
+          "sha": "35a31ba763976907cd38ba88743a3aefbaf8ffff"
+        },
+        {
+          "kind": "Improved",
+          "text": "Error E0599 now consolidates unsatisfied trait bound messages.",
+          "topic": "Compiler errors and lints",
+          "sha": "2b899b07f0440c1675ac3cc39a7cc6494fff6785"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc search now marks results when hidden deprecated items are present.",
+          "topic": "Rustdoc",
+          "sha": "f5822b672b2b656de64321d0dc152b8f665b7fc1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc improves the contrast of the Since label in the dark theme.",
+          "topic": "Rustdoc",
+          "sha": "3830f76b4a7631646b1832b77219e37b90b389c7"
+        }
+      ]
     }
   ]
 }

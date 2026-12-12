@@ -494,6 +494,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 79,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The parser now recovers a missing turbofish for lifetime arguments in expression position.",
+          "topic": "Compiler errors and lints",
+          "sha": "0c16e6d30538e870d6184651fddac1e1bf6723c3"
+        },
+        {
+          "kind": "Improved",
+          "text": "When an opaque type’s hidden type cannot be inferred, the error now points at the opaque definition.",
+          "topic": "Compiler errors and lints",
+          "sha": "c0804539fdba9204baa907e95d9328679ebe6e0f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Windows console stdout now prefers WriteConsoleW for writes, reverting an earlier change.",
+          "topic": "Platforms",
+          "sha": "04b9f825b6d3d9ac58f707c3c0550536cae4cce3"
+        }
+      ]
     }
   ]
 }

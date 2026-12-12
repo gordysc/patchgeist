@@ -262,6 +262,42 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 87,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The char type gains an unstable method that tests whether a character is default ignorable.",
+          "topic": "Standard library",
+          "sha": "c31da22f76d4afad1a1f3d8d343ff94acc0d202b"
+        },
+        {
+          "kind": "New",
+          "text": "The unused attributes lint now fires for path attributes on inline modules where they have no effect.",
+          "topic": "Compiler errors and lints",
+          "sha": "2a8d31ae589fa6406a7500f113404afb3373013d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Lifetime suggestions no longer insert a lifetime before an argument-position impl Trait parameter, which produced invalid code.",
+          "topic": "Compiler errors and lints",
+          "sha": "c2983cc8f98262703b3472be57aba2b4df0037ad"
+        },
+        {
+          "kind": "Improved",
+          "text": "Slice contains gets optimized searches for one-byte types such as NonZeroI8.",
+          "topic": "Performance",
+          "sha": "cc2a0a42c2229627d77905bc58f2d37c203da771"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Building the standard library with build-std on 32-bit ARM with 64-bit time now works.",
+          "topic": "Platforms",
+          "sha": "473809d9dae3e652b9cc320051e9636f5a791fb0"
+        }
+      ]
     }
   ]
 }

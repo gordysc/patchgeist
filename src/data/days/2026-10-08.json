@@ -293,6 +293,42 @@
           "sha": "59441bc7f152ba6245945048d7e59059da66020f"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 130,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The name not found error inside a derive expansion now points at the derive macro attribute.",
+          "topic": "Compiler errors and lints",
+          "sha": "3c02a3e117cb07c6eb43f201265a8ecec162e22f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Const errors now include the enclosing item’s context, such as an associated const where the error occurs.",
+          "topic": "Compiler errors and lints",
+          "sha": "1cf13b79530f62458cb8aaf694aa1b75cf0daa61"
+        },
+        {
+          "kind": "Improved",
+          "text": "Redundant failed obligation errors on the same statement are now silenced.",
+          "topic": "Compiler errors and lints",
+          "sha": "41dce4c30e0bfb5b10d50994e3d7657338928688"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixes COFF renaming of decorated stdcall, fastcall and vectorcall exports.",
+          "topic": "Platforms",
+          "sha": "364c4856ae0eb8e5b058a2c6699749d1e3efa7ef"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc links incoherent impls to the correct crate in more cases.",
+          "topic": "Rustdoc",
+          "sha": "ac2371cf61ffb179ada57ad3843cbcc585f01f34"
+        }
+      ]
     }
   ]
 }

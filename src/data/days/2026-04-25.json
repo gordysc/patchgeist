@@ -162,6 +162,42 @@
           "sha": "fe7ebccd0ce8883d5d44514d3c475036d963631e"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 48,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds an intrinsic for launch-sized workgroup memory on GPUs.",
+          "topic": "Platforms",
+          "sha": "dde488680123707ab8b34dcf96f544534b69042b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Borrow checker diagnostics no longer give redundant clone suggestions.",
+          "topic": "Compiler errors and lints",
+          "sha": "0af72af1b8c65232cb47dffb8daff24144aee086"
+        },
+        {
+          "kind": "Improved",
+          "text": "Invalid Mach-O section specifiers in link section now get an error with guidance for common mistakes.",
+          "topic": "Compiler errors and lints",
+          "sha": "1fe66ee46e27210cfb8c1080e6dac3f31febbdb1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust rejects const Drop impls for types that are not already const Destruct.",
+          "topic": "Language",
+          "sha": "2c639cc7fe71d5c05a2ec6b354872dd5713a7573"
+        },
+        {
+          "kind": "Improved",
+          "text": "Suggestions for dollar-prefixed fragment specifiers in macros are improved.",
+          "topic": "Compiler errors and lints",
+          "sha": "d3eddcff9e9e5b7ea6a23f1f4733b28f78952306"
+        }
+      ]
     }
   ]
 }

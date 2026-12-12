@@ -431,6 +431,42 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 102,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Loading target spec JSON files is destabilized again, since it had been stabilized by accident.",
+          "topic": "Platforms",
+          "sha": "a89683dd954be39f433b4e0ff6380d845e80ec6b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Error E0277 now names implicit Sized bounds explicitly instead of only mentioning the full trait.",
+          "topic": "Compiler errors and lints",
+          "sha": "6c700ecd6a0537bac31c60ca05e9f596050b0799"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler no longer suggests replacing an inferred closure parameter with a type name.",
+          "topic": "Compiler errors and lints",
+          "sha": "7ee6257470b6bc6fc0cbc43430f7cef63e23f571"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust supports f16 values in inline assembly on s390x.",
+          "topic": "Platforms",
+          "sha": "002b68d628f9dbff637def887d9102823211ef8d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc points the unresolved intra-doc link warning at the right span on deprecated attributes.",
+          "topic": "Rustdoc",
+          "sha": "dc6afd74dd7c77f93066eb020c494302a4af59aa"
+        }
+      ]
     }
   ]
 }

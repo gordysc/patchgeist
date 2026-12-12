@@ -325,6 +325,42 @@
           "topic": "Layout and graphics"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 170,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "A miscompilation is fixed where a vtable was incorrectly eliminated because only a supertrait used it.",
+          "topic": "Compiler errors and lints",
+          "sha": "001d7f3d87292ce93b349b200c97058ea3b261fa"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A panic is fixed on non-UTF-8 command-line arguments when the backtrace environment variable is unset.",
+          "topic": "Standard library",
+          "sha": "b7d60adc10bb1c56d5b088718739ddab8f7ada55"
+        },
+        {
+          "kind": "Improved",
+          "text": "Index inference errors now point at the specific part that needs a type annotation.",
+          "topic": "Compiler errors and lints",
+          "sha": "df3607777a72d789ea4c8a2edceefabde2d7c056"
+        },
+        {
+          "kind": "Improved",
+          "text": "Collapsed suggestions for trait impls on tuples are improved.",
+          "topic": "Compiler errors and lints",
+          "sha": "c2c061300a615de43b4b2c12494a5acd8edf3fa3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc no longer inlines foreign items through glob re-exports named with an underscore.",
+          "topic": "Rustdoc",
+          "sha": "29a7030a29f8f4dcc0cd70e97715d19b5c6fe923"
+        }
+      ]
     }
   ]
 }

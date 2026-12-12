@@ -230,6 +230,36 @@
           "sha": "6446f64b755ce6489f66c71961e43ad0d89e84eb"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 85,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust makes the slice binary search methods and partition point unstably const.",
+          "topic": "Standard library",
+          "sha": "004392edf3e425f5aa922fdeb69652c7531da981"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler now points out a trait bound that requires a closure to return itself.",
+          "topic": "Compiler errors and lints",
+          "sha": "7cdce7670c6ba91bca58fcb6a8981d1b86352616"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Windows, spawn errors now add context when opening NUL for child stdio fails, instead of looking like the program is missing.",
+          "topic": "Standard library",
+          "sha": "291a31ccece33debb3fde3d832aa5ed26cb14940"
+        },
+        {
+          "kind": "Improved",
+          "text": "EncodeUtf16 gets an explicit count implementation, so counting UTF-16 code units is faster.",
+          "topic": "Performance",
+          "sha": "ae708870063b16e9cda7d9fba1a309745a440fa1"
+        }
+      ]
     }
   ]
 }

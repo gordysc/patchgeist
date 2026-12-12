@@ -245,6 +245,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 88,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust implements final trait methods, which cannot be overridden by implementors.",
+          "topic": "Highlights",
+          "sha": "d5643a0e2de47b7c6deb04f506dc97e7f2077c25"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds constants for the largest and smallest exactly representable integers on float types.",
+          "topic": "Standard library",
+          "sha": "46c90c51134640cbf43726ae277a2887febaa9bf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A vtable ICE fix is reverted because it caused a miscompilation with dyn Trait and async blocks that could segfault safe code.",
+          "topic": "Compiler errors and lints",
+          "sha": "3f6250a7bb79e600d9036bbc7c8f65af43933643"
+        }
+      ]
     }
   ]
 }

@@ -196,6 +196,36 @@
           "sha": "1bae374e2e106eb82502afd1ddf0167d66f224a1"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 77,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds a carryless multiplication method for integers.",
+          "topic": "Standard library",
+          "sha": "f065c9dab17ebad294122d716b4d758011857152"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust shows which lint was overruled when forbid prevents allowing a lint group.",
+          "topic": "Compiler errors and lints",
+          "sha": "139651428df86cf88443295542c12ea617cbb587"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust gives a clearer error when write or writeln is called without a destination.",
+          "topic": "Compiler errors and lints",
+          "sha": "8075b89aa64f55aac554ea7eab222a3ade258ca4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust adds a note when a param-env bound shadows a global impl.",
+          "topic": "Compiler errors and lints",
+          "sha": "79adcd137525d411c0694b4c91dc3b29dac87dd3"
+        }
+      ]
     }
   ]
 }

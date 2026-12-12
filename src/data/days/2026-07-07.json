@@ -287,6 +287,66 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 116,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Rustdoc now orders sidebar headings to match the order of the headings in the main content.",
+          "topic": "Rustdoc",
+          "sha": "cae10bd03f6602d081b2566fd44175176945cade"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler now suggests a type annotation for closure parameters when a higher-ranked FnOnce bound gives a confusing not general enough error.",
+          "topic": "Compiler errors and lints",
+          "sha": "b8df4038c45279d8320e2f8934614889db60870f"
+        },
+        {
+          "kind": "Improved",
+          "text": "The unused braces lint no longer suggests removing braces around macro arguments when the braces may affect macro matching.",
+          "topic": "Compiler errors and lints",
+          "sha": "8e25cd29b03ba31e7b5befd4b37de74535d79b9b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust UB checks now distinguish producing a reference from a null pointer from dereferencing a null pointer.",
+          "topic": "Standard library",
+          "sha": "91fc16bab61e2430d95e11a67202fa42455800ad"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The compiler no longer recurses infinitely when building values for self-referential statics used in patterns.",
+          "topic": "Compiler errors and lints",
+          "sha": "ce811cd701fe9e8f454b04373bcfe1d8be401927"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Nightly Rust fixes an ICE when checking final trait item overrides for return-position impl Trait in traits.",
+          "topic": "Language",
+          "sha": "3df19afeeed1450bfbdc0696866bd59eca5619a6"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Nightly Rust disallows extern custom functions on wasm and spirv targets.",
+          "topic": "Language",
+          "sha": "15d0ce972e3775bbeb47a2f516010735eb078f0a"
+        },
+        {
+          "kind": "Improved",
+          "text": "The standard library gets fixes so it can be built for QNX SDP 8.",
+          "topic": "Platforms",
+          "sha": "7fd85325c0b3b777888ca5ffc40d02d9dca37522"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Building for powerpc64le FreeBSD on FreeBSD 16.0 now links with libgcc, which fixes the build.",
+          "topic": "Platforms",
+          "sha": "2b2a45c3650ff81b582adfd4222c1edaad5aeb2b"
+        }
+      ]
     }
   ]
 }

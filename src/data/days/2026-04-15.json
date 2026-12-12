@@ -351,6 +351,36 @@
           "topic": "Files and search"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 94,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust adds From f16 for f32 and keeps unsuffixed float literals defaulting to f32 so existing Into f32 calls still compile.",
+          "topic": "Standard library",
+          "sha": "e8e4541ff19649d95afab52fdde2c2eaa6829965"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Using Self in the discriminant of a generic enum now gives a proper error instead of an internal compiler error.",
+          "topic": "Compiler errors and lints",
+          "sha": "bd1e7c79485d6a4113bb11dd98cb8b415cd4a55e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust gates tuple const params behind the min adt const params feature.",
+          "topic": "Language",
+          "sha": "c6363238faae8ee655cfbe9c342efae42ad6024b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Architecture names in cfg annotations are now correct in docs for the loongarch32 and loongarch64 modules.",
+          "topic": "Rustdoc",
+          "sha": "48865507d0ca06167868646e86c5335611a1af47"
+        }
+      ]
     }
   ]
 }

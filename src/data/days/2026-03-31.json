@@ -286,6 +286,36 @@
           "sha": "2aa92aff03298a4acedb3575efb6a29f13a303bd"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 116,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The new Range type and RangeIter in core range are stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "028a626a1932e7a85fe7425dfb48fa367534328f"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds the packed-stack compiler option, which is needed for s390x kernel development.",
+          "topic": "Platforms",
+          "sha": "f883d62ea5074b97f81369087652ffc5fa540e8d"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler no longer shows suggestions that point into the assert eq macro definition.",
+          "topic": "Compiler errors and lints",
+          "sha": "472c531d7a049746558147e589ba5d005c444b83"
+        },
+        {
+          "kind": "Fixed",
+          "text": "AtomicPtr update now uses the correct cfg gate matching try update.",
+          "topic": "Standard library",
+          "sha": "d304cd64f2c4795c77a3a236370cceb02f0ab804"
+        }
+      ]
     }
   ]
 }

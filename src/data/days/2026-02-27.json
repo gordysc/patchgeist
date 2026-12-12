@@ -279,6 +279,24 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 72,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust supports explicit tail calls with indirect arguments.",
+          "topic": "Language",
+          "sha": "1b897d4f18b757a9fbb73a986129ae37e294958e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust recovers better from over-parsing in a const item with a missing semicolon.",
+          "topic": "Compiler errors and lints",
+          "sha": "6f54d591c3116ee7f8ce9321ddeca286810cc142"
+        }
+      ]
     }
   ]
 }

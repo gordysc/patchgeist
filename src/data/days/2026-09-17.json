@@ -339,6 +339,60 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 126,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The trim prefix and trim suffix methods on str, slices and Path are stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "ce606c6186582ccdedf455436bfe2d94e4c8fa29"
+        },
+        {
+          "kind": "New",
+          "text": "The Windows process extension for getting the main thread handle is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "6134f46cd90539012250602a30d8f931167eb3d3"
+        },
+        {
+          "kind": "New",
+          "text": "Command show window on Windows is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "b6afcb56980dda764e59c35b58638b1133dba229"
+        },
+        {
+          "kind": "New",
+          "text": "ExitCode now carries a must use lint, to catch values that are created but never returned.",
+          "topic": "Compiler errors and lints",
+          "sha": "b47b95014914e4e0fb6482b6cb8b95170693c49d"
+        },
+        {
+          "kind": "New",
+          "text": "Complex gains negation and Default implementations, along with conjugate support.",
+          "topic": "Standard library",
+          "sha": "4011b0878176e8ecd66f3d211974086cd05ef25b"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds the RISC-V Zmmul target feature, a multiplication-only subset of the M extension.",
+          "topic": "Platforms",
+          "sha": "370012b288ab010dc6cf79db5e3e45adb935ea58"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Incremental compilation no longer fails on ReFS Windows Dev Drive volumes when finalizing the session directory.",
+          "topic": "Platforms",
+          "sha": "82977510778379218fd8a592deaa0bdeba2c36ae"
+        },
+        {
+          "kind": "Improved",
+          "text": "VaArgSafe is destabilized before 1.99 reaches stable, due to open concerns about whether references should implement it.",
+          "topic": "Standard library",
+          "sha": "ed30c2ce5e06cc4b9ab31f9a3dd20635987a8d7a"
+        }
+      ]
     }
   ]
 }

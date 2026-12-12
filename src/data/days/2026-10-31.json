@@ -256,6 +256,48 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 165,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Foreign format specifiers in concat output are no longer wrongly suggested for replacement.",
+          "topic": "Compiler errors and lints",
+          "sha": "312d27ad8bd5e65b9123a03cd8f1adfdb42101c3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The floating point clobbers of the RISC-V inline asm clobber ABI are fixed.",
+          "topic": "Platforms",
+          "sha": "b5c88f19bd419abcde12fc2f8c2d4108b3e7f040"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Windows now disallows some problematic special characters in bat script names.",
+          "topic": "Platforms",
+          "sha": "23d9efeab95f558bf645f02cb3bd9df849448a6d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixes a rustdoc performance regression for private documented items.",
+          "topic": "Rustdoc",
+          "sha": "a935ff8aec4d302c4164672b8ae72789f77a1a2b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Slice rotate is optimized for large elements.",
+          "topic": "Performance",
+          "sha": "bdf3b1f5df89da80547884147ecdf382f7a162f7"
+        },
+        {
+          "kind": "Improved",
+          "text": "The expected expression error now points at the prior token when a let statement is found.",
+          "topic": "Compiler errors and lints",
+          "sha": "0f53962bd2cdb2f6f2c5553c002e2e3615acd446"
+        }
+      ]
     }
   ]
 }

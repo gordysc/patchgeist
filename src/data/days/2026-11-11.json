@@ -401,6 +401,48 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 94,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust accepts an underscore as an associated const name in inherent impls.",
+          "topic": "Language",
+          "sha": "e7c7e1a0b94f0568528d7827a275e82bfdf1ddbc"
+        },
+        {
+          "kind": "Improved",
+          "text": "Private re-export errors now point at the correct span and give more context.",
+          "topic": "Compiler errors and lints",
+          "sha": "28e8e1b3652e9a650f21dddbc76df327d7dfc2b2"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The doc rust logo attribute is now properly feature gated, which is technically a breaking change.",
+          "topic": "Rustdoc",
+          "sha": "914bd4b11113b923cfa74b8dbdb127de9129058a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rounding up a huge thread stack size on Unix no longer overflows.",
+          "topic": "Standard library",
+          "sha": "110137a0923aba9aae12007b770f964932f4e33f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The improper ctypes lint now accepts the x87 80-bit float type.",
+          "topic": "Compiler errors and lints",
+          "sha": "49c016e93d78d9b62a7a75132c649547ddebba09"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Hermit, many more errno values now map to specific I/O error kinds instead of Uncategorized.",
+          "topic": "Platforms",
+          "sha": "979a911a8cf29839b713381f896cb5c2156dc2a6"
+        }
+      ]
     }
   ]
 }

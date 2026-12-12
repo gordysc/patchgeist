@@ -381,6 +381,30 @@
           "sha": "31e9dc0eb2526df195c1dd983810380d1df9b218"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 41,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Rustdoc renders tuples better in HTML output, including the dots for elided elements.",
+          "topic": "Rustdoc",
+          "sha": "50d1ab17071cc97e142e974abb2283d6a9084fdb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc source pages now respect path remapping instead of leaking absolute local paths.",
+          "topic": "Rustdoc",
+          "sha": "178e0a89b72d2dfda5df26e2683f94da836932e9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Cargo now uses jemalloc as its memory allocator.",
+          "topic": "Cargo and tools",
+          "sha": "6d93540a2aa48bf81ab37e47cfa1c7f475a6ea41"
+        }
+      ]
     }
   ]
 }

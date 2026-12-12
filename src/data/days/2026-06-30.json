@@ -272,6 +272,60 @@
           "topic": "Agents and automation"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 112,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new warn-by-default lint flags using the c void type as a return type.",
+          "topic": "Compiler errors and lints",
+          "sha": "0c724969418ae26aba16a16b6060ebd0429a445e"
+        },
+        {
+          "kind": "New",
+          "text": "A new aarch64 Linux target adds Pointer Authentication Code support.",
+          "topic": "Platforms",
+          "sha": "d0314ca0efa6cf31e3c2173952867a0ddd54e8bd"
+        },
+        {
+          "kind": "New",
+          "text": "Built-in OpenEmbedded and Yocto Linux targets are added for several architectures.",
+          "topic": "Platforms",
+          "sha": "91316cea8351f452bd95cfc9485cffcb9456ce06"
+        },
+        {
+          "kind": "New",
+          "text": "Atomic from mut is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "d18120fdb32c0f4888c379a355a0c28027161e9b"
+        },
+        {
+          "kind": "New",
+          "text": "Rustdoc JSON now includes default stability information.",
+          "topic": "Rustdoc",
+          "sha": "244d5c23f9358be8aabf689d2e9c2e9cb0cc72a4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc now handles no inline on foreign items correctly.",
+          "topic": "Rustdoc",
+          "sha": "7a2a130a4ddc15c31f2c56f735b3ee7721eb3ba4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Parser panics no longer bubble out to proc macros.",
+          "topic": "Language",
+          "sha": "3dc45e1591534fdd36a9b191318921375ca1a746"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Unpretty expanded output now emits const unsafe impl Trait for correctly.",
+          "topic": "Other updates",
+          "sha": "13316ff9eac87d01191a6d790e09fc7ec9b8c13b"
+        }
+      ]
     }
   ]
 }

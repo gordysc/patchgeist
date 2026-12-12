@@ -320,6 +320,42 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 66,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The dbg macro no longer drops the temporaries of its arguments.",
+          "topic": "Standard library",
+          "sha": "4efda7afeef461d731aa7e273297fcf234739cae"
+        },
+        {
+          "kind": "Improved",
+          "text": "MapWindows iterators are no longer fused, so users who need fusing should call fuse.",
+          "topic": "Standard library",
+          "sha": "df5f98513b0fc1ba92b8058150bf3c2f44fa4870"
+        },
+        {
+          "kind": "Breaking",
+          "text": "RangeInclusiveIter remainder is destabilized and moved behind the new range API feature gate.",
+          "topic": "Standard library",
+          "sha": "cd14b73b4a41542d921f59e362a5b5005fa4f2ef"
+        },
+        {
+          "kind": "New",
+          "text": "Std detect on AArch64 macOS now detects the SVE B16B16 feature.",
+          "topic": "Platforms",
+          "sha": "ab05593ad9591faab2b98b3c3314b4d8a3f339ef"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The compiler no longer suggests an invalid type for an item nested in a function.",
+          "topic": "Compiler errors and lints",
+          "sha": "883eda3a725a952594b9269466b66e1b7fa0237e"
+        }
+      ]
     }
   ]
 }

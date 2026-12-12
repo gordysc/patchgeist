@@ -210,6 +210,42 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 69,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds is disconnected checks to mpsc and mpmc Sender and Receiver types.",
+          "topic": "Standard library",
+          "sha": "981f837e2d6cbfa3ab8737ee3713240ab384676a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Split debuginfo is no longer enabled for windows-gnu targets, which was causing missing debuginfo.",
+          "topic": "Platforms",
+          "sha": "ed012ea19e8ff58469e3ab0d992bef8602b4eac7"
+        },
+        {
+          "kind": "Improved",
+          "text": "When only one impl can satisfy an inference error, the compiler now suggests that type.",
+          "topic": "Compiler errors and lints",
+          "sha": "3734edef541a8c4c944a6fb2d976b8803737b882"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Several suggestions from the for-loops-over-fallibles lint are corrected.",
+          "topic": "Compiler errors and lints",
+          "sha": "0c78b9aa3ab88eff9aa97dd1913ffad8720fc2bf"
+        },
+        {
+          "kind": "Improved",
+          "text": "Formatting 128-bit integers is faster because the compiler no longer performs a redundant final division and modulus.",
+          "topic": "Performance",
+          "sha": "f7ac53b6615dbb282666aeb33e5ba37da53952ee"
+        }
+      ]
     }
   ]
 }

@@ -311,6 +311,36 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 84,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust implements const Iterator for Range, so for loops over ranges work in const contexts.",
+          "topic": "Language",
+          "sha": "a705949b7fc61024050758b0451f3a3cd8c7a7df"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler gains a jobs-frontend option to use exactly the given number of frontend threads.",
+          "topic": "Other updates",
+          "sha": "75721d1e36e9272788fa05ed02edfeeb37f023be"
+        },
+        {
+          "kind": "Improved",
+          "text": "Borrow checking is faster thanks to caching block seeking results, especially on pathological benchmarks.",
+          "topic": "Performance",
+          "sha": "99aea0982808b4cb91707bd702b8400b84b7f654"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On wasm, the ABI for enums with an integer layout and zero-sized fields now matches clang.",
+          "topic": "Platforms",
+          "sha": "f6b5137514497e12c9f275d3fe3f9d4ee9933b0d"
+        }
+      ]
     }
   ]
 }

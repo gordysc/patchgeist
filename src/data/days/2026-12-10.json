@@ -652,6 +652,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 67,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Unix domain sockets on Windows are stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "de03fb734ec9f1bd5c5f491a5350c8e20dfba1ef"
+        },
+        {
+          "kind": "Improved",
+          "text": "A new suggestion helps when a private tuple struct constructor blocks a non-exhaustive pattern.",
+          "topic": "Compiler errors and lints",
+          "sha": "82ce579e33de405b2f1e80cba38e916caf7b11b3"
+        },
+        {
+          "kind": "Improved",
+          "text": "Ambiguous candidate notes now show the impl or trait context of each method.",
+          "topic": "Compiler errors and lints",
+          "sha": "f90a5c91a00d1f725174d9c4c36565cbcc7a6ac0"
+        }
+      ]
     }
   ]
 }

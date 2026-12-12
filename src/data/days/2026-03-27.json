@@ -235,6 +235,24 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 63,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Rust now passes the pg flag to the linker when using instrument-mcount, making gprof easier to use.",
+          "topic": "Platforms",
+          "sha": "433e106dd2c51a606dec430e430104c795795b58"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc now rejects HTML emit output when JSON output is selected.",
+          "topic": "Rustdoc",
+          "sha": "20f9361b765f9fd70c2e51fe3c62af1bdfa3d800"
+        }
+      ]
     }
   ]
 }

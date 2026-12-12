@@ -221,6 +221,24 @@
           "topic": "Agents and automation"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 105,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly rustc explain now syntax highlights code blocks in error explanations.",
+          "topic": "Compiler errors and lints",
+          "sha": "8a22babce9ba330b4cf9a2ccb1a083dd063491c6"
+        },
+        {
+          "kind": "Improved",
+          "text": "Apple platforms now get a native sleep until implementation based on mach wait until.",
+          "topic": "Standard library",
+          "sha": "f1922ffe3b61e29dee8e0cdaa1e66b4048b76af6"
+        }
+      ]
     }
   ]
 }

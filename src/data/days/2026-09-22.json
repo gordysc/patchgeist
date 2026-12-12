@@ -367,6 +367,60 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 146,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Box take is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "1b7b9eaf79e9df72fcc04924590516e257ffcd6f"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds Duration constants for one week, one day, one hour and one minute.",
+          "topic": "Standard library",
+          "sha": "3641daf4a9a5a932a50e2efa3bf76a800ac5fea9"
+        },
+        {
+          "kind": "New",
+          "text": "Comparison traits for str, CStr, ByteStr and Location are now const.",
+          "topic": "Standard library",
+          "sha": "e5cde7f7ba810e4669217dbbf926d1c87cd9753d"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust lets macro metavariable concatenation produce string literals.",
+          "topic": "Language",
+          "sha": "9c60af04d09b0e04ebdeeed1d3e49c45a94bf431"
+        },
+        {
+          "kind": "New",
+          "text": "Inline assembly now supports f16 on nvptx64-nvidia-cuda.",
+          "topic": "Platforms",
+          "sha": "c81d09ca8195779980bb01d30d6386b99c930fcc"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler detects a missing else in a let statement and adds a help message.",
+          "topic": "Compiler errors and lints",
+          "sha": "bcf6cb7e9f10cd4f6024855948b6cd06e15f005b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The powerpc64-ibm-aix target now sets the correct target ABI cfg value instead of claiming vec-extabi.",
+          "topic": "Platforms",
+          "sha": "4d635106d9d8335c03e2cd4b4a7e6cb83e81c70b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Dead store elimination no longer generates overlapping assignments.",
+          "topic": "Other updates",
+          "sha": "1c6030f386784708eeb2a3576748beead9209f87"
+        }
+      ]
     }
   ]
 }

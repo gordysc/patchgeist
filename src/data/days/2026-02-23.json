@@ -178,6 +178,42 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 94,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The cfg select macro is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "6bcb461903746bb3a3be7af93065ddb1cebdede7"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds try shrink to and try shrink to fit to Vec for environments without global OOM handling.",
+          "topic": "Standard library",
+          "sha": "51b54598a23e3bb28f9f4f935b1f9f12ae24fdc5"
+        },
+        {
+          "kind": "Improved",
+          "text": "The stabilization of str as str is reverted, so the method is unstable again.",
+          "topic": "Standard library",
+          "sha": "867a480232dcf6429e4ca78cc6b7a6c4ead0f560"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc now says an impl block has no public items instead of calling it empty.",
+          "topic": "Rustdoc",
+          "sha": "bea1d9c5bc8d316d657fe06b2cc5a5e885b121d8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Nightly Rust fixes the refining impl trait lint suggestion when return type notation is used.",
+          "topic": "Compiler errors and lints",
+          "sha": "565d1bb9508c39be13286537701ec1912357c867"
+        }
+      ]
     }
   ]
 }

@@ -188,6 +188,36 @@
           "sha": "52965cfb59dabd54a86e270cead5e090f469f2be"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 117,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Inline assembly for PowerPC and PowerPC64 is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "586f7aa02b444d2869461821a83ff9d1eb766229"
+        },
+        {
+          "kind": "New",
+          "text": "Two new Tier 3 targets, aarch64v8r-unknown-none and its softfloat variant, are added.",
+          "topic": "Platforms",
+          "sha": "db654cb421b439814ab3a6a168fad3f40e47960a"
+        },
+        {
+          "kind": "Improved",
+          "text": "The overflowing literals lint now checks f16 and f128 literals and parses floats with rustc apfloat instead of host floats.",
+          "topic": "Compiler errors and lints",
+          "sha": "af523529be72cf69e7efb2287a2a1274aeff574d"
+        },
+        {
+          "kind": "Improved",
+          "text": "The case-insensitive ASCII equality check on slices is optimized to encourage auto-vectorization.",
+          "topic": "Performance",
+          "sha": "1c892e829c6adaac6dcb8808c609056eba8ce685"
+        }
+      ]
     }
   ]
 }

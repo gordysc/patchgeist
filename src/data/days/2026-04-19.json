@@ -122,6 +122,18 @@
           "sha": "a79e224eb2bdf4c1baee96e8e5ac413c0880d0ef"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 113,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The constants and functions in the std char module are now deprecated in favor of the associated constants on char.",
+          "topic": "Standard library",
+          "sha": "b07688dc2ef015bca8753205fc93a1d7c9fae74b"
+        }
+      ]
     }
   ]
 }

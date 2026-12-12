@@ -221,6 +221,42 @@
           "topic": "Layout and graphics"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 86,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds the s390x-unknown-none-softfloat target for kernel compilation.",
+          "topic": "Platforms",
+          "sha": "1f59a4a86b40414853a6b99ea7805e60cce5118b"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds conversion trait impls between arrays of MaybeUninit and MaybeUninit arrays.",
+          "topic": "Standard library",
+          "sha": "2ce5f487e093668f824477899578decc825cee97"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust gives a clear error when format strings use Python-style debug syntax, which Rust does not support.",
+          "topic": "Compiler errors and lints",
+          "sha": "af70d82355f1aaa16c46ccd97dd555df98b00312"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust improves the error for a missing let.",
+          "topic": "Compiler errors and lints",
+          "sha": "970921599581effcd7332981d8f1d6134dad33af"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Nightly Rust fixes a regression that stopped Cargo building cdylibs for Emscripten.",
+          "topic": "Platforms",
+          "sha": "5fa914c13ab73fedd774eff2d55a5a65f2f32d64"
+        }
+      ]
     }
   ]
 }

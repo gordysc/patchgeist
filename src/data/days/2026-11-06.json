@@ -355,6 +355,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 108,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Rustdoc skips unneeded intermediate JSON serializations to improve performance.",
+          "topic": "Performance",
+          "sha": "34d795e1a85c63ef38832b262982ca0c7f1473da"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The unreachable code lint no longer fires on a become expression with a diverging callee.",
+          "topic": "Compiler errors and lints",
+          "sha": "98574a623b18c81687cee5ab406e1b6c8f98c321"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Suggestions no longer remove attributes on lifetimes, because the lifetime span now includes them.",
+          "topic": "Compiler errors and lints",
+          "sha": "b5a2b586534cf162ad60c685ac0af92a1b59312c"
+        }
+      ]
     }
   ]
 }

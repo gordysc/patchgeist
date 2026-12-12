@@ -242,6 +242,48 @@
           "topic": "Files and search"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 88,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds a lint for unstable annotations on re-exports that have no effect.",
+          "topic": "Compiler errors and lints",
+          "sha": "a69f8f9a0925c47837b29111cfccd6f228e6a02c"
+        },
+        {
+          "kind": "Improved",
+          "text": "The aligned-in-packed error is downgraded to a lint, since generics let it be bypassed.",
+          "topic": "Compiler errors and lints",
+          "sha": "300ef7ae5bac2fe7e3e60a1479cb7c99cb25f5b1"
+        },
+        {
+          "kind": "New",
+          "text": "The unsafe cell access feature is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "f3727c46ed9b9664e1afec774be7da7fca6151fd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Multicast TTL values are now clamped to 255, rather than silently truncating on platforms where the underlying type is a byte.",
+          "topic": "Standard library",
+          "sha": "f19b1b08322cab12c8b7bdad5fca0283ba9da930"
+        },
+        {
+          "kind": "Fixed",
+          "text": "An unsound deallocation of reborrows from custom allocators is fixed.",
+          "topic": "Standard library",
+          "sha": "4edca2f2cbe3ac76fa3d959df7bb06bf6d5a5e52"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A compiler crash when deriving on a repr packed enum is fixed.",
+          "topic": "Compiler errors and lints",
+          "sha": "ace2f200c62d896375aecc791d897821bedc3648"
+        }
+      ]
     }
   ]
 }

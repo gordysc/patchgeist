@@ -516,6 +516,48 @@
           "topic": "Agents and automation"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 112,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Host tools are dropped for i686-pc-windows-msvc, following RFC 3999.",
+          "topic": "Platforms",
+          "sha": "32ffad32f4cdad86624f6ec46737f70d98a9a88d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Most trait impls on Box are generalized to work with more types.",
+          "topic": "Standard library",
+          "sha": "5df503266f432a6e91902d17f5af503d617dff81"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler no longer suggests gated generic arguments for Fn-family traits.",
+          "topic": "Compiler errors and lints",
+          "sha": "c237ab740ead7eed9791a983d52df9797eced657"
+        },
+        {
+          "kind": "Fixed",
+          "text": "An invalid suggestion after macro expansion without an inferable generic type is no longer produced.",
+          "topic": "Compiler errors and lints",
+          "sha": "100c013d8976dc8b2ecb05d9107a26876b8a141b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Self imports in namespaced crates now resolve correctly.",
+          "topic": "Language",
+          "sha": "d55ae5d50e27c6fcb9eb610390f4c6ffadc428b7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Parsing a module from a mod rs path no longer joins the directory twice.",
+          "topic": "Compiler errors and lints",
+          "sha": "a2b84ca4d19e9737f318b8311c9b2bba4079ee7b"
+        }
+      ]
     }
   ]
 }

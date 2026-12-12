@@ -242,6 +242,66 @@
           "sha": "9d89a527371006066a31e91ccd540426e145b686"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 174,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust supports cfg version in the unstable doc cfg feature, so rustdoc can show version-conditioned items.",
+          "topic": "Rustdoc",
+          "sha": "9c9bbb4d2b2edb7b9aa61ea8a048862bcb337615"
+        },
+        {
+          "kind": "New",
+          "text": "Vec gains an unstable retain unstable method.",
+          "topic": "Standard library",
+          "sha": "985dc360b00fb0faeb1b88c4b11ded12598359f0"
+        },
+        {
+          "kind": "New",
+          "text": "Duration gains an unstable way to display its value as seconds.",
+          "topic": "Standard library",
+          "sha": "f1ca636222602a7952b1a38b6bde11b99e068cec"
+        },
+        {
+          "kind": "New",
+          "text": "TrySendError gains an unstable method to take back the value that failed to send.",
+          "topic": "Standard library",
+          "sha": "ef309fda59c40391d5f24e05639e8b2635897d66"
+        },
+        {
+          "kind": "Improved",
+          "text": "The unused must use suggestion now warns more strongly that ignoring the value may not be what you want.",
+          "topic": "Compiler errors and lints",
+          "sha": "48fd217e51cb83f4e8b33335534029da009afa48"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler recovers from inner attributes inside empty structs and other data types, with clearer errors.",
+          "topic": "Compiler errors and lints",
+          "sha": "27a11b496e3a3ac17770426e1f603638cef76b50"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The unused qualifications lint no longer fires when the unqualified path would be ambiguous.",
+          "topic": "Compiler errors and lints",
+          "sha": "540303a0975b0e5b6630c2ce8fac49e85f065ffb"
+        },
+        {
+          "kind": "Improved",
+          "text": "The value not found error shows more context when items with the same name exist elsewhere.",
+          "topic": "Compiler errors and lints",
+          "sha": "1af197a6efa9e55fbd42ff42f9775398c8c8ae42"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Variadic argument reading on big-endian AArch64 now reads 32-bit integers from the correct half of the slot.",
+          "topic": "Platforms",
+          "sha": "06da5b71775202935f2009c2c9af2a7f311f69dd"
+        }
+      ]
     }
   ]
 }

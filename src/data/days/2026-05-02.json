@@ -177,6 +177,18 @@
           "topic": "Editing and input"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 97,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "On Windows, the WSAESHUTDOWN socket error now maps to the BrokenPipe error kind.",
+          "topic": "Standard library",
+          "sha": "50805a9859af43b58a25483a4a2199955c7874f9"
+        }
+      ]
     }
   ]
 }

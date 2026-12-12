@@ -192,6 +192,78 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 148,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust supports const pointers as asm const operands, in addition to plain integers.",
+          "topic": "Highlights",
+          "sha": "78d059e46c6b3f9eeed0c23fee2c008840dc413b"
+        },
+        {
+          "kind": "New",
+          "text": "Rustdoc now warns about improperly interleaved HTML and Markdown that would produce invalid HTML.",
+          "topic": "Rustdoc",
+          "sha": "3fc9b07570178484001b5e9b14b868313437a1b4"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds a str method that copies a same-length string slice into a mutable str in place.",
+          "topic": "Standard library",
+          "sha": "6003122e10db49b7d139bfb5ae3d6e68e12868af"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds CovariantUnsafeCell.",
+          "topic": "Standard library",
+          "sha": "c82e22a2737dcb1967f8da04f4d1157f591b548d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Closures now inherit the optimize attribute from the enclosing function by default.",
+          "topic": "Language",
+          "sha": "5e2e8734b6a10a88879b8732fec64dd524894793"
+        },
+        {
+          "kind": "Improved",
+          "text": "The unreachable cfg select predicates lint is now part of the unused lint group.",
+          "topic": "Compiler errors and lints",
+          "sha": "b1970509eb9e675be32d221ca70f8d5ebc614db5"
+        },
+        {
+          "kind": "Improved",
+          "text": "The non-local part of the semicolon in expressions from macros lint is split into a separate lint, since it produces new deny-by-default errors on existing crates.",
+          "topic": "Compiler errors and lints",
+          "sha": "2ff64919d320e2d91f6dbb0da567574683c4efc5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Step by over integer range iterators now gets the same fast path as step by over ranges.",
+          "topic": "Performance",
+          "sha": "2993efbc363d9f8bb7db9629622d26d55542cd45"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Nightly Rust now rejects the unsafe attribute on implementations of safe externally implementable items.",
+          "topic": "Language",
+          "sha": "d80d243a27fcb9c8df0a3a47b293329644965faa"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The compiler no longer hangs in the trait solver on degenerate obligations that spawn endless copies of themselves.",
+          "topic": "Compiler errors and lints",
+          "sha": "11959e9dfac7bba1bdb2177ab849d94df26b9632"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Proc macro inner attributes produced by cfg attr in file modules no longer fail with an unclosed delimiter.",
+          "topic": "Language",
+          "sha": "0a72846a4d0d97867fee936b71fc6137523bd631"
+        }
+      ]
     }
   ]
 }

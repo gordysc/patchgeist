@@ -189,6 +189,18 @@
           "sha": "40c40fab36e2e00082b144f3b68d4abdae5f5d32"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 89,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "ArrayWindows nth is optimized, with a visible drop in instruction count on AArch64.",
+          "topic": "Performance",
+          "sha": "0bb4dc8ea91fba18d24f2a35728b5d0ccd734a8d"
+        }
+      ]
     }
   ]
 }

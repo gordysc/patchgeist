@@ -246,6 +246,36 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 102,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust no longer applies the irrefutable let patterns lint to let chains.",
+          "topic": "Compiler errors and lints",
+          "sha": "fb6d93917e59ce3b0acfe01d9fbb37deceda43e8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust supports importing path-segment keywords with renaming.",
+          "topic": "Language",
+          "sha": "ff7d14e17d74ab2979d3bcf399265546e1f2e855"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust defines the cpp exception tag for panic unwind on Wasm targets.",
+          "topic": "Platforms",
+          "sha": "17067560528480f41e2691e80834ab643f4f8d16"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Nightly Rust no longer suggests an underscore for unresolved imports.",
+          "topic": "Compiler errors and lints",
+          "sha": "c013bcca0bb603188d6bef8b956223729dcca9f1"
+        }
+      ]
     }
   ]
 }

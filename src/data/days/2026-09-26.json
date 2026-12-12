@@ -198,6 +198,60 @@
           "sha": "f8a90be73c61dee7d586b26d19dad59637de63b0"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 77,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The conjure zst function in mem is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "a984b9c2bbeb22cc4906d910d106f6fffc867236"
+        },
+        {
+          "kind": "New",
+          "text": "Elided static lifetimes are now allowed in thread local declarations on all platforms.",
+          "topic": "Language",
+          "sha": "d8fb820423959b0566d5fbf3f7b9f473deafe34f"
+        },
+        {
+          "kind": "New",
+          "text": "RawWakerVTable is now guaranteed to have 8 bytes of alignment.",
+          "topic": "Standard library",
+          "sha": "e59f955b474af6ecb6edf080267bb644a585a9ae"
+        },
+        {
+          "kind": "Improved",
+          "text": "Dropping an empty BTreeMap is now free instead of walking the dying iterator path.",
+          "topic": "Performance",
+          "sha": "37403cbad66214a13e34ac581becf7026e12f886"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler detects a wrong number of generics caused by a bad derive macro.",
+          "topic": "Compiler errors and lints",
+          "sha": "06568dc4f9f0110a157082446923e01069f908cd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The unused parentheses lint no longer fires on a pattern that came from a macro argument.",
+          "topic": "Compiler errors and lints",
+          "sha": "f55900d66be21ea4f6d7618eb06d407ac476e1f1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The suggestion for converting an Option to a bool now handles operator precedence correctly.",
+          "topic": "Compiler errors and lints",
+          "sha": "a771f75cd52d459440cdc845673128a23fc1e26d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc jump to definition no longer produces an invalid link when an incoherent impl is involved.",
+          "topic": "Rustdoc",
+          "sha": "061c90a3fa8cf4b4bfa1748cff1797f97b37c1b3"
+        }
+      ]
     }
   ]
 }

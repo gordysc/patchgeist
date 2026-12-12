@@ -253,6 +253,60 @@
           "sha": "ee3332fe58292be9fcfabaef65dc39e61ab6d1f8"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 101,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds forced keywords, written with a k and hash prefix, behind a new unstable feature for editions 2021 and later.",
+          "topic": "Language",
+          "sha": "22697761c6a01e8d12adcd91e4a5bc755596767a"
+        },
+        {
+          "kind": "New",
+          "text": "Vec, slices and arrays can now be compared for equality with a VecDeque.",
+          "topic": "Standard library",
+          "sha": "3d54fac6d8e5a0b52de0dc96749d35fb95824bb4"
+        },
+        {
+          "kind": "New",
+          "text": "NonZero gains additional conversions.",
+          "topic": "Standard library",
+          "sha": "5d8937173e7c40406c167f4e94737da8925333ad"
+        },
+        {
+          "kind": "New",
+          "text": "NumBuffer now implements Default.",
+          "topic": "Standard library",
+          "sha": "22c22b546490876a3d349b22f465c41a03188b6e"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust allows repr simd to be used with f16b.",
+          "topic": "Language",
+          "sha": "915d17b0add2a88f2ab268e8e75ff5ec83e1d0a4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Import paths now get suggestions for similarly named modules.",
+          "topic": "Compiler errors and lints",
+          "sha": "5f7b6be75e688848a671de3f14782e831523dc6d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The maximum send length is corrected on platforms other than Mac and Windows, where send returns a signed byte count.",
+          "topic": "Standard library",
+          "sha": "b0ce557e7bdbd6359e7e2425f04d87ba9aa58c0a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "LLVM worker threads now get enough stack space instead of the default 2MB.",
+          "topic": "Other updates",
+          "sha": "b36d57558df05f6f6062e97fe1c668c3b386d2a5"
+        }
+      ]
     }
   ]
 }

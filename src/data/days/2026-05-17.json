@@ -148,6 +148,36 @@
           "sha": "bc906671a8afce57a41ee981b198ebbc95b25087"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 65,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The static mut refs lint now suggests interior mutability as an alternative.",
+          "topic": "Compiler errors and lints",
+          "sha": "9de8fa93478d69bd32d9225817c637d76570c3fe"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler now suggests calling collect when a String is expected but an Iterator is found.",
+          "topic": "Compiler errors and lints",
+          "sha": "fe32c706ed8b2f41f51dbc4542d4a28115e4e02f"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler now suggests hex escapes for C-style escapes in string literals.",
+          "topic": "Compiler errors and lints",
+          "sha": "4bb85516e833f1c9242b8b6b48c1bb3458d19f75"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustfix suggestions are no longer emitted for unused imports that come from macro expansion.",
+          "topic": "Compiler errors and lints",
+          "sha": "9e8d48c551fda74d4e45c67679fcba2703d7a681"
+        }
+      ]
     }
   ]
 }

@@ -254,6 +254,42 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 105,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The compiler recovers from struct literals with a placeholder or empty path.",
+          "topic": "Compiler errors and lints",
+          "sha": "6ff5bb39685401d1a67eeb698217f062e4b2af1c"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler now suggests switching between the iter and into iter methods when the other was meant.",
+          "topic": "Compiler errors and lints",
+          "sha": "9ad4ae88cf98446a5c930a8a49e03a1b3d605630"
+        },
+        {
+          "kind": "New",
+          "text": "Rustdoc gets its own documentation remapping path scope instead of reusing other scopes.",
+          "topic": "Rustdoc",
+          "sha": "e811f07736c41b92e2464d9238dbd92dff4c566c"
+        },
+        {
+          "kind": "Improved",
+          "text": "The slice ASCII check is roughly 1.5-2x faster on larger inputs on x86_64 using explicit SSE2 intrinsics.",
+          "topic": "Performance",
+          "sha": "a6e8a31b8634ae87fe0c428aefe0eae6eed004ab"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc gets several performance improvements.",
+          "topic": "Performance",
+          "sha": "621c712108b1622d975b049fe5c00dfb62c29f76"
+        }
+      ]
     }
   ]
 }

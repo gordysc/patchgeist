@@ -88,6 +88,81 @@
           "sha": "4d27d802e67c4a11e6fbdd3d020b1209daa0dc3f"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 97,
+      "releases": [
+        "1.96.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Rust 1.96.1 fixes Cargo timeout and retry behavior, a MIR optimization miscompilation, and patches libssh2 security issues.",
+          "topic": "Highlights",
+          "tag": "1.96.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Cargo in Rust 1.96.1 fixes its timeout and retry behavior.",
+          "topic": "Cargo and tools",
+          "tag": "1.96.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rust 1.96.1 fixes a miscompilation in MIR optimization.",
+          "topic": "Other updates",
+          "tag": "1.96.1"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust stabilizes attribute macros on outlined modules, and the change will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "a9eeba2ab9526efca8148dccd095286d3c393dd4"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds riscv32imfc-unknown-none-elf, a tier 3 bare-metal RISC-V target with single-precision floats and no atomics.",
+          "topic": "Platforms",
+          "sha": "3b20143032d2d8ec16cc10097f09e0a9cb4078b3"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust implements IntoIterator for boxed arrays and for references to them.",
+          "topic": "Standard library",
+          "sha": "ba66ea3ff11d8c9454ef81c98b15e4a2df284b5f"
+        },
+        {
+          "kind": "Improved",
+          "text": "The E0277 error now says a trait is conditionally implemented when an impl exists but its where-clauses are not satisfied.",
+          "topic": "Compiler errors and lints",
+          "sha": "9ef160f8927c77b1e7670ea27a260aeac87f5698"
+        },
+        {
+          "kind": "Improved",
+          "text": "Using too many super keywords in a path now reports the current module path in the error.",
+          "topic": "Compiler errors and lints",
+          "sha": "f26d34695ab4cf753139acc9aa5a2632d1693993"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The improper ctypes lint no longer crashes the compiler on NonZero of char.",
+          "topic": "Compiler errors and lints",
+          "sha": "7d8b0a97aed6ac7485c8977bf1290c8db041a11b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc no longer crashes when inlining a re-exported foreign item that cannot have attributes.",
+          "topic": "Rustdoc",
+          "sha": "5324d9ed8a199a286d6556a536d782b765b5b806"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Nightly Rust removes the x86-softfloat compatibility alias from JSON target specs.",
+          "topic": "Platforms",
+          "sha": "af0735da7fe742cdc83780e4c448c43f6baea97b"
+        }
+      ]
     }
   ]
 }

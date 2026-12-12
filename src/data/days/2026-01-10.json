@@ -189,6 +189,24 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 59,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The compiler now explains that a colon is required before a question mark in format arguments like ident followed by a question mark.",
+          "topic": "Compiler errors and lints",
+          "sha": "a8d66d4670628e3dcdd1faefa3d4dcdf2bc962db"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The unused parentheses lint is now suppressed for guard patterns.",
+          "topic": "Compiler errors and lints",
+          "sha": "e7b08033a20809890722d7c8b55195813ebab34c"
+        }
+      ]
     }
   ]
 }

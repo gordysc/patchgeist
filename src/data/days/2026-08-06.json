@@ -231,6 +231,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 92,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Unclosed delimiter errors now point at blocks that begin with && or || and suggest continuing an if let chain.",
+          "topic": "Compiler errors and lints",
+          "sha": "8355006dd1db6e6087472c2adc279ec4176dba13"
+        },
+        {
+          "kind": "Improved",
+          "text": "The missing unsafe on extern diagnostic now includes a suggestion.",
+          "topic": "Compiler errors and lints",
+          "sha": "ce8e8ee3ab45ab42471cb77a9e7b15a4a37feeff"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Socket send lengths are now capped on Apple targets so very large sends no longer fail with EINVAL.",
+          "topic": "Standard library",
+          "sha": "bb0f117b5644b4850e98fbf33cd5283b5014e332"
+        }
+      ]
     }
   ]
 }

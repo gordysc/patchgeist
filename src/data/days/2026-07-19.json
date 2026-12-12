@@ -171,6 +171,24 @@
           "topic": "Layout and graphics"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 97,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Rustc now refuses to link AVR, AMDGCN and NVPTX crates that were built with different target CPU values.",
+          "topic": "Platforms",
+          "sha": "16db53dd89fb725eae80d94a7fc665a0d42ef0b0"
+        },
+        {
+          "kind": "New",
+          "text": "The standard library JSON docs now always include private and hidden items, which downstream tools such as cargo-semver-checks need.",
+          "topic": "Rustdoc",
+          "sha": "1b823bd424400110da2cf0cb06ab31b5fce29fea"
+        }
+      ]
     }
   ]
 }

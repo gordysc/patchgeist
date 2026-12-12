@@ -268,6 +268,60 @@
           "topic": "Layout and graphics"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 114,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The compiler now suggests the correct keyword order for an extern C const unsafe function.",
+          "topic": "Compiler errors and lints",
+          "sha": "3405f96025c342b4df5c3fda82c11e026bf334e9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Compiling a proc-macro with sanitizers is now rejected with a diagnostic, since proc-macros are loaded into rustc.",
+          "topic": "Compiler errors and lints",
+          "sha": "a7dfc4fe5ecf71a0a9983b11fb3aec1fc6461bcd"
+        },
+        {
+          "kind": "Improved",
+          "text": "Suggestions for names captured by formatting macros are fixed.",
+          "topic": "Compiler errors and lints",
+          "sha": "8d151683ecc272f7f2d6e6668ba66a8cd8d2b6bf"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler no longer suggests changing the mutability of a borrow that comes from a macro.",
+          "topic": "Compiler errors and lints",
+          "sha": "d0104fa9b71b114b9239797adb5d9f281a1a2c0b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A do not recommend impl no longer shows up as the only candidate in a trait error suggestion.",
+          "topic": "Compiler errors and lints",
+          "sha": "d5976cfe94ff4c6e98e3ec7d93eb6593c8691541"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The unstable path trailing separator methods now handle Windows verbatim paths correctly.",
+          "topic": "Standard library",
+          "sha": "83e19bc0c9dbbf6c323602ca1e10a7635a4baa2f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On wasm, a union with two scalar fields is no longer treated as a trivial aggregate, matching clang.",
+          "topic": "Platforms",
+          "sha": "af5ab5897b69940263043c8b98f3bed4cc476fec"
+        },
+        {
+          "kind": "Improved",
+          "text": "The d32 feature is removed from 32-bit Arm targets where it should be optional.",
+          "topic": "Platforms",
+          "sha": "3821b7471ebe1eb3a5c52aa0d63bf2ddbfb01e87"
+        }
+      ]
     }
   ]
 }

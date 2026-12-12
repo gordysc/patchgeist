@@ -973,6 +973,111 @@
           "tag": "@sveltejs/package@3.0.0"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 127,
+      "releases": [
+        "1.99.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Rust 1.99.0 is out with C-variadic function definitions, a Tier 2 riscv64 musl target and an update to LLVM 23.",
+          "topic": "Highlights",
+          "tag": "1.99.0"
+        },
+        {
+          "kind": "New",
+          "text": "C-variadic function definitions are stabilized, including naked functions that define them.",
+          "topic": "Language",
+          "tag": "1.99.0"
+        },
+        {
+          "kind": "New",
+          "text": "Attribute and derive macros can now be used with outlined modules such as mod foo; anywhere in their body.",
+          "topic": "Language",
+          "tag": "1.99.0"
+        },
+        {
+          "kind": "New",
+          "text": "Passing 128-bit integers via vector registers in inline asm on x86 is stabilized.",
+          "topic": "Language",
+          "tag": "1.99.0"
+        },
+        {
+          "kind": "New",
+          "text": "riscv64-unknown-linux-musl is promoted to Tier 2 with host tools.",
+          "topic": "Platforms",
+          "tag": "1.99.0"
+        },
+        {
+          "kind": "New",
+          "text": "Stabilized APIs include Vec into parts and from parts, VecDeque retain back, and fs set times.",
+          "topic": "Standard library",
+          "tag": "1.99.0"
+        },
+        {
+          "kind": "New",
+          "text": "Cargo adds a built-in debug profile, preparing for a dev profile that no longer focuses on debugging.",
+          "topic": "Cargo and tools",
+          "tag": "1.99.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Workspace members on edition 2024 or later can now override default-features of an inherited workspace dependency.",
+          "topic": "Cargo and tools",
+          "tag": "1.99.0"
+        },
+        {
+          "kind": "New",
+          "text": "Rustdoc adds an unused footnote definition lint, and trait impl filtering is about 20% faster on average.",
+          "topic": "Rustdoc",
+          "tag": "1.99.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The no mangle generic items lint is now a hard error.",
+          "topic": "Language",
+          "tag": "1.99.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Cargo now disables incremental compilation by default when running in CI.",
+          "topic": "Cargo and tools",
+          "tag": "1.99.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The legacy integral modules such as std i32 are fully deprecated in favor of constants like i32 MAX.",
+          "topic": "Standard library",
+          "tag": "1.99.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Errors saying an implementation is not general enough now point at the unmet source bound.",
+          "topic": "Compiler errors and lints",
+          "sha": "47e11e288e7728b644845c672d1f2fe4712ca190"
+        },
+        {
+          "kind": "Improved",
+          "text": "Help for entry points in programs without the standard library now suggests the unsafe form of the no mangle attribute, which edition 2024 requires.",
+          "topic": "Compiler errors and lints",
+          "sha": "4f27b89be4952abac4c54dd1321aa9a54bc5184c"
+        },
+        {
+          "kind": "Improved",
+          "text": "The unused type parameter error now names the item that discards the parameter instead of saying it is likely unused.",
+          "topic": "Compiler errors and lints",
+          "sha": "5770588fd28330dc23282fa4e1616c66aa928da7"
+        },
+        {
+          "kind": "New",
+          "text": "Rc now exposes an uniqueness check, mirroring the existing Arc counterpart.",
+          "topic": "Standard library",
+          "sha": "0c13396a6ba9f45e6bfb89bd17ca77101f2cca09"
+        }
+      ]
     }
   ]
 }

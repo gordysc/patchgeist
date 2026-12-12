@@ -459,6 +459,60 @@
           "topic": "Workspace"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 96,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "String retain is optimized.",
+          "topic": "Performance",
+          "sha": "35df304c76838c5281ff911888aa0d9105aa113d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On UEFI, ExitStatus code no longer silently truncates error codes.",
+          "topic": "Platforms",
+          "sha": "1f76d6bbf3c209d6310f5ed978ac8306c6f2f1c6"
+        },
+        {
+          "kind": "New",
+          "text": "A new lint flags repeated repr attributes.",
+          "topic": "Compiler errors and lints",
+          "sha": "0230abe8e9aafac61accd23519a460f889ec6873"
+        },
+        {
+          "kind": "Improved",
+          "text": "Missing extern crate diagnostics are improved in Rust 2015.",
+          "topic": "Compiler errors and lints",
+          "sha": "0591d9ab5c2609a0287260a4090359069a21f588"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The cfg for target has threads is now set correctly for wasm32-unknown-unknown.",
+          "topic": "Platforms",
+          "sha": "abfd8e5cc23014fa9c3f5181f5b033827a430bef"
+        },
+        {
+          "kind": "Improved",
+          "text": "WASI targets are updated to wasi-sdk 34.",
+          "topic": "Platforms",
+          "sha": "fcfe975ae98da6486678130e3bd9e93f2fafa256"
+        },
+        {
+          "kind": "Improved",
+          "text": "Diagnostics for conditionally implemented traits now shorten long types.",
+          "topic": "Compiler errors and lints",
+          "sha": "f35d1811ff41c77219ad03df7c271dd6f1d8f6ce"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustc accepts dependency search paths for panic runtimes, so Cargo can treat them as regular transitive dependencies.",
+          "topic": "Other updates",
+          "sha": "e081d6616f3be5a96c6b42eecc6410f1a5378b7e"
+        }
+      ]
     }
   ]
 }

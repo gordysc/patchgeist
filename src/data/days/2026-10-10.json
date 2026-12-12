@@ -239,6 +239,30 @@
           "sha": "4e09bf3fb2326dc3649e0066ee42ee9b186181a4"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 108,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pointer try cast aligned is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "d68eef7d00b9afc70876dbf81ac5a1e6ddffab1d"
+        },
+        {
+          "kind": "New",
+          "text": "The WebAssembly wide-arithmetic target feature is stabilized.",
+          "topic": "Platforms",
+          "sha": "0e090b5e47a01300c60308574281e1ee68182cb9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Doc attributes on macro invocations now give an error for non-literal expressions.",
+          "topic": "Language",
+          "sha": "1ed249492a100466ec80e3b7b8a3abf391a61fc5"
+        }
+      ]
     }
   ]
 }

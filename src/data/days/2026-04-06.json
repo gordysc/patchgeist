@@ -260,6 +260,60 @@
           "sha": "c5f40c2e0aa3da2979a7cda60f1b573752d60075"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 140,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The uninhabited static lint is now deny-by-default and reported in dependencies.",
+          "topic": "Compiler errors and lints",
+          "sha": "892d08c1f9867556e89b0709108f58c25e3de6e0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Using track caller on an extern fn now produces a compile error.",
+          "topic": "Compiler errors and lints",
+          "sha": "3c24746323906c20d3f7e22f08f562b9ae274dbd"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler suggests a similar keyword when a visibility modifier is not followed by an item.",
+          "topic": "Compiler errors and lints",
+          "sha": "77a5cb0194bbe911d8862dbece4ee6bb397a869d"
+        },
+        {
+          "kind": "Improved",
+          "text": "The cfg attribute now suggests an alternative target name when the value does not match.",
+          "topic": "Compiler errors and lints",
+          "sha": "cbe9c4deea5060e71d524dfdf310cac052bd8ad3"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust makes the Iterator methods fold, reduce and last usable in const contexts.",
+          "topic": "Standard library",
+          "sha": "e6ea1ae6a36e1edff6f72be35eee4902e53b5d6b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "MaybeDangling now implements StructuralPartialEq, fixing a regression for constants of type ManuallyDrop used as patterns.",
+          "topic": "Language",
+          "sha": "7913288d6600bd762301a34177fc24f45532105d"
+        },
+        {
+          "kind": "New",
+          "text": "The char method is case ignorable moves from permanently unstable to unstable.",
+          "topic": "Standard library",
+          "sha": "6bf2ce0f38edacd9ab9e5865ec892a2b2feb06e9"
+        },
+        {
+          "kind": "Improved",
+          "text": "The ill formed attribute input lint gives a better help message when the allow attribute is misused.",
+          "topic": "Compiler errors and lints",
+          "sha": "9a9ea5d86a2e7d862f1423a0c33ae40f0e7bab1e"
+        }
+      ]
     }
   ]
 }

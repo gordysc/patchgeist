@@ -310,6 +310,48 @@
           "topic": "Code review and Git"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 95,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The compiler now suggests a fix when you match a String against a string literal pattern.",
+          "topic": "Compiler errors and lints",
+          "sha": "495657cc2a4d542cff84edbbdf4ea92c9b6a0149"
+        },
+        {
+          "kind": "Improved",
+          "text": "A format string with a plus sign flag but no colon, like a bare plus in braces, now gets a clear error and a suggested fix.",
+          "topic": "Compiler errors and lints",
+          "sha": "b0760d1d8ec464938663d9a5d029a30ff8b56c24"
+        },
+        {
+          "kind": "Improved",
+          "text": "The cyclic type error now makes clear that infinite size refers to the type name, not its size in memory.",
+          "topic": "Compiler errors and lints",
+          "sha": "66ce7b01062b19338c4dc05217dfc91ae15ab389"
+        },
+        {
+          "kind": "Improved",
+          "text": "Linker warnings about macOS deployment target mismatches are now filtered for dylibs and newer linker formats too.",
+          "topic": "Platforms",
+          "sha": "aa9d13374b084f8aafb23d6187f6b670f29841f4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Forcing unwind tables with the force unwind tables flag now annotates modules too, so LLVM generates correct unwind tables.",
+          "topic": "Platforms",
+          "sha": "0846622465403b082ce92a5f6af5487d63b7b758"
+        },
+        {
+          "kind": "New",
+          "text": "Thread available parallelism now works on Redox targets.",
+          "topic": "Platforms",
+          "sha": "7ade8cceb6f843d0b8f63e013de64edf47eb1c2d"
+        }
+      ]
     }
   ]
 }

@@ -280,6 +280,105 @@
           "sha": "9029942873483df5b4ce561553d0a7d26ff879f1"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 142,
+      "releases": [
+        "1.97.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Rust 1.97.0 is out with stable Cargo build warnings control, new integer bit APIs, and v0 symbol mangling by default.",
+          "topic": "Highlights",
+          "tag": "1.97.0"
+        },
+        {
+          "kind": "New",
+          "text": "Cargo stabilizes the build warnings config, which controls how lint warnings from local packages are treated and can replace Dwarnings in CI.",
+          "topic": "Cargo and tools",
+          "tag": "1.97.0"
+        },
+        {
+          "kind": "New",
+          "text": "Cargo stabilizes a resolver lockfile path config for choosing the lockfile used to resolve dependencies, useful with read-only source directories.",
+          "topic": "Cargo and tools",
+          "tag": "1.97.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Cargo clean now errors when the target directory does not look like a Cargo target directory, preventing accidental deletion.",
+          "topic": "Cargo and tools",
+          "tag": "1.97.0"
+        },
+        {
+          "kind": "New",
+          "text": "Integers and NonZero types gain isolate highest one, isolate lowest one, highest one, lowest one and bit width methods.",
+          "topic": "Standard library",
+          "tag": "1.97.0"
+        },
+        {
+          "kind": "New",
+          "text": "Trailing self is now allowed in imports in more cases.",
+          "topic": "Language",
+          "tag": "1.97.0"
+        },
+        {
+          "kind": "New",
+          "text": "A new allow-by-default lint reports unused pub items in binary crates.",
+          "topic": "Compiler errors and lints",
+          "tag": "1.97.0"
+        },
+        {
+          "kind": "New",
+          "text": "Rustdoc stabilizes the emit flag and the remap path prefix flag.",
+          "topic": "Rustdoc",
+          "tag": "1.97.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Rust now uses the v0 symbol mangling scheme by default, which may break demangling in older debuggers and profilers.",
+          "topic": "Compiler errors and lints",
+          "tag": "1.97.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The pin macro no longer allows deref coercions, so pinning a mutable reference always yields a pinned mutable reference to that reference.",
+          "topic": "Language",
+          "tag": "1.97.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The nvptx64-nvidia-cuda target drops support for old architectures and old ISAs.",
+          "topic": "Platforms",
+          "tag": "1.97.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "On Windows, writing to a socket after shutting down its write side now produces a BrokenPipe error instead of Other.",
+          "topic": "Standard library",
+          "tag": "1.97.0"
+        },
+        {
+          "kind": "New",
+          "text": "VecDeque retain back is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "7feebd0645e68ec4bc8c25b826d5c9a192693670"
+        },
+        {
+          "kind": "Improved",
+          "text": "A parameter suggestion no longer inserts text after a leading ampersand, which produced a malformed double-ampersand self.",
+          "topic": "Compiler errors and lints",
+          "sha": "ee0bd19fe09eef07bf3361d2785cdd09870e0bb9"
+        },
+        {
+          "kind": "Improved",
+          "text": "The standard library now uses real file descriptor methods on Emscripten instead of unsupported platform stubs.",
+          "topic": "Platforms",
+          "sha": "387f27d3b36d9206e0c079ea5e6fdf5c9f564f43"
+        }
+      ]
     }
   ]
 }

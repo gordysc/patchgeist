@@ -363,6 +363,63 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 140,
+      "releases": [
+        "1.98.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Rust 1.98.1 fixes a miscompilation in generating vtables.",
+          "topic": "Highlights",
+          "tag": "1.98.1"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The target feature ABI check is now a hard error on ARM, for code that requests an ABI without the target features it needs.",
+          "topic": "Compiler errors and lints",
+          "sha": "36b19a51672d9cd1e59c88da1a4d47563182899a"
+        },
+        {
+          "kind": "New",
+          "text": "Complex gains Add and Sub implementations in the standard library.",
+          "topic": "Standard library",
+          "sha": "93b5d3fb05d358814f94e6e4231db25dda2ff0b7"
+        },
+        {
+          "kind": "New",
+          "text": "Inline assembly on PowerPC now supports f16 and f128 values in vector registers.",
+          "topic": "Platforms",
+          "sha": "03f483a782ead047220c1806538719bc97f0b1bf"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler now suggests calling a function item or closure that is used as the iterator of a for loop.",
+          "topic": "Compiler errors and lints",
+          "sha": "9d033eee60b1d172c4ffcdf41e9a8809a95b0957"
+        },
+        {
+          "kind": "Improved",
+          "text": "The error for the removed box pattern syntax now explains how to fix the code instead of pointing at old tracking issues.",
+          "topic": "Compiler errors and lints",
+          "sha": "63e9ded7a609673f8f786c578272640c0c1007da"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A wrong unused braces lint on iterator loops in edition 2024 is removed.",
+          "topic": "Compiler errors and lints",
+          "sha": "6f5c8be726d45fd82fd63fc29e659649d95ff55f"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Windows, canonicalize now has a fallback for cases where the normal path lookup fails.",
+          "topic": "Standard library",
+          "sha": "d858574f4c1d2c58d976abda5513fe251ad1b66a"
+        }
+      ]
     }
   ]
 }

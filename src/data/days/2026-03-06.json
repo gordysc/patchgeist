@@ -303,6 +303,24 @@
           "sha": "56fa4fa31d5a11278d1f6f5291d0c9e8e39a9e0a"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 102,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The compiler no longer suggests an incorrect trailing comma when a struct has no accessible fields.",
+          "topic": "Compiler errors and lints",
+          "sha": "550527989eace631fb1a2a1958df6975d7e45743"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Destructuring assignment to a type with Drop no longer produces invalid or useless suggestions.",
+          "topic": "Compiler errors and lints",
+          "sha": "6be5b25aa92b2409616de2e41f91e1bd0488cc37"
+        }
+      ]
     }
   ]
 }

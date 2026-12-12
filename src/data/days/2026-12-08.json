@@ -666,6 +666,36 @@
           "tag": "@sveltejs/kit@3.5.2"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 99,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds experimental temporary rescoping macros called scope and extend behind an unstable feature.",
+          "topic": "Language",
+          "sha": "d9109477bfd2d3ad7a528f8b0fa21e927be21f30"
+        },
+        {
+          "kind": "New",
+          "text": "The function pointer comparison lint now also covers comparisons of NonNull function pointers.",
+          "topic": "Compiler errors and lints",
+          "sha": "907e2c81fb7af910df4a82509896e3fbea58b588"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Futex timeouts are fixed on DragonFly BSD.",
+          "topic": "Platforms",
+          "sha": "a7f2d8076ac584877efa76887bf01281589be859"
+        },
+        {
+          "kind": "Improved",
+          "text": "Unwind tables are now emitted by default on DragonFly BSD, giving complete backtraces with panic abort.",
+          "topic": "Platforms",
+          "sha": "ce7d8357cfe12310c14878e828316f8e6741733b"
+        }
+      ]
     }
   ]
 }

@@ -463,6 +463,54 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 142,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Float bit constants in core are stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "8381ebbd3887fcca6447de7c9e02180f2fa23d56"
+        },
+        {
+          "kind": "Improved",
+          "text": "Static PIE is now enabled on all Musl targets, which enables ASLR.",
+          "topic": "Platforms",
+          "sha": "d1b4633d6c5e4f5601d97d1fed6abfcec6095a5c"
+        },
+        {
+          "kind": "New",
+          "text": "The Unix process module gains queries for process user and group IDs.",
+          "topic": "Standard library",
+          "sha": "c342a3f40eff39381eab1b30a2c669cc4b0d31fd"
+        },
+        {
+          "kind": "Improved",
+          "text": "Enums with an integer repr now always use the ABI of that integer, though no language guarantees are made.",
+          "topic": "Language",
+          "sha": "2da92876c4dec47182369f7702c4ebb70ab1a914"
+        },
+        {
+          "kind": "Improved",
+          "text": "Malformed lint attributes now get a suggestion to add a reason.",
+          "topic": "Compiler errors and lints",
+          "sha": "ba0fe0ef898ada0d0d009acb960dccd9b1c903cb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Temporary object paths in linker maps are no longer non-deterministic.",
+          "topic": "Compiler errors and lints",
+          "sha": "38aff39b6f8f055726af870e13855285daeec77a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Positioned reads and writes on VxWorks are fixed.",
+          "topic": "Platforms",
+          "sha": "0d3f87bf13ecd2f6eb8b98147dae59ceb98262ae"
+        }
+      ]
     }
   ]
 }

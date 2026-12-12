@@ -562,6 +562,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 85,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The next-generation trait solver is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "61893d56367670287cae0462cb6618d050a27b2f"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds an unstable FnStatic trait and implements FnAddr for non-capturing closures.",
+          "topic": "Language",
+          "sha": "9d19f839fd40f185ee274b74f75703a36ffab4c1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Binary operator error messages now consistently say cannot instead of mixing can’t and cannot.",
+          "topic": "Compiler errors and lints",
+          "sha": "49bbc23f130d369eb58e5e71d3e332982b8f76ef"
+        }
+      ]
     }
   ]
 }

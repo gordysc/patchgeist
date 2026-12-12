@@ -342,6 +342,48 @@
           "topic": "Agents and automation"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 127,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Rust adds Tier 3 targets for Vega OS on aarch64, armv7 and x86_64.",
+          "topic": "Platforms",
+          "sha": "70d78ad53ce68d9f2923be3689ccba15ad913fc8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Integer formatting takes a fast path when there is no padding or prefix.",
+          "topic": "Performance",
+          "sha": "4292bfba98e184f8b7ec2914f6da8dc007919713"
+        },
+        {
+          "kind": "Improved",
+          "text": "The MSVC debugger visualizer for enums is about 10x faster.",
+          "topic": "Performance",
+          "sha": "0487ce3b588c54ec133f4dde8b71625aa7806836"
+        },
+        {
+          "kind": "Fixed",
+          "text": "LineWriter no longer returns Ok(0) from a vectored write when many leading empty slices precede data.",
+          "topic": "Standard library",
+          "sha": "80dfc97f473a7bf7f87cf4afa10ac6806c7b7bd8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Standard library builds again for the thumbv7a-vex-v5 target after a missing nofollow option was added for VEXos.",
+          "topic": "Platforms",
+          "sha": "6535557ce56ef5829fc6a7088def2ebf83d9c2b4"
+        },
+        {
+          "kind": "Improved",
+          "text": "The aarch64-unknown-qtee target gains unwinding support and the self-contained libraries it needs.",
+          "topic": "Platforms",
+          "sha": "55124cbde87769b5dba4a686f44ab443236cf75a"
+        }
+      ]
     }
   ]
 }

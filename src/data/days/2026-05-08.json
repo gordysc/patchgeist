@@ -213,6 +213,36 @@
           "sha": "34e62e967a31316faa5c2991f93162a79d7d978f"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 117,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Long-deprecated codegen options such as the ar, no-stack-check and inline-threshold flags are now errors.",
+          "topic": "Compiler errors and lints",
+          "sha": "c6fbd9f8a7bad2adacbaf928b6ee4f333298c9d1"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Outer attributes on cfg select branches are now rejected.",
+          "topic": "Language",
+          "sha": "6133b7e062a9797434608ee132fa6cf3bfde7cc6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The private import diagnostic no longer suggests invalid code for nested imports such as use two with braces.",
+          "topic": "Compiler errors and lints",
+          "sha": "62396df898b472820edd728dacc50f8a22ced92a"
+        },
+        {
+          "kind": "Improved",
+          "text": "The MSVC linker message about performing a full link is now treated as informational.",
+          "topic": "Platforms",
+          "sha": "fbc52c9ecf2d74c43b71e6dba2348b3613c084f0"
+        }
+      ]
     }
   ]
 }

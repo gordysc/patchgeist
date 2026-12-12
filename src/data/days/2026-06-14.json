@@ -145,6 +145,30 @@
           "tag": "@sveltejs/kit@2.65.1"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 54,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Box as ptr is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "001c6b12a285ed4e40c6724775e0d042f03d05a3"
+        },
+        {
+          "kind": "New",
+          "text": "Rustdoc now also runs the unused doc comments lint.",
+          "topic": "Rustdoc",
+          "sha": "e7757c876ed3675ae2c15814b371770795a520f3"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds a diagnostic attribute for customizing type error messages.",
+          "topic": "Compiler errors and lints",
+          "sha": "4f8ea98eb3e462eec4a005a4a93dfd21b9525af2"
+        }
+      ]
     }
   ]
 }

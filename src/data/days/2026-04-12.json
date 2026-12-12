@@ -95,6 +95,42 @@
           "topic": "Microsoft Teams"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 91,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Diagnostic paths now deprioritize items re-exported through doc hidden modules.",
+          "topic": "Compiler errors and lints",
+          "sha": "56ecb157e273584817926613dff74475c126e43d"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds a cfg predicate for the target object format.",
+          "topic": "Language",
+          "sha": "1700a21d10b52b4d5563d3a0066022a12dc105c2"
+        },
+        {
+          "kind": "New",
+          "text": "Hexagon gains scalar architecture version target features from v60 to v79, plus audio.",
+          "topic": "Platforms",
+          "sha": "5daeaa9b3a729959d28b08fdc977952e43825521"
+        },
+        {
+          "kind": "Improved",
+          "text": "The standard library updates hashbrown to 0.17, which includes a potential undefined behavior fix.",
+          "topic": "Standard library",
+          "sha": "532f8f1443be8f605bcc9da7968e3476d3f27d26"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Vendored musl is patched against a denial of service in iconv and an out-of-bounds write in qsort.",
+          "topic": "Platforms",
+          "sha": "8bd29964c063f7ba355c24a6316423f97ac127f4"
+        }
+      ]
     }
   ]
 }

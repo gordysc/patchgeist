@@ -310,6 +310,30 @@
           "tag": "@sveltejs/adapter-node@5.5.0"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 111,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust can install the rust-mingw component for aarch64-pc-windows-gnullvm from an x86_64 gnullvm toolchain, enabling Windows ARM64 cross-compiling without MSVC.",
+          "topic": "Platforms",
+          "sha": "561364e4d5ccc506f610208a4989e91fdbdc8ca7"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler now explains that Python-style numeric grouping such as a comma in a format spec is not supported.",
+          "topic": "Compiler errors and lints",
+          "sha": "2caeb9ff5999ff638953d32e826541c990482741"
+        },
+        {
+          "kind": "Fixed",
+          "text": "UEFI TCP4 read operations now return the number of bytes actually read instead of the buffer length.",
+          "topic": "Platforms",
+          "sha": "db5ac01abaa2aded448026fb148f857b3710bb00"
+        }
+      ]
     }
   ]
 }

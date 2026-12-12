@@ -323,6 +323,54 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 132,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Raw pointer slice cast methods are stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "c8b7fe145d8e11816ce6f57bf67df9e00524ca8c"
+        },
+        {
+          "kind": "New",
+          "text": "The len and is empty methods on BinaryHeap, BTreeMap, BTreeSet, LinkedList and VecDeque are stabilized as const.",
+          "topic": "Standard library",
+          "sha": "df1e5dbba5981c81006a8faa9c6757f33510a266"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds unstable char methods for the XID start and XID continue Unicode properties.",
+          "topic": "Standard library",
+          "sha": "f5360c1d982ffebce914bcbddba028d2639aeed9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Resolve errors caused by a missing turbofish that parsed as a binary operator now get better suggestions.",
+          "topic": "Compiler errors and lints",
+          "sha": "36732a808f04ffa288cbe14402882ae175c2e2ed"
+        },
+        {
+          "kind": "Improved",
+          "text": "Resolution error suggestions now account for imports renamed with use as.",
+          "topic": "Compiler errors and lints",
+          "sha": "10406a2030755559079ef437d2f2af761d875ed3"
+        },
+        {
+          "kind": "Improved",
+          "text": "The E0700 error suggests named lifetimes instead of an anonymous lifetime in use bounds when a signature has several elided lifetimes.",
+          "topic": "Compiler errors and lints",
+          "sha": "4385065477a66659de409864c4910bcf888d2d3f"
+        },
+        {
+          "kind": "Improved",
+          "text": "riscv32 Linux targets now use the 64-bit time futex syscall.",
+          "topic": "Platforms",
+          "sha": "23586b2e774c8f1e04196292ad785417d4149a70"
+        }
+      ]
     }
   ]
 }

@@ -316,6 +316,36 @@
           "tag": "@sveltejs/kit@2.63.0"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 94,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds an experimental feature gate for unnamed enum variants.",
+          "topic": "Language",
+          "sha": "0cf96812614b8250543d749629867b36f2757f4d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Errors for async closures now report AsyncFn rather than Fn.",
+          "topic": "Compiler errors and lints",
+          "sha": "14dd2862d9aee174af56134bcea537bf3ab91d9a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "An internal compiler error in const evaluation is fixed when a supertrait is not implemented.",
+          "topic": "Compiler errors and lints",
+          "sha": "730bc398a2a63f6869d5e606cecb490de5ea14db"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc no longer crashes on a wrong intra-doc link on a type alias.",
+          "topic": "Rustdoc",
+          "sha": "0aa0324f9812acdad88741f89f3b9ba3dfaa14eb"
+        }
+      ]
     }
   ]
 }

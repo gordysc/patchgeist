@@ -326,6 +326,36 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 120,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Pointer as ref unchecked is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "55590344bab7d17a04dad0948f06d6ca3e43cd35"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Nightly Rust forbids manual Unpin impls for structurally pinned types.",
+          "topic": "Language",
+          "sha": "b3b66b23e671e6450cb2827c7a7129f8b538685e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Nightly Rust now reports the unused variables lint when a match guard is involved.",
+          "topic": "Compiler errors and lints",
+          "sha": "b73b8223d8a28f2d9bf40a50d805e319e9d26099"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Nightly rustc now prints color with the explain flag when color is set to always.",
+          "topic": "Other updates",
+          "sha": "63303aaa65b747dd2566e0f097b7332712769bef"
+        }
+      ]
     }
   ]
 }

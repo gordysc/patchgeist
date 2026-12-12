@@ -368,6 +368,30 @@
           "topic": "Layout and graphics"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 93,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds an export-symbols link modifier that exports all global symbols from selected upstream C static libraries.",
+          "topic": "Highlights",
+          "sha": "a1d588b35ee226125e69cd9459e99a31c3294daa"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust turns doc attribute parsing errors back into future-compatibility warnings.",
+          "topic": "Compiler errors and lints",
+          "sha": "76a49eeb6cb5573654c3a541f2d0e8a183928bc7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Nightly Rust fixes setting file times without following symlinks on Windows directories.",
+          "topic": "Standard library",
+          "sha": "3184d55536d77753e64c766861faeeba8f93485d"
+        }
+      ]
     }
   ]
 }

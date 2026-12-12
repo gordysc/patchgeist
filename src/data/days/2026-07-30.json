@@ -231,6 +231,108 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 151,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds a lint for raw borrows via references.",
+          "topic": "Compiler errors and lints",
+          "sha": "c02d4ce21f251b5de6a25a1db918be75694d1966"
+        },
+        {
+          "kind": "New",
+          "text": "Control flow integrity gets a diagnostic mode that explains violations instead of only inserting a ud2.",
+          "topic": "Platforms",
+          "sha": "acb7f30f6ff24c34b264b3f3ac42b20524a42047"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The Tuple and FnPtr traits are now fundamental, so adding new implementations of them for existing types becomes a breaking change.",
+          "topic": "Language",
+          "sha": "e9b050cbdb33859364a6bbf301e5267ac5863621"
+        },
+        {
+          "kind": "Breaking",
+          "text": "VaList no longer has Copy as a supertrait.",
+          "topic": "Standard library",
+          "sha": "4487801c14dc7635ee5d46b3daa2bdc692ad79f9"
+        },
+        {
+          "kind": "Improved",
+          "text": "Debug escaping no longer escapes the halfwidth katakana voiced and semi-voiced sound marks.",
+          "topic": "Standard library",
+          "sha": "639d011010e2f0c23103f625621c07bc97b5bf87"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler now suggests the method signatures for must implement one of traits.",
+          "topic": "Compiler errors and lints",
+          "sha": "e56dd192cc6835f3619f2f52695e4f5dea1bd386"
+        },
+        {
+          "kind": "Improved",
+          "text": "The suggestion for a call with missing arguments now always uses the short type path.",
+          "topic": "Compiler errors and lints",
+          "sha": "21f8e37a9f133cd91418efb3617f6ee9f427d80e"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler now recovers less from an incorrectly parsed const argument, avoiding a cascade of irrelevant errors.",
+          "topic": "Compiler errors and lints",
+          "sha": "0b4f6fcf51e04935dbade68b9725a9611cdd6bc4"
+        },
+        {
+          "kind": "Improved",
+          "text": "Take count now skips items with advance by instead of visiting each one.",
+          "topic": "Performance",
+          "sha": "d1e43ebd8238c7a302602c407db74590003ecfc6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Windows on Arm now defaults to PAC Key B for return address signing, the only key its branch protection supports.",
+          "topic": "Platforms",
+          "sha": "88606fe94970ac1de9bf31e450310cd9290ae0d3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Windows, WSAStartup is called at most once again, working around a Wine thread-safety bug.",
+          "topic": "Platforms",
+          "sha": "e13b68443d4e37d6281fc35f1f3aea27708203b6"
+        },
+        {
+          "kind": "Fixed",
+          "text": "VxWorks positioned I/O is now unsupported, which fixes building std for VxWorks.",
+          "topic": "Platforms",
+          "sha": "8310a3755d04858fdc06288fb8b76625dac5f948"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hermit directory reading is fixed, where callers previously needed a buffer large enough for all entries.",
+          "topic": "Platforms",
+          "sha": "b014a9175b8c1629d0b1b04cd5ccf6b07fe85616"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc now honors the output option with show coverage.",
+          "topic": "Rustdoc",
+          "sha": "f0a77d9434f63a324ac193d52c370d7cc01a10e5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc no longer hits an ICE when a grapheme cluster joins a Prepend-class character to an underscore or colon.",
+          "topic": "Rustdoc",
+          "sha": "8adc6f54ac7dd02aef3e4c7609094b5286ff13ff"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The compiler no longer hits an ICE in the From and TryFrom cast suggestion with higher-ranked bounds.",
+          "topic": "Compiler errors and lints",
+          "sha": "4a525d9cba74fa797794192581b051cad88a5ec3"
+        }
+      ]
     }
   ]
 }

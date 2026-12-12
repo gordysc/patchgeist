@@ -367,6 +367,54 @@
           "sha": "10b2c6419378b0340728f66d60c3fd824ae64c56"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 112,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The L4Re OS target is revived, with aarch64 support and documentation.",
+          "topic": "Platforms",
+          "sha": "4eeee3b756f0e5e9707b60b36c32800089e69234"
+        },
+        {
+          "kind": "Improved",
+          "text": "Constant promotion no longer promotes extern statics, just as it already rejects thread-local statics.",
+          "topic": "Language",
+          "sha": "ce07b0a8aea5ccd36047ea233b311e62665a69e6"
+        },
+        {
+          "kind": "Improved",
+          "text": "The borrow checker now notes iterator invalidation when a collection is mutated inside a for loop over it.",
+          "topic": "Compiler errors and lints",
+          "sha": "386fb4e82a02aa7e45ae50698b9e348ac86095f0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Platform support docs no longer mention NetBSD 8.x because it has reached end of life.",
+          "topic": "Platforms",
+          "sha": "3e7cb80fbdefef6b02cb2c2559a4e6fe1d7d5be5"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A compiler crash when suggesting a reference for a non-callable item in a where clause is fixed.",
+          "topic": "Compiler errors and lints",
+          "sha": "846e5a4c667a3ff3360a90e538390c969cb73269"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Localized MSVC linker progress messages are now treated as informational output.",
+          "topic": "Platforms",
+          "sha": "615aa922c8c4e89093e5d095b4f9946b232bb16a"
+        },
+        {
+          "kind": "Improved",
+          "text": "AST-based attribute macros on expressions and statements are now feature gated.",
+          "topic": "Language",
+          "sha": "ca2ba0c90bc6f2d8e2f70d27c779ae724e048bcd"
+        }
+      ]
     }
   ]
 }

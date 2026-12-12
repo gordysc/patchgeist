@@ -444,6 +444,36 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 86,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "aarch64-unknown-qtee is added as a Tier 3 target for Qualcomm’s Trusted Execution Environment.",
+          "topic": "Platforms",
+          "sha": "5d372915fbde6e8af7bf93fde1200ffea8d35fdf"
+        },
+        {
+          "kind": "Improved",
+          "text": "Diagnostics for non-well-formed associated items are improved.",
+          "topic": "Compiler errors and lints",
+          "sha": "d6d1347ff63df958e412fcaf8b8b3e5b2782b470"
+        },
+        {
+          "kind": "Improved",
+          "text": "Errors now point at the associated item of a trait that needs to be implemented.",
+          "topic": "Compiler errors and lints",
+          "sha": "3252cea4032937042bab0de30b02f9beb4f03692"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc JSON output now respects remap-path-prefix and remap-path-scope.",
+          "topic": "Rustdoc",
+          "sha": "68f7a0ac26a737b6af044893d97af972f99460bc"
+        }
+      ]
     }
   ]
 }

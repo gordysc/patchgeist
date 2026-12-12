@@ -458,6 +458,54 @@
           "sha": "d01a5bc5df6ef67a89143ce91a406356abda5a05"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 69,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Writing mut ref now suggests ref mut in the error message.",
+          "topic": "Compiler errors and lints",
+          "sha": "4bc5964b60ab181742f9d957d0401a2f1839658f"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler suggests a turbofish when a path is followed by a less-than and a literal with no operand.",
+          "topic": "Compiler errors and lints",
+          "sha": "dc2f4d4aaa90031f3786249cad17e78a0372a646"
+        },
+        {
+          "kind": "Improved",
+          "text": "Drop and forget lint messages now use core paths in crates that do not use the standard library.",
+          "topic": "Compiler errors and lints",
+          "sha": "8ec496cb37ceb095321b96f85f812f4b941ff3ec"
+        },
+        {
+          "kind": "New",
+          "text": "FromUtf16Error now implements Clone, PartialEq and Eq, matching FromUtf8Error.",
+          "topic": "Standard library",
+          "sha": "18e5f053ed485b1a388478cc0906b98fe19493db"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Using io copy with Seek on Take no longer resets the count that Take position reports.",
+          "topic": "Standard library",
+          "sha": "3b4f0b90e5a8cf25fbabd6f13d9cf6c7ffd567c4"
+        },
+        {
+          "kind": "Improved",
+          "text": "The abort message for panics crossing different standard library instances now says so explicitly.",
+          "topic": "Other updates",
+          "sha": "3f08767596ead75d75e774dc6427ebaae2ece8a4"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds a cfg that exposes the target’s C int width.",
+          "topic": "Language",
+          "sha": "54e10459e9b361099a03d2fde54464f12c3a2347"
+        }
+      ]
     }
   ]
 }

@@ -280,6 +280,48 @@
           "sha": "dca76306f3c31bbe72d602d7f991e31110b77bc0"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 110,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Inline asm diagnostics now preserve the explicit register names written in the source.",
+          "topic": "Compiler errors and lints",
+          "sha": "07a4de1e8f7cbc86468ce3e665cf014cc665e637"
+        },
+        {
+          "kind": "Improved",
+          "text": "Complex is now ABI-compatible with GCC on sparc.",
+          "topic": "Platforms",
+          "sha": "c4274f2f9b3a8be0f83fd2c09dc6b69636951330"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Deeply nested async calls no longer overflow the recursion limit when proving auto traits.",
+          "topic": "Compiler errors and lints",
+          "sha": "396431e5b632a5f1ff158aea7344a4c23b04a449"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On powerpc64 ELFv1, unions are no longer passed in floating point registers.",
+          "topic": "Platforms",
+          "sha": "b48bdb12b7fd1c9edac8be6b37f456b15d8641e8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc link to definition now correctly skips items whose parents are doc hidden.",
+          "topic": "Rustdoc",
+          "sha": "3246802c641b6c7aa3471263198413cc45e36080"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Enums with non-integer discriminants no longer reach layout computation after the type error.",
+          "topic": "Compiler errors and lints",
+          "sha": "734de5c513f858b3706b1558347ff9ac1085ab42"
+        }
+      ]
     }
   ]
 }

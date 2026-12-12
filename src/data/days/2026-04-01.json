@@ -344,6 +344,42 @@
           "sha": "56c921de9da0af062fe831676629a6041e7fccb8"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 126,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust now reports an error for c-variadic functions when the codegen backend cannot guarantee they work correctly.",
+          "topic": "Compiler errors and lints",
+          "sha": "9445be9bf5b4ff1c150cb4a76386c3e7ac3f1d72"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds truncate and extend methods on integers for converting between sizes within the same signedness.",
+          "topic": "Standard library",
+          "sha": "60e85c7ec3e873b956f9d1d686e3753a0bfc889d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Suggestions from the mismatched lifetime syntaxes lint are fixed for hidden path lifetimes.",
+          "topic": "Compiler errors and lints",
+          "sha": "1f5dcf30d7927cab6e6bf9b452a045b254bed012"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Setting a socket linger timeout now clamps the value instead of silently truncating it.",
+          "topic": "Standard library",
+          "sha": "8296e03d86c4076abf6e24c24bdb7c4207b0fad3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The C double type is now f32 on avr targets.",
+          "topic": "Platforms",
+          "sha": "1fb655c590291f37fff90a0e4201068e506b79cf"
+        }
+      ]
     }
   ]
 }

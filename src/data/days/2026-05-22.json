@@ -257,6 +257,30 @@
           "tag": "@sveltejs/kit@2.61.0"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 48,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Rustdoc now shows a Dyn Compatibility section for traits that are dyn compatible, not only for those that are not.",
+          "topic": "Rustdoc",
+          "sha": "54333ff079780f803f65dcee30c544050b35f544"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustfmt now formats const trait impls with the const impl syntax.",
+          "topic": "Cargo and tools",
+          "sha": "1dcd2aef19a53b9f74655f612a9e97bc1f6bced9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Debug info for invalid String and Vec values is now handled gracefully, which avoids debugger hangs.",
+          "topic": "Other updates",
+          "sha": "42bd6def2348cfb75e24912d7881c659039432a0"
+        }
+      ]
     }
   ]
 }

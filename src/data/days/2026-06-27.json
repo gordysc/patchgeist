@@ -152,6 +152,18 @@
           "sha": "821b5101b3c7f9731e4af92932736f564c7e9ab0"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 87,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The unstable doc cfg hide and show syntax now follows the check-cfg syntax.",
+          "topic": "Rustdoc",
+          "sha": "eb804b3a2c151fe5635f46de6e82ae866f2373f3"
+        }
+      ]
     }
   ]
 }

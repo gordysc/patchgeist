@@ -318,6 +318,48 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 107,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Strip circumfix is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "62f25322bae29e4e3b269c67a96e1f6c00c50e18"
+        },
+        {
+          "kind": "Improved",
+          "text": "The CoerceUnsized impl for mutable references can now shorten the lifetime.",
+          "topic": "Language",
+          "sha": "59f27a4419f0fa9c04793bc0b875418f5bf7af6c"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler no longer suggests adding in to a for loop that already has one.",
+          "topic": "Compiler errors and lints",
+          "sha": "abbab2d67c8738602b57aa511cf596d056d13964"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Multiple sanitizer flags passed to the compiler are now accumulated correctly.",
+          "topic": "Other updates",
+          "sha": "47ce0db55bf61f8425b5bd850fe6b42a0b14da17"
+        },
+        {
+          "kind": "Improved",
+          "text": "MIPS targets now disable the inserted divide-by-zero trap, since Rust already panics on it.",
+          "topic": "Platforms",
+          "sha": "18d7e5f4945f2fd8318f1dee4cd344fb4dd6b7a1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Track caller is now preserved for by-value dyn vtable shims.",
+          "topic": "Language",
+          "sha": "61dbfe07ca093f7cff47124045fc8849a0afe968"
+        }
+      ]
     }
   ]
 }

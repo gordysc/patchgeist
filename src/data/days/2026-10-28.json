@@ -349,6 +349,18 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 70,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Derived Debug on structs now emits field names as one concatenated string.",
+          "topic": "Performance",
+          "sha": "0ccb82fd1f0d9eb109c35cec2a760d48b8e6fa22"
+        }
+      ]
     }
   ]
 }

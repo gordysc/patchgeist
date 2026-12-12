@@ -293,6 +293,54 @@
           "tag": "@sveltejs/kit@2.63.1"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 110,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds a very basic implementation of comptime functions that cannot be called at runtime.",
+          "topic": "Language",
+          "sha": "1419d3c3813e1af5bb3ebb9d92a992a4d2272014"
+        },
+        {
+          "kind": "New",
+          "text": "Inline assembly is now supported on the Xtensa architecture.",
+          "topic": "Platforms",
+          "sha": "a20ecdaad16e7bc2d4186b714033733975a8e034"
+        },
+        {
+          "kind": "New",
+          "text": "Proc macro literals gain APIs to read the value of integer and float literals.",
+          "topic": "Standard library",
+          "sha": "ab174b136074b49789f4cbc4baf908535e69ae0a"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler no longer suggests into iter for cloned or copied on an Option of an owned type.",
+          "topic": "Compiler errors and lints",
+          "sha": "4c561f2ffe94aca8404e53ac63fc959ceea14d56"
+        },
+        {
+          "kind": "Improved",
+          "text": "Diagnostics for non-exhaustive destructuring assignments are fixed.",
+          "topic": "Compiler errors and lints",
+          "sha": "7712e40a3358d5d1c7e4a4e3571454a27b22b414"
+        },
+        {
+          "kind": "Improved",
+          "text": "Suggestions and error messages for deref field patterns are improved.",
+          "topic": "Compiler errors and lints",
+          "sha": "dccee4256447961106d5150ff28921a4d95a6af1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Thread local access is faster because the panic and init path is now marked cold.",
+          "topic": "Performance",
+          "sha": "7fc95265e16ed5e58a130ecbffa9b2c736ac5ee5"
+        }
+      ]
     }
   ]
 }

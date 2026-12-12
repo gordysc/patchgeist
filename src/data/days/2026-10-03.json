@@ -307,6 +307,18 @@
           "sha": "984aa0c25e1ad64f4e80bb76ad438cdf3330b834"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 64,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Better suggestions when a lifetime precedes a type in generic arguments, as in Foo with a static lifetime before T1.",
+          "topic": "Compiler errors and lints",
+          "sha": "57373cd158f4a711d44f5b90d3c39d57e975cc7d"
+        }
+      ]
     }
   ]
 }

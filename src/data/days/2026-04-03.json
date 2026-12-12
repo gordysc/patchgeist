@@ -268,6 +268,48 @@
           "tag": "@sveltejs/kit@2.56.1"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 123,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc no longer hits an internal error on negative Deref impls, which have no Target type.",
+          "topic": "Rustdoc",
+          "sha": "e5e3c25df29563aa449bd1b67b837846fc67d866"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler now suggests any or all when a cfg attribute is given several comma-separated predicates.",
+          "topic": "Compiler errors and lints",
+          "sha": "62a9658ca5cc8da432089af98e2ef19c6d8d4983"
+        },
+        {
+          "kind": "Improved",
+          "text": "Diagnostics for shadowed private fields cover more cases, including method calls and type mismatches.",
+          "topic": "Compiler errors and lints",
+          "sha": "ce74af2b00b7062f595de82c1f43a2324c84f2af"
+        },
+        {
+          "kind": "Improved",
+          "text": "The missing doc code examples lint in rustdoc now also covers macro rules macros.",
+          "topic": "Rustdoc",
+          "sha": "7a740135c2d1fe265f1db50df418ecb6393fef57"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Links to extern crates in rustdoc search results now point to the right page.",
+          "topic": "Rustdoc",
+          "sha": "6f336f9732a99c351ac906c353f7df2d31a0acd1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Standard library builds for uclibc targets no longer rely on a signal stack size constant that uclibc does not define.",
+          "topic": "Platforms",
+          "sha": "53af5aba8ff98338c0747ff3169fe780e6c2ef09"
+        }
+      ]
     }
   ]
 }

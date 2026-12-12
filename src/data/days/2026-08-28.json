@@ -313,6 +313,60 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 92,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust implements the revised clamp to API.",
+          "topic": "Standard library",
+          "sha": "646a1943d86eb2134ee17e24441d0e6a8ef45189"
+        },
+        {
+          "kind": "New",
+          "text": "SPARC gains target feature ABI checks.",
+          "topic": "Platforms",
+          "sha": "30b9a24b9a8c2b05c96cc8799eefb1aa9b188715"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Standard library wrappers around opaque C types no longer risk aliasing violations from mutable references.",
+          "topic": "Standard library",
+          "sha": "0bca1794be64f20d7656f71e52ecaadf7abcb048"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The ambiguous glob imported traits lint no longer depends on import order.",
+          "topic": "Compiler errors and lints",
+          "sha": "02712c7f524e5550782134da16fcd62b20070104"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On wasm, the link section attribute now places the data segment in the specified section.",
+          "topic": "Platforms",
+          "sha": "43650ca540b32c3057ee727662e365fd023a368e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc now handles a macro that generates multiple items when generating macro expansion.",
+          "topic": "Rustdoc",
+          "sha": "a601c1e794fff180ca5e9a2005f98a5f4155d0ef"
+        },
+        {
+          "kind": "Improved",
+          "text": "The type mismatch annotation is improved for let statements with block-wrapped initializers.",
+          "topic": "Compiler errors and lints",
+          "sha": "8d6bd0235da4f52b264c7731bbdb14a8ccd495fc"
+        },
+        {
+          "kind": "Improved",
+          "text": "The extern item impls feature is now marked as incomplete.",
+          "topic": "Language",
+          "sha": "17366b1d1d18c276eaf0a144cce8c4e92f6f4145"
+        }
+      ]
     }
   ]
 }

@@ -115,6 +115,42 @@
           "sha": "769b11732beab053db8207dd4c3a12673fbac5f0"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 100,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust lets Drop be implemented with a pinned self receiver, as part of the pin ergonomics experiment.",
+          "topic": "Language",
+          "sha": "e8f92f576974f7d1d5ef5dfafc56eae303b4c73e"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds a Command method that returns the resolved environment variables the child process will see.",
+          "topic": "Standard library",
+          "sha": "17977f330ed549a02150357a241e85a9b12e977c"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds a str method that converts a word to titlecase.",
+          "topic": "Standard library",
+          "sha": "27282040f7a8e60234bc759f1b95d2289f03e658"
+        },
+        {
+          "kind": "Improved",
+          "text": "An empty export name attribute is now an error, since it could cause inconsistent symbol names and linker failures.",
+          "topic": "Compiler errors and lints",
+          "sha": "6b93655434433a2687263b41d1e1e44e63a7214b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust now rejects empty strings and NUL bytes in link name and link name attribute parameters.",
+          "topic": "Compiler errors and lints",
+          "sha": "99abbd6a010157e30f1a5d4b8cce3f551fc4f0bc"
+        }
+      ]
     }
   ]
 }

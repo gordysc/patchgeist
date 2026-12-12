@@ -240,6 +240,54 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 150,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust stabilizes c-variadic function definitions, and the change will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "df662e186a10b1216734211b92ae99b417b3c259"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removing no-op landing pads after monomorphization cuts about 5% of the LLVM IR lines generated for Cargo.",
+          "topic": "Performance",
+          "sha": "6f72b5dd5f82226a2773d40efea7bab941892a73"
+        },
+        {
+          "kind": "New",
+          "text": "Rustdoc JSON now includes path summaries for external associated items that are linked from intra-doc links.",
+          "topic": "Rustdoc",
+          "sha": "38d03cc98032b73ecca4ac47475d0dfb0f1877ee"
+        },
+        {
+          "kind": "Improved",
+          "text": "File hard links on Android now use linkat.",
+          "topic": "Platforms",
+          "sha": "24345c1d71fb5c8f3c8e8db959194ab8a214fc70"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Xous, UDP receive no longer over-reports the datagram length or panics out of bounds.",
+          "topic": "Platforms",
+          "sha": "f42a2673ee00f58dc6368d071da0b4a5d8e71ba4"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Runtime symbol definition lints now report the suspicious lint for statics, not only the invalid lint.",
+          "topic": "Compiler errors and lints",
+          "sha": "ae89c41a7926a07416c96314cdc2ea91c5152675"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc now builds inlined extern trait impls only when needed, which avoids expensive wasted work.",
+          "topic": "Rustdoc",
+          "sha": "c188565812a9b414ddf02f3c7d89e84f1ba53f7d"
+        }
+      ]
     }
   ]
 }

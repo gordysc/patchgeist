@@ -259,6 +259,48 @@
           "topic": "Workspace"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 122,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Path is empty is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "71999fb97c0ae1e9a9c48078bbd13ead45e353be"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The ambiguous glob imports lint is partially converted into a hard error.",
+          "topic": "Compiler errors and lints",
+          "sha": "49775fb20ce2bafa0df33973f9880e881fe5ea62"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The unstable ptx linker flavor is removed from the NVPTX target.",
+          "topic": "Platforms",
+          "sha": "0357abe7a4e25216e0eb4b6b92ea5b36d60a26fb"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds the unstable clflushopt x86 target feature, gated behind a feature attribute.",
+          "topic": "Platforms",
+          "sha": "d6201c9a33b5ed339125f5cce21a6e6f06151715"
+        },
+        {
+          "kind": "Improved",
+          "text": "A deprecated attribute given a single string argument now gets a suggestion to use the name-value syntax.",
+          "topic": "Compiler errors and lints",
+          "sha": "46359a595e4ee06506be0b3f08b5ab4442f42c98"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Android, file locking is now implemented by calling flock.",
+          "topic": "Platforms",
+          "sha": "4b76dab295e08c2523b87d8f5c2a93181a626ff3"
+        }
+      ]
     }
   ]
 }

@@ -288,6 +288,30 @@
           "sha": "df3f0034b541701bd3319225f4e6003579d4ebd6"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 89,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "VaArgSafe is implemented for f128, for platforms where long double is IEEE f128.",
+          "topic": "Standard library",
+          "sha": "ddab8825b7d37249feeff66f78841e1630442f3e"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler no longer suggests importing traits that are declared inside function bodies.",
+          "topic": "Compiler errors and lints",
+          "sha": "0aa48a7c9784eb5b54869a1a7c4bdf907c112c72"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc now handles intra-doc links correctly when the same item is inlined under different names.",
+          "topic": "Rustdoc",
+          "sha": "4c79c88679bc5c88d859e4f625c1f600904d4e2b"
+        }
+      ]
     }
   ]
 }

@@ -209,6 +209,60 @@
           "topic": "Layout and graphics"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 150,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds APIs for dealing with titlecase.",
+          "topic": "Standard library",
+          "sha": "3cad6d130a74c26a3f145808ea33b45d2e3e18c5"
+        },
+        {
+          "kind": "Improved",
+          "text": "An unsupported compression algorithm is now reported as unsupported rather than unknown, since zstd and zlib are known algorithms.",
+          "topic": "Compiler errors and lints",
+          "sha": "a87d694af2686bc932b7990b7dcc99bc6c29f5e2"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Private types in return-position impl Trait in traits now report hard errors instead of passing silently.",
+          "topic": "Language",
+          "sha": "b20e49f5e6057cd03fc73c9b1525a1f3b36d4cb9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Building std for a custom Wasm target with an OS other than unknown no longer fails.",
+          "topic": "Platforms",
+          "sha": "9177dbe7ff57f2d8b262b397ef118d4159556080"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Using environ from a cdylib on FreeBSD now works when linking with the no-undefined linker flag.",
+          "topic": "Platforms",
+          "sha": "18815ba8524f4e05a59766b1ab006485c2614621"
+        },
+        {
+          "kind": "Improved",
+          "text": "Programs built with panic immediate-abort start about 16% faster in an optimized hello-world test.",
+          "topic": "Performance",
+          "sha": "e8b594b427cd4b0d135751172c97f4e643767ca7"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds a BinaryHeap as mut slice method.",
+          "topic": "Standard library",
+          "sha": "adb4d2ed27f3d9bfbb3d5179cae374302cfbf705"
+        },
+        {
+          "kind": "Improved",
+          "text": "Inline assembly errors now format lists nicely and mention the modifier when an invalid one is used.",
+          "topic": "Compiler errors and lints",
+          "sha": "1448ab91d24840ce658e26fe795eb8ca3e707dda"
+        }
+      ]
     }
   ]
 }

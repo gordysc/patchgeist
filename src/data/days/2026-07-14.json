@@ -335,6 +335,54 @@
           "topic": "Layout and graphics"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 159,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The compiler now suggests adding a const Destruct bound to type parameters when a const function drops a value without it.",
+          "topic": "Compiler errors and lints",
+          "sha": "10c41afdc921bb92a073aa73648132b2c9a234aa"
+        },
+        {
+          "kind": "Improved",
+          "text": "Items glob-imported twice at different visibilities now get their effective visibility from the most visible import.",
+          "topic": "Compiler errors and lints",
+          "sha": "86ad394fb5b046a39e3e5f8a5e18e21e968bd9ab"
+        },
+        {
+          "kind": "Improved",
+          "text": "Shortened types in error messages are now replaced with an underscore placeholder instead of an ellipsis.",
+          "topic": "Compiler errors and lints",
+          "sha": "03ea3045a42ac3c3047a6b5fbbb3fd411f2e85e0"
+        },
+        {
+          "kind": "New",
+          "text": "Externally implementable items, including static ones, are now fully supported on Windows MSVC.",
+          "topic": "Platforms",
+          "sha": "1b6842fbd266cc31206db1d33bc00f683fb21f8c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The trivial cast lint now skips trait object upcasts, where removing the cast can change method lookup.",
+          "topic": "Compiler errors and lints",
+          "sha": "7035da7862ec7c85b5d3916dcd036ccd21df7413"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The where-bound suggestion no longer uses the wrong span for functions with legacy const generics.",
+          "topic": "Compiler errors and lints",
+          "sha": "28e67e02a0e63266282bb9db1ebc4d4a14f96a12"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Nightly Rust fixes trait method resolution on an adjusted never type.",
+          "topic": "Language",
+          "sha": "820ae3c57f2482a83905ea7ebf570a7ff08e8b87"
+        }
+      ]
     }
   ]
 }

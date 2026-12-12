@@ -256,6 +256,54 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 147,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Nightly Rust fixes the bool calling convention on aarch64 and other targets for cross-language FFI calls.",
+          "topic": "Platforms",
+          "sha": "ad0c9dce27a22416b65946bc0010edaf22ac6c83"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On MIPS n64, structs with a single f128 field are now returned in floating point registers.",
+          "topic": "Platforms",
+          "sha": "8ee7903a20e419229fc70eb869fabd9cf9f2e69f"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler now detects a macro without an exclamation mark that is used with square brackets.",
+          "topic": "Compiler errors and lints",
+          "sha": "661e2d181208c337c92d232a588d5df576d8e6b9"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler now suggests export name instead of link name when link name is applied to a static.",
+          "topic": "Compiler errors and lints",
+          "sha": "a886ffca9dd0e0cdb8ce98cdef135259fb8cdb93"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The compiler no longer hits an ICE when cfg eval recovers no item from derive input.",
+          "topic": "Compiler errors and lints",
+          "sha": "11f74fdaaf45168158b3f3eb0a1c0dbd99d2f40e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Adding a thread spawn hook no longer exposes an intermediate state where there are no hooks.",
+          "topic": "Standard library",
+          "sha": "d17aabb9e68361d7026870e23da96893fab3b0e8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The x86_64-wrs-vxworks target builds std again, by making process group signals unsupported on VxWorks.",
+          "topic": "Platforms",
+          "sha": "cfff68071af6055a3e3bb4d447c43fe9d00509bf"
+        }
+      ]
     }
   ]
 }

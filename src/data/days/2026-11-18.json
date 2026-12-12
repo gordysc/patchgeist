@@ -510,6 +510,48 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 148,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "The unused parens lint no longer fires for reference patterns that bind an identifier.",
+          "topic": "Compiler errors and lints",
+          "sha": "4f64560b404ffe0a0bd9eb84f8bad33cbfd5dd18"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler now detects when a method is shadowed by another method of the same name when a field or method is not found in a method chain.",
+          "topic": "Compiler errors and lints",
+          "sha": "4b12aa1b00f7fea1208240c7a6ab35b5aae1d019"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Out of scope method suggestions no longer suggest methods from the same unimported trait.",
+          "topic": "Compiler errors and lints",
+          "sha": "d378cd5a9de72afe848ee58ccd79002710d4c847"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The dead code lint no longer marks dead enum variants as live when a variant is constructed in a match arm.",
+          "topic": "Compiler errors and lints",
+          "sha": "2ce8ec0a197110154bd3e9ac18a7cd828e0274ce"
+        },
+        {
+          "kind": "Improved",
+          "text": "Searching for cd in the docs now finds the set current directory function in std env.",
+          "topic": "Standard library",
+          "sha": "c8fe62f1423258ff77665fd88ebf9283f3217251"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On ARM, only single and double precision floats are now treated as valid bases for homogeneous aggregates.",
+          "topic": "Platforms",
+          "sha": "4bf1367c8c41d5f3df2d5ba5224a542abfac7486"
+        }
+      ]
     }
   ]
 }

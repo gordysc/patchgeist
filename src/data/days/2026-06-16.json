@@ -354,6 +354,42 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 79,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds unstable loop unrolling hint attributes such as unroll and unroll full.",
+          "topic": "Language",
+          "sha": "b998449636a48e2c4a362809085b600a0174e1f2"
+        },
+        {
+          "kind": "New",
+          "text": "Read gains methods to read a fixed-size value as little-endian or big-endian.",
+          "topic": "Standard library",
+          "sha": "20ab5d9534bf66243727780bd2ced53cd0e0ae57"
+        },
+        {
+          "kind": "Improved",
+          "text": "Higher-ranked auto trait errors now point to the coroutine body.",
+          "topic": "Compiler errors and lints",
+          "sha": "91eefd7a9e32651f9b85677613d84514512dcf47"
+        },
+        {
+          "kind": "Improved",
+          "text": "TryFrom from a Vec to an array is now usable in const contexts.",
+          "topic": "Standard library",
+          "sha": "43fbc541dc6499efd75315a5ed6c5bf26c8ec9d7"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds an unstable flag so lints can take a minimum supported Rust version.",
+          "topic": "Compiler errors and lints",
+          "sha": "f715000a2fa80589c330f271f80683b156ae658b"
+        }
+      ]
     }
   ]
 }

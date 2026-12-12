@@ -150,6 +150,60 @@
           "topic": "Agents and automation"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 92,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust lets a const block be written as an item directly in a module.",
+          "topic": "Highlights",
+          "sha": "794c7fb2ea5881a86da038bfc9d38fe429a12be5"
+        },
+        {
+          "kind": "New",
+          "text": "powerpc64-unknown-linux-musl is promoted to Tier 2 with host tools.",
+          "topic": "Platforms",
+          "sha": "df4fe869ce7c94f45305b78f94f5b09010ebf5a6"
+        },
+        {
+          "kind": "New",
+          "text": "Three new Tier 3 bare-metal targets support ARMv6 processors.",
+          "topic": "Platforms",
+          "sha": "00236a0d3d688402dec858f11790e1c1fe5636d8"
+        },
+        {
+          "kind": "New",
+          "text": "Five new Tier 3 Thumb-mode targets are added for Armv7-A, Armv7-R and Armv8-R.",
+          "topic": "Platforms",
+          "sha": "42c3cae5e7d3ba831d3f6ce605a8b0a3fddcd988"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Hostname support is removed under Windows 7.",
+          "topic": "Platforms",
+          "sha": "fd5f48f5590a20a3d1abea610dbd1660173a7ae2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The slice ASCII check no longer regresses on AVX-512 CPUs when compiling for the native CPU.",
+          "topic": "Performance",
+          "sha": "13f0399a578e601c285bf7364e6ef5d6b62ef9ae"
+        },
+        {
+          "kind": "New",
+          "text": "Rustdoc adds a Skip to main content link for keyboard navigation.",
+          "topic": "Rustdoc",
+          "sha": "ab0689919e4318e0ac3cc283b532a6f6971d914f"
+        },
+        {
+          "kind": "New",
+          "text": "Boolean methods such as then are made const.",
+          "topic": "Standard library",
+          "sha": "474c9fe9a4e0c99b10d6e5cf25b161abd47a4922"
+        }
+      ]
     }
   ]
 }

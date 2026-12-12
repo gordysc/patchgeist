@@ -320,6 +320,48 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 115,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust reflection adds TypeId name, which gets the name of an ADT or trait without generics.",
+          "topic": "Language",
+          "sha": "54ef1ced2165af34f2ddd8ded9a786753d87d180"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc now highlights impl syntax for the never type correctly.",
+          "topic": "Rustdoc",
+          "sha": "782d48239a21ddcf4171e6e060d5262d54d1d168"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The non camel case types, unused parens, unused braces and unused qualifications lints no longer fire on items from external macros.",
+          "topic": "Compiler errors and lints",
+          "sha": "843af974d35b5ca25cb8034fce2a3389bb9ae57b"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Vtables in constants now get the type annotation needed for virtual function elimination.",
+          "topic": "Compiler errors and lints",
+          "sha": "4fc3d7a3fac322f452d1070dd4f8be0720102cae"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Debuginfo no longer treats all zero-sized return types as void.",
+          "topic": "Other updates",
+          "sha": "c4ee77ffad9f2ee927970ba5abd7b6793d39a7a9"
+        },
+        {
+          "kind": "Improved",
+          "text": "The handle alloc error docs now mention alignment.",
+          "topic": "Standard library",
+          "sha": "ecc2ee2ecb4b8eaa36c502162a5c1f03d4691227"
+        }
+      ]
     }
   ]
 }

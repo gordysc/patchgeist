@@ -195,6 +195,30 @@
           "sha": "0c0a906dd44efc0b12636936d6fdb8b424f0c65f"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 61,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust lets Vec push be used in const evaluation as an initial minimal version.",
+          "topic": "Standard library",
+          "sha": "74fd7516dac6e7be0e561dddb9bee4e860598f07"
+        },
+        {
+          "kind": "Improved",
+          "text": "Impls and impl items now inherit the dead code lint level of the corresponding traits and trait items.",
+          "topic": "Compiler errors and lints",
+          "sha": "8b1bf8af850aacfd564682877e5039172918d749"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Nightly Rust fixes the concat metavariable expression using the wrong loop index inside nested repetitions.",
+          "topic": "Language",
+          "sha": "8add20b77f05c269b4a87b01a2a23a9194d8bc35"
+        }
+      ]
     }
   ]
 }

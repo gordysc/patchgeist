@@ -271,6 +271,45 @@
           "sha": "cbcbdaa917de8cd4e550e2be60369862e1f6ca27"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 86,
+      "releases": [
+        "1.94.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Rust 1.94.1 fixes thread spawn on wasm32-wasip1-threads and updates tar to resolve two CVEs.",
+          "topic": "Highlights",
+          "tag": "1.94.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rust 1.94.1 removes the unstable new methods added to OpenOptionsExt on Windows.",
+          "topic": "Standard library",
+          "tag": "1.94.1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Clippy no longer hits an ICE in match same arms.",
+          "topic": "Cargo and tools",
+          "tag": "1.94.1"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds x86_64-unknown-linux-gnu targets that enable MSan or TSan by default.",
+          "topic": "Platforms",
+          "sha": "37bc3bcaaa1e9f6261664795c8f2dab6d6925b97"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler now suggests an equality comparison when a pattern uses a non-structural constant.",
+          "topic": "Compiler errors and lints",
+          "sha": "3ea2fbcb2a872b7e1fa3cada256f8e97f9e6636f"
+        }
+      ]
     }
   ]
 }

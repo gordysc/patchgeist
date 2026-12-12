@@ -231,6 +231,78 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 97,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Slice join no longer overflows the heap when the Borrow implementation returns inconsistent slices.",
+          "topic": "Highlights",
+          "sha": "f4043f8c09f0663d8e97d368f7f39f36902dcf09"
+        },
+        {
+          "kind": "New",
+          "text": "Several LoongArch target features are partially stabilized, including div32, lam-bh, lamcas, ld-seq-sa and scq.",
+          "topic": "Platforms",
+          "sha": "e8243d2979c50fd630b46296e546ca59af5da0a1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Targets that require LTO now use it by default when building with cargo.",
+          "topic": "Other updates",
+          "sha": "f8e3af446ef7d276f7ec87cb920abd6d6cbb2864"
+        },
+        {
+          "kind": "New",
+          "text": "The UEFI target now searches for programs when launching a process, following the UEFI Shell search flow.",
+          "topic": "Platforms",
+          "sha": "e3a6fa5082b55e24b25711085e1eedd4abf44dcb"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Pathological trait solver slowdowns in cycles with errors are fixed, where a typo could make rustc take hours to report an error.",
+          "topic": "Performance",
+          "sha": "2cd70607e760f281e1a2eca31c62ddcba88b7a62"
+        },
+        {
+          "kind": "Improved",
+          "text": "Trailing self is now allowed in paths in more contexts.",
+          "topic": "Language",
+          "sha": "56c2ab64e980e0f9aa177a248089506e39428675"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rc and Arc now compare pointers first for unsized types too when checking equality.",
+          "topic": "Standard library",
+          "sha": "72cd5fba7849239ff8bbf07f44691d50e0178350"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust no longer lets non-exhaustive structs and enums implement ConstParamTy.",
+          "topic": "Language",
+          "sha": "76a502d3588483045fc92f79fd6d5cf974ec822a"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler adds boxing suggestions for impl Trait return type mismatches.",
+          "topic": "Compiler errors and lints",
+          "sha": "9562f3da2d151e3783bfc423a354b71776d722d7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Doc attributes on where predicates no longer cause a compiler panic.",
+          "topic": "Rustdoc",
+          "sha": "30f08d3ab2c4b74c72fddee9175dd1d06ec3e34d"
+        },
+        {
+          "kind": "Improved",
+          "text": "A misleading closure return type note is no longer shown in more cases.",
+          "topic": "Compiler errors and lints",
+          "sha": "3a532d64453c772f4a45c0aaf1cc027a91f1073f"
+        }
+      ]
     }
   ]
 }

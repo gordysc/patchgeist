@@ -96,6 +96,60 @@
           "sha": "17fadaa0ccc6ae11948c0f909d6a87077fd100a7"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 139,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Result and Option map or default is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "a1179d5045fb6c675f4e6d506eac86fa7d7e2fc9"
+        },
+        {
+          "kind": "New",
+          "text": "PathBuf into string is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "d217644d531c439464712f4841fa717de58e5182"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds unstable case folding APIs for characters and strings.",
+          "topic": "Standard library",
+          "sha": "dace13273d3a16754027a546ce98d69be3c9aa7c"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds an extern tail calling convention that maps to LLVM’s tailcc.",
+          "topic": "Language",
+          "sha": "b734647b460023987acc74bf49e4128347a20b14"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Nightly Rust now rejects equality predicates at the syntax level.",
+          "topic": "Language",
+          "sha": "364544d0a83e88874be1f2f64bbde30a1f789842"
+        },
+        {
+          "kind": "Improved",
+          "text": "LineWriter no longer does quadratic work in write all vectored when scanning for newlines.",
+          "topic": "Performance",
+          "sha": "9de98dcc31e6d9fc6b5a8bb395ac877cb6fde572"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler suggests a comma when it is missing between valid items in an attribute list.",
+          "topic": "Compiler errors and lints",
+          "sha": "61d26bbdb764c06539a5e29ce4cac64ab3a2f818"
+        },
+        {
+          "kind": "Breaking",
+          "text": "File lock is no longer implemented on Solaris because its semantics were wrong.",
+          "topic": "Platforms",
+          "sha": "e828638232def1d8695abe23165fc69c76d8c00a"
+        }
+      ]
     }
   ]
 }

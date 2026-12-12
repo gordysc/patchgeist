@@ -341,6 +341,48 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 149,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Float types gain unstable scalbn and ilogb methods.",
+          "topic": "Standard library",
+          "sha": "452d8c1a98b97f0054fbfcd82c0942747b9df9f3"
+        },
+        {
+          "kind": "Improved",
+          "text": "The unstable const Iterator implementation for Range is reverted.",
+          "topic": "Standard library",
+          "sha": "29f1b28fc461f1f0d1537c3f2df49109bead64d2"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc renders include macro literals from a source snippet, avoiding slow escaping of large blobs.",
+          "topic": "Performance",
+          "sha": "f33604dd0277fb12b49628d19d4ecd992da9b32f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc now generates the same search index when a crate’s content did not change.",
+          "topic": "Rustdoc",
+          "sha": "64c058c0e3ca6974d3a62d2129d0d3d3175844fe"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc search results no longer mark rustc private items as unstable.",
+          "topic": "Rustdoc",
+          "sha": "dddd076a1cf243de7a1f7da07b5ff26df17ab104"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Float zero patterns are now matched correctly after a failed guard, since negative and positive zero differ by bits.",
+          "topic": "Language",
+          "sha": "f80d53d0a2adb05bed3b20e7dab322594224185c"
+        }
+      ]
     }
   ]
 }

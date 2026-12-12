@@ -279,6 +279,60 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 170,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The unstable box patterns feature is removed and will not be stabilized, with deref patterns as the intended replacement.",
+          "topic": "Language",
+          "sha": "a7ace5d4116ff906a625467f786bc7b47747dbc5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Mismatched type notes no longer print invalid syntax from escaping bound regions in nested for binders.",
+          "topic": "Compiler errors and lints",
+          "sha": "894a7f07a1dc438a98d6b09c0f0d0a7170683d26"
+        },
+        {
+          "kind": "Improved",
+          "text": "NonZero div ceil uses a new algorithm for improved performance.",
+          "topic": "Performance",
+          "sha": "165b70daf47392ca6a12071926e818913a71f025"
+        },
+        {
+          "kind": "Improved",
+          "text": "Funnel shifts now panic only when overflow checks are enabled and wrap otherwise.",
+          "topic": "Standard library",
+          "sha": "6bb82bd5a3318f0172b08713b757f45cf38caa58"
+        },
+        {
+          "kind": "New",
+          "text": "Box, Rc and Arc map and try map methods now accept custom allocators.",
+          "topic": "Standard library",
+          "sha": "a725c3e72b72b1da3af04dd8bc265641bfe8cd45"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustfmt no longer deletes attributes on function parameters.",
+          "topic": "Cargo and tools",
+          "sha": "c887061aad1549aa476251b26828244d8d53b7e4"
+        },
+        {
+          "kind": "Improved",
+          "text": "A missing-binding suggestion behind a .. pattern now suggests replacing .. with the binding.",
+          "topic": "Compiler errors and lints",
+          "sha": "07d97873828a24fe06c6eae2feff45f10518f089"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A compiler panic from overlapping const suggestions is fixed.",
+          "topic": "Compiler errors and lints",
+          "sha": "9f6bef7e244e20bc855d13383fe615fb9caa3416"
+        }
+      ]
     }
   ]
 }

@@ -295,6 +295,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 142,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Closures now capture variables in if let the way RFC 2229 describes, fixing missing capture behavior.",
+          "topic": "Language",
+          "sha": "b1b87298408191c2b54d9d8a4b18d269fbda1aa5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Xtensa targets now treat the windowed and exception features as ABI-required so mismatches are caught.",
+          "topic": "Platforms",
+          "sha": "67029c676729defbac97d94b64d821a20329c4dd"
+        },
+        {
+          "kind": "Improved",
+          "text": "With the next solver, a closure whose signature does not match no longer emits a redundant projection error alongside the trait error.",
+          "topic": "Compiler errors and lints",
+          "sha": "85a6e9c7ebb3cf03b9ad1108d3202e0892ed72aa"
+        }
+      ]
     }
   ]
 }

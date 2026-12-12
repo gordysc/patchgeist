@@ -295,6 +295,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 114,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Static position-independent executables are now enabled on all gnu targets.",
+          "topic": "Platforms",
+          "sha": "a0f0d29e8af30a399a0bdfd4ba3cab4aad767a18"
+        },
+        {
+          "kind": "New",
+          "text": "StepBy now implements FusedIterator.",
+          "topic": "Standard library",
+          "sha": "fb03f8462c5e90ffec808035ca0efe5aad6b32a3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "PowerPC inline assembly no longer puts scalar floats in the wrong vector lane on little endian.",
+          "topic": "Platforms",
+          "sha": "24052064909e5a748a40e7f5d497b15861ee274f"
+        }
+      ]
     }
   ]
 }

@@ -254,6 +254,24 @@
           "sha": "da5843b91d4347845ab3bedc6b82dcf2348ab477"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 72,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "VecDeque splice no longer fills the buffer incorrectly when the buffer is resized for an empty range.",
+          "topic": "Standard library",
+          "sha": "c5faf3a23a713ead68ee9423b788295f391abeb2"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The minimum supported external LLVM version is raised to 21, with stable support for LLVM 21 and 22.",
+          "topic": "Platforms",
+          "sha": "8db65c71725664d85d06ec96ee3e575665de1f6a"
+        }
+      ]
     }
   ]
 }

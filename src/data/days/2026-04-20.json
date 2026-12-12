@@ -281,6 +281,42 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 166,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds saturating, checked and strict casts between signed and unsigned integers of the same size.",
+          "topic": "Standard library",
+          "sha": "26f47ae831f22c5d9ac54241c24d3c0762fdbcfc"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust makes the Index and Deref impls for Vec usable in const contexts.",
+          "topic": "Standard library",
+          "sha": "ce91732a75faa0fb3eeb8f32b9a98a9815f3a7e4"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler suggests returning a reference when a closure returns an unsized place.",
+          "topic": "Compiler errors and lints",
+          "sha": "515c670b353db13702c7f857803038657b8e3be3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "An internal compiler error is fixed for explicit tail calls in default trait methods.",
+          "topic": "Compiler errors and lints",
+          "sha": "3530d82c310a8e32d85fb05cce366f717f22179a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The single use lifetimes lint now respects the anonymous lifetime in impl trait lint.",
+          "topic": "Compiler errors and lints",
+          "sha": "1d9b32a5ac5f1438905431ed6fc95c710918ad4b"
+        }
+      ]
     }
   ]
 }

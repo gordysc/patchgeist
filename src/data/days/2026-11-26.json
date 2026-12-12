@@ -329,6 +329,30 @@
           "sha": "c698e79e2e69f8483fc2960dc80c6521569aca2c"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 118,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The Box into boxed slice method is removed.",
+          "topic": "Standard library",
+          "sha": "d4dcb19a0f98c9a57ce589babbd19ab2936e67d4"
+        },
+        {
+          "kind": "Improved",
+          "text": "The dead code lint looks up previously scanned items faster.",
+          "topic": "Performance",
+          "sha": "0c16a8fe23d502520c2debbdc7ac70b8a0381c44"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A borrow checker ICE is fixed for Reborrow types with several lifetimes.",
+          "topic": "Compiler errors and lints",
+          "sha": "c37dd4b726233efb78460caeb7657989f999dbb4"
+        }
+      ]
     }
   ]
 }

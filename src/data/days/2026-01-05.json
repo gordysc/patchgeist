@@ -317,6 +317,24 @@
           "tag": "@sveltejs/adapter-vercel@6.3.0"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 47,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds an experimental oneshot channel module to the standard library.",
+          "topic": "Standard library",
+          "sha": "b7bcaa5c715ed07af2d74dac7ddb8786abeb4299"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust makes the Vec method that retains elements through a mutable reference faster.",
+          "topic": "Performance",
+          "sha": "bd33b83cfdbac9bffa3b04aaef95ec97827909a9"
+        }
+      ]
     }
   ]
 }

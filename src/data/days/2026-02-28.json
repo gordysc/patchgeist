@@ -169,6 +169,36 @@
           "tag": "@sveltejs/kit@2.53.4"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 79,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust improves suggestions for cross-crate trait impl parameter mismatches.",
+          "topic": "Compiler errors and lints",
+          "sha": "4dd3fea12626ba09f7bbacc6d77fb82b57514663"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust implements split paths for UEFI targets.",
+          "topic": "Platforms",
+          "sha": "435be5b8b873cc9cd2b73c1fd31388edb5c17690"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc handles the doc alias attribute on inlined reexports again.",
+          "topic": "Rustdoc",
+          "sha": "c3f1dabba254cff084748d624a48d586b3f2302d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Nightly Rust fixes an ICE when a macro-expanded extern crate shadows std.",
+          "topic": "Compiler errors and lints",
+          "sha": "d0a2fe848daf2398769fcbb53b11bfb41085db24"
+        }
+      ]
     }
   ]
 }

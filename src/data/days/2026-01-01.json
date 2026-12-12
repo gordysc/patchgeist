@@ -121,6 +121,18 @@
           "sha": "0280f4b03bfb48899d9eee212b21499d746c73b9"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 46,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust enables Thumb interworking on the ARMv7A, ARMv7R and ARMv8R bare-metal targets.",
+          "topic": "Platforms",
+          "sha": "767e7dae25a100303227c56c0946484e8eff952f"
+        }
+      ]
     }
   ]
 }

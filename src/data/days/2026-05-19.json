@@ -242,6 +242,24 @@
           "sha": "e4c844830a8acd237f9c78e6c8a55badac555fb7"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 38,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds XRay instrumentation support for the aarch64-unknown-none targets.",
+          "topic": "Platforms",
+          "sha": "93e516b3e96f8e59b78cc916ef7625e4f9119bd7"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The dbg macro reverts its recent tearing changes after they caused several regressions.",
+          "topic": "Standard library",
+          "sha": "942dc28825d84c29bc4f7a18e43c5cb848b0d419"
+        }
+      ]
     }
   ]
 }

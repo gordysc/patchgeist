@@ -266,6 +266,66 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 206,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The never type is stabilized, and its fallback changes to the never type on all editions, which can break existing code.",
+          "topic": "Highlights",
+          "sha": "e7769602aca3770e8d8ea55716becb22e839a579"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Rustdoc removes the passes list output and the passes infrastructure.",
+          "topic": "Rustdoc",
+          "sha": "c27041596572ae4d6a97b9c66ca591ce429660bd"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Windows, symlink creation now falls back to junctions instead of failing when symbolic link privileges are missing.",
+          "topic": "Standard library",
+          "sha": "0badce343c2987c1d95031414e15d5867ea6c254"
+        },
+        {
+          "kind": "Improved",
+          "text": "The rustdoc redundant explicit links lint now checks against generated URLs and catches more redundant links.",
+          "topic": "Rustdoc",
+          "sha": "e1fdd1e6f9752c095babc6c13f446baf25bda9c3"
+        },
+        {
+          "kind": "New",
+          "text": "Rustdoc adds a lint for invalid Markdown tables.",
+          "topic": "Rustdoc",
+          "sha": "3e5db1a5d0fa174574a1177f9f097b461d4b6b71"
+        },
+        {
+          "kind": "Improved",
+          "text": "The dyn compatibility error for associated functions without self now explains why each suggested fix works.",
+          "topic": "Compiler errors and lints",
+          "sha": "1ca55fb5e219de74d480590004579d843d3b1a19"
+        },
+        {
+          "kind": "Improved",
+          "text": "The reserved blanket From impl for the never type is removed.",
+          "topic": "Language",
+          "sha": "e9b6e639e123f2e3a387a3a11a9059a88ba42007"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc fixes an issue that prevented read more links from being generated.",
+          "topic": "Rustdoc",
+          "sha": "7d749cfad3bc1f4f0a678e7a188711ca70bd85ba"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Windows, slashes after a drive letter in verbatim paths are no longer treated as path separators.",
+          "topic": "Standard library",
+          "sha": "21b4ef650f016cc2ddcfa29c9ad2bd8f2d4e359d"
+        }
+      ]
     }
   ]
 }

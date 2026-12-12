@@ -238,6 +238,36 @@
           "topic": "Layout and graphics"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 108,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds coercions between pinned references and plain references when the type is Unpin.",
+          "topic": "Language",
+          "sha": "6419556c1a54a22300cf8c97b80b14ac2a10ca4c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The compiler no longer suggests replacing an env macro call with itself for variables such as CARGO_BIN_NAME.",
+          "topic": "Compiler errors and lints",
+          "sha": "86063080a53782bb405b5ce8de5a9c4d06b14156"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Unicode lowercase and uppercase tables shrink from 25,364 bytes to 3,110 bytes combined.",
+          "topic": "Performance",
+          "sha": "ce972294a575898763db13db1df7808fae872a22"
+        },
+        {
+          "kind": "New",
+          "text": "Rustdoc JSON gains optional rkyv serialization support for faster access to its large output.",
+          "topic": "Rustdoc",
+          "sha": "cf951bae8758e387dcc2b2480ccd971cd6a15972"
+        }
+      ]
     }
   ]
 }

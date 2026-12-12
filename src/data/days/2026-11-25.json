@@ -648,6 +648,42 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 122,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "On Windows, RwLock writers no longer race readers, so writers are preferred as intended.",
+          "topic": "Standard library",
+          "sha": "2b69cc45a94da35dd11c2f361d6462ba53cfa41b"
+        },
+        {
+          "kind": "New",
+          "text": "Duration gains unstable methods that return weeks, days, hours and minutes.",
+          "topic": "Standard library",
+          "sha": "8e52515ca0e026314c800163d2be5fff07100512"
+        },
+        {
+          "kind": "Improved",
+          "text": "The stabilization of Arc and Rc is unique is reverted, making it unstable again.",
+          "topic": "Standard library",
+          "sha": "c3f937f30ad170aa6dcb77413cde9c3fa71fda80"
+        },
+        {
+          "kind": "Fixed",
+          "text": "An ICE is fixed for a negated unsigned literal after an orphan Neg impl.",
+          "topic": "Compiler errors and lints",
+          "sha": "1b9fdf98dd1533b4386ac9c4e0d1bc50b9abe58f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "FreeBSD and DragonFly now handle the getpriority type difference correctly.",
+          "topic": "Platforms",
+          "sha": "936ec7b82d23932005659500b0b8308839386592"
+        }
+      ]
     }
   ]
 }

@@ -309,6 +309,48 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 109,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust gains a lint that reports unused features declared in the crate.",
+          "topic": "Compiler errors and lints",
+          "sha": "1c44dbd580cc87d3bdca6a37aa3e4c2ece89ae93"
+        },
+        {
+          "kind": "Improved",
+          "text": "The irrefutable let pattern lint now explains that the else clause of a let-else is unreachable.",
+          "topic": "Compiler errors and lints",
+          "sha": "70287b9bc298b8e891f27855772022e7fd2c1105"
+        },
+        {
+          "kind": "Improved",
+          "text": "Platform-specific secondary path separators are now available in const contexts.",
+          "topic": "Standard library",
+          "sha": "5ff104c0b275e28a5036caf136ce21b188f5bb3e"
+        },
+        {
+          "kind": "Improved",
+          "text": "HashMap and HashSet constructors such as with hasher now carry a must-use attribute.",
+          "topic": "Standard library",
+          "sha": "ed9d77216fe4c8bd0f58bfeb12f86031e1b3912a"
+        },
+        {
+          "kind": "New",
+          "text": "Path gains an absolute method as an alias for the standalone path absolute function.",
+          "topic": "Standard library",
+          "sha": "b5f3ca196a36bf17433d178ce92e633a5a347c28"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Borrow errors no longer suggest a nonsensical clone call inside derive macro expansions.",
+          "topic": "Compiler errors and lints",
+          "sha": "010bca6fc729077a4ab5a06da0fe2d1633ddc957"
+        }
+      ]
     }
   ]
 }

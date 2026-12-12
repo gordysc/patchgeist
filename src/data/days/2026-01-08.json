@@ -235,6 +235,30 @@
           "sha": "6a684fdf6ccdefdc380d16b2ebc371b801d1d4ca"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 136,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The slice method that returns an element’s offset within a slice is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "e8217318c6237df9684bf55b2fc64513bbe8de73"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds AtomicPtr null, a constructor for a null atomic pointer.",
+          "topic": "Standard library",
+          "sha": "eaff06187fc52da28d9e54826db25071b1c3f7d7"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc now renders intra-doc links in the note text of the deprecated attribute.",
+          "topic": "Rustdoc",
+          "sha": "d763ffaf04ef97d2a7ef254fafc01d07ea5b6605"
+        }
+      ]
     }
   ]
 }

@@ -103,6 +103,36 @@
           "sha": "b2f6aa30653b14f30dc7364b17ddd9a1b85e790e"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 83,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The char is control method is now usable in const contexts.",
+          "topic": "Standard library",
+          "sha": "b8c24b1d4ff4516504266de78a9430f17bd359da"
+        },
+        {
+          "kind": "Improved",
+          "text": "Suggestions for assigning into a HashMap or BTreeMap by index are now more accurate instead of offering three machine-applicable fixes.",
+          "topic": "Compiler errors and lints",
+          "sha": "11610db25213a5923ed90cc66073e18efbefe787"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc now handles the doc cfg feature correctly on re-exports.",
+          "topic": "Rustdoc",
+          "sha": "bc6d9b1aa306246e73439b5088172e430ad1c93d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The compiler no longer crashes when a proc macro respans a format string to unrelated multi-byte text.",
+          "topic": "Compiler errors and lints",
+          "sha": "44860d3e9ef700cac0b4a61d924f41f46bf1b447"
+        }
+      ]
     }
   ]
 }

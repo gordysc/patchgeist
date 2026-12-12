@@ -230,6 +230,60 @@
           "topic": "Performance"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 112,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Vec, slices and mutable slices can now be compared with Cow slices in either direction.",
+          "topic": "Standard library",
+          "sha": "7e191f1fbe343cafd92794cd44db6aace7b0e924"
+        },
+        {
+          "kind": "New",
+          "text": "Arc and Rc gain a strong count from raw method that reads the count from a raw pointer.",
+          "topic": "Standard library",
+          "sha": "1f4d76f8c1f02a755e3f672e3171f39cf4c1559b"
+        },
+        {
+          "kind": "New",
+          "text": "The f16, f32, f64 and f128 types gain float conversion methods, including cast.",
+          "topic": "Standard library",
+          "sha": "f5ca205f8749c87b6eb48edd41cac69b0ff46ead"
+        },
+        {
+          "kind": "Improved",
+          "text": "The dropping references and dropping copy types lints now also check calls to drop in place.",
+          "topic": "Compiler errors and lints",
+          "sha": "433b4073e11dc91bf944616e3544ccd98a412cee"
+        },
+        {
+          "kind": "New",
+          "text": "Inline assembly on SPARC now supports floating point registers.",
+          "topic": "Platforms",
+          "sha": "221cb48c52974f573e4472332088a93a568ad999"
+        },
+        {
+          "kind": "Improved",
+          "text": "The overflow future-compatibility warning now shows a proving chain of goals instead of a single root goal.",
+          "topic": "Compiler errors and lints",
+          "sha": "be3ada1df02016235737ce7ed98458d0fecfe63f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Windows thread-local destructors no longer arm a destructor guard in fibers.",
+          "topic": "Platforms",
+          "sha": "ddfd6dc62f3d68b5a065e2e68c97b7af8453ebd5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Resolver errors no longer swallow labels, and similar items are pointed out in a note instead.",
+          "topic": "Compiler errors and lints",
+          "sha": "6c55beb2a2f00c375596a0b2e9ba81fe4edcb1bc"
+        }
+      ]
     }
   ]
 }

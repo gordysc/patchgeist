@@ -330,6 +330,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 104,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc now renders pattern types in core with their pretty-printed form instead of debug output.",
+          "topic": "Rustdoc",
+          "sha": "a2d7d8c8da4ceb4c2ebb758a40fd2ef66b089aa8"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Linking two dylibs that both depend on profiler builtins now works.",
+          "topic": "Compiler errors and lints",
+          "sha": "827c27d39a63ac0b802b3430a281520352815783"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Deeply nested question mark expressions no longer overflow the stack while the compiler reports an error.",
+          "topic": "Compiler errors and lints",
+          "sha": "defee2995b6cde0e775c4e28e15cd4da181e25af"
+        }
+      ]
     }
   ]
 }

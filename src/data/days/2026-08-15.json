@@ -156,6 +156,36 @@
           "sha": "ec1a8dff6b9bdff74dfeb9dc70f80e9fcc42130e"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 58,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The extern custom ABI is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "06923760c5bf48fa6f7e7439bf1e419f82e06116"
+        },
+        {
+          "kind": "Improved",
+          "text": "Iterator min and max now use overridden min, max and lt implementations.",
+          "topic": "Standard library",
+          "sha": "95e09c31471fad8a03e6490ad378da81dbabfbf0"
+        },
+        {
+          "kind": "Improved",
+          "text": "OpenOptions now gives a clearer error message when append and truncate are both set.",
+          "topic": "Standard library",
+          "sha": "f7bf1539361edf2c5716b33fe982414e82dfca41"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc improves some doc cfg messages.",
+          "topic": "Rustdoc",
+          "sha": "6f0ad15b55acf3478e255b1f8f9fadb89927591c"
+        }
+      ]
     }
   ]
 }

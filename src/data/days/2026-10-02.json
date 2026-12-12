@@ -375,6 +375,54 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 115,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Floating-point types gain a mul add relaxed method that allows the compiler to choose a fused or unfused multiply-add.",
+          "topic": "Standard library",
+          "sha": "522c673572559054a530664f3c2d0d4a85da33b8"
+        },
+        {
+          "kind": "New",
+          "text": "Tier 3 targets are added for Hyperlight guests, which run Rust programs bare-metal in tiny virtual machines.",
+          "topic": "Platforms",
+          "sha": "e0b86b70d182b1616bb3c5dce87d0567f4141b42"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The minimum external LLVM version is raised to 22, with stable support for LLVM 22 and 23.",
+          "topic": "Platforms",
+          "sha": "e70aee9ec7e8f3c5f489e51b11f366e07445244c"
+        },
+        {
+          "kind": "Improved",
+          "text": "The C and C-unwind ABIs are declared mutually ABI-compatible, making calls between such function pointers defined.",
+          "topic": "Language",
+          "sha": "e0a574e7e2b91f8a2b47e72583ebe2f9c0b99c54"
+        },
+        {
+          "kind": "Improved",
+          "text": "ABI compatibility rules now distinguish repr(C) zero-sized types from others, since some C ABIs pass them by pointer.",
+          "topic": "Language",
+          "sha": "3bcfbadbc0011903cab2731a9087a5536f6c3aaf"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc now places where-clauses correctly for free const items and checked type aliases.",
+          "topic": "Rustdoc",
+          "sha": "265a77c65d8a98ddb87df0d9acc4bd3a292123ec"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixes a rustdoc internal compiler error caused by mishandled ambiguity errors.",
+          "topic": "Rustdoc",
+          "sha": "0d660279e960349b1c5849060ee70fcf29d73aed"
+        }
+      ]
     }
   ]
 }

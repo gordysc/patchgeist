@@ -202,6 +202,60 @@
           "sha": "a43bfb5bb27fd0338258aef1adecc0fc355c6b85"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 139,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Integer types gain unstable methods to read and set a single bit by index.",
+          "topic": "Standard library",
+          "sha": "3b4cec937ca0962d46a19a007b5f91f6e6f625ba"
+        },
+        {
+          "kind": "New",
+          "text": "The unstable Reborrow and CoerceShared traits now allow multiple lifetimes.",
+          "topic": "Language",
+          "sha": "db327f95e1af6ded5aa13832c2ce66b69752df4f"
+        },
+        {
+          "kind": "Improved",
+          "text": "The missing generics error for a misused const parameter gives more context and a more complete suggestion.",
+          "topic": "Compiler errors and lints",
+          "sha": "29e9edf05f8af79fcb4e05572306b8abad92bab2"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Array elements are now dropped in order after a partial move out of the array.",
+          "topic": "Language",
+          "sha": "42610b8c752fc5fbf4b93fa4f93d9ebd0034da93"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler now suggests returning an ExitCode from main instead of calling exit.",
+          "topic": "Compiler errors and lints",
+          "sha": "78f7dda779cce208469ddf436d2abd364ed7dd01"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc makes implementors collapsible when there is more than one line of docs.",
+          "topic": "Rustdoc",
+          "sha": "0d4d0fffc1babd8d46bfddebc0e8e3c1b7f45479"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust exposes unchecked split-at methods on str and OsStr.",
+          "topic": "Standard library",
+          "sha": "772a06a5d025935bb6a79e27dd4c5a5216cbd050"
+        },
+        {
+          "kind": "Improved",
+          "text": "The style guide no longer requires an explicit ABI on extern items.",
+          "topic": "Other updates",
+          "sha": "79620ea1be2de9915ade0157a94a125ea67f3e09"
+        }
+      ]
     }
   ]
 }

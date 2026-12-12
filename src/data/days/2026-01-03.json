@@ -219,6 +219,30 @@
           "sha": "e67613cf0dde5b7b22e7ef2e2fa2d9171505c784"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 52,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust stabilizes 29 RISC-V target features that describe ratified extensions.",
+          "topic": "Highlights",
+          "sha": "00f49d22042dce59561b36eb075bbf5e343c23c4"
+        },
+        {
+          "kind": "New",
+          "text": "UEFI targets gain initial TcpListener support for binding and accepting TCP4 connections.",
+          "topic": "Platforms",
+          "sha": "01141eae583a1344da6c005b5d3495ccc224dfff"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust now detects a question mark applied to an error type that may come from a different crate version than expected.",
+          "topic": "Compiler errors and lints",
+          "sha": "78376fd39c075535c6072a388c32f804595d98ef"
+        }
+      ]
     }
   ]
 }

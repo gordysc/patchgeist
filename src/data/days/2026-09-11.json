@@ -287,6 +287,36 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 124,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "NumBuffer, stabilized in Rust 1.98, is now also re-exported from alloc and std fmt.",
+          "topic": "Standard library",
+          "sha": "5a64414b84d43a0897f341df2eae79b44cf75f3e"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust now uses lld by default on loongarch64-unknown-linux-gnu.",
+          "topic": "Platforms",
+          "sha": "b1baa4f7b97155748cf1f6ab75461840c68474ee"
+        },
+        {
+          "kind": "Improved",
+          "text": "The error for an opaque type whose hidden type cannot be inferred now mentions the opaque type.",
+          "topic": "Compiler errors and lints",
+          "sha": "8abb416b29b28904fb0314d496f06b9abf816c0d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The unused braces lint no longer fires on function and method arguments in edition 2024, where braces can affect drop scope.",
+          "topic": "Compiler errors and lints",
+          "sha": "04b95472f123fd270727ac7f25593ac6cfbeaa75"
+        }
+      ]
     }
   ]
 }

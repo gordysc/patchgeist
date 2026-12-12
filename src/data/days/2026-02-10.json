@@ -259,6 +259,24 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 88,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust suggests an explicit reference cast when a From or TryFrom implementation is expected but a reference is given.",
+          "topic": "Compiler errors and lints",
+          "sha": "39bb68119d234f799168dd3ef81bebddd5385fd0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust modernizes the error for indeterminate trait object lifetime bounds and turns its suggestion into a structured one.",
+          "topic": "Compiler errors and lints",
+          "sha": "2af7bc0e178aadb55145412b2d3e3dcf9eee04d5"
+        }
+      ]
     }
   ]
 }

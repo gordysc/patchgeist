@@ -210,6 +210,36 @@
           "sha": "d3b525703c9b3c871a3c6bf79359d010a85c87cd"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 105,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "The long-deprecated, hidden f64 methods is positive and is negative are removed in favor of the is sign variants.",
+          "topic": "Standard library",
+          "sha": "8afb6a8b1b32fce2f8aa7520517833338dc36c5e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Integer docs in core no longer show an unwanted Available on XX-bit only note.",
+          "topic": "Standard library",
+          "sha": "33670e20c4d27ae1384934af1a02a5d969e81cbe"
+        },
+        {
+          "kind": "Improved",
+          "text": "The nvptx target no longer strips debug symbols when linking.",
+          "topic": "Platforms",
+          "sha": "f433b6d38df1ad59b227d9bcb909cd1dcaaa36d8"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc fixes cosmetic issues in how the broken intra-doc links lint labels unresolved paths.",
+          "topic": "Rustdoc",
+          "sha": "cc434529cbce09b416311c0ec9d047cd16c1721c"
+        }
+      ]
     }
   ]
 }

@@ -246,6 +246,42 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 97,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust forbids combining optimize none with inline or inline always.",
+          "topic": "Language",
+          "sha": "f152629601f6b81bb46611aca5b28038c3cb4894"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust warns when macro use or macro escape is applied to the crate root.",
+          "topic": "Compiler errors and lints",
+          "sha": "cec05d8a840eaeb5c5b3b475ef0a0424bf2887e5"
+        },
+        {
+          "kind": "Improved",
+          "text": "AArch64 Linux targets now apply the Cortex-A53 erratum 843419 mitigation.",
+          "topic": "Platforms",
+          "sha": "0c119ef650eee4ac87b19c84c291f152255482c8"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler no longer suggests a perpetual mutable borrow when explaining error E0621.",
+          "topic": "Compiler errors and lints",
+          "sha": "7161f4744f3e5e025ddfbe89f62a610ec661898c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc no longer links hidden associated type projections.",
+          "topic": "Rustdoc",
+          "sha": "ccbad06ed8310038a91713f8ef56f9c75fbcb1ed"
+        }
+      ]
     }
   ]
 }

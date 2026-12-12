@@ -271,6 +271,60 @@
           "sha": "eea300773e8b5bbcc418ecc26b024cdfdc3c334c"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 78,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The cfg target has atomic equal alignment feature is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Language",
+          "sha": "33d6fe7a9a3823db9a4b4aa8ff9965c8b0c006de"
+        },
+        {
+          "kind": "New",
+          "text": "FromBytesUntilNulError now implements Copy, matching FromBytesWithNulError.",
+          "topic": "Standard library",
+          "sha": "18bedf4bc61ba409ac51087489e7a7b63f2934c6"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds an into array method on Vec.",
+          "topic": "Standard library",
+          "sha": "acd07073336b48a140411105bfe76fda6b992bfb"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds OsStr split at, which splits only on valid UTF-8 boundaries on every platform.",
+          "topic": "Standard library",
+          "sha": "a6138ec1421913e11064586f967994f4f1b87752"
+        },
+        {
+          "kind": "Improved",
+          "text": "The rust-src component now includes vendored sources, which lets rust-analyzer work offline.",
+          "topic": "Cargo and tools",
+          "sha": "c30d903b1c3e4f8be1c2bf78d8192366f1e5691d"
+        },
+        {
+          "kind": "Improved",
+          "text": "Doc aliases now let you find standard library functionality by the names of the crates it came from.",
+          "topic": "Standard library",
+          "sha": "d2c9c2849caa09a906f8ca9c0993688f62cacd73"
+        },
+        {
+          "kind": "Improved",
+          "text": "UTF-16 decoding error messages are clearer.",
+          "topic": "Standard library",
+          "sha": "5ea817c65e4896167300b7d2550781b98da9901a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The suggestion for a parenthesized break expression no longer produces invalid code.",
+          "topic": "Compiler errors and lints",
+          "sha": "e7d5c0a9ef6ef2101a4fda4eb1fc4a87fd6cfeb7"
+        }
+      ]
     }
   ]
 }

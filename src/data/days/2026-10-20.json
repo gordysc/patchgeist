@@ -300,6 +300,42 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 100,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The Windows inherit handles process option is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "81fd7283d3d05cc75d9855654bf67d5d7bf23d01"
+        },
+        {
+          "kind": "New",
+          "text": "wasm32-none-component is added as a Tier 3 target.",
+          "topic": "Platforms",
+          "sha": "e550da30fb6111f80a2576f413b40f1125edd9fa"
+        },
+        {
+          "kind": "Improved",
+          "text": "The is global methods on Ipv4Addr and Ipv6Addr now match the IANA registries.",
+          "topic": "Standard library",
+          "sha": "2c6a2af91974f462a922e2ae5cce2b3b3dd71840"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Avoids an ICE when a closure’s expected signature contains non-lifetime bound variables.",
+          "topic": "Compiler errors and lints",
+          "sha": "aa22995bff96a482781a5d030c7d9960d2ce96c6"
+        },
+        {
+          "kind": "Improved",
+          "text": "The rustdoc sidebar now always shows the Dyn Compatibility heading, since it is always in the docs.",
+          "topic": "Rustdoc",
+          "sha": "689d717c6dd2651b14e1f3979fe79f6494eb299b"
+        }
+      ]
     }
   ]
 }

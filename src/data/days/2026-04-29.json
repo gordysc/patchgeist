@@ -292,6 +292,66 @@
           "topic": "Layout and graphics"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 102,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "NVPTX drops support for old architectures and old ISAs.",
+          "topic": "Platforms",
+          "sha": "5d26634476b7c8e3ad62800990858fee8dc08dda"
+        },
+        {
+          "kind": "Improved",
+          "text": "The ambiguous import visibilities lint now also covers ambiguities between two glob imports.",
+          "topic": "Compiler errors and lints",
+          "sha": "6efcbb090baab7babbbedd12e571e0d76bc4c5f9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A wrong archive format now produces an error instead of an internal compiler error.",
+          "topic": "Compiler errors and lints",
+          "sha": "d936713d27142425208dafcddac8c8c3020cbdf0"
+        },
+        {
+          "kind": "New",
+          "text": "The standard library can now detect more CPU features on aarch64 Windows.",
+          "topic": "Platforms",
+          "sha": "4b21499e14efae699afeacee5da3e65c3bebf914"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler suggests const Trait bounds in more places.",
+          "topic": "Compiler errors and lints",
+          "sha": "a0ef691e5a16587dc9efd7ed7be5f72b53be5b7b"
+        },
+        {
+          "kind": "Improved",
+          "text": "A misleading return type note is no longer shown for foreign Fn callees.",
+          "topic": "Compiler errors and lints",
+          "sha": "cb4bb14237743fe345e212867a2c618017c2d3f3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Windows builds work around a dlltool bug that mishandled paths containing spaces.",
+          "topic": "Platforms",
+          "sha": "91783dd17f423613a17d5a3870d1c02832ecfc8a"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Build script output paths no longer leak absolute paths into crate metadata, which caused nondeterminism.",
+          "topic": "Other updates",
+          "sha": "1c764aa73ab75c81c9677371096b922637d182da"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The doc cfg feature now works for extern items.",
+          "topic": "Rustdoc",
+          "sha": "d550bd5c1b87226d56dc3691e5e1d425d399b2bf"
+        }
+      ]
     }
   ]
 }

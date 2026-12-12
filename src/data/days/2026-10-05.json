@@ -300,6 +300,42 @@
           "sha": "4902434ca5c0da7930ac9fc09f9cb85cab674563"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 143,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Debug closure helpers are stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "952bbd0afb633fb6439c5708299b45f778d31d46"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Source pages no longer add an extra parent directory step to links when extern HTML root URL is relative.",
+          "topic": "Rustdoc",
+          "sha": "500b9efbc231af91fcbc71e99724c606da20e151"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc handles Deref items more accurately, keeping only methods since nothing else is callable through Deref.",
+          "topic": "Rustdoc",
+          "sha": "3c67d2d9db628062166f9d37e0828ce06143703c"
+        },
+        {
+          "kind": "Improved",
+          "text": "The lint for macros expanding to a semicolon from non-local macros no longer reports in dependencies.",
+          "topic": "Compiler errors and lints",
+          "sha": "2c9ced63480c8c7f1e29c7155ee1139cca5625b5"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc now emits a message when documenting without a specified edition.",
+          "topic": "Rustdoc",
+          "sha": "46ff52300a6add20173e044949ffb651f4bdda99"
+        }
+      ]
     }
   ]
 }

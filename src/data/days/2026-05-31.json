@@ -148,6 +148,36 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 146,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds a metadata method to the Dir directory handle type.",
+          "topic": "Standard library",
+          "sha": "935b856c715215c75aa185391a6adf7e76389e3e"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The compiler no longer suggests a semicolon after the closing brace of an if expression for a type mismatch.",
+          "topic": "Compiler errors and lints",
+          "sha": "c315891193c35827c2d789adce686f8a5481778f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustdoc sorts impls using plain text instead of long HTML strings, which speeds things up.",
+          "topic": "Rustdoc",
+          "sha": "1ce45a011a3fe99ab08643d8eb7229bfc3b40bda"
+        },
+        {
+          "kind": "Improved",
+          "text": "LLVM is now linked dynamically on aarch64-apple-darwin.",
+          "topic": "Platforms",
+          "sha": "bef8e620f19adbfd1530e916ab8caa296ef9c3ee"
+        }
+      ]
     }
   ]
 }

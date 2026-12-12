@@ -140,6 +140,18 @@
           "sha": "180b6e812f68a66a369e664c2f135864b70c2ed6"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 61,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Borrow checker errors for closure lifetimes no longer mention unused variables.",
+          "topic": "Compiler errors and lints",
+          "sha": "9b2b29984173b0112fab2aec127d2294f98f00b6"
+        }
+      ]
     }
   ]
 }

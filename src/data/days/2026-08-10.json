@@ -283,6 +283,42 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 163,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The std fs functions that set file times, including a no-follow variant, are stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "1ef14d133c04d5149be5575952f0fb14e3e4f7c2"
+        },
+        {
+          "kind": "Improved",
+          "text": "The default stack size increases to 16 MiB.",
+          "topic": "Other updates",
+          "sha": "811367e98c08549865a32553076d617fb63154ef"
+        },
+        {
+          "kind": "New",
+          "text": "ByteStr and ByteString now implement a to string conversion.",
+          "topic": "Standard library",
+          "sha": "b3459aec1b57d0f586aa8e7648ba421283341386"
+        },
+        {
+          "kind": "New",
+          "text": "The rust-gdb wrapper gains nightly-only support for the file Cargo produces to un-remap paths with trim-paths.",
+          "topic": "Cargo and tools",
+          "sha": "7e7fc6f2d7af5233d5cb15289e16770c58a6b03f"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Inferred let pattern types are now checked for well-formedness.",
+          "topic": "Language",
+          "sha": "ac84f4a4cd52735005181066e5bf549640e6904c"
+        }
+      ]
     }
   ]
 }

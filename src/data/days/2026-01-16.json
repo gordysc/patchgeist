@@ -344,6 +344,36 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 107,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The Euler-Mascheroni and golden ratio constants for f32 and f64 are stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "c3120ff03a578f8f745bc071903f369c0f850db0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Derive proc macro expansions are now cached with an incremental query.",
+          "topic": "Performance",
+          "sha": "81cc29a4258299631930d09db050213bd00a08c5"
+        },
+        {
+          "kind": "Improved",
+          "text": "The ambiguity lint error now adds a help note asking users to update their dependencies.",
+          "topic": "Compiler errors and lints",
+          "sha": "64f318e6f2f3e4893943e16c783f625d8e3899b1"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The compiler no longer emits a spurious unused type parameter error when a struct fails to parse.",
+          "topic": "Compiler errors and lints",
+          "sha": "23f6cb5f128138bcae6d341a970d99bb4b88b383"
+        }
+      ]
     }
   ]
 }

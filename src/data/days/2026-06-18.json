@@ -375,6 +375,48 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 96,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Nightly Rust rejects impl const Trait because the syntax is now const impl Trait.",
+          "topic": "Language",
+          "sha": "c25ed44cb0c37c531b1670b797ecfce2d8de7f38"
+        },
+        {
+          "kind": "New",
+          "text": "Str from utf16 endian is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "6705db63ce89f7b56e630c29df9e26c02aebc511"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Sockets of type SOCK SEQPACKET now correctly set the end-of-record flag when sending.",
+          "topic": "Standard library",
+          "sha": "8796487663ca742c57a8e58e8bdc46290bae2da9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The wasm32-wasip1-threads target now uses the correct LLVM target name.",
+          "topic": "Platforms",
+          "sha": "732e5f773e99917e9a0f51ddc7ca92c55531e2e0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The unresolved import suggestion no longer lands between outer attributes and the item.",
+          "topic": "Compiler errors and lints",
+          "sha": "08ea125dc79782131fdfbd583ae3fc05f7c563dd"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc no longer generates invalid jump-to-definition links for items with a derive proc macro.",
+          "topic": "Rustdoc",
+          "sha": "e219d6134b29d152a051de32e45d6ffb5bd1b0da"
+        }
+      ]
     }
   ]
 }

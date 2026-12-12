@@ -333,6 +333,99 @@
           "topic": "Editing and input"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 110,
+      "releases": [
+        "1.94.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Rust 1.94.0 is out with slice array windows, the Cargo config include key and more stabilized APIs.",
+          "topic": "Highlights",
+          "tag": "1.94.0"
+        },
+        {
+          "kind": "New",
+          "text": "Slices gain a stable array windows method that yields overlapping fixed-size windows as arrays.",
+          "topic": "Standard library",
+          "tag": "1.94.0"
+        },
+        {
+          "kind": "New",
+          "text": "LazyCell and LazyLock gain stable get, get mut and force mut methods for reading or mutating their value.",
+          "topic": "Standard library",
+          "tag": "1.94.0"
+        },
+        {
+          "kind": "New",
+          "text": "The f32 and f64 modules gain stable Euler gamma and golden ratio constants.",
+          "topic": "Standard library",
+          "tag": "1.94.0"
+        },
+        {
+          "kind": "New",
+          "text": "Rust 1.94.0 stabilizes 29 additional RISC-V target features, including large parts of the RVA22U64 and RVA23U64 profiles.",
+          "topic": "Language",
+          "tag": "1.94.0"
+        },
+        {
+          "kind": "New",
+          "text": "A new warn-by-default lint flags visibility qualifiers on unnamed constant declarations.",
+          "topic": "Compiler errors and lints",
+          "tag": "1.94.0"
+        },
+        {
+          "kind": "New",
+          "text": "Cargo stabilizes the top-level include config key for loading additional config files.",
+          "topic": "Cargo and tools",
+          "tag": "1.94.0"
+        },
+        {
+          "kind": "New",
+          "text": "Cargo now parses TOML 1.1 in manifests and config files, which can raise your development MSRV.",
+          "topic": "Cargo and tools",
+          "tag": "1.94.0"
+        },
+        {
+          "kind": "New",
+          "text": "Cargo stabilizes the pubtime field in the registry index, recording when a crate version was published.",
+          "topic": "Cargo and tools",
+          "tag": "1.94.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Standard library macros are now imported via the prelude, so glob-imported macros with the same name can become ambiguous.",
+          "topic": "Language",
+          "tag": "1.94.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Shebang lines are no longer stripped in expression-context include macros, which can break includes that start with one.",
+          "topic": "Language",
+          "tag": "1.94.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Rust 1.94.0 adds riscv64im-unknown-none-elf as a tier 3 target.",
+          "topic": "Platforms",
+          "tag": "1.94.0"
+        },
+        {
+          "kind": "New",
+          "text": "Vec from raw parts constructors are now const, which helps with const heap use on nightly.",
+          "topic": "Standard library",
+          "sha": "082d0cacd7f55f2627b0c95f4b642042d5a80126"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The compiler can link again on older macOS versions after a dependency update.",
+          "topic": "Platforms",
+          "sha": "005fc1697c8abc4546dd244ad2d1c6be88eaa83c"
+        }
+      ]
     }
   ]
 }

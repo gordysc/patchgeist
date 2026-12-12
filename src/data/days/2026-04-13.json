@@ -258,6 +258,54 @@
           "topic": "Layout and graphics"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 138,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds an unstable removed attribute to track removed library features and errors when one is used.",
+          "topic": "Language",
+          "sha": "d4037f7d8f4db7f5fe7d05b7d066631b89574a2c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Available parallelism works again on WASI targets that have threads.",
+          "topic": "Platforms",
+          "sha": "148ef32d65925f3b11c1862a2317602d7f6414b8"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust extends externally implementable items to statics.",
+          "topic": "Language",
+          "sha": "b23bc0bbd0581b346c66bd042a46f8c1ed93bc4d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "DerefPure is now dyn-incompatible, which prevents unsound trait objects of its subtraits.",
+          "topic": "Language",
+          "sha": "3f88653f77ba459d59d53670bd96c76e8c5e8549"
+        },
+        {
+          "kind": "New",
+          "text": "LazyCell and LazyLock gain const Default impls, so a static can be initialized with Default.",
+          "topic": "Standard library",
+          "sha": "8d8dcf142a69b6dfee4f57a48c8e9e421f273cc4"
+        },
+        {
+          "kind": "New",
+          "text": "The uint bit width feature is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "0bfc5efe0423996c84947fe5e210b126f3984472"
+        },
+        {
+          "kind": "New",
+          "text": "Integer methods for finding the lowest and highest set bit are stabilized and will reach stable Rust in a coming release.",
+          "topic": "Standard library",
+          "sha": "0af1a15c9a895a333c584cbfcb91786018e8634e"
+        }
+      ]
     }
   ]
 }

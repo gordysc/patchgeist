@@ -260,6 +260,24 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 88,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Assert matches is stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "0de4f5bd6a709c71e7e6c27a265b8b6c0ccda728"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust suggests reborrowing with a mutable reference for pattern reborrows in borrow checker errors.",
+          "topic": "Compiler errors and lints",
+          "sha": "050b48a69327e7236b988335c61149f99dab0443"
+        }
+      ]
     }
   ]
 }

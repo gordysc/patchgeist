@@ -336,6 +336,36 @@
           "sha": "a074dc1fc46ff4b24a6d2bc0f3532260b44a3305"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 106,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Rust switches to v0 symbol mangling by default on stable and will reach stable in a coming release.",
+          "topic": "Highlights",
+          "sha": "1857d2ee9f35709c721f085a1d19816396df2779"
+        },
+        {
+          "kind": "Improved",
+          "text": "Warning output for irrefutable let else patterns is tweaked and now also catches let a equals Some b else.",
+          "topic": "Compiler errors and lints",
+          "sha": "8ee783610dd5bb6f1fcd8c70ce4c2eb8f9f162de"
+        },
+        {
+          "kind": "Improved",
+          "text": "AIX now defaults to the bcdtors linker mode for static constructors and destructors.",
+          "topic": "Platforms",
+          "sha": "0611bfcf16eafb2875ef818a1a80c090ea640f7c"
+        },
+        {
+          "kind": "Improved",
+          "text": "Diagnostics now call a function item a function item instead of a function pointer.",
+          "topic": "Compiler errors and lints",
+          "sha": "6960391407ae5880f210aff20993caebcdfbcc64"
+        }
+      ]
     }
   ]
 }

@@ -770,6 +770,42 @@
           "sha": "d98e8e63e15086d860e99a91b7275f7c677b7f9a"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 80,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Rustdoc now renders unsafe fields in HTML output.",
+          "topic": "Rustdoc",
+          "sha": "eb74104f2b4eed0a5e3d6411195ba1fb4a0d2d0b"
+        },
+        {
+          "kind": "Improved",
+          "text": "Type mismatch errors now print const types when two consts otherwise look identical.",
+          "topic": "Compiler errors and lints",
+          "sha": "c7fe3618e239adc18034948471a4b37ec3e5f552"
+        },
+        {
+          "kind": "Improved",
+          "text": "The configured out diagnostic is clearer when an item depends on several features.",
+          "topic": "Compiler errors and lints",
+          "sha": "ae0c470ffbfe3982af978ce3b5c195a1fa8506e1"
+        },
+        {
+          "kind": "Improved",
+          "text": "Mutability errors no longer suggest a binding type change that is never valid.",
+          "topic": "Compiler errors and lints",
+          "sha": "961142a97dc8f8bd0d370e1fa2c66675bb2eadd0"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Linking wasm32-unknown-emscripten on Windows now works with emcc.exe when present.",
+          "topic": "Platforms",
+          "sha": "3bbd0660f4ed2a8c96dbc798f52599be76837aaf"
+        }
+      ]
     }
   ]
 }

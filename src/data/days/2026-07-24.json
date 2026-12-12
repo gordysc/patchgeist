@@ -353,6 +353,54 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 105,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The riscv64-unknown-linux-musl target is promoted to tier 2 with host tools.",
+          "topic": "Highlights",
+          "sha": "f907604ba588e7b6781c7d9356194193cc653be8"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust makes the non-empty vec macro usable in const contexts behind the const heap feature.",
+          "topic": "Standard library",
+          "sha": "649cfef8d870e04a7b2bbab834d65c4a74beba31"
+        },
+        {
+          "kind": "New",
+          "text": "The standard library implements futex on wasm32-wasip3 targets, in preparation for tier 2 status.",
+          "topic": "Platforms",
+          "sha": "5c3196f6eed03356d33cb89c2776dddf98556818"
+        },
+        {
+          "kind": "New",
+          "text": "Rustdoc now keeps cfg attr predicates on derived impls so the doc cfg feature can show them.",
+          "topic": "Rustdoc",
+          "sha": "8de4db8247301f06914229be1deb55ace59f7c77"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustfmt now discovers modules declared inside cfg select, replacing the removed cfg match.",
+          "topic": "Cargo and tools",
+          "sha": "80e7dbc337570ecda5ece0de2cf4470384be2a93"
+        },
+        {
+          "kind": "Improved",
+          "text": "Parser suggestions are now shown in a more readable verbose form, with tweaked wording.",
+          "topic": "Compiler errors and lints",
+          "sha": "625d5f9fc90be46078c5b83f7c53139b242feafe"
+        },
+        {
+          "kind": "Improved",
+          "text": "Attributes are now referred to more consistently in error messages.",
+          "topic": "Compiler errors and lints",
+          "sha": "59906a3aa01a498793c32b1ddef1b644bb49647a"
+        }
+      ]
     }
   ]
 }

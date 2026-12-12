@@ -303,6 +303,66 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 181,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Nightly Rust enables the Polonius alpha borrow checker by default.",
+          "topic": "Highlights",
+          "sha": "7608eb7b07eaf93f16d7cf5bcb2098eca87503df"
+        },
+        {
+          "kind": "Breaking",
+          "text": "A generic function marked no mangle is now a hard error instead of a lint warning.",
+          "topic": "Language",
+          "sha": "872bc2ca5e93c616e09d6e38909f111c43afded9"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A stack buffer overflow in the Windows junction point API is fixed for very long paths.",
+          "topic": "Standard library",
+          "sha": "ebab4cfd9a3f501c5e9467f357a24d5db75d3e29"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust updates to LLVM 23.",
+          "topic": "Other updates",
+          "sha": "1b29cfdbee8ee37333f4b24afb936350eb57e705"
+        },
+        {
+          "kind": "Improved",
+          "text": "The VEX V5 target now emits Thumb-2 code by default, allowing smaller binaries.",
+          "topic": "Platforms",
+          "sha": "8c6b914cece3d92e9e243fddf2717d7677a811d3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc no longer treats doc cfg attributes like cfg when filtering doctests.",
+          "topic": "Rustdoc",
+          "sha": "a5fb91ec03f7252fbd7048bd5b0c23a07cfdf56f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rustc now emits module summaries with fat LTO, so fat LTO Rust code can link with LTO C++ code built with CFI.",
+          "topic": "Other updates",
+          "sha": "6a6901467a5f80528673cd69f1b93e75f24a0425"
+        },
+        {
+          "kind": "Improved",
+          "text": "Errors for overflowing signed integer literals now suggest the cast signed method for same-width conversions.",
+          "topic": "Compiler errors and lints",
+          "sha": "7afe2e112c60d3d64b2f3c99bca84105cbc737a3"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rustdoc now creates the HTML output file only after the standalone markdown input is validated, avoiding truncated output.",
+          "topic": "Rustdoc",
+          "sha": "24a93e75d9afbcbebe46d0b727fcde271cb65999"
+        }
+      ]
     }
   ]
 }

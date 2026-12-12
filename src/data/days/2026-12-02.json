@@ -377,6 +377,36 @@
           "topic": "Layout and graphics"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 123,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Instant is now represented as a signed Duration on every platform, so range and precision no longer vary by target.",
+          "topic": "Standard library",
+          "sha": "2d2b9ac1defd7ffad85db252ac2fa57028564f29"
+        },
+        {
+          "kind": "New",
+          "text": "Rust adds support for Openembedded and Yocto Linux ppc64 and ppc64le target triples.",
+          "topic": "Platforms",
+          "sha": "9aaf609b4ff09af81a3fbe9668a1776f0e5d213a"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds unstable nonblocking controls to FileExt and OpenOptionsExt.",
+          "topic": "Standard library",
+          "sha": "2b526db565253fa1192ab7082792f7ba97fea941"
+        },
+        {
+          "kind": "Fixed",
+          "text": "With the next solver, an unresolved associated const on a trait object now reports a regular error during const evaluation instead of compiling or hitting an ICE.",
+          "topic": "Compiler errors and lints",
+          "sha": "9f7efdd1c80dd6f5753810b74f397ef3c4c0e1f3"
+        }
+      ]
     }
   ]
 }

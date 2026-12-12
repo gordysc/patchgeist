@@ -313,6 +313,24 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 77,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust suggests similarly named metavariables and explains repeatable bindings for non-repeatable metavariables in repetitions.",
+          "topic": "Compiler errors and lints",
+          "sha": "610e63b9bae1b14f4c3143f8a9a5f69879674cc0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust now shows all multipart suggestions in the verbose style.",
+          "topic": "Compiler errors and lints",
+          "sha": "2a2a8aea584e45e877fdfe8fc4c905028acebd84"
+        }
+      ]
     }
   ]
 }

@@ -943,6 +943,18 @@
           "topic": "Workspace"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 46,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "String from utf16 lossy and its endian variants avoid an extra allocation.",
+          "topic": "Standard library",
+          "sha": "c7126b770b7fdd2ed863bf09566479fe6c32e89e"
+        }
+      ]
     }
   ]
 }

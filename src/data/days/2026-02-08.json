@@ -155,6 +155,30 @@
           "topic": "Layout and graphics"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 84,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Nightly Rust suppresses the unused mut lint when the mutation fails because of a borrow checker error.",
+          "topic": "Compiler errors and lints",
+          "sha": "8e16ea87498b0f9182f22630a7ee1d48836bc132"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust allows an optional comma after a braced block in cfg select.",
+          "topic": "Language",
+          "sha": "78bd6abbe6f2c1a256874f8d5b214efedcebab2f"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nightly Rust supports long diff conflict markers, such as those git or jj can produce.",
+          "topic": "Compiler errors and lints",
+          "sha": "55277add6177a6886c2510717874898686d47627"
+        }
+      ]
     }
   ]
 }

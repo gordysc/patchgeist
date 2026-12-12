@@ -242,6 +242,72 @@
           "sha": "accf16ca32fb042222a0a922c554ee8563038e3d"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 86,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Unchecked add and mul on NonZero are stabilized and will reach stable Rust in a coming release.",
+          "topic": "Highlights",
+          "sha": "a3c276df3b3c7001c9f233a54a6cdf7564ca5ce6"
+        },
+        {
+          "kind": "New",
+          "text": "The char methods is case ignorable and is cased, and the titlecase feature, are stabilized for a coming Rust release.",
+          "topic": "Standard library",
+          "sha": "16a07f95590209128e22559e8efb53917b589414"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The conflicting repr hints lint is now a hard error, after being a lint since 2020 with no regressions found by crater.",
+          "topic": "Compiler errors and lints",
+          "sha": "2229c0b9e478ff194d6992b019979094c398f444"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Unsafe unknown diagnostic attributes are an error again, like unsafe attributes on existing diagnostic attributes.",
+          "topic": "Compiler errors and lints",
+          "sha": "7998bd4f848158fd76428870f5ab8bb285e0ab68"
+        },
+        {
+          "kind": "New",
+          "text": "A new lint warns about duplicate parameter names in functions without bodies, in traits and extern blocks.",
+          "topic": "Compiler errors and lints",
+          "sha": "7db3c38b0b582e8acb0bd8396fa3190a3106e40c"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust supports NonNull pointers as inputs to inline assembly.",
+          "topic": "Language",
+          "sha": "f5f9151c8f3713fc52b8d052aa25201247957623"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust implements RangeIntersect on the core range types.",
+          "topic": "Standard library",
+          "sha": "ff6a0a25b1781af0f4267f83645728fa2da3a69c"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rc and Arc pointer equality now ignores the metadata of all wide pointers, including slice lengths.",
+          "topic": "Standard library",
+          "sha": "e56c717e0bf69c51cddc3ef2c2f7bcad28b17544"
+        },
+        {
+          "kind": "Improved",
+          "text": "On s390x, the backchain target feature is replaced by the force frame pointers option.",
+          "topic": "Platforms",
+          "sha": "5be4f86617f6fe1e2bff3f3f2a69f9a775bf4e4a"
+        },
+        {
+          "kind": "Improved",
+          "text": "The as octets methods on IpAddr, Ipv4Addr and Ipv6Addr are now marked must use.",
+          "topic": "Standard library",
+          "sha": "653473946c125897caf68102e76a696c4d8620ef"
+        }
+      ]
     }
   ]
 }

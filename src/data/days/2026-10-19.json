@@ -284,6 +284,24 @@
           "topic": "Layout and graphics"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 117,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The embed-metadata compiler flag is stabilized, so Cargo can start passing it with a value of no.",
+          "topic": "Other updates",
+          "sha": "f5eaea0bffe8487eaffdb7c706b3453ccd51aa84"
+        },
+        {
+          "kind": "Improved",
+          "text": "Linking adds a fallback for static-pie when CRT objects are missing.",
+          "topic": "Platforms",
+          "sha": "3ca07d70fe7e131964ae24528b4f3034d0f911a2"
+        }
+      ]
     }
   ]
 }

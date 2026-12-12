@@ -319,6 +319,111 @@
           "topic": "Files and search"
         }
       ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 106,
+      "releases": [
+        "1.100.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Rust 1.100.0 is out with the never type, custom allocators and Cargo’s own lint system.",
+          "topic": "Highlights",
+          "tag": "1.100.0"
+        },
+        {
+          "kind": "New",
+          "text": "The never type is stabilized, and extern custom is stabilized too.",
+          "topic": "Language",
+          "tag": "1.100.0"
+        },
+        {
+          "kind": "New",
+          "text": "Custom allocators are stabilized, including the Allocator trait and allocator-aware constructors on Box and Vec.",
+          "topic": "Standard library",
+          "tag": "1.100.0"
+        },
+        {
+          "kind": "New",
+          "text": "New stable APIs include bool toggle, Box map, Rc map, Arc map, Vec from fn and the DropGuard type in core mem.",
+          "topic": "Standard library",
+          "tag": "1.100.0"
+        },
+        {
+          "kind": "New",
+          "text": "String and slice types gain trim prefix and trim suffix, and Path gains trim prefix.",
+          "topic": "Standard library",
+          "tag": "1.100.0"
+        },
+        {
+          "kind": "New",
+          "text": "Cargo has its own lint system, with warnings that can be controlled in the lints cargo table and an unused dependency check.",
+          "topic": "Cargo and tools",
+          "tag": "1.100.0"
+        },
+        {
+          "kind": "New",
+          "text": "Cargo adds minimum publish age settings so the resolver ignores versions published more recently than the configured age.",
+          "topic": "Cargo and tools",
+          "tag": "1.100.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "Cargo install now uses the lockfile in the crate tarball by default, so the locked flag becomes a no-op.",
+          "topic": "Cargo and tools",
+          "tag": "1.100.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "The wasm32-wasip3 target is promoted to Tier 2, and powerpc64-sony-ps3 is added as a new Tier 3 target.",
+          "topic": "Platforms",
+          "tag": "1.100.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "The never type fallback changes to the never type on all editions, and Infallible becomes a type alias to it.",
+          "topic": "Language",
+          "tag": "1.100.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Box patterns are no longer syntactically allowed.",
+          "topic": "Language",
+          "tag": "1.100.0"
+        },
+        {
+          "kind": "Breaking",
+          "text": "Cargo uses a new directory layout for intermediate build artifacts, so tools should rely on its JSON messages to locate them.",
+          "topic": "Cargo and tools",
+          "tag": "1.100.0"
+        },
+        {
+          "kind": "New",
+          "text": "Nightly Rust adds an unstable FnAddr trait in core ops.",
+          "topic": "Language",
+          "sha": "1c88d5b193cb36a7557a76436178a5c94184bf9a"
+        },
+        {
+          "kind": "Improved",
+          "text": "The compiler adds initial support for the annotate-snippets no-graphics output format.",
+          "topic": "Compiler errors and lints",
+          "sha": "b4fe65c19d1bb6e720c843086b785493c453028d"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hexagon now passes small aggregates on the stack when argument registers run out.",
+          "topic": "Platforms",
+          "sha": "7ec313232d392924b9315cebbc0f6e66d83cca80"
+        },
+        {
+          "kind": "Improved",
+          "text": "The explicit outlives requirements lint now covers checked type aliases.",
+          "topic": "Compiler errors and lints",
+          "sha": "99c4e7d2266e983117db3bb78926ae746ae68dd0"
+        }
+      ]
     }
   ]
 }
