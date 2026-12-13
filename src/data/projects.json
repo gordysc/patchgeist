@@ -96,5 +96,11 @@
     "name": "Hex",
     "repo": "anomalyco/hex",
     "description": "Local voice dictation for Mac, Windows, and Linux."
+  },
+  {
+    "id": "nurb",
+    "name": "nurb",
+    "repo": "Shpigford/nurb",
+    "description": "An agentic CAD app that turns a conversation into 3D-printable parts."
   }
 ]
