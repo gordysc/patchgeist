@@ -217,6 +217,36 @@
           "sha": "27a8eb09990ce15ada9a6d844d159097ab660588"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "You can now compose a message while the chat is still working.",
+          "sha": "5d086c0684ed112919b779b771e945cbb1c6a6e5",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "The evals suite now runs in parallel in CI.",
+          "sha": "7527cc7dd075ffce7f044bb9a8a972dc8868e163",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Home paths can not hide inside Grok transcript byte arrays, which are now stripped during sanitizing.",
+          "sha": "27cfca8c1f74075d03ea37c6bfa03c7ce59ab0da",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Three new benchmark tasks cover a chamfer-dense spec, curvature, and a mating fit.",
+          "sha": "c37395900014391d1b727c88c779f58ac8978a49",
+          "topic": "Agents and automation"
+        }
+      ]
     }
   ]
 }

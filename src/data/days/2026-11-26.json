@@ -549,6 +549,45 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 3,
+      "releases": [
+        "v1.14.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "A part whose parameter defaults to NaN now loads.",
+          "tag": "v1.14.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Chat messages now queue while the agent is working.",
+          "tag": "v1.14.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now create a project from the library sidebar.",
+          "tag": "v1.14.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "Chat messages now queue while the agent is working.",
+          "sha": "61983e2306aa2c73bbc1ab242543cfefd68f3797",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now create a project from the library sidebar.",
+          "sha": "20711645130416a60d1b381e80cb06507b1b515f",
+          "topic": "Workspace"
+        }
+      ]
     }
   ]
 }

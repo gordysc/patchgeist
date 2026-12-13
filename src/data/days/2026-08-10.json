@@ -331,6 +331,40 @@
           "sha": "da8fc4fea343cb1732efb2747f30b77ef26233d6"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 4,
+      "releases": [
+        "v0.16.0",
+        "v0.15.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The nurb stress command runs stress analysis, and the viewer shows the result as a heatmap.",
+          "tag": "v0.16.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The checks panel can now fold out of the way, and desktop columns have visible seams.",
+          "tag": "v0.15.1",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "The checks panel can now fold out of the way, and desktop columns can be resized.",
+          "sha": "b3e848c927988cb0167f8d013497bfb848cfd60d",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "The nurb stress command runs stress analysis, and the viewer shows the result as a heatmap.",
+          "sha": "580e099f72528b8751483104ff8054e3084114fa",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

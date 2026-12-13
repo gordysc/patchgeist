@@ -611,6 +611,18 @@
           "topic": "Voice and media"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "When the engine is replaced, nurb now says how the health probe failed.",
+          "sha": "a89a590cb74f07590b17d3d26c33e32e29aef078",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

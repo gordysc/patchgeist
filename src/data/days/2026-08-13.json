@@ -398,6 +398,52 @@
           "sha": "fef4c28bba9f080fce9687a7a8ee7ac3784de57e"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 6,
+      "releases": [
+        "v0.19.0",
+        "v0.18.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Exports now default to 3MF, with STL available behind the chevron.",
+          "tag": "v0.19.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The desktop sandbox now allows Grok and Cursor agent state.",
+          "tag": "v0.18.2",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Chat columns now stay alive when you switch between projects.",
+          "tag": "v0.18.2",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "New",
+          "text": "The design doctrine now includes measured loft rules.",
+          "sha": "147acdd9442e1e9bad2605bcad2f03b7aa95879e",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Chat columns now stay alive when you switch between projects.",
+          "sha": "96064e02774bc93c7d9401aa0e357f0a8ab0afa4",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "New",
+          "text": "The desktop sandbox now allows Grok and Cursor agent state.",
+          "sha": "894485b8317fa0b6d3ffa436e22de73330f68e97",
+          "topic": "Editing and input"
+        }
+      ]
     }
   ]
 }

@@ -177,6 +177,69 @@
           "sha": "3d4d46f1c9d0ac0d011c9897c4bd919880080339"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 9,
+      "releases": [
+        "v0.10.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "STL meshing now works at print scale, with diagonal bed fit and viewer orientation aids.",
+          "tag": "v0.10.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Secure WebSockets now work behind HTTPS proxies.",
+          "tag": "v0.10.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "A nurb.dev changelog page is added, along with the skill that writes it.",
+          "tag": "v0.10.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Floating counterbore ceilings are now detected, and stepped bridging holes are generated.",
+          "tag": "v0.10.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "A new crown function gives variable-height walls a rounded rim in one call.",
+          "tag": "v0.10.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "The changelog entry for version 0.10.0 is added.",
+          "sha": "797be5358e01214133e003b054c0209c49bdd52b",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Findings now show on their faces, sections cut open, and verify bundles into a report.",
+          "sha": "f85be170e1fea41dc61df9a6f0dc7a4e65d957c1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Secure WebSockets now work behind HTTPS proxies.",
+          "sha": "5027c0c433d50b6cb40b0af5951486e9f67b2afd",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Published specs are now treated as measurements and researched before the agent asks.",
+          "sha": "2b8c9c52aa789624385bd18863ce0d537e8933c3",
+          "topic": "Files and search"
+        }
+      ]
     }
   ]
 }

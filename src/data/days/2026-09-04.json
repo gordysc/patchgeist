@@ -474,6 +474,20 @@
           "topic": "Voice and media"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "releases": [
+        "v0.25.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Rebuilds that change nothing are flagged, dead engines recover on their own, and a rule for missed cuts is added.",
+          "tag": "v0.25.0",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

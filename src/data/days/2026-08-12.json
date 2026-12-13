@@ -386,6 +386,83 @@
           "sha": "c0c64a0ab154853f4c792fb7b22a81d1b04ce073"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 10,
+      "releases": [
+        "v0.18.1",
+        "v0.18.0",
+        "v0.17.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Revoked-token errors now lead to the sign-in button.",
+          "tag": "v0.18.1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "nurb gets issue forms, a version flag, and a button that copies debug info.",
+          "tag": "v0.18.1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Projects now have a chat that spans all parts, and the viewer flags duplication across parts.",
+          "tag": "v0.18.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "The design doctrine now has an aesthetics section.",
+          "tag": "v0.17.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "A new warp risk check flags large first layers with sharp corners.",
+          "tag": "v0.17.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "New design rules cover flexures, fits, holes and pins, and the warp risk check now accounts for material.",
+          "tag": "v0.17.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The projects folder is now configurable.",
+          "tag": "v0.17.0",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "nurb now refuses to start a second dev server for a project that is already being served.",
+          "tag": "v0.17.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "New",
+          "text": "Projects now have a chat that spans all parts, and the viewer nudges you about duplication.",
+          "sha": "d18779c266cbef39bd955e0fc61e6a1feff1a499",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "New",
+          "text": "The projects folder is now configurable.",
+          "sha": "ff5b129e64fc96212d53a77f32c531fa16fbaae9",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Revoked-token errors now lead to the sign-in button.",
+          "sha": "b9b499b15bf0e8d7644447f7dc4831ea065efef3",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

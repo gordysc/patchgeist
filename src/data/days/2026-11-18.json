@@ -642,6 +642,59 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 7,
+      "releases": [
+        "v1.11.1",
+        "v1.11.0",
+        "v1.10.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "nurb now tells the agent to re-read the guide when nurb updated mid-conversation.",
+          "tag": "v1.11.1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Progress and a nozzle to play with now show while a new part is planned.",
+          "tag": "v1.11.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now print parts in several colors, with swatches and color suggestions.",
+          "tag": "v1.11.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now share a part as a link that anyone can open in nurb.",
+          "tag": "v1.10.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Adds multi-color parts, with colored regions, swatches and one filament per color.",
+          "sha": "4ca088a31acf1fad99c1b75c72d41764a44a974b",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Share a part as a link anyone can open in nurb.",
+          "sha": "f39f067d4e872fabc83d0a8b8f9c87184ff0ce2c",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "nurb now tells the agent to re-read the guide when nurb updated mid-conversation.",
+          "sha": "8fba93fa374c8b4b927957e63189fc7619539652",
+          "topic": "Agents and automation"
+        }
+      ]
     }
   ]
 }

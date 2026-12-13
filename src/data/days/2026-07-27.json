@@ -364,6 +364,119 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 11,
+      "releases": [
+        "v0.2.0",
+        "v0.1.1",
+        "v0.1.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The agent skill file moves into its own folder, so installing it adds one file, not the whole repo.",
+          "tag": "v0.2.0",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "The viewer now shows the polished part by default, with a polish toggle in the toolbar.",
+          "tag": "v0.2.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The README is rewritten around using nurb through an AI agent.",
+          "tag": "v0.1.1",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "An installable nurb skill lets any AI harness trigger nurb.",
+          "tag": "v0.1.1",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Making something means talking to the agent, not typing commands.",
+          "tag": "v0.1.1",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "The agent is now told to ask for fit measurements before modeling.",
+          "tag": "v0.1.1",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "The viewer shows the installed version and checks PyPI for a newer one.",
+          "tag": "v0.1.1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The first release includes a geometry kernel proof and a command that checks parts.",
+          "tag": "v0.1.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The first release adds an interface for AI agents.",
+          "tag": "v0.1.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "The first release adds the viewer and a human-friendly experience.",
+          "tag": "v0.1.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The full Notch catalog, extraction, fit assertions and automated checks are added.",
+          "tag": "v0.1.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Features previously listed as not built yet now land: profiles, sphere minimum wall and viewer export.",
+          "tag": "v0.1.0",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "nurb is now published through automated trusted publishing, and the install paths are documented.",
+          "tag": "v0.1.0",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "The agent skill file moves into its own folder, so installing it adds one file, not the whole repo.",
+          "sha": "679e3501a5e11065e43285b729bb9a5b063938c8",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Viewer shows the polished part by default, with a polish toggle in the toolbar.",
+          "sha": "c1a1615ff30aa4d7bfaee72e2dfbfea20f535574",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The agent is now told to ask for fit measurements before modeling.",
+          "sha": "8f160c928e1c1c6767dc6299fb8fa12cf8b858b1",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Making something means talking to the agent, not typing commands.",
+          "sha": "65730dd7a9c06fc61211420a6c1ee838d586c797",
+          "topic": "Editing and input"
+        }
+      ]
     }
   ]
 }

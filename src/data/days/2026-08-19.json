@@ -343,6 +343,65 @@
           "sha": "606c4ebb368ab155ae4d26937aecca7e85da9109"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 7,
+      "releases": [
+        "v0.22.2",
+        "v0.22.1",
+        "v0.22.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "When first-launch setup breaks, nurb now names the failing component and offers one-click reporting.",
+          "tag": "v0.22.2",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updating a variant from the viewer now handles inline params tables.",
+          "tag": "v0.22.1",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "The README now shows a screenshot of the desktop app.",
+          "tag": "v0.22.0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "Exported 3MF files now embed print settings driven by the part.",
+          "tag": "v0.22.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now update a variant from the viewer's sliders.",
+          "tag": "v0.22.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "nurb now supports Gemini.",
+          "tag": "v0.22.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "nurb now supports Gemini.",
+          "sha": "b3ba134c710d11228c590cd51ad3ee1b480c0c5d",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "When first-launch setup breaks, nurb now names the failing component and offers one-click reporting.",
+          "sha": "5b47172bb165aadc90b40609dfafc2a0678953be",
+          "topic": "Editing and input"
+        }
+      ]
     }
   ]
 }

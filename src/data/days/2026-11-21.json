@@ -357,6 +357,51 @@
           "topic": "Voice and media"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 4,
+      "releases": [
+        "v1.13.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "When the engine is replaced, nurb now says how the health probe failed.",
+          "tag": "v1.13.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "An assembly now shows each part's own colors.",
+          "tag": "v1.13.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "nurb now suggests an assembly when a part redraws its sibling parts.",
+          "tag": "v1.13.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "A part now shows what it holds as scenery, which you can hide from the View menu.",
+          "tag": "v1.13.0",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "A part now shows what it holds beside it, and the View menu can hide it.",
+          "sha": "4f3d53895852ac521273d799b56dc321debba4a0",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "nurb now suggests an assembly when a part redraws its siblings.",
+          "sha": "184c34f5280ac3c2f49cfcd349c867b052d51841",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

@@ -584,6 +584,142 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 25,
+      "releases": [
+        "v1.22.0",
+        "v1.21.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Each exact bounding box is now measured once per check pass.",
+          "tag": "v1.22.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Gears, moving mechanisms and print-in-place sets now come out working.",
+          "tag": "v1.22.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The phone app layout now fits around the iPhone Duo's fold.",
+          "tag": "v1.22.0",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "The phone app 1.1.0 is released, and the release process can now submit to App Review by itself.",
+          "tag": "v1.21.0",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "Phone releases now get their own changelog entries, and each entry is labeled with its app.",
+          "tag": "v1.21.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Connected agents now get the print time and a way to export.",
+          "tag": "v1.21.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "A fit test can now cut its piece from the part it tests.",
+          "tag": "v1.21.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The build and the part now say which edges polish left sharp.",
+          "tag": "v1.21.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Each project's shared files no longer leak into other projects' builds.",
+          "tag": "v1.21.0",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now save named variants of a part from the sliders, and print a part at one.",
+          "tag": "v1.21.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "An assembly now rebuilds when a shared file its placed parts import changes.",
+          "tag": "v1.21.0",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "A part's letters are now kept when labelled pieces are joined after text is added.",
+          "tag": "v1.21.0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "The app stays responsive while a part builds.",
+          "tag": "v1.21.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The iPhone scan screen no longer crashes the app while it builds a scan.",
+          "tag": "v1.21.0",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "A project can now name its material, nozzle and slicer presets, and the print time is priced with what the 3MF embeds.",
+          "tag": "v1.21.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "A user's own nurb entry in Codex no longer breaks the app's tools.",
+          "sha": "b292003cb969ff0d37f1fb14aefdc66531856c9f",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "An assembly now rebuilds when a shared file its placed parts import changes.",
+          "sha": "cf14fdc48f30c42a0e879cc7e6ed5d4af82d481a",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "A part too big for the renderer is now drawn instead of leaving its card blank, and every picture draws several times faster.",
+          "sha": "125515841c2d13c9063190fe1b98eb6b30f73e12",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "A saved preset's layer height is now read from its settings, the Slice row stays open after a choice, Create Filament bases are found, and presets flatten faster.",
+          "sha": "130b509ab91c655f91d94fdc37daad5119f53a06",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "Each project's shared files no longer leak into other projects' builds.",
+          "sha": "b88a140e9dd64851451671d212c24481d80d792c",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Gears, moving mechanisms and print-in-place sets now actually work.",
+          "sha": "1ebcda52cdbfd99edd938c364aa53be34715d6af",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

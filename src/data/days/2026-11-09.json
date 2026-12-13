@@ -481,6 +481,18 @@
           "topic": "Performance"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Find agent CLIs on the login shell's PATH, and hand that PATH to the agent.",
+          "sha": "39452e686f6b3825de836f69b9752a0a262ab555",
+          "topic": "Agents and automation"
+        }
+      ]
     }
   ]
 }

@@ -246,6 +246,24 @@
           "sha": "cd98562a9dc15adf47ef18b43cbcad3f07baf932"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "New users are now welcomed with a create-project empty state.",
+          "sha": "1cc572c6df650a35e97e3baa5287c48719713d9c",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "The skill installer is now pinned to the shipped nurb skill.",
+          "sha": "77cbbf42f991493f8590f95c9a7fd5168b143f44",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

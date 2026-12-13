@@ -285,6 +285,18 @@
           "topic": "Mobile"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The fit test is now skipped for small parts.",
+          "sha": "1d7cf437e25063324231962b021040514d161f2e",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

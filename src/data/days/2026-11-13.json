@@ -555,6 +555,39 @@
           "topic": "Performance"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 3,
+      "releases": [
+        "v1.4.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "nurb now flags meshes that don't close, and exports assemblies as their parts laid out to print.",
+          "tag": "v1.4.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "An agent's multi-part set can now be grouped into a named project.",
+          "tag": "v1.4.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "When a second part lands in a part's hidden container, it becomes a named project.",
+          "sha": "f1cf61b3c528a8aaf8bf257c714bd11b3163a6ed",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "nurb now flags meshes that don't close, and exports assemblies as their parts laid out to print.",
+          "sha": "7a921a32f35020a12e95214b7c2529768538b50e",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

@@ -549,6 +549,117 @@
           "topic": "Voice and media"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 10,
+      "releases": [
+        "v0.23.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Adds a benchmark run result for a Grok model to the published results.",
+          "tag": "v0.23.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The desktop app no longer looks frozen while the engine starts up cold.",
+          "tag": "v0.23.0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "Grok session transcripts have their raw byte arrays stripped before benchmark submissions are sanitized.",
+          "tag": "v0.23.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now compose messages while the agent is still working.",
+          "tag": "v0.23.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adds three new benchmark tasks covering chamfer-dense parts, curvature and mating fit.",
+          "tag": "v0.23.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "The evals suite now runs in parallel in the automated build checks.",
+          "tag": "v0.23.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agent sessions that the machine killed are never scored in benchmarks.",
+          "tag": "v0.23.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "The setup wizard now asks how many rounds to run and explains why rounds matter.",
+          "tag": "v0.23.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adds benchmark results for Claude Fable at high effort.",
+          "tag": "v0.23.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adds a benchmark run result for a Claude Haiku model at low effort.",
+          "tag": "v0.23.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Benchmark results now show API-equivalent cost as its own column.",
+          "tag": "v0.23.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The leaderboard is now published as a matrix of six tasks, with cost shown.",
+          "tag": "v0.23.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "The benchmarks page is redesigned around a ranked leaderboard.",
+          "tag": "v0.23.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Adds a delegation policy for coding agents working on the project, plus an AGENTS file that points to it.",
+          "sha": "ea46bed1fffad5e3a6dbb20ce84922cc43391479",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Four merged benchmark runs are now published to the leaderboard.",
+          "sha": "e5d799d985fe1bb99fa8dcec68fa28164bb46506",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The benchmark script now resets its cache to the latest main branch on every run.",
+          "sha": "ffa4cc0b9cc2695f73894baafa44649480951787",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "Grok's model and effort picker is now filled from the vendor's own metadata.",
+          "sha": "d55f2d94b8924bd442ec49881d7c4a49f622bb59",
+          "topic": "Agents and automation"
+        }
+      ]
     }
   ]
 }

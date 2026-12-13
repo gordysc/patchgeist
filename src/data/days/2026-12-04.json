@@ -764,6 +764,100 @@
           "topic": "Mobile"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 11,
+      "releases": [
+        "v1.20.0",
+        "v1.19.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "A part can now cut and join an attached mesh, at any size.",
+          "tag": "v1.20.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The site and README now point to the phone app on the App Store.",
+          "tag": "v1.20.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now design parts around a 3D scan of a real object, from any scanner or the iPhone.",
+          "tag": "v1.20.0",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "Version 1.20.0 is released, with parts designed around a 3D scan, edits to downloaded models, and prints in pieces.",
+          "tag": "v1.20.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "The App Store screenshots are replaced with designed panels.",
+          "tag": "v1.19.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Each signed-in agent in Settings now has a Sign out option.",
+          "tag": "v1.19.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agents now stay inside nurb's Python environment and hand off cleanly when you switch agents.",
+          "tag": "v1.19.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Antigravity is added as a chat agent that signs in with a Google account.",
+          "tag": "v1.19.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now measure a size with the iPhone camera from a number card.",
+          "tag": "v1.19.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "Antigravity is added as a chat agent that signs in with a Google account.",
+          "sha": "ed881df9b9f88b1dc57fed95bf91a78c121a8cd1",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now sign out of an agent from Settings.",
+          "sha": "f7c429d380cfc44e694b105209e7f0b382d2eae4",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "The phone app 1.1.0 is released, and the release process can now submit to App Review by itself.",
+          "sha": "ca48c1b8c1b755d6fbe3040f592efceb98113840",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "Phone releases now get their own changelog entries, and each entry is labeled with its app.",
+          "sha": "74e1bf1b76057a748f32cdb1f447d4a08710396c",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The site and README now point to the phone app on the App Store.",
+          "sha": "f852194ceadf2cf87c849b687859807ff1a1a563",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

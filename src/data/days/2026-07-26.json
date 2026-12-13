@@ -294,6 +294,30 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The viewer and human-facing experience are added to nurb.",
+          "sha": "007a263865c4f62c3489b1c0b6e89600a2a100d0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "nurb gains an interface for AI agents to build parts.",
+          "sha": "dec43e6297251c359d418f68fc726b02ef629bc7",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "nurb gets its first geometry kernel proof and a check command for parts.",
+          "sha": "127ae984a5f20e3c1a3cbe6140cb84ba074c44e8",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

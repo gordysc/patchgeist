@@ -505,6 +505,137 @@
           "sha": "be1424f3dc50cce36106523366c58771fb840aa2"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 14,
+      "releases": [
+        "v0.7.0",
+        "v0.6.1",
+        "v0.6.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The viewer keeps working when WebGL is unavailable.",
+          "tag": "v0.7.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The skill teaches the viewer's features one at a time.",
+          "tag": "v0.7.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The test suite now runs in parallel, with the strict check running beside it.",
+          "tag": "v0.7.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The skill file is versioned, and a nudge appears when an installed copy is stale.",
+          "tag": "v0.7.0",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Release 0.7.0: an installed skill now knows when it is stale.",
+          "tag": "v0.7.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Exporting an assembly now downloads one zip of its placed parts.",
+          "tag": "v0.6.1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Typed slider values now arrive exactly as typed.",
+          "tag": "v0.6.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A hanging websocket handshake in Chrome is fixed, and the viewer degrades gracefully.",
+          "tag": "v0.6.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The viewer gets a filled cube favicon and JetBrains Mono as its UI font.",
+          "tag": "v0.6.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "A stale saved camera is now rejected instead of being restored onto a blank canvas.",
+          "tag": "v0.6.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Running nurb dev with the open option now honors the macOS default browser.",
+          "tag": "v0.6.0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "A nurb.dev landing page, a one-line installer and a nurb update command are added.",
+          "tag": "v0.6.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The example project is now a shop vac hose adapter instead of a phone stand.",
+          "tag": "v0.6.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "A placeholder domain flagged as suspicious by a security scanner is scrubbed from three.js.",
+          "tag": "v0.6.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The skill file is versioned, and a nudge appears when an installed copy is stale.",
+          "sha": "f6f45ca43c4388207a82f2f9b1de2a08219ca269",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "The skill offers the permission allowlist before the permission prompts start.",
+          "sha": "49b82dd62b60d73caf6754af42516dd9ff721b69",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "The skill captions the placeholder block when the viewer link is handed over.",
+          "sha": "4bd41da6cb8311fdc854684efd3df458a1cc90bc",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The installer's closing message now explains what nurb is.",
+          "sha": "6ce7ee19760ceaaeaa230cad2f279c4f3a5f7868",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "The test suite now runs in parallel, with the strict check running beside it.",
+          "sha": "0a3306aa4413bca3e2c26ed0a6ccd06001d48317",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The skill teaches the viewer's features one at a time.",
+          "sha": "8b6ff24d9d47516c074d51e88afa9d605070d100",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

@@ -198,6 +198,63 @@
           "sha": "2fbeebbaca93e8f478d6b9b97a964ac09ec54faf"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 5,
+      "releases": [
+        "v0.20.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The desktop app now supports Intel Macs.",
+          "tag": "v0.20.0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Provisioned agent adapters no longer lack their native binaries.",
+          "tag": "v0.20.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The eval answer key is now hidden without changing checkout permissions.",
+          "tag": "v0.20.0",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Improved",
+          "text": "nurb now supports the Grok Build harness.",
+          "tag": "v0.20.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The macOS app's part list now shows card variants.",
+          "tag": "v0.20.0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "nurb now supports the Grok Build harness.",
+          "sha": "02d04a9ad474b3a293f1e23ddd262f638c43c657",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The eval answer key is now hidden without changing checkout permissions.",
+          "sha": "3953f699c87b782c6fe995645b9f15c5b5848dea",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "New",
+          "text": "The desktop app now supports Intel Macs.",
+          "sha": "8e6fef36f90b46ef371e142538e0d680f4f218c3",
+          "topic": "Desktop"
+        }
+      ]
     }
   ]
 }

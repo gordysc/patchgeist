@@ -478,6 +478,36 @@
           "topic": "Voice and media"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Print time now offers the Bambu Lab X2D, and you can dismiss the printer picker.",
+          "sha": "760d0c1d64b2086485abdb6997bedc87851cc5ea",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The leaderboard now orders flawless rows so the fastest read first.",
+          "sha": "beaf24b3fbe8dd6305e83f6221d2f1287e5933d8",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Adds the Fable maximum-effort run to the benchmarks page.",
+          "sha": "ae86045f755e92d63ca6fead9565d7cfdc5d2709",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The benchmarks page is regenerated with two more Codex runs.",
+          "sha": "983f5d7a658a0bcc1c9e14739098634492d59cdd",
+          "topic": "Agents and automation"
+        }
+      ]
     }
   ]
 }

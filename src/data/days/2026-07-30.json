@@ -405,6 +405,69 @@
           "topic": "Editing and input"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 5,
+      "releases": [
+        "v0.8.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The installer's closing message now explains what nurb is.",
+          "tag": "v0.8.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Three viewer bugs are fixed: section cut range, stale camera and a blinking checks panel.",
+          "tag": "v0.8.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "The skill captions the placeholder block when the viewer link is handed over.",
+          "tag": "v0.8.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The skill offers the permission allowlist before the permission prompts start.",
+          "tag": "v0.8.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "The skill tells the agent to name parameters in the user's words.",
+          "tag": "v0.8.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "The skill tells the agent to name parameters in the user's words.",
+          "sha": "aba3302e99f6a64bc547498ede3594b2dc225d29",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Three viewer bugs are fixed: section cut range, stale camera and a blinking checks panel.",
+          "sha": "55aa4cd8e0b81e5513b86b54477cd7de601a9781",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hovering a slider now shows its parameter's docstring line as a tooltip.",
+          "sha": "40b33dd78f9d1a45607c33b6959c587115b90536",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The release steps are now documented for contributors.",
+          "sha": "24d39300c8cba92c2e6a87ae4333c20d01668a17",
+          "topic": "Agents and automation"
+        }
+      ]
     }
   ]
 }

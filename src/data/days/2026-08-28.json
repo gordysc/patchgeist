@@ -436,6 +436,36 @@
           "topic": "Voice and media"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Adds a printer profile for the Bambu P2S.",
+          "sha": "beded83f23235b17321551b40da6160334225fa2",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agent sign-in moves out of the side rail and into Settings.",
+          "sha": "075ac2acca3218ca93be20ad0679cb07c72556b1",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Variants now collapse under their part in the rail and the viewer sidebar.",
+          "sha": "021d306fa6d96e4fffc1c347cb0e63a1481b7a97",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "The benchmarks page is regenerated with two new runs.",
+          "sha": "2e8db315862b57a0a9c3ff96ab9155bfb4e78466",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

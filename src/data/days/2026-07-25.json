@@ -254,6 +254,18 @@
           "topic": "Editing and input"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The first public version of nurb ships with its runtime, documentation and license.",
+          "sha": "957a6fc1e0174bc4331657a2c8f35068a4267a4b",
+          "topic": "Code review and Git"
+        }
+      ]
     }
   ]
 }

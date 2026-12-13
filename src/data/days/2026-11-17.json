@@ -675,6 +675,82 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 8,
+      "releases": [
+        "v1.9.1",
+        "v1.9.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Raised text stays on offer, and fails the check when the letters face the bed.",
+          "tag": "v1.9.1",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "A part's history is now grouped by the chat message that made it.",
+          "tag": "v1.9.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "A folder import with an incomplete measurement is now refused instead of crashing.",
+          "tag": "v1.9.0",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "nurb now repairs an engine install whose package folder is left empty.",
+          "tag": "v1.9.0",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Free memory is now reported with every engine failure.",
+          "tag": "v1.9.0",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "A part keeps its chat when a second part turns it into a project.",
+          "tag": "v1.9.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adds text on parts: type the words and print them in a second color.",
+          "tag": "v1.9.0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "Adds text on parts: type the words and print them in a second color.",
+          "sha": "96837a878b2aedfff276fc02ad3951f93943680c",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Flag raised text on the bed face and keep every text style on offer.",
+          "sha": "97c10a16e30e62439cc20ae963b2f120f17a444f",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "A part keeps its chat when a second part turns it into a project.",
+          "sha": "6ad987492170c765809b0016a53ca3affe8db7da",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "nurb now repairs an engine install whose files are gone but whose folder is left.",
+          "sha": "b518e9bdc25affe43b9dce877029143eea319a8a",
+          "topic": "Files and search"
+        }
+      ]
     }
   ]
 }

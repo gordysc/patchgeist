@@ -350,6 +350,60 @@
           "sha": "c0dfeffa5322f944df4693280158bf5e9c0e54c2"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 30,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Claude Fable high results are added to the benchmarks.",
+          "sha": "537c5a605d5e6bcfe1afb8cc0098ae590674955d",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "The agent now asks for the round count directly instead of showing a numbered menu.",
+          "sha": "e8c7caf7abe2f9fc637f64a7b603b4c09b5dc135",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Conductor's local settings directory is now ignored.",
+          "sha": "3943ae478f73942ff2f3a5928437a03a716ce52d",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Images pasted into the desktop composer are now attached.",
+          "sha": "0b93bc559e633b93f4359edb9acda1590c273fdb",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "The full evals suite now runs only when scorer or engine code changes.",
+          "sha": "9e050f6f1790d6f409830374a16fd3334cacffa4",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The contribution wizard and bench script now use color for readability.",
+          "sha": "70cc98005df54e8319b7f8a3a14603e4b2b64c52",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The wizard now leads with the row the leaderboard needs most.",
+          "sha": "41a775a1d7a8d274bd75b81559129289bec258c5",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The leaderboard is now published as a six-task matrix with cost.",
+          "sha": "6995746c7c86c588c607f37fe4ee9a496b6489fe",
+          "topic": "Agents and automation"
+        }
+      ]
     }
   ]
 }

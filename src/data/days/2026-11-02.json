@@ -512,6 +512,154 @@
           "topic": "Voice and media"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 24,
+      "releases": [
+        "v1.2.0",
+        "v1.1.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Project names are capped at 100 characters, and dev runs stay out of your real library.",
+          "tag": "v1.2.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "A project row now swaps its count for its actions when you hover over it.",
+          "tag": "v1.2.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Reload right-click menu is replaced with menus for parts, projects and chat.",
+          "tag": "v1.2.0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now name spots on a part so you and the agent mean the same place.",
+          "tag": "v1.2.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now pick the slicer per printer, and open and slice Prusa printers in PrusaSlicer.",
+          "tag": "v1.2.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Attached files are now sent to every agent, Claude included.",
+          "tag": "v1.1.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "The engine tests now run as two parallel jobs, and the photo test is faster.",
+          "tag": "v1.1.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sliders stay in step with builds, switches save as defaults, and rebuilds are skipped when nothing changed.",
+          "tag": "v1.1.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Deleting a part keeps its sibling parts, and chat and measurements move with a part.",
+          "tag": "v1.1.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "The slicer now runs outside the server lock, so builds and chat do not wait on a slice.",
+          "tag": "v1.1.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "A background build that hits a locked database is now retried.",
+          "tag": "v1.1.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The rail now shows why a build failed and keeps its sliders.",
+          "tag": "v1.1.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The 3MF download keeps working when the slicer lacks the printer.",
+          "tag": "v1.1.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fins from the stand function now fit the lean face, so a chunky part keeps one solid.",
+          "tag": "v1.1.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Callers of a part are rewritten when the part is renamed.",
+          "tag": "v1.1.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The print checks now pass a wrapped ledge and a rounded slot.",
+          "tag": "v1.1.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now start a new part inside a project from wherever you are.",
+          "sha": "d7db2964e710b44f55069fa5161341485b76d304",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "Attached 3MF and mesh files are now shown to every agent as a picture along with their sizes.",
+          "sha": "d912534449ce9db54ff28e5a6cb17448997a5ae5",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Library search now matches the name shown on the card.",
+          "sha": "e4c335c59888ff6d8ae179de748468c15ff70353",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "The engine test suite is split into two parallel jobs, and the photo test is faster.",
+          "sha": "f3690e4f30f98f10012ff8f2834a3f43576e3df6",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The webview's Reload menu is replaced with right-click menus that act on what is under the pointer.",
+          "sha": "fe5c99484df7042e0ab64752874d59d1428096f0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "The running Claude chat now switches when you pick its model.",
+          "sha": "677cbb47c51ba36c13d040da442abae02790c34a",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "An unsent chat draft is now kept when its column remounts.",
+          "sha": "71a2adea575ad0edc09d401a47ce254afd1ed90f",
+          "topic": "Workspace"
+        }
+      ]
     }
   ]
 }

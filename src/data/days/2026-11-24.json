@@ -515,6 +515,18 @@
           "topic": "Desktop"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "A part whose parameter defaults to NaN now reads correctly instead of failing the whole project.",
+          "sha": "bad4d6c862cb4ee30ee0bdc7591ef7108c114c66",
+          "topic": "Workspace"
+        }
+      ]
     }
   ]
 }

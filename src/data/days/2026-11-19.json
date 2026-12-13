@@ -522,6 +522,27 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 2,
+      "releases": [
+        "v1.12.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "nurb now suggests a fit test before long prints and lets you link other parts from the chat.",
+          "tag": "v1.12.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "nurb now suggests a fit test before a long print and lets you link other parts from the chat.",
+          "sha": "202d01a83772d1b490961db33babff8a9ac15752",
+          "topic": "Workspace"
+        }
+      ]
     }
   ]
 }

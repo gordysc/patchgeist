@@ -372,6 +372,42 @@
           "sha": "dae438dc0d1b4d23d633d2774c35efcf14ff3467"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 22,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The contribute wizard's effort menu now shows per-effort run counts.",
+          "sha": "45fc1e428d85a4174210dff52c23e0afafe9983c",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "A live cold-start counter now appears, and a slow engine is no longer killed.",
+          "sha": "6608e2f54f692193be8b10b91914131e0040e028",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Three Codex effort rows are now published, and the chart has room for them.",
+          "sha": "cc0751ec824ecfb1f82ddf90a01ee906866d0211",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "A new benchmark run for Claude Sonnet 5 at high effort is added.",
+          "sha": "46297967499e4e87324b0acf87435a5a8a874aab",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "The contribute wizard now runs benchmark trials in parallel.",
+          "sha": "c70279875f2e787351d7a9e72627edb81e5c3d86",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

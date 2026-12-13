@@ -520,6 +520,94 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 9,
+      "releases": [
+        "v1.3.0",
+        "v1.2.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The release script can now resume after being killed partway through notarization.",
+          "tag": "v1.3.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adds printer profiles for the CORE One, CORE One L, MK3S and MK3.5, and Voron printers.",
+          "tag": "v1.3.0",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "A new View menu shows or hides the conversation, spot labels and check markers.",
+          "tag": "v1.3.0",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "The window's size and position are now remembered between launches.",
+          "tag": "v1.3.0",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adds keyboard shortcuts for the library, workspace and stage.",
+          "tag": "v1.3.0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "nurb now finds agent command-line tools on your login shell's search path, not just the installer's usual spots.",
+          "tag": "v1.2.2",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Attached photos now appear as thumbnails in chat.",
+          "tag": "v1.2.2",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "A new part appears in the library from its first prompt, and chat shows how long the agent has been thinking.",
+          "tag": "v1.2.2",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Adds keyboard shortcuts for the library, workspace and stage.",
+          "sha": "fd0a5bafc4ea45d43787dc051c9b36dcab05e681",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "The window's size and position are now remembered between launches.",
+          "sha": "e91f6d09aedbd7c224630ee0131521797aec8f4a",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "New",
+          "text": "Adds printer profiles for the CORE One, CORE One L, MK3S and MK3.5, and Voron printers.",
+          "sha": "28614f780f72e7e36b2c2a585f1ff7ded145d38e",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Attached photos now appear as thumbnails in chat.",
+          "sha": "fe1c6c6c5ebc6ac58e40c1d7b71b4d63c899bacf",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "New",
+          "text": "A new View menu shows or hides the conversation, spot labels and check markers.",
+          "sha": "bf031c962c2c600f38b10fb74b8976d6f6ba8698",
+          "topic": "Layout and graphics"
+        }
+      ]
     }
   ]
 }

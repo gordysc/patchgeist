@@ -343,6 +343,52 @@
           "sha": "0311e1436b3f880b497417cfe9502d3f87e2178b"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 6,
+      "releases": [
+        "v0.19.2",
+        "v0.19.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "A completion chime now plays when the agent finishes a long task.",
+          "tag": "v0.19.2",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "macOS autocapitalize is now off in project and part name inputs.",
+          "tag": "v0.19.2",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "The design doctrine now includes measured loft rules.",
+          "tag": "v0.19.1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Motion sweeps run faster, and stale checks are cancelled.",
+          "tag": "v0.19.1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Provisioned agent binaries are now reliably installed.",
+          "sha": "b9f4ffb43bd71109aa9df14ff9be576f53da51d9",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "A completion chime now plays when the agent finishes a long task.",
+          "sha": "926dde4e02432dc4e56b8c86f309db3f152360ae",
+          "topic": "Agents and automation"
+        }
+      ]
     }
   ]
 }

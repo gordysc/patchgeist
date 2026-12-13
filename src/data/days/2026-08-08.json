@@ -316,6 +316,33 @@
           "sha": "fb3535d454419f596421f8b6034e6013db49922a"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 2,
+      "releases": [
+        "v0.15.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Print time now appears in the app itself, not just through a command line subcommand.",
+          "tag": "v0.15.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can compare a part against the mesh it is remodelling, shown as a ghost in the viewer.",
+          "tag": "v0.15.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can compare a part against the mesh it is remodelling, shown as a ghost in the viewer.",
+          "sha": "f6adf1ad27f6637a6f9e399707cb099288626fe2",
+          "topic": "Agents and automation"
+        }
+      ]
     }
   ]
 }

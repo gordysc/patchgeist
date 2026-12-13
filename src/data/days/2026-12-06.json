@@ -465,6 +465,222 @@
           "topic": "Desktop"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 34,
+      "releases": [
+        "v1.25.0",
+        "v1.24.1",
+        "v1.24.0",
+        "v1.23.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "You can now make assembly instructions as a PDF, from a button or through the agent.",
+          "tag": "v1.25.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "A new vent cutter keeps only whole cells.",
+          "tag": "v1.25.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Maker's STEP models are now accepted as objects.",
+          "tag": "v1.25.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now export a part as a turntable GIF to post.",
+          "tag": "v1.25.0",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now put a logo or drawing on a part.",
+          "tag": "v1.25.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "New screw holes are cut from the ISO tables.",
+          "tag": "v1.25.0",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Wall slider stops are now marked for the project's nozzle.",
+          "tag": "v1.24.1",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "Only the serve's own port can now write to the library.",
+          "tag": "v1.24.1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "A mirrored 3MF component is now read right side out.",
+          "tag": "v1.24.1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "A part's price is now kept after a failed build instead of slicing again.",
+          "tag": "v1.24.1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The print plate is now priced at each part's defaults.",
+          "tag": "v1.24.1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Slicer modifiers and negative parts are now left out of a 3MF's shape.",
+          "tag": "v1.24.1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Assemblies guidance is now kept in the agent guide.",
+          "tag": "v1.24.1",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "The newer source is now kept when a part is retitled on another computer.",
+          "tag": "v1.24.1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "A part's scans now travel with it when it moves into a project.",
+          "tag": "v1.24.1",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "Only the parts an assembly returns are now printed.",
+          "tag": "v1.24.1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The phone app 1.2.0 is released.",
+          "tag": "v1.24.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The release-ios skill now documents the app group fix.",
+          "tag": "v1.24.0",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "The picker now shows every Antigravity model, not just the last one used.",
+          "tag": "v1.24.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "About now sits with the other settings sections.",
+          "tag": "v1.24.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Settings now shows the signed-in account under each agent.",
+          "tag": "v1.24.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "A new point-to-point Measure tool is added to the viewer and workbench.",
+          "tag": "v1.23.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "First-launch setup now waits out slow connections.",
+          "tag": "v1.23.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "You now get a warning when a moving part passes closer than the moving gap.",
+          "tag": "v1.23.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The section cut controls in the workbench now work.",
+          "tag": "v1.23.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now start a part on the phone from a shared photo or Visual Intelligence.",
+          "tag": "v1.23.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "A launch video is added, along with a skill that makes one for each minor release.",
+          "sha": "6cc4410c48e28288e6c91008c9335db4c2db5c77",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "A shared part now shares only the files it reads.",
+          "sha": "ce6716e6537e72fe3c47d455cd41e76330fc2659",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Shared links now refuse modeled files and the executable flag.",
+          "sha": "f35dec0c7bd52bde8b71892bf7643b3acb2dd88a",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "A failed build's price is now read from the run on screen.",
+          "sha": "0c3dcafe388bacfe108b536b717b3d5bcff8d2c1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Settings now shows the signed-in account under each agent.",
+          "sha": "9d24e8049dea9edfe9482a0266f705df5dad6380",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "About now sits with the other settings sections.",
+          "sha": "d63becf29687a2e54f0657f67b68dc7ea7094e59",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now start a part on the phone from a shared photo or Visual Intelligence.",
+          "sha": "660745bbb41d026c3cb7451c7a9d3f4ca6b37a7a",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "A new point-to-point Measure tool is added to the viewer and workbench.",
+          "sha": "845db04f348f2f8d9150c89994929bc16bdfb451",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

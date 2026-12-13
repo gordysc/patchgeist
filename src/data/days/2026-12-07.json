@@ -678,6 +678,105 @@
           "topic": "Voice and media"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 21,
+      "releases": [
+        "v1.26.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "A launch video is added, along with a skill that makes one for each minor release.",
+          "tag": "v1.26.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "The engine's own tests now pass on Windows.",
+          "tag": "v1.26.0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "The engine now writes every text file with consistent line endings.",
+          "tag": "v1.26.0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "A connect that lands while a force-killed worker is being cleaned up is now retried.",
+          "tag": "v1.26.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The newest bundled wheel is now picked, not whichever comes first.",
+          "tag": "v1.26.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "A path's last segment is now read correctly with either separator.",
+          "tag": "v1.26.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "nurb now supports Windows desktop, with native build checks.",
+          "tag": "v1.26.0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "nurb now draws its own title bar on Windows.",
+          "tag": "v1.26.0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "Chat setup now shows a plain line instead of curl and npm output.",
+          "tag": "v1.26.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "New",
+          "text": "A Windows page is added, and Windows visitors are offered the Windows download.",
+          "sha": "8d49a10176e73575dd2717f155e35e6c49a2dcbc",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "Chat setup now shows a plain line instead of curl and npm output.",
+          "sha": "fc938bf0a40f3c28909a4bd07a7a436055304d1a",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "The engine now writes every text file with consistent line endings.",
+          "sha": "f890209e04da2e738c58c2475a5c90749fb1dc6c",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "nurb now supports Windows desktop, with native build checks.",
+          "sha": "115761a9acb1ffff1f268bb1dff9549f087090c0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "Importing build123d now skips unreadable Windows system fonts.",
+          "sha": "77ad45ee69bf64cb090160d03ed4abca82dc2955",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "The site now offers the Windows beta beside the Mac download.",
+          "sha": "cd4e20cc949b90940fb5feaba6088ad2650d5627",
+          "topic": "Desktop"
+        }
+      ]
     }
   ]
 }

@@ -350,6 +350,18 @@
           "sha": "ae1e53a11f5379e715096b829178f4df92d35044"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The design doctrine now has an aesthetics section.",
+          "sha": "13fa45449322bab358a74918825be844fff58358",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

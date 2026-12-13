@@ -524,6 +524,36 @@
           "topic": "Files and search"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 7,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Adds a session-setup script that bootstraps a fresh checkout.",
+          "sha": "ef158295b0e91c83f4618ef8f8cb48dd90806b9b",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Improved",
+          "text": "Start a fresh Claude chat when the resumed session no longer exists.",
+          "sha": "170f667ec6cb1be3e6484c35d564a3f274bc2ae9",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Folder cards now stay on screen while a build holds the server lock.",
+          "sha": "91fd342ed502e825a7880168f05261ed12dd5884",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Python environment is now kept across updates, and the window shows up sooner on launch.",
+          "sha": "c1dd67319f6c7a42f8b8ee93dd943512494105b5",
+          "topic": "Workspace"
+        }
+      ]
     }
   ]
 }

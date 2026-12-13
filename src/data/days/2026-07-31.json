@@ -294,6 +294,39 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 1,
+      "releases": [
+        "v0.9.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The release steps are now documented for contributors.",
+          "tag": "v0.9.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Each slider now shows its parameter's docstring line as a tooltip.",
+          "tag": "v0.9.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Release 0.9.0 adds print orientation, diagonal variants and generated support fins.",
+          "tag": "v0.9.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Parts get print orientation, diagonal variants, a floating rule and generated support fins.",
+          "sha": "b6cfa3eb4c9d9d49e800da89ab15c434f95579e1",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

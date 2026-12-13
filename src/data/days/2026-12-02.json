@@ -644,6 +644,63 @@
           "topic": "Mobile"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 5,
+      "releases": [
+        "v1.17.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The About page wordmark now turns white in dark mode.",
+          "tag": "v1.17.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "A late graphics restore no longer applies after the graphics context was lost again.",
+          "tag": "v1.17.0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "A cleanly stopped engine is no longer reported as one that stopped answering.",
+          "tag": "v1.17.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Chat turns now run in the app itself, so they keep going when the window showing them closes.",
+          "tag": "v1.17.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "A plan for the iOS app is added.",
+          "tag": "v1.17.0",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "New",
+          "text": "A plan for the iOS app is added.",
+          "sha": "aafd9cd8bebbc9bfddc326c74f72f0acdd42ded6",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "Chat turns now run in the app itself, so they keep going when the window showing them closes.",
+          "sha": "5f1fdaaf29c601e6db44e9b6472c8cfb597ea9b0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "A serve that was shut down cleanly is no longer reported as one that stopped answering.",
+          "sha": "aab7966a8466a10fe8adb2122bcf9b0e448c2ac5",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

@@ -308,6 +308,51 @@
           "topic": "Files and search"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 4,
+      "releases": [
+        "v1.6.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Markdown tables now render in chat replies.",
+          "tag": "v1.6.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "A spot you point at now shows as a chip in the chat composer.",
+          "tag": "v1.6.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "The chat menu gains a fast mode switch for Claude and Codex.",
+          "tag": "v1.6.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "The chat menu gains a fast mode switch for Claude and Codex.",
+          "sha": "a83e9cec2e31d3b719b034cd06a435e4ff425274",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "A spot you point at now shows as a chip in the chat composer.",
+          "sha": "ebfb9849bf40d64fff512d78b2f76d31367aa027",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "Tables now render in chat replies.",
+          "sha": "9671724b21123e72ed52be1bacc77c45503035ba",
+          "topic": "Workspace"
+        }
+      ]
     }
   ]
 }

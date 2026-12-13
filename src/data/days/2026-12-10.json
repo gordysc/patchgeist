@@ -904,6 +904,99 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 17,
+      "releases": [
+        "v1.31.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The print row no longer crashes when a printer has no saved-preset lists.",
+          "tag": "v1.31.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Each OrcaSlicer profile now unpacks into its own scratch folder.",
+          "tag": "v1.31.0",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Windows, files pending deletion are now skipped when scratch permissions are hardened.",
+          "tag": "v1.31.0",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "A part's text can now use any font installed on the computer.",
+          "tag": "v1.31.0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "nurb now stays reachable from a paired phone after quitting with Command-Q and restarting.",
+          "tag": "v1.31.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "NFC tag pockets can now pause the print, with a warning when metal sits beside a tag.",
+          "tag": "v1.31.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sideways holes now cut round up to 16mm, with a low roof past that.",
+          "tag": "v1.31.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "One computer can now use another computer's nurb.",
+          "tag": "v1.31.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Cable drag chains can now be added, printing joined and showing running.",
+          "sha": "8ca8da938b3c5cb69ff39b985322152b42ed9cb2",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "nurb.app and the chat now show what nurb can do.",
+          "sha": "245d600bdd89756a5f98d0d4e7dae7d361d5a2ad",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Antigravity sign-out, cancellable sign-in and terminal connect setup are fixed.",
+          "sha": "996884be25d928c0622e8906083f02ab4fc8736c",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "New",
+          "text": "The chat composer now has a dictation button.",
+          "sha": "fc9842d229b67385af2f6e029b11d096957d92c0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "An Android companion app is now available.",
+          "sha": "8d6925d643c59efc1ce16ea1542ed308e1fbdc0c",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "New",
+          "text": "Lamps can now be added, with socket bases, shades that show the bulb and a USB night light.",
+          "sha": "c60abf845e4744f8c0b5b26170cbe989924d615d",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

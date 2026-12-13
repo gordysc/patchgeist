@@ -780,6 +780,130 @@
           "topic": "Voice and media"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 17,
+      "releases": [
+        "v1.28.0",
+        "v1.27.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The project tab's overview now has a sort option and a menu on each part.",
+          "tag": "v1.28.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "Cursor, Antigravity and Grok now get an install line on Windows.",
+          "tag": "v1.28.0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Screws, heat-set inserts and nuts are now built-in hardware a part can use.",
+          "tag": "v1.28.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Version 1.28.0 is released with updated version numbers and a changelog entry.",
+          "tag": "v1.28.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Windows beta is now offered beside the Mac download.",
+          "tag": "v1.27.0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "A new Windows page offers a Windows-first download to Windows visitors.",
+          "tag": "v1.27.0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Windows page's problem report now links to the GitHub bug form.",
+          "tag": "v1.27.0",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Improved",
+          "text": "Importing build123d on Windows now skips system fonts it cannot read.",
+          "tag": "v1.27.0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "The app now opens on older versions of macOS.",
+          "tag": "v1.27.0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pressing Enter now sends chat messages on macOS versions that lack a needed browser feature, without breaking sending.",
+          "tag": "v1.27.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "Parts can now have hinges between two bodies or living hinges, with print rules for both.",
+          "tag": "v1.27.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Windows installer is now built only on the main branch, not on every pull request.",
+          "tag": "v1.27.0",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now run your own model through Ollama, LM Studio, OpenRouter or any OpenAI-compatible server.",
+          "tag": "v1.27.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Magnets can now be added to the hardware a part can hold.",
+          "sha": "e43305678b0342b218f7dad5cd8c76cc1dde5ea7",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now connect an AI on first run without a terminal, and the bundled Gemini CLI is gone.",
+          "sha": "a957e76824c8bd7ceef2144f311275bc47b81d53",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now delete the part on screen from the header's part menu.",
+          "sha": "2a4c02fb2ddde6ea619f279eedd0372053c68fd7",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "New",
+          "text": "A new Your own model option lets you use open models through Ollama, LM Studio, OpenRouter or any OpenAI-compatible server.",
+          "sha": "6223f19c841acd001cb2fe1326545f4092cda078",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Screws, heat-set inserts and nuts are now first-class hardware.",
+          "sha": "5224e479e27812797be553f87ab7a08a58909a88",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The project tab's overview now has the library's sort and part menu.",
+          "sha": "f250c63d7b5181f334779037c01665e66a6d9619",
+          "topic": "Workspace"
+        }
+      ]
     }
   ]
 }

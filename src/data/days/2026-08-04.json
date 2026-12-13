@@ -435,6 +435,154 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 10,
+      "releases": [
+        "v0.12.0",
+        "v0.11.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The changelog entry for version 0.11.0 is added.",
+          "tag": "v0.12.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The desktop app's viewer no longer freezes when switching parts in the rail.",
+          "tag": "v0.12.0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "The release skill is taught the traps from the 0.11.0 run.",
+          "tag": "v0.12.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Mac download is now the landing page's primary call to action.",
+          "tag": "v0.12.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The README install section now leads with the Mac app download.",
+          "tag": "v0.12.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The app menu gets a Check for Updates item, and updates are checked every six hours.",
+          "tag": "v0.12.0",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "A part can now reject a configuration as a design limit.",
+          "tag": "v0.12.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The changelog entry for version 0.10.0 is added.",
+          "tag": "v0.11.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The contribute wizard's closing instructions are corrected after the first dogfooding run.",
+          "tag": "v0.11.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Findings now show on their faces, sections cut open, and verify bundles into a report.",
+          "tag": "v0.11.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Published specs are now treated as measurements and researched before the agent asks.",
+          "tag": "v0.11.0",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Parts are now centered on the build plate, and the printer's actual bed is drawn.",
+          "tag": "v0.11.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "A machine-wide config file is added, and STEP is no longer in the default export.",
+          "tag": "v0.11.0",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "An LLM eval suite is added, with three task classes, a subscription-CLI runner and a leaderboard.",
+          "tag": "v0.11.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "REPORT.md is now generated from the submissions.",
+          "tag": "v0.11.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The wizard now opens the pull request itself.",
+          "tag": "v0.11.0",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Improved",
+          "text": "The bench clone now lives in a dedicated nurb folder, never in the current directory.",
+          "tag": "v0.11.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "A submission pull request must now pass CI without touching the generated artifacts.",
+          "tag": "v0.11.0",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "A benchmark run for claude-haiku-low is recorded.",
+          "tag": "v0.11.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "The app menu gets a Check for Updates item, and updates are checked every six hours.",
+          "sha": "2419d39902c25999d8cc62b795c0f3200375f702",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "New",
+          "text": "The nurb desktop app is added, along with the release process that ships it.",
+          "sha": "cc4845c0dc957535c4a9271ee94998e7b11b137f",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "The changelog entry for version 0.11.0 is added.",
+          "sha": "533cc36ac0587e5724b87992e49190c2e0c8ec4f",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The desktop viewer now switches parts by message instead of iframe navigation.",
+          "sha": "bf874f50cf648a4215c4feae86408f93a23f1818",
+          "topic": "Workspace"
+        }
+      ]
     }
   ]
 }

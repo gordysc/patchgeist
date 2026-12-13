@@ -1054,6 +1054,99 @@
           "topic": "Voice and media"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 6,
+      "releases": [
+        "v1.32.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "A project whose chat has a message with a null payload now opens.",
+          "tag": "v1.32.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Fixed",
+          "text": "AppImage agent chats on Linux no longer fail with an env error about a missing file or directory.",
+          "tag": "v1.32.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "An Android companion app is now available.",
+          "tag": "v1.32.0",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "Android release builds are now signed for Google Play, and nurb.app pairing links are verified.",
+          "tag": "v1.32.0",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "The chat composer now has a dictation button.",
+          "tag": "v1.32.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "The build worker can now export a 3MF using OrcaSlicer 2.5's packed profiles.",
+          "tag": "v1.32.0",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "nurb.app and the chat now show what nurb can do.",
+          "tag": "v1.32.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "Cable channels with snap-on lids are now available, as pieces that butt into a run.",
+          "tag": "v1.32.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now sign out of Antigravity, cancel its sign-in cleanly, and find it in Settings, Connect.",
+          "tag": "v1.32.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Variants are moved out of the always-on parameter panel.",
+          "tag": "v1.32.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Compartment layouts are now available: sorting trays and organizer bins drawn from above.",
+          "tag": "v1.32.0",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "New",
+          "text": "The desktop app now has a text size setting.",
+          "sha": "6227b6bc35767c2e044e6398c70fe3320cd451f6",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Launch videos no longer have sound effects, and the feature list moves more slowly.",
+          "sha": "417b0c0555b00d441ab5202f5bc6a344c47f4ecc",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Linux AppImage can now update itself.",
+          "sha": "be437ed6a609deb91bd763814445da30efab8dd8",
+          "topic": "Files and search"
+        }
+      ]
     }
   ]
 }

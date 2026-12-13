@@ -420,6 +420,19 @@
           "topic": "Mobile"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "releases": [
+        "v1.14.1"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v1.14.1"
+        }
+      ]
     }
   ]
 }

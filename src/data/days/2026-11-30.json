@@ -452,6 +452,63 @@
           "topic": "Voice and media"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 5,
+      "releases": [
+        "v1.15.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The fit test is now skipped for parts that print in under an hour.",
+          "tag": "v1.15.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Parts now open in tabs, so several can be worked on at once.",
+          "tag": "v1.15.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Each project now gets one tab, one conversation, an overview and a print plate.",
+          "tag": "v1.15.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "The agent can now set up the print plate, and the whole plate goes to the slicer.",
+          "tag": "v1.15.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "The site and README now show what nurb can do.",
+          "tag": "v1.15.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Open parts in tabs so several can be worked on at once.",
+          "sha": "7af1860076f02c0b80024b756141c8f04f5cb855",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The site and README now show what nurb can do.",
+          "sha": "f2116811e2c22713621aabe3ca45acdbeacf94ac",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The agent can now set up the print plate, and the whole plate goes to the slicer.",
+          "sha": "5364d490ed28dcd628b37233ca7954da12cf2ff2",
+          "topic": "Agents and automation"
+        }
+      ]
     }
   ]
 }

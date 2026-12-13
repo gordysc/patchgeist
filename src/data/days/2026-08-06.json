@@ -303,6 +303,33 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 2,
+      "releases": [
+        "v0.13.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The nurb scan command now reads phone scans, and desktop agents run inside a Seatbelt sandbox.",
+          "tag": "v0.13.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Importing an STL now returns a real solid, and meshes that could not form one are rejected.",
+          "tag": "v0.13.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Importing an STL now returns a real solid, and meshes that could not form one are rejected.",
+          "sha": "919001518d79a529e80223490f513e6c842add43",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

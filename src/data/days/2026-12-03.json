@@ -911,6 +911,70 @@
           "topic": "Voice and media"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 8,
+      "releases": [
+        "v1.18.1",
+        "v1.18.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Version 1.18.1 is released and sets itself up on Intel Macs again.",
+          "tag": "v1.18.1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now pair a phone with the desktop app and see your parts on it.",
+          "tag": "v1.18.0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now make a part from the phone.",
+          "tag": "v1.18.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "A card can now ask for a size, on both the desktop and the phone.",
+          "tag": "v1.18.0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "A phone is now told when its part is ready, and the part can be handed over to it.",
+          "tag": "v1.18.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The phone app gains a demo, and pairing is turned on in release builds.",
+          "tag": "v1.18.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "The phone app gains a demo, and pairing is turned on in release builds.",
+          "sha": "3e735f11d30001ab45018f4b3cbb2cf8106b0dc8",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The App Store screenshots are replaced with designed panels.",
+          "sha": "502ca27c6d57865aac4f0faea991a396437b71b7",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Version 1.18.1 is released and sets itself up on Intel Macs again.",
+          "sha": "a1681de9acb951fccd057409cdb621317c95f919",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

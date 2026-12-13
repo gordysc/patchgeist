@@ -644,6 +644,69 @@
           "topic": "Files and search"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 2,
+      "releases": [
+        "v1.2.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The Python environment is now kept across updates, and the window opens sooner.",
+          "tag": "v1.2.1",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adds a session-setup script that bootstraps a fresh checkout.",
+          "tag": "v1.2.1",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Improved",
+          "text": "The STL a slice needs is now exported off the server lock.",
+          "tag": "v1.2.1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Print time and weight no longer show the numbers from a replaced build.",
+          "tag": "v1.2.1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Folder cards now stay on screen while a build holds the server lock.",
+          "tag": "v1.2.1",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "A fresh Claude chat now starts when the resumed session no longer exists.",
+          "tag": "v1.2.1",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "A write is now announced after its transaction commits, and a revision is built once.",
+          "tag": "v1.2.1",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Improved",
+          "text": "The conversation is now kept when a part is promoted or renamed.",
+          "tag": "v1.2.1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The conversation is now kept when a part is promoted or renamed.",
+          "sha": "67d1cb796c821e7f26e549499fbd0b364b450e87",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

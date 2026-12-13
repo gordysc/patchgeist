@@ -299,6 +299,63 @@
           "topic": "Voice and media"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 6,
+      "releases": [
+        "v1.5.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Projects in the library rail are now listed alphabetically.",
+          "tag": "v1.5.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "The library search box now matches the height of the header buttons.",
+          "tag": "v1.5.0",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Part cards no longer repeat the part's name.",
+          "tag": "v1.5.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Header dividers now appear after the Library tab and the project menu.",
+          "tag": "v1.5.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adds a dark mode that follows macOS, with an Appearance choice in Settings.",
+          "tag": "v1.5.0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Adds a dark mode that follows macOS, with an Appearance choice in Settings.",
+          "sha": "9a6194818dd16d67c0fe6d9beb97d430f85bf270",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "Header dividers now appear after the Library tab and the project menu.",
+          "sha": "97e503d8cfe37956c234f10ec5c8c8d0dedc23c1",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "The library search box now matches the height of the header buttons.",
+          "sha": "b49670ea28f48198524c5b0fb28264c685048d95",
+          "topic": "Files and search"
+        }
+      ]
     }
   ]
 }

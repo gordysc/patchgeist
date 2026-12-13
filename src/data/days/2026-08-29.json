@@ -257,6 +257,87 @@
           "topic": "Editing and input"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 3,
+      "releases": [
+        "v0.24.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Adds a benchmark run result for a Claude Opus model at medium effort.",
+          "tag": "v0.24.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Eight merged benchmark runs are now published to the leaderboard.",
+          "tag": "v0.24.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The benchmark page is easier to read as the board grows.",
+          "tag": "v0.24.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The benchmark now lives in its own repository.",
+          "tag": "v0.24.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The benchmark script now resets its cache to the latest main branch on every run.",
+          "tag": "v0.24.0",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adds a delegation policy for coding agents working on the project, plus an AGENTS file that points to it.",
+          "tag": "v0.24.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Three merged benchmark runs are published, along with corrected knob scores.",
+          "tag": "v0.24.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The benchmarks page is regenerated with two more Codex runs.",
+          "tag": "v0.24.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Adds the Fable maximum-effort run to the benchmarks page.",
+          "tag": "v0.24.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Print time now offers the Bambu Lab X2D, and you can dismiss the printer question.",
+          "tag": "v0.24.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rebuilds that leave the geometry unchanged are now flagged, dead engines respawn, and a rule for missed cuts is added.",
+          "sha": "c0e8c5c71a1c3b1a93a67273936cfcbbd099ef62",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Desktop sessions now start with an AGENTS file without instructions meant for command-line harnesses.",
+          "sha": "c4dd9c1c6415331056c1542a8d9d26da1684b4c7",
+          "topic": "Agents and automation"
+        }
+      ]
     }
   ]
 }

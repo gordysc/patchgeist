@@ -457,6 +457,89 @@
           "topic": "Voice and media"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 12,
+      "releases": [
+        "v1.8.0",
+        "v1.7.1",
+        "v1.7.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "A slow engine now gets 10 seconds before it is replaced.",
+          "tag": "v1.8.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "A new part is now named by a quick model instead of the first words of the prompt.",
+          "tag": "v1.8.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Claude Code sign-in note now clears on your next send.",
+          "tag": "v1.8.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Claude sign-in note now appears when a token is revoked.",
+          "tag": "v1.8.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "nurb now survives AppKit exceptions instead of aborting the app.",
+          "tag": "v1.8.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now look back at and restore an earlier revision of a part.",
+          "tag": "v1.8.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Desktop crash reports are now sent to Sentry, with a switch in Settings.",
+          "tag": "v1.7.1",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "An assembly now shows as one card in the library, with its parts inside it.",
+          "tag": "v1.7.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "A part's history is now grouped by the chat message that made each change.",
+          "sha": "4bbc4a29ef20029ed8557a383ff501e479ae9b62",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now look back at a part's history and restore an earlier revision.",
+          "sha": "506965eb52b57b356bb213589c690d501aa324af",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Claude sign-in note now appears when a token is revoked.",
+          "sha": "a9248df3a330f82b3669341e4fa300faa2eb45ef",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Claude Code sign-in note now clears on your next send.",
+          "sha": "2f8bf61a2aeb8e15fe375f34e893342afe7b1d78",
+          "topic": "Agents and automation"
+        }
+      ]
     }
   ]
 }

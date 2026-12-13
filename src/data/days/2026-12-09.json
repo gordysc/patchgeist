@@ -908,6 +908,202 @@
           "topic": "Mobile"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 35,
+      "releases": [
+        "v1.30.0",
+        "v1.29.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The phone app is released as version 1.3.0.",
+          "tag": "v1.30.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Parts can now include printed springs: serpentine, leaf, spiral and centering.",
+          "tag": "v1.30.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Text on parts now ships with 43 fonts, with scripts that join cleanly.",
+          "tag": "v1.30.0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "A part's parameters are now grouped in the panel, with the main ones first.",
+          "tag": "v1.30.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "A new font picker draws each font using the part's own words.",
+          "tag": "v1.30.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "A part can now take a logo or drawing as a parameter that you swap in the panel.",
+          "tag": "v1.30.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Size handles now appear on the part in the viewer.",
+          "tag": "v1.30.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Parts can now carry scannable QR codes, which are refused when the squares are too small to print.",
+          "tag": "v1.30.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "SKÅDIS hooks and Multiconnect slots are now available for pegboards and grid walls.",
+          "tag": "v1.30.0",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "The sync snapshot is now rewritten after an upgrade.",
+          "tag": "v1.29.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hardware settings now show the pin preview correctly, clear stale errors and show the empty state properly.",
+          "tag": "v1.29.0",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "The activity pod now shows the whole message when something fails.",
+          "tag": "v1.29.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "A picture's label now fits on a page instead of being refused.",
+          "tag": "v1.29.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now delete the part on screen from the header's part menu.",
+          "tag": "v1.29.0",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Every placed copy of an assembly part now prints, and assemblies spanning several plates are priced.",
+          "tag": "v1.29.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now connect an AI on first run without a terminal, and Gemini is dropped.",
+          "tag": "v1.29.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "Magnets can now be added to the hardware a part can hold.",
+          "tag": "v1.29.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "A deleted scratch file from a build no longer makes sync fail.",
+          "tag": "v1.29.0",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "The thin-wall check now scales with the project's nozzle.",
+          "tag": "v1.29.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "Redundant CI runs are cut and the Windows engine test suite is split into eight shards.",
+          "tag": "v1.29.0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "Knurled knobs and rib or hex grip patches are now available, built as a mesh.",
+          "tag": "v1.29.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Rubber feet are now available, as bumper recesses in hardware or printed TPU pads.",
+          "tag": "v1.29.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Zip-tie slots, zip-tie anchors and a cable clip are now available.",
+          "tag": "v1.29.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Starter parts now appear in New part and in the empty library.",
+          "sha": "886af44cfc12ce59af363dd66f1cacde6837ce42",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "A part's text can now use any font installed on the computer.",
+          "sha": "9339c70cc3c6444e5e69e6f88975abe369430376",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The pin preview, a stale error and the empty state in Settings, Hardware are fixed.",
+          "sha": "2f63a33f39805bc9209816ad8c987f154cce96fd",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "New",
+          "text": "SKÅDIS hooks and Multiconnect slots are now available for pegboards and grid walls.",
+          "sha": "ee6272a691eff77b9f8e1653004776f83314c5b5",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "New",
+          "text": "Printed threads now come as a matched outside and inside pair that prints upright.",
+          "sha": "e66011e2e23f423c0ab6a457df11b768b64c28df",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "New",
+          "text": "Size handles now appear on the part in the viewer.",
+          "sha": "456383af2cf5a0ac1bfd2d24af216376db48cf4a",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Text on parts now ships with 43 fonts, with scripts that join cleanly.",
+          "sha": "7b20fa60233a7b1dcea606d0cf05e204a7481327",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "Gridfinity bins and baseplates are now added to the published profile.",
+          "sha": "bb19c4ed94313e61b32c797032114e24551278a6",
+          "topic": "Files and search"
+        }
+      ]
     }
   ]
 }

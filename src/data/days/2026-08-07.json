@@ -481,6 +481,39 @@
           "topic": "Other updates"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 4,
+      "releases": [
+        "v0.14.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Codex sign-in now points at the bundled Codex CLI.",
+          "tag": "v0.14.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "nurb now catches a part that came apart, prices the print, and explains the result in plain words.",
+          "tag": "v0.14.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Print time now appears in the app itself, not just through a command line subcommand.",
+          "sha": "bf89adfde6634e1edff7fc9b37dfaf127898f2b9",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "nurb now catches a part that came apart, prices the print, and explains the result to whoever is looking.",
+          "sha": "b2b63b57461bcee1ae39bb8f221b6cf16e52113e",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

@@ -283,6 +283,57 @@
           "topic": "Voice and media"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 6,
+      "releases": [
+        "v0.26.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Adds a printer profile for the Creality K2 Plus.",
+          "tag": "v0.26.0",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "A 3MF file now exports even when tessellation produces a zero-area needle.",
+          "tag": "v0.26.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The printer is now named when a project starts.",
+          "tag": "v0.26.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "A CAD kernel crash now becomes a build error, and the dev server stays alive.",
+          "tag": "v0.26.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Adds a printer profile for the Creality K2 Plus.",
+          "sha": "216029d2ec21c9b78889323d809a90999fa724ea",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turn a CAD kernel crash into a build error and keep the dev server alive.",
+          "sha": "ec4ae839239860bb305be07c34220bf21606485d",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The printer is now named when a project starts.",
+          "sha": "3f272b2776afc8037d35e4ead218626e3b8402de",
+          "topic": "Workspace"
+        }
+      ]
     }
   ]
 }

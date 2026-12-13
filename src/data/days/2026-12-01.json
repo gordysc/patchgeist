@@ -468,6 +468,33 @@
           "topic": "Desktop"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 3,
+      "releases": [
+        "v1.16.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Libraries can now sync across computers through a shared folder.",
+          "tag": "v1.16.0",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "The About page wordmark now turns white in dark mode.",
+          "sha": "e05a5db788bcc1cc00b0dfb384f3413a61df0a16",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Libraries can now sync across computers through a shared folder.",
+          "sha": "5b84b8582a354693273a62c83117f22e13a82709",
+          "topic": "Files and search"
+        }
+      ]
     }
   ]
 }

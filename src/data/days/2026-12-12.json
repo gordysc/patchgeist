@@ -1066,6 +1066,105 @@
           "topic": "Voice and media"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 13,
+      "releases": [
+        "v1.33.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Launch videos no longer have sound effects, and the feature list moves more slowly.",
+          "tag": "v1.33.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The desktop app now ignores a broken error output pipe in phone logging.",
+          "tag": "v1.33.0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "Every nurb.app page now has one header and footer, and every platform is listed in one place.",
+          "tag": "v1.33.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now archive parts without deleting them.",
+          "tag": "v1.33.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Parameter changes, CAD rebuilds and library refreshes are now faster.",
+          "tag": "v1.33.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Windows, the library now moves to AppData and existing projects are preserved.",
+          "tag": "v1.33.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "The printer catalog is updated, and custom printers and slicers can now be created, edited and deleted.",
+          "tag": "v1.33.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sculpted organic shapes and tree supports are added, along with fixes found in real model chats.",
+          "tag": "v1.33.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "The iOS and Android apps now have a file picker for chat attachments.",
+          "tag": "v1.33.0",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Mac, the file open dialog no longer crashes when none is available.",
+          "tag": "v1.33.0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "The iOS and Android apps now have a file picker for chat attachments.",
+          "sha": "3da81c6345da7ebae088d9cda13d9e5218d08d66",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "The phone app 1.4.0 lets you attach files to a chat and pair by a six-letter code, and shows a lamp's bulb.",
+          "sha": "cc724ed8fd8440a137dc6b582b9f17ab9faf66e1",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The desktop app now handles a Windows engine exit without crashing or restarting.",
+          "sha": "100eb28a36b11a8fd2561ecd2225829d3fe8675a",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Sculpted organic shapes are now available, built as distance fields.",
+          "sha": "564dd0b7ef0bb8dcff3def121faccc2a85d4ba83",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Parameter edits and library refreshes are now faster.",
+          "sha": "0f126602d095ac6d4d427f92535099c2caabc116",
+          "topic": "Performance"
+        }
+      ]
     }
   ]
 }

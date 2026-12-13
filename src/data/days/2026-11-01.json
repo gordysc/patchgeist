@@ -565,6 +565,69 @@
           "topic": "Accessibility and languages"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 7,
+      "releases": [
+        "v1.0.1",
+        "v1.0.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The model leaderboard is taken off the site until it grades 1.0.",
+          "tag": "v1.0.1",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "A decimal setting can now build geometry inside an assembly.",
+          "tag": "v1.0.1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The agent now stays out of the folders macOS asks about.",
+          "tag": "v1.0.1",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now open a part straight in your slicer from the download menu.",
+          "tag": "v1.0.1",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now point at a spot on a part to bring it into the chat.",
+          "tag": "v1.0.1",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "New",
+          "text": "A new version is available. See the full change list on GitHub.",
+          "tag": "v1.0.0"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now point at a spot on a part to bring it into the chat.",
+          "sha": "6864a5ac037b5cb21ced09f2b248dcb8d21a753d",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "You can now open a part straight in your slicer from the download menu.",
+          "sha": "60a13e22056eba86e9e7104ff0e8f55e2d3b1b7f",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "A decimal setting can now build geometry inside an assembly.",
+          "sha": "640888eaa1e92fe0e392cf8ecb57d3296fce77ed",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

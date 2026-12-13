@@ -358,6 +358,51 @@
           "sha": "9dfbc93848ba8f69c4bd6c340e7d8026c6c86272"
         }
       ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 5,
+      "releases": [
+        "v0.21.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "New users are now welcomed with a create-project empty state.",
+          "tag": "v0.21.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "The skill installer is now pinned to the shipped nurb skill.",
+          "tag": "v0.21.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The viewer now draws edge outlines on part geometry.",
+          "tag": "v0.21.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Exported 3MF files now embed print settings driven by the part.",
+          "sha": "d8164e64852cbafa49a9bda31f16da9232ec423d",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The website now shows an app screenshot instead of a live Three.js demo.",
+          "sha": "cf2eba24e68958ce7e1d02a401fa6854669e62db",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The viewer now draws edge outlines on part geometry.",
+          "sha": "87b83ce24c2080c1c233929a9608594d9543c066",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }
