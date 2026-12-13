@@ -445,6 +445,39 @@
           "sha": "c5b960e2e55ca8d20c36794bfc01cf25898ac0ba"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 4,
+      "releases": [
+        "@kitlangton/hex@0.2.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Dictation heartbeat timers stop after terminal capture errors, while transient failures still retry.",
+          "tag": "@kitlangton/hex@0.2.1",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "Hex now has its own Anomaly app identity.",
+          "sha": "a247f2b355cbde69e334cefcdf40e1ceabca3a15",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed History and shortcut behavior on desktop.",
+          "sha": "a90112694129a820cb68e3aace548b8012ffbddb",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Onboarding now explains missing dictation models.",
+          "sha": "658817b776a094ce8ebfea1b0dbad06069142e9f",
+          "topic": "Voice and media"
+        }
+      ]
     }
   ]
 }

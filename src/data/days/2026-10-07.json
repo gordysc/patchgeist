@@ -585,6 +585,45 @@
           "sha": "c6c7eae009a99ed559ec87dfcbc62168ea387d25"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 7,
+      "releases": [
+        "app-v2.1.25"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Voice Action and OpenCode dictation rewriting now default to ranked fast models.",
+          "tag": "app-v2.1.25",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Added one-step deletion, with confirmation, for local speech models.",
+          "tag": "app-v2.1.25",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Refined the desktop interface, onboarding, and model picker.",
+          "tag": "app-v2.1.25",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "OpenCode processing now defaults to ranked fast models, with fallback.",
+          "sha": "be916c73d4a2d0dd074b126c3d6b2e173244568a",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Modifier chords keep their left or right side, and empty text replacements are cleaned up.",
+          "sha": "104a8ac1eb87c9f393fc4ee2d434f1df30b10d1a",
+          "topic": "Editing and input"
+        }
+      ]
     }
   ]
 }

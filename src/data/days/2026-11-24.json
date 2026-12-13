@@ -425,6 +425,96 @@
           "sha": "2002ec0e4535eb967f6e5d1508979783227867fc"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 102,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Labs adds a shortcut to switch models.",
+          "sha": "7a2c78ace23a85016954e0d12654d6a5b0641768",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Android, the strip still offers near words when Autocorrect is off.",
+          "sha": "2c54f65dc5667fa101c4d3da0e51d1bcc8764190",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The Meetings pane, settings copy, and Calls spacing are polished.",
+          "sha": "3c55598863ac4048d6debd23af32a1999c2021bb",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Windows recording window now fits its pill without clipping.",
+          "sha": "e5ec22a7e9f67c3851a79763bfa7ce61d22b5036",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Android, dictation uses a shorter encoder window for 8-17 s of speech.",
+          "sha": "cd84cce59a75fa56a84868bafdc2a13e09947923",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "On iOS, Translate what I say now asks for the language packs the keyboard needs.",
+          "sha": "a7ed357752421886c740719d1fdc48df9e793923",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "Don't offer or silently drop a found model this build can't run.",
+          "sha": "2bce0889c8688af9caf44fe34d74d28c5870d73b",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Labs toggle to keep the recording indicator on any display.",
+          "sha": "9781e5b57e0f8f0403c21ae881a04ecc0a89105a",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Android keyboard English contractions no longer lose their apostrophe when typed.",
+          "sha": "57093cf25bd2158bd020f5b07c8f56a59aefd785",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "Android keyboard: beside a dictation's note, Undo is its ↶ alone, so the note can be read.",
+          "sha": "190b09961045a32703a8a5dc251d8596f49fafa2",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "Added launch polish for the meeting capsules, Calls sheet, and Meetings pane.",
+          "sha": "01e5209b7d9d234bd61021e0c5cbdaf9ba9e3da8",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Issue form: make platform a text field so links can prefill it.",
+          "sha": "c7eecba6503729f895e5a04c36bff5258240c683",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "Added Hungarian as an interface language.",
+          "sha": "adcaf2c2bce0b46581ae1cde79f484eac627f3c2",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "On macOS, stopping now goes through the drain when the window panics.",
+          "sha": "124615667df15beab671d61accf0fefb2ff20e31",
+          "topic": "Desktop"
+        }
+      ]
     }
   ]
 }

@@ -218,6 +218,54 @@
           "sha": "b303bdccce328c3803e1c573fa735dcbee2b977d"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Orukeet to the speech model catalog.",
+          "sha": "62a40669fede3caeffd4db45ac4f512ce6e882fa",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "In labs on Linux, a shortcut now transforms typed text.",
+          "sha": "24eb49c7ffc65799d04ee78f2475df0c8fb5cd5a",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Windows meeting reveal so it selects the exported file.",
+          "sha": "8d33987ad07661c6338e86b77a9c15adf03e5eb9",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "In the CLI, an offline model install now selects that model.",
+          "sha": "fca1082859beb120de3f47a405930ac81bc4b02c",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed pane scroll bars so they are visible and easier to grab.",
+          "sha": "538604d0f7c53e39bdc347a71a8122e0485680dd",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Linux, the annotate pen now opens on the recorded output.",
+          "sha": "bc996e85a83fa6310ee646fb54aa23c0214ce67a",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed level meters so a microphone's DC offset no longer affects them.",
+          "sha": "1448ffd4370e409588e7aa4c2aac825cfc97ef83",
+          "topic": "Voice and media"
+        }
+      ]
     }
   ]
 }

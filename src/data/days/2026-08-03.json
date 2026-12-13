@@ -426,6 +426,18 @@
           "sha": "331739243f768934efc895f5881a407bb979950a"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Personal commands can now use typed captures.",
+          "sha": "c768021ba48490c8d71a86fab04f7a6d007b84c6",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

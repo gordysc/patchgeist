@@ -763,6 +763,147 @@
           "sha": "7ac862d3cda3cf03d99e0b63c1458443d0ffc5c3"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 76,
+      "releases": [
+        "v3.8.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Control with an agent card on General now installs the hex skill for Claude Code, Codex, OpenCode, and Pi.",
+          "tag": "v3.8.0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed cleanup capitalization so sentences keep their first capital and CLI commands stay lowercase.",
+          "tag": "v3.8.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Paste Last picker moves out of Labs with type-to-filter search, Cleaned or Raw switching, and copy.",
+          "tag": "v3.8.0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Four proven Labs are now on by default, and Select all moved into the Calendars menu.",
+          "tag": "v3.8.0",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Mac, new recordings default to H.264 video, with an Options popover on the Record bar.",
+          "tag": "v3.8.0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Annotate ink now draws over open macOS menus.",
+          "tag": "v3.8.0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "Meetings add audio-only speaker labels on macOS, Windows, and Linux, with voice data kept only in RAM.",
+          "tag": "v3.8.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "In Labs, meetings gain tags in the app, Markdown frontmatter, and a command-line tool.",
+          "tag": "v3.8.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Labs adds an option to keep cancelled dictation words in history.",
+          "tag": "v3.8.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Meetings no longer include mic echo, call-start announcements, blank speaker headings, or mid-word export names.",
+          "tag": "v3.8.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "On Android, Turkish dictation and the Turkish Q keyboard are now available.",
+          "sha": "cdfa3cc456c285c0a3eedf5620d193e594c0f2c0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Android keyboard: a Portuguese verb after a pronoun or \"não\" stays the verb (\"ela pratica\", not \"prática\").",
+          "sha": "f5357b8f1421742b836664ac9c17e2702f4c7bb4",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On macOS, the settings window's traffic lights are now inset from the corner.",
+          "sha": "3e0b6cb22cae6b3b4ddfe6f1d5e068af8caae778",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Recording Options sit on the capture bar, with H.264 by default and sharper playback.",
+          "sha": "5d2efd29e0add529a5f239002bb775e1a8e4e181",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "General now has a Control with an agent card, and Hex.app puts the hex command on PATH.",
+          "sha": "5c29e8d0c7f743823c3ea703edd761985d52c4e2",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "In Labs, a finished meeting can be transcribed again in another language.",
+          "sha": "687607537b2811c9ce6b7694671c4d829f2a5245",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "The cancel shortcut now works in every trigger mode.",
+          "sha": "36b501ac8e7ed13bb981743a224035e335b31893",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Downloads now reuse network connections and grow download pieces.",
+          "sha": "97e0a979f16154ba11a91ca291ec5b47688e2a6b",
+          "topic": "Performance"
+        },
+        {
+          "kind": "New",
+          "text": "On Android, Labs adds Emoji favourites as a pinned row above the picker.",
+          "sha": "275bd4f08d12bc4b0cb83aa426d41be7081540f4",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "New",
+          "text": "In Labs, each extra dictation shortcut can pick a mode.",
+          "sha": "1de08d24847a3439e0ae3435fb39b31abac85e30",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Deleting a downloaded model now moves its files to the Trash.",
+          "sha": "0513526f97e61b031f00c8ad89d7c13a95dbeeb4",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "In Labs, History gains compare and transform-and-copy actions.",
+          "sha": "68f866e9c77bfd86b2b4b6d32f6a9fc207768a78",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

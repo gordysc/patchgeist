@@ -578,6 +578,72 @@
           "sha": "84bda027d3b8a32f757a6dbed1058d2da94c1d25"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 59,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "One Kept menu with retention, Keep audio too and Clear all history….",
+          "sha": "7b1dfb0c7de32e0c700d31082f572bcbfd9d9201",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Internal docs and screen checks were extended to cover window and site cases.",
+          "sha": "a193abe459e91b9e563fbee2fe142b11dfaff35d",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed history search performance.",
+          "sha": "d0d1a62f92b67ce508538c51a8bfba8c7e6e6cf6",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "New",
+          "text": "Clicking a screenshot card opens a floating editor with pen, arrow, box, text and crop tools.",
+          "sha": "b729aab22ed632f55ef88c3ee9dcbb847e6e0526",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hex now reads the window title only for script transformations.",
+          "sha": "2c31a3c69dd20afd6c7331d406a1a9c8adbb0a23",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "New",
+          "text": "The picker now shows one action row per model, without labels that repeat the bold value.",
+          "sha": "766b8743daa7271b2d11528df5a1b9605afbad95",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Windows, Hex opens with no console window or white flash.",
+          "sha": "6cfefd3cd1afe32b1a533aa48a7a229f2f8360b0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Screenshot capture shows a crosshair over any app, with a size readout beside the pointer.",
+          "sha": "aefec7fa4740ec57553151ba79aedb4359a1417d",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed foreground app context capture and accessibility handling.",
+          "sha": "e56afa8daaf68a0c988da3a9a91f00879a8d0006",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "The logs folder and its files are now restricted to their owner.",
+          "sha": "3bd22f33ce0a7ab38e66fdb0f68213a8de20b0a0",
+          "topic": "Files and search"
+        }
+      ]
     }
   ]
 }

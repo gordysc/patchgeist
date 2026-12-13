@@ -201,6 +201,42 @@
           "sha": "c246ba9f072dacb6d5cfa0aa22b4c51402a21362"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 17,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "On iOS, Hex now has a dictation keyboard.",
+          "sha": "ff540ed0ae052c543c0a1a1e2d0c67e5d4c7bedd",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Apple Speech transcription to be more robust.",
+          "sha": "14787afc7be1ed8e4b5b80c2220e0a44e4f354cb",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "The Hex website is simpler and now shows Linux status.",
+          "sha": "81df3f937a003fa103200e6dfc569ba0163703f7",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Added a Hex marketing website.",
+          "sha": "2ac791d85930776c623e71fda1b34ff6d6d2a4d3",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "On Linux, Hex now has signed automatic updates.",
+          "sha": "b20414eaca5214b92fb3970b8540d6e1b9e34d0e",
+          "topic": "Desktop"
+        }
+      ]
     }
   ]
 }

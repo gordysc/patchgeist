@@ -578,6 +578,72 @@
           "sha": "71dc43cd15162a4a66f9ddc38997ec95c6125295"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 50,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a Labs keyboard shortcut to start or stop recording a meeting.",
+          "sha": "c7bf4b038ed666b1f74722de351a36f95fa7d25f",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Annotate scrolling, History and Paste Last scans, and dictation memory use are now kept within limits.",
+          "sha": "4bceda2a5b14bf6a3d155ac40f861efe3215fdd1",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Android adaptive touch so it learns only from typed words a dictionary knows.",
+          "sha": "b8f4b543a40ed3367288a050470773f2206c3c66",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "Meetings scans, History syncs, HUD timers, and menu bar work no longer compete for frame time.",
+          "sha": "87e4231d8514db1374bc0fd9ccad5c6d88043304",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Windows, UI polling now runs only while visible, and GPU memory is freed on closed or hidden windows.",
+          "sha": "b8bcaae5a98b34c2a2bcb3886ab2ac5bec5f7dbc",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The command line can now turn on a model's Labs option and choose the model in one step.",
+          "sha": "c82132b14d533971f6725eca58988c2e5b38503c",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Malformed file paths on the website now get a 400 response instead of an error.",
+          "sha": "9f1ace386c7f50a6b04e08ae95ba3f69d314a44e",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "New",
+          "text": "Added a Labs option to mute call playback and alert on watched mentions.",
+          "sha": "bf77ce94609db48cd11665026d11b1c43c51edcb",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Live rolling meeting transcripts now stay fast and current during long calls.",
+          "sha": "e162f05012ceca7fb4609b4cccdb340c00af7fb0",
+          "topic": "Performance"
+        },
+        {
+          "kind": "New",
+          "text": "On iOS, the keyboard has a modernized vocabulary and swipe patterns fitted to each key.",
+          "sha": "b174c41f60c4e06052a89055d2693eea7f366658",
+          "topic": "Mobile"
+        }
+      ]
     }
   ]
 }

@@ -326,6 +326,96 @@
           "sha": "b0e6b20c66c49e09a3a0ef489822d10f738b58ff"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 106,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "In Labs, Annotate lets you dictate while a capture records.",
+          "sha": "38660ca1dd8d52fc211a985a1de1d159f8a65910",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "On iOS, the Paste from Other Apps notice and app Settings card are now tappable.",
+          "sha": "c7e0ee11a653035da3a2cae33f11dc994289bacf",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed row actions and card content so they stay clear of scroll bars.",
+          "sha": "4e36612718a3a78c8fa2f7a12ba572a99de44620",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "New",
+          "text": "Screenshots Export now asks where to save, and recordings dim around their target.",
+          "sha": "6b48f9dcff01050f70cc3e36e4ba006cd2b6e6df",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "English typing now treats contractions as common as their words, and covers chat and tech words.",
+          "sha": "3f35348581646950fbda3431eecfac08e0b7fb1f",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Android typing quality is now checked per language against a held-out replay.",
+          "sha": "afd7da22432dc8902bdc36908457526b403632b7",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Android keyboard changes emoji panel memory, the Hex menu, auto-capitalisation, and French touch geometry.",
+          "sha": "7ed860ff6343667c21d86984e8b189933c058dd3",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "On iOS, the keyboard's speech model starts downloading once Hex's own engine preparation ends.",
+          "sha": "87de910fe0f6bed4b80f77533d568952f9fd893c",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Transcription drops Russian Whisper credits and corrects vocabulary spellings.",
+          "sha": "c34d9b1e27d7c778fd7842c9be8487149e27cb62",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The setup sheet's Speech model row shows only the language; home says Dictate after a microphone failure.",
+          "sha": "fbe5fd56ea18e766a6f5f9f86834eb0d78d690f1",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Android keyboard no longer crashes when a second finger lands on the symbols page.",
+          "sha": "593137ed8908fc47ec9479ef05cf3adcf7b649ac",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "On iOS, Keep mic warm now defaults to Off, and hides where the keyboard dictates by itself.",
+          "sha": "bd8da457098f83effaf977352ad20540b0be7543",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Android app setup takes fewer taps, and every feature gets a settings row.",
+          "sha": "14381df1c5adc1a44d0e287c7a01dd35020ed6e9",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "New",
+          "text": "On iOS, an experimental Greeklish option is added for Greek dictation.",
+          "sha": "3bb5e5702d8cdf0abf44f6de2af867beedd7b47b",
+          "topic": "Voice and media"
+        }
+      ]
     }
   ]
 }

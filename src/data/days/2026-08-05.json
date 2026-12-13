@@ -462,6 +462,18 @@
           "sha": "806fbd43676b1012091a94f0462ae793b000adc6"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Permission onboarding is now draggable.",
+          "sha": "c4bea3e47170c16148cb7623a584d6712886e3d1",
+          "topic": "Editing and input"
+        }
+      ]
     }
   ]
 }

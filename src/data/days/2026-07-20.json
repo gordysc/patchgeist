@@ -297,6 +297,18 @@
           "sha": "6c5e0bbd747065ed2cd82b3e0a61fc66321630a3"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Keyboard recording now starts on app handoff.",
+          "sha": "745dc916853f8bb6aa7df640ff10cef0d613dadc",
+          "topic": "Editing and input"
+        }
+      ]
     }
   ]
 }

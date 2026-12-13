@@ -244,6 +244,24 @@
           "sha": "bc95c4f84fd6922d151796ca380103574eba1904"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Settings can now delete downloaded transcription models.",
+          "sha": "255f12fac993ca99f18f4a68139b603beea308b5",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hex now tolerates an Escape key grab conflict on the X11 listener.",
+          "sha": "0207c1281a9b8c5ac22931e7632211d49a824e50",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

@@ -991,6 +991,69 @@
           "sha": "3191584193d9637b298d6f3b3078e5b1bd7bec3a"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 26,
+      "releases": [
+        "v3.8.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Windows update relaunches so Hex reopens cleanly into the active desktop session.",
+          "tag": "v3.8.1",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The Agent setup sheet lists OpenCode first and adds one-click Install all and Update all, fitting without clipping.",
+          "tag": "v3.8.1",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "In Labs, Only my languages limits Auto to the languages you choose.",
+          "sha": "4558d1bdb23c20790afdd2bc9cf0e60c5766554b",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "Your own its/it's fixes lean autocorrect; one undo no longer blocks the word.",
+          "sha": "ae4212f8df3425bb647c8dffb237b6c104b004e4",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Transcription now drops Norwegian Whisper subtitle credits from output.",
+          "sha": "5f009c91640a81c1442cc560d1c3a8433e5c8c58",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "In meetings, audio import falls back to the transcribe decoder when Core Audio stops partway.",
+          "sha": "f3db8e8a98136edae346ecd41e39ab7549c8249c",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "Cleanup now applies to English dictations while Language is set to Auto.",
+          "sha": "83deabf8bb9fe4040ba4042cd6285dcc22059d54",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Fixed",
+          "text": "An old lab key beside its new name no longer resets every lab.",
+          "sha": "794a520cbf457b2c5689e55626cab96fb7dcbbf8",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Add model file can now import Granite Speech files.",
+          "sha": "c9c3a04963ebc826ade978f3edcbc3332cbb46bc",
+          "topic": "Voice and media"
+        }
+      ]
     }
   ]
 }

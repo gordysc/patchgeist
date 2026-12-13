@@ -738,6 +738,48 @@
           "sha": "1fd190940325eb0e1b4037d82c397ae8096bd308"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The sidebar footer now shows a version line and an update check aligned to the right.",
+          "sha": "afdcd340ae1bec9b2fc1d617b6aac3b1215a6731",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Android, Labs can put recent languages first in the keyboard.",
+          "sha": "ecd8b476f334295f057917920d66a5891e9138dc",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed empty meeting tracks so they write a plain mono float header.",
+          "sha": "b09efa75e0becc094ecad1067b54ea73dd21279e",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Windows, the front window is logged when hooks go silent, and re-arms skip only known elevated windows.",
+          "sha": "07a7d5389a15e36a4b61e73a28f05bc9f9ece204",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "On Linux and Windows, Labs offers smaller model files when the speech engine runs on the CPU.",
+          "sha": "61e701856bc25a3bf8cb5b5dbbd5d81f5b3301cd",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Windows, an interrupted dictation is now kept instead of discarded.",
+          "sha": "57bc7f042dce3e928babb9105b79ea4ff9de7cd2",
+          "topic": "Voice and media"
+        }
+      ]
     }
   ]
 }

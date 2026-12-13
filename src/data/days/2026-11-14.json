@@ -257,6 +257,48 @@
           "sha": "8478b345b4348f31768d0b43006201cd5b4e9299"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Settings lets you turn a shortcut off with Backspace, and shortcut rows have a quiet Reset.",
+          "sha": "214de68edc37cf390f8897e53a7d9e400d53909f",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Clear now covers raw and paste-last shortcuts that share the dictation shortcut.",
+          "sha": "86d033b8f59ece237f1caa8ae6fcafbd4717d24e",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the YOLO mode app picker so it floats and closes like a menu.",
+          "sha": "4db6414ae28430329b847e3fbf42293ef9727b20",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "New",
+          "text": "Added a shareable page and link card for every lab on the website.",
+          "sha": "c6b738bf52195034b5365e79fa85abfc0ac6a0ad",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The website measures main-thread work during idle time and animation.",
+          "sha": "c48ad4f40b6c42eab00692f89be185d7271c0038",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "New",
+          "text": "YOLO mode now presses Return after long dictations.",
+          "sha": "4dda1cb6ca4479ad2a1d16a3c90eaa51145f118d",
+          "topic": "Voice and media"
+        }
+      ]
     }
   ]
 }

@@ -397,6 +397,45 @@
           "sha": "4d36801fdbc0b6b97c497c6c1820005477b9aa6d"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 9,
+      "releases": [
+        "@kitlangton/hex@0.2.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The Effect client now supports newer releases and uses the current tagged-error API.",
+          "tag": "@kitlangton/hex@0.2.2",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Commands now support application deep links.",
+          "sha": "d286ba963f5fc92634fde3d04f4d2c1eafadc0b9",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The capture shortcut now requires explicit opt-in.",
+          "sha": "71ab700991c3c70224ac665746866d794e634f75",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "On Linux, Hex adds wlroots Wayland support and Nix packaging.",
+          "sha": "be9c368a00e20fb760cd5b26e43a6f0ebd43dbb6",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed startup audio recovery and updated the Effect SDKs.",
+          "sha": "e1637536fc9d7c18000500b80cd250ace79c26f1",
+          "topic": "Voice and media"
+        }
+      ]
     }
   ]
 }

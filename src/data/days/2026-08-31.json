@@ -362,6 +362,39 @@
           "sha": "724641c6a21705f7c28757406c7eae727bdc3213"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 6,
+      "releases": [
+        "@kitlangton/hex@0.3.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Added a model-bound create method that accepts a model, a language, and a progress callback.",
+          "tag": "@kitlangton/hex@0.3.0",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "New",
+          "text": "On macOS, sidebar updates now appear and Settings clipping is fixed.",
+          "sha": "3824eb02f024827de5eb65ec9dbb2e21a74c5b13",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed OpenCode discovery of V2 installs.",
+          "sha": "4240702895826d7f91d08550f08adb00cc9832a0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "The SDK adds ready model-bound transcribers.",
+          "sha": "c5bffe32fae6f5b8cbba0bf4ff359c2af19c20d1",
+          "topic": "Agents and automation"
+        }
+      ]
     }
   ]
 }

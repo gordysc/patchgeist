@@ -466,6 +466,60 @@
           "sha": "ba894dd17dfe6d5c2fb12ad6aa51cf89e596a99f"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 33,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The menu bar item now has room for the meeting timer.",
+          "sha": "e5efb1c7ecba542bd1449cd59864c2aca70f7d36",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Say when live typing and live text can't show words.",
+          "sha": "450714e51464ba80af3c3b99ff4b3f564a67fd94",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "In labs on macOS, Hex improved its screen vocabulary feature.",
+          "sha": "2174ea29805f107fb2fd82a2ff1798ff73c53eaf",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "In labs, a voice prompt lets you speak an instruction to rewrite one dictation.",
+          "sha": "74e8914261110e319f31c249c9eb4ef3d3aba0fd",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fit the keep-open choices in their card.",
+          "sha": "8c900e86a0e765e71d32f8a347afabde6d408588",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Linux, the capture view now names why a capture has no screen.",
+          "sha": "9ca6bf8d77c3d7b673fb4de698feec7438816ea9",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Share correction order and keep stop-time context (t1534).",
+          "sha": "a3e786db6743a80cbafe8b7a1e964b797144f67f",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The meeting recording pill now reflects only the recording and its setting.",
+          "sha": "05bce705c154f78d00fcb378a054c1b97bad2ded",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

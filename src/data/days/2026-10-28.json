@@ -373,6 +373,84 @@
           "sha": "34bfd9bbd78ed9b7628033d3207819c76d25576c"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 83,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Modes can add transformations from a plus menu instead of an inline picker.",
+          "sha": "af15035c22fc4698872a9a6892a6ea743a6579eb",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Input Monitoring is no longer needed, since Accessibility covers the shortcut.",
+          "sha": "7009a070259514387bf2e985a317b36506846bed",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed screen recordings so they finish before stopping.",
+          "sha": "7727ce0af300a3d3e3fbe511dfb0a72fd2ce20a8",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Captures gain a host-named manifest and a microphone warm-up.",
+          "sha": "f78c9140dcac7cb1fc611b7ce3e5ecf96060a4ab",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "Screen recording on macOS now uses a shared library.",
+          "sha": "bb2f56263c5a8a5c9842ac1f3843deb3278341c0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Rune-only desktop build drops GLib, the tray icon library, and Hex own file dialogs.",
+          "sha": "f89fcd51996222ce58ed2f8aa9e65b7a22daef71",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Find text replacements that overlap a rejected in-word match.",
+          "sha": "4c9141d6e9c28f7be174857d7de10364b80d6bd0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Settings sidebar now uses Lucide line icons.",
+          "sha": "e9e183cacb62017efedc7a154f2397254073285c",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "The dictation HUD and capsule now sit the same distance under the menu bar.",
+          "sha": "9b8d30dc520f5c84200cd1bef8c1378b2512e0f1",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Deep links can now open a specific story in the playground.",
+          "sha": "317b9bf8e334ca6e601a070cc0ac351e19ae9b81",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "On macOS, the installer window now shows Hex keycap in its layout.",
+          "sha": "8184e51aed24cabf8ff91a7ce6f60c4484c91866",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Added a Sounds setting to choose Signature or Classic feedback tones.",
+          "sha": "e0e62dfd575ad681d1b06b2a48dc1c07856cc320",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

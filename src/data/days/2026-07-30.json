@@ -363,6 +363,48 @@
           "sha": "a49f1c97e631539b68bad63cc7e0a7a403f88e4d"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 26,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Hex now releases the microphone while idle.",
+          "sha": "62a9d0b3b3a43714e8fc2684efe7790c5dbc9e80",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed microphone transitions when Hex goes idle.",
+          "sha": "92c60cf87f5a8b65d1821102df0a9a7562c9a046",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "Hex can now import preferences from the Swift version.",
+          "sha": "cf68caeceeeab71cb9ed559a3ba255b882dd85d1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Transcription can now detect the spoken language automatically.",
+          "sha": "d9e5066ce7a163fae469122bdcc8d9323271aa87",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the double-tap-only option so it appears contextually.",
+          "sha": "9de2659fc1872a146cdd4d0e73ef3023d4c10e48",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hotkey side selection now animates.",
+          "sha": "2ed42d985843e812c3c3b90849927e44101ecbd8",
+          "topic": "Editing and input"
+        }
+      ]
     }
   ]
 }

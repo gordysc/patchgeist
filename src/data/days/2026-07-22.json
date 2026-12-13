@@ -312,6 +312,42 @@
           "sha": "5b9d43b55094bebc22b6321df24d61a43c86676b"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added configuration for the dictation voice protocol.",
+          "sha": "413ac96c760b58110af85b4be428f4f4cbd45b23",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed transcription so voice control audio is excluded.",
+          "sha": "90ce76407992e11dfbadf5a158ee693ec5205315",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "Personal commands now appear in Settings.",
+          "sha": "2f3927a1c8944e6e3a6ac3ccd80a96a38762a29b",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "The voice command catalog is simpler.",
+          "sha": "c92f509f16ea38296e99c47dbc3918e8a35e58cc",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed capitalization of dictated text that had been stripped.",
+          "sha": "4108076b9d06408e865eff72e2b0fe3d5ea63dc8",
+          "topic": "Voice and media"
+        }
+      ]
     }
   ]
 }

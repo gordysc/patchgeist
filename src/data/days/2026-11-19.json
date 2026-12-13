@@ -468,6 +468,60 @@
           "sha": "047f631ee928cc2eec8037b2fa8b8b38c3eac992"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 48,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The meeting listening field now widens across the open header.",
+          "sha": "a5e6144056962bc1048c8071683f4715608a02ca",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Windows, a silenced keyboard hook is re-armed and lost shortcut releases are repaired.",
+          "sha": "643563378dfd464cf1011c510c381752a8d620c8",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a crash when the full keyboard opens on iOS.",
+          "sha": "b786299a7b9bdd1d9cca4b7d3ad6ccd7a806d25c",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "On iOS, the keyboard dictates without opening Hex, and adds suggestions, autocorrect, and Paste.",
+          "sha": "359b7c4d9e8140659ecd2830e6fff14059f561a2",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Linux, Wayland windows now have rounded bottom corners.",
+          "sha": "a9f992004ff17646f1a1b108d765e2e233d60e2f",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Finished meeting captures now snap to the window they were resized to.",
+          "sha": "3e987bc1509352c638c999b6af2bf25907d8b9c9",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "The keyboard's blank Paste control is now a Paste chip.",
+          "sha": "d02d8515d643385b9326010ea28a147676f91489",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "Added an experimental Translate what I say option.",
+          "sha": "2c80cd400dc19f285a132fd912fecc9d2d86cbd5",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

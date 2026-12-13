@@ -346,6 +346,69 @@
           "sha": "6866b9442c7dbaecfe5ede3b1e9c49fa778513f3"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 10,
+      "releases": [
+        "app-v2.1.18"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The recording HUD stays visible over other apps in native fullscreen.",
+          "tag": "app-v2.1.18",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed pasting when Hex starts with a non-Latin keyboard layout selected.",
+          "tag": "app-v2.1.18",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Dictation stays available when recording sounds are slow to start.",
+          "tag": "app-v2.1.18",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Voice Action now discovers current and older OpenCode V2 services.",
+          "tag": "app-v2.1.18",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Modes now has an optional no trailing punctuation transformation.",
+          "tag": "app-v2.1.18",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Modes now include a native trailing punctuation transformation.",
+          "sha": "df307e58a44cd2b2eddc3b7352381c6cd8ab9641",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Linux builds now install libudev development files.",
+          "sha": "0d31fc38641236e978a995790d5b84a3ecf40310",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On macOS, shortcut letters are now filled in on non-Latin keyboard layouts.",
+          "sha": "34846004f58f950bfc56ad8431376b39f4dc9954",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the dictation HUD so it shows over other fullscreen apps on macOS.",
+          "sha": "485c4a48bede2120710fb30383e11b264a84cc5a",
+          "topic": "Voice and media"
+        }
+      ]
     }
   ]
 }

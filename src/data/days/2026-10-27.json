@@ -527,6 +527,78 @@
           "sha": "536581c0041b8171dffc5e7567c2f066553214ee"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 78,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a playground experiment that runs Rune playground inside the Hex window.",
+          "sha": "b7843594d2884d45665b02f960d2e74febe8a6c1",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "The microphone field shows System default, with the device name in faint text.",
+          "sha": "9b10a042abdf4620039e44a19e58e1afa7b089d8",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the Command-Tab press resync after review.",
+          "sha": "cd2edb9f65fee1bd152804a5f41c3d8ca2ffd189",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Undo is now click-only, Escape is never claimed after a send, and sends hide when the Undo window ends.",
+          "sha": "e2e5b1df87830eb24afd3ab9e1fe0b6bb45ee6ae",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Dev channel fixes: package installs hide the channel row, and redirects stay on the service files.",
+          "sha": "00f670adfe046d942b58a0fc41c82966c77f784f",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "New",
+          "text": "Added a Dev update channel in Settings, plus a download link for the newest Mac dev build.",
+          "sha": "a885ac0315c87291fc9d5e2568cacef638955334",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Scrawl pane Screen Recording Allow button checks first, then opens the permission guide.",
+          "sha": "cb5c25d92535dcb5f2cc09088c5fd8318c40b257",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The microphone switches only when idle, meetings follow Settings, and retries are quieter.",
+          "sha": "71cc3198069172966f88869742b74707da57dcf4",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Clicks under the capsule panel now count, and Paste never goes into Hex.",
+          "sha": "063f5919a43b7536a9c6900d785d265d5b85bd78",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hex reads the host answer right after a platform request, and translates Screen Recording rows in every build.",
+          "sha": "0bf7f4b7a9a2f898c1cf8327a130d6e9820e9e83",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Dictation no longer sends the chord breaker to the focused app.",
+          "sha": "02a17ce4fcc82bbde923e6d1ad7ab27d96e7fcc9",
+          "topic": "Voice and media"
+        }
+      ]
     }
   ]
 }

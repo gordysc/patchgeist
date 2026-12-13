@@ -423,6 +423,18 @@
           "sha": "39b7da2ee8ef92763595cf28ea30092710c34322"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Parakeet Unified English is now the default model.",
+          "sha": "62f06ac2d0365704db2f1791d98446c15d414700",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

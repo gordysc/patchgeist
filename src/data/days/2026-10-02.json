@@ -459,6 +459,75 @@
           "sha": "8542feb84ef435eb59a62fda6275df6efc2b6d85"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 6,
+      "releases": [
+        "app-v2.1.23"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "AirPods and other Bluetooth headsets now stay in high-quality audio.",
+          "tag": "app-v2.1.23",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a locked dictation that occasionally ignored the shortcut.",
+          "tag": "app-v2.1.23",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Settings window now stays in front when you turn off Show Dock icon.",
+          "tag": "app-v2.1.23",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Administrators can now turn off in-app updates, including Check for Updates.",
+          "tag": "app-v2.1.23",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Settings now opens without loading the diagnostic activity log.",
+          "tag": "app-v2.1.23",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Launch at Login status is now checked off the interface thread.",
+          "tag": "app-v2.1.23",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "OpenCode installs made through Vite Plus are now found.",
+          "tag": "app-v2.1.23",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "On macOS, administrators can now disable in-app updates.",
+          "sha": "3b9d29a10d8e436bb637f2316498c83b22ddbf8e",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On macOS, the Settings window now stays in front when the Dock icon is hidden.",
+          "sha": "935c713df9ab03c58d3996df36abe532d7963d07",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On macOS, automatic microphone selection now skips Bluetooth headset mics.",
+          "sha": "428ed474dd95a6b83fbae969acc5fe1b3cdedaf1",
+          "topic": "Editing and input"
+        }
+      ]
     }
   ]
 }

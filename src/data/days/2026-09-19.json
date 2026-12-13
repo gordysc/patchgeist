@@ -330,6 +330,33 @@
           "sha": "59ad3de65441f7ee360bb5fd0707d69aee386fde"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 3,
+      "releases": [
+        "app-v2.1.20"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "While you intentionally record, Hex now uses a native macOS power assertion.",
+          "tag": "app-v2.1.20",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevents managed-device executable policies from interrupting dictation.",
+          "tag": "app-v2.1.20",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On macOS, idle-sleep handling now uses native system assertions.",
+          "sha": "61d401a32721b815dd94cfbb9d90cbc455eefcb5",
+          "topic": "Desktop"
+        }
+      ]
     }
   ]
 }

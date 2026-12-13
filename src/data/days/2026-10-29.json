@@ -648,6 +648,84 @@
           "sha": "12469cdb56c17b89f93c3968e2644277fa3c7f45"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 76,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The playground has a folded story tree with a link for every HUD and capsule variant.",
+          "sha": "4e30bee94b8af6bc8e71188992adeb187abc1b8b",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The capsule's level follows the speaker, so a hot microphone no longer pins it still.",
+          "sha": "a03385c5a64994eeb173250cec522ace98bdc957",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the dictation hotkey settings.",
+          "sha": "d0891dc47d8dfbd3026b52317ac5806e31d3c0ea",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Linux, the window floats on tiling window managers again and can be resized.",
+          "sha": "68ef245cc3adba2b8a2c7a10ca01bd6147f8139f",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Added a repository policy check for pull requests from the issue pipeline.",
+          "sha": "3f1582985b7c89724ed81fa0691f4a23c6d4f2a2",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "New",
+          "text": "Added the Underdog Bark Pro and Clean transcription models.",
+          "sha": "fdd6ccdc4ad921a200256fe52ea08d6ec3d0f74e",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Settings now allows shortcuts that use mouse buttons.",
+          "sha": "3d6ee8f5c84212b57efaf6cf0d08aa67ce250e00",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "Added Ukrainian as an interface language.",
+          "sha": "0f65f14a7598b3e30e7be70753d6bd7f1586e618",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sound set picker you can audition.",
+          "sha": "9fd14700fa06ef9200b8320287c56dd69ba9446f",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Linux, captures forget a refused screen choice and ask again.",
+          "sha": "51263244d739d0d89e09dd811d950e6d86ff537d",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Added Bangla transcription, and the picker now names the language it saves.",
+          "sha": "02ccf96b1bc37012529a77e81621646578c6a81a",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Linux pastes so the previous clipboard contents are restored.",
+          "sha": "83e08259095dbd5ca7b763bb32ce75214e3dc2a1",
+          "topic": "Editing and input"
+        }
+      ]
     }
   ]
 }

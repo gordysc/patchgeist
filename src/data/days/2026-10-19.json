@@ -320,6 +320,111 @@
           "sha": "b087b286c09ad5e7143d87be042786632f280c66"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 27,
+      "releases": [
+        "app-v2.3.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Added a Windows beta for x64 and ARM64 with hold-to-dictate on Ctrl+Space.",
+          "tag": "app-v2.3.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed dictation pasting nothing into web pages in Chrome 155 and 156.",
+          "tag": "app-v2.3.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Dictation now streams on macOS, Linux, and Windows, transcribing as you speak.",
+          "tag": "app-v2.3.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "English dictation now uses Parakeet Unified English, the streaming model.",
+          "tag": "app-v2.3.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "The model picker now tags models that stream with a Streams label.",
+          "tag": "app-v2.3.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Transcribe during pauses is removed, since streaming replaces it.",
+          "tag": "app-v2.3.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Meetings stops labeling the other side's speech as You.",
+          "tag": "app-v2.3.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Added a Shortcut mode in Dictation settings, where holding the shortcut dictates.",
+          "tag": "app-v2.3.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Added a Recording indicator in Behavior settings that shows the dictation pill.",
+          "tag": "app-v2.3.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Added an Interface language setting in Application settings, starting with English, Chinese, and German.",
+          "tag": "app-v2.3.0",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "New",
+          "text": "Shared window strings are now translated, and Interface language is offered on every OS.",
+          "sha": "e757abbce37dd99aba580e8afa4b76990471def4",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Settings no longer crashes on Wayland when it closes or gets focus before a keymap.",
+          "sha": "e17e231ba8e3804f9dc09cfba8440bc950ef552e",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Added Voice Action on Linux.",
+          "sha": "e5c3e3d4cae98b69d8f89fd4d52ae20633fc7d14",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "Paste last and Double-tap are added on Linux only.",
+          "sha": "083179900e85c1e23bb3a13591957eade092d79e",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "Added a guided first run with a practice step.",
+          "sha": "e263fb3ef062f99c9e920606f3d5cac2614fe4ea",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Marked the streaming model and polished the design system.",
+          "sha": "41fb3e2a16d659ac7dc4a37ea11d220c49ef803b",
+          "topic": "Agents and automation"
+        }
+      ]
     }
   ]
 }

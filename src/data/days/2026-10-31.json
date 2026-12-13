@@ -310,6 +310,183 @@
           "sha": "a64724dc6a3aede02f9f0bf2217746e8ec537347"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 134,
+      "releases": [
+        "v3.0.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "This release adds new speech models, including Underdog Bark Pro and Clean, and Bangla.",
+          "tag": "v3.0.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "On macOS, Hex is now signed by Anomaly.",
+          "tag": "v3.0.0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Windows, the installer is a new app listed under Apps in Settings.",
+          "tag": "v3.0.0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Linux, reinstall with the command on the Hex page of the Anomaly site.",
+          "tag": "v3.0.0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "Voice Action has been removed.",
+          "tag": "v3.0.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Spoken commands are gone, along with the Moonshine model they used.",
+          "tag": "v3.0.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "The settings window is new and looks the same on macOS, Windows, and Linux.",
+          "tag": "v3.0.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "A new recording indicator appears on every operating system.",
+          "tag": "v3.0.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Vocabulary lists names and terms, and can be edited under General in Settings or from the command line.",
+          "tag": "v3.0.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Shortcuts can use both Option keys together, or a left or right modifier key.",
+          "tag": "v3.0.0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "A new set of feedback sounds is available, with the old ones under Classic.",
+          "tag": "v3.0.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "On macOS, Hex can lower other audio to a volume you choose while you use it.",
+          "tag": "v3.0.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "On iOS, the stage motion is continuous, the UI has no strokes, and a Home Indicator swipe cue was added.",
+          "sha": "eadcd5eb3d67671badce195c266f28b84874bd3e",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "Labs adds a settings window shortcut to paste the last dictation.",
+          "sha": "37c5dcdf81e3438ed4dad0396bd704c6b59d6eeb",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the microphone settings documentation for Bluetooth headset behavior.",
+          "sha": "f7898528b6c367d0b1f1b030b9eb9b6e7af049bc",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the settings shortcut status for Linux portal global shortcuts.",
+          "sha": "29e0f539cc4a91a7dd1b172ff69ed4b42b1efc55",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Meetings are kept for 24 hours by default, and older meetings stay until you choose.",
+          "sha": "2fdb55ba8ed708c33bcabd93ff631fbd924acb5c",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Release file names are now lowercase, and the README lists downloads by channel.",
+          "sha": "8a130e63e5853513fc1634c69d678c1aa6adec58",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed an issue in the settings window.",
+          "sha": "39800c38005d28569171437000dcfea56da594d3",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Windows and Linux X11, the speech model can now switch with the keyboard language.",
+          "sha": "8e51c42d280a391867ffb51249b4d738a24332da",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "Legacy download and website redirects now run through one shared Worker, and local build state is no longer committed.",
+          "sha": "d96bd1c59190f6fcf6bc5dfc1d51300a623924ba",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "New",
+          "text": "On iOS, the Dot Scope bar now spans the full width and shows the Hex mark and a swipe return cue.",
+          "sha": "734cfd535137b96466ed8181a46312e578c58dc3",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "New",
+          "text": "Meetings can now be kept for 24 hours, 7 days, 30 days, or forever.",
+          "sha": "a67a4b7d8123b500290806648381c5ce61d104d6",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Live text and Playground settings so changes apply immediately.",
+          "sha": "c995f9a6e7f6743af95bd078ed18dd68c7a0c6c2",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Annotate screen capture and the dictation hotkey on GNOME Wayland.",
+          "sha": "eef51da7e0d9ebe362426df194c04cd179d42dee",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Home Manager module now supports declarative settings.",
+          "sha": "d2b2fd1a8980356db41fbb80bdf3bdf4992b4324",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Labs now has a shortcut recorder for modifier chord hotkeys.",
+          "sha": "01f42bde3b5bc75f540a6e4fb71d0556dfd5cf10",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "On iPhone, the GPU Dot Scope now works in the app and keyboard, and settings text is trimmed.",
+          "sha": "768a494baabf145a0f6e8fbcff068ddf67059283",
+          "topic": "Mobile"
+        }
+      ]
     }
   ]
 }

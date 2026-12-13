@@ -416,6 +416,72 @@
           "sha": "4007b6bce59e418080af04aa924bbd5e832808bd"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 81,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Hex now has its own page on the Anomaly website, with its files at a dedicated path.",
+          "sha": "c88793b11ad134bf0db4d62f8958d91c73922e13",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Say no dictations match when a History search finds nothing.",
+          "sha": "9404946e8e01b1127af6ff20fd6e863f9c13b4bc",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Anchor seams on a shared word, publish pending words at Stop, keep untimed text, paste recovered text.",
+          "sha": "2a6776772f42b4842214b80aa22e57c8ab03330d",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "Meeting calls can now be set to Always record per provider, and the consent line is removed.",
+          "sha": "4091bdf861cbb142fce2065a039a2e8ca5016e7d",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "On Linux, the Hex window is fixed-size and floats on tiling window managers.",
+          "sha": "94aae5ad1f67b539b0a467f3ee92620cfe17918f",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "The Rune recording capsule now has Copy new and Copy all actions for meetings.",
+          "sha": "348f049b9cbb32e3368adc4a5bae297e79261dd7",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Languages that Qwen and Parakeet handle weakly now route to stronger speech models.",
+          "sha": "e02ef4aa9dda25cd18aff15ddb919769bcc73566",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed sidebar panes so they select on press, like a native source list.",
+          "sha": "9c54cb7b980e1cc47c9db445a2d4a504edb05111",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "New",
+          "text": "Meeting text during a call now comes from short Parakeet chunks, and the Moonshine draft is removed.",
+          "sha": "53726a2cc4c13d5fb185d91c3d8c9b942fb4d831",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "Modes now show application icons in the picker, chips, and mode rows.",
+          "sha": "6c9a4bff9db2a79cd0ce547a7a1737cb1a93e1c8",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

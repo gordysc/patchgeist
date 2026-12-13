@@ -516,6 +516,87 @@
           "sha": "e3c2f6375a8dd09101305201440af0a223ddff26"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 17,
+      "releases": [
+        "app-v2.3.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The start sound now plays as soon as you press the dictation shortcut.",
+          "tag": "app-v2.3.1",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a slow first dictation on Windows after installing or updating.",
+          "tag": "app-v2.3.1",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Offers to record calls in Slack and other Chromium-based apps.",
+          "tag": "app-v2.3.1",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "A small floating indicator shows while a meeting records, alongside transcript copy actions.",
+          "tag": "app-v2.3.1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Meeting recordings are kept when the display sleeps.",
+          "tag": "app-v2.3.1",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Added a guided first run with a short practice dictation.",
+          "tag": "app-v2.3.1",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Linux and Windows CI builds.",
+          "tag": "app-v2.3.1",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Added a floating meeting recording indicator and transcript copy actions.",
+          "sha": "3a0b3f9ddc2c99da71d3bdc885651da6b7466231",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The site now answers HEAD range requests for og.mp4 with 206 headers.",
+          "sha": "586cbcf67ce8572843d584dea2e154ec4297bf9b",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed meeting offer detection for helper audio processes, and the menu bar now uses the Hex mark.",
+          "sha": "1958c5b47320752c7ecfa88408a4a5e72314d569",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the start tone so it rings when you press the shortcut.",
+          "sha": "7bfb51dfa8c3c533e25ba4734d0de0dbfcf0b24d",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "The site adds sidechain voice ducking, finale captions, and matched glass fracture and shatter effects.",
+          "sha": "f57a127567b2ffbb90bdcd91b4bf3892e199885e",
+          "topic": "Voice and media"
+        }
+      ]
     }
   ]
 }

@@ -223,6 +223,348 @@
           "sha": "95e103a7bd78953a1b831e9e25c4ca9207bedbc9"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 142,
+      "releases": [
+        "v3.2.0",
+        "v3.1.2",
+        "v3.1.1",
+        "v3.1.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The first run now sets Hex up, downloads your language's speech model, and has you try it.",
+          "tag": "v3.2.0",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Dictation no longer gets cut off after 2.5 seconds on some built-in laptop microphones.",
+          "tag": "v3.2.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "The first run lists speech models already on your computer, so you can skip the download.",
+          "tag": "v3.2.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Added Hebrew and Nemotron 3.5 ASR streaming 0.6B speech models.",
+          "tag": "v3.2.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "The interface is now available in Brazilian Portuguese.",
+          "tag": "v3.2.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The microphone is now one switch beside the picker, and settings explain what each mode means for privacy.",
+          "tag": "v3.2.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "The speech engine has an auto, GPU, or CPU setting, and auto avoids a GPU that has hung.",
+          "tag": "v3.2.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Escape no longer cancels a dictation, so a stray key can't throw away what you said.",
+          "tag": "v3.2.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Windows, dictations no longer pile up in clipboard history, and pasting works in remote desktop sessions.",
+          "tag": "v3.2.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Linux, KDE Wayland hotkeys now work when the portal starts before Plasma.",
+          "tag": "v3.2.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Added Hebrew speech support, using ivrit.ai's fine-tune of Whisper Large v3 Turbo.",
+          "tag": "v3.1.2",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Dictation no longer gets cut off with a quiet built-in microphone.",
+          "tag": "v3.1.2",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Escape no longer cancels a dictation, so a stray key press can't throw one away.",
+          "tag": "v3.1.2",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Windows, numpad and punctuation keys now work as shortcuts with Num Lock off.",
+          "tag": "v3.1.2",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed History so clearing it stays cleared during a background cleanup.",
+          "tag": "v3.1.2",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed meeting detection for calls in Arc, including Google Meet, and WhatsApp.",
+          "tag": "v3.1.2",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The recording indicator now follows the pointer to another display while recording.",
+          "tag": "v3.1.2",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Linux, Hex runs in the background and launches at login.",
+          "tag": "v3.1.2",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On macOS, Korean and other CJK text now displays correctly.",
+          "tag": "v3.1.2",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Left and right modifier keys can now be used as separate shortcut keys.",
+          "tag": "v3.1.1",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hex opens again even when its settings file has a setting it can't read.",
+          "tag": "v3.1.1",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On GNOME and KDE Wayland, requesting and approving global shortcuts now works.",
+          "tag": "v3.1.1",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Linux, a long dictation no longer sits in Transcribing for a minute afterward.",
+          "tag": "v3.1.1",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Whisper Large v3 Turbo now accepts Tamil and Telugu.",
+          "tag": "v3.1.1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On macOS, an external microphone now works with the lid closed.",
+          "tag": "v3.1.1",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Meetings are kept for 24 hours by default, and older meetings stay until you choose.",
+          "tag": "v3.1.1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The Hex homepage now loads faster.",
+          "tag": "v3.1.1",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hold and Toggle can now work together as a dictation shortcut mode.",
+          "tag": "v3.1.1",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "Labs has new toggles, each off until you turn it on.",
+          "tag": "v3.1.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Windows and Linux x64, Hex now needs a processor from 2013 or newer with AVX2.",
+          "tag": "v3.1.0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Windows, the recording indicator now appears reliably.",
+          "tag": "v3.1.0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Windows, paste now works in more apps, including the VS Code terminal.",
+          "tag": "v3.1.0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed starting, saving, and deleting meeting recordings, and the error banner in Meetings.",
+          "tag": "v3.1.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Annotate now captures the screen and draws correctly again.",
+          "tag": "v3.1.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Linux, global shortcuts work on GNOME and KDE Wayland.",
+          "tag": "v3.1.0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The recording indicator now follows you between monitors.",
+          "tag": "v3.1.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hex only talks to an OpenCode that is already running and no longer starts one.",
+          "tag": "v3.1.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a startup crash on some Windows and Linux PCs.",
+          "tag": "v3.1.0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed dictation with a Bluetooth microphone and double-tap on X11.",
+          "tag": "v3.1.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "Added French translations for the transformation trust prompts.",
+          "sha": "5837c23bd271ae21c81f829faf5f830dc1cc4b89",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "On iOS, the full keyboard, Hex key, and recording panel are now behind the experiment.",
+          "sha": "55b50e755fa7908c4950715c5d3773133b869a39",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the quit keyboard shortcut.",
+          "sha": "5a6d3857efc2ec883cfd99d1dc6ddf3b33f515e0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Settings now opens on the current desktop.",
+          "sha": "f77f998e94cb61a934f02c315f9bd43891927eb2",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "Durable writes keep a symlinked file a symlink.",
+          "sha": "f7b67730ec7b17500c445e0b0c1a9c8545959bf8",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Labs adds recent dictations to the menu bar.",
+          "sha": "10d60d377f86d66e69bfac5d3eab665b3d210823",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Long menus and pickers now show that they scroll.",
+          "sha": "780b729d1d4a1fac18efa62bf4487a6cfbebe807",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "New",
+          "text": "Added the Nemotron 3.5 ASR streaming 0.6B speech model.",
+          "sha": "caa29177be12c683fb75899b41123ee90ce77ff2",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the Labs live text plate so right-to-left text lays out correctly.",
+          "sha": "af213a19c63bbba4b867ebb3d1034ec2dfacf644",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "On the Hex website, the option key glow pulses at 30 fps and the idle head sleeps between frames.",
+          "sha": "e22792151f0ad4c81a51e2c61cb2c112e0cf3aa0",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "On iOS, you can now choose and order the keyboard's return apps.",
+          "sha": "4e03fdf344f322672dd805bb0bbe50f8a873ac66",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed pasting dictated text into remote desktop sessions.",
+          "sha": "a01bbe84310e98ba6f03f66170e636b93ea79fb0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed quitting and window teardown on NVIDIA Wayland.",
+          "sha": "74a45d635b02bfee316d8fa6b22a195571f41d1e",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Windows, the shortcut recorder now captures numpad, punctuation, Pause, and Scroll Lock keys.",
+          "sha": "d1fa715388acea3019c040b66b90f77a9f410fb8",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Settings now keep invalid values before saving repairs them.",
+          "sha": "cf588164374ab29280379ff531c184350d30be14",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Brazilian Portuguese is now a regular language, and the microphone has a switch.",
+          "sha": "4894ba6bbfc28c4b21cdbb6c3ebaaaa0a428eaee",
+          "topic": "Accessibility and languages"
+        }
+      ]
     }
   ]
 }

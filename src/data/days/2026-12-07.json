@@ -573,6 +573,111 @@
           "sha": "7ad7f7130b8454c3f1f8b931278df0f34d98ab08"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 26,
+      "releases": [
+        "v3.7.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Added Cohere Transcribe 2 and 2 Nano speech models, with Apache-licensed weights, automatic language detection, and custom imports.",
+          "tag": "v3.7.0",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Disk stalls no longer delay paste or the Return key after dictation.",
+          "tag": "v3.7.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "The desktop window has a cleaner layout, row-sized controls, and headerless setup screens.",
+          "tag": "v3.7.0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "Onboarding has a refreshed first-run demo, and unused arena scripts were removed.",
+          "tag": "v3.7.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Annotate contact sheets are now smaller WebP files with numbered mark badges, and the auto-send hold is shorter.",
+          "tag": "v3.7.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "SenseVoice Small is removed from the downloadable models due to its reference-only license.",
+          "tag": "v3.7.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Live text on cache-aware Nemotron models now updates faster with shorter chunks.",
+          "tag": "v3.7.0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "The meeting status API now returns the confirmed recording ID and a recording's start time.",
+          "tag": "v3.7.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the start tone so it plays only after a Bluetooth microphone sends its first real audio.",
+          "tag": "v3.7.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "On iOS, typing logs now include Smart context and Adaptive touch fields.",
+          "sha": "7b1d428187f2f8b9943b6e8b93db995f3866de76",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Android, Labs lets the keyboard open as the voice bar.",
+          "sha": "55041a72aa2d1e68cc52ba2f624e71592601b2ff",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On iOS, chosen warm sessions now re-arm and ducking works when dictating from the keyboard.",
+          "sha": "a47ca607a9b8da577c78e1538c5620109380eae9",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "New",
+          "text": "Cohere Transcribe 2 now carries a badge for four languages.",
+          "sha": "a0922ebd9a54d1577330d1e84915d97208050539",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "New",
+          "text": "Added Cohere Transcribe 2 and 2 Nano speech models.",
+          "sha": "eaa61598790f283cbaaa6648a8f835e69a78fc17",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "On iOS, Labs adds an opt-in Core ML speech model covering fourteen languages.",
+          "sha": "f1e4d6633e1d5800c02d1ce5d4a2abff9c423d39",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Transcription stops inventing Thank you and Okay lines from quiet audio.",
+          "sha": "fdc7ac86d009f8409d1b6aff4608352504299d1b",
+          "topic": "Voice and media"
+        }
+      ]
     }
   ]
 }

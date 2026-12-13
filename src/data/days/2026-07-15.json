@@ -301,6 +301,36 @@
           "sha": "2ce362f312fd53e44dc360071fa056ad57f8c85a"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added live transcripts for meetings.",
+          "sha": "7c898c12ca86549eff725e886e36fdb64cd56d75",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed window and HUD transitions in Hex.",
+          "sha": "bd61881a0de5f91f72c2a68807ecaaa492613deb",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "New",
+          "text": "Added the new Hex desktop app.",
+          "sha": "64a340a8be0a5c2338503fa5ed2f2c9610535b7a",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Added manual controls for meeting transcripts.",
+          "sha": "3ac9d9f1964832e6a05385f9730ffecb3fc46d6b",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

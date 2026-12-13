@@ -367,6 +367,78 @@
           "sha": "443a9e7abf105be7b9e4bfe77200aebb2d46645f"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 146,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "On macOS, one menu-bar process now hosts the Rune window.",
+          "sha": "e74f2005f29319e7f08c2713409e4c323840f8a3",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "Simplified the Rune UI core, controls, settings, picker, and onboarding.",
+          "sha": "38ac909a320a1071ca60ec0dd2be7b9730770966",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Linux and Windows, saved settings now apply to the running listener in place.",
+          "sha": "0eeeb2bde3acc89bf0f31579f64679bad65f74f4",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Up and Down arrow keys now move the highlight in model and application search.",
+          "sha": "16426e32c7a00c5ddc61fe99ce6781654945fbcc",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Applications can be chosen through the file chooser portal, and transformations can be dragged to reorder.",
+          "sha": "48a91ea55584d977f60a4632adf4e4fd547de5cc",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "On macOS, the data folder moved from voice-control to hex.",
+          "sha": "e76afaaa4703335d3d72358958a7299eb3fef34a",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "On Linux, source installs update from their checkout, not the release feed.",
+          "sha": "5bb394f05ed30e1b3791215cde1ff9f12201240a",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "New",
+          "text": "Added Fun, HUD Lab, and Activity panes, shortcut sides, and the macOS 27 Accessibility name.",
+          "sha": "3d68d44a57663a186a6882d0dbcceeb2638dab56",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "New",
+          "text": "Shortcuts now share one section, with a recorder for each shortcut.",
+          "sha": "a343f2c604a1d5f83fa09546cf3dc934f597bae1",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "On macOS, the Rune window adds a meetings feed, practice dictation, a folder chooser, and title-bar drag.",
+          "sha": "5d9906adb956ec840d7a596c7b806c986d076965",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the Nix build by dropping systemd, which only the removed udev crate needed.",
+          "sha": "694f2670bb4cd662b17e124a72c6c09ab478ac00",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

@@ -337,6 +337,33 @@
           "sha": "65498960a66473c0bf937ad41270e27b33949854"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 6,
+      "releases": [
+        "app-v2.1.24"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Updates the local transcription engine, transcribe-cpp 0.2.4.",
+          "tag": "app-v2.1.24",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updates the audio resampler and the Effect runtime used by personal commands.",
+          "tag": "app-v2.1.24",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Workspaces pinned to the previous Effect release candidate are now migrated for commands.",
+          "sha": "c3f5823112794a965cca780f5f567435b883848b",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

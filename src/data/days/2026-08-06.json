@@ -285,6 +285,24 @@
           "sha": "2c047359448d701c3ef6638e1f06f5e866993fdb"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added an SDK for dictation in running apps.",
+          "sha": "135d9a0f8d942127adf197be6df2ece489dfbcdd",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed local transcription behavior.",
+          "sha": "97b53b9302393a41c19e26ae8255d2bf022f3def",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

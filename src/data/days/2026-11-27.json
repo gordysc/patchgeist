@@ -351,6 +351,75 @@
           "sha": "6d938ee4077454356a2aafd49e7eb1b257fefb16"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 36,
+      "releases": [
+        "v3.5.2"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "On Windows, Caps Lock can now be a shortcut on its own, and Hex stops it from turning Caps Lock on.",
+          "tag": "v3.5.2",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Hex quitting at launch with no window after a restart left an old local API file behind.",
+          "tag": "v3.5.2",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "New",
+          "text": "On Windows, Caps Lock shortcuts now work without turning on Labs.",
+          "sha": "c56e940dfed297c45048562c8b10e04f21324450",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Android keyboard adds a Russian layout with keys first, and no typing model yet.",
+          "sha": "32770ec92cccb362b212717cee9282a20aaa0d3d",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed modal sheets so they fit the window height and scroll inside.",
+          "sha": "2f8c3b70a8b4ba90dc67e118e19a7f1864b4821c",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Meetings now has a full-bleed split view, a quieter utility bar, and faster pill hover.",
+          "sha": "8d5ed673beeb012d71a215e7fdb2c5bdd44d265d",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed accessibility walks of call windows so they no longer loop on cycles or shell roots.",
+          "sha": "f21415bd3a1db507f13c4471a2c4a3316f435fa0",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resolve tone batches and preserve settings and discovery availability.",
+          "sha": "f1c772c9d4e06c49280c41edbb2d9c753544b11f",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Windows, a dictation now stays on the clipboard when a paste is blocked, with a notice saying so.",
+          "sha": "4cbfd330485911679522bed01304d0f64dbcd7e7",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Android, the keyboard's navigation bar now follows light and dark mode.",
+          "sha": "fd668c65c40589173273f04b29956deb3abccae0",
+          "topic": "Mobile"
+        }
+      ]
     }
   ]
 }

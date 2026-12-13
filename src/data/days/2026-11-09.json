@@ -433,6 +433,54 @@
           "sha": "c63bd7a49d577afcea8a934dc80e7dc33be8822e"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Screen recording now captures at full resolution in sharp HEVC.",
+          "sha": "582d87c8aa123068733f19dee3a6d6d93c68c054",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Newer screen recording checks are no longer overwritten by older ones.",
+          "sha": "ac27c1aeafe07bae21affb32047de714ee2cfb37",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hex stops re-reading screen recording status every 2s while idle.",
+          "sha": "1099e264caae6d52a47511356c5eb6198d7dd07d",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "In labs, a transcribe command now works on saved WAV files.",
+          "sha": "d182cba9376caee7484a1c0eb5a6f59062b1067c",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Linux, typed text waits for the copy to land before reading the clipboard.",
+          "sha": "5b347994336f7314d050e40ce2f8dd43d05708dd",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hex closes a dead microphone stream before reopening the microphone.",
+          "sha": "c8b8cdfbedac39d859e70b4fd3722738f4b2db63",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hex's listening bench now waits for the listener before measuring rest.",
+          "sha": "b02e240f715b483efa585d84bc331f745a85e0c3",
+          "topic": "Performance"
+        }
+      ]
     }
   ]
 }

@@ -397,6 +397,66 @@
           "sha": "67c021252d40256a0d13f89ef8965c74e1ab3edb"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 40,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Meeting labs are now normal behaviour, configured in Meetings settings.",
+          "sha": "5f01839ea8dc328393dab2b34ce5eaf7021e4a80",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "When the model has no word timings, Annotate counts words from the transcript text.",
+          "sha": "8cffd94db7d31105eb0a700dc5f0d3d4c5917c1a",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed meeting recording rules so they stay open past the offer timeout.",
+          "sha": "d994f422d1a4f6e029460fb87d869e83360f3e74",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Settings now opens new features from the sidebar.",
+          "sha": "5e272d4d2e678d8bbd9c9961ed4c5347f965ae9d",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "New",
+          "text": "Voice filter lets you preview effects without changing your call.",
+          "sha": "fedab81d81e146712bd5ab403de9461414233776",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "Added Azerbaijani to the transcription languages.",
+          "sha": "7dcd6dbf5d067091831f65e4fc3baf40f1039a4f",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed notch ears so they no longer reach the menu bar's bottom edge, and builds work with older SDKs.",
+          "sha": "3ce8676bf83c7c5c0a0d59d7e02b82144dfa07b1",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Windows, Hex re-arms the keyboard hook when another app comes to the front.",
+          "sha": "fc943743105a3d4221418d30e415eece79c63dd8",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Meetings now raise quiet microphone audio chunks before transcription.",
+          "sha": "220f9d4fbff3b10371851949fc669e64920e4824",
+          "topic": "Voice and media"
+        }
+      ]
     }
   ]
 }

@@ -848,6 +848,66 @@
           "sha": "1f3841a3d85a422b54f97d0c9e18fe558c0aeb13"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 50,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Four Labs features are on by default, and Select all moved into the Calendars menu.",
+          "sha": "0ad1b037bfebc3d846b1703f81006a06fc056712",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Annotate shares decoded keyframes and runs its finalize encodes in parallel.",
+          "sha": "7ef4c9e056d396647d005b4b837a8ada0c17a3eb",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Meetings now drop mic echo, call-start announcements, blank headings, and mid-word file names.",
+          "sha": "80b2f786e4b040e903d80ce06b99e8acd9a42b5e",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "New",
+          "text": "On iOS, typing logs gain a zero-text replay scorecard.",
+          "sha": "9d5adf77662017d0eb814e13c9e5d541da387ccd",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "New",
+          "text": "Cancelled dictation words can be kept in history behind a Labs option.",
+          "sha": "ae1bf2ef93021a75bf81ddbc99d2cba655953b9b",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Text fields in Labs now stay focused through draft saves.",
+          "sha": "d24c2d019b6ccb3acad62d4673c9b8b2da242549",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Linux, the window now opens at a size that fits small or scaled screens.",
+          "sha": "32d8e6b9de07c874c76319e78d4cd7accb39f834",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "In Labs, Vocabulary corrects misheard spellings after Cohere Transcribe 2 runs.",
+          "sha": "aa14485141fd983038c8452858252bc15351d874",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "On iOS, neural typeahead appears in a three-slot prediction strip.",
+          "sha": "740287d1f912834bd092aae6c16d8332038b4f42",
+          "topic": "Mobile"
+        }
+      ]
     }
   ]
 }

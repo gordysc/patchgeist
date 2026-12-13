@@ -395,6 +395,160 @@
           "sha": "9d4229c26e580bddb0b9bd52d8a2f10a151ed740"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 23,
+      "releases": [
+        "v3.5.1",
+        "v3.5.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Automatic meeting recordings show the call app icon and a live dot, with an open cue on finished cards.",
+          "tag": "v3.5.1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Meeting capsules share rounded corners, fill rows only under the pointer, and stay out of screen shares.",
+          "tag": "v3.5.1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Holding the dictation shortcut now dictates during Annotate captures and meetings by default.",
+          "tag": "v3.5.1",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Meeting capsules, Annotate controls, and the dictation HUD now stay clear of each other on a shared screen edge.",
+          "tag": "v3.5.1",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "On macOS, the Paste Last picker now scrolls your full recent history, including over Annotate captures and meetings.",
+          "tag": "v3.5.1",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "Added the fluid speech pro model, Catalan transcription support, and Hungarian interface translations.",
+          "tag": "v3.5.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Meetings now have a minimal recording pill that opens into stop, copy agent prompt, and copy transcript actions.",
+          "tag": "v3.5.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the macOS menu bar meeting timer so it draws beside the Hex icon, not as stray dots.",
+          "tag": "v3.5.0",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Meeting search can now scope to one meeting from the command line, and retention copy covers exported files.",
+          "tag": "v3.5.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Annotations now save as self-contained packages, and the Annotate pane lists past captures and settings.",
+          "tag": "v3.5.0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "The command line transcribes common audio and video files directly, with or without the app running.",
+          "tag": "v3.5.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Vocabulary columns are now labeled Spell as and Misheard as (optional), and the sheet opens without a stray caret.",
+          "tag": "v3.5.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sounds now has one General row with a volume slider, and Hex signature is renamed Kalimba.",
+          "tag": "v3.5.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "On macOS, dictation keeps going through Return while a modifier-only shortcut is held, and Escape cancels a held dictation.",
+          "tag": "v3.5.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Windows, dictation now defaults to Left Alt alone, and Paste Last keeps dictations even if a paste fails.",
+          "tag": "v3.5.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "On macOS, the Paste Last picker now opens as a two-pane view that previews recent dictations and annotations.",
+          "tag": "v3.5.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Meetings now let you pick one app or device for audio and delete individual transcript lines.",
+          "tag": "v3.5.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Dictation now offers styles like polished, casual, notes, and verbatim, plus voice prompt rewrites and a signature line.",
+          "tag": "v3.5.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "Added a spoiler-free meetings showcase page with a card and links from the homepage.",
+          "sha": "3209b5f962cd016d0e291902ef67f66eaa9044b5",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Paste Last picker now scrolls your whole recent history and works over Annotate and meetings.",
+          "sha": "7a38981de743b6ed35f3f39068af571a78256f64",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed launch issues with meeting capsules, the command line, retention, and silence detection.",
+          "sha": "4a3e9d4992f08bc7e32e205f809645bbbdad41c9",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The site's Meetings page now fits a phone screen with a notes card and no stray scrolling.",
+          "sha": "96d8ed3179d9b368eb7fe71739a3b62cb71cfb5b",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "The keyboard model's memory lines say their numbers, and Remove where it can't run.",
+          "sha": "2548a1b876c496cda30647cc1b0736cd4b9299c0",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "Release notes and version number were prepared for Hex.",
+          "sha": "52b07521f8a46b02db15eeb87ae9378f805d8a77",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

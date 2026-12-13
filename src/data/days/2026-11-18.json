@@ -594,6 +594,54 @@
           "sha": "4f45c752f7dd9812fa8a2dd33d5eac08cfdff62a"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 26,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a Labs option to select all calendars.",
+          "sha": "49ae4d8b148f043c1afff9049f99778250d370d3",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Windows, AltGr now types its character over a Ctrl plus Alt shortcut.",
+          "sha": "7460e7aa50ea142099e7f2c14959b4c4810d3b58",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Swap a title once its old words no longer show.",
+          "sha": "7d042ea494a857e8de933b939946beceb91720c8",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Dictation now releases the warm microphone while the display sleeps or the screen is locked.",
+          "sha": "ebdd971ce127b5ab91fdae9c7556e4ca3ba46a1d",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Annotate now shows Paste and asks before sending suggestions.",
+          "sha": "434acbdf6b0f263adfda8aa60214d3f77563b80e",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "The meeting recording surface now stays continuous through every state.",
+          "sha": "2149e6c9adb5cb2f9e355cbb077ca94e9e16ea8a",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Meeting capsule buttons now respond in the same frame as the press.",
+          "sha": "ec92fb5b1ee94b2ef4c038329d6e45be8b47b878",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

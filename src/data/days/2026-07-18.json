@@ -260,6 +260,24 @@
           "sha": "ae708870063b16e9cda7d9fba1a309745a440fa1"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Voice commands are now opt-in.",
+          "sha": "f06854cfa15fda1205a92a28733e2f3283d751a2",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed handling of temporary clipboard formats.",
+          "sha": "bd64cafd7e7d4b3b6d1d83dfc84edf64b53008cc",
+          "topic": "Editing and input"
+        }
+      ]
     }
   ]
 }

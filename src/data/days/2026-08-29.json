@@ -245,6 +245,18 @@
           "sha": "711bd1a052735ae4166227c8fc363d73b7c99f5d"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "On macOS, assistive input is handled and modifier sides are preserved.",
+          "sha": "fcd10374c139ad9a998cc2f2f45ea9576f724cbd",
+          "topic": "Editing and input"
+        }
+      ]
     }
   ]
 }

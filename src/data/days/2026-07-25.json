@@ -242,6 +242,18 @@
           "sha": "c1617dedc87e44c7e3e0816672fd17dd3f605ce2"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The command catalog is now searchable instead of using context chips.",
+          "sha": "5bc09a4ca6891a707a7dad79207e8d8bd76867a0",
+          "topic": "Editing and input"
+        }
+      ]
     }
   ]
 }

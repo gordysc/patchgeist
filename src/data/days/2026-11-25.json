@@ -720,6 +720,72 @@
           "sha": "b8e68eb8f87dc64e8e5490d8fd4fb9f758424d41"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 55,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added shortcut search on compact capsules, a unified tabbed Annotate pane, and a macOS menu bar entry.",
+          "sha": "d73d8ce11f6232168b1b325ebf20142dec3d864f",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Android, Enter now sends the Enter key in one-line fields without an action.",
+          "sha": "86fd7f1966f2cd5e83b7ff70197706945d32c661",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed audio browser media code to match a system function's signature and format.",
+          "sha": "90f061c72b95f11e1403344213ff2d27a167c016",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Android, swiping in a dictation language without a typing model now says so.",
+          "sha": "43d87b2ea82b11d01b7ec3093fb42183473c2ee1",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "The vocabulary sheet now opens without a leftover caret.",
+          "sha": "c6372fd9c5c453e28dd7b20c28eb9029003bca19",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Annotate folder chooser now opens on Windows and Linux.",
+          "sha": "b9941ee04c045d644ff22f5f53a5edacb2bed916",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Send the browser pause and play to the browser by name, not to the Now Playing app.",
+          "sha": "4bdd1eef6fe7ce5c1fa26a14e2a107bce1e072b9",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Android, a dictation now goes into the field when an app hides the keyboard.",
+          "sha": "2f8a3e1bed6531a1817daa1872a0171215ab0062",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Paste Last picker shows what you're about to paste.",
+          "sha": "91a2cc5dd868ca5d14fdedc77a48e529b53e3519",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Added a Labs option for punctuation after autocorrect on the Android keyboard.",
+          "sha": "069a69a5a85824ea32276aa36ab0249660b38be2",
+          "topic": "Mobile"
+        }
+      ]
     }
   ]
 }

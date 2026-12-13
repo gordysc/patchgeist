@@ -496,6 +496,18 @@
           "sha": "0be95ebfa19465e8cdb21755066ddb9cbf626dc3"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a local transcription service with more resilient audio capture.",
+          "sha": "122339f0533b84fddad7d70fc9dce0ce841c3556",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

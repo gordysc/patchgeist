@@ -431,6 +431,54 @@
           "sha": "3a48dd6a6cf525bb455d343eff19c6adb9bf305d"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 34,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a History pane with search, re-paste, and retention.",
+          "sha": "2a96e0dd04de6d0cda7f4a4865c378887c6ea2f9",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "On macOS, Hex now uses native foreground app context.",
+          "sha": "b50605717a1785c9c8d9e44913cda6181f519306",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Voice Action so it keeps ownership through slow Option-Command chords.",
+          "sha": "ba6b68f0e21a6ccb003d3586c01aec6a76e35303",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "The commands pane and Voice Action header now match the desktop design.",
+          "sha": "c027eaedaddcec28d62a6cc8ad86d2f927954296",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "New",
+          "text": "Personal command phrases now capture trailing words.",
+          "sha": "1d63fd88ba916e9ef5ea7ae56f1e073175135cb2",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the Sparkle update window so it comes to the front.",
+          "sha": "cb81003bd428255faafe12b0be154c8f8fa7eb5d",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "New",
+          "text": "Voice action settings have a redesigned layout.",
+          "sha": "5a1c2903da185b4ffcd9a19aa378b3c20297cab2",
+          "topic": "Voice and media"
+        }
+      ]
     }
   ]
 }

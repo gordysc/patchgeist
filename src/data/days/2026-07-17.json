@@ -315,6 +315,18 @@
           "sha": "583ce21786c4984cc094cdaec9b5ff075876d558"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a new Hex desktop release.",
+          "sha": "b167167242896029a576c965708c58b950a850e2",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

@@ -569,6 +569,18 @@
           "sha": "2251f43886faac9da45e585a77c07fa2b881f410"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "The indicator is positioned from the full screen width for users with a left or right side Dock.",
+          "sha": "4c8e6d634cb167647352d8cc76e68decb7b4ccc8",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

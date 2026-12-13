@@ -408,6 +408,84 @@
           "sha": "84f799446cb1037a5be257caaa7eebe370d57bf4"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 78,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Linux screen captures can now be recorded at 60 fps.",
+          "sha": "5d8ff5bb6da1d5e44368561285d4b55623973cd0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "Panes and dropdowns now have scroll bars and keyboard paging.",
+          "sha": "35b9647b0524563708ad06873dac3816b42c7365",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed mouse event handling that broke window dragging.",
+          "sha": "1d463950a9027e84c9be66f97399f0d35ea8fdbb",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Labs is now a store with search, categories, cards, and a drawer for each lab.",
+          "sha": "6eef20df056526e0915863c3771b50e39192c6a4",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Settings shortcut recorder now takes Scroll Lock, Pause, and Menu keys.",
+          "sha": "dd61cb79b3e53d647d7c4e5c81d59402d43c7a4d",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Annotate screen capture on Linux when importing frames through VA-API.",
+          "sha": "c99d6b9f1d7687e47c4b338ddbff759587bd5594",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed post-processing of spoken quote and unquote keywords in dictated text.",
+          "sha": "e849f00ce7598cdbb6fbf8ed7c6977663488c2fa",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Annotate shows destinations while routing finishes.",
+          "sha": "fb1e06bc54141d58d3ec080562b3b9681a96430b",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "On macOS, the installer window now also fills in mishearings around the line.",
+          "sha": "cdb80e257858e32dfafe91420be9a150417fb984",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Added NB-Whisper Medium, a speech model for Norwegian.",
+          "sha": "637b1f933c60fe4e8e8c8d1a2e043ad1fba80f1f",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the dictation hotkey settings.",
+          "sha": "83405b69467ed45712046f01b14d2819b2e626c2",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the menu bar update check.",
+          "sha": "e3863d19f8cb7da5d702af8de581830691ab324f",
+          "topic": "Layout and graphics"
+        }
+      ]
     }
   ]
 }

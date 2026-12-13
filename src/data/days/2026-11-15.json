@@ -266,6 +266,48 @@
           "sha": "60f1fa8269884c6c217c6564a0b7ff71058dd871"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Upcoming meetings to the menu bar as a Labs option.",
+          "sha": "defa21337faa33a9b6b1feb202c18039a527ad73",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Bump Rune so Hex's own accessibility reads off the main thread no longer abort it.",
+          "sha": "29507589b65dedaac5864bbd9846ffd0efd61112",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the updater to keep one Hex update folder, not one per staged dev build.",
+          "sha": "9ea343f69d7b30cbbf8e9053881d55137e522875",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "New",
+          "text": "Added a Labs option for the microphone key on its own.",
+          "sha": "58f5cd5202c41678dcee867e01a2fd8d4b424e6b",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Labs lets you copy a dictation's kept audio as a file.",
+          "sha": "c4e361b214b6262d978e73d4182d82dba65981a2",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Personal config now reloads when imported JavaScript files change.",
+          "sha": "82ca73f945db65dfd82e980aa4ff4632f7055fcd",
+          "topic": "Files and search"
+        }
+      ]
     }
   ]
 }
