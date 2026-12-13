@@ -142,6 +142,36 @@ test('quiet days and upstream failures are distinct', async () => {
   );
 });
 
+test('a project whose commit summaries are all rejected is skipped, not fatal', async (t) => {
+  const warn = t.mock.method(console, 'warn', () => {});
+  const result = await digest(
+    '2026-12-12',
+    async (repo) =>
+      repo === 'facebook/react'
+        ? new Map([['bad', '[suspense] add an unstable_suspenseThrottle root option']])
+        : repo === 'openai/codex'
+          ? new Map([['good', 'feat: Add file previews for images']])
+          : new Map(),
+    async (_, candidates) =>
+      validate(
+        {
+          change0:
+            candidates[0].sha === 'bad'
+              ? 'Adds an unstable_suspenseThrottle root option.'
+              : candidates[0].text,
+        },
+        candidates,
+      ),
+    async () => new Map(),
+  );
+  assert.deepEqual(
+    result.entries.map((entry) => entry.project),
+    ['codex'],
+  );
+  assert.equal(warn.mock.callCount(), 1);
+  assert.match(warn.mock.calls[0].arguments.join(' '), /React/);
+});
+
 test('a clear fix keeps the original meaning and strips chained PR numbers', () => {
   const selected = shortlist(
     new Map([
