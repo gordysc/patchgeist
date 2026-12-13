@@ -465,9 +465,11 @@ export async function digest(
       const candidates = shortlist(changes);
       if (candidates.length) {
         const items = await summarizeBatches(project, candidates, writeSummary);
-        if (!items.length) throw new Error('No valid summaries for ' + project.name);
-        highlights.push(...items);
-        commitCount = changes.size;
+        // One project's unusable summaries should not block every other project's day.
+        if (items.length) {
+          highlights.push(...items);
+          commitCount = changes.size;
+        } else console.warn(date, project.name, 'skipped: no valid commit summaries');
       }
     }
     if (!highlights.length) continue;
