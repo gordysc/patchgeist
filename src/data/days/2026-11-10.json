@@ -615,6 +615,54 @@
           "sha": "8989406c1a4c6f4f0ef4c963b10693a9b3a1de22"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 28,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "In labs, Hex can now be paused from the menu bar.",
+          "sha": "bce4d0451d52e552d9c25f3d419c6ba18a804746",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hex's control settings keys now live in their own file, separate from settings.",
+          "sha": "f89b9689fb0beb567915b4d7e998b57970126beb",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Saved settings now take effect when Hex launches.",
+          "sha": "d10c1938de2e248ca8834f4ae5632f650ae5d15c",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "On iOS, the keyboard's dot scope no longer runs on the launch path.",
+          "sha": "0d9266358177b618e724eb8a44fecbc37850fd52",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "In labs, a toggle writes meeting notes to their own file.",
+          "sha": "aa9eed0bfa47fbb88cf3dfdda6dbe3aa9f8f917c",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Windows, closing the main window now releases its window and swap chain.",
+          "sha": "341d44092866ba744a498922e666ea28d7b6dab0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Key shortcuts keep working while another app holds secure input.",
+          "sha": "82f1e4feab3f5e64641b27ecfacf8ff5210c1623",
+          "topic": "Editing and input"
+        }
+      ]
     }
   ]
 }

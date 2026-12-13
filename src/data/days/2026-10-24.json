@@ -296,6 +296,66 @@
           "sha": "5442f176c911429ab6283ae5da3996e1b191e5e3"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 47,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Hex now updates through one in-app updater on the Anomaly release service instead of Sparkle.",
+          "sha": "ecb228b8a08b6f332079902d9ece82e8deec5c27",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Roadmap docs no longer include a local path.",
+          "sha": "b4f00f3cacfcd580431775c925943c7fd6f76e14",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the updater handling of absolute-path target links and refreshed its protocol test vectors.",
+          "sha": "fb77c1dd3afdef778810888c382c39597b63bd77",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Experimental shared vocabulary makes search match likely mis-transcribed words.",
+          "sha": "450ba8f1936fc9c206f6574eb9dd7467cd9f53b4",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "The roadmap plans features and settings as two separate windows, for later.",
+          "sha": "b99f99cbabd12f56731d5bc4591ecdbd82cee84a",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "Settings were reworked after review: one Voice Filter gate, Advanced opens automatically, an update button, and a meetings switch.",
+          "sha": "7ee6adeb5245f6c2c38acad632c593c1ab9d1061",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "The experimental vocabulary can be edited in Settings or from the command line, and rewrite prompts name it.",
+          "sha": "d221a4ac1e6ed6b3c56cba25e16b0eb873441563",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Settings panes are now owned by their features: General, Meetings, Commands, and Experiments.",
+          "sha": "29a6dc0f1d20463c487c690e68a902b783a9190a",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Preparing the local API never loads a second model copy during dictation.",
+          "sha": "4a5d6590890d7e0f949605241c4f996fd20c0037",
+          "topic": "Voice and media"
+        }
+      ]
     }
   ]
 }

@@ -857,6 +857,60 @@
           "sha": "1010711b466ab174ed92cf8803c8e9946c0d185d"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 33,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Screenshots now save to a Hex folder in Pictures by default, with an Open folder action.",
+          "sha": "b9a577fcfbfbe9440f4d5c39fae88c0cdf0b93c4",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Android keyboard Labs adds a Whole word one key off option.",
+          "sha": "4c77b6aba8fe40a146e520ef4e708c2e5cf45245",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the iOS keyboard so the Undo dictation button is centered and the Hex mark sizes to iOS glyphs.",
+          "sha": "beb36c8279d00f4d05e305099842586711832a64",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "Added schema 3 decoding and pure evaluation to the cleanup code.",
+          "sha": "bcbeb33e3c46e34645bf221a7d3fbbc41eb2c9c0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Windows, Hex no longer takes raw keyboard input, so NVDA keys work while it is in front.",
+          "sha": "5a9d956cbdcfb4442c8b7e383e13e1fbfac34bc8",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Space window and screen pointer is now an 18 pt disc, and Linux trash tests were added.",
+          "sha": "ff9af455394fc32233977dcc224906b96bfdbc19",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "On iOS, the space bar's language swipe is longer, and there is now an Animate suggestions setting.",
+          "sha": "7c3fc7f6be5377484d771524fdf79c11bea9e470",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "New",
+          "text": "Clean up what I say, Words on screen, and Learn from corrections moved out of Labs.",
+          "sha": "c5b3af77f8086ac8ba064bce1b438ffbdddc704f",
+          "topic": "Voice and media"
+        }
+      ]
     }
   ]
 }

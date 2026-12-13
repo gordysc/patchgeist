@@ -225,6 +225,66 @@
           "sha": "c9b8696e6d33fc57a9d0f5a65ef6bdcf8aa4ae85"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 44,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added an MCP page, agent files, and semantic SEO below the hero on the website.",
+          "sha": "07525307d029e0aaddfbc0a661d747c3bce6585d",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Android keyboard: keep the strip's words in their slots while a word is typed.",
+          "sha": "e01d0b30d838c19db3af1fae47dda9fd413210c5",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the Annotate Undo ring so it stays in step with a held or resumed countdown.",
+          "sha": "baec073e54ac0952b060948d4be8a340322f2112",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Added a Preview menu, stacked image compositing, and snappier motion to screenshots.",
+          "sha": "f49d32d4d89501b9192ac56fa21803724606d84f",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skip the doomed Unified English stream when no live text shows.",
+          "sha": "974092ef80b38ebf0619be1648307c4951826a7b",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "Added Hex vs Granola, Hex for Windows, and Hex for Mac pages to the website.",
+          "sha": "2d0659891a0acf310c787a1b5c2ecce287c84755",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Added a Labs shortcut that pastes an Annotate capture on macOS.",
+          "sha": "4ce693bbe421eed7a0f584c71c61d49f393ac873",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Lowered the default Parakeet vocabulary boost from 2.5 to 1.5.",
+          "sha": "6db57136dd7cb63d85aa01af8a73deec519707f2",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Android, holding delete now removes whole words, behind a Labs option.",
+          "sha": "df0e416c34afe07d6a74f626b7b5c0e15243c284",
+          "topic": "Mobile"
+        }
+      ]
     }
   ]
 }

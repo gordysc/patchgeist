@@ -501,6 +501,60 @@
           "sha": "72b74724d1f2134938c54ae53f1a8355867fc0f3"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 31,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The CLI can transcribe any common media file with or without the Hex app running.",
+          "sha": "fb6c61b0d935b5320668dd72d33731e5a11e3cd5",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Windows, the per-language model choice is kept when you switch keyboard language.",
+          "sha": "ba8b5698ace26631d0ca0e8fe5caea48d5f91a3c",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Fixed",
+          "text": "During onboarding, Hex comes back after a System Settings grant, with no early microphone prompt.",
+          "sha": "a4805cfd4682ca0587755ac4866b899ee9c3c8da",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "Shell completions for the CLI are available in labs behind a toggle.",
+          "sha": "f47fd4a00693d9c78bbda267ed89ad36a7cd7ca3",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the clear button in labs and in settings search.",
+          "sha": "73e08baaa0e35209de32a2c4f59a79d40cce39cd",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "New",
+          "text": "A minimal meeting pill now opens into Copy New, Copy All and an agent prompt.",
+          "sha": "d35fc84cc68fb0b67685f5cdfadb01d743ac97a4",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Onboarding and the menu bar are now translated, and meeting retention no longer gets clipped.",
+          "sha": "877ffc71bc9b7218c238c48989ea07cd5e24befb",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Recording owners are queried, and transformation startup is unified.",
+          "sha": "cfe995752a6755217dd8b0bc820dab6a72ad5499",
+          "topic": "Performance"
+        }
+      ]
     }
   ]
 }

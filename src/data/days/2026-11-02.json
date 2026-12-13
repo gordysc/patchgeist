@@ -359,6 +359,159 @@
           "sha": "b1e81fb399783908e56f3f09c2891d169a735a4c"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 68,
+      "releases": [
+        "v3.3.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Labs can skip long pauses before transcribing, and stop a meeting recording 30 s after a call ends.",
+          "tag": "v3.3.0",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "The first run can skip the demo and practice, or pick a model later if downloads stall.",
+          "tag": "v3.3.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On macOS, the shortcut works again after Cmd+Tab or Cmd+Q left a key looking held.",
+          "tag": "v3.3.0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "The speech model picker compares three models side by side, then shows every model.",
+          "tag": "v3.3.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Added GigaAM v3 for Russian, and you can add your own GigaAM model files.",
+          "tag": "v3.3.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "The interface is now available in Traditional Chinese.",
+          "tag": "v3.3.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Shortcut mode is one setting in General, and Hex only offers modes your desktop can deliver.",
+          "tag": "v3.3.0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Each shortcut mode can now have its own vocabulary.",
+          "tag": "v3.3.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hex now explains the desktop's paste permission before the desktop asks for it.",
+          "tag": "v3.3.0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "When you set up a newer Hex, an older copy that is still running quits by itself.",
+          "tag": "v3.3.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "On macOS, organizations can lock features on or off with a configuration profile.",
+          "tag": "v3.3.0",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Linux, apps can start and stop dictations through Hex's local API, as on macOS.",
+          "tag": "v3.3.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Windows, dictation starts on microphones stuck on enabling, and Stream Deck presses no longer get dropped.",
+          "tag": "v3.3.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "The Nix package now includes runtime dependencies for Annotate, including PipeWire, libva, and FFmpeg.",
+          "sha": "c61e195881498fc3a237410635d1711983aafc09",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Treat injected and implausible shortcut times as now.",
+          "sha": "e74a13798c988ce748d534687cffc2d6436e0648",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Annotate screen recording with hardware encoding on Intel and NVIDIA systems.",
+          "sha": "6c56a40430b73ef584ed5cff61c7c80bdd600f4e",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Labs adds control over menu-bar icon visibility.",
+          "sha": "d5527b92a75388dffbf2672487300f095d5a16cf",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Annotate tool voice trigger words and language support.",
+          "sha": "00ab1af8e51f3c8b4d1c3c63eda573f1e3ab1468",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "Labs adds a Try preview in the Output pane of Settings.",
+          "sha": "cd6a317cc69e341ef286122cbae0103edc0e5189",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the note on the speech engine row in Settings.",
+          "sha": "54d1ebfccfa981ad73c5a2fd833504a55e6676c9",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Linux, Hex picks up settings edits made outside its window and logs why a rewrite is skipped.",
+          "sha": "974b18818c3d9077ffe41814113771d9b43e2648",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Hex key gestures on the iOS full keyboard.",
+          "sha": "d71246c4c5ff75d0835c4c49958db851add3433f",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed text insertion while preserving the clipboard.",
+          "sha": "09027e3190603ee1eb20d3dc6f5401b19f543e84",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed post-processing of dictated text for lists and numbers.",
+          "sha": "1d4904c6bba9ab91f631c8c79108c3847b1b1c60",
+          "topic": "Voice and media"
+        }
+      ]
     }
   ]
 }

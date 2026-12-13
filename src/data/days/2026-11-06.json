@@ -397,6 +397,42 @@
           "sha": "9c39e0421fec5e38866ac5346df22b0ba8043baf"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Pane switching now waits for the window to go idle between clicks.",
+          "sha": "98e4c37fac07f52c95566e1bebacb2ea24a50255",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Windows, settings are kept saved during dictation until the listener is idle.",
+          "sha": "f659bdc0e4da6e2f44fe94817eb20d0f773dc54c",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Opening the window while idle now waits for General's switches before running.",
+          "sha": "5b548e5f0b7d4c8bb0ecf01f6900ab80d950c15e",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "In labs, settings search was improved.",
+          "sha": "159129ed2991fd7fc9b6799528dfd4463177cd0b",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "In labs, meetings can now import audio files.",
+          "sha": "49de3e167598c3e1548c2438a0f4a8597e685346",
+          "topic": "Voice and media"
+        }
+      ]
     }
   ]
 }

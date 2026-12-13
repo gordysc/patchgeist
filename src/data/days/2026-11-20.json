@@ -533,6 +533,84 @@
           "sha": "e1c43bb817655d520e8a2b42fc1040bf7d6b3322"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 78,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "The full keyboard on iOS now has a Haptics switch.",
+          "sha": "635a6c5a2ede8b68d10106dcfebc4d8e16197457",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "On macOS, the Screen Recording guide now closes once Hex reads the permission grant.",
+          "sha": "7b53b8d8bf24435ecc56f88fc11139bf1b90800c",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Parakeet now drops its padding frame before the encoder.",
+          "sha": "5ba5a3bd603664daa3860f7af082124b475a3c1f",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hex for Android is now an on-device dictation keyboard.",
+          "sha": "a8f9b7073d03e6e97fca84baa0bf2c75918b29ae",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stream lays out live text faster, using geometry from the model's own menus.",
+          "sha": "68127fde7a161477b5505a696411998061681007",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "On iOS, the keyboard has several languages, switched on the space bar, with bilingual autocorrect.",
+          "sha": "503459ed085a5e505bd6dfe9e5bba69cf753289f",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "Spanish clean-up, paste translated or as spoken, screen stays on while recording.",
+          "sha": "1ede7bb79283c6d5c003f8f594484f25f79178f0",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "On iOS, Hex asks for the microphone before sending you to Settings for setup.",
+          "sha": "221b6a45fc82148930b0e329778ac84c2d204550",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "On iOS, Translate what I say inserts text in the language you usually dictate in.",
+          "sha": "65a2e04e3de2416f9a3ea8b64b3d0a5360a5fa9e",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Wayland, Annotate can record the screen under the pointer in Labs, and works without a shortcuts portal.",
+          "sha": "60e753a333f5b04fd6d302d07f8698773f8962ad",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "On iOS, the recording dot and timer are removed so the Dot Scope fills the recording bar.",
+          "sha": "f82adb826fa2b891098cf981738c41d3705a04b4",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "On iOS, dictation styles now apply in the keyboard and read differently, and Lowercase is added.",
+          "sha": "46eba3d70d2869b4045f9728a5a7c17e3528c6da",
+          "topic": "Voice and media"
+        }
+      ]
     }
   ]
 }

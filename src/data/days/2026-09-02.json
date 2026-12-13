@@ -363,6 +363,30 @@
           "sha": "5a0f57d9b91757614a910072d85f0b08740101a7"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 8,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "On macOS, sidebar updates now go through the active window.",
+          "sha": "cc0b1ce2b205516281716f70c0fd964bd4db0e46",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On macOS, worker layout misses are kept out of native APIs.",
+          "sha": "a7c24c0e02a04f7a099f1e2fd07977fa0bd6acfe",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The Nix package now includes integration test sources.",
+          "sha": "f556f9b660f07a8b517f747945fd2ee21f22afee",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

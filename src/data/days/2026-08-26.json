@@ -537,6 +537,18 @@
           "sha": "0c7f81e6a3f4adf114515fd85217cd9e61412f42"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed dictation and OpenCode integration to be more robust.",
+          "sha": "c5ba7d47cd35f2bd9ce8a9c591a6b1c5e295cdce",
+          "topic": "Voice and media"
+        }
+      ]
     }
   ]
 }

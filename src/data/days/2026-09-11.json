@@ -380,6 +380,64 @@
           "sha": "79daac38ae3c13555617eb5061e49866feed7b0e"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 6,
+      "releases": [
+        "app-v2.1.17",
+        "app-v2.1.16"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "App downloads and automatic updates now come from a new download host.",
+          "tag": "app-v2.1.17",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "A signed macOS DMG is now also available on GitHub Releases.",
+          "tag": "app-v2.1.17",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Improved",
+          "text": "Model download errors now name the source and explain how to retry.",
+          "tag": "app-v2.1.17",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "The macOS menu bar now has a Transcription Model menu for quick switching.",
+          "tag": "app-v2.1.16",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed missing passages in long Cohere recordings.",
+          "tag": "app-v2.1.16",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Settings and the menu bar now share model preparation, with cancellation support.",
+          "tag": "app-v2.1.16",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "On the website, a spotlight now foreshadows the teeth's entrance.",
+          "sha": "5a853fbd3f08527c3897f9e388d33a17fa5bb942",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed downloads so they publish through a custom host and a GitHub mirror.",
+          "sha": "5825a849b31734b6d70c033ce47c0bc326b4ea91",
+          "topic": "Code review and Git"
+        }
+      ]
     }
   ]
 }

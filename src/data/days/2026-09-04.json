@@ -456,6 +456,24 @@
           "sha": "090f1b72753b2d0094235d27d46ffa0da5fc7d35"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 9,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "On Linux, dictation now plays sounds.",
+          "sha": "d3c67641b28ac0a62faf5490c943b133783f41d6",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "Added quick model switching and fixed long Cohere dictation.",
+          "sha": "e7d25fa33844fbb0d316bc0df2cc90bb229d0b7f",
+          "topic": "Voice and media"
+        }
+      ]
     }
   ]
 }

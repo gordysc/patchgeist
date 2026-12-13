@@ -446,6 +446,84 @@
           "sha": "cc65c414d283e22e587828c94770d9b12522bbb4"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 82,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Russian as an interface language.",
+          "sha": "03ce5ea4f34029cc8145a3d26ec7e043939f34a6",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "Annotate's kit search field and capsule are improved, and How it works now shows as steps.",
+          "sha": "67b99550e426ab872763ca5f9be10ffe47e6ecd6",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed click-through on the meeting recording capsule overlay.",
+          "sha": "4e1fc2cacaaf23b2b650ecbc29d2326c684a2923",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "In labs, the meeting transcript now auto-scrolls live.",
+          "sha": "6602d148c9f6446fe31d1ac03ce7fd489e19b8f8",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "The capture capsule now shows the Undo ring as the chip's border, with the dial removed.",
+          "sha": "3c412c50a3ed504fb051a337f7f65be866a6b90b",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Linux and Windows show scroll bars whenever there's more to scroll.",
+          "sha": "f39fec8b3810dfab511cd5d61e24eaa4f1352ab0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Linux, the 450 ms pre-roll before a press is kept exactly, even with large microphone chunks.",
+          "sha": "85cf2494edf3fced408a8ccf2ad8f5a8fe2c9757",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed launch at login so Hex starts without its window.",
+          "sha": "082ef680e2270975f2e6c7bf76262aed29f7927b",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hex now rebuilds its keyboard layout snapshot when the input source changes.",
+          "sha": "149a3aed2c7fa4c5caf4f14c1580ebecd8580101",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a crash when reopening Settings with assistive technology turned on.",
+          "sha": "03148a8adf0064aa34de8248358f1f91ee1784af",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Windows, the capture picker is now created the first time it opens, instead of at launch.",
+          "sha": "aba7efbbf34cbea89d5291bc069beea20b4a23e8",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "Capture capsule: Undo ring, plain words, Copied, empty search, lone undo keeps the list (t1296).",
+          "sha": "c01a263e0f8c5cd58ed5738e84ae25ddd2f8c680",
+          "topic": "Files and search"
+        }
+      ]
     }
   ]
 }

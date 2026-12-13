@@ -313,6 +313,72 @@
           "sha": "1bccd9517d01bde97ef03ac9f62abff52b488f0b"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 58,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Shortcut keys now show as low, warm Magic Keyboard keys in a recessed tray matching the recorder height.",
+          "sha": "9825e2ec5f038f121894086f1daf08713bc3e9e0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed meeting copy-through-click cuts, settling, rebuilds, and waits after review.",
+          "sha": "cb2c701ae2243ebed495f3b57d86f650146b3890",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hover effects in the settings window are calmer.",
+          "sha": "a77d539b618763b42d9304ebde41a8f771477ae4",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Removed a private-field check from the reorder cancel test.",
+          "sha": "cd73d93b0a5374442c3d551d2c45b2d1bdacebd6",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hex Microphone resets its latency cap burst on each feed and lets it decay.",
+          "sha": "cecd34b2a3372f51ac2f7ea312d4ff88276d5d5f",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Transcription now uses a newer engine that needs much less model memory.",
+          "sha": "4cc5b5bde95222a50381137a68efd4d7357131a6",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Capture now has an on-screen picker for Window and Area.",
+          "sha": "505c9e7bbba4c1b6fc7b4542399bc7ca4e0c0c6d",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "A Switch that can't start keeps its recording or settles Failed.",
+          "sha": "ec15872016d60cb1a705ed1d6f4d6a0d9daf3547",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hex Microphone feeds only the listener stream, handles large callbacks, and resamples continuously.",
+          "sha": "2d4bc41a799d876968c31e9e39f5cbfa615a649a",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Captures now report a press while the list is open, so clicking away closes it.",
+          "sha": "f228c915bbde580f82334fbe28813016c3bea2fb",
+          "topic": "Editing and input"
+        }
+      ]
     }
   ]
 }

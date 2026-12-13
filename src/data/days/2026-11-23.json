@@ -559,6 +559,84 @@
           "sha": "7497d3d0280be31ce28cc4d9c0f8046bfc9ae390"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 92,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Catalan to the transcription languages.",
+          "sha": "73ee886d39cde6961371b4201483bbb6d82588d6",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "In Labs, the Android keyboard shows emoji suggestions in the strip.",
+          "sha": "c627e07ca40b218f8b1554c9677f588f7bb8a5e4",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Windows, a corrupt Start Menu shortcut is repaired, and shortcuts are saved in one safe step.",
+          "sha": "59ac93d63483438a26ff21370a2fba4eddd7ebe2",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Android, the speech model is kept when the keyboard merely hides.",
+          "sha": "d83d73cf538a03af605c19fc7404229d49376293",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "New labs now require the settings check.",
+          "sha": "cf9f8d59d803808a77b4ab8a27dda52e20a3ce8f",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Call recording labs are stopped on Windows and Linux.",
+          "sha": "ceaac725a213a3e0af7ab9c97288fd8ed410a6a3",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Android keyboard's suggestion strip now sizes to its words and shrinks long ones.",
+          "sha": "f3e9443aefd60c417d455baaaadfaba69c2f8ebc",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "Paste Last picker opens at 200 ms, centred, and stays open.",
+          "sha": "339a1895daf328809206914a2bf14cf67a264ea1",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Android, the keyboard offers no English suggestions or autocorrect for dictation languages without a typing model.",
+          "sha": "baaaf21675e16f058b61b5f1cff631984a36f4e9",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "In Output, the Dictation style menu keeps each choice name whole.",
+          "sha": "9a6f3e5f0711c8ab02823469591483518205c602",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "A single Calls sheet now decides what every call gets.",
+          "sha": "0a27e0ff141b76e153ab570f36cb43827747cbb3",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Windows, an active recording is kept when a chunk arrives.",
+          "sha": "7a3c119cf2896e13ca78bb4dd3a3c6af910c74cd",
+          "topic": "Desktop"
+        }
+      ]
     }
   ]
 }

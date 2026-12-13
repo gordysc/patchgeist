@@ -639,6 +639,42 @@
           "sha": "44c1ab379c9f2906960818530524f026a46351c4"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 14,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "History lets you select several dictations without needing a Lab.",
+          "sha": "18e1051d0d23d4e493a5682078c207f15b919290",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Linux, portal paste chords are now sent as evdev keycodes.",
+          "sha": "b5b5a2715853456f3f114d094927a9defca083ff",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed meeting recording so the detected call stays on screen when it starts.",
+          "sha": "0b4050353fe51ad1360611d1ae92d7af9000b06e",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Meetings code now states more clearly which windows count as inherited.",
+          "sha": "776efee1e8963c9fe7260243f3581f47905de903",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "New",
+          "text": "Find a setting or lab without leaving your pane.",
+          "sha": "51c9974aa5205cb1ea902be11159b7931be7f502",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

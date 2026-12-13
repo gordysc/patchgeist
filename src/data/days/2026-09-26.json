@@ -282,6 +282,39 @@
           "sha": "6db7b1f4643e5af8cf4e9a19f79681568ab0c4b8"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 5,
+      "releases": [
+        "@kitlangton/hex@0.3.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Model progress and dictation level updates use shared event framing, so large chunks no longer exceed the event limit.",
+          "tag": "@kitlangton/hex@0.3.1",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Settings defers loading the activity log and streams retained events.",
+          "sha": "2bcdb14f6c61c94f65657d657f42d329b579ffb7",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On macOS, Launch at Login operations now run off the interface thread.",
+          "sha": "2097c711faf881a120095d9e36cefd7911464722",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed detection of Vite Plus installs for OpenCode.",
+          "sha": "b26c91e4994b236199b72df9a9b31410b2ba116f",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

@@ -268,6 +268,54 @@
           "sha": "a3f4b3b1e38f48e5e0ca9d1350a626f6a714b548"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 23,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "/dictations records with Hex's own microphone, and a dictation can stream its live text.",
+          "sha": "7f902061ef9d36a0288b50adc6456b7cc2a2be75",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hex lowers other audio faster and drops the pre-roll used when ducking.",
+          "sha": "8d73dd61cefdf94c1cb211a1a057e3c91d1ecfb1",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hex never replaces the settings file when its contents aren't valid JSON.",
+          "sha": "0c849d38f2ca7a0ea33bc8455763a483e8c469c8",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Meetings now always offer the option to reveal their files.",
+          "sha": "30ac367d057a92655deb497de369799fd9d30f39",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Linux, pressed keys are released when a paste shortcut fails partway through.",
+          "sha": "84462c9f64c7c13457f1018de6f1af3c8bb60dbe",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "In labs, Command-Q now closes Settings.",
+          "sha": "c62c3ef32e94386c655e43e5ed39ee85eed565f0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Linux, a failed Wayland paste now names the missing clipboard tool.",
+          "sha": "53164934130a764a9c9c0dfa4cc4c666097d5a3c",
+          "topic": "Editing and input"
+        }
+      ]
     }
   ]
 }

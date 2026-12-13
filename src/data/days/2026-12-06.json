@@ -417,6 +417,54 @@
           "sha": "fd00e804dee64f1c8c32fe6bf5db688a5a965fdb"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 25,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "On iOS, the Hex keyboard button capsule is clearer, with Apple-style recording targets and a consistent Dvorak layout.",
+          "sha": "0a3b5a9cf0180854bba61a6f82c20a80fd40a6c4",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Android, Automatic listens for the language is on by default unless Faster English is on.",
+          "sha": "51e66592f3a0ee243a707e5680d561921267b3aa",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Windows ink and picker overlays so they match their own display's scaling.",
+          "sha": "18afcb20a6dbf74f003173ae349e8480689b2527",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "On iOS, dictation audio resume and unduck are fixed, Keep mic warm is visible, and Labs adds While dictating.",
+          "sha": "62e6d594b8f2d1b982959fd6531bfe5cbed712c0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Keep the last word lets the release tail run past Classic's stop click and decodes tails the detector misses.",
+          "sha": "ed2191443ccf9bc5f5adf18f22129827a2c55856",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "On iOS, Adaptive touch is now on by default, and your own words are kept and learned.",
+          "sha": "35d68e7f71a1d49e590e493006cb300ec7d184e5",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "The desktop window is refreshed, with one edge, row-sized controls, and no Advanced sections.",
+          "sha": "ff47ba17fb055df8c846fbf0617bad6dda143e58",
+          "topic": "Desktop"
+        }
+      ]
     }
   ]
 }

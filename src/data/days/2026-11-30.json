@@ -410,6 +410,48 @@
           "sha": "805b7535093276f4cad41cc7fceddf3d08d45821"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 21,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "On iOS, setup status now sits in the top bar, and the step count is removed.",
+          "sha": "7ae64cc6de1cfa4918cdfd15d30c98cd098998b8",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "Polished screen capture video quality, reliability, and motion.",
+          "sha": "ab92b8a0f0a99ff51641c028d9f898bca9824a81",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed dictation to learn only the corrected term from a fix inside Chinese or Japanese text.",
+          "sha": "7f2d576bc0e4a4146a4ce9ad197d502e8cb13a86",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Nemotron 3.5 transcription so it no longer adds spaces between Chinese characters.",
+          "sha": "0beb06e3beb5168ba944508355f501a8a97357e8",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Added a Labs option to hide the meeting timer in the macOS menu bar.",
+          "sha": "40ea667903e624767f7e71c2bd23c995df3dd4df",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Added temporary speaker voiceprints for Slack huddles in meetings.",
+          "sha": "b6cddafaca648a8bcba354b7e4fb4f50756336b7",
+          "topic": "Voice and media"
+        }
+      ]
     }
   ]
 }

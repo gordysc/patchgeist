@@ -413,6 +413,48 @@
           "sha": "7225f6786c09b75a375b15c3d26fb9afc970e86e"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 16,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Turkish as an interface language on desktop and Android.",
+          "sha": "4c20083a22ab6cdc2d017c5d3a1fc9b8acaf20ce",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "Paste now happens about 136 ms sooner and no longer waits on YOLO Return.",
+          "sha": "e45e2a34c26b64176b03fb0df491048820020736",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Linux, Hex now names a missing wtype tool instead of offering a portal Allow button that cannot open.",
+          "sha": "f11f404aaa81fd1db1fde732a64f96cec470b07b",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Added Dynamic Type and standard iOS text scaling across the iOS app.",
+          "sha": "cfb1b7caf7fa7bc80974c566252455ebfa1ee709",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "New",
+          "text": "Added an ONNX backend so Cleanup Tagger v2 runs on Windows and Linux.",
+          "sha": "3392a4beb9a5e9df422e8c551cf8a1c4ef385b8d",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the collapsed meeting recording pill so it no longer shows Started automatically.",
+          "sha": "fe302f0f6d0cc012f95f691e1c387ec3a91cc9bd",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

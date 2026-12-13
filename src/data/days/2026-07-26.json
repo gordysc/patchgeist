@@ -276,6 +276,24 @@
           "sha": "3f2cf7e1a024ab0b5a0ee16e02f0a258173947ae"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed browser context errors so they fail closed instead of continuing.",
+          "sha": "ee5312536723c0a4713c5747bd3b8fee55551c89",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "OpenCode failures now show what to do next.",
+          "sha": "d5252f894cbb13d2ef19d243a72fb6c04f2d4f77",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

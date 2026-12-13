@@ -340,6 +340,30 @@
           "sha": "8cd4a50f09acb3ba75c251cc8f6c153d1a8a763a"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Voice Action now shows feedback immediately.",
+          "sha": "272b2215c0fb1d66dc09b4d7daafc05093d9f07c",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed OpenCode so its catalog loads automatically.",
+          "sha": "e34392b0591db772ce1a4a06018d3f0874a87a58",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed OpenCode so it connects when needed.",
+          "sha": "09b353ce83bcb8b55c775a90ac4cd22bba323f44",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

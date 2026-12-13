@@ -425,6 +425,78 @@
           "sha": "889deb0aea7f4e0a18e3f49ae9683ea7f791ffca"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 65,
+      "highlights": [
+        {
+          "kind": "Breaking",
+          "text": "Spoken commands and the Moonshine model have been removed.",
+          "sha": "a8a4645d45c294aca85eb58f99f1d40a1569ddc8",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Added take metadata and sidecar readers to the capture core.",
+          "sha": "1421b12306d555f01c875ad1b876ad677aa5a203",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Screen Recording now follows a permission granted while Hex is running.",
+          "sha": "52dc182b934e4cb0d08c42f73d0b558edd3bacd7",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the Nix build by removing an outdated procwatch hash.",
+          "sha": "5459a557e94453e6cd39d35cb3a589e045e70597",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Linux, the Annotate pen now draws, and sends to a session that has ended are dropped.",
+          "sha": "0c45672abb8580c09619991767af0462b97f9688",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the vocabulary editor in the settings window.",
+          "sha": "3607595d92345af4be9f0eaa86ae3750c8851e39",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Old download addresses are being staged to redirect to the new Hex files location.",
+          "sha": "5d9c397d3a3a38cb478b6238678f9ed00cbc2022",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Onboarding has a flatter, crisper UI, a live Try step, a slower keyboard arrival, and new key-sound options.",
+          "sha": "17db1d66eb8ac718328fbeddef34493baa61f289",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "The microphone level shows what Hex hears.",
+          "sha": "1e53eb9954c4cc9f9c17a9d8bbefadf40ef1a25c",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Linux, portal shortcuts bind in one session, and Escape is never bound.",
+          "sha": "6fc7173b0fcb37bd1e290ef79d590e1c19dd8916",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed dictation status reporting so the microphone is released while idle.",
+          "sha": "d969cdf55444875123bb79d3b5aa88413616f096",
+          "topic": "Voice and media"
+        }
+      ]
     }
   ]
 }

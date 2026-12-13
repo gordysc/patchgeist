@@ -454,6 +454,33 @@
           "sha": "27c9680c326599cbb50442a2f8afca09bb99d247"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 2,
+      "releases": [
+        "@kitlangton/hex@0.2.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Owner-scoped dictation capture now requires the current local API and rejects legacy Hex.",
+          "tag": "@kitlangton/hex@0.2.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The SDK is published without private provenance.",
+          "sha": "5a295346a5d8781b41f173f22aef227c37facb48",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Incompatible capture APIs are now rejected.",
+          "sha": "5b1d0896121327723fef6a9a3ae49ed5bc9c2ac6",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

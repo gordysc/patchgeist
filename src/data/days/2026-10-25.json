@@ -218,6 +218,54 @@
           "sha": "0fa6184869648c3d3b596f3e15c6530129bff6f8"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added a developer-only capture experiment that records the capture host, sink, and Parakeet words.",
+          "sha": "b93964d7d468e3f5be369d797cde5855afa5bcd2",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The shortcut explainer now opens the same way as the picker.",
+          "sha": "85208f97b20b6df5d7a6be297a531c0df6e28e1b",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Connect calendar so it no longer fails to save after access is granted.",
+          "sha": "0ebf2079a649aaea54d6c03cd65be17047ae15d5",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Settings now uses a trash icon for Clear shortcut, a sheet button for the speech model, and a rigid picker scale.",
+          "sha": "5d2aaab68c6e271e5142259b0af26ea918f9ec59",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Launch at login switch now moves when clicked.",
+          "sha": "96172aadaae22ca697cebc99193a9d3df6a4a726",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Connect calendar now works after you grant access in System Settings, and stale grants are forgotten.",
+          "sha": "9c2a92fc0aa914ecb5d556e478e213a3805807df",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The shortcut explainer motion has been polished.",
+          "sha": "624255e4b9dbf3f8c99df1c5958e5ef92028a5a4",
+          "topic": "Editing and input"
+        }
+      ]
     }
   ]
 }

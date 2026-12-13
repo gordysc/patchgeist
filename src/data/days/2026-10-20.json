@@ -366,6 +366,48 @@
           "sha": "4bcd07f913905f08db48a130bf806cf772699aa2"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 15,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added an experimental Hex Microphone virtual input, voice filter modes, and a Fun pane.",
+          "sha": "561a7e96ceafff08e0048f8e32b7e184360a3919",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Start the show by clicking the key only.",
+          "sha": "4b1d382d3d455e049ad14b59c2c0f7bb69a2f5de",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed transcription by prewarming every stream window shape at launch.",
+          "sha": "a3e13f7ea8a1eabc47fa34bc5dd5edc7550884d4",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "New",
+          "text": "The site adds keycap explosions, volumetric pyrotechnics, title physics, and a fourth-wall screen shatter.",
+          "sha": "82a1066af028f7a1122aaaabcb7d20ad22149ad3",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "The site's hero teeth are rebuilt with lookdev from lamplight and arcade.",
+          "sha": "279215a5532cc1dc24abf148302a3b93132433c5",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Say when ⌥ started the show without sound.",
+          "sha": "9f841aa3893f1d6740239177b936918ff0d73707",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

@@ -322,6 +322,36 @@
           "sha": "aa4f46a540b7c9176c7c2b7ef22421adb4b5688e"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Refined desktop Settings and the mode editor.",
+          "sha": "57e53d70e42a64e92b7c6d1751e01aba4cd447a1",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a slowdown in clipboard format preparation.",
+          "sha": "dee68715423820d7cd93905a6a679f97a6584d9f",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "Personal command agent instructions can now be copied.",
+          "sha": "6b7f3042ae29837c36b809e6bb9c31c4587cfed9",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Desktop modes and the platform runtime are now unified.",
+          "sha": "c691f74941c2644fc5fb08520d00f59170fb3910",
+          "topic": "Desktop"
+        }
+      ]
     }
   ]
 }

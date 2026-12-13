@@ -222,6 +222,18 @@
           "sha": "d6570b42813448bb5a7f3817789068bc2e0729b2"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "On Linux, the Wayland dictation paste delay is removed.",
+          "sha": "742fc0e86dc8efb654d02b625d9317536cea4708",
+          "topic": "Voice and media"
+        }
+      ]
     }
   ]
 }

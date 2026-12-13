@@ -622,6 +622,148 @@
           "sha": "003c97179b3b5fed2cebccf59f18e80be77d2d37"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 36,
+      "releases": [
+        "v3.6.1",
+        "v3.6.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "On Mac, AirPods now stay in stereo while music plays, keeping volume and left-right balance.",
+          "tag": "v3.6.1",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Mac, screenshot thumbnail cards no longer get stuck unclickable and unclosable after landing.",
+          "tag": "v3.6.1",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Added a dictation sound set that pairs Soft tone's start with a lower, falling stop.",
+          "tag": "v3.6.1",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hex's API now reports the active meeting, meeting lifecycle events, live levels, and final transcript progress.",
+          "tag": "v3.6.1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Mac, Google Meet web app calls are now named from that app, not a browser tab.",
+          "tag": "v3.6.1",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Clean up what I say moved out of Labs and is on by default on Mac, Windows, and Linux.",
+          "tag": "v3.6.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed meeting echo suppression, silence detection, Apple Intelligence summary language, and speaker handoffs.",
+          "tag": "v3.6.0",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Mac, Words on screen and Learn from corrections move out of Labs and are on by default.",
+          "tag": "v3.6.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Meetings moved out of Labs on macOS, Windows, and Linux, with one-screen setup and calendar matching.",
+          "tag": "v3.6.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Added Mandarin-English code-switching, Simplified and Traditional conversion, CJK spacing, Turkish desktop UI, and MCP server docs.",
+          "tag": "v3.6.0",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "Dictation pastes faster, Bluetooth microphones release automatically while idle, and meeting CPU and RAM stay flat over long meetings.",
+          "tag": "v3.6.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Mac, unified capture adds a top-center bar, with Tab to switch screenshot and recording.",
+          "tag": "v3.6.0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Mac, Bluetooth headset microphones now stay open across dictations for instant starts without switching profiles.",
+          "tag": "v3.6.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Linux, AirPods capture bypasses PipeWire so stereo playback stays untouched while dictating.",
+          "tag": "v3.6.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "On iOS, cleanup moves to the newer model and the old model is removed from the keyboard.",
+          "sha": "4340779409bdb0786ebbc9951d42f1233fe0580e",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "Capture now reuses fitted window labels while the pointer moves.",
+          "sha": "d24e298284fbb511490bbb140f58d680f44bcc57",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Android, fixed keyboard selection races, gesture glitches, and dictation crashes.",
+          "sha": "db22acefc55cbd62772f2cb8261129d065e6ea8d",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "Polished the unified capture top bar, Trash drop, shutter, shortcuts, and Annotate pill.",
+          "sha": "69b40774905fe2e71ef1072d00a64510c8b3040b",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed wrapping of localized Trash labels and thumbnail card labels in screenshots.",
+          "sha": "6a8fd8e36616292d3cff1eb852360f425b224234",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Cleanup now uses the newer model and retires its legacy guards.",
+          "sha": "9cb56e69fc100f62988b48a89f9ddee0d050e000",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed races in the unified capture picker, Shift, and dock handling, and bar accessibility.",
+          "sha": "ec90cecb7272b23a5ae74488e47f34d86c5b742b",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Android, fixed a keyboard crash with Clipboard history.",
+          "sha": "fe64e38520dafa113e20d84965f548961dd65255",
+          "topic": "Mobile"
+        }
+      ]
     }
   ]
 }

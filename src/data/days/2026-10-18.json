@@ -203,6 +203,18 @@
           "sha": "6e2bfbf8776749612b42f970c8bb36b09ab91b10"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Consolidated the desktop design system.",
+          "sha": "75f859bbfccec4d48bac66725b2cfa2ef842a96b",
+          "topic": "Desktop"
+        }
+      ]
     }
   ]
 }

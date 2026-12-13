@@ -271,6 +271,18 @@
           "sha": "a8d189769fd9c64c183586526f4bc34f62599368"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 1,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "On Linux, dictation can run as a user service.",
+          "sha": "9a11b5fc7209ab04b9ae22a06d9ff153cffe4777",
+          "topic": "Voice and media"
+        }
+      ]
     }
   ]
 }

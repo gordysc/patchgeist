@@ -485,6 +485,159 @@
           "sha": "19a4c9097e316e773761242839e2f3e43fb7a772"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 28,
+      "releases": [
+        "v3.4.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "New speech models: Orukeet, Granite Speech, and NB-Whisper Medium for Norwegian.",
+          "tag": "v3.4.0",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "The first-run onboarding is now one story, from a bad group chat to your own first words.",
+          "tag": "v3.4.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On Mac, a microphone that dies mid-dictation is reopened, and interrupted dictations are kept and copied.",
+          "tag": "v3.4.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "The interface now speaks Russian.",
+          "tag": "v3.4.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "History's header is now one Kept menu for retention, keeping audio, and clearing all history.",
+          "tag": "v3.4.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "History entries name the model and language that heard them, and replace keeps up to five older versions.",
+          "tag": "v3.4.0",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "Meeting names and summaries are one opt-in setting, and a transcript never goes to OpenCode unless you pick it.",
+          "tag": "v3.4.0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "Meeting rows show the call app's icon, and Discord calls are detected like Slack and Teams.",
+          "tag": "v3.4.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Toggle mode has its own cancel shortcut, and no pre-roll is added when dictating mutes other audio.",
+          "tag": "v3.4.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Transcribe again asks for a language on models that take one, and the vocabulary sheet shows the term count.",
+          "tag": "v3.4.0",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Linux and Windows, scroll bars are always visible and draggable, and menus take Page Up/Down and Home/End.",
+          "tag": "v3.4.0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Touchscreens now work in Hex's windows, with taps, drags and momentum scrolling.",
+          "tag": "v3.4.0",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hex's windows, HUD and capsules now expose names, values and states to screen readers and voice control.",
+          "tag": "v3.4.0",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Windows, Hex no longer opens a console window; logs and models move once to local app data.",
+          "tag": "v3.4.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Windows, the dictations API uses Hex's own microphone and can stream live text.",
+          "tag": "v3.4.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Mac, the menu bar is now ordered meeting, actions, then app, and holds the speech model and shortcuts.",
+          "tag": "v3.4.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Mac, your shortcuts keep working even while another app holds secure input, like a password field.",
+          "tag": "v3.4.0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "In labs, the microphone stays open after dictating.",
+          "sha": "689e5b35e9550a82c508b61991c544bc860e2428",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed the microphone sample rate so it is renegotiated after digital silence.",
+          "sha": "2360b91a33fa99265e1a68286b5f8fbc77503fc0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Linux, the tray icon is recolored to match the panel's text color.",
+          "sha": "8752c0f745c786101c46aeaff992c19895bdeea4",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Meetings open the transcript folder instead of selecting the file.",
+          "sha": "852a800e963017c60b8d9d6c21935e86a5ba0d1e",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Custom models rebuild their definition whenever the file changes.",
+          "sha": "8766d096eb3c98a5b1a54cb966a6daa717bc839d",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hex never deletes its model copy unless the in-place file is a different file.",
+          "sha": "24a5ec5cf61ed8aed35fb6914017c8b7594e97ba",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Improved",
+          "text": "The settings file is now written with its keys sorted.",
+          "sha": "e00180106a8675b2213786d843de7f2be6fe72a0",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

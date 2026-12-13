@@ -423,6 +423,18 @@
           "sha": "9c626ac94b8bcd8195e4f4d789824f90e0c95fe5"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "On macOS, Option holds now recover after navigation shortcuts.",
+          "sha": "680f811acda28244ef05b3524566e906830ffd3f",
+          "topic": "Editing and input"
+        }
+      ]
     }
   ]
 }

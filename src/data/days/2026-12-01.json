@@ -414,6 +414,60 @@
           "sha": "c4b7f5e66fbf76d603334db9ec2479787047ed88"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 32,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "On iOS, the keyboard now learns separate touch offsets for each thumb.",
+          "sha": "e1f334b406f8bcb113d4174487c40eabc4790177",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Android, the strip's Hex menu key no longer shows an arrow.",
+          "sha": "100560f60d3cdc43f37873bf0828febf0438aa08",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed remote speaker names so they stay on the transcript while you are muted on a call.",
+          "sha": "218257717fead66d93cdbc4a55f5ff035ed5e3cd",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Dictation now favors live screen vocabulary, short tech terms, developer formatting, and two-hit correction learning.",
+          "sha": "8f8f9df401c3f1b395f1aa860e3006ed3c560297",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "Added more desktop call apps and browser call domains for meetings.",
+          "sha": "bac83123ef2158532de910fbe44dc82e5ed8a89e",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Settings now lists Language above Speech model, and unused assets are removed.",
+          "sha": "0991503c0b08bdc7e2fc610dd21a4c52c8b37dfc",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "New",
+          "text": "Meetings now offers to record Tuple calls.",
+          "sha": "5b3f7abf5b668d5182510943ebbf2ddcb20d38fe",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Added Slack huddle reading to Labs speaker names on Windows.",
+          "sha": "024ccec21cdce9826c65718f65b52715f0aaa4fd",
+          "topic": "Desktop"
+        }
+      ]
     }
   ]
 }

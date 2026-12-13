@@ -477,6 +477,36 @@
           "sha": "43f54d52f8092499d2e9b57e93651129cce5f0d3"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 37,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed the microphone menu so it stays above the controls beneath it in Settings.",
+          "sha": "50a1d8e14002bcdfc8717d72f5728ce858608a46",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed OpenCode generation so it posts to the renamed experimental route.",
+          "sha": "c5cc50be4a7407bb12deeaf7bf5748aa051434e6",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed feedback tones so they release the output device when idle.",
+          "sha": "5325172ec991be1454c7b5f9f19cc654bb711826",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On macOS, Pause Media now pauses and resumes only players that are running.",
+          "sha": "a66f3c4e9b7462c6325d6d0be4cd3598162ccd9d",
+          "topic": "Voice and media"
+        }
+      ]
     }
   ]
 }

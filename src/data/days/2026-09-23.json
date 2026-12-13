@@ -455,6 +455,63 @@
           "sha": "ae91b476cba9517380c55446935be7455d0179a0"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "releases": [
+        "app-v2.1.22",
+        "app-v2.1.21"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Avoids launching an unnecessary AppleScript process when handling Pause Media.",
+          "tag": "app-v2.1.22",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Simplified Settings navigation and processing-model catalog handling.",
+          "tag": "app-v2.1.22",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reduced repeated allocation when refreshing developer-only live meeting data.",
+          "tag": "app-v2.1.22",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Restored OpenCode-powered Modes and Voice Action with the current OpenCode.",
+          "tag": "app-v2.1.21",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "The microphone menu now stays above the settings beneath it.",
+          "tag": "app-v2.1.21",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Releases the audio output used for recording tones once dictation is done.",
+          "tag": "app-v2.1.21",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pause Media now pauses and resumes only players that are already running.",
+          "tag": "app-v2.1.21",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Settings repairs are now saved at launch instead of reapplied every time.",
+          "tag": "app-v2.1.21",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

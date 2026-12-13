@@ -407,6 +407,36 @@
           "sha": "e0b2cebde50e28e72a4d4f4b841fffe05cc15f76"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 5,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Hex now lets you start voice dictation inline.",
+          "sha": "ecfa6781138f5ced203aaa32e98ab6fda228d087",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed voice dictation controls to be more resilient.",
+          "sha": "68fbc3a4e93f88f11a4294e1f6df2ba02dc69510",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "Added a meditation command.",
+          "sha": "f93fda65f9f8177da5108905fe00be55930967c2",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "On macOS, Hex now has native voice control.",
+          "sha": "1ede22ec52a499cd6f4871e943c4ec9f0cd809da",
+          "topic": "Voice and media"
+        }
+      ]
     }
   ]
 }

@@ -261,6 +261,102 @@
           "sha": "56c71a2cc458002ae8ccaaedfd128623a49f8047"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 124,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Roadmap now lists Hex Mobile's larger tester requests.",
+          "sha": "c930f1e9cd3adf29b7d2bf0f9ce34e171a962ee9",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "On iOS, Paste and Code from Messages now give way to suggestions in chat boxes.",
+          "sha": "aa32c20793eb0429355eab9f0973443330528f4d",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed Annotate search on Windows for clicks, keys, and click-away, so it does not lose them.",
+          "sha": "5c2b6b65809b58f6ab549793936a8d5a1c231269",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "Screenshots now has a recording toolbar, smaller movies with sound, and editor playback.",
+          "sha": "4f3a45e03adf661736c92448b03df2ac6c40a673",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "On iOS, dictation follows the keyboard's language, and Spanish never goes to Parakeet.",
+          "sha": "edeccfcdeb9511dc977dac9c905aefbcb367c9e9",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "On iOS, Hex's own recording mixes with other audio, and keyboard dictation asks paused audio to resume.",
+          "sha": "a5de693a2c86112912b44d95a590e5364e108bc0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "Screenshots fly into their card and zoom up into the editor.",
+          "sha": "879c9b6e0e8e174d2732ea40cc26993e7028a436",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Vocabulary can import and export CSV files in Labs.",
+          "sha": "80b84f7b669b632b68ddbc60a063424fca470861",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Windows, the overlay recording setting now applies live.",
+          "sha": "592838bc6393722c090866a1059eb7eec1aa8d17",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Android, dictation languages are now their own list, apart from keyboard layouts.",
+          "sha": "b535ad97f2d5980385c51068395a476fbd5d5282",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "New",
+          "text": "Labs makes six everyday features available without switches.",
+          "sha": "ade1ba5844aa178762983bad04e05f7a9667a952",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "The microphone's level now shows on the recording toolbar and capsule.",
+          "sha": "3f374f4200e33ebd530db3e66024b4a808f6d2be",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "The Android keyboard adds French AZERTY and Italian QWERTY layouts, as Gboard lays them out.",
+          "sha": "9b8617ece1f0e66e75dc1f4981b43e368b5901f8",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "On iOS, the keyboard reports its language to the host app and restores Italian accents.",
+          "sha": "68f18a3b11a6701c5efbea4bda0fa97122eae70c",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "Dictate Latin American Spanish with Latin America's model, and keep a picked variant when the keyboard switches.",
+          "sha": "50cea260b7ff407aeccc729884ee18f87652e7da",
+          "topic": "Voice and media"
+        }
+      ]
     }
   ]
 }

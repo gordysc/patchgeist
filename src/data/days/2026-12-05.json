@@ -548,6 +548,42 @@
           "sha": "51b0760161feed544c10b83d4b4400088b159745"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 13,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Recording a meeting from the command line now returns the confirmed recording ID.",
+          "sha": "cf880cfd52dbbfab8a06407f37b6d2dae463b88f",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "On Android, Labs now has a Tick while sliding keyboard option.",
+          "sha": "9c8a782460dac483b5c1d0ebff6474c730f293e5",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed stopping a meeting by checking the meeting ID in the recorder itself, not only the mirrored state.",
+          "sha": "9e47c2b7353e8466b9da50d6643d6508715b5e63",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Capture and meeting overlays now do less presentation work.",
+          "sha": "a72d4418e38c0a362c187a7221e024fde4bfba40",
+          "topic": "Performance"
+        },
+        {
+          "kind": "New",
+          "text": "In Labs, meeting status in the API now reports when a recording meeting started.",
+          "sha": "b78afe5246845036ddc4ba0be8871be423474991",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

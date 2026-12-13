@@ -270,6 +270,30 @@
           "sha": "a2d558629b9635b3ac0d61b8a1c5163dc60da602"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 3,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added groundwork for a permanent macOS identity transition.",
+          "sha": "797b19c1c70303d5bd05ad39bce8b37209a18ad1",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed safe comparison of signed transition payloads.",
+          "sha": "9a615d13432323b1c7608763b0c96685a1377f28",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed preference handling so it matches the Swift version.",
+          "sha": "e29cfca58afcc2aa87e8b6ece46eee2203e286b1",
+          "topic": "Other updates"
+        }
+      ]
     }
   ]
 }

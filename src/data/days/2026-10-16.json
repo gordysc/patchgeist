@@ -393,6 +393,69 @@
           "sha": "e2e7393c1f8449759aa1ae502b64fd7e946fbf37"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 3,
+      "releases": [
+        "app-v2.2.0"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Transcribes faster, especially long dictations while your Mac is busy.",
+          "tag": "app-v2.2.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed a first dictation being dropped when Release microphone while idle is on.",
+          "tag": "app-v2.2.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Added Transcribe during pauses, on by default in Settings under Behavior.",
+          "tag": "app-v2.2.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Keeps 200 ms of audio after you release the shortcut, so the last word is not cut off.",
+          "tag": "app-v2.2.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Silent captures are skipped instead of pasting phantom text such as 'thank you'.",
+          "tag": "app-v2.2.0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Dictated text is marked transient so clipboard managers do not record it.",
+          "tag": "app-v2.2.0",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Pasting now works with keyboard layouts that switch to QWERTY while Command is held.",
+          "tag": "app-v2.2.0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Added a Meetings beta, off by default, that you can enable in Settings.",
+          "tag": "app-v2.2.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Faster dictation and the Meetings beta are the headline changes.",
+          "sha": "df2edf84c4c3eae282c080dfdbf6648a13699425",
+          "topic": "Voice and media"
+        }
+      ]
     }
   ]
 }

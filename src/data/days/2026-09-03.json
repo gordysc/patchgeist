@@ -438,6 +438,30 @@
           "sha": "65c832c8b87963c3d6cc371b8909b9281868d473"
         }
       ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 6,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "On macOS, Hex starts quietly when the Dock icon is hidden.",
+          "sha": "7dd5a61275270fe6566d6c8dc37e735bc7ab378b",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Parakeet language selection is now clearer.",
+          "sha": "69fdc4b6e200e8b106e2b62ac9be3bda0a04c8cc",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Match mode applications when Finder shows extensions.",
+          "sha": "0dfb4b0438c6dfbc91e4a67c8e38a33dea66064f",
+          "topic": "Desktop"
+        }
+      ]
     }
   ]
 }
