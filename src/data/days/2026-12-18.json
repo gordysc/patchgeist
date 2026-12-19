@@ -1,0 +1,1737 @@
+{
+  "date": "2026-12-18",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 323,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Kit now supports Markdown for code and selections.",
+          "sha": "d832b5b1a5c09cdc3125a9e94a2de6939025200a",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved window builder and inline splices for rune-text.",
+          "sha": "8d4db8515d1f5da25214f0994fe9369e662e13f8",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Eliminated spurious rotation during touch slides.",
+          "sha": "38ebc0c3072b0dfa37a847a98f096d696463edc6",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "New",
+          "text": "Added single-column resize and cell fit for Tables.",
+          "sha": "2527583df9403ae05dc816d7b909be00f087560f",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "New",
+          "text": "Image resizing, EXIF uprighting, and cropping added.",
+          "sha": "38930dac18a800d439a2930659fc28f73a8eeced",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "New",
+          "text": "Added OS privacy permission checks and settings links.",
+          "sha": "cbd74b233267cf9d35e1539c8f5ad1287412a4f0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Windows taskbar icons now auto-tint for theme consistency.",
+          "sha": "804d3cb6aa67478042b9866469cfaf1abe2c8c87",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Accessibility gaps closed in headless and kit.",
+          "sha": "4a4a22fb6dc02c89d023dee14f5fb9aceef09fe3",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "New",
+          "text": "MacOS now hides whole-app via NSApplication hide.",
+          "sha": "12663bc81c7c3526eed07a043d8c55e362a510e8",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "UI poll work budget sharing improved in psychoscript.",
+          "sha": "375210aeecd673cff79bd137789ab6768840e1f2",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "Scratch buffers and Markdown key allocations eliminated in kit.",
+          "sha": "2b64b24047791118ccadd04a30ec5dbfc8491c50",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "New",
+          "text": "Combobox multi-select gains plain trigger, chip copy, and tab stops.",
+          "sha": "1ea696ccac745354d77b149c1c2f856204ccdfcb",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Added new hooks for pointer events, layout visitors, scroll events, and overlay/GPU-loss parity.",
+          "sha": "e8f92cf3a268135d7f538d04b76aeeebcb3d8330",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reused folded search state and deferred Budget wall-clock reads.",
+          "sha": "a1d0f61754a810fa1a76987d43006e08f2da616d",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "New",
+          "text": "Implemented Linux AT-SPI Collection interface for faster structural queries.",
+          "sha": "f3cee293cb21811a1c86791a64a5d9657577ac18",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled partial redraw support for Apple Silicon windows.",
+          "sha": "cacf914865e8216549b554193b7ce102dbb7cd52",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Added a default no-op memory-warning hook for Compositor.",
+          "sha": "cb22a3ab34fcc3c062f3e6d406ff9721b16e0eea",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed task-list checkboxes nesting and live role, set Divider orientation vertically.",
+          "sha": "6951aa1e787f943f15dbc8981df3a4f6366ebc8a",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Added frame IDs for Vulkan acquire and PresentWorker waits on Android.",
+          "sha": "d40170c7f3ec0d73347e12a2688ce1e72a1ee5b9",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "Restored bidiff and multithreaded zstd for fast-diff in rune-update.",
+          "sha": "17ffd300b8dcdc60a31f30fbc4092555279d2763",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "New",
+          "text": "Introduced mouse drag-to-scroll option for scroll viewports in rune.",
+          "sha": "7aba5bb8872c5e76e8884117471495ffd08a5645",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skipped default label snapshot allocation and binary-search tree in rune-headless.",
+          "sha": "81a4245cdc82c531ef2c4b522015170f2967d951",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Kept display-link pacing warm during unphased continuous scroll in host.",
+          "sha": "6b78eef30f5d8a981656457d204fd4df2e324006",
+          "topic": "Layout and graphics"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 319,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Masked sensitive details during screen sharing.",
+          "sha": "53c57ea05bddcb9538246be79dabf0c1531abb7b",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skipped open-in picker renders on unrelated config updates.",
+          "sha": "7fbee5fe9e434ad6f04ef0bbe62f7ec0e36f6a0d",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Recognized mixed-case GNOME session tokens for clock and paste settings.",
+          "sha": "d61c5c7bf843d753051a15998f68dbf93d4e7b0b",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed long press to select message text on Android.",
+          "sha": "537f36aa61fff9c8a6cbe0d8d4877eea7453ddc0",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skipped speech input hook renders on unrelated settings updates.",
+          "sha": "8384c84170a4896e64d04712937cd9333abea45a",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skipped chat view renders when provider check times change only.",
+          "sha": "50f35202cc42c3c7a439912a5cea12ee6f739c9f",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skips regular files in workspace folder picker paths.",
+          "sha": "05006a85a84131e21635a042602c62f866852396",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Optimizes parsing timestamps in web connection settings.",
+          "sha": "30e595b8423b1767b1a4e0b85c63a7c14f76bfeb",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reuses directory ignore decisions in Git searches.",
+          "sha": "c0f5bc92f65978dafb948f3ff916246df8d7bf9e",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On desktop, annotation outline no longer clips popup items to scroll boxes beneath them.",
+          "sha": "6458935f875198c70c3dc7804228f0fb8ed1e989",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Accessible terminal output now shown to screen readers.",
+          "sha": "00651bc93a92b62d365865bb8396cff6449178e4",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skips unrelated server config updates in web renders.",
+          "sha": "42bf1b564740d961789d6eeb0e26aff2280e2bdb",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "New",
+          "text": "Added a setting to sync right panel width across threads.",
+          "sha": "259b0c0f769955a881bc943a932aa6bf390e1a35",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reused scratch space for terminal key text.",
+          "sha": "821f41ed756c67728e5d374ddddb6c21bab76300",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skipped empty entries in thread search navigation.",
+          "sha": "f79222339d08f737b87b1aaf212302ce604b9bcb",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Stopped resizing files when Git exclusions no longer fit.",
+          "sha": "831355c6bcb762243e2cbf1cf600018cea284036",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Long echoed or replayed prompts no longer show T3's instructions.",
+          "sha": "3786c7d240c3316b2847bf76230d3124bf911637",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled reading and re-running Pipelines checks on Bitbucket.",
+          "sha": "2e2e6d2f1e52fee1f3c0a9322bb9a67f30096555",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On mobile, switching tabs with the new-chat project picker open no longer crashes.",
+          "sha": "aa872b190a73180cbf42661391daf02c379e9b7f",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Keeps right-to-left names in reading order in file tree.",
+          "sha": "327c0df39db87dc1d60e551ee2fde4779201516b",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "New",
+          "text": "Added Cohere Transcribe 2 local dictation models for voice.",
+          "sha": "b79546f46ba2715191d673445c30af85595636f4",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A WSL server can no longer take over the Windows desktop's loopback port.",
+          "sha": "e84f109883747c83c59ba9b01488a3cb39058926",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved build assets compression, once instead of on every page load.",
+          "sha": "1a8be56ba3d5cb8b713d54cb1b23892556174be2",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skips paragraph scans for unmarked thread search excerpts.",
+          "sha": "aa740e9408f1f4ede6169aab1242b1b1bcb8d04a",
+          "topic": "Files and search"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 461,
+      "releases": [
+        "v2.6.4"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Sessions sidebar updated: Customize view, now with tabs or a clean list. New options: group by project, add shared sections, hide recent. Sidebar now optional.",
+          "tag": "v2.6.4",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented recreating removed models in Claude and OpenAI context transforms. Fixed Azure baseURL expansion issues.",
+          "tag": "v2.6.4",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Web browser support expanded: Safari, iOS, Firefox, Chrome/Edge. Localized unsupported-browser notice.",
+          "tag": "v2.6.4",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "Unified model picker: Favorites, Recent, catalog. Effort shown, clipped labels, expiry dates. Free model now available.",
+          "tag": "v2.6.4",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Performance and reliability fixes: Faster rendering, networking, fixes for web drafts, terminals, WSL paths, lexer hangs, accessibility.",
+          "tag": "v2.6.4",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "Truncate long tool outputs, showing omitted range and saved full output.",
+          "tag": "v2.6.4",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Keep intermediate results in variables for persistent Code Mode REPL sessions.",
+          "tag": "v2.6.4",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Set non-interactive defaults for pipe-backed shell commands, keeping interactive PTYs unchanged.",
+          "tag": "v2.6.4",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Raise HTTP server keep-alive timeout to 60s, reducing TCP/TLS reconnects.",
+          "tag": "v2.6.4",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Preserves Claude Code rate limits in provider quota errors.",
+          "tag": "v2.6.4",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved read media tool results for clearer parallel reads.",
+          "tag": "v2.6.4",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated provider catalogs with new model entries and features.",
+          "tag": "v2.6.4",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Enabled GitHub Copilot image models for image generation.",
+          "tag": "v2.6.4",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Rechecks held subagents when pending inbox rows are cancelled.",
+          "tag": "v2.6.4",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resolved persistent shell issues when OpenCode exits.",
+          "tag": "v2.6.4",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stopped config watches and re-watched missing directories cleanly.",
+          "tag": "v2.6.4",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved reporting of service port holding processes.",
+          "tag": "v2.6.4",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Enhanced Entra multi-tenant OAuth support.",
+          "tag": "v2.6.4",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Unified and improved sidebar sections for manual and recent sessions.",
+          "tag": "v2.6.4",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "Unified file preview width, added a persistent full width toggle.",
+          "sha": "ec894b0d8a52520ec4a5f22518f7c57443a64c69",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved desktop, avoiding per-item search, folding, and key allocations.",
+          "sha": "c1b82e07e9b8d951e909ac651776a0cc5c8e4550",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed desktop, focusing existing window for clicked session notifications.",
+          "sha": "2e28c8b9b3535be40ef9dd556f1c2876a025a354",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "Added Pin to the session header menu on desktop.",
+          "sha": "2ae8b8e03f5078d57b2bfbd72771ed240a84d080",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Kept Claude usage window on core quota errors.",
+          "sha": "4fecc60d52e4a17b2d6572e8fbb6deb3f9082089",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Supported audio chat models and image context in transcription on core.",
+          "sha": "76c51c8ac07a0803d4c97d90c7123178c7f32a2a",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "Moved settings sidebar sort to list options.",
+          "sha": "24a424900bf67970c606ffef35c516d5e24b1de5",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented Windows touch keyboard from collapsing shell layout.",
+          "sha": "a3d8d7bf9f6d7ce01c49f4be09807aeae1e6db47",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "New",
+          "text": "Set Gemini Helium as default sign-in for Google AI plan in TUI.",
+          "sha": "a402cfc163d343fd05c8c5ac39bd9b67db7709fe",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Added Kabyle to the language picker.",
+          "sha": "e9bf1a003a75241f386c55a2d409894edeba6993",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved outline picker host and diff overview indexer.",
+          "sha": "d22377250e143364da4bb8e624c0c1af2f4485f5",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled automations editing from the Automations screen.",
+          "sha": "e685b2f727f210d0b59b5b38d0af4334f168a128",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Added setting for link opening in desktop.",
+          "sha": "41085bf791b0adee6bddd9f2f05a9e7e49fa2c14",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "Added 10-second grace period for Rune-MCP connections.",
+          "sha": "4714f9e968e42ecf55137e96824cc29932e28e58",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Added native video recording in Rune-Drive.",
+          "sha": "285ae0a4e7d11efa8591fed211fa4183957a5802",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "Recent and manual sidebar share a list now.",
+          "sha": "ae2fe1d3bc7a3da3c781e1f7e6e0530592298bee",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed mobile model picker provider headers to collapse/expand.",
+          "sha": "5745d5377640e4f0e3611bd0aa33dd8e16452328",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "New",
+          "text": "Eliminated missing-dir watcher boot churn and skill watcher resets.",
+          "sha": "da0c34c2ef80aebb60d3731ecbc9ffd450d9c81d",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Added headings for Automations and hidden dismiss scrims on desktop. Improved a11y tree.",
+          "sha": "99b1d38050bafddc2a0bbb80b49d186e0697c786",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "Nest checkout snaps and borrow parked projects on memo hits. Enhanced desktop experience.",
+          "sha": "3b30f13081ea633a92c1b2de218106202f0c6bba",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "New",
+          "text": "Added Settings headings, slider value text, and initial focus. Improved user interface.",
+          "sha": "58b864adf5a8bfc04f8c54a07c76471dbfde1c26",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "On desktop, List options' Show on row and Actions toggles keep the menu open.",
+          "sha": "2cc95f5e4ccae2ab847212e2f59cfbc31df0b41d",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Poll notifications immediately on deep-link click. Fixed cold-launch toast URLs parsing. Improved desktop functionality.",
+          "sha": "2de545230629e75a3005cab91013f94211f6f994",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Encode Windows UNC paths as file://host/share URLs. Fixed Windows path encoding issues.",
+          "sha": "e233b345d5d400f56c20a5416633c872fd7bb4f2",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Optimized desktop project switcher, reduced query window lists.",
+          "sha": "3ec359fb0a48a96725cd27324142d19cc927b837",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "New",
+          "text": "Introduced session history tracking feature.",
+          "sha": "39d03eddbe3dc6c825b2d7200533b95ee4205210",
+          "topic": "Agents and automation"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 60,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Support Vim motions and yanks in Codex's transcript select mode.",
+          "sha": "44012889e83ce747523cf7d3ee24186213836930",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Guardian v3 evidence now limits to user intent.",
+          "sha": "bd3c57cf5ce98b589b36121519cdddf9105091ac",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevent panics when previewing non-ASCII API keys.",
+          "sha": "861f720cba7a0ca8d9e5460bdae363d0f229753e",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "New",
+          "text": "Allow a one-time fallback model after cyber refusal.",
+          "sha": "3a4cca3ab94d62db36c08b352c4d2b825ef36d38",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Add two-phase reconciliation for cached remote plugins.",
+          "sha": "a82c807c9c27b20309ad3426289f588524e08c48",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "Unify and centralize task execution in the worker.",
+          "sha": "dee711f17f094608242ff2501d34829f2d9dfcb8",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fixed Linux sandbox file descriptor issues, improving security.",
+          "sha": "4fe497eaa0a57215d67a0552705e7a4d8d19cd99",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled unchanged tool namespaces for easier management.",
+          "sha": "ffcce01a0adc8bf1ce8b659503ff4f936c4a11ad",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Enhanced TUI previews and file links to respect image ownership.",
+          "sha": "96316fb2aea915494a90e93b61f01c33be177b54",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "New",
+          "text": "Introduced on-demand remote plugin reconciliation for exec server.",
+          "sha": "4c364b13f71115070d2afae468d8838e0f7c7b9d",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Optimized TUI patch views to use app-server file changes directly.",
+          "sha": "28acb2aa6b214652a9b31bb812ce1d53746495a4",
+          "topic": "Files and search"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.353"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Improved access to MCP server skills.",
+          "tag": "v2.1.353",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed invalid sandbox setting on macOS.",
+          "tag": "v2.1.353",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "New shortcut ctrl+x d to skip blocked sites.",
+          "tag": "v2.1.353",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Image thumbnails added to fullscreen transcript.",
+          "tag": "v2.1.353",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "Tooltips show links' addresses in fullscreen.",
+          "tag": "v2.1.353",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Added hand pointers over buttons and links in fullscreen for Ghostty, kitty, and foot, excluding third-party providers.",
+          "tag": "v2.1.353",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Introduced retirement warnings for Claude Opus 4.1, set to retire on January 8, 2027, and was retired on September 14, 2026.",
+          "tag": "v2.1.353",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Created a new Claude in Chrome section in claude doctor to show when policies disable it and name the policy key.",
+          "tag": "v2.1.353",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Added warnings in claude doctor for Windows-style sandbox paths on macOS and Linux, and for managed sandbox.enabled: false.",
+          "tag": "v2.1.353",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved mods by adding { asApp: true } to $.mcp.call for app-only tools that stay hidden from the model.",
+          "tag": "v2.1.353",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resolved subagents starting in renamed or removed folders, fixing a 2.1.348 regression.",
+          "tag": "v2.1.353",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed --teleport refusing to switch branches, now taking session's last commit, 2.1.348 regression fixed.",
+          "tag": "v2.1.353",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed project deletion, leaving shared files and skipping subfolders' sessions.",
+          "tag": "v2.1.353",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resolved HTTPS downloads losing data when server closes first.",
+          "tag": "v2.1.353",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed issues with queued messages, background tasks, and agent restarts.",
+          "tag": "v2.1.353",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented background commands from stopping when terminal is closed.",
+          "tag": "v2.1.353",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Ensured background agents' results are not lost when stopped.",
+          "tag": "v2.1.353",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed empty results for fallback models in CLI and SDK.",
+          "tag": "v2.1.353",
+          "topic": "Agents and automation"
+        }
+      ]
+    },
+    {
+      "project": "antigravity-cli",
+      "releases": [
+        "1.6.1"
+      ],
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Fixed Keychain contention issue on macOS.",
+          "tag": "1.6.1",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "New",
+          "text": "Shift+Backspace for backward deletion in prompt editor.",
+          "tag": "1.6.1",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "OSC 9.4 auto-detection for tmux and SSH sessions enabled.",
+          "tag": "1.6.1",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated terminal status reports to include conversation titles in all states, improving consistency.",
+          "tag": "1.6.1",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved subagent display in Agent View, showing type: role labels and status-line counts.",
+          "tag": "1.6.1",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Optimized CLI startup and plugin updates, skipping unnecessary files and reducing memory usage.",
+          "tag": "1.6.1",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved conversation listing performance, reducing memory churn in open sessions.",
+          "tag": "1.6.1",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "Prevented agent-spawned shell commands and plugin sidecars from starting plugin auth sign-in flows. Kept sign-in initiation available to shimmed plugin CLIs.",
+          "tag": "1.6.1",
+          "topic": "Agents and automation"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 259,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Copied transcript selections to each chip, pasting as chips.",
+          "sha": "6b4288cd53d63064b76e2f50a9016fa0e226b7d7",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Moving a workspace or thing needs Share on it; an Editor no longer becomes Admin by moving something into a place they made.",
+          "sha": "4d1aee7db900284cea6520f05be7a70b906af4d0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Serves surface files Brotli-compressed to clients.",
+          "sha": "a16e8fd8000ddd04e382e10bceadd5ef5ead6f19",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "New",
+          "text": "Changes pane splits into navigator and diffs.",
+          "sha": "d6b9f06893ec969e4c03299aa6514621750ae74f",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "New",
+          "text": "Shares desktop title bar with session tabs, compacts phone strip.",
+          "sha": "60abe726548637a83040f9488bb9fa6743d9a423",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Shows live presence or access on Share button.",
+          "sha": "ae91c7ed0349ceb32a94290d00a21e9a4e8aaa06",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "New",
+          "text": "Public address plugin added, hosts names changeable by Admin.",
+          "sha": "c92340ba06a723cc54901003a3d01c5f53623fbe",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Elanor upgraded in p2 and p4, now uses native scrollers.",
+          "sha": "f30c180a40d8e503e02b1205e17da2c138416c23",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "New",
+          "text": "Invite links keep their secret so Share can show an open link again.",
+          "sha": "685cae2cbfb8fde43c5bbcb7285afb8c899f593e",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Agent tools now take and answer as thing, subagent configure verb updated.",
+          "sha": "b40a2410af82781bc06817e3246307fdf053c1d9",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Changes pane shows large files as one entry, opens diffs on demand, asks for patches.",
+          "sha": "95eeae1efa4bf6c3225c927f558f7380b038219b",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "New",
+          "text": "Renamed Coding sidebar rows on desktop, making them easier to manage.",
+          "sha": "9abb5e0913a89db288a807a37720fe3d6774ac80",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Compact Changes controls and keep file counts readable in narrow panes.",
+          "sha": "82688d68d20cb176132dd4a8a1bd8051de993cfa",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "New",
+          "text": "Updated pi-env to 1.10.0, marking Windows install command as experimental.",
+          "sha": "af7acf5378260206ca98097b1434b29a6fedc31d",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "The menu bar item's rows show the Pi's name, not its id's.",
+          "sha": "895f596b5de86d4778c9c70595a453c214514c0a",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "New",
+          "text": "Created a Settings row for Radius connections, ending with their kind's title.",
+          "sha": "60ec8f04466d73cb223886cd5fcbbe7ac6830401",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Added verbs to settings kinds, making configurations clearer and more consistent.",
+          "sha": "ed6c30c45433743487eb4a63b7206a30814eeed0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Added row pluginless source to page groups by origin, simplifying installation and updates.",
+          "sha": "1d2e31580fb47eb6720da34263882e0092060703",
+          "topic": "Code review and Git"
+        }
+      ]
+    },
+    {
+      "project": "zed",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Search input stays focused after project search runs.",
+          "sha": "cb38974d3f5cce7decb41cb55cef34ee4ffad113",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "SSH process no longer outlives Zed application.",
+          "sha": "f01b078c08c0df933fc647acdee4cb23ce20977b",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Zed service URL routing moved from GPUI for better management.",
+          "sha": "82c2690b36cd26636791e73126b94597a82556b4",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Debugger Console refreshes on new output data.",
+          "sha": "fb1b19c238bb2943041c92be3f6257e111d96a2f",
+          "topic": "Other updates"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 677,
+      "releases": [
+        "v2026.12.15"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "On iPhone, Side Chat now asks about saved conversations without interrupting the agent.",
+          "tag": "v2026.12.15",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Task progress refreshes with active running tasks on compatible clients.",
+          "tag": "v2026.12.15",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "ACP agents can now act on corrections mid-turn if supported.",
+          "tag": "v2026.12.15",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Gateway hosts can now download local models from Settings.",
+          "tag": "v2026.12.15",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Control UI explains and offers recovery actions when replies fail.",
+          "tag": "v2026.12.15",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "Direct API chats show a divider for new model summaries or recent turns.",
+          "tag": "v2026.12.15",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Gateway restarts now resume subagent tasks correctly.",
+          "tag": "v2026.12.15",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Setup now returns to saved welcome chat, Mac suggests compatible plugins.",
+          "tag": "v2026.12.15",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "Shared chats show tools and refusal reasons, participant visibility improved.",
+          "tag": "v2026.12.15",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Delegation allows trusted agents to start chats independently.",
+          "tag": "v2026.12.15",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agent settings let users choose model behavior and decide on native permission retention.",
+          "tag": "v2026.12.15",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agents get a reminder before finishing if they changed files without testing.",
+          "tag": "v2026.12.15",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Scheduled jobs can retry once after a Gateway restart, identifying producing jobs.",
+          "tag": "v2026.12.15",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Usage limits allow retrying a chat without restarting work in other chats.",
+          "tag": "v2026.12.15",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "Codex and OpenClaw use GPT-6.3 Astra and Persistent reasoning.",
+          "tag": "v2026.12.15",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Secrets can be edited without re-entering their value, allowing new hosts.",
+          "tag": "v2026.12.15",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved iPhone open chat info for file changes, context window categories, and session stopping.",
+          "tag": "v2026.12.15",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "Notifications alert on iPhone started chats, manage in Settings.",
+          "tag": "v2026.12.15",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "iPhone replies open citations, images, embedded videos, and expand code blocks.",
+          "tag": "v2026.12.15",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "AirPods mute Live Voice on iPhone, Android adds audible status cues.",
+          "tag": "v2026.12.15",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Plugins jump to notices, share links, and show ClawHub recommendations.",
+          "tag": "v2026.12.15",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "New",
+          "text": "Trusted agents can now message their workers directly.",
+          "sha": "335d9cb1124f8f9169dfcee110245027e8369b96",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Agents share tool-result checkpoints for better communication.",
+          "sha": "e5d41fc2411f8503c9d38066719032d7c5e33471",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Chat commands now respect allowed agents more accurately.",
+          "sha": "9c0dac27c7ea08fa6390fd89850761f2969a279f",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Voice notes and live speech transcribed with Gemini's models.",
+          "sha": "2a884c6bb9593f870b4583df1926913b4c3e14fa",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Gateway reuses file summaries for assistant outputs.",
+          "sha": "96d665cf66e4de8e371c9154da02b0527e941fc0",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Gateway avoids cloning chat phase details for efficiency.",
+          "sha": "f6772e0dd5bdd157e87edce63437dce76622bc29",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "Worktrees now reject added files before hashing retired sandboxes.",
+          "sha": "0f7c6769be15880d40118080ffe2c0b06c4d1d8d",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "New",
+          "text": "Google support added for Gemini and Helium.",
+          "sha": "6abaf5286c8abfbf4e226c4512a103784c782070",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "SQLite now shares slow checkpoint backoff across connections.",
+          "sha": "33ec06593678ce72cb081e4d25a21af2d1bee46f",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Gboard typing fixed in Android terminal.",
+          "sha": "55bceccb4290937a985a4562e429f9ff067bd272",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sessions check retained windows only for placeholders during validation.",
+          "sha": "311a52d999e4353b862876c1f5d97143b67c0066",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Chats now run on paired devices and cloud workers like Gateway.",
+          "sha": "8bcec190e6ff7162466123db59d656fd6bb6b7b8",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Corrected skill names to be readable after menu selection.",
+          "sha": "a8956fb0e5241d8124ebe370c60afcfe4dc9cec9",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Ensured bound memory persists for chat branch lists.",
+          "sha": "11d01b7c606d74b4f4933133bad53359c32fb49b",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled non-Nix installations to update within a Nix shell.",
+          "sha": "a3a2ec40c1ffcd6e0637a2be8da73ad6ac4e4def",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Maintained descriptive memory filenames after chat resets.",
+          "sha": "53e57cdf4e75be1c6094170eb6ea46aa94dea8ef",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resolved transcription of unknown MIME type voice notes in iMessage.",
+          "sha": "04160375f3158035a565d379e48d33a5e3a40e48",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resolved combined Android tests and lint finishing issues.",
+          "sha": "d68369eb37a70940db4e0a1b955d16a5aa54a4d3",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "Gateway optimized to skip idle transcript rebuild.",
+          "sha": "1aaf9b6dc5bdb6cdaddad4cabd0fa0f802ee7465",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sessions now reuse SQLite node scan for retained windows.",
+          "sha": "d18c59aa15eaf413568ffb49c3044228d39e74f5",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Knowledge sharing between agents for person-scoped projects.",
+          "sha": "b0eb2d4741cdcd3218365aac8843194796efac42",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed web chat connection on slow but responsive links.",
+          "sha": "81c71747709d03cc94bf885f043ecddb455e8d89",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "Worktrees start faster with Git LFS, improving project chats.",
+          "sha": "948b88060cee009166941ac231ee5abf509f3a00",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Reverted person-scoped spaces to restore Knowledge access.",
+          "sha": "1c3236ce3085673118b81af0d04c5848e14ba981",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Embedded context for small models made agents more compact.",
+          "sha": "61b34eac22d540d2dd77a846526ab3bcc85f186a",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "Video previews added to published session links.",
+          "sha": "d99c2b74bbca49d2f30a35ce9de91eccff6847df",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed composer settings issue in Swift web search test.",
+          "sha": "ddf8dfbdf7be96449b515af15cc251cb74bab1cd",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Checkpoint index reused during full refreshes improved usage.",
+          "sha": "e56490c3a423420d236360893dfe1fe07c1e7ec2",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "iOS bound opening history improved without shrinking recovery windows.",
+          "sha": "773a8adb228630ad6430da65e6549c83fb64d1ec",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Telegram edits honored during message collection fixed.",
+          "sha": "cc6acef109b95c5cd6e05c2d9e51ed0393e8e69e",
+          "topic": "Workspace"
+        }
+      ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 28,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Corrected HTTP/3 error codes to avoid connection issues.",
+          "sha": "5b2ec3fa020ab22a21ba1ab24b5e0c728673e573",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed URLPattern.exec() example to match output order.",
+          "sha": "c8621944445491ec0c8d229b624707ade783010a",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved ZIP provider directories for faster access.",
+          "sha": "f5bf690350a2c2d640deb70fa1cdf99bb5d12990",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skipped Environment lookup when it's already known for efficiency.",
+          "sha": "fae5170e23a8fdf9b9aea98fb002dc06cd1fe7be",
+          "topic": "Workspace"
+        }
+      ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Vite adapter output paths are now resolved against the root.",
+          "sha": "2f5dbec6173a6e07018e8d29805eeca8d38aac9a",
+          "topic": "Other updates"
+        }
+      ]
+    },
+    {
+      "project": "react",
+      "commitCount": 11,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enabled a new experimental feature flag.",
+          "sha": "5acc498074c4fddf00d8862591b0c6d4bd39c5d9",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Resolved hydration issues with head content.",
+          "sha": "9b68ed61e4c2b1723e73693b9ed8525030e214f9",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed dynamic feature flag issues in experimental builds.",
+          "sha": "0eca98db94bac9bb717260daa62c5f2e2d5840b2",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Optimized fiber rebase for skipped updates.",
+          "sha": "fa4dba7339a1cd375321e632ea4f2d25495197a4",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Re-enabled event listeners during view transitions.",
+          "sha": "63e4b6ba3c023a6afdf5de32653cfbc6cb6e3b74",
+          "topic": "Other updates"
+        }
+      ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 63,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enabled emitting debug info for 64-bit integers in the compiler.",
+          "sha": "fc90c42b24dbbcd142d15c6b0265e4d00acc94f3",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resolved compiler error with LTO in new compiler versions.",
+          "sha": "974a517d5736b0a8a41aa1458116a81af85abcf7",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Added tests for fully qualified calls with reordered macro tokens.",
+          "sha": "ed94ec450d82bf91ea12e6a1b86124d3f8930fe1",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skipped method suggestions when macros reorder call spans.",
+          "sha": "9e8cc3f17dae177274ffb05a7d1f526fc2dc03cb",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Cleaned minor vtable typing environment in the compiler.",
+          "sha": "1aa90628963ce6cf7de65651468fcad05ef2a32c",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated vtable typing environment in Rust compiler.",
+          "sha": "79a913814027cd0f7ef9e3aa07313f7b1620eacc",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Optimized performance for dense node types.",
+          "sha": "4916033f981684b056a2819864f0e6228828d410",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "Enhanced layout variant fields in Rust.",
+          "sha": "9eba7cdd72671a8ace108c1fdc7965e780bebb6a",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Integrated view types and view projection.",
+          "sha": "3bbd26a32dde666589a0aa26108d5351ecb7de41",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "Added reference annotations for type layout.",
+          "sha": "0c62a2423a52304cbbc87dfacf33b5652a61ecbb",
+          "topic": "Layout and graphics"
+        }
+      ]
+    },
+    {
+      "project": "vue",
+      "commitCount": 7,
+      "releases": [
+        "v3.5.48"
+      ],
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Compiler improved by hoisting tag names, reducing scan complexity.",
+          "tag": "v3.5.48",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Build process now excludes polyfills from project root.",
+          "tag": "v3.5.48",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Compatibility fixes: cleared cached data, listeners.",
+          "tag": "v3.5.48",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Avoided caching parent and propsData in optionsCache.",
+          "tag": "v3.5.48",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed v-pre directive to preserve colon before arguments.",
+          "tag": "v3.5.48",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Marked cached single space text nodes as cached.",
+          "tag": "v3.5.48",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Hydration now clones cached vnodes for optimized children.",
+          "tag": "v3.5.48",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fragment mismatch errors are skipped for data-allow-mismatch.",
+          "tag": "v3.5.48",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "InnerHTML/textContent reassignment is skipped for unchanged elements.",
+          "tag": "v3.5.48",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Safari JIT bug workaround removed by restructuring directive tuples.",
+          "tag": "v3.5.48",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stringified static content with keyed fragments is moved to runtime.",
+          "tag": "v3.5.48",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Added webkitdirectory to InputHTMLAttributes types.",
+          "sha": "c4718f17f1b168317f326c916419ca26696ffced",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Optimized reactivity with fast-path primitives and non-trackable keys.",
+          "sha": "b1b5fc9b9b53c2e53c9da1867363bb21c9a9a951",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed runtime-core to avoid Safari JIT bug with directive destructuring.",
+          "sha": "55482292bab0cdc8c30856e6bb8869b441e93a26",
+          "topic": "Other updates"
+        }
+      ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 28,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added tests for unused import removal in Next.js.",
+          "sha": "44e785da5c29ca04dfbdfc555cbe8895b10ca166",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved development log to show wall-clock timestamps.",
+          "sha": "e3a5308d2c13013ee0f068f19f1be8f28dea6a97",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed custom 500 error adapter in compile mode.",
+          "sha": "901328b64e6525cf71a80153e150f4b629a14c09",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Chunk groups now track their content availability in tasks.",
+          "sha": "fbf0842568fdf00cba183ecae3e7cfebe34b172e",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Kept all imports of eval modules in unused import removal.",
+          "sha": "e91204a2cabd1fa3dffc8149d462fb4a89bcdde7",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Tracked unused imports through non-function top-level declarations.",
+          "sha": "8f17de45972370ba5699c2da0fa631886fa23f01",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack now reads environment variables once, improving performance.",
+          "sha": "72b2a8aba15de560932c22eb2870cb6dbecc5cbe",
+          "topic": "Workspace"
+        }
+      ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 10,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Updated Settings window with keyboard shortcuts list.",
+          "sha": "aa83d51ca77429b9cc3a4a918f56a393c5cb6b4e",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed tiny screenshots and text selections for capture.",
+          "sha": "741bc84141625991a583cc0ad118a16fba17c602",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "Introduced CLI command to import audio files for meetings.",
+          "sha": "13901d721779c2f3f61764520f1e4f24e94a5374",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resolved macOS Screen Recording permission issue for local OCR.",
+          "sha": "9ea101099afb4d017c28bac7cd1d3dd236418c56",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Adjusted wait time for Slack microphone use in meetings.",
+          "sha": "1cee29401a73a0cf0ca707a27b0c16c7e47d0f3e",
+          "topic": "Voice and media"
+        }
+      ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 25,
+      "releases": [
+        "v1.39.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enabled blinded photo readings in chat turns.",
+          "tag": "v1.39.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved photo estimates and spacing warnings on iOS scans.",
+          "tag": "v1.39.0",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed slicers not being tested in default engine.",
+          "tag": "v1.39.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Signed Windows CAD runtime provisioned for desktop.",
+          "tag": "v1.39.0",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Verifies part requirements against builds.",
+          "tag": "v1.39.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reduced local build and test costs for shared worktrees.",
+          "tag": "v1.39.0",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reviewed prints, improved feedback from chat models.",
+          "tag": "v1.39.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Added feature to review part sizes before saving defaults and variants.",
+          "tag": "v1.39.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved learning process, now includes feedback from print matches.",
+          "tag": "v1.39.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Enhanced build process, now dimensions drawings and traces sizes to the page.",
+          "tag": "v1.39.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Added feature to keep labels on parts through edits.",
+          "tag": "v1.39.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved recovery of editable parts from STEP and STL.",
+          "tag": "v1.39.0",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Preserved hole patterns and corrected dimensions during edits.",
+          "tag": "v1.39.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Linked through-hole rims to their size controls.",
+          "tag": "v1.39.0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Allows comparing a physical print with the downloaded file.",
+          "sha": "15ce8468f133284fb041547bc7bf33f7d71cd8cc",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Open every shared link, and show the part's size before adding it.",
+          "sha": "6c235592f39aff8e861511edf9bcd5224b85e7a6",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Solves text color issue when engraving letters.",
+          "sha": "49d73512fa916938b8afdcb4f189949e3518db3e",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "Reviews finished prints with selected chat models.",
+          "sha": "8de1768653cedd7ac5372567d4f64adcdec761bf",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Remove free orbit so the camera always stays upright.",
+          "sha": "6e4034502227a0083ce2f8c00fa44b2317f71ad4",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "Reclaims editable plates from noisy scans.",
+          "sha": "922ee6df4079cabcbbf0f401b89b01518c1f170c",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "New",
+          "text": "New feature: Checks parts match before saving shared settings.",
+          "sha": "348738d07dc1ce5971b351be7c7f34c3ce352d0a",
+          "topic": "Other updates"
+        }
+      ]
+    }
+  ]
+}
