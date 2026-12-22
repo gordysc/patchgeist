@@ -1,0 +1,1448 @@
+{
+  "date": "2026-12-21",
+  "entries": [
+    {
+      "project": "rune",
+      "commitCount": 333,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added fast resize paths in rune-layout for W29.",
+          "sha": "ccb0cea10eb5d96f7bc3b7ad0ff65ba3a0c6e320",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved tracking of outline and dropped cells in core.",
+          "sha": "893e5b5a5298a1bc47c9515e1919a74a85982417",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resolved keyboard targets over groups without creating a target list.",
+          "sha": "86d0cc2e308b1a9ed2b57fb5bd5d5853a2149dc2",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Packed file and provider icons into static pools for theme-opencode.",
+          "sha": "9cefda4c379cb932ecd507a611661a93006e4419",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Skipped radix sorts and binary searches for long text without allocating.",
+          "sha": "d8bf5089972e032dc2ebc7a0de817517a36c0bd0",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Re-committed layout reads when scroll motion crosses a band boundary.",
+          "sha": "931dfda4a78aff4e7e8454e705b74c1185a0097d",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "New",
+          "text": "Markdown now wraps code with a hanging indent at one width.",
+          "sha": "8e65b9f28716b40580c1c02d84c0c8da70811205",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "KTX2, AVIF conversion, and mip halving now eliminate full-frame pre-zeroing.",
+          "sha": "958b2edd2334f432c5b77698b3cd629255a64967",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Output pre-zeroing, YUV LUT precomputation, and rotated NV12 tiling are eliminated.",
+          "sha": "db3ab3e6cec432bfef9a72c90020758bf8767459",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Message span tables are packed more efficiently with checkpointed lengths.",
+          "sha": "a975415f7eb306cd4515f6823d4a4db4b1047e91",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "Linux Shard 2 is split into 2a and 2b for CI improvements.",
+          "sha": "b82ab2b598729b1c2031fcee829b1e1d67e414ba",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "Enhanced mermaid parsing, floats, and logarithms in Rust.",
+          "sha": "62fda03a72241d59040a060cbcef87df48d4aead",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "Optimized painting, reducing memory usage in runtime.",
+          "sha": "345c3ed9c7e3ad845d1cf9c5cbe25f4f4aadfa5c",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Efficiency gains in pointer movement and selection drag handling.",
+          "sha": "35bae70e4a28e1d2f3450d23401f980b916d21e1",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved accessibility for Ctrl+F search on web.",
+          "sha": "1e46fcb9042bca9597dbc53c7a0294bb809d1920",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Simplified internationalization, reducing build time.",
+          "sha": "37750dec998bf7e9b78833f299172e5c85d91c5b",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resolved build issues, directly accessing git references.",
+          "sha": "2e2f5274d0b25dc380126169fd75cf28b35615db",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Improved",
+          "text": "Enhanced image processing, preserving shapes during orientation changes.",
+          "sha": "2e81da2facf441acd0cf2f0a2c7bc9f2f04e8eab",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Enhanced system management, improving Windows standby behavior.",
+          "sha": "c906ec6a6d9321874c82dacf19bea5bd1eba223f",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Introduced new markdown features, including lock-free capability flags.",
+          "sha": "a17ef47c6d14045c32c53811aee6973dd30ea651",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved text and font handling, resolving paths more efficiently.",
+          "sha": "23ee50114693d7231b9b19bc381ff76fe66ce8d0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "Added a new fast loop for static relayout.",
+          "sha": "3df7625150d05d5b8a1f9b7b5abf056893e9d7f5",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved image uploads and repack placements for pending shelves above threshold.",
+          "sha": "0123d9454891d3f486cf4ea404de6851b4a923f5",
+          "topic": "Files and search"
+        }
+      ]
+    },
+    {
+      "project": "t3code",
+      "commitCount": 438,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Accepts original M4A recordings for dictation and voice messages.",
+          "sha": "e4bdb3203502f7bdb700712277d8c3ba70879584",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "On the web, opening a pull request that rewrites a large file no longer freezes the app.",
+          "sha": "802adc2e7fca767cfa1953b39c87ae3d49565168",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Android composer drag at a scroll limit no longer selects text.",
+          "sha": "45f65827df1958c030ee6ff4049b70d653f808f4",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sends to a thread with an unused fork no longer read its whole history.",
+          "sha": "bf2aad8acfcebce5d899eede8c8ffe09f4dd08ee",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "On the web, a finger scroll of the sidebar no longer starts a thread drag.",
+          "sha": "d8fa9e25318913289255fda5ae1245ac256a01cf",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved lookups and binary-search formula ranges for read-aloud resync in shared index.",
+          "sha": "d690956b6f2becf71e2f826f86d16f75cc57061e",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Enhanced theme package verification for faster checksum checks.",
+          "sha": "7a37d50d81b2d9b7fcd7e2dac1f534c92f216bb9",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "Optimized model picker search for quicker slot scoring.",
+          "sha": "fef6b219dcd1b73ca71940d66c54cad7fb59c2db",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "A symlink loop in an Include directory no longer breaks host discovery.",
+          "sha": "57c3030485d43004b3407637b9db98c2e3d6fe4d",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On the web, a very long line no longer freezes the window while an assistive app runs.",
+          "sha": "c1925ffcc05d096f725617bbbeb00dde05682fce",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On the web, right-to-left thoughts keep their opening words in the chat.",
+          "sha": "b696318ecd786dd89d2023fc1808673db6b9181b",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On desktop, dev and build runs no longer dirty the generated annotation stylesheet.",
+          "sha": "66144831a56c18f8549786e391c8cde9123aa1c2",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Added MCP servers and sign-ins to mobile app settings.",
+          "sha": "0678aa58d3b0c1b8d57217d6abfb42b116ff0b6d",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "On the web, Safari no longer stutters with many threads in the sidebar.",
+          "sha": "f98bd231904274d9f43bf0e4cea475f3ae56d266",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "First file edit now only reads changed folders for symlinks.",
+          "sha": "023d763d94373867d8626d876e22c3d880e22593",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "File rewinds use full shells for restored worktree threads.",
+          "sha": "ab8c5e8698f40e73ed63e81338c054cbf5308fee",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Improved",
+          "text": "Coalesced streamed text and reasoning snapshots.",
+          "sha": "6a4330c53a9c52113d6d7046078ac54b571bbcd7",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Claude picks up MCP server edits in open gateway threads.",
+          "sha": "b0d4a7d3e2721a4ba50e26b028c25c19d08de1d6",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Lost SSH device host connections no longer pile up on the host.",
+          "sha": "685faa5b425079a21a5882768f3e6074768ce43f",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved diagnostics window labels for better localization.",
+          "sha": "a582660c167da7c6a968f39f56f4cc048b69d000",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "On the web, voice recordings named by another tab's saved draft are no longer pruned.",
+          "sha": "bda99363d20de874fd2d1c3080ee4cfc6ef1e79b",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Unconstrained systemd services no longer trigger false low-memory warnings.",
+          "sha": "17ec18462cf25f04e707a8e2dbfe04cc95cee857",
+          "topic": "Performance"
+        },
+        {
+          "kind": "New",
+          "text": "Enhanced desktop join requests, limiting repeat requests at relay.",
+          "sha": "8295a8a2392c0a29cddd7e5477c610e2d0f57999",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fallback cards on Android no longer say to open the file in Safari.",
+          "sha": "a61b0c0b0dbcf70fedd009c9dcc0b1d61fe0e59e",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "Terminals on distant machines no longer run seconds behind.",
+          "sha": "88c8676e4e7b20c21dfccba59061b8a325970499",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "Palette search refines and reuses previous candidates efficiently.",
+          "sha": "26912a9cda9a34e5dbaa8898bf3abe3b52893332",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Web interface optimizes patch queries for Git diffs.",
+          "sha": "8df2462e61a7c259ed1dda1a53e65ee06e8c79c5",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Server fixes nested RTF table cells to avoid duplication.",
+          "sha": "79698dde4192fa02978040a467140918ae462d28",
+          "topic": "Editing and input"
+        }
+      ]
+    },
+    {
+      "project": "opencode",
+      "commitCount": 342,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Desktop: Added sign-out menu with dots trigger.",
+          "sha": "f098926f1f15558409a6e3eda4564e3d8db0d884",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Search: Shared a static ICU4X NFD table across projects.",
+          "sha": "fc2a10777b765416528b6fbe6b93bd3c924df0db",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Desktop: Preserved composer scroll offset across tab and route changes.",
+          "sha": "62fb30eca4295dcd0880085fb059d55b231b1bd0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "Settings: Cancel theme-picker wake on dispose, bundled swatches, and shared theme IDs.",
+          "sha": "e4d95f7dcbf9e392bb1b0fb199a1d8c5dca00e92",
+          "topic": "Performance"
+        },
+        {
+          "kind": "New",
+          "text": "Desktop: Show text before thumbnails in media timeline experiment.",
+          "sha": "b7238a0aa5cb64f47a3615b95cb7298ab3dff5ef",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Office: Shared Snapshot page/sheet slices, skipped scroll clones, and memoized page rows.",
+          "sha": "f0d25d9da8c1e4f331d9d92a9b1417e3493cfc51",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Desktop: Removed redundant notices, streamlined icons, and minimized fixture files.",
+          "sha": "e05934915931da11b69de9828632919250ed65b6",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "Storage: Optimized text chunk handling and improved SQLite chunk I/O.",
+          "sha": "1279d04b6260e79a330be35695e9945e3c9a62c6",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Desktop: Applied worktree settings to new session tabs.",
+          "sha": "d0778aa84eaf12b2a7953801474f058822541076",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Desktop: Simplified single-select questions with confirmations.",
+          "sha": "3e894c3cdc161ca1b1961a8cf53e4128660ef35c",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "New",
+          "text": "Core: Introduced sign-in status for identity.",
+          "sha": "53dcaef96dbe4a5fbf4cd7f697862876b7c41e74",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Desktop: Translated sessions sidebar into 63 languages.",
+          "sha": "c6d473667d4f6a112007620857d446929421d73b",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "New",
+          "text": "Unified search tabs, project filter, and archived section streamlined on desktop.",
+          "sha": "db2c90e0f8935bff4fcae66b043b64a481cd4945",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "New",
+          "text": "Search now finds models by name and version in either order on desktop.",
+          "sha": "46805afe27367b27f61309430766ced8e35bd7e5",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Outline virtual-key stack buffers and monomorphic helpers improved on UI.",
+          "sha": "b016e36d5f4330732523a1b58923950614bf4736",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "Avoids shaping and parsing oversized messages on session-view.",
+          "sha": "e7589f70850a2027febf4f8e12243021c7839ff5",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "New",
+          "text": "Installer rerun guards and skip unchanged writes added for desktop installer.",
+          "sha": "dbbb0992c5fb9b239138c38f56ca086c34d37bc8",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "Lazy wasm chunk and index zone pruning split for plugin-host drag-and-drop.",
+          "sha": "76735da829459bb5c63cf8453ce7db6cd14a290b",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved sheet handling for headers and memos on scroll and empty layouts.",
+          "sha": "e99b7ac10c7a54008e129f34f4685d080a0ec19a",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "New",
+          "text": "Added inline audio and video play in the experimental Media tab.",
+          "sha": "b3f653768b49aadadac416bb8e927d48d857438e",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Enhanced accessibility with better NVDA prompts and labels.",
+          "sha": "c7b1bd2f6c084437d9764f56d7d68f304e64df74",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "Improved",
+          "text": "Split worktrees tab into a lazy wasm chunk for settings.",
+          "sha": "46f52748d3d0a7ab2d0a0b0d988965398f3e7a95",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "New",
+          "text": "Showed model details beside preset menu in the desktop.",
+          "sha": "add950e6cf4ed601469a6d7fb3ca5ba61a067a8c",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Added missing Cargo rerun guards to Windows build scripts.",
+          "sha": "160d949ae4323e73b90ed353a2ac9ed7ad4b45d4",
+          "topic": "Desktop"
+        }
+      ]
+    },
+    {
+      "project": "codex",
+      "commitCount": 62,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Enabled voice backend for local Live calls.",
+          "sha": "d04ee3945c0a8b7d5b9756a93fd197a058ac7a7b",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Fixed TUI text selection tips under pointer.",
+          "sha": "ef93530497d835e5eb4f209b96ba2b8678d2859d",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Prevented in-flight scans from clearing caches.",
+          "sha": "afce0bf442ee956119b0511c5a2b0e78b1567ab6",
+          "topic": "Performance"
+        },
+        {
+          "kind": "New",
+          "text": "Added hosted subagent limits and per-chat saves.",
+          "sha": "e22a98b11ee838bdd41c04d6ac397336e9df9f69",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Allowed local Windows file previews without desktop.",
+          "sha": "6fde1659fea295193843fcb469e89e45c5549bb0",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "New",
+          "text": "Introduced a test-only parser for TUI questions.",
+          "sha": "9568d2fec9b1453ab99366ab4a36a87ef70f558c",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Added cloud plugin reconciliation opt-in for executor discovery.",
+          "sha": "7771b07356bfb22334b70a220ba65ffe318dc0d9",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Users can now browse local folders in the TUI sidebar.",
+          "sha": "00b8ccaef41a0d4e5a5419db363480d1e9cfcca3",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "New",
+          "text": "Support for model and reasoning effort overrides in hosted agents.",
+          "sha": "2d15844bf101a72a081941f3e004cac2ee098e75",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Hosts can now override plugin MCP commands and environment variables.",
+          "sha": "b976061346d9628354dddc4f2a5f4f93f573d483",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Preview thread settings saved by Core improved.",
+          "sha": "31c0ec8ed3c00a0ec4afdf43d33eac1dc3b80c22",
+          "topic": "Files and search"
+        }
+      ]
+    },
+    {
+      "project": "claude-code",
+      "releases": [
+        "v2.1.354"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Claude Opus 5.6 added, default on most plans, 1M context, $4/$20 per Mtok.",
+          "tag": "v2.1.354",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Opus 5.5 and Sonnet 5.5 saved models moved to 5.6, settings unchanged.",
+          "tag": "v2.1.354",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed content filter issues in workflow agents and --json-schema.",
+          "tag": "v2.1.354",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Effort set to medium on Opus 5.6 and Sonnet 5.6, old settings don't carry over.",
+          "tag": "v2.1.354",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Opus 5.6 and Sonnet 5.6 default on Enterprise plans, admin can turn on.",
+          "tag": "v2.1.354",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Opus 5.6 and Sonnet 5.6 unavailable on Amazon Bedrock's Mantle endpoint.",
+          "tag": "v2.1.354",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Fast mode added for Opus 5.6 on Google Cloud's Agent Platform and Anthropic-managed Claude Models.",
+          "tag": "v2.1.354",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Sessions with fast mode now default to Opus 5.5 in terminal and VS Code.",
+          "tag": "v2.1.354",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Default Opus model changed to one requiring data retention unless zero retention confirmed.",
+          "tag": "v2.1.354",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Claude apps gateway updated to use 5.5 models by default.",
+          "tag": "v2.1.354",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Default model on Microsoft Foundry changed to Sonnet 5.6, deploy or set model preference.",
+          "tag": "v2.1.354",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Moved models to older profiles in EU, Japan, and Australia due to lack of 5.6 support.",
+          "tag": "v2.1.354",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated models to 5.6 on Google Cloud and most Bedrock regions, but with no quota.",
+          "tag": "v2.1.354",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Switched to Sonnet 5.6 in most Bedrock regions and on Claude Platform, turning off to-do list.",
+          "tag": "v2.1.354",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Changed terminal and VS Code sessions to Sonnet 5.6 on Amazon Bedrock, enabling auto mode.",
+          "tag": "v2.1.354",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "New",
+          "text": "Introduced sandbox.filesystem.ask to control paths that commands can access.",
+          "tag": "v2.1.354",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Notified users about resuming conversations in terminals or desktop apps.",
+          "tag": "v2.1.354",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "New",
+          "text": "Warned about auto memory limits in MEMORY.md exceeding 200 lines or 25KB.",
+          "tag": "v2.1.354",
+          "topic": "Performance"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled horizontal scrolling in wide tables and code blocks in fullscreen mode.",
+          "tag": "v2.1.354",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "Added image thumbnails to fullscreen transcripts in iTerm2 3.7.9 and later.",
+          "tag": "v2.1.354",
+          "topic": "Agents and automation"
+        }
+      ]
+    },
+    {
+      "project": "pi",
+      "commitCount": 113,
+      "releases": [
+        "v1.11.0"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added decision and image models, adjustable via classifierModelOverrides and imageModelOverrides.",
+          "tag": "v1.11.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Editor now completes file paths directly, not with @ prefix.",
+          "tag": "v1.11.0",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed thinking level selectors, now describe levels without token counts.",
+          "tag": "v1.11.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Introduced Claude Opus 5.6 and Claude Sonnet 5.6 on anthropic, and Gemini Helium on Google AI Ultra plan.",
+          "tag": "v1.11.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Improved rendering efficiency for long transcripts, reducing frame rendering time from 365 ms to 0.5 ms for a 1,000-line prompt.",
+          "tag": "v1.11.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Introduced clickable Markdown file links, opening file paths as file:// links and rendering other links as plain text.",
+          "tag": "v1.11.0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "Added the markdown.showLinkUrls setting to print link targets next to clickable links in the terminal.",
+          "tag": "v1.11.0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "New",
+          "text": "Implemented ModelRuntime.dispose() to stop catalog refreshes and auth resolution, resolving credential writes in progress.",
+          "tag": "v1.11.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Introduced imageModelOverrides and classifierModelOverrides to models.json providers for customizing image and decision models.",
+          "tag": "v1.11.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Claude Opus 5.6 and Sonnet 5.6 added to anthropic provider with effort levels from low to max.",
+          "tag": "v1.11.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Clef 2 model from Cloudflare added to cloudflare-workers-ai with up to 32 images per request.",
+          "tag": "v1.11.0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Radius browser sign-in now accepts pasted redirect URLs and uses a free port if needed.",
+          "tag": "v1.11.0",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Powershell tool optimizes startup by skipping telemetry if already set.",
+          "tag": "v1.11.0",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "New",
+          "text": "Session Settings shows the same face as a project's.",
+          "sha": "992d4b2ea13a9fa7d963e44333e6fa47af1a0292",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "Released version 1.11.0.",
+          "sha": "968e93846beaa5c881d32ed95dd8b7be072e323f",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed sending User-Agent token to first-party services only.",
+          "sha": "aaf8155f3761760cc1b475c1c37e5f8382572de0",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "New",
+          "text": "Added dev and public variants for roam-mac, releases from git ref, per variant release keys.",
+          "sha": "0d0d1aae8acbab539ca37c21d4b65b3fae8eca64",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed keeping folder results visible while next search runs.",
+          "sha": "d7a19e8a28b67813ca01f02364aa39e4cc3d6bcf",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "New",
+          "text": "Published CLI install pieces to stable channel on stable runs.",
+          "sha": "dadd95045c6902b9c05c4f19a0e35bd7c788c553",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed tests after final run: list samples, texts, curly quotes, German upload label, Session Settings.",
+          "sha": "8c9aa787aa4c4f57491f692a10b56f9bd355732b",
+          "topic": "Accessibility and languages"
+        },
+        {
+          "kind": "New",
+          "text": "The rail's content state shows sessions' content; Share on thing rows.",
+          "sha": "a5afbaf8b614cac6a6ec3ba5b9b211e129572f5c",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Added Package/variant.sh shell scripts reader of variants.conf.",
+          "sha": "c442d08722bc0f5b8d2886c9a065148f5e14caf7",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Added Claude Opus 5.6 and Sonnet 5.6 to AI.",
+          "sha": "d115dd49767c96d84cd57ed946070e1c7e09cbc8",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed no sideways scroll on start and hosted project view.",
+          "sha": "cb949fca58561ea96b943f63355de2b2bac8df27",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "New",
+          "text": "The Changes pane opens on uncommitted changes, a switch shows the branch.",
+          "sha": "bd6ea5c9b130b7841b03bc9ea4a8b1ab2247d9ba",
+          "topic": "Code review and Git"
+        }
+      ]
+    },
+    {
+      "project": "openclaw",
+      "commitCount": 463,
+      "releases": [
+        "v2026.12.17",
+        "v2026.11.34"
+      ],
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Switched to Gemini Helium for new Google AI Ultra setups, defaulting to high thinking unless changed.",
+          "tag": "v2026.12.17",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Restored credentials and sessions without deleting workspaces or databases.",
+          "tag": "v2026.12.17",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed removing backups matching OpenClaw's naming scheme, leaving other files intact.",
+          "tag": "v2026.12.17",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Optimized Gemini Helium usage, controlling thinking levels and tool activity on plans.",
+          "tag": "v2026.12.17",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Added confirmation for updating to older or unknown Git commits, even in dev channel.",
+          "tag": "v2026.12.17",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "Improved",
+          "text": "Google AI Ultra now streams tool arguments during Gemini 4 Hydrogen and Gemini 3.5 Flash-Lite generation.",
+          "tag": "v2026.12.17",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Recommended model list includes Muse Glimmer 1.5.",
+          "tag": "v2026.12.17",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "FAL video generation respects requested resolution and duration on supported models.",
+          "tag": "v2026.12.17",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Ensured sandboxed tasks maintain their requirement when run on paired workers.",
+          "tag": "v2026.12.17",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved CLI, Gateway, and Doctor to reject invalid agent IDs, keeping session searches within the requested agent.",
+          "tag": "v2026.12.17",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Ensured ACP chat commands and helper launches respect the operator's allowed agents.",
+          "tag": "v2026.12.17",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Enabled transcript redaction plugins to filter runtime context before saving, improving log privacy.",
+          "tag": "v2026.12.17",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Automations now respect originating conversation settings.",
+          "tag": "v2026.12.17",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Web Chat handles Stop requests more appropriately in composer.",
+          "tag": "v2026.12.17",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Adding events to runs on PostgreSQL no longer deletes earlier events.",
+          "tag": "v2026.12.17",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Completed subagent runs no longer disappear during busy sessions.",
+          "tag": "v2026.12.17",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Gateway can now archive and restore chats managed by external supervisors.",
+          "tag": "v2026.12.17",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Overdue reminders no longer run twice after Gateway restarts.",
+          "tag": "v2026.12.17",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Resetting now protects workspace files and agent databases, even when paths overlap. Workspace files and agent databases are now protected.",
+          "tag": "v2026.11.34",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Forgetting a session stops at the next plain Session ID block, preventing data loss. Data loss prevention improved.",
+          "tag": "v2026.11.34",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "GPT-6.3 Astra now resolves before discovery, honoring context and effort settings. GPT-6.3 Astra improved.",
+          "tag": "v2026.11.34",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Queued replies reach the right place or stay pending, with follow-ups keeping their inbound target. Queued replies improved.",
+          "tag": "v2026.11.34",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Native Muse sessions no longer share failure fate, with sibling sessions using separate native hosts. Session isolation improved.",
+          "tag": "v2026.11.34",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Enhanced voice and media support. Gemini 4 Live for Talk, MiniMax for Music and H3 video/image.",
+          "tag": "v2026.11.34",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Google media transcriptions now use a Gemini API key for live transcription. Video uses Gemini Omni.",
+          "tag": "v2026.11.34",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Mistral 5 Flash and Nano recommended. NemoChonk Nano and Flash models on other providers.",
+          "tag": "v2026.11.34",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Node.js recommended versions updated to 24.24.0 and 26.15.1. Minimum versions unchanged.",
+          "tag": "v2026.11.34",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hosted setup now picks recommended model, falling back to MiniMax M3 if unavailable.",
+          "tag": "v2026.11.34",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Plan searches now use OAuth tokens and return errors for unsupported date filters.",
+          "tag": "v2026.11.34",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Automatic titles and summaries default to Gemini 3.5 Flash-Lite, without changing chat model.",
+          "tag": "v2026.11.34",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Mistral allows choosing reasoning levels for GLM 5.4 and DeepSeek V4.1 Flash 1017.",
+          "tag": "v2026.11.34",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Hosted models use vendor catalog details, allowing plugin authors to look up details.",
+          "tag": "v2026.11.34",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Added typed ProviderAuthFailure export in the Plugin SDK, improving OAuth parsing.",
+          "tag": "v2026.11.34",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Activity callbacks now receive request IDs for better reconnecting.",
+          "tag": "v2026.11.34",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Improved",
+          "text": "Telegram reads inbound media limits live, Slack now names its limit.",
+          "tag": "v2026.11.34",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Google Talk extension now requires Zod for voice validation.",
+          "tag": "v2026.11.34",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "Changed Chat UI to ask for desktop task ownership.",
+          "sha": "d45bac8a67ac844a1d27cde1d027b4d561ce97e1",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Improved",
+          "text": "Saves memory by avoiding chat history copies.",
+          "sha": "74eaae53bd3eba8f92fd782ff9d026d3d7fbde40",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed role-limited Gateway access in Android settings.",
+          "sha": "a0e1a6a25fc274f7ef7301102867057bfbd17c1b",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "New",
+          "text": "Added live camera video sharing on Android.",
+          "sha": "71e0163e60a43ad5fe7d41f697a7888080650fd6",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Keeps self profile and avoids double-mounting on settings.",
+          "sha": "35721a040e184b14d7fe0fd7c06e6da2497bbad3",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved filter menu by sorting values first.",
+          "sha": "eea6bf729a0de4e250e815aa4c0053d21485d189",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Stopped reminding users to wait after canceled Gateway restarts.",
+          "sha": "a4fc9d74640320f1f0302b3797cf76bd598d6d77",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Enhanced Gateway, improved broadcast and session change envelopes.",
+          "sha": "e19daf138beef01a1ab74a1e6450950fc6450225",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Allowed agents to click screenshots after listing windows or reading cursor.",
+          "sha": "8d5f389ba400f91c70c649b79064c2d72ca8acdc",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved agents, read prompt branch and checkpoint count together.",
+          "sha": "5fbc6600dc91a6d9e11f01b94c4cf4bb8117633b",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled subagent spawns during Live Talk voice consultations.",
+          "sha": "7caadcaffcf5aa6dc975ac5bca7a8a7303353353",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "New",
+          "text": "Displayed user message counts in shared chat details.",
+          "sha": "92d91bbdb3f04e0ee44490d5430f4477c48ba9c6",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed approving/denying commands directly in chat.",
+          "sha": "69c64ba506d93126c2bd152260acce36194f614d",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved gateway session search orders by skipping subagent rows.",
+          "sha": "33a2f0dd3db54ec1f1a4c621d1d9071fb7faf427",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed file descriptor warnings during Gateway recovery cleanup.",
+          "sha": "23c9300119cffa2b3391dd2cf411a232a4a57c87",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed accepting symlinked systemd drop-ins during updates and installs.",
+          "sha": "d840470d07ddff3f6126ef94d3412e96f7fa9a33",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed waiting for reasoning scroll checkpoint in CI.",
+          "sha": "04dbfba61a9bb16d280941ad7814f9814a869630",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved UI to reduce keyboard highlights in menus work.",
+          "sha": "5562eb1a8974dca341b0abeeab93f8cbed43c5d2",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reduced gateway lookup for session selection.",
+          "sha": "1900c2265e930fa5361b6cdeead89d293d02089e",
+          "topic": "Performance"
+        },
+        {
+          "kind": "Improved",
+          "text": "Simplified UI subscription lineage revalidation.",
+          "sha": "b2858f7ca632c9deec47d3ad29cca7085d8f0eb7",
+          "topic": "Code review and Git"
+        },
+        {
+          "kind": "New",
+          "text": "Enabled sharing camera during real-time Talk calls.",
+          "sha": "b2824f6d9a00705f858bd6229dbe6c5a7a5a6db2",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved session search model reuse.",
+          "sha": "d4dd0ddaeb8d0b9b1e66bfc8e5b5bbc0575aaeec",
+          "topic": "Agents and automation"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed chat drafts to show plugin names.",
+          "sha": "c0c1d8e3d40d20e8467cc4b1f84682df1a3531f7",
+          "topic": "Workspace"
+        },
+        {
+          "kind": "New",
+          "text": "Added emoji autocomplete and inline replacement in TUI.",
+          "sha": "1153e5ef9c691c9d9b8b76d06608cdfd8a823e43",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Ensured messages with file mentions are not lost in session directories.",
+          "sha": "8883f9749a8043980c1f3a59272b925e719982e7",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Improved transcript auto-scrolling by measuring the end before scrolling.",
+          "sha": "9923caf0d08e8be62145f1bb0418123b115a5bc3",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Resolved sidebar visibility issue on iOS when tapping chat menu.",
+          "sha": "bdedb93b04866759666130534d88d3b1b7d6d7ee",
+          "topic": "Mobile"
+        }
+      ]
+    },
+    {
+      "project": "nodejs",
+      "commitCount": 27,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added automatic address validation for /quic/.",
+          "sha": "dd34b5726a36cfa3c4ba6370a42117322c104dcd",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved /quic/ to drop packets from reflection attack source ports.",
+          "sha": "914a6689f01b66c5f62b2e0343bea5e4dde26e22",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed /doc/ to correct synchronous module hook examples.",
+          "sha": "63a7a52eaa6ce42eb091266e6fc3f72a005334d5",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Added more direct dependencies for SBOM in /tools/.",
+          "sha": "27b32829ec4fd3e407b39e42e5489b2065453714",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved /permission/ to defer heap profile limit restoration.",
+          "sha": "191b8584e245a1badb02842c258e7c86a099cfe0",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved /tools/ to inline Clang installation in CI workflows.",
+          "sha": "c0aa0e29a588829a80f66f3aefbc8228d4af262f",
+          "topic": "Agents and automation"
+        }
+      ]
+    },
+    {
+      "project": "sveltekit",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Fixed",
+          "text": "Ensured /response.text() returns an empty string for null bodies in SSR.",
+          "sha": "c44eb6ca8af5e80f4681bd7f8cd417e5600a8c92",
+          "topic": "Editing and input"
+        }
+      ]
+    },
+    {
+      "project": "react",
+      "commitCount": 2,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Optimistic key checking now uses the spread key's value, improving consistency.",
+          "sha": "0572957be4b113c763d7345f58ccfa79de80bc0e",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Saved permanent key for reused list items, enhancing reusability.",
+          "sha": "01510399b717f31ba4a068b3e27510ba1d5f1ce7",
+          "topic": "Other updates"
+        }
+      ]
+    },
+    {
+      "project": "rust",
+      "commitCount": 49,
+      "highlights": [
+        {
+          "kind": "Improved",
+          "text": "Unified search results with settings popover improvements.",
+          "sha": "2850ef9783a30bcef5282ceb0656516e6758c410",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved recovery from empty consecutive where-clauses.",
+          "sha": "66cf3f77ec60cd7e68c2e30108c56784ac8c760a",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reduced some typing in environment constructions.",
+          "sha": "18beb6996a365b2d3078e5ff0893ea91c3f5efbd",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Unified search results settings popover, reviewed by notriddle.",
+          "sha": "7ab89a7635ea5ad814e3fdf5732f53eb60fc311c",
+          "topic": "Files and search"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reduced typing environment constructions, reviewed by adwinwhite.",
+          "sha": "751f3ccd1624331ae0fc5f66bc3c267a4b312891",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Tests reorganized and cleaned up.",
+          "sha": "368f250c33d7f42e184cc437caa9b7089cb23d37",
+          "topic": "Other updates"
+        }
+      ]
+    },
+    {
+      "project": "nextjs",
+      "commitCount": 18,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Turbopack now supports pre-scoped CSS in text/css+isolated content type.",
+          "sha": "42e235a4fd0102e6277b0333aef0ad1dd7cb34a6",
+          "topic": "Editing and input"
+        },
+        {
+          "kind": "Improved",
+          "text": "Version 16.6.0-canary.29 improved performance and stability.",
+          "sha": "022384a2ce6760318a1c6ec989c0fceb3cc5feb0",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Fixed macOS arm64 runners for LLVM archive checksum verification.",
+          "sha": "bce5c1e955e14ce0abe637ea749b128c57e0fc38",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "Improved",
+          "text": "Turbopack keeps chunk-group memberships for shared entry modules.",
+          "sha": "192cc0e2b2c82145965cb552cacdea2f694bffbe",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Reuse per-entry output asset expansion for font manifests.",
+          "sha": "1735e6befd7487e95740825605cddaa6a16d5235",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Moved validate-bundled-docs to Vercel CI for better validation.",
+          "sha": "678ab87720eaafb5375511e9dca701b151b91123",
+          "topic": "Other updates"
+        }
+      ]
+    },
+    {
+      "project": "hex",
+      "commitCount": 20,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added new screenshots, screen recording, and recent captures in the menubar.",
+          "sha": "9a325d1c149ec9e366dd46999d5fefd76a111c4c",
+          "topic": "Layout and graphics"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved hardware keyboard dictation shortcut on Android, with optional hold to talk.",
+          "sha": "e10ba28959cd547b6d5aa45e2b6158c7b61d3add",
+          "topic": "Voice and media"
+        },
+        {
+          "kind": "Fixed",
+          "text": "Select an area before showing controls and keep annotations steady.",
+          "sha": "05936ce7a6663ff895dedbc14d082c51010ed6cc",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Improved Korean layout on Android, adding two-column Hangul composition.",
+          "sha": "83ea1406c13104d29f321ea6aa04158beb135288",
+          "topic": "Mobile"
+        },
+        {
+          "kind": "New",
+          "text": "New macOS recording controls and editable effect layers in screenshots.",
+          "sha": "95f1bc90ca32939d60ab60d4c3c4d9ad8cd22e30",
+          "topic": "Desktop"
+        },
+        {
+          "kind": "New",
+          "text": "Unified Capture settings into a single Flow in the Calm folds pane.",
+          "sha": "ff5f2a599e1ad3213dc7fa412884f79fd43e11c3",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "New",
+          "text": "Settings window moved out of Labs, now default UI",
+          "sha": "8772730bdceccf832ea1844bf08b6daccf16e6e2",
+          "topic": "Layout and graphics"
+        }
+      ]
+    },
+    {
+      "project": "nurb",
+      "commitCount": 4,
+      "highlights": [
+        {
+          "kind": "New",
+          "text": "Added Flash Studio slicer option for more control.",
+          "sha": "9a4a24d9be9af2324f1da1aefb2673fbfff29827",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Updated design tools to Opus 5.6 and Sonnet 5.6 for better performance.",
+          "sha": "5ff431b675ba261ffea4a6ce27a0200bbeb10c2a",
+          "topic": "Other updates"
+        },
+        {
+          "kind": "Improved",
+          "text": "Enhanced delete function to confirm first frame stamping before deletion.",
+          "sha": "8fce3e941f8af9b8627ba2414859e9abddd0f90c",
+          "topic": "Other updates"
+        }
+      ]
+    }
+  ]
+}
